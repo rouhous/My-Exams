@@ -1,3 +1,26 @@
+/* Local results log: every finished exam is also kept on this device so the home page can show the student's grades (works offline). */
+(() => {
+  'use strict';
+  const LOGKEY = 'MY_EXAMS_LOCAL_RESULTS_V1';
+  function readLog() { try { return JSON.parse(localStorage.getItem(LOGKEY)) || []; } catch { return []; } }
+  function logLocal(o) {
+    try {
+      const path = location.pathname.replace(/^.*\/My-Exams\//, '/');
+      const g = /\/grade(9|10|11|12)\//.exec(path);
+      const gm = /\/grades(5|7)-(6|8)\//.exec(path);
+      const params = new URLSearchParams(location.search);
+      const grade = Number(o.grade || params.get('grade') || (g && g[1]) || 0) || 0;
+      const track = o.track || ((grade >= 11 && /\/(core|elective)\//.exec(path)) || [])[1] || '';
+      const earned = Number(o.earned), possible = Number(o.possible);
+      if (!Number.isFinite(earned) || !Number.isFinite(possible)) return;
+      const keep = new URLSearchParams(); ['grade', 'track', 'unit'].forEach(k => { if (params.get(k)) keep.set(k, params.get(k)); });
+      const rows = readLog();
+      rows.unshift({ts: Date.now(), grade, grades: gm ? gm[0] : '', track, title: (document.title || '').replace(/\s*[·|-]\s*(Ministry|My Exams).*$/i, '').slice(0, 90), skill: String(o.skill || ''), model: String(o.model || ''), earned, possible, writingPending: !!o.writingPending, href: location.pathname + (keep.toString() ? '?' + keep : '')});
+      localStorage.setItem(LOGKEY, JSON.stringify(rows.slice(0, 300)));
+    } catch {}
+  }
+  window.MyExamsLocalResults = {log: logLocal, read: readLog, clear: () => { try { localStorage.removeItem(LOGKEY); } catch {} }};
+})();
 /* Synchronize finished practice attempts for a student launched from My English Journey. */
 (() => {
   'use strict';
@@ -7,7 +30,10 @@
     try { return JSON.parse(storage.getItem(name)); } catch { return null; }
   };
   const session = read(sessionStorage, key);
-  if (!session || !/^[a-f0-9]{64}\.\d{13}\.[a-f0-9]{64}$/.test(session.token)) return;
+  if (!session || !/^[a-f0-9]{64}\.\d{13}\.[a-f0-9]{64}$/.test(session.token)) {
+    if (!window.MyExamsJourney) window.MyExamsJourney = {report: o => window.MyExamsLocalResults.log(o), storageKey: n => n};
+    return;
+  }
   const studentKey = session.token.split('.')[0];
   const queueKey = 'MY_EXAMS_PENDING_V1:' + studentKey;
   const queued = () => read(localStorage, queueKey) || [];
@@ -71,6 +97,7 @@
   const fileTrack = fileGrade >= 11 ? (params.get('track') || /\/(core|elective)\//.exec(path)?.[1] || '') : '';
   status('My Exams مرتبط بحساب رحلتك. تُرسل النتيجة إلى معلمك بعد التسليم.');
   function report({grade = fileGrade, track = fileTrack, model = '', skill = '', earned, possible, writingPending = false, attemptId}) {
+    window.MyExamsLocalResults.log({grade, track, model, skill, earned, possible, writingPending});
     if (grade !== session.grade || !sameSession()) return;
     const mode = mixed ? (params.get('mode') === 'random' ? 'random' : 'comprehensive') : skill ? 'skill' : 'unit';
     const clean = value => String(value).replace(/[^a-z0-9_/-]/gi,'-');
