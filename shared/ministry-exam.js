@@ -12,7 +12,7 @@ let DURATION_AR = 'ثلاث ساعات';
 let TOTAL_MARKS = 70;
 const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
 const arNum = n => String(n).replace(/\d/g, d => AR_DIGITS[Number(d)]);
-const ORDER = ['lst1', 'lst2', 'grm', 'vcb', 'rdg1', 'rdg2', 'rdg3', 'wrt1', 'wrt2'];
+const CORE_ORDER = ['lst1', 'lst2', 'grm', 'vcb', 'rdg1', 'rdg2', 'rdg3', 'wrt1', 'wrt2'];
 const NAMES = { lst1: 'Listening 1', lst2: 'Listening 2', grm: 'Grammar', vcb: 'Vocabulary', rdg1: 'Reading 1', rdg2: 'Reading 2', rdg3: 'Reading 3', wrt1: 'Writing 1', wrt2: 'Writing 2' };
 const BUB = '<span class="mbub" aria-hidden="true"></span>';
 
@@ -37,6 +37,106 @@ function tfItem(id, num, passage, stem) {
     '<label><input class="mr" type="radio" name="' + id + '" value="0">' + BUB + '</label>' +
     '<label><input class="mr" type="radio" name="' + id + '" value="1">' + BUB + '</label>' +
     '</div></div></div></div>';
+}
+
+function tfRow(id, num, stem) {
+  return '<div class="q mq"><div class="mtf"><div class="mtfhead"><div class="hb"><div>True</div><div>False</div></div></div>' +
+    '<div class="mtfrow"><div class="st"><b>' + num + '.</b>&nbsp;&nbsp;' + esc(stem) + '</div>' +
+    '<div class="bs" role="radiogroup" aria-label="Item ' + num + '">' +
+    '<label><input class="mr" type="radio" name="' + id + '" value="0">' + BUB + '</label>' +
+    '<label><input class="mr" type="radio" name="' + id + '" value="1">' + BUB + '</label>' +
+    '</div></div></div></div>';
+}
+
+function noteItem(id, num, stem) {
+  return '<div class="q mq"><div class="mstem"><b>' + num + '.</b>&nbsp;&nbsp;' + esc(stem) + ': ' +
+    '<input type="text" class="mans minline" name="' + id + '" maxlength="80" autocomplete="off" aria-label="Answer ' + num + '"></div></div>';
+}
+
+function gapItem(id, num, stem) {
+  const h = esc(stem).replace(/_{2,}/, '<input type="text" class="mans minline" name="' + id + '" maxlength="80" autocomplete="off" aria-label="Answer ' + num + '">');
+  return '<div class="q mq"><div class="mstem"><b>' + num + '.</b>&nbsp;&nbsp;' + h + '</div></div>';
+}
+
+function matchItem(id, num, stem, options) {
+  return '<div class="q mq"><div class="mstem"><b>' + num + '.</b>&nbsp;&nbsp;' + esc(stem) + ' ' +
+    '<select class="mmatch" name="' + id + '" aria-label="Heading choice for item ' + num + '">' +
+    '<option value="">—</option>' +
+    options.map((o, j) => '<option value="' + j + '">' + esc(o) + '</option>').join('') +
+    '</select></div></div>';
+}
+
+/* Elective track (6 sections): mixed MC/TF listening, note completion,
+   gap-fill, short answers and paragraph-heading matching. */
+function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
+  const qs = sec.questions || [], end = st + qs.length - 1;
+  const pushQ = (id, q) => questions.push({ id, key, q });
+  const SA = 'For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).';
+  const TFI = 'Are the statements <b>True</b> or <b>False</b>? Shade in the bubble (' + BUB + ') under the correct option.';
+  if (key === 'lst1') {
+    let b = secHeader('Listening 1  (Items ' + st + ' – ' + end + ')', sec.marks);
+    b += '<div class="minstr">You are going to hear a conversation.<br><b style="font-style:italic"><u>Part One</u></b>: <i>For each item, shade in the bubble (' + BUB + ') next to the correct option.</i></div>';
+    b += listenBox(cfg.audio.lst1, sec.verifiedAudio);
+    if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q);
+      if (q.type === 'tf' && !parted) { parted = true; b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Part Two</u></b>: <i>' + TFI + '</i></div>'; }
+      b += q.type === 'tf' ? tfRow(id, st + i, q.stem) : mcItem(id, st + i, q.stem, q.options); });
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+  } else if (key === 'lst2') {
+    const isNote = (qs[0].type === 'note');
+    let b = secHeader('Listening 2  (Items ' + st + ' – ' + end + ')', sec.marks);
+    b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Part One</u></b>: <i>' +
+      (isNote ? 'Complete the notes. Write <b>NO MORE THAN TWO WORDS</b> for each answer.' : SA) + '</i></div>';
+    b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
+    if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'short';
+      if (!parted && ((isNote && ty === 'short') || (!isNote && ty === 'gap'))) { parted = true;
+        b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Part Two</u></b>: <i>' + (ty === 'gap' ? 'Complete each sentence with <b>ONE or TWO words</b>.' : SA) + '</i></div>'; }
+      b += ty === 'note' ? noteItem(id, st + i, q.stem) : ty === 'gap' ? gapItem(id, st + i, q.stem) : shortItem(id, st + i, q.stem); });
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+  } else if (key === 'rdg1') {
+    let a = secHeader('Reading 1  (Items ' + st + ' – ' + end + ')', sec.marks);
+    a += '<div class="minstr">Read the text. Then complete the tasks.</div>';
+    a += '<div class="mpass">' + esc(sec.passage) + '</div>';
+    sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+    const firstT = qs[0].type || 'short';
+    let b = secHeader('Reading 1', 0, true);
+    b += '<div class="minstr"><b style="font-style:italic"><u>Task One</u></b>: <i>' + (firstT === 'tf' ? TFI : SA) + '</i></div>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'short';
+      if (!parted && ty !== firstT) { parted = true;
+        b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>' + (ty === 'tf' ? TFI : ty === 'gap' ? 'Complete each sentence with <b>NO MORE THAN THREE WORDS</b>.' : SA) + '</i></div>'; }
+      b += ty === 'tf' ? tfRow(id, st + i, q.stem) : ty === 'gap' ? gapItem(id, st + i, q.stem) : shortItem(id, st + i, q.stem); });
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+  } else if (key === 'rdg2') {
+    let a = secHeader('Reading 2  (Items ' + st + ' – ' + end + ')', sec.marks);
+    a += '<div class="minstr">Read the text. Then complete the tasks.</div>';
+    a += '<div class="mpass">' + esc(sec.passage) + '</div>';
+    sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+    let b = secHeader('Reading 2', 0, true);
+    b += '<div class="minstr"><b style="font-style:italic"><u>Task One</u></b>: <i>For each item, shade in the bubble (' + BUB + ') next to the correct option.</i></div>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'mc';
+      if (ty === 'match' && !parted) { parted = true;
+        b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>Choose the most suitable heading for each paragraph from the list. There are <b>THREE extra headings</b> you do not need.</i></div>'; }
+      b += ty === 'match' ? matchItem(id, st + i, q.stem, q.options) : mcItem(id, st + i, q.stem, q.options); });
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+  } else {
+    const wnum = key === 'wrt1' ? 1 : 2;
+    let a = secHeader('Writing ' + wnum, sec.marks);
+    a += '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+    a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+    if (sec.chart && window.MyExamsCharts) a += '<div class="mchart">' + window.MyExamsCharts.render(sec.chart) + '</div>';
+    a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
+    a += ruledArea('write-' + key, 10);
+    sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+    let b = secHeader('Writing ' + wnum, 0, true);
+    b += ruledArea('write-' + key + '-cont', 12);
+    if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+  }
 }
 
 function secHeader(title, marks, continued) {
@@ -130,6 +230,7 @@ function ruledArea(id, rows) {
 }
 
 function buildSheets(cfg, selected, questions) {
+  const ORDER = cfg.order || CORE_ORDER;
   const S = cfg.sections;
   const starts = {};
   let n = 1;
@@ -146,6 +247,7 @@ function buildSheets(cfg, selected, questions) {
 
   for (const key of selected) {
     const sec = S[key], st = starts[key];
+    if (cfg.layout === 'elective') { electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full); continue; }
     if (key === 'lst1') {
       let b = secHeader('Listening 1  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       b += '<div class="minstr">You are going to hear a conversation.<br>Listen, and shade in the bubble (' + BUB + ') next to the correct option.</div>';
@@ -238,6 +340,7 @@ function buildSheets(cfg, selected, questions) {
 }
 
 function start(cfg) {
+  const ORDER = cfg.order || CORE_ORDER;
   SESSION_HDR = cfg.sessionHdr || SESSION_HDR;
   YEAR = cfg.year || YEAR;
   DURATION_AR = cfg.durationTextAr || DURATION_AR;
@@ -310,6 +413,13 @@ function start(cfg) {
     let objective = 0, correct = 0, manual = 0;
     const rows = [];
     for (const { id, key, q } of questions) {
+      const selEl = mount.querySelector('select[name="' + id + '"]');
+      if (selEl) {
+        objective++;
+        if (selEl.value !== '' && Number(selEl.value) === q.answer) correct++;
+        else rows.push('<li>' + esc(NAMES[key]) + ' · ' + esc(q.stem) + ' — correct: ' + esc(q.options[q.answer]) + '</li>');
+        continue;
+      }
       const checked = mount.querySelector('input[name="' + id + '"]:checked');
       if (Array.isArray(q.options) && q.options.length) {
         objective++;

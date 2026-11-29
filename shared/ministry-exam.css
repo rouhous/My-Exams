@@ -207,3 +207,8 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
   .msheet { display: block !important; box-shadow: none; margin: 0; max-width: none; min-height: auto; page-break-after: always; }
   body { background: #fff !important; }
 }
+
+/* Elective track extras */
+.mmatch{font:inherit;padding:4px 8px;border:1.5px solid #9db4a6;border-radius:7px;background:#fff;max-width:100%;margin:2px 0 2px 8px}
+.mans.minline{width:170px;max-width:60%}
+.mchart{margin:8px 0 4px}
