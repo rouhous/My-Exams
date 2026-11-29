@@ -64,10 +64,10 @@
   },
   "unit3-listening2-original-draft.json": {
     "sourceFile": "grade12/core/units/unit3-listening2-original-draft.json",
-    "scriptSha256": "798c1801c7a0ee3e690025f3ba2f41c82c6e3ed4d8b78a94e1a62aea378b0e62",
+    "scriptSha256": "b0cd7b56a6c5da8d2304b90add0a67a2f61d6c299abaf97b830f821399665057",
     "mp3": "unit3-listening2.mp3",
-    "durationSeconds": 362.87,
-    "bytes": 4354760,
+    "durationSeconds": 317.15,
+    "bytes": 3806189,
     "voices": [
       "en-GB-SoniaNeural"
     ],
@@ -89,10 +89,10 @@
   },
   "unit4-listening2-original-draft.json": {
     "sourceFile": "grade12/core/units/unit4-listening2-original-draft.json",
-    "scriptSha256": "ee94677665727d8ececa0cf819623e747e0b31c90d97306146af36ceef8f097b",
+    "scriptSha256": "6a3b7a688adfe95519f5b7e0703f137c46f00cc7d3d402cc7edb0ad7e7e3c221",
     "mp3": "unit4-listening2.mp3",
-    "durationSeconds": 358.01,
-    "bytes": 4296455,
+    "durationSeconds": 304.14,
+    "bytes": 3650081,
     "voices": [
       "en-GB-RyanNeural"
     ],
