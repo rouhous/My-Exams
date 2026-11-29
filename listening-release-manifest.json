@@ -331,9 +331,9 @@
       "4",
       "5"
     ],
-    "seconds": 245.16,
-    "bytes": 1961516,
-    "sha256": "6a671d9b03ea14989420b615259f58cac3096b40cf3d78d90d35c79df29cc0e5"
+    "seconds": 226.38,
+    "bytes": 905997,
+    "sha256": "fbf683371bbfd166f7124cdc7a77f2e00d21958cb8869dd94062bddfd3bb714f"
   },
   "grade9/audio-reviewed/g9-b-listening-1.mp3": {
     "sequence": [
@@ -349,9 +349,9 @@
       "4",
       "5"
     ],
-    "seconds": 252.26,
-    "bytes": 2018348,
-    "sha256": "8130203446ab27d42cd5b12d733ecaa03c3ff0589175de3afbb821e3a5d06547"
+    "seconds": 219.01,
+    "bytes": 876525,
+    "sha256": "139865fe5547b9f87b30fc10f7d7dd3576187f43a0aff8d29d4dea89ead72982"
   },
   "grade9/audio-reviewed/g9-c-listening-1.mp3": {
     "sequence": [
@@ -367,9 +367,9 @@
       "4",
       "5"
     ],
-    "seconds": 239.11,
-    "bytes": 1913132,
-    "sha256": "02af925ffde1e39612aaf4aee2a57927f62a8fa42248cd20c994285488e9a097"
+    "seconds": 226.23,
+    "bytes": 905421,
+    "sha256": "cf40568b01efaec2e2ef8f360e1620cf62725d31791926cb688d66cad63433b1"
   },
   "grade9/audio-reviewed/g9-d-listening-1.mp3": {
     "sequence": [
@@ -413,9 +413,9 @@
       "4",
       "5"
     ],
-    "seconds": 246.12,
-    "bytes": 1969196,
-    "sha256": "b576ad55307898775bd5146aa92cba89801273ad2616ccb632ac22bb1c1e0b6f"
+    "seconds": 229.06,
+    "bytes": 916749,
+    "sha256": "b3a949c1ee7db88c32238687cc0c342ff46028c42f38c15de05f209df6db3eb7"
   },
   "grade9/unit-exams/audio/g9-u1-listening-1-two-pass.mp3": {
     "sequence": [
@@ -470,5 +470,41 @@
     "seconds": 248.9,
     "bytes": 1991468,
     "sha256": "2e24d02fab18aa220c14c4490223e853d9817abd31e88cec9de85737a12efbcf"
+  },
+  "grade9/audio-reviewed/g9-e-listening-1.mp3": {
+    "sequence": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Now listen again.",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "seconds": 208.74,
+    "bytes": 835437,
+    "sha256": "a0fa484c994b636f10c76b83d8a9b28ca37de0abd26e1b46d23c4c36757ee810"
+  },
+  "grade9/audio-reviewed/g9-f-listening-1.mp3": {
+    "sequence": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "Now listen again.",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "seconds": 200.98,
+    "bytes": 804429,
+    "sha256": "ea45ae7685088d72f5ffae5be383935ffe7fc0334509847d9a7dcf2090fa6484"
   }
 }
