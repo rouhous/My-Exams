@@ -404,7 +404,7 @@ function start(cfg) {
     if (!('caches' in window)) { offBtn.textContent = 'Offline not supported'; return; }
     offBtn.disabled = true; offBtn.textContent = 'Saving…';
     try {
-      const c = await caches.open('my-exams-media-v5');
+      const c = await caches.open('my-exams-media-v6');
       for (const u of urls) { const r = await fetch(u); if (!r.ok) throw new Error('audio'); await c.put(u, r); }
       const shellName = (await caches.keys()).filter(k => k.indexOf('my-exams-shell-v') === 0).sort().pop();
       const pc = await caches.open(shellName || 'my-exams-shell-v1');
