@@ -235,3 +235,17 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
 .zc-gr { margin-top: 10px !important; } .zc-gr td { height: 40px; } .zc-gr .mk { width: 44px; } .zc-gr .tot th, .zc-gr .tot td { border-width: 3px; height: 56px; }
 .mzc .startrow { margin-top: 18px; }
 @media (max-width: 700px) { .zc table { font-size: 11px; } .zc-top { font-size: 11px; } .zc-top img { height: 52px; } .zc h2 { font-size: 17px; } .zc-gr td { height: 30px; } }
+
+/* Grade 10 official furniture: margin score boxes and writing marker panel */
+.mscorebox {
+  display: flex; justify-content: space-between; align-items: center;
+  margin: 22px 0 4px; border: 2px solid #173c32; font-weight: 700; letter-spacing: .04em;
+}
+.mscorebox span { padding: 8px 14px; }
+.mscorebox b { border-left: 2px solid #173c32; padding: 8px 26px; font-size: 18px; min-width: 40px; text-align: center; }
+.mmarkers {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  margin: 14px 0 0 auto; max-width: 320px;
+}
+.mmarkers span { border: 1.5px solid #173c32; padding: 5px 4px 18px; text-align: center; font-size: 12.5px; font-weight: 600; }
+@media print { .mscorebox, .mmarkers span { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

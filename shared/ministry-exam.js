@@ -139,6 +139,103 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
   }
 }
 
+/* Grade 10 layout (8 sections, 60 marks): MC conversation listening,
+   short+TF talk, vocabulary cloze, either/or grammar dialogue,
+   MC+completion reading, short+TF reading, chart writing and email.
+   Item numbering restarts per skill group, as on the official paper. */
+function g10ScoreBox(label, marks) {
+  return '<div class="mscorebox"><span>' + esc(label) + ' SCORE</span><b>' + marks + '</b></div>';
+}
+
+function g10Markers() {
+  return '<div class="mmarkers"><span>Marker A</span><span>Marker B</span><span>Average</span></div>';
+}
+
+function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
+  const qs = sec.questions || [], end = st + qs.length - 1;
+  const pushQ = (id, q) => questions.push({ id, key, q });
+  const MCI = 'For each item, shade in the bubble (' + BUB + ') next to the correct option.';
+  const SA = 'For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).';
+  const TFI = 'Are the statements <b>True</b> or <b>False</b>? Shade in the bubble (' + BUB + ') under the correct option.';
+  const S = cfg.sections || {};
+  if (key === 'lst1') {
+    let b = secHeader('LISTENING 1  (Items ' + st + '-' + end + ')', sec.marks);
+    b += '<div class="minstr">You are going to hear a conversation' + (sec.speakersLabel ? ' between ' + esc(sec.speakersLabel) : '') + '. Listen, and shade in the bubble (' + BUB + ') next to the correct option.</div>';
+    b += listenBox(cfg.audio.lst1, sec.verifiedAudio);
+    if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); b += mcItem(id, st + i, q.stem, q.options); });
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+  } else if (key === 'lst2') {
+    let b = secHeader('LISTENING 2  (Items ' + st + '-' + end + ')', sec.marks);
+    b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Task One</u></b>: <i>' + SA + '</i></div>';
+    b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
+    if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'short';
+      if (ty === 'tf' && !parted) { parted = true; b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>' + TFI + '</i></div>'; }
+      b += ty === 'tf' ? tfRow(id, st + i, q.stem) : shortItem(id, st + i, q.stem); });
+    b += g10ScoreBox('LISTENING', Number(S.lst1 && S.lst1.marks || 0) + Number(sec.marks || 0));
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+  } else if (key === 'vcb') {
+    let b = secHeader('VOCABULARY  (Items ' + st + '-' + end + ')', sec.marks);
+    b += '<div class="minstr">Read the text, then ' + MCI.charAt(0).toLowerCase() + MCI.slice(1) + '</div>';
+    qs.forEach((q, i) => pushQ(key + '-' + i, q));
+    b += vocabHTML(sec, st, qs);
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+  } else if (key === 'grm') {
+    let b = secHeader('GRAMMAR  (Items ' + st + '-' + end + ')', sec.marks);
+    b += '<div class="minstr">' + MCI + '</div>';
+    qs.forEach((q, i) => pushQ(key + '-' + i, q));
+    b += dialogueHTML(sec, st, qs, key);
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+  } else if (key === 'rdg1') {
+    let a = secHeader('READING 1  (Items ' + st + '-' + end + ')', sec.marks);
+    a += '<div class="minstr">Read the text. Then complete the two tasks.</div>';
+    a += '<div class="mpass">' + esc(sec.passage) + '</div>';
+    sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+    let b = secHeader('READING 1', 0, true);
+    b += '<div class="minstr"><b style="font-style:italic"><u>Task One</u></b>: <i>' + MCI + '</i></div>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'mc';
+      if (ty === 'gap' && !parted) { parted = true;
+        b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>Complete each sentence with <b>NO MORE THAN TWO WORDS or a NUMBER</b>.</i></div>'; }
+      b += ty === 'gap' ? gapItem(id, st + i, q.stem) : mcItem(id, st + i, q.stem, q.options); });
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+  } else if (key === 'rdg2') {
+    let a = secHeader('READING 2  (Items ' + st + '-' + end + ')', sec.marks);
+    a += '<div class="minstr">Read the text. Then complete the two tasks.</div>';
+    a += '<div class="mpass">' + esc(sec.passage) + '</div>';
+    sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+    let b = secHeader('READING 2', 0, true);
+    b += '<div class="minstr"><b style="font-style:italic"><u>Task One</u></b>: <i>' + SA + '</i></div>';
+    let parted = false;
+    qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'short';
+      if (ty === 'tf' && !parted) { parted = true; b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>' + TFI + '</i></div>'; }
+      b += ty === 'tf' ? tfRow(id, st + i, q.stem) : shortItem(id, st + i, q.stem); });
+    b += g10ScoreBox('READING', Number(S.rdg1 && S.rdg1.marks || 0) + Number(sec.marks || 0));
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+  } else {
+    const wnum = key === 'wrt1' ? 1 : 2;
+    let a = secHeader('WRITING ' + wnum, sec.marks);
+    if (key === 'wrt1') {
+      a += '<div class="minstr">Describe the chart below. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+      a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+      if (sec.chart && window.MyExamsCharts) a += '<div class="mchart">' + window.MyExamsCharts.render(sec.chart) + '</div>';
+    } else {
+      a += '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+      a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+    }
+    a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
+    a += ruledArea('write-' + key, 9);
+    sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+    let b = secHeader('WRITING ' + wnum, 0, true);
+    b += ruledArea('write-' + key + '-cont', 11);
+    b += g10Markers();
+    if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
+    sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+  }
+}
+
 function secHeader(title, marks, continued) {
   if (continued) return '<div class="msec"><div class="cont">' + esc(title) + ' (continued)</div><div></div></div>';
   return '<div class="msec"><div>' + esc(title) + '</div><div>(' + marks + ' marks)</div></div>';
@@ -185,7 +282,27 @@ function zawityCover(cfg) {
     '</div><div class="mwm">Mr. Houssem Rouatbi</div></div>';
 }
 
+function g10Cover(cfg) {
+  const S = cfg.sections || {};
+  const m = k => S[k] && S[k].marks ? Number(S[k].marks) : 0;
+  const rows = [['LISTENING', m('lst1') + m('lst2')], ['VOCABULARY', m('vcb')], ['GRAMMAR', m('grm')], ['READING', m('rdg1') + m('rdg2')], ['WRITING', m('wrt1') + m('wrt2')]];
+  const total = rows.reduce((n, r) => n + r[1], 0);
+  return '<div class="msheet mcover mzc" data-mpage="0"><div class="zc">' +
+    '<div class="zc-top"><div>SULTANATE OF OMAN<br>MINISTRY OF EDUCATION</div><img src="' + cfg.logoBase + 'emblem.jpg" alt=""><div class="zc-yr">' + esc(cfg.zYear || '2026/2027') + '</div></div>' +
+    '<h2>ENGLISH LANGUAGE TEST</h2><h3>GRADE TEN</h3>' +
+    '<h4>Semester One<br>First Session</h4><div class="zc-prac">(Practice paper \u00b7 ' + esc(cfg.scopeLine || '') + ')</div>' +
+    '<table class="zc-id"><tr><th>Name</th><td colspan="3"></td></tr><tr><th>School</th><td></td><th class="cl">Class</th><td class="clv"></td></tr></table>' +
+    '<div class="zc-box">Write your answers on the Test Paper<div class="zc-row"><span>Total Marks: ' + total + '</span></div><div class="zc-row"><span>Time: 2\u00bd hours</span><span>Pages: ' + (cfg.printedPages || 12) + '</span></div></div>' +
+    '<table class="zc-gr zc-g10"><tr><th rowspan="2">ELEMENT</th><th colspan="2">Marks</th><th colspan="2">Signature with Name</th></tr>' +
+    '<tr><th>In Numbers</th><th>In Words</th><th>First Marker</th><th>Second Marker</th></tr>' +
+    rows.map(r => '<tr><th>' + r[0] + '</th><th class="mk">' + r[1] + '</th><td></td><td></td><td></td></tr>').join('') +
+    '<tr class="tot"><th>TOTAL</th><th class="mk">' + total + '</th><td></td><td></td><td></td></tr></table>' +
+    '<div class="startrow"><button type="button" class="mfinbig" data-mstart>\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u00b7 Start</button></div>' +
+    '</div><div class="mwm">Mr. Houssem Rouatbi</div></div>';
+}
+
 function coverSheet(cfg) {
+  if (cfg.coverModel === 'g10') return g10Cover(cfg);
   if (cfg.coverModel === 'zawity') return zawityCover(cfg);
   return '<div class="msheet mcover" data-mpage="0"><div class="mcov">' +
     '<div class="logos"><img src="' + cfg.logoBase + 'logo_ceam.png" alt=""><img src="' + cfg.logoBase + 'logo_ministry.png" alt=""></div>' +
@@ -261,6 +378,15 @@ function buildSheets(cfg, selected, questions) {
     const sec = S[k];
     n += sec && Array.isArray(sec.questions) ? sec.questions.length : 0;
   }
+  if (cfg.layout === 'g10') {
+    const qlen = k => S[k] && Array.isArray(S[k].questions) ? S[k].questions.length : 0;
+    starts.lst1 = 1;
+    starts.lst2 = 1 + qlen('lst1');
+    starts.vcb = 1;
+    starts.grm = 1;
+    starts.rdg1 = 1;
+    starts.rdg2 = 1 + qlen('rdg1');
+  }
   const sheets = [];
   const full = selected.length === ORDER.length;
 
@@ -269,6 +395,7 @@ function buildSheets(cfg, selected, questions) {
 
   for (const key of selected) {
     const sec = S[key], st = starts[key];
+    if (cfg.layout === 'g10') { g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full); continue; }
     if (cfg.layout === 'elective') { electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full); continue; }
     if (key === 'lst1') {
       let b = secHeader('Listening 1  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
@@ -541,5 +668,5 @@ function start(cfg) {
   return { finish, stopTimer, show };
 }
 
-g.MyExamsMinistry = { start };
+g.MyExamsMinistry = { start, _buildSheets: buildSheets };
 })(window);
