@@ -1,0 +1,385 @@
+/* Ministry-style interactive exam engine (My Exams).
+   Renders the 9-section Grade 12 paper as paged sheets mirroring the
+   official diploma paper, with clickable bubbles, writable lines,
+   a paged navigation bar, countdown timer and objective marking. */
+(function (g) {
+'use strict';
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const SESSION_HDR = "Diploma, English 'Core', Semester One - First Session";
+const YEAR = '2026/2027';
+const ORDER = ['lst1', 'lst2', 'grm', 'vcb', 'rdg1', 'rdg2', 'rdg3', 'wrt1', 'wrt2'];
+const NAMES = { lst1: 'Listening 1', lst2: 'Listening 2', grm: 'Grammar', vcb: 'Vocabulary', rdg1: 'Reading 1', rdg2: 'Reading 2', rdg3: 'Reading 3', wrt1: 'Writing 1', wrt2: 'Writing 2' };
+const BUB = '<span class="mbub" aria-hidden="true"></span>';
+
+function mcItem(id, num, stem, options) {
+  return '<div class="q mq"><div class="mstem"><b>' + num + '.</b>&nbsp;&nbsp;' + esc(stem) + '</div>' +
+    '<div class="mopts" role="radiogroup" aria-label="Item ' + num + '">' +
+    options.map((o, j) =>
+      '<label class="mopt"><input class="mr" type="radio" name="' + id + '" value="' + j + '">' + BUB + '<span class="ot">' + esc(o) + '</span></label>'
+    ).join('') + '</div></div>';
+}
+
+function shortItem(id, num, stem) {
+  return '<div class="q mq"><div class="mstem"><b>' + num + '.</b>&nbsp;&nbsp;' + esc(stem) + '</div>' +
+    '<input type="text" class="mans" name="' + id + '" maxlength="160" autocomplete="off" aria-label="Answer ' + num + '"></div>';
+}
+
+function tfItem(id, num, passage, stem) {
+  return '<div class="q mq"><div class="mbox">' + esc(passage) + '</div>' +
+    '<div class="mtf"><div class="mtfhead"><div class="hb"><div>True</div><div>False</div></div></div>' +
+    '<div class="mtfrow"><div class="st"><b>' + num + '.</b>&nbsp;&nbsp;' + esc(stem) + '</div>' +
+    '<div class="bs" role="radiogroup" aria-label="Item ' + num + '">' +
+    '<label><input class="mr" type="radio" name="' + id + '" value="0">' + BUB + '</label>' +
+    '<label><input class="mr" type="radio" name="' + id + '" value="1">' + BUB + '</label>' +
+    '</div></div></div></div>';
+}
+
+function secHeader(title, marks, continued) {
+  if (continued) return '<div class="msec"><div class="cont">' + esc(title) + ' (continued)</div><div></div></div>';
+  return '<div class="msec"><div>' + esc(title) + '</div><div>(' + marks + ' marks)</div></div>';
+}
+
+function listenBox(url, verified) {
+  if (url) return '<div class="mlisten"><span class="lab">&#9654; Listen</span><audio controls preload="metadata" src="' + esc(url) + '"></audio></div>' +
+    '<div class="mnote">' + (verified ? 'Source-matched recording, read twice.' : 'Recording is played twice.') + '</div>';
+  return '<div class="mnote">No verified recording online: the teacher reads the script twice.</div>';
+}
+
+function furniture(pageNo, side) {
+  const strip = s => '<div class="mstrip ' + s + '"><span>Do not write in this space</span></div>';
+  return '<div class="mhdr"><div>' + esc(SESSION_HDR) + '</div><div>Academic Year: ' + YEAR + '</div></div>' +
+    strip(side || 'left') +
+    '<div class="mbot b' + (side === 'right' ? 'r' : 'l') + '">Do not write in this space</div>' +
+    (pageNo ? '<div class="mpageno">' + pageNo + '</div>' : '');
+}
+
+function sheet(content, pageNo, side, extraClass) {
+  return '<div class="msheet' + (extraClass ? ' ' + extraClass : '') + '" data-mpage="' + (pageNo || 0) + '">' +
+    furniture(pageNo, side) + '<div class="mbody">' + content + '</div>' +
+    '<div class="mwm">Mr. Houssem Rouatbi</div></div>';
+}
+
+function coverSheet(cfg) {
+  return '<div class="msheet mcover" data-mpage="0"><div class="mcov">' +
+    '<div class="logos"><img src="' + cfg.logoBase + 'logo_ceam.png" alt=""><img src="' + cfg.logoBase + 'logo_ministry.png" alt=""></div>' +
+    '<div class="titles">' +
+    '<div class="t1">امتحان دبلوم التعليم العام (تجريبي)</div>' +
+    '<div class="tscope">' + esc(cfg.scopeLine) + '</div>' +
+    '<div class="t2">الفصل الدراسي الأول - الدور الأول</div>' +
+    '<div class="t3">للعام الدراسي ١٤٤٩ / ١٤٤٨ هـ - ٢٠٢٧ / ٢٠٢٦ م</div>' +
+    '</div>' +
+    '<div class="plabel">' + esc(cfg.paperLabel) + '</div>' +
+    '<div class="abox"><div class="inforow">' +
+    '<div><span class="hd">تنبيه:</span><div style="margin-top:6px"><b>المادة:</b> <span class="ltr">English Language ‘Core’</span></div></div>' +
+    '<div><div>• زمن الإجابة: ثلاث ساعات.</div><div>• الأسئلة في ( ١٤ ) صفحة.</div><div>• الإجابة في الورقة نفسها.</div></div>' +
+    '</div></div>' +
+    '<div class="abox"><div class="hd" style="text-align:center">تعليمات مهمة:</div><ul style="margin-top:8px">' +
+    '<li>- يجب الحضور إلى قاعة الامتحان قبل عشر دقائق على الأقل من بدء زمن الامتحان.</li>' +
+    '<li>- يجب إحضار أصل ما يثبت الهوية وإبرازها للعاملين بالامتحانات.</li>' +
+    '<li>- يحظر على الممتحنين اصطحاب الهواتف النقالة وأجهزة النداء الآلي وآلات التصوير والحواسيب الشخصية والساعات الرقمية الذكية والآلات الحاسبة ذات الصفة التخزينية والمجلات والصحف والكتب الدراسية والدفاتر والمذكرات والحقائب اليدوية والآلات الحادة أو الأسلحة أياً كان نوعها وأي شيء له علاقة بالامتحان.</li>' +
+    '<li>- يجب الالتزام بضوابط إدارة امتحانات دبلوم التعليم العام وما في مستواها وأية مخالفة لهذه الضوابط تعرضك للتدابير والإجراءات والعقوبات المنصوص عليها بالقرار الوزاري رقم ٢٠١٥ / ٥٨٨.</li>' +
+    '<li>- يقوم المتقدم بالإجابة عن أسئلة الامتحان المقالية بقلم الحبر (الأزرق أو الأسود).</li>' +
+    '<li>- يقوم المتقدم بالإجابة عن أسئلة الاختيار من متعدد بتظليل الشكل وفق النموذج الآتي:' +
+    '<div style="margin-top:6px">س - عاصمــة سلطنة عمــــان هي:</div>' +
+    '<div class="shade">' + BUB + ' الدوحة &nbsp;' + BUB + ' القاهرة &nbsp;' + BUB + ' أبوظبي &nbsp;<span class="mbub filled"></span> مسقط</div>' +
+    '<div style="margin-top:4px"><b>ملاحظة:</b> يتم تظليل الشكل باستخدام القلم الرصاص وعند الخطأ، امسح بعناية لإجراء التغيير.</div></li>' +
+    '</ul></div>' +
+    '<div class="startrow"><button type="button" class="mfinbig" data-mstart>ابدأ الامتحان · Start</button></div>' +
+    '</div><div class="mwm">Mr. Houssem Rouatbi</div></div>';
+}
+
+function dialogueHTML(sec, startNum, questions, key) {
+  let html = esc(sec.passage);
+  questions.forEach((q, i) => {
+    const id = key + '-' + i;
+    const num = startNum + i;
+    const pair = '<sup class="gn">(' + num + ')</sup> ' +
+      '<label class="gopt"><input class="mr" type="radio" name="' + id + '" value="0">' + BUB + '<span>' + esc(q.options[0]) + '</span></label>' +
+      ' <span class="gsep">/</span> ' +
+      '<label class="gopt"><input class="mr" type="radio" name="' + id + '" value="1">' + BUB + '<span>' + esc(q.options[1]) + '</span></label>';
+    html = html.replace(new RegExp('\\(' + (i + 1) + '\\)\\s*_+'), pair);
+  });
+  html = html.replace(/^([^\n:]+):/gm, '<span class="sp">$1:</span>');
+  return '<div class="mdlg">' + html.replace(/\n/g, '<br>') + '</div>';
+}
+
+function vocabHTML(sec, startNum, questions) {
+  let html = esc(sec.passage);
+  questions.forEach((q, i) => {
+    html = html.replace(new RegExp('\\(' + (i + 1) + '\\)\\s*_+'), '____<sup class="gn">(' + (startNum + i) + ')</sup>____');
+  });
+  let out = '<div class="mvtext">' + html + '</div>';
+  questions.forEach((q, i) => {
+    const id = 'vcb-' + i, num = startNum + i;
+    out += '<div class="q mq"><div class="mstem"><b>' + num + '.</b></div>' +
+      '<div class="mopts" role="radiogroup" aria-label="Item ' + num + '">' +
+      q.options.map((o, j) => '<label class="mopt"><input class="mr" type="radio" name="' + id + '" value="' + j + '">' + BUB + '<span class="ot">' + esc(o) + '</span></label>').join('') +
+      '</div></div>';
+  });
+  return out;
+}
+
+function ruledArea(id, rows) {
+  return '<textarea class="ruled" id="' + id + '" rows="' + (rows || 11) + '" aria-label="Writing answer"></textarea>' +
+    '<div class="wwords" data-words-for="' + id + '">Words: 0</div>';
+}
+
+function buildSheets(cfg, selected, questions) {
+  const S = cfg.sections;
+  const starts = {};
+  let n = 1;
+  for (const k of ORDER) {
+    starts[k] = n;
+    const sec = S[k];
+    n += sec && Array.isArray(sec.questions) ? sec.questions.length : 0;
+  }
+  const sheets = [];
+  const full = selected.length === ORDER.length;
+  if (full) sheets.push({ title: 'Cover', label: 'الغلاف', html: coverSheet(cfg), cover: true });
+
+  let pageNo = 0;
+  const nextNo = () => ++pageNo;
+
+  for (const key of selected) {
+    const sec = S[key], st = starts[key];
+    if (key === 'lst1') {
+      let b = secHeader('Listening 1  (Items ' + st + ' – ' + (st + 6) + ')', sec.marks);
+      b += '<div class="minstr">You are going to hear a conversation.<br>Listen, and shade in the bubble (' + BUB + ') next to the correct option.</div>';
+      b += listenBox(cfg.audio.lst1, sec.verifiedAudio);
+      if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
+      sec.questions.forEach((q, i) => { const id = key + '-' + i; questions.push({ id, key, q }); b += mcItem(id, st + i, q.stem, q.options); });
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+    } else if (key === 'lst2') {
+      let b = secHeader('Listening 2  (Items ' + st + ' – ' + (st + 7) + ')', sec.marks);
+      b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Part One</u></b>: <i>For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).</i></div>';
+      b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
+      if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
+      sec.questions.forEach((q, i) => {
+        const id = key + '-' + i;
+        if (q.type === 'mc' && i === 4) b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Part Two</u></b>: <i>For each item, shade in the bubble (' + BUB + ') next to the correct option.</i></div>';
+        questions.push({ id, key, q });
+        b += Array.isArray(q.options) && q.options.length ? mcItem(id, st + i, q.stem, q.options) : shortItem(id, st + i, q.stem);
+      });
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+    } else if (key === 'grm') {
+      let b = secHeader('Grammar  (Items ' + st + ' – ' + (st + 4) + ')', sec.marks);
+      b += '<div class="minstr">For each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
+      sec.questions.forEach((q, i) => questions.push({ id: key + '-' + i, key, q }));
+      b += dialogueHTML(sec, st, sec.questions, key);
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+    } else if (key === 'vcb') {
+      let b = secHeader('Vocabulary  (Items ' + st + ' – ' + (st + 4) + ')', sec.marks);
+      b += '<div class="minstr">For each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
+      sec.questions.forEach((q, i) => questions.push({ id: key + '-' + i, key, q }));
+      b += vocabHTML(sec, st, sec.questions);
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
+    } else if (key === 'rdg1') {
+      const halves = [sec.texts.slice(0, 3), sec.texts.slice(3)];
+      halves.forEach((half, h) => {
+        let b = h === 0 ? secHeader('Reading 1  (Items ' + st + ' – ' + (st + 6) + ')', sec.marks) : secHeader('Reading 1', 0, true);
+        if (h === 0) b += '<div class="minstr">Read the texts. Are the statements which follow each text <b>True</b> or <b>False</b>?<br>For each item, shade in the bubble (' + BUB + ') under the correct option.</div>';
+        half.forEach((t, j) => {
+          const i = h === 0 ? j : j + 3;
+          const q = sec.questions[i], id = key + '-' + i;
+          questions.push({ id, key, q });
+          b += tfItem(id, st + i, t.passage, q.stem);
+        });
+        sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), h === 0 ? 'left' : 'right') });
+      });
+    } else if (key === 'rdg2') {
+      let a = secHeader('Reading 2  (Items ' + st + ' – ' + (st + 7) + ')', sec.marks);
+      a += '<div class="minstr">Read the emails. Then for each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
+      a += '<div class="mpass">' + esc(sec.passage) + '</div>';
+      sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+      let b = secHeader('Reading 2', 0, true);
+      sec.questions.forEach((q, i) => { const id = key + '-' + i; questions.push({ id, key, q }); b += mcItem(id, st + i, q.stem, q.options); });
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+    } else if (key === 'rdg3') {
+      let a = secHeader('Reading 3  (Items ' + st + ' – ' + (st + 9) + ')', sec.marks);
+      a += '<div class="minstr">Read the text. Then complete the tasks.</div>';
+      a += '<div class="mpass">' + esc(sec.passage) + '</div>';
+      sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+      let b = secHeader('Reading 3', 0, true);
+      b += '<div class="minstr"><b style="font-style:italic"><u>Task One</u></b>: <i>For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).</i></div>';
+      sec.questions.forEach((q, i) => {
+        const id = key + '-' + i;
+        if (Array.isArray(q.options) && q.options.length && !b.includes('Task Two') && q.type === 'mc') {
+          b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>For each item, shade in the bubble (' + BUB + ') next to the correct option.</i></div>';
+        }
+        questions.push({ id, key, q });
+        b += Array.isArray(q.options) && q.options.length ? mcItem(id, st + i, q.stem, q.options) : shortItem(id, st + i, q.stem);
+      });
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+    } else if (key === 'wrt1' || key === 'wrt2') {
+      const wnum = key === 'wrt1' ? 1 : 2;
+      let a = secHeader('Writing ' + wnum, sec.marks);
+      if (key === 'wrt1') {
+        a += '<div class="minstr">Write at least <b>' + sec.minWords + ' words</b> on the following topic:</div>';
+        a += '<div class="wtopic">' + esc(sec.prompt) + '</div>';
+      } else {
+        a += '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+        a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+      }
+      a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
+      a += ruledArea('write-' + key, 10);
+      sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
+      let b = secHeader('Writing ' + wnum, 0, true);
+      b += ruledArea('write-' + key + '-cont', 12);
+      if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
+      sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
+    }
+  }
+  return { sheets, pageCount: pageNo };
+}
+
+function start(cfg) {
+  const mount = cfg.mount;
+  const selected = cfg.mode === 'full' ? ORDER.slice() : [cfg.skill];
+  const questions = [];
+  const built = buildSheets(cfg, selected, questions);
+  const sheets = built.sheets;
+  const total = built.pageCount;
+  const full = selected.length === ORDER.length;
+
+  mount.innerHTML =
+    '<div class="mnav">' +
+    '<button type="button" data-mprev>‹ Previous</button>' +
+    '<div class="mmid"><strong data-mtitle></strong><small data-mcount></small></div>' +
+    '<button type="button" data-mnext>Next ›</button>' +
+    (full ? '<span class="mclock" data-mclock></span>' : '') +
+    '<button type="button" class="mfin" data-mfinish>Finish and review</button>' +
+    '<button type="button" class="mexit" data-mexit>Back to selection</button>' +
+    '</div>' +
+    '<div class="mpaper">' + sheets.map(s => s.html).join('') + '</div>';
+
+  const sheetEls = [...mount.querySelectorAll('.msheet')];
+  const title = mount.querySelector('[data-mtitle]');
+  const count = mount.querySelector('[data-mcount]');
+  const prev = mount.querySelector('[data-mprev]');
+  const next = mount.querySelector('[data-mnext]');
+  const clockEl = mount.querySelector('[data-mclock]');
+  let index = 0, submitted = false, interval = null, seconds = full ? (cfg.durationMinutes || 180) * 60 : 0;
+
+  function show(i, user) {
+    if (i < 0 || i >= sheetEls.length) return;
+    if (user) sheetEls[index].querySelectorAll('audio').forEach(a => a.pause());
+    index = i;
+    sheetEls.forEach((el, k) => { el.hidden = k !== i; });
+    prev.disabled = i === 0;
+    next.disabled = i === sheetEls.length - 1;
+    title.textContent = sheets[i].title;
+    const pn = Number(sheetEls[i].dataset.mpage || 0);
+    count.textContent = sheets[i].cover ? 'Cover page' : (pn ? 'Page ' + pn + ' / ' + total : '');
+    if (user) window.scrollTo({ top: Math.max(0, window.scrollY + mount.getBoundingClientRect().top - 8), behavior: 'instant' });
+  }
+
+  function updateClock() {
+    if (!clockEl) return;
+    const m = Math.floor(seconds / 60), ss = seconds % 60;
+    clockEl.textContent = String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0') + ':' + String(ss).padStart(2, '0');
+  }
+  function stopTimer() { if (interval) { clearInterval(interval); interval = null; } }
+
+  function wordCount(v) { return (String(v || '').trim().match(/\S+/g) || []).length; }
+
+  mount.querySelectorAll('textarea.ruled').forEach(ta => {
+    ta.addEventListener('input', () => {
+      const baseId = ta.id.endsWith('-cont') ? ta.id.slice(0, -5) : ta.id;
+      const combined = wordCount((mount.querySelector('#' + baseId) || {}).value) +
+        wordCount((mount.querySelector('#' + baseId + '-cont') || {}).value);
+      mount.querySelectorAll('[data-words-for="' + baseId + '"], [data-words-for="' + baseId + '-cont"]')
+        .forEach(c => { c.textContent = 'Words: ' + combined; });
+    });
+  });
+
+  function finish() {
+    if (submitted) return;
+    submitted = true;
+    stopTimer();
+    sheetEls[index].querySelectorAll('audio').forEach(a => a.pause());
+
+    let objective = 0, correct = 0, manual = 0;
+    const rows = [];
+    for (const { id, key, q } of questions) {
+      const checked = mount.querySelector('input[name="' + id + '"]:checked');
+      if (Array.isArray(q.options) && q.options.length) {
+        objective++;
+        if (checked && Number(checked.value) === q.answer) correct++;
+        else rows.push('<li>' + esc(NAMES[key]) + ' · ' + esc(q.stem) + ' — correct: ' + esc(q.options[q.answer]) + '</li>');
+      } else {
+        const written = mount.querySelector('input[name="' + id + '"]');
+        const result = g.MyExamsShortAnswers.evaluate(written ? written.value : '', q);
+        if (result.reason === 'manual') { manual++; rows.push('<li>' + esc(NAMES[key]) + ' · ' + esc(q.stem) + ' — teacher check required</li>'); }
+        else {
+          objective++;
+          if (result.correct) correct++;
+          rows.push('<li>' + (result.correct ? '✓ Correct' : '✗ Incorrect') + ' — ' + esc(NAMES[key]) + ' · ' + esc(q.stem) +
+            (result.correct ? '' : '; expected: ' + esc(result.reference)) +
+            (result.reason === 'too-long' ? '; maximum ' + result.permitted + ' words' : '') + '</li>');
+        }
+      }
+    }
+
+    if (cfg.mode === 'skill' && g.MyExamsLearning) {
+      for (const { id, key, q } of questions) {
+        const input = mount.querySelector('input[name="' + id + '"]:checked') || mount.querySelector('input[name="' + id + '"]');
+        const box = input && input.closest('.q');
+        if (!box) continue;
+        const good = Array.isArray(q.options) && q.options.length
+          ? !!(input && input.type === 'radio' && Number(input.value) === q.answer)
+          : g.MyExamsShortAnswers.evaluate(input ? input.value : '', q).correct;
+        const part = cfg.sections[key] || {};
+        box.querySelectorAll('.mex-fb').forEach(el => el.remove());
+        box.insertAdjacentHTML('beforeend', g.MyExamsLearning.feedback(q, { skill: key, passage: part.passage, script: part.script || part.transcript }, good));
+      }
+    }
+
+    const writings = selected.filter(k => k.startsWith('wrt')).map(k => {
+      const v1 = (mount.querySelector('#write-' + k) || {}).value || '';
+      const v2 = (mount.querySelector('#write-' + k + '-cont') || {}).value || '';
+      return NAMES[k] + ': ' + wordCount(v1 + ' ' + v2) + ' words (minimum ' + cfg.sections[k].minWords + ')';
+    });
+
+    g.MyExamsJourney && g.MyExamsJourney.report({
+      model: cfg.journeyModel || 'unit',
+      skill: selected.length === 1 ? selected[0] : '',
+      earned: correct, possible: objective, writingPending: writings.length > 0
+    });
+
+    let rh = '<h2>Result</h2><p class="score">' + correct + ' / ' + objective + '</p>';
+    if (cfg.mode === 'skill') {
+      rh = '<h2>Objective answers: ' + correct + ' / ' + objective + '</h2>' +
+        '<p>' + manual + ' unmatched answers and ' + writings.length + ' writing tasks require teacher review. <b>No total 70-mark examination grade is assigned automatically.</b></p>' +
+        (writings.length ? '<p>' + writings.map(esc).join(' · ') + '</p>' : '');
+    }
+    rh += (rows.length ? '<details><summary>Answer key and teacher-review checklist</summary><ol>' + rows.join('') + '</ol></details>' : '');
+
+    const resSheet = sheet(rh, null, 'left', 'mresults');
+    mount.querySelector('.mpaper').insertAdjacentHTML('beforeend', resSheet);
+    sheetEls.push(mount.querySelector('.mpaper .msheet:last-child'));
+    sheets.push({ title: 'Result' });
+    mount.querySelectorAll('[data-mfinish]').forEach(b => { b.disabled = true; });
+    show(sheetEls.length - 1, true);
+    if (cfg.onFinished) cfg.onFinished({ correct, objective, manual, writings });
+  }
+
+  mount.addEventListener('click', ev => {
+    const t = ev.target.closest('[data-mstart],[data-mfinish],[data-mexit]');
+    if (!t) return;
+    if (t.hasAttribute('data-mstart')) show(1, true);
+    else if (t.hasAttribute('data-mfinish')) finish();
+    else if (t.hasAttribute('data-mexit')) { stopTimer(); if (cfg.onExit) cfg.onExit(); }
+  });
+  prev.addEventListener('click', () => show(index - 1, true));
+  next.addEventListener('click', () => show(index + 1, true));
+
+  updateClock();
+  if (full) interval = setInterval(() => { seconds--; updateClock(); if (seconds <= 0) { stopTimer(); finish(); } }, 1000);
+  const initial = Number.isInteger(cfg.initialPage) ? Math.max(0, Math.min(cfg.initialPage, sheetEls.length - 1)) : 0;
+  show(initial, false);
+  return { finish, stopTimer, show };
+}
+
+g.MyExamsMinistry = { start };
+})(window);

@@ -1,0 +1,209 @@
+/* Ministry-style interactive exam paper (My Exams).
+   Renders an online exam as paged sheets that mirror the official
+   GED diploma paper layout, with clickable bubbles and writable lines. */
+
+.mpaper { font-family: 'Liberation Sans', Arial, sans-serif; }
+
+.mnav {
+  position: sticky; top: 0; z-index: 60;
+  background: #073b2d; color: #fff;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 8px 12px; border-bottom: 3px solid #cfaa58;
+  font-size: 14px;
+}
+.mnav button {
+  background: #fff; color: #073b2d; border: 0; border-radius: 6px;
+  padding: 7px 13px; font-weight: bold; font-size: 14px; cursor: pointer; min-height: 0;
+}
+.mnav button:disabled { opacity: .45; cursor: default; }
+.mnav .mmid { flex: 1; text-align: center; min-width: 130px; }
+.mnav .mmid strong { display: block; font-size: 14px; }
+.mnav .mmid small { font-size: 11.5px; opacity: .85; }
+.mnav .mclock { font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; }
+.mnav .mfin { background: #f0c94a; color: #1d1d1d; }
+.mnav .mexit { background: transparent; color: #ffe9ad; text-decoration: underline; }
+
+.msheet {
+  position: relative; background: #fff; color: #000;
+  max-width: 840px; margin: 22px auto; padding: 54px 70px 88px;
+  box-shadow: 0 3px 16px rgba(0,0,0,.28);
+  min-height: 1050px; overflow: hidden;
+}
+.msheet.mcover { padding: 26px 46px 40px; }
+
+.mwm {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%,-50%) rotate(-45deg);
+  font-size: 46px; font-weight: bold; color: rgba(0,0,0,0.07);
+  white-space: nowrap; z-index: 2; pointer-events: none;
+}
+
+.mhdr {
+  position: absolute; top: 15px; left: 66px; right: 66px;
+  font-size: 11.5px; display: flex; justify-content: space-between;
+  border-bottom: 1px solid #000; padding-bottom: 4px;
+}
+.mstrip { position: absolute; top: 0; bottom: 0; width: 44px; background: #d4d4d4; }
+.mstrip.left { left: 0; } .mstrip.right { right: 0; }
+.mstrip span {
+  position: absolute; top: 50%; left: 50%; white-space: nowrap;
+  font-weight: bold; font-size: 14px; color: #000;
+}
+.mstrip.left span { transform: translate(-50%,-50%) rotate(-90deg); }
+.mstrip.right span { transform: translate(-50%,-50%) rotate(90deg); }
+.mbot {
+  position: absolute; bottom: 42px; height: 24px;
+  background: #d4d4d4; text-align: center; font-weight: bold; font-size: 12.5px; line-height: 24px;
+}
+.mbot.bl { left: 44px; right: 0; }
+.mbot.br { left: 0; right: 44px; }
+.mpageno { position: absolute; bottom: 9px; left: 0; right: 0; text-align: center; font-size: 14px; }
+
+.msec {
+  display: flex; justify-content: space-between; font-weight: bold; font-size: 20px;
+  border-bottom: 1.5px solid #000; padding-bottom: 3px; margin-bottom: 8px;
+}
+.msec .cont { text-decoration: underline; }
+.minstr { font-family: 'Liberation Serif', 'Times New Roman', serif; font-style: italic; font-size: 15.5px; margin: 4px 0 12px; }
+.minstr b { font-style: normal; }
+
+.q.mq { margin-bottom: 24px; }
+.mstem { font-size: 16px; }
+.mopts { display: flex; flex-wrap: wrap; margin: 9px 0 0 38px; gap: 6px 42px; }
+.mopt { display: flex; align-items: center; cursor: pointer; font-size: 15px; }
+.mopt .ot { overflow-wrap: anywhere; }
+
+input.mr { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.mbub {
+  display: inline-block; width: 22px; height: 12px; flex: none;
+  border: 1.6px solid #000; border-radius: 7px; margin-right: 7px;
+  background: #fff; transition: background .12s;
+}
+input.mr:checked + .mbub { background: #000; }
+input.mr:focus-visible + .mbub { outline: 2px solid #a8771e; outline-offset: 2px; }
+.mopt:hover .mbub, .gopt:hover .mbub, .mtfrow label:hover .mbub { box-shadow: 0 0 0 2px #cfcfcf; }
+
+.mans {
+  border: none; border-bottom: 1px solid #555; background: transparent;
+  font: inherit; font-size: 15px; padding: 2px 4px; margin: 4px 0 0 30px;
+  width: min(430px, 82%);
+}
+.mans:focus { outline: none; border-bottom: 2px solid #000; background: #f6f6f6; }
+
+.mlisten {
+  border: 1.2px solid #000; padding: 10px 14px; margin: 2px 0 16px;
+  display: flex; align-items: center; gap: 12px; background: #fafafa;
+}
+.mlisten .lab { font-weight: bold; font-size: 13px; white-space: nowrap; }
+.mlisten audio { flex: 1; min-width: 0; }
+.mnote { font-size: 12.5px; color: #444; margin: -8px 0 12px; }
+.mscript { white-space: pre-wrap; max-height: 300px; overflow: auto; background: #f5f5f5; padding: 12px; font-size: 13.5px; border: 1px solid #ccc; }
+
+.mdlg { font-size: 16px; line-height: 2.15; border: 1.2px solid #000; padding: 14px 18px; }
+.mdlg .sp { font-weight: bold; }
+.gn { font-size: 11px; vertical-align: super; font-weight: bold; }
+.gopt { font-weight: bold; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; }
+/* Keep the paper sheets official-clean: the site-wide AI writing panel stays available on other pages. */
+.msheet .mex-ai-panel { display: none !important; }
+.gopt .mbub { margin: 0 5px; }
+.msheet label { display: inline-flex; }
+.gsep { color: #000; font-weight: normal; }
+
+.mvtext {
+  border: 1.2px solid #000; padding: 14px 18px; margin: 6px 0 16px;
+  font-size: 16.5px; line-height: 2.15; text-align: justify;
+}
+
+.mbox { border: 1.2px solid #000; padding: 12px 15px; margin: 6px 0 12px; font-size: 14.5px; line-height: 1.5; }
+.mtf { margin-bottom: 18px; }
+.mtfhead { display: flex; justify-content: flex-end; margin-top: 2px; }
+.mtfhead .hb { display: flex; border: 1.2px solid #000; }
+.mtfhead .hb div { width: 58px; text-align: center; font-weight: bold; font-size: 14px; padding: 1px 0; }
+.mtfhead .hb div + div { border-left: 1.2px solid #000; }
+.mtfrow { display: flex; margin-top: 6px; align-items: center; }
+.mtfrow .st { flex: 1; font-size: 15px; padding-right: 10px; }
+.mtfrow .bs { display: flex; }
+.mtfrow .bs label { width: 58px; display: flex; justify-content: center; cursor: pointer; }
+.mtfrow .bs .mbub { margin: 0; }
+
+.mpass {
+  font-family: 'Liberation Serif', 'Times New Roman', serif;
+  font-size: 15px; line-height: 1.5; text-align: justify;
+  white-space: pre-wrap; margin-bottom: 12px;
+}
+.mpass .etitle { text-align: center; font-weight: bold; }
+
+textarea.ruled {
+  width: 100%; border: none; resize: vertical;
+  background: repeating-linear-gradient(to bottom, #fff 0, #fff 33px, #666 34px);
+  background-attachment: local;
+  line-height: 34px; font-size: 16px; font-family: inherit;
+  min-height: 342px; padding: 0 6px;
+}
+textarea.ruled:focus { outline: 1.5px solid #999; }
+.wwords { font-size: 12.5px; color: #555; margin-top: 2px; }
+.wprompt { font-size: 16px; margin: 2px 0; white-space: pre-wrap; }
+.wtopic { text-align: center; font-weight: bold; font-size: 16.5px; margin: 8px 0; font-family: 'Liberation Serif', 'Times New Roman', serif; white-space: pre-wrap; }
+.wguid { font-family: 'Liberation Serif', 'Times New Roman', serif; font-style: italic; font-size: 15.5px; margin: 8px 0 14px; }
+.mend { text-align: center; font-weight: bold; font-size: 16px; margin-top: 26px; }
+.mfinbig { display: block; margin: 26px auto 6px; padding: 13px 30px; font-size: 17px; font-weight: bold; background: #073b2d; color: #fff; border: 0; border-radius: 8px; cursor: pointer; }
+
+/* results sheet */
+.mresults h2 { font-size: 22px; margin: 4px 0 10px; }
+.mresults .score { font-size: 19px; font-weight: bold; }
+.mresults details { margin-top: 12px; }
+.mresults li { margin-bottom: 6px; font-size: 14.5px; }
+.mresults .mex-fb { margin-top: 10px; }
+
+/* cover */
+.mcov { direction: rtl; font-family: 'Noto Naskh Arabic', 'Amiri', 'Traditional Arabic', 'Segoe UI', serif; }
+.mcov .logos { display: flex; justify-content: center; align-items: flex-start; gap: 70px; direction: ltr; }
+.mcov .logos img { height: 92px; }
+.mcov .titles { text-align: center; margin-top: 4px; }
+.mcov .t1 { font-size: 25px; font-weight: bold; }
+.mcov .tscope { font-size: 22px; font-weight: bold; margin-top: 4px; }
+.mcov .t2, .mcov .t3 { font-size: 19px; font-weight: bold; margin-top: 3px; }
+.mcov .plabel { text-align: center; direction: ltr; font-family: 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: bold; margin-top: 8px; color: #222; }
+.mcov .abox { border: 1.4px solid #000; margin-top: 12px; padding: 10px 14px; font-size: 14px; position: relative; }
+.mcov .abox .hd { text-decoration: underline; font-weight: bold; }
+.mcov .abox ul { list-style: none; margin: 0; padding: 0; }
+.mcov .abox li { margin-bottom: 6px; line-height: 1.6; }
+.mcov .inforow { display: flex; gap: 18px; }
+.mcov .inforow > div { flex: 1; }
+.mcov .ltr { direction: ltr; unicode-bidi: embed; }
+.mcov .shade { display: flex; align-items: center; gap: 9px; margin: 5px 0; }
+.mcov .shade .mbub { width: 25px; height: 14px; margin: 0; }
+.mcov .shade .filled { background: #000; }
+.mcov .startrow { text-align: center; margin-top: 16px; direction: ltr; }
+
+@media (max-width: 700px) {
+  .msheet { padding: 46px 34px 78px; margin: 12px 6px; min-height: 82vh; }
+  .msheet.mcover { padding: 18px 16px 30px; }
+  .mhdr { left: 30px; right: 30px; font-size: 9px; }
+  .mstrip { width: 20px; }
+  .mstrip span { font-size: 9.5px; }
+  .mbot { height: 18px; line-height: 18px; font-size: 10px; bottom: 34px; }
+  .mbot.bl { left: 20px; } .mbot.br { right: 20px; }
+  .msec { font-size: 16.5px; }
+  .minstr { font-size: 13.5px; }
+  .mstem, .mdlg, .mvtext { font-size: 14.5px; }
+  .mopts { margin-left: 8px; gap: 4px 18px; }
+  .mopt { font-size: 14px; }
+  .mans { margin-left: 6px; width: 92%; }
+  .mwm { font-size: 26px; }
+  .mcov .logos img { height: 58px; }
+  .mcov .logos { gap: 30px; }
+  .mcov .t1 { font-size: 19px; } .mcov .tscope { font-size: 17px; } .mcov .t2, .mcov .t3 { font-size: 15px; }
+  .mcov .abox { font-size: 12px; padding: 8px 10px; }
+  .mcov .inforow { flex-direction: column; gap: 4px; }
+  .mnav { gap: 6px; font-size: 12.5px; }
+  .mnav button { padding: 6px 9px; font-size: 12.5px; }
+  .mnav .mclock { font-size: 14px; }
+  .mlisten { flex-direction: column; align-items: stretch; gap: 6px; }
+}
+
+@media print {
+  .mnav, .ex-tools, .mfinbig, .setup, body > header { display: none !important; }
+  .msheet { display: block !important; box-shadow: none; margin: 0; max-width: none; min-height: auto; page-break-after: always; }
+  body { background: #fff !important; }
+}
