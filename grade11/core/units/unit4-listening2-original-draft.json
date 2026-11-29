@@ -1,84 +1,84 @@
 {
-  "id": "g11-core-u4-lst2",
-  "grade": 11,
-  "track": "core",
-  "semester": 1,
-  "unit": {
-    "number": 4,
-    "title": "Innovation"
+ "id": "g11-core-u4-lst2",
+ "grade": 11,
+ "track": "core",
+ "semester": 1,
+ "unit": {
+  "number": 4,
+  "title": "Innovation"
+ },
+ "skill": "Listening 2",
+ "marks": 8,
+ "script": "Part One\n\nMy name is Reem. Our classroom lights used to stay on for hours after the last lesson, and nobody felt responsible for switching them off. Our class decided to answer that problem with an invention: an energy-saving sensor that watches the room and turns the lights off when nobody is inside it.\n\nWe held our first meeting at the science laboratory, where our physics teacher explained how movement sensors work and what could go wrong with them. We wanted evidence rather than guesses, so the school engineer helped us examine the evidence about electricity use in our building. He showed us the meter readings from two empty classrooms over one month, and those numbers convinced everyone that the project was worth building.\n\nPart Two\n\nThe first version of our sensor failed in an embarrassing way: it switched the lights off during a quiet reading lesson while twenty students were sitting perfectly still. Some classmates wanted to hide the failure, but we chose the opposite path. We compared measurements from repeated tests, moved the sensor to a better position near the door, and programmed a much longer delay. Only after two weeks of stable results did we present the device to anyone else.\n\nWe then invited teachers and pupils to examine the finished project in real classrooms during a normal school day. They were impressed, but they also suggested adding a manual switch for activities like films or quiet reading. We accepted the idea immediately because it came from real use, and our second version of the sensor already includes it. The engineer reviewed the final wiring once more and told us it was the neatest student work he had seen in the school for years.\n\nThe project taught me that reliable information matters more than confidence, that an error is the beginning of better engineering rather than the end of it, and that a team improves fastest when it welcomes questions. Safe and evidence-based invention is slow work, but it is the only kind that people can truly trust with their classrooms, their electricity bills and, in the end, their safety.",
+ "wordCount": 355,
+ "questions": [
+  {
+   "type": "short",
+   "stem": "Where did the class first meet?",
+   "answer": "the science laboratory",
+   "maxWords": 4
   },
-  "skill": "Listening 2",
-  "marks": 8,
-  "script": "Part One\n\nMy name is Reem. Last term, our class began an energy-saving sensor after noticing a problem that affected people around us. We wanted to do something useful rather than simply prepare an attractive display. Our teacher asked us to explain our purpose, identify the people who might benefit and plan what resources we needed. We held our first meeting at the science laboratory. Students had different ideas about the best approach, but we agreed that accurate information would matter more than finishing quickly.\n\nWe divided the tasks between several small teams. Some pupils prepared questions and checked documents; others organised materials and contacted people who could give reliable advice. We used a sensor, but soon discovered that equipment alone could not guarantee a successful result. The school engineer helped us examine the evidence, ask better questions and plan realistic steps. We recorded decisions in a shared notebook so that nobody would forget what had been agreed.\n\nPart Two\n\nOur first attempt revealed a sensor that missed some movement. At first, one student suggested leaving the mistake because correcting it would take extra time. I disagreed, and we returned to measurements from repeated tests to find out what was actually correct. We changed the relevant information and explained the reason for our decision. That experience taught us testing ideas and working safely. We also understood why a group should welcome careful criticism instead of treating every question as a personal attack.\n\nAfter preparing the improved prototype, we invited teachers and pupils to examine it. Some people were pleased, while others suggested clearer wording and additional practical details. We listened to their comments and made adjustments where the evidence supported them. We did not expect every visitor to have identical needs, so we tried to explain our work in accessible language. The team held another meeting to discuss what had gone well and what should change.\n\nBy the end of the term, I understood that a successful school project involves more than a final product. It requires cooperation, responsible decisions and willingness to correct mistakes. Our class hopes the activity will support less unnecessary electricity use. I have become more confident asking questions when an explanation is unclear. I also know that sharing work publicly creates a responsibility to respect other people and present reliable information.",
-  "wordCount": 386,
-  "questions": [
-    {
-      "type": "short",
-      "stem": "Where did the class first meet?",
-      "answer": "the science laboratory",
-      "maxWords": 4
-    },
-    {
-      "type": "short",
-      "stem": "Who helped the team examine evidence?",
-      "answer": "the school engineer",
-      "maxWords": 4
-    },
-    {
-      "type": "short",
-      "stem": "What material was used to check the mistake?",
-      "answer": "measurements from repeated tests",
-      "maxWords": 4
-    },
-    {
-      "type": "short",
-      "stem": "Who examined the finished project?",
-      "answer": "teachers and pupils",
-      "maxWords": 4
-    },
-    {
-      "type": "mc",
-      "stem": "What did the class value most?",
-      "options": [
-        "Reliable information",
-        "Finishing without checking",
-        "Winning a sports prize"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mc",
-      "stem": "What did the team do after discovering an error?",
-      "options": [
-        "Hide the mistake",
-        "Check evidence and correct it",
-        "Cancel the whole project"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mc",
-      "stem": "How did people respond to the final work?",
-      "options": [
-        "Nobody commented",
-        "Everyone refused to attend",
-        "They suggested improvements"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "mc",
-      "stem": "What did the narrator learn?",
-      "options": [
-        "Questions and cooperation are useful",
-        "Teamwork must be avoided",
-        "Only attractive displays matter"
-      ],
-      "answer": 0
-    }
-  ],
-  "status": "original_unit_teacher_review_draft",
-  "certifiedTextbookMatch": false,
-  "readyForStudentExam": false,
-  "audioStatus": "pending_source_sha_mp3"
+  {
+   "type": "short",
+   "stem": "Who helped the team examine evidence?",
+   "answer": "the school engineer",
+   "maxWords": 4
+  },
+  {
+   "type": "short",
+   "stem": "What material was used to check the mistake?",
+   "answer": "measurements from repeated tests",
+   "maxWords": 4
+  },
+  {
+   "type": "short",
+   "stem": "Who examined the finished project?",
+   "answer": "teachers and pupils",
+   "maxWords": 4
+  },
+  {
+   "type": "mc",
+   "stem": "What did the class value most?",
+   "options": [
+    "Reliable information",
+    "Finishing without checking",
+    "Winning a sports prize"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "mc",
+   "stem": "What did the team do after discovering an error?",
+   "options": [
+    "Hide the mistake",
+    "Check evidence and correct it",
+    "Cancel the whole project"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "mc",
+   "stem": "How did people respond to the final work?",
+   "options": [
+    "Nobody commented",
+    "Everyone refused to attend",
+    "They suggested improvements"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "mc",
+   "stem": "What did the narrator learn?",
+   "options": [
+    "Questions and cooperation are useful",
+    "Teamwork must be avoided",
+    "Only attractive displays matter"
+   ],
+   "answer": 0
+  }
+ ],
+ "status": "original_unit_teacher_review_draft",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "audioStatus": "pending_source_sha_mp3"
 }

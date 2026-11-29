@@ -1,91 +1,91 @@
 {
-  "id": "g11-core-u4-lst1",
-  "grade": 11,
-  "track": "core",
-  "semester": 1,
-  "unit": {
-    "number": 4,
-    "title": "Innovation"
+ "id": "g11-core-u4-lst1",
+ "grade": 11,
+ "track": "core",
+ "semester": 1,
+ "unit": {
+  "number": 4,
+  "title": "Innovation"
+ },
+ "skill": "Listening 1",
+ "marks": 7,
+ "speakerTurns": 26,
+ "script": "Presenter: I am standing at the school science fair beside a small device with a blinking light. Salma, what does your invention do?\nSalma: It is an electricity-saving classroom sensor. It switches the lights off when a room is empty.\nPresenter: Where did you build and test it?\nSalma: We began in the science laboratory, where we could connect and test it safely every day.\nPresenter: When did your team meet to work on it?\nSalma: On Wednesday afternoon, straight after our last lesson of the day.\nPresenter: What is the heart of the device?\nSalma: We used a movement sensor that notices when nobody in the room has moved for ten minutes.\nPresenter: Did the first model work correctly?\nSalma: No. Its movement detection was unreliable, and once the lights went off while we were still working.\nPresenter: That must have been frustrating. How did you solve it?\nSalma: We repeated the tests many times and used the repeated testing results to choose a better position for the sensor.\nPresenter: Did you ask a professional for help?\nSalma: Yes, we consulted the school engineer, who showed us how to connect everything safely.\nPresenter: What did he warn you about?\nSalma: He told us never to connect the device to the main electricity supply without an adult watching.\nPresenter: Who will use the finished sensor?\nSalma: We hope teachers and students will benefit, because classrooms often stay lit for hours after lessons end.\nPresenter: Have people suggested improvements?\nSalma: Yes, they recommended a manual switch, so a teacher can keep the lights on during a quiet activity.\nPresenter: How did the team decide about that idea?\nSalma: We compared the suggestion with our test results and added the switch in the second version.\nPresenter: What will you build next?\nSalma: Our next step will be a solar-power project for the school garden.\nPresenter: And the most important lesson from this work?\nSalma: Safe and evidence-based invention. A clever idea means nothing until careful testing proves it.",
+ "wordCount": 339,
+ "questions": [
+  {
+   "type": "mc",
+   "stem": "What was the project?",
+   "options": [
+    "electricity-saving classroom sensor",
+    "a football tournament",
+    "a shopping campaign"
+   ],
+   "answer": 0
   },
-  "skill": "Listening 1",
-  "marks": 7,
-  "speakerTurns": 28,
-  "script": "Presenter: Why was this project started?\nSalma: We wanted to make electricity-saving classroom sensor because our school community needed a practical improvement.\nPresenter: Where did you plan the first version?\nSalma: We began in the science laboratory, where our teacher organised responsibilities for everyone.\nPresenter: When was the team meeting held?\nSalma: It was Wednesday afternoon, which allowed our team to prepare without missing lessons.\nPresenter: Which item was particularly useful?\nSalma: We used a movement sensor, and checked that it was suitable for the task.\nPresenter: Who checked the details and safety?\nSalma: We consulted the school engineer instead of trusting rumours or making unsupported claims.\nPresenter: Did students work completely alone?\nSalma: No, our teacher supervised carefully, while students researched information and shared different responsibilities.\nPresenter: What problem appeared during the project?\nSalma: Our first attempt contained unreliable movement detection, so the results needed further checking.\nPresenter: How did your group correct the error?\nSalma: We returned to repeated testing results and explained our correction clearly to teammates.\nPresenter: Who will benefit from your work?\nSalma: We hope teachers and students will gain useful information from the finished project.\nPresenter: What did users suggest improving?\nSalma: They recommended a manual switch, and we recorded their suggestions for the next version.\nPresenter: How did you handle disagreements?\nSalma: We listened respectfully, considered the evidence and tested the strongest suggestions together.\nPresenter: What did the team do with feedback?\nSalma: We discussed comments at our weekly meeting and made a clear improvement plan.\nPresenter: What will you prepare next term?\nSalma: Our next step will be a solar-power project, building on the experience gained this term.\nPresenter: What is the most important lesson?\nSalma: We learned the value of safe and evidence-based invention, honest feedback and careful preparation. Every group member also checked the final explanation and asked useful questions before sharing it with others.",
-  "wordCount": 315,
-  "questions": [
-    {
-      "type": "mc",
-      "stem": "What was the project?",
-      "options": [
-        "electricity-saving classroom sensor",
-        "a football tournament",
-        "a shopping campaign"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mc",
-      "stem": "Where did the team begin?",
-      "options": [
-        "At the airport",
-        "science laboratory",
-        "In a hospital"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mc",
-      "stem": "When did they meet?",
-      "options": [
-        "Friday evening",
-        "Sunday midnight",
-        "Wednesday afternoon"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "mc",
-      "stem": "What item was used?",
-      "options": [
-        "movement sensor",
-        "a suitcase",
-        "a football"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mc",
-      "stem": "Who gave advice?",
-      "options": [
-        "A singer",
-        "the school engineer",
-        "A taxi driver"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mc",
-      "stem": "Which problem was corrected?",
-      "options": [
-        "A lost passport",
-        "A broken bus",
-        "unreliable movement detection"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "mc",
-      "stem": "What is the main lesson?",
-      "options": [
-        "safe and evidence-based invention",
-        "Ignoring information",
-        "Avoiding all teamwork"
-      ],
-      "answer": 0
-    }
-  ],
-  "status": "original_unit_teacher_review_draft",
-  "certifiedTextbookMatch": false,
-  "readyForStudentExam": false,
-  "audioStatus": "pending_source_sha_mp3"
+  {
+   "type": "mc",
+   "stem": "Where did the team begin?",
+   "options": [
+    "At the airport",
+    "science laboratory",
+    "In a hospital"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "mc",
+   "stem": "When did they meet?",
+   "options": [
+    "Friday evening",
+    "Sunday midnight",
+    "Wednesday afternoon"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "mc",
+   "stem": "What item was used?",
+   "options": [
+    "movement sensor",
+    "a suitcase",
+    "a football"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "mc",
+   "stem": "Who gave advice?",
+   "options": [
+    "A singer",
+    "the school engineer",
+    "A taxi driver"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "mc",
+   "stem": "Which problem was corrected?",
+   "options": [
+    "A lost passport",
+    "A broken bus",
+    "unreliable movement detection"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "mc",
+   "stem": "What is the main lesson?",
+   "options": [
+    "safe and evidence-based invention",
+    "Ignoring information",
+    "Avoiding all teamwork"
+   ],
+   "answer": 0
+  }
+ ],
+ "status": "original_unit_teacher_review_draft",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "audioStatus": "pending_source_sha_mp3"
 }
