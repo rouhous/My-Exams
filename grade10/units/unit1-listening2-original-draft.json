@@ -1,0 +1,108 @@
+{
+ "id": "g10-unit1-lst2-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 1,
+  "title": "New Media"
+ },
+ "skill": "Listening 2",
+ "genre": "talk",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "script": "Part One\nMy name is Dana, and I want to tell you about a class project that changed how I use my phone. At the beginning of this term, our English teacher asked us to study our own digital footprints for two weeks. A digital footprint is everything you leave behind online: your photographs, your comments and even the times you are active.\nOn the first day, we checked our privacy settings. I was shocked, because forty of my photographs were public, and I had never noticed. Then we counted what we shared. The average student in my class posted forty-five photographs in one month. Some students posted more than a hundred.\nWe also searched for our own names on the internet. One boy found an old primary-school account he had forgotten. A girl found her name on a sports club page from three years ago. We wrote everything in a project diary.\nPart Two\nAfter two weeks, every student made a poster with three rules for a safer digital life. My rules were simple: think before you post, use strong passwords, and check your settings every month. We displayed the posters in the school hall, near the main entrance, so that younger students could read them too.\nThe project ended with a presentation evening. Our teacher invited parents to come and hear our results, and more than sixty families attended. My mother was surprised when I explained that deleting a photograph does not always remove it completely.\nDid the project change us? Most students said they were surprised by what they found. Nobody stopped using social media completely, because that was never the goal. The goal was to use it wisely. Now our class wants to repeat the project every year, and next term we will teach Grade Seven students how to check their own footprints.",
+ "passage": "Part One\nMy name is Dana, and I want to tell you about a class project that changed how I use my phone. At the beginning of this term, our English teacher asked us to study our own digital footprints for two weeks. A digital footprint is everything you leave behind online: your photographs, your comments and even the times you are active.\nOn the first day, we checked our privacy settings. I was shocked, because forty of my photographs were public, and I had never noticed. Then we counted what we shared. The average student in my class posted forty-five photographs in one month. Some students posted more than a hundred.\nWe also searched for our own names on the internet. One boy found an old primary-school account he had forgotten. A girl found her name on a sports club page from three years ago. We wrote everything in a project diary.\nPart Two\nAfter two weeks, every student made a poster with three rules for a safer digital life. My rules were simple: think before you post, use strong passwords, and check your settings every month. We displayed the posters in the school hall, near the main entrance, so that younger students could read them too.\nThe project ended with a presentation evening. Our teacher invited parents to come and hear our results, and more than sixty families attended. My mother was surprised when I explained that deleting a photograph does not always remove it completely.\nDid the project change us? Most students said they were surprised by what they found. Nobody stopped using social media completely, because that was never the goal. The goal was to use it wisely. Now our class wants to repeat the project every year, and next term we will teach Grade Seven students how to check their own footprints.",
+ "wordCount": 307,
+ "marks": 8,
+ "questions": [
+  {
+   "type": "short",
+   "stem": "How long did Dana's class study their digital footprints?",
+   "answer": "two weeks",
+   "answers": [
+    "two weeks",
+    "for two weeks"
+   ],
+   "maxWords": 4,
+   "evidence": "our English teacher asked us to study our own digital footprints for two weeks"
+  },
+  {
+   "type": "short",
+   "stem": "What did the students check on the first day?",
+   "answer": "their privacy settings",
+   "answers": [
+    "their privacy settings",
+    "privacy settings"
+   ],
+   "maxWords": 4,
+   "evidence": "On the first day, we checked our privacy settings."
+  },
+  {
+   "type": "short",
+   "stem": "How many photographs did the average student post in one month?",
+   "answer": "45",
+   "answers": [
+    "45",
+    "forty-five",
+    "forty five"
+   ],
+   "maxWords": 4,
+   "evidence": "The average student in my class posted forty-five photographs in one month."
+  },
+  {
+   "type": "short",
+   "stem": "Where did the class display their posters?",
+   "answer": "in the school hall",
+   "answers": [
+    "in the school hall",
+    "the school hall",
+    "school hall"
+   ],
+   "maxWords": 4,
+   "evidence": "We displayed the posters in the school hall, near the main entrance"
+  },
+  {
+   "type": "tf",
+   "stem": "At the start of the project, forty of Dana's photographs were private.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "forty of my photographs were public, and I had never noticed"
+  },
+  {
+   "type": "tf",
+   "stem": "Most students were surprised by what they found.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Most students said they were surprised by what they found."
+  },
+  {
+   "type": "tf",
+   "stem": "The project asked students to stop using social media completely.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Nobody stopped using social media completely, because that was never the goal."
+  },
+  {
+   "type": "tf",
+   "stem": "Parents were invited to the final presentation evening.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Our teacher invited parents to come and hear our results, and more than sixty families attended."
+  }
+ ],
+ "audioStatus": "pending_source_bound_mp3_generation"
+}

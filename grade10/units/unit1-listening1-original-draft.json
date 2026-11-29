@@ -1,0 +1,105 @@
+{
+ "id": "g10-unit1-lst1-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 1,
+  "title": "New Media"
+ },
+ "skill": "Listening 1",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 1 New Media",
+ "script": "Salim: Aisha, have you got a minute? I want to show you something on the media room computer.\nAisha: Of course. Is it about the school podcast you started last month?\nSalim: Yes. My teacher, Mr Nasser, suggested the idea after I gave a presentation about online safety.\nAisha: I thought your brother gave you the idea. He works in radio, doesn't he?\nSalim: He does, and he lent me a microphone, but the project itself was Mr Nasser's suggestion.\nAisha: What was your first episode about?\nSalim: Online safety. Some students expected exam dates or school sports, but we began with passwords and privacy.\nAisha: That's a useful choice. Where do you record the episodes?\nSalim: In the media room, every Tuesday afternoon. The library was too busy, and the garden was too noisy.\nAisha: I'd love to take part. I interview people really well.\nSalim: I know! That's why I'm showing you this. Before we publish anything, I check the source of every fact.\nAisha: Not the spelling first?\nSalim: Spelling matters in the notes, but a wrong fact online can travel far, so sources come first.\nAisha: How many people listen to the podcast now?\nSalim: About three hundred each week. Our first episode had only eighty listeners.\nAisha: Three hundred! That's more than the whole of Grade Ten.\nSalim: And nine hundred students follow the school's video channel, which is amazing.\nAisha: Do most listeners use the school computers?\nSalim: No, almost all of them listen on their phones, usually on the way home.\nAisha: My grandfather still uses his radio for everything. He would never find a podcast!\nSalim: Then we'll make him a special announcement one day.\nAisha: So, what happens next?\nSalim: Next week you're interviewing a journalist from a Muscat newspaper about checking facts.\nAisha: A journalist? I hoped for the footballer from the national team!\nSalim: Maybe next term. The journalist can explain how newspapers confirm a story before printing it.\nAisha: Fine. What should I ask her first?\nSalim: Ask how she decides whether a website is telling the truth.\nAisha: Good. And I'll ask her about fake photographs, because my cousin believed one last week.\nSalim: Excellent question. We'll record on Tuesday, so prepare your questions by Monday.\nAisha: I will. Thanks for trusting me with this, Salim. Together we will make the podcast even better.",
+ "passage": "Salim: Aisha, have you got a minute? I want to show you something on the media room computer.\nAisha: Of course. Is it about the school podcast you started last month?\nSalim: Yes. My teacher, Mr Nasser, suggested the idea after I gave a presentation about online safety.\nAisha: I thought your brother gave you the idea. He works in radio, doesn't he?\nSalim: He does, and he lent me a microphone, but the project itself was Mr Nasser's suggestion.\nAisha: What was your first episode about?\nSalim: Online safety. Some students expected exam dates or school sports, but we began with passwords and privacy.\nAisha: That's a useful choice. Where do you record the episodes?\nSalim: In the media room, every Tuesday afternoon. The library was too busy, and the garden was too noisy.\nAisha: I'd love to take part. I interview people really well.\nSalim: I know! That's why I'm showing you this. Before we publish anything, I check the source of every fact.\nAisha: Not the spelling first?\nSalim: Spelling matters in the notes, but a wrong fact online can travel far, so sources come first.\nAisha: How many people listen to the podcast now?\nSalim: About three hundred each week. Our first episode had only eighty listeners.\nAisha: Three hundred! That's more than the whole of Grade Ten.\nSalim: And nine hundred students follow the school's video channel, which is amazing.\nAisha: Do most listeners use the school computers?\nSalim: No, almost all of them listen on their phones, usually on the way home.\nAisha: My grandfather still uses his radio for everything. He would never find a podcast!\nSalim: Then we'll make him a special announcement one day.\nAisha: So, what happens next?\nSalim: Next week you're interviewing a journalist from a Muscat newspaper about checking facts.\nAisha: A journalist? I hoped for the footballer from the national team!\nSalim: Maybe next term. The journalist can explain how newspapers confirm a story before printing it.\nAisha: Fine. What should I ask her first?\nSalim: Ask how she decides whether a website is telling the truth.\nAisha: Good. And I'll ask her about fake photographs, because my cousin believed one last week.\nSalim: Excellent question. We'll record on Tuesday, so prepare your questions by Monday.\nAisha: I will. Thanks for trusting me with this, Salim. Together we will make the podcast even better.",
+ "wordCount": 397,
+ "speakerTurns": 30,
+ "speakers": [
+  "Salim",
+  "Aisha"
+ ],
+ "speakersLabel": "Salim and Aisha",
+ "marks": 7,
+ "questions": [
+  {
+   "type": "mc",
+   "stem": "Salim started the podcast because his ____________ suggested it.",
+   "options": [
+    "teacher",
+    "brother",
+    "neighbour"
+   ],
+   "answer": 0,
+   "evidence": "My teacher, Mr Nasser, suggested the idea after I gave a presentation about online safety."
+  },
+  {
+   "type": "mc",
+   "stem": "The first episode of the podcast was about ____________.",
+   "options": [
+    "online safety",
+    "exam dates",
+    "school sports"
+   ],
+   "answer": 0,
+   "evidence": "Some students expected exam dates or school sports, but we began with passwords and privacy."
+  },
+  {
+   "type": "mc",
+   "stem": "Salim records the episodes in the ____________.",
+   "options": [
+    "library",
+    "media room",
+    "school garden"
+   ],
+   "answer": 1,
+   "evidence": "In the media room, every Tuesday afternoon. The library was too busy, and the garden was too noisy."
+  },
+  {
+   "type": "mc",
+   "stem": "Before publishing, Salim always checks the ____________ of every fact.",
+   "options": [
+    "spelling",
+    "length",
+    "source"
+   ],
+   "answer": 2,
+   "evidence": "Before we publish anything, I check the source of every fact."
+  },
+  {
+   "type": "mc",
+   "stem": "About ____________ people listen to the podcast each week.",
+   "options": [
+    "80",
+    "300",
+    "900"
+   ],
+   "answer": 1,
+   "evidence": "About three hundred each week. Our first episode had only eighty listeners."
+  },
+  {
+   "type": "mc",
+   "stem": "Most listeners hear the podcast on their ____________.",
+   "options": [
+    "phones",
+    "radios",
+    "school computers"
+   ],
+   "answer": 0,
+   "evidence": "No, almost all of them listen on their phones, usually on the way home."
+  },
+  {
+   "type": "mc",
+   "stem": "Next week, Aisha will interview a ____________.",
+   "options": [
+    "footballer",
+    "journalist",
+    "musician"
+   ],
+   "answer": 1,
+   "evidence": "Next week you're interviewing a journalist from a Muscat newspaper about checking facts."
+  }
+ ],
+ "audioStatus": "pending_source_bound_mp3_generation"
+}
