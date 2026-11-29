@@ -16,85 +16,84 @@
           "marks": 5,
           "items": [
             {
-              "stem": "Where will the club meet?",
+              "stem": "What did the volunteers use to carry the rubbish?",
               "choices": [
-                "school",
-                "library",
-                "sports hall"
+                "plastic bag",
+                "wheelbarrow",
+                "bucket"
               ],
               "images": [
-                "images/illustration-1-1.png",
-                "images/illustration-1-2.png",
-                "images/illustration-1-3.png"
-              ],
-              "answer": 1,
-              "script": "Our environment club is planning its next meeting. We usually meet at school, but the hall is being repaired. Someone suggested the sports centre, but it closes too early. This Thursday, we will use the public library, where a quiet room has already been booked."
-            },
-            {
-              "stem": "Which hobby did the speaker choose?",
-              "choices": [
-                "art palette",
-                "football",
-                "camera"
-              ],
-              "images": [
-                "images/illustration-2-1.png",
-                "images/illustration-2-2.png",
-                "images/illustration-2-3.png"
-              ],
-              "answer": 0,
-              "script": "I wanted to try something creative after school. My brother plays football, and my cousin takes photographs. I enjoy both, but this term I have joined an art club. I have bought a paintbrush and a small palette because we are learning watercolour painting."
-            },
-            {
-              "stem": "What weather does the latest forecast predict?",
-              "choices": [
-                "sunny",
-                "rainy",
-                "snowy"
-              ],
-              "images": [
-                "images/illustration-3-1.png",
-                "images/illustration-3-2.png",
-                "images/illustration-3-3.png"
-              ],
-              "answer": 1,
-              "script": "We are planning a class trip tomorrow, so everyone has checked the weather. Yesterday, the forecast showed sunshine, and one website even mentioned cold winds. This morning, however, the updated forecast says there will be rain for most of the day. Remember to bring a jacket."
-            },
-            {
-              "stem": "What is the confirmed time of the event?",
-              "choices": [
-                "3 oclock",
-                "7 oclock",
-                "5 oclock"
-              ],
-              "images": [
-                "images/illustration-4-1.png",
-                "images/illustration-4-2.png",
-                "images/illustration-4-3.png"
+                "images/l1-new/g9n-A1a.webp",
+                "images/l1-new/g9n-A1b.webp",
+                "images/l1-new/g9n-A1c.webp"
               ],
               "answer": 2,
-              "script": "Please note a change to the community festival programme. Some posters showed three o'clock, and an early email said seven o'clock. The organisers have now confirmed that the opening performance will begin at five o'clock. Please arrive at least fifteen minutes before the show."
+              "script": "The beach clean-up team arrived early on Friday. Someone brought plastic bags, but they tore on the sharp shells. A wheelbarrow was too heavy to push through the soft sand. In the end, the volunteers filled large buckets and carried them to the truck."
             },
             {
-              "stem": "What is the family's weekend plan?",
+              "stem": "Which skill is Noor teaching this term?",
               "choices": [
-                "beach",
-                "camping",
-                "shopping"
+                "cooking",
+                "sewing",
+                "drawing"
               ],
               "images": [
-                "images/illustration-5-1.png",
-                "images/illustration-5-2.png",
-                "images/illustration-5-3.png"
+                "images/l1-new/g9n-A2a.webp",
+                "images/l1-new/g9n-A2b.webp",
+                "images/l1-new/g9n-A2c.webp"
               ],
               "answer": 1,
-              "script": "My family discussed what to do this weekend. My sister wanted to go shopping, and my father suggested spending the afternoon at the beach. We finally decided to go camping in the mountains, because everyone wanted to spend the night outdoors and watch the stars."
+              "script": "Noor has helped at the community centre for two years. Last year she taught drawing, and her aunt ran a cooking class in the spring. This term Noor is teaching sewing. She brings a needle, bright thread and her mother's old machine to every lesson."
+            },
+            {
+              "stem": "What will the students sell at the charity fair?",
+              "choices": [
+                "bracelets",
+                "books",
+                "dates"
+              ],
+              "images": [
+                "images/l1-new/g9n-A3a.webp",
+                "images/l1-new/g9n-A3b.webp",
+                "images/l1-new/g9n-A3c.webp"
+              ],
+              "answer": 0,
+              "script": "Our class is preparing for the charity fair. We thought about selling dates from the school palm trees, and some students offered old books. However, the teacher liked another idea. We will make colourful bracelets and sell them to visitors."
+            },
+            {
+              "stem": "Where is the first-aid kit kept?",
+              "choices": [
+                "kitchen",
+                "teachers' office",
+                "school bus"
+              ],
+              "images": [
+                "images/l1-new/g9n-A4a.webp",
+                "images/l1-new/g9n-A4b.webp",
+                "images/l1-new/g9n-A4c.webp"
+              ],
+              "answer": 1,
+              "script": "Please listen carefully to the safety notice. Last year the first-aid kit was in the kitchen, and a second one stays on the school bus for trips. From this week, the main kit is kept in the teachers' office, next to the door. Ask any teacher for help."
+            },
+            {
+              "stem": "What did the team use to measure the new playground?",
+              "choices": [
+                "ruler",
+                "string",
+                "tape measure"
+              ],
+              "images": [
+                "images/l1-new/g9n-A5a.webp",
+                "images/l1-new/g9n-A5b.webp",
+                "images/l1-new/g9n-A5c.webp"
+              ],
+              "answer": 2,
+              "script": "The design team went outside to measure the new playground. A ruler was far too short, and a piece of string stretched too much to be accurate. The engineer lent them a long tape measure. They wrote every number in a notebook."
             }
           ],
-          "audio": "audio/g9-a-listening-1.mp3",
-          "transcript": "Text 1. Our environment club is planning its next meeting. We usually meet at school, but the hall is being repaired. Someone suggested the sports centre, but it closes too early. This Thursday, we will use the public library, where a quiet room has already been booked.\n\nText 2. I wanted to try something creative after school. My brother plays football, and my cousin takes photographs. I enjoy both, but this term I have joined an art club. I have bought a paintbrush and a small palette because we are learning watercolour painting.\n\nText 3. We are planning a class trip tomorrow, so everyone has checked the weather. Yesterday, the forecast showed sunshine, and one website even mentioned cold winds. This morning, however, the updated forecast says there will be rain for most of the day. Remember to bring a jacket.\n\nText 4. Please note a change to the community festival programme. Some posters showed three o'clock, and an early email said seven o'clock. The organisers have now confirmed that the opening performance will begin at five o'clock. Please arrive at least fifteen minutes before the show.\n\nText 5. My family discussed what to do this weekend. My sister wanted to go shopping, and my father suggested spending the afternoon at the beach. We finally decided to go camping in the mountains, because everyone wanted to spend the night outdoors and watch the stars.",
+          "audio": "audio-reviewed/g9-a-listening-1.mp3",
+          "transcript": "Text 1. The beach clean-up team arrived early on Friday. Someone brought plastic bags, but they tore on the sharp shells. A wheelbarrow was too heavy to push through the soft sand. In the end, the volunteers filled large buckets and carried them to the truck.\n\nText 2. Noor has helped at the community centre for two years. Last year she taught drawing, and her aunt ran a cooking class in the spring. This term Noor is teaching sewing. She brings a needle, bright thread and her mother's old machine to every lesson.\n\nText 3. Our class is preparing for the charity fair. We thought about selling dates from the school palm trees, and some students offered old books. However, the teacher liked another idea. We will make colourful bracelets and sell them to visitors.\n\nText 4. Please listen carefully to the safety notice. Last year the first-aid kit was in the kitchen, and a second one stays on the school bus for trips. From this week, the main kit is kept in the teachers' office, next to the door. Ask any teacher for help.\n\nText 5. The design team went outside to measure the new playground. A ruler was far too short, and a piece of string stretched too much to be accurate. The engineer lent them a long tape measure. They wrote every number in a notebook.",
           "instructions": "Listen to five short texts. For each text, choose the correct picture (A, B or C).",
-          "naturalAudioAvailable": true,
           "reviewedAudio": "audio-reviewed/g9-a-listening-1.mp3"
         },
         {
@@ -423,85 +422,84 @@
           "marks": 5,
           "items": [
             {
-              "stem": "Which item did the speaker choose?",
+              "stem": "Which old building did the class visit?",
               "choices": [
-                "backpack",
-                "jacket",
-                "shoes"
+                "fort",
+                "lighthouse",
+                "windmill"
               ],
               "images": [
-                "images/illustration-extra-1-1.png",
-                "images/illustration-extra-1-2.png",
-                "images/illustration-extra-1-3.png"
+                "images/l1-new/g9n-B1a.webp",
+                "images/l1-new/g9n-B1b.webp",
+                "images/l1-new/g9n-B1c.webp"
+              ],
+              "answer": 0,
+              "script": "Our history trip was planned for Wednesday. Some students wanted to see the lighthouse by the sea, and others asked about a windmill. In the end the teacher chose the old fort in the town centre because it has thick stone walls and a famous tower."
+            },
+            {
+              "stem": "What did the museum guide show them first?",
+              "choices": [
+                "silver dagger",
+                "clay pot",
+                "wooden chest"
+              ],
+              "images": [
+                "images/l1-new/g9n-B2a.webp",
+                "images/l1-new/g9n-B2b.webp",
+                "images/l1-new/g9n-B2c.webp"
+              ],
+              "answer": 1,
+              "script": "The museum guide welcomed the visitors at the entrance. The silver dagger and the wooden chest are in the next room, and they will see those later. First, she showed them a very old clay pot that people once used to store water."
+            },
+            {
+              "stem": "What is served to guests in a traditional home?",
+              "choices": [
+                "coffee pot",
+                "juice glass",
+                "milk bottle"
+              ],
+              "images": [
+                "images/l1-new/g9n-B3a.webp",
+                "images/l1-new/g9n-B3b.webp",
+                "images/l1-new/g9n-B3c.webp"
+              ],
+              "answer": 0,
+              "script": "When guests arrive, many families offer something to drink. Children sometimes ask for a glass of juice, or a bottle of milk. But the traditional welcome is Omani coffee, which the host pours from a tall brass coffee pot with a long spout."
+            },
+            {
+              "stem": "What did the old fishermen use to catch fish long ago?",
+              "choices": [
+                "net",
+                "spear",
+                "rod"
+              ],
+              "images": [
+                "images/l1-new/g9n-B4a.webp",
+                "images/l1-new/g9n-B4b.webp",
+                "images/l1-new/g9n-B4c.webp"
+              ],
+              "answer": 0,
+              "script": "My grandfather often tells stories about his village. A few men used a spear near the rocks, and boys sometimes tried a rod from the pier. But most fishermen of his time used a large net, which they threw from the boat at dawn."
+            },
+            {
+              "stem": "Which craft did the visitors learn at the heritage village?",
+              "choices": [
+                "weaving",
+                "pottery",
+                "basket making"
+              ],
+              "images": [
+                "images/l1-new/g9n-B5a.webp",
+                "images/l1-new/g9n-B5b.webp",
+                "images/l1-new/g9n-B5c.webp"
               ],
               "answer": 2,
-              "script": "Text one. My cousins and I are preparing for a long walk around our neighbourhood. I thought about wearing my school jacket, but the afternoon will be warm. My old backpack is still strong. Instead, I bought comfortable shoes because the route includes several steep streets and narrow paths."
-            },
-            {
-              "stem": "Which sport did the speaker join?",
-              "choices": [
-                "swimming",
-                "running",
-                "cycling"
-              ],
-              "images": [
-                "images/illustration-extra-2-1.png",
-                "images/illustration-extra-2-2.png",
-                "images/illustration-extra-2-3.png"
-              ],
-              "answer": 0,
-              "script": "Text two. Last term I tried running with my brother and cycling with my friends. I enjoyed both, but I wanted to learn something different. When the new sports centre opened an indoor pool, I joined the swimming club. Now I practise twice a week and feel much more confident in the water."
-            },
-            {
-              "stem": "Where will the public event take place?",
-              "choices": [
-                "stadium",
-                "school building",
-                "park"
-              ],
-              "images": [
-                "images/illustration-extra-3-1.png",
-                "images/illustration-extra-3-2.png",
-                "images/illustration-extra-3-3.png"
-              ],
-              "answer": 0,
-              "script": "Text three. The youth festival needs a place for its final match. The school building is too small, and the public park has no seats for spectators. The organisers have booked the stadium instead. The match will begin there on Saturday afternoon, and families can enter through the main gate."
-            },
-            {
-              "stem": "What weather does the latest forecast predict?",
-              "choices": [
-                "sunny",
-                "rainy",
-                "snowy"
-              ],
-              "images": [
-                "images/illustration-3-1.png",
-                "images/illustration-3-2.png",
-                "images/illustration-3-3.png"
-              ],
-              "answer": 0,
-              "script": "Text four. Yesterday the weather website predicted rain, and my sister even worried about snow in the mountains. This morning the forecast changed. According to the latest update, the sky will be clear and sunny throughout the day. Our class can hold its outdoor activities as planned, but we should bring water."
-            },
-            {
-              "stem": "Where will the club meet?",
-              "choices": [
-                "school",
-                "library",
-                "sports hall"
-              ],
-              "images": [
-                "images/illustration-1-1.png",
-                "images/illustration-1-2.png",
-                "images/illustration-1-3.png"
-              ],
-              "answer": 0,
-              "script": "Text five. Our school photography club cannot use the sports hall because it is booked for a tournament. We considered the public library, but we need to display our pictures near the entrance. Our head teacher has now offered us a room at school. That is where we will meet next Thursday."
+              "script": "The heritage village offers three short lessons. Visitors can watch a weaver at a wooden loom, and a potter shapes clay on a wheel. The group decided to join the third lesson, where an old lady showed them how to make a basket from palm leaves."
             }
           ],
-          "audio": "audio/g9-b-listening-1.mp3",
-          "transcript": "Text one. My cousins and I are preparing for a long walk around our neighbourhood. I thought about wearing my school jacket, but the afternoon will be warm. My old backpack is still strong. Instead, I bought comfortable shoes because the route includes several steep streets and narrow paths.\n\nText two. Last term I tried running with my brother and cycling with my friends. I enjoyed both, but I wanted to learn something different. When the new sports centre opened an indoor pool, I joined the swimming club. Now I practise twice a week and feel much more confident in the water.\n\nText three. The youth festival needs a place for its final match. The school building is too small, and the public park has no seats for spectators. The organisers have booked the stadium instead. The match will begin there on Saturday afternoon, and families can enter through the main gate.\n\nText four. Yesterday the weather website predicted rain, and my sister even worried about snow in the mountains. This morning the forecast changed. According to the latest update, the sky will be clear and sunny throughout the day. Our class can hold its outdoor activities as planned, but we should bring water.\n\nText five. Our school photography club cannot use the sports hall because it is booked for a tournament. We considered the public library, but we need to display our pictures near the entrance. Our head teacher has now offered us a room at school. That is where we will meet next Thursday.",
+          "audio": "audio-reviewed/g9-b-listening-1.mp3",
+          "transcript": "Text 1. Our history trip was planned for Wednesday. Some students wanted to see the lighthouse by the sea, and others asked about a windmill. In the end the teacher chose the old fort in the town centre because it has thick stone walls and a famous tower.\n\nText 2. The museum guide welcomed the visitors at the entrance. The silver dagger and the wooden chest are in the next room, and they will see those later. First, she showed them a very old clay pot that people once used to store water.\n\nText 3. When guests arrive, many families offer something to drink. Children sometimes ask for a glass of juice, or a bottle of milk. But the traditional welcome is Omani coffee, which the host pours from a tall brass coffee pot with a long spout.\n\nText 4. My grandfather often tells stories about his village. A few men used a spear near the rocks, and boys sometimes tried a rod from the pier. But most fishermen of his time used a large net, which they threw from the boat at dawn.\n\nText 5. The heritage village offers three short lessons. Visitors can watch a weaver at a wooden loom, and a potter shapes clay on a wheel. The group decided to join the third lesson, where an old lady showed them how to make a basket from palm leaves.",
           "instructions": "Listen to five short texts. For each text, choose the correct picture (A, B or C).",
-          "naturalAudioAvailable": true,
           "reviewedAudio": "audio-reviewed/g9-b-listening-1.mp3"
         },
         {
@@ -830,83 +828,83 @@
           "marks": 5,
           "items": [
             {
-              "stem": "What is the family's weekend plan?",
+              "stem": "What did Ali eat for a healthy breakfast?",
               "choices": [
-                "beach",
-                "camping",
-                "shopping"
+                "boiled egg",
+                "pancakes",
+                "cereal"
               ],
               "images": [
-                "images/illustration-5-1.png",
-                "images/illustration-5-2.png",
-                "images/illustration-5-3.png"
+                "images/l1-new/g9n-C1a.webp",
+                "images/l1-new/g9n-C1b.webp",
+                "images/l1-new/g9n-C1c.webp"
+              ],
+              "answer": 0,
+              "script": "Ali's doctor asked him to eat a better breakfast. He used to have pancakes with syrup, and sometimes a bowl of sweet cereal. Now he has a boiled egg with brown bread and a glass of water before school."
+            },
+            {
+              "stem": "Which exercise does the doctor recommend most?",
+              "choices": [
+                "walking shoes",
+                "skipping rope",
+                "yoga mat"
+              ],
+              "images": [
+                "images/l1-new/g9n-C2a.webp",
+                "images/l1-new/g9n-C2b.webp",
+                "images/l1-new/g9n-C2c.webp"
+              ],
+              "answer": 1,
+              "script": "The doctor spoke to the class about staying active. A daily walk is good, and a yoga mat is useful for stretching at home. But for strong hearts, she recommends a skipping rope, because ten minutes a day makes a big difference."
+            },
+            {
+              "stem": "What helps Sara sleep better?",
+              "choices": [
+                "warm milk",
+                "headphones",
+                "night light"
+              ],
+              "images": [
+                "images/l1-new/g9n-C3a.webp",
+                "images/l1-new/g9n-C3b.webp",
+                "images/l1-new/g9n-C3c.webp"
               ],
               "answer": 2,
-              "script": "My family considered different plans for the weekend on Monday. We considered beach and camping, but neither matched our needs. After reviewing the options, we chose shopping. We have now shared the final decision and everyone knows what to prepare."
+              "script": "Sara used to find it hard to sleep. A glass of warm milk did not help, and listening to music through headphones kept her awake. Now she uses a small night light in her room, and she falls asleep quickly."
             },
             {
-              "stem": "What is the confirmed time of the event?",
+              "stem": "What should students carry to stay healthy at school?",
               "choices": [
-                "3 oclock",
-                "7 oclock",
-                "5 oclock"
+                "water bottle",
+                "juice box",
+                "soda can"
               ],
               "images": [
-                "images/illustration-4-1.png",
-                "images/illustration-4-2.png",
-                "images/illustration-4-3.png"
+                "images/l1-new/g9n-C4a.webp",
+                "images/l1-new/g9n-C4b.webp",
+                "images/l1-new/g9n-C4c.webp"
               ],
-              "answer": 1,
-              "script": "The organisers discussed the starting time of the event on Monday. Some suggested 3 o’clock, while others preferred 5 o’clock. The official notice confirms 7 o’clock. We have now shared the final decision and everyone knows what to prepare. The"
+              "answer": 0,
+              "script": "The school nurse gave a short talk. Many students buy a juice box or a soda can at the shop, but these contain a lot of sugar. She advised everyone to carry a reusable water bottle and drink from it all day."
             },
             {
-              "stem": "Which item did the speaker choose?",
+              "stem": "How does Huda relax after her exams?",
               "choices": [
-                "backpack",
-                "jacket",
-                "shoes"
+                "painting",
+                "swimming",
+                "gardening"
               ],
               "images": [
-                "images/illustration-extra-1-1.png",
-                "images/illustration-extra-1-2.png",
-                "images/illustration-extra-1-3.png"
+                "images/l1-new/g9n-C5a.webp",
+                "images/l1-new/g9n-C5b.webp",
+                "images/l1-new/g9n-C5c.webp"
               ],
-              "answer": 1,
-              "script": "I needed one useful item for my school activities on Monday. We considered backpack and shoes, but neither matched our needs. After reviewing the options, we chose jacket. We have now shared the final decision and everyone knows what to prepare."
-            },
-            {
-              "stem": "Which hobby did the speaker choose?",
-              "choices": [
-                "art palette",
-                "football",
-                "camera"
-              ],
-              "images": [
-                "images/illustration-2-1.png",
-                "images/illustration-2-2.png",
-                "images/illustration-2-3.png"
-              ],
-              "answer": 1,
-              "script": "I talked with my friends about a new hobby on Monday. We considered art palette and camera, but neither matched our needs. After reviewing the options, we chose football. We have now shared the final decision and everyone knows what to prepare."
-            },
-            {
-              "stem": "Where will the public event take place?",
-              "choices": [
-                "stadium",
-                "school building",
-                "park"
-              ],
-              "images": [
-                "images/illustration-extra-3-1.png",
-                "images/illustration-extra-3-2.png",
-                "images/illustration-extra-3-3.png"
-              ],
-              "answer": 1,
-              "script": "The organisers examined several locations for the public event on Monday. We considered stadium and park, but neither matched our needs. After reviewing the options, we chose school building. We have now shared the final decision and everyone knows what to prepare."
+              "answer": 2,
+              "script": "Huda works hard during exam week. Her friends relax by painting or swimming at the sports centre. Huda prefers something quiet. She spends the afternoon gardening, watering her plants and picking fresh mint."
             }
           ],
-          "audio": "audio/g9-c-listening-1.mp3",
-          "transcript": "Text 1. My family considered different plans for the weekend on Monday. We considered beach and camping, but neither matched our needs. After reviewing the options, we chose shopping. We have now shared the final decision and everyone knows what to prepare.\n\nText 2. The organisers discussed the starting time of the event on Monday. Some suggested 3 o’clock, while others preferred 5 o’clock. The official notice confirms 7 o’clock. We have now shared the final decision and everyone knows what to prepare. The\n\nText 3. I needed one useful item for my school activities on Monday. We considered backpack and shoes, but neither matched our needs. After reviewing the options, we chose jacket. We have now shared the final decision and everyone knows what to prepare.\n\nText 4. I talked with my friends about a new hobby on Monday. We considered art palette and camera, but neither matched our needs. After reviewing the options, we chose football. We have now shared the final decision and everyone knows what to prepare.\n\nText 5. The organisers examined several locations for the public event on Monday. We considered stadium and park, but neither matched our needs. After reviewing the options, we chose school building. We have now shared the final decision and everyone knows what to prepare.",
+          "audio": "audio-reviewed/g9-c-listening-1.mp3",
+          "transcript": "Text 1. Ali's doctor asked him to eat a better breakfast. He used to have pancakes with syrup, and sometimes a bowl of sweet cereal. Now he has a boiled egg with brown bread and a glass of water before school.\n\nText 2. The doctor spoke to the class about staying active. A daily walk is good, and a yoga mat is useful for stretching at home. But for strong hearts, she recommends a skipping rope, because ten minutes a day makes a big difference.\n\nText 3. Sara used to find it hard to sleep. A glass of warm milk did not help, and listening to music through headphones kept her awake. Now she uses a small night light in her room, and she falls asleep quickly.\n\nText 4. The school nurse gave a short talk. Many students buy a juice box or a soda can at the shop, but these contain a lot of sugar. She advised everyone to carry a reusable water bottle and drink from it all day.\n\nText 5. Huda works hard during exam week. Her friends relax by painting or swimming at the sports centre. Huda prefers something quiet. She spends the afternoon gardening, watering her plants and picking fresh mint.",
           "instructions": "Listen to five short texts. For each text, choose the correct picture (A, B or C).",
           "reviewedAudio": "audio-reviewed/g9-c-listening-1.mp3"
         },
@@ -1671,94 +1669,92 @@
       ],
       "tasks": [
         {
-          "id": "g9-B-L1",
+          "id": "g9-E-L1",
           "skill": "listening",
           "group": 1,
           "title": "Listening 1 — Choose the picture",
           "marks": 5,
           "items": [
             {
-              "stem": "Which item did the speaker choose?",
+              "stem": "Which equipment did the science teacher bring?",
               "choices": [
-                "backpack",
-                "jacket",
-                "shoes"
+                "microscope",
+                "globe",
+                "calculator"
               ],
               "images": [
-                "images/illustration-extra-1-1.png",
-                "images/illustration-extra-1-2.png",
-                "images/illustration-extra-1-3.png"
+                "images/l1-new/g9n-E1a.webp",
+                "images/l1-new/g9n-E1b.webp",
+                "images/l1-new/g9n-E1c.webp"
+              ],
+              "answer": 0,
+              "script": "Today's science lesson was different. The teacher did not bring the globe from the geography room, and nobody needed a calculator. She carried a microscope into the class so that everyone could look at a drop of pond water."
+            },
+            {
+              "stem": "What did the librarian recommend for the project?",
+              "choices": [
+                "newspaper",
+                "dictionary",
+                "atlas"
+              ],
+              "images": [
+                "images/l1-new/g9n-E2a.webp",
+                "images/l1-new/g9n-E2b.webp",
+                "images/l1-new/g9n-E2c.webp"
+              ],
+              "answer": 1,
+              "script": "A group of students asked the librarian for help with their project. She said an atlas was useful for maps, and a newspaper could give them news. But for new words in their report, she recommended a dictionary."
+            },
+            {
+              "stem": "What did Lina forget at home?",
+              "choices": [
+                "lunch box",
+                "scarf",
+                "pencil case"
+              ],
+              "images": [
+                "images/l1-new/g9n-E3a.webp",
+                "images/l1-new/g9n-E3b.webp",
+                "images/l1-new/g9n-E3c.webp"
               ],
               "answer": 2,
-              "script": "Text one. My cousins and I are preparing for a long walk around our neighbourhood. I thought about wearing my school jacket, but the afternoon will be warm. My old backpack is still strong. Instead, I bought comfortable shoes because the route includes several steep streets and narrow paths."
+              "script": "Lina was in a hurry this morning. She remembered her lunch box and her warm scarf. When the first lesson began, she looked in her bag and realised her pencil case was still on her desk at home."
             },
             {
-              "stem": "Which sport did the speaker join?",
+              "stem": "Which club does Khalid attend on Sundays?",
               "choices": [
-                "swimming",
-                "running",
-                "cycling"
+                "chess",
+                "robotics",
+                "drama"
               ],
               "images": [
-                "images/illustration-extra-2-1.png",
-                "images/illustration-extra-2-2.png",
-                "images/illustration-extra-2-3.png"
+                "images/l1-new/g9n-E4a.webp",
+                "images/l1-new/g9n-E4b.webp",
+                "images/l1-new/g9n-E4c.webp"
               ],
-              "answer": 0,
-              "script": "Text two. Last term I tried running with my brother and cycling with my friends. I enjoyed both, but I wanted to learn something different. When the new sports centre opened an indoor pool, I joined the swimming club. Now I practise twice a week and feel much more confident in the water."
+              "answer": 1,
+              "script": "Khalid has three clubs to choose from. His friends play chess on Mondays, and the drama club meets on Tuesdays. Khalid goes on Sundays to the robotics club, where he builds small machines and programmes them."
             },
             {
-              "stem": "Where will the public event take place?",
+              "stem": "What will the school buy with the money?",
               "choices": [
-                "stadium",
-                "school building",
-                "park"
+                "swing set",
+                "bookshelf",
+                "water cooler"
               ],
               "images": [
-                "images/illustration-extra-3-1.png",
-                "images/illustration-extra-3-2.png",
-                "images/illustration-extra-3-3.png"
+                "images/l1-new/g9n-E5a.webp",
+                "images/l1-new/g9n-E5b.webp",
+                "images/l1-new/g9n-E5c.webp"
               ],
-              "answer": 0,
-              "script": "Text three. The youth festival needs a place for its final match. The school building is too small, and the public park has no seats for spectators. The organisers have booked the stadium instead. The match will begin there on Saturday afternoon, and families can enter through the main gate."
-            },
-            {
-              "stem": "What weather does the latest forecast predict?",
-              "choices": [
-                "sunny",
-                "rainy",
-                "snowy"
-              ],
-              "images": [
-                "images/illustration-3-1.png",
-                "images/illustration-3-2.png",
-                "images/illustration-3-3.png"
-              ],
-              "answer": 0,
-              "script": "Text four. Yesterday the weather website predicted rain, and my sister even worried about snow in the mountains. This morning the forecast changed. According to the latest update, the sky will be clear and sunny throughout the day. Our class can hold its outdoor activities as planned, but we should bring water."
-            },
-            {
-              "stem": "Where will the club meet?",
-              "choices": [
-                "school",
-                "library",
-                "sports hall"
-              ],
-              "images": [
-                "images/illustration-1-1.png",
-                "images/illustration-1-2.png",
-                "images/illustration-1-3.png"
-              ],
-              "answer": 0,
-              "script": "Text five. Our school photography club cannot use the sports hall because it is booked for a tournament. We considered the public library, but we need to display our pictures near the entrance. Our head teacher has now offered us a room at school. That is where we will meet next Thursday."
+              "answer": 1,
+              "script": "The school raised money during the fair. The younger students asked for a swing set, and the sports teacher wanted a water cooler. The head teacher decided to buy a new bookshelf for the library, because many books were on the floor."
             }
           ],
-          "audio": "audio/g9-b-listening-1.mp3",
-          "transcript": "Text one. My cousins and I are preparing for a long walk around our neighbourhood. I thought about wearing my school jacket, but the afternoon will be warm. My old backpack is still strong. Instead, I bought comfortable shoes because the route includes several steep streets and narrow paths.\n\nText two. Last term I tried running with my brother and cycling with my friends. I enjoyed both, but I wanted to learn something different. When the new sports centre opened an indoor pool, I joined the swimming club. Now I practise twice a week and feel much more confident in the water.\n\nText three. The youth festival needs a place for its final match. The school building is too small, and the public park has no seats for spectators. The organisers have booked the stadium instead. The match will begin there on Saturday afternoon, and families can enter through the main gate.\n\nText four. Yesterday the weather website predicted rain, and my sister even worried about snow in the mountains. This morning the forecast changed. According to the latest update, the sky will be clear and sunny throughout the day. Our class can hold its outdoor activities as planned, but we should bring water.\n\nText five. Our school photography club cannot use the sports hall because it is booked for a tournament. We considered the public library, but we need to display our pictures near the entrance. Our head teacher has now offered us a room at school. That is where we will meet next Thursday.",
+          "audio": "audio-reviewed/g9-e-listening-1.mp3",
+          "transcript": "Text 1. Today's science lesson was different. The teacher did not bring the globe from the geography room, and nobody needed a calculator. She carried a microscope into the class so that everyone could look at a drop of pond water.\n\nText 2. A group of students asked the librarian for help with their project. She said an atlas was useful for maps, and a newspaper could give them news. But for new words in their report, she recommended a dictionary.\n\nText 3. Lina was in a hurry this morning. She remembered her lunch box and her warm scarf. When the first lesson began, she looked in her bag and realised her pencil case was still on her desk at home.\n\nText 4. Khalid has three clubs to choose from. His friends play chess on Mondays, and the drama club meets on Tuesdays. Khalid goes on Sundays to the robotics club, where he builds small machines and programmes them.\n\nText 5. The school raised money during the fair. The younger students asked for a swing set, and the sports teacher wanted a water cooler. The head teacher decided to buy a new bookshelf for the library, because many books were on the floor.",
           "instructions": "Listen to five short texts. For each text, choose the correct picture (A, B or C).",
-          "source_model": "B",
-          "naturalAudioAvailable": true,
-          "reviewedAudio": "audio-reviewed/g9-b-listening-1.mp3"
+          "reviewedAudio": "audio-reviewed/g9-e-listening-1.mp3"
         },
         {
           "id": "g9-C-L2",
@@ -2091,93 +2087,92 @@
       ],
       "tasks": [
         {
-          "id": "g9-C-L1",
+          "id": "g9-F-L1",
           "skill": "listening",
           "group": 1,
           "title": "Listening 1 — Choose the picture",
           "marks": 5,
           "items": [
             {
-              "stem": "What is the family's weekend plan?",
+              "stem": "How did the family cross the river?",
               "choices": [
-                "beach",
-                "camping",
-                "shopping"
+                "stone bridge",
+                "ferry",
+                "canoe"
               ],
               "images": [
-                "images/illustration-5-1.png",
-                "images/illustration-5-2.png",
-                "images/illustration-5-3.png"
+                "images/l1-new/g9n-F1a.webp",
+                "images/l1-new/g9n-F1b.webp",
+                "images/l1-new/g9n-F1c.webp"
+              ],
+              "answer": 1,
+              "script": "On our trip we reached a wide river. The old stone bridge was closed for repairs, and a canoe would be too small for all of us. Luckily, a ferry was waiting at the bank. We drove onto it and crossed in ten minutes."
+            },
+            {
+              "stem": "What did Yousuf photograph at the market?",
+              "choices": [
+                "spice sacks",
+                "lanterns",
+                "carpets"
+              ],
+              "images": [
+                "images/l1-new/g9n-F2a.webp",
+                "images/l1-new/g9n-F2b.webp",
+                "images/l1-new/g9n-F2c.webp"
               ],
               "answer": 2,
-              "script": "My family considered different plans for the weekend on Monday. We considered beach and camping, but neither matched our needs. After reviewing the options, we chose shopping. We have now shared the final decision and everyone knows what to prepare."
+              "script": "Yousuf visited the old market with his camera. He liked the spice sacks, and the lanterns were pretty. But the photograph he is most proud of shows a shop owner holding up a red and gold carpet."
             },
             {
-              "stem": "What is the confirmed time of the event?",
+              "stem": "Which animal did the children see at the farm?",
               "choices": [
-                "3 oclock",
-                "7 oclock",
-                "5 oclock"
+                "camel",
+                "goat",
+                "chicken"
               ],
               "images": [
-                "images/illustration-4-1.png",
-                "images/illustration-4-2.png",
-                "images/illustration-4-3.png"
+                "images/l1-new/g9n-F3a.webp",
+                "images/l1-new/g9n-F3b.webp",
+                "images/l1-new/g9n-F3c.webp"
               ],
               "answer": 1,
-              "script": "The organisers discussed the starting time of the event on Monday. Some suggested 3 o’clock, while others preferred 5 o’clock. The official notice confirms 7 o’clock. We have now shared the final decision and everyone knows what to prepare. The"
+              "script": "The class trip to the farm was fun. Some students hoped to see a camel, and others looked for chickens near the gate. The farmer took them to the field, where a small goat was eating grass beside the fence."
             },
             {
-              "stem": "Which item did the speaker choose?",
+              "stem": "Which bag did Mum choose for the trip?",
               "choices": [
-                "backpack",
-                "jacket",
-                "shoes"
+                "suitcase",
+                "duffel bag",
+                "rucksack"
               ],
               "images": [
-                "images/illustration-extra-1-1.png",
-                "images/illustration-extra-1-2.png",
-                "images/illustration-extra-1-3.png"
+                "images/l1-new/g9n-F4a.webp",
+                "images/l1-new/g9n-F4b.webp",
+                "images/l1-new/g9n-F4c.webp"
               ],
-              "answer": 1,
-              "script": "I needed one useful item for my school activities on Monday. We considered backpack and shoes, but neither matched our needs. After reviewing the options, we chose jacket. We have now shared the final decision and everyone knows what to prepare."
+              "answer": 0,
+              "script": "We are travelling for a whole week. My father suggested a duffel bag, and my brother wanted a rucksack. Mum chose a large suitcase with wheels, because it keeps our clothes tidy and is easy to pull through the airport."
             },
             {
-              "stem": "Which hobby did the speaker choose?",
+              "stem": "Where did the group have lunch?",
               "choices": [
-                "art palette",
-                "football",
-                "camera"
+                "under a tree",
+                "on a boat",
+                "in a tent"
               ],
               "images": [
-                "images/illustration-2-1.png",
-                "images/illustration-2-2.png",
-                "images/illustration-2-3.png"
+                "images/l1-new/g9n-F5a.webp",
+                "images/l1-new/g9n-F5b.webp",
+                "images/l1-new/g9n-F5c.webp"
               ],
-              "answer": 1,
-              "script": "I talked with my friends about a new hobby on Monday. We considered art palette and camera, but neither matched our needs. After reviewing the options, we chose football. We have now shared the final decision and everyone knows what to prepare."
-            },
-            {
-              "stem": "Where will the public event take place?",
-              "choices": [
-                "stadium",
-                "school building",
-                "park"
-              ],
-              "images": [
-                "images/illustration-extra-3-1.png",
-                "images/illustration-extra-3-2.png",
-                "images/illustration-extra-3-3.png"
-              ],
-              "answer": 1,
-              "script": "The organisers examined several locations for the public event on Monday. We considered stadium and park, but neither matched our needs. After reviewing the options, we chose school building. We have now shared the final decision and everyone knows what to prepare."
+              "answer": 0,
+              "script": "After the long walk everyone was hungry. We thought about eating in the tent, but it was too hot inside. The boat was too far away. We spread a blanket in the shade and had our lunch under a large tree."
             }
           ],
-          "audio": "audio/g9-c-listening-1.mp3",
-          "transcript": "Text 1. My family considered different plans for the weekend on Monday. We considered beach and camping, but neither matched our needs. After reviewing the options, we chose shopping. We have now shared the final decision and everyone knows what to prepare.\n\nText 2. The organisers discussed the starting time of the event on Monday. Some suggested 3 o’clock, while others preferred 5 o’clock. The official notice confirms 7 o’clock. We have now shared the final decision and everyone knows what to prepare. The\n\nText 3. I needed one useful item for my school activities on Monday. We considered backpack and shoes, but neither matched our needs. After reviewing the options, we chose jacket. We have now shared the final decision and everyone knows what to prepare.\n\nText 4. I talked with my friends about a new hobby on Monday. We considered art palette and camera, but neither matched our needs. After reviewing the options, we chose football. We have now shared the final decision and everyone knows what to prepare.\n\nText 5. The organisers examined several locations for the public event on Monday. We considered stadium and park, but neither matched our needs. After reviewing the options, we chose school building. We have now shared the final decision and everyone knows what to prepare.",
+          "audio": "audio-reviewed/g9-f-listening-1.mp3",
+          "transcript": "Text 1. On our trip we reached a wide river. The old stone bridge was closed for repairs, and a canoe would be too small for all of us. Luckily, a ferry was waiting at the bank. We drove onto it and crossed in ten minutes.\n\nText 2. Yousuf visited the old market with his camera. He liked the spice sacks, and the lanterns were pretty. But the photograph he is most proud of shows a shop owner holding up a red and gold carpet.\n\nText 3. The class trip to the farm was fun. Some students hoped to see a camel, and others looked for chickens near the gate. The farmer took them to the field, where a small goat was eating grass beside the fence.\n\nText 4. We are travelling for a whole week. My father suggested a duffel bag, and my brother wanted a rucksack. Mum chose a large suitcase with wheels, because it keeps our clothes tidy and is easy to pull through the airport.\n\nText 5. After the long walk everyone was hungry. We thought about eating in the tent, but it was too hot inside. The boat was too far away. We spread a blanket in the shade and had our lunch under a large tree.",
           "instructions": "Listen to five short texts. For each text, choose the correct picture (A, B or C).",
-          "source_model": "C",
-          "reviewedAudio": "audio-reviewed/g9-c-listening-1.mp3"
+          "reviewedAudio": "audio-reviewed/g9-f-listening-1.mp3"
         },
         {
           "id": "g9-A-L2",
@@ -2506,83 +2501,83 @@
           "marks": 5,
           "items": [
             {
-              "stem": "Which sport did the speaker join?",
+              "stem": "What did the students invent to save water?",
               "choices": [
-                "swimming",
-                "running",
-                "cycling"
+                "rain barrel",
+                "drip hose",
+                "water tower"
               ],
               "images": [
-                "images/illustration-extra-2-1.png",
-                "images/illustration-extra-2-2.png",
-                "images/illustration-extra-2-3.png"
-              ],
-              "answer": 2,
-              "script": "I compared different sports before joining a school club during our planning meeting. We considered swimming and running, but neither matched our needs. After reviewing the options, we chose cycling. We have now shared the final decision and everyone knows what to prepare."
-            },
-            {
-              "stem": "Where will the public event take place?",
-              "choices": [
-                "stadium",
-                "school building",
-                "park"
-              ],
-              "images": [
-                "images/illustration-extra-3-1.png",
-                "images/illustration-extra-3-2.png",
-                "images/illustration-extra-3-3.png"
-              ],
-              "answer": 2,
-              "script": "The organisers examined several locations for the public event during our planning meeting. We considered stadium and school building, but neither matched our needs. After reviewing the options, we chose park. We have now shared the final decision and everyone knows what to prepare."
-            },
-            {
-              "stem": "Which hobby did the speaker choose?",
-              "choices": [
-                "art palette",
-                "football",
-                "camera"
-              ],
-              "images": [
-                "images/illustration-2-1.png",
-                "images/illustration-2-2.png",
-                "images/illustration-2-3.png"
-              ],
-              "answer": 0,
-              "script": "I talked with my friends about a new hobby during our planning meeting. We considered football and camera, but neither matched our needs. After reviewing the options, we chose art palette. We have now shared the final decision and everyone knows what to prepare."
-            },
-            {
-              "stem": "What is the family's weekend plan?",
-              "choices": [
-                "beach",
-                "camping",
-                "shopping"
-              ],
-              "images": [
-                "images/illustration-5-1.png",
-                "images/illustration-5-2.png",
-                "images/illustration-5-3.png"
+                "images/l1-new/g9n-G1a.webp",
+                "images/l1-new/g9n-G1b.webp",
+                "images/l1-new/g9n-G1c.webp"
               ],
               "answer": 1,
-              "script": "My family considered different plans for the weekend during our planning meeting. We considered beach and shopping, but neither matched our needs. After reviewing the options, we chose camping. We have now shared the final decision and everyone knows what to prepare."
+              "script": "The Young Inventors club studied how gardens use water. One group built a rain barrel, and the town already has a big water tower. The winning idea was a drip hose, which gives each plant a little water slowly and wastes none."
             },
             {
-              "stem": "What is the confirmed time of the event?",
+              "stem": "Which power source does the new lamp use?",
               "choices": [
-                "3 oclock",
-                "7 oclock",
-                "5 oclock"
+                "solar panel",
+                "batteries",
+                "hand crank"
               ],
               "images": [
-                "images/illustration-4-1.png",
-                "images/illustration-4-2.png",
-                "images/illustration-4-3.png"
+                "images/l1-new/g9n-G2a.webp",
+                "images/l1-new/g9n-G2b.webp",
+                "images/l1-new/g9n-G2c.webp"
               ],
-              "answer": 2,
-              "script": "The organisers discussed the starting time of the event during our planning meeting. Some suggested 3 o’clock, while others preferred 7 o’clock. The official notice confirms 5 o’clock. We have now shared the final decision and everyone knows what to prepare."
+              "answer": 0,
+              "script": "The inventors showed their new study lamp. It does not need batteries, and nobody has to turn a hand crank. A small solar panel on top collects sunlight during the day and the lamp shines in the evening."
+            },
+            {
+              "stem": "What is the robot made from?",
+              "choices": [
+                "cardboard",
+                "plastic bottles",
+                "wooden sticks"
+              ],
+              "images": [
+                "images/l1-new/g9n-G3a.webp",
+                "images/l1-new/g9n-G3b.webp",
+                "images/l1-new/g9n-G3c.webp"
+              ],
+              "answer": 1,
+              "script": "The robot at the science fair looks strange. The first model was made from cardboard, but it fell apart. A second try used wooden sticks and was too heavy. The final robot is made from plastic bottles that the students collected."
+            },
+            {
+              "stem": "Which tool measured the wind direction?",
+              "choices": [
+                "kite",
+                "weather vane",
+                "flag"
+              ],
+              "images": [
+                "images/l1-new/g9n-G4a.webp",
+                "images/l1-new/g9n-G4b.webp",
+                "images/l1-new/g9n-G4c.webp"
+              ],
+              "answer": 1,
+              "script": "The students wanted to know where the wind was coming from. A kite shows it only for a short time, and a flag moves in many directions. They built a weather vane with an arrow that always points into the wind."
+            },
+            {
+              "stem": "What did the team recycle into plant pots?",
+              "choices": [
+                "old tyres",
+                "tin cans",
+                "glass jars"
+              ],
+              "images": [
+                "images/l1-new/g9n-G5a.webp",
+                "images/l1-new/g9n-G5b.webp",
+                "images/l1-new/g9n-G5c.webp"
+              ],
+              "answer": 1,
+              "script": "The eco team collected materials from the neighbourhood. Old tyres were too big for small plants, and glass jars might break. They washed tin cans, painted them in bright colours and planted herbs in them."
             }
           ],
-          "audio": "audio/g9-d-listening-1.mp3",
-          "transcript": "Text 1. I compared different sports before joining a school club during our planning meeting. We considered swimming and running, but neither matched our needs. After reviewing the options, we chose cycling. We have now shared the final decision and everyone knows what to prepare.\n\nText 2. The organisers examined several locations for the public event during our planning meeting. We considered stadium and school building, but neither matched our needs. After reviewing the options, we chose park. We have now shared the final decision and everyone knows what to prepare.\n\nText 3. I talked with my friends about a new hobby during our planning meeting. We considered football and camera, but neither matched our needs. After reviewing the options, we chose art palette. We have now shared the final decision and everyone knows what to prepare.\n\nText 4. My family considered different plans for the weekend during our planning meeting. We considered beach and shopping, but neither matched our needs. After reviewing the options, we chose camping. We have now shared the final decision and everyone knows what to prepare.\n\nText 5. The organisers discussed the starting time of the event during our planning meeting. Some suggested 3 o’clock, while others preferred 7 o’clock. The official notice confirms 5 o’clock. We have now shared the final decision and everyone knows what to prepare.",
+          "audio": "audio-reviewed/g9-g-listening-1.mp3",
+          "transcript": "Text 1. The Young Inventors club studied how gardens use water. One group built a rain barrel, and the town already has a big water tower. The winning idea was a drip hose, which gives each plant a little water slowly and wastes none.\n\nText 2. The inventors showed their new study lamp. It does not need batteries, and nobody has to turn a hand crank. A small solar panel on top collects sunlight during the day and the lamp shines in the evening.\n\nText 3. The robot at the science fair looks strange. The first model was made from cardboard, but it fell apart. A second try used wooden sticks and was too heavy. The final robot is made from plastic bottles that the students collected.\n\nText 4. The students wanted to know where the wind was coming from. A kite shows it only for a short time, and a flag moves in many directions. They built a weather vane with an arrow that always points into the wind.\n\nText 5. The eco team collected materials from the neighbourhood. Old tyres were too big for small plants, and glass jars might break. They washed tin cans, painted them in bright colours and planted herbs in them.",
           "instructions": "Listen to five short texts. For each text, choose the correct picture (A, B or C).",
           "reviewedAudio": "audio-reviewed/g9-g-listening-1.mp3"
         },
