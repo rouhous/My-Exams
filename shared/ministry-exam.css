@@ -212,3 +212,18 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
 .mmatch{font:inherit;padding:4px 8px;border:1.5px solid #9db4a6;border-radius:7px;background:#fff;max-width:100%;margin:2px 0 2px 8px}
 .mans.minline{width:170px;max-width:60%}
 .mchart{margin:8px 0 4px}
+
+/* Zawity (ministry archive) cover model */
+.zc { font-family: 'Liberation Serif','Times New Roman',serif; font-weight: bold; color: #000; text-align: center; direction: ltr; }
+.zc-top { display: flex; justify-content: space-between; align-items: flex-start; font-size: 15px; text-align: left; }
+.zc-top img { height: 74px; }
+.zc h2 { font-size: 22px; margin: 24px 0 14px; } .zc h3 { font-size: 20px; margin: 10px 0; } .zc h4 { font-size: 18px; margin: 12px 0 4px; line-height: 1.5; }
+.zc-prac { font-size: 12px; font-weight: normal; margin-bottom: 14px; }
+.zc table { border-collapse: collapse; margin: 0 auto; width: 100%; font-size: 15px; }
+.zc th, .zc td { border: 1.3px solid #333; padding: 8px 6px; }
+.zc-id { width: 84% !important; outline: 3px double #444; outline-offset: 2px; margin-top: 18px !important; } .zc-id th { text-align: left; width: 70px; } .zc-id td { height: 34px; } .zc-id .cl { width: 60px; } .zc-id .clv { width: 70px; }
+.zc-box { border: 3px double #444; width: 66%; margin: 22px auto; padding: 16px 10px; font-size: 16px; }
+.zc-row { display: flex; justify-content: space-around; margin-top: 14px; }
+.zc-gr { margin-top: 10px !important; } .zc-gr td { height: 40px; } .zc-gr .mk { width: 44px; } .zc-gr .tot th, .zc-gr .tot td { border-width: 3px; height: 56px; }
+.mzc .startrow { margin-top: 18px; }
+@media (max-width: 700px) { .zc table { font-size: 11px; } .zc-top { font-size: 11px; } .zc-top img { height: 52px; } .zc h2 { font-size: 17px; } .zc-gr td { height: 30px; } }

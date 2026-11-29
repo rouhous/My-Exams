@@ -164,7 +164,29 @@ function sheet(content, pageNo, side, extraClass) {
     '<div class="mwm">Mr. Houssem Rouatbi</div></div>';
 }
 
+function zawityCover(cfg) {
+  const S = cfg.sections || {}, ORD = cfg.order || CORE_ORDER;
+  const sum = (ks) => ks.reduce((n, k) => n + (S[k] && S[k].marks ? Number(S[k].marks) : 0), 0);
+  const groups = [['LISTENING', ['lst1', 'lst2']], ['GRM/VCB', ['grm', 'vcb']], ['READING', ['rdg1', 'rdg2', 'rdg3']], ['WRITING', ['wrt1', 'wrt2']]]
+    .filter(g => g[1].some(k => ORD.indexOf(k) >= 0));
+  const rows = groups.map(g => '<tr><th>' + g[0] + '</th><th class="mk">' + sum(g[1]) + '</th><td></td><td></td><td></td><td></td><td></td></tr>').join('');
+  const total = groups.reduce((n, g) => n + sum(g[1]), 0);
+  const hrs = cfg.durationMinutes === 150 ? '2\u00bd hours' : (cfg.durationMinutes / 60) + ' hours';
+  return '<div class="msheet mcover mzc" data-mpage="0"><div class="zc">' +
+    '<div class="zc-top"><div>SULTANATE OF OMAN<br>MINISTRY OF EDUCATION</div><img src="' + cfg.logoBase + 'emblem.jpg" alt=""><div class="zc-yr">' + esc(cfg.zYear || '2026/2027') + '</div></div>' +
+    '<h2>ENGLISH LANGUAGE TEST</h2><h3>GRADE ' + esc(cfg.zGrade || 'ELEVEN') + ' \u2018' + esc(cfg.zTrack || 'CORE') + '\u2019</h3>' +
+    '<h4>Semester One<br>First Session</h4><div class="zc-prac">(Practice paper \u00b7 ' + esc(cfg.scopeLine || '') + ')</div>' +
+    '<table class="zc-id"><tr><th>Name</th><td colspan="3"></td></tr><tr><th>School</th><td></td><th class="cl">Class</th><td class="clv"></td></tr></table>' +
+    '<div class="zc-box">Write your answers on the Test Paper<div class="zc-row"><span>Time: ' + hrs + '</span><span>Pages: ' + (cfg.printedPages || 14) + '</span></div></div>' +
+    '<table class="zc-gr"><tr><th colspan="2" rowspan="2">ELEMENT</th><th colspan="2" rowspan="2">Marks</th><th>Red Marker</th><th>Green Marker</th><th>Blue Checker</th></tr><tr><th>Name</th><th>Name</th><th>Name</th></tr>' +
+    groups.map(g => '<tr><th>' + g[0] + '</th><th class="mk">' + sum(g[1]) + '</th><td></td><td></td><td></td><td></td><td></td></tr>').join('') +
+    '<tr class="tot"><th>TOTAL</th><th class="mk">' + total + '</th><td></td><td></td><td></td><td></td><td></td></tr></table>' +
+    '<div class="startrow"><button type="button" class="mfinbig" data-mstart>\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u00b7 Start</button></div>' +
+    '</div><div class="mwm">Mr. Houssem Rouatbi</div></div>';
+}
+
 function coverSheet(cfg) {
+  if (cfg.coverModel === 'zawity') return zawityCover(cfg);
   return '<div class="msheet mcover" data-mpage="0"><div class="mcov">' +
     '<div class="logos"><img src="' + cfg.logoBase + 'logo_ceam.png" alt=""><img src="' + cfg.logoBase + 'logo_ministry.png" alt=""></div>' +
     '<div class="titles">' +
