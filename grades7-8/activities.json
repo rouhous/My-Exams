@@ -104,31 +104,36 @@
             "stem": "Alya has worked with the drama club for two years.",
             "answer": true,
             "evidence": "I joined two years ago, but I have helped manage performances only since September. At first, I was nervous about speaking to the actors.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The club is performing a tragedy next Thursday.",
             "answer": false,
             "evidence": "We are putting on a short comedy next Thursday. Twelve pupils are acting, and another five are working behind the stage.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "The English teacher helps the club write scripts.",
             "answer": true,
             "evidence": "No. Our English teacher helps us write them. I organise rehearsals and check that the microphones and lights are ready.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The group cancelled rehearsal when a microphone broke.",
             "answer": false,
             "evidence": "Last week one microphone stopped working. Instead of cancelling rehearsal, we practised the scene without it until a replacement arrived.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Around 150 people can watch the school performance.",
             "answer": true,
             "evidence": "The school hall has room for about one hundred and fifty people. We have invited parents and younger students.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to School Stage. Alya, how long have you been working with the drama club?\nAlya: I joined two years ago, but I have helped manage performances only since September. At first, I was nervous about speaking to the actors.\nInterviewer: What are you preparing now?\nAlya: We are putting on a short comedy next Thursday. Twelve pupils are acting, and another five are working behind the stage.\nInterviewer: Do you write all the scripts yourself?\nAlya: No. Our English teacher helps us write them. I organise rehearsals and check that the microphones and lights are ready.\nInterviewer: Has anything gone wrong?\nAlya: Last week one microphone stopped working. Instead of cancelling rehearsal, we practised the scene without it until a replacement arrived.\nInterviewer: How many people can watch the performance?\nAlya: The school hall has room for about one hundred and fifty people. We have invited parents and younger students.\nInterviewer: What do you enjoy most?\nAlya: Watching everyone cooperate. We have learned that a successful show depends on the whole team, not just the actors.",
@@ -153,7 +158,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "نستخدم has been لأن club فاعل مفرد، ويعبّر المضارع التام عن حالة بدأت في الماضي وما زالت مستمرة منذ سنتين.",
-            "ruleAr": "نستخدم has been لأن club فاعل مفرد، ويعبّر المضارع التام عن حالة بدأت في الماضي وما زالت مستمرة منذ سنتين."
+            "ruleAr": "نستخدم has been لأن club فاعل مفرد، ويعبّر المضارع التام عن حالة بدأت في الماضي وما زالت مستمرة منذ سنتين.",
+            "images": []
           },
           {
             "options": [
@@ -164,7 +170,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "since تحدد نقطة بداية زمنية وهي September، أما for فتأتي مع مدة زمنية مثل two years.",
-            "ruleAr": "since تحدد نقطة بداية زمنية وهي September، أما for فتأتي مع مدة زمنية مثل two years."
+            "ruleAr": "since تحدد نقطة بداية زمنية وهي September، أما for فتأتي مع مدة زمنية مثل two years.",
+            "images": []
           },
           {
             "options": [
@@ -175,7 +182,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "director تعني مخرج العرض المسرحي، وهو الشخص الذي يُحضّر العرض ويُوجّه المشاركين، وليس مسافرًا أو وجهة.",
-            "meaningAr": "مخرج"
+            "meaningAr": "مخرج",
+            "images": []
           },
           {
             "options": [
@@ -186,7 +194,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "actors تعني الممثلين الذين يشاركون في العرض المسرحي، بخلاف pilots وclimbers.",
-            "meaningAr": "ممثلون"
+            "meaningAr": "ممثلون",
+            "images": []
           },
           {
             "options": [
@@ -197,7 +206,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "are performing هو المضارع المستمر المستخدم هنا لترتيب مقرر في المستقبل next Friday، ولا نستخدم الماضي مع هذا المعنى.",
-            "ruleAr": "are performing هو المضارع المستمر المستخدم هنا لترتيب مقرر في المستقبل next Friday، ولا نستخدم الماضي مع هذا المعنى."
+            "ruleAr": "are performing هو المضارع المستمر المستخدم هنا لترتيب مقرر في المستقبل next Friday، ولا نستخدم الماضي مع هذا المعنى.",
+            "images": []
           },
           {
             "options": [
@@ -208,7 +218,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "بعد she نستخدم has لتكوين المضارع التام: she has never performed؛ لأن الفاعل مفرد والتجربة مرتبطة بما قبل الآن.",
-            "ruleAr": "بعد she نستخدم has لتكوين المضارع التام: she has never performed؛ لأن الفاعل مفرد والتجربة مرتبطة بما قبل الآن."
+            "ruleAr": "بعد she نستخدم has لتكوين المضارع التام: she has never performed؛ لأن الفاعل مفرد والتجربة مرتبطة بما قبل الآن.",
+            "images": []
           },
           {
             "options": [
@@ -220,7 +231,8 @@
             "topicType": "grammar",
             "explanationAr": "يأتي بعد is الفعل مع ing في المضارع المستمر: is giving a concert. كلمة given تصريف ثالث وgive صيغة مجردة.",
             "meaningAr": "نكوّن المضارع المستمر من am/is/are + الفعل المنتهي بـ ing.",
-            "ruleAr": "يأتي بعد is الفعل مع ing في المضارع المستمر: is giving a concert. كلمة given تصريف ثالث وgive صيغة مجردة."
+            "ruleAr": "يأتي بعد is الفعل مع ing في المضارع المستمر: is giving a concert. كلمة given تصريف ثالث وgive صيغة مجردة.",
+            "images": []
           },
           {
             "options": [
@@ -231,7 +243,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "بعد feel more نحتاج صفة لوصف الشعور: confident «واثق». confidence اسم وconfidently ظرف.",
-            "ruleAr": "بعد feel more نحتاج صفة لوصف الشعور: confident «واثق». confidence اسم وconfidently ظرف."
+            "ruleAr": "بعد feel more نحتاج صفة لوصف الشعور: confident «واثق». confidence اسم وconfidently ظرف.",
+            "images": []
           },
           {
             "options": [
@@ -242,7 +255,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "are coming صيغة المضارع المستمر لتعبير عن زيارة أو ترتيب مستقبلي معروف؛ بعد are نستعمل coming.",
-            "ruleAr": "are coming صيغة المضارع المستمر لتعبير عن زيارة أو ترتيب مستقبلي معروف؛ بعد are نستعمل coming."
+            "ruleAr": "are coming صيغة المضارع المستمر لتعبير عن زيارة أو ترتيب مستقبلي معروف؛ بعد are نستعمل coming.",
+            "images": []
           },
           {
             "options": [
@@ -253,7 +267,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "التعبير look forward to يعني «يتطلع إلى شيء بشوق». كلمة forward تكمل التعبير الثابت، ولا تناسبه after أو away.",
-            "meaningAr": "إلى الأمام؛ ضمن التعبير: يتطلع إلى"
+            "meaningAr": "إلى الأمام؛ ضمن التعبير: يتطلع إلى",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C."
@@ -302,7 +317,8 @@
               "his English teacher"
             ],
             "evidence": "One afternoon, his English teacher invited students to create a weekly show about local talents.",
-            "explanationAr": "توضح الفقرة أن «their English teacher»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «their English teacher»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Who was the first guest supposed to be?",
@@ -311,7 +327,8 @@
               "young musician"
             ],
             "evidence": "Nasser volunteered to interview a young musician who played traditional Omani instruments.",
-            "explanationAr": "توضح الفقرة أن «a young musician»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a young musician»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Why did the team change their interview plan?",
@@ -322,7 +339,8 @@
               "the musician was ill"
             ],
             "explanationAr": "غيّر الفريق خطة المقابلة لأن الضيف الأصلي مرض؛ لذلك قرروا مقابلة معلمة الموسيقى بدلًا منه.",
-            "evidence": "The team had been preparing for two weeks when their guest became ill."
+            "evidence": "The team had been preparing for two weeks when their guest became ill.",
+            "images": []
           },
           {
             "stem": "Where was the spare recorder kept?",
@@ -331,7 +349,8 @@
               "library"
             ],
             "evidence": "His friend Mariam remembered a spare recorder kept in the library.",
-            "explanationAr": "توضح الفقرة أن «in the library»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «in the library»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did the team decide to produce the following week?",
@@ -341,7 +360,8 @@
               "another radio episode"
             ],
             "evidence": "The team decided to produce another episode the following week.",
-            "explanationAr": "توضح الفقرة أن «another episode»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «another episode»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers."
@@ -413,8 +433,8 @@
             ],
             "answer": 0,
             "images": [
-              "camera",
-              "book",
+              "camera-v7b",
+              "book-v7b",
               "radio"
             ],
             "script": "The nature club wanted to study birds without approaching their nests. Some pupils suggested drawing what they saw in a notebook, while others preferred recording a spoken report. The ranger recommended using a camera with a long lens, so the animals would remain undisturbed."
@@ -430,7 +450,7 @@
             "images": [
               "trees",
               "waves",
-              "school"
+              "school-v7b"
             ],
             "script": "A young bird had fallen into a garden and could not fly properly. After a veterinarian checked its wing, it rested safely for several days. When it was strong again, the ranger released it near the forest, and it immediately flew towards the trees."
           },
@@ -460,7 +480,7 @@
             "images": [
               "football",
               "backpack",
-              "piano"
+              "piano-v7b"
             ],
             "script": "Our guide explained that wildlife walks can take several hours. Playing football would frighten animals, and musical instruments would make too much noise. Everyone should bring a small backpack containing water, sunscreen and a notebook, and remember to leave the area clean."
           }
@@ -479,31 +499,36 @@
             "stem": "Salim's class visited a place where turtles are protected.",
             "answer": true,
             "evidence": "We wanted to understand how sea turtles are protected. Our teacher reminded us that bright lights and noise can disturb them.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The ranger said plastic waste cannot harm young turtles.",
             "answer": false,
             "evidence": "She explained that turtles return to beaches to lay their eggs. If people leave plastic on the sand, young turtles may become trapped.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Students watched turtles without touching them.",
             "answer": true,
             "evidence": "Yes, we watched two from a safe distance. We did not touch them or use a camera flash.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Salim's group used camera flashes close to the turtles.",
             "answer": false,
             "evidence": "Yes, we watched two from a safe distance. We did not touch them or use a camera flash.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Salim recommends following reserve rules and staying quiet.",
             "answer": true,
             "evidence": "Follow the rules and stay quiet. Seeing animals in their natural habitat is exciting, but their safety is more important than our photographs.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to Nature Watch. Salim, why did your class visit the turtle reserve?\nSalim: We wanted to understand how sea turtles are protected. Our teacher reminded us that bright lights and noise can disturb them.\nInterviewer: What did you learn from the ranger?\nSalim: She explained that turtles return to beaches to lay their eggs. If people leave plastic on the sand, young turtles may become trapped.\nInterviewer: Did you see any turtles?\nSalim: Yes, we watched two from a safe distance. We did not touch them or use a camera flash.\nInterviewer: Was there a problem during the visit?\nSalim: Some visitors had left empty bottles near a path. The ranger asked us to collect them while wearing gloves.\nInterviewer: How can young people help after the trip?\nSalim: We can use reusable bottles, tell others not to litter and support beach clean-ups. If we protect nesting areas, more turtles may reach the sea safely.\nInterviewer: What would you tell someone planning a visit?\nSalim: Follow the rules and stay quiet. Seeing animals in their natural habitat is exciting, but their safety is more important than our photographs.",
@@ -528,7 +553,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "might فعل ناقص يعبر عن الاحتمال: might belong. ولا تأتي to بعد must أو can بهذه الطريقة.",
-            "ruleAr": "might فعل ناقص يعبر عن الاحتمال: might belong. ولا تأتي to بعد must أو can بهذه الطريقة."
+            "ruleAr": "might فعل ناقص يعبر عن الاحتمال: might belong. ولا تأتي to بعد must أو can بهذه الطريقة.",
+            "images": []
           },
           {
             "options": [
@@ -539,7 +565,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "beak هو منقار الطائر الذي يستخدمه لالتقاط الطعام، وليس claw (مخلبًا) أو wingtip (طرف الجناح).",
-            "meaningAr": "منقار"
+            "meaningAr": "منقار",
+            "images": []
           },
           {
             "options": [
@@ -550,7 +577,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "rock تعني صخرة، وتناسب اختباء السحلية تحتها؛ أما ticket وscreen فلا يناسبان مكان الاختباء.",
-            "meaningAr": "صخرة"
+            "meaningAr": "صخرة",
+            "images": []
           },
           {
             "options": [
@@ -561,7 +589,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "هذه جملة شرط أول: if + مضارع بسيط. الفاعل visitors جمع، ولذلك نقول stay دون s.",
-            "ruleAr": "هذه جملة شرط أول: if + مضارع بسيط. الفاعل visitors جمع، ولذلك نقول stay دون s."
+            "ruleAr": "هذه جملة شرط أول: if + مضارع بسيط. الفاعل visitors جمع، ولذلك نقول stay دون s.",
+            "images": []
           },
           {
             "options": [
@@ -572,7 +601,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "بعد must not يأتي الفعل المجرد من غير to أو ing: must not feed، أي يُمنع إطعام الحيوانات.",
-            "ruleAr": "بعد must not يأتي الفعل المجرد من غير to أو ing: must not feed، أي يُمنع إطعام الحيوانات."
+            "ruleAr": "بعد must not يأتي الفعل المجرد من غير to أو ing: must not feed، أي يُمنع إطعام الحيوانات.",
+            "images": []
           },
           {
             "options": [
@@ -583,7 +613,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "could be تعني «قد تكون» وتعبّر عن احتمال غير مؤكّد، وهو مناسب لأن النص يقول nobody was certain.",
-            "ruleAr": "could be تعني «قد تكون» وتعبّر عن احتمال غير مؤكّد، وهو مناسب لأن النص يقول nobody was certain."
+            "ruleAr": "could be تعني «قد تكون» وتعبّر عن احتمال غير مؤكّد، وهو مناسب لأن النص يقول nobody was certain.",
+            "images": []
           },
           {
             "options": [
@@ -594,7 +625,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "في الشرط الأول نقول If the weather gets hotter, we will leave؛ weather مفرد لذا نضيف s للفعل gets.",
-            "ruleAr": "في الشرط الأول نقول If the weather gets hotter, we will leave؛ weather مفرد لذا نضيف s للفعل gets."
+            "ruleAr": "في الشرط الأول نقول If the weather gets hotter, we will leave؛ weather مفرد لذا نضيف s للفعل gets.",
+            "images": []
           },
           {
             "options": [
@@ -605,7 +637,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "Animals جمع، لذا يأتي الفعل في المضارع البسيط دون s: Animals protect themselves.",
-            "ruleAr": "Animals جمع، لذا يأتي الفعل في المضارع البسيط دون s: Animals protect themselves."
+            "ruleAr": "Animals جمع، لذا يأتي الفعل في المضارع البسيط دون s: Animals protect themselves.",
+            "images": []
           },
           {
             "options": [
@@ -616,7 +649,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "species تعني نوعًا من الكائنات الحية؛ وكل نوع يحتاج إلى الغذاء والمأوى.",
-            "meaningAr": "نوع من الكائنات"
+            "meaningAr": "نوع من الكائنات",
+            "images": []
           },
           {
             "options": [
@@ -627,7 +661,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "protect تعني يحمي؛ سياق الجملة يدعو إلى حماية الموطن الطبيعي وليس تجاهله أو إزالته.",
-            "meaningAr": "يحمي"
+            "meaningAr": "يحمي",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C."
@@ -676,7 +711,8 @@
               "because people get too close"
             ],
             "evidence": "She had expected to photograph every creature, but the ranger explained that wildlife often hides when people approach too closely.",
-            "explanationAr": "توضح الفقرة أن «people approach too closely»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «people approach too closely»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did the pupils find in the soft sand?",
@@ -686,7 +722,8 @@
               "tracks in the sand"
             ],
             "evidence": "Huda saw tracks in the soft sand and guessed that they belonged to a turtle.",
-            "explanationAr": "توضح الفقرة أن «tracks»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «tracks»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What material was tangled among the plants?",
@@ -695,7 +732,8 @@
               "plastic bag"
             ],
             "evidence": "Later, the pupils found a plastic bag tangled among the plants.",
-            "explanationAr": "توضح الفقرة أن «a plastic bag»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a plastic bag»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Where did the group watch birds drinking?",
@@ -704,7 +742,8 @@
               "shaded observation point"
             ],
             "evidence": "As the sun became hotter, the students moved to a shaded observation point.",
-            "explanationAr": "توضح الفقرة أن «a shaded observation point»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a shaded observation point»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did the class agree to bring on future visits?",
@@ -713,7 +752,8 @@
               "reusable water bottles"
             ],
             "evidence": "They agreed to bring reusable bottles on future visits and to remind visitors to stay on marked paths.",
-            "explanationAr": "توضح الفقرة أن «reusable bottles»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «reusable bottles»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers."
@@ -770,9 +810,9 @@
             ],
             "answer": 0,
             "images": [
-              "bus",
-              "train-front",
-              "plane"
+              "bus-v7c",
+              "train-front-v7c",
+              "plane-v7c"
             ],
             "script": "Our class is planning a history trip to Nizwa. A few pupils asked about going by plane, while others were interested in trains. The teacher explained that neither would suit this journey. We will travel together on a school bus and return in the evening."
           },
@@ -786,8 +826,8 @@
             "answer": 0,
             "images": [
               "castle",
-              "library",
-              "waves"
+              "library-v7c",
+              "waves-v7c"
             ],
             "script": "We have planned a busy day in the town. My sister hopes to swim at the beach, and my brother wants to read in the public library. However, our first stop will be the old fort, where a guide is waiting to show us the towers."
           },
@@ -802,7 +842,7 @@
             "images": [
               "umbrella",
               "football",
-              "camera"
+              "camera-v7c"
             ],
             "script": "Sara checked her bag before leaving for the mountains. She had already packed a hat and a bottle of water, and no rain was expected, so she did not need an umbrella. She left her football at home but remembered her camera for the scenery."
           },
@@ -815,9 +855,9 @@
             ],
             "answer": 1,
             "images": [
-              "sun",
+              "sun-v7c",
               "wind",
-              "cloud-rain"
+              "cloud-rain-v7c"
             ],
             "script": "The weather forecast shows a dry morning, with plenty of sunshine and almost no chance of rain. Strong winds are expected after lunch, however. The guide has decided to visit the exposed viewpoint early and move to the sheltered museum in the afternoon."
           },
@@ -851,31 +891,36 @@
             "stem": "The group travelled to Nizwa by bus.",
             "answer": true,
             "evidence": "We went to Nizwa for a day trip. Our bus left the school at half past seven, and the journey was comfortable.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "They visited the market before the craft workshop.",
             "answer": false,
             "evidence": "Not quite. The market was unusually crowded, so our guide suggested visiting the craft workshop before lunch instead.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Maha enjoyed learning how to make a small basket.",
             "answer": true,
             "evidence": "No, because the craftsperson showed us how to make a small basket, and we asked lots of questions. We visited the market later when it was quieter.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Maha remembered to bring her camera.",
             "answer": false,
             "evidence": "Water, comfortable shoes and a notebook. I had forgotten my camera, but my friend shared her photographs with me.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Maha advises travellers to allow time for changes.",
             "answer": true,
             "evidence": "Check opening times, leave enough time between activities and be ready to change your plans. You can still have an interesting journey even when something unexpected happens.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to Travel Talk. Maha, where did your school group travel last month?\nMaha: We went to Nizwa for a day trip. Our bus left the school at half past seven, and the journey was comfortable.\nInterviewer: What had you planned to see?\nMaha: We were going to visit the fort first, then walk around the traditional market. We also wanted to meet a local craftsperson.\nInterviewer: Did everything happen as planned?\nMaha: Not quite. The market was unusually crowded, so our guide suggested visiting the craft workshop before lunch instead.\nInterviewer: Was that a disappointment?\nMaha: No, because the craftsperson showed us how to make a small basket, and we asked lots of questions. We visited the market later when it was quieter.\nInterviewer: What did you take with you?\nMaha: Water, comfortable shoes and a notebook. I had forgotten my camera, but my friend shared her photographs with me.\nInterviewer: What advice would you give to another school group?\nMaha: Check opening times, leave enough time between activities and be ready to change your plans. You can still have an interesting journey even when something unexpected happens.",
@@ -900,7 +945,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "نستخدم المضارع البسيط leaves مع الجداول والمواعيد الثابتة للقطار، حتى لو كانت الرحلة في المستقبل.",
-            "ruleAr": "نستخدم المضارع البسيط leaves مع الجداول والمواعيد الثابتة للقطار، حتى لو كانت الرحلة في المستقبل."
+            "ruleAr": "نستخدم المضارع البسيط leaves مع الجداول والمواعيد الثابتة للقطار، حتى لو كانت الرحلة في المستقبل.",
+            "images": []
           },
           {
             "options": [
@@ -911,7 +957,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "صيغة الخطة المستقبلية هي am going to + فعل مجرد، لذلك I am going to bring.",
-            "ruleAr": "صيغة الخطة المستقبلية هي am going to + فعل مجرد، لذلك I am going to bring."
+            "ruleAr": "صيغة الخطة المستقبلية هي am going to + فعل مجرد، لذلك I am going to bring.",
+            "images": []
           },
           {
             "options": [
@@ -922,7 +969,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "المتحف opens at nine موعد ثابت، ويأتي الفعل مع s لأن museum مفرد.",
-            "ruleAr": "المتحف opens at nine موعد ثابت، ويأتي الفعل مع s لأن museum مفرد."
+            "ruleAr": "المتحف opens at nine موعد ثابت، ويأتي الفعل مع s لأن museum مفرد.",
+            "images": []
           },
           {
             "options": [
@@ -933,7 +981,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "timetable يعني جدول المواعيد، ونراجعه لمعرفة أوقات القطارات أو الرحلات.",
-            "meaningAr": "جدول المواعيد"
+            "meaningAr": "جدول المواعيد",
+            "images": []
           },
           {
             "options": [
@@ -944,7 +993,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "في الشرط الأول If it rains نستخدم will + فعل مجرد في النتيجة: we will take umbrellas.",
-            "ruleAr": "في الشرط الأول If it rains نستخدم will + فعل مجرد في النتيجة: we will take umbrellas."
+            "ruleAr": "في الشرط الأول If it rains نستخدم will + فعل مجرد في النتيجة: we will take umbrellas.",
+            "images": []
           },
           {
             "options": [
@@ -955,7 +1005,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "بعد thinks نستطيع استخدام will be للتوقع المستقبلي: the trip will be exciting.",
-            "ruleAr": "بعد thinks نستطيع استخدام will be للتوقع المستقبلي: the trip will be exciting."
+            "ruleAr": "بعد thinks نستطيع استخدام will be للتوقع المستقبلي: the trip will be exciting.",
+            "images": []
           },
           {
             "options": [
@@ -966,7 +1017,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "station تعني محطة القطار، وهي المكان الذي يجتمع فيه الطلاب لبدء رحلة القطار.",
-            "meaningAr": "محطة"
+            "meaningAr": "محطة",
+            "images": []
           },
           {
             "options": [
@@ -977,7 +1029,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "platform تعني رصيف القطار الذي يغادر منه القطار، وهو ما يبحث عنه المرشد داخل المحطة.",
-            "meaningAr": "رصيف القطار"
+            "meaningAr": "رصيف القطار",
+            "images": []
           },
           {
             "options": [
@@ -988,7 +1041,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "نستخدم are مع we في تركيب المستقبل be going to: We are going to visit.",
-            "ruleAr": "نستخدم are مع we في تركيب المستقبل be going to: We are going to visit."
+            "ruleAr": "نستخدم are مع we في تركيب المستقبل be going to: We are going to visit.",
+            "images": []
           },
           {
             "options": [
@@ -999,7 +1053,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "نستخدم will + الفعل المجرد للتعبير عن أمل يتعلق بالمستقبل: the journey will finish on time.",
-            "ruleAr": "نستخدم will + الفعل المجرد للتعبير عن أمل يتعلق بالمستقبل: the journey will finish on time."
+            "ruleAr": "نستخدم will + الفعل المجرد للتعبير عن أمل يتعلق بالمستقبل: the journey will finish on time.",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C."
@@ -1048,7 +1103,8 @@
               "the fort"
             ],
             "evidence": "Rania wanted to explore an old fort, while her younger brother hoped to see a waterfall.",
-            "explanationAr": "توضح الفقرة أن «an old fort»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «an old fort»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Why did the family change their route?",
@@ -1058,7 +1114,8 @@
               "road repairs"
             ],
             "evidence": "The shopkeeper explained that one road had been closed for repairs and suggested a safer road through a nearby valley.",
-            "explanationAr": "توضح الفقرة أن «one road was closed for repairs»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «one road was closed for repairs»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Who suggested a safer road?",
@@ -1068,7 +1125,8 @@
               "the shopkeeper"
             ],
             "evidence": "After an hour, the family reached a village where they stopped to ask a local shopkeeper about the best route.",
-            "explanationAr": "توضح الفقرة أن «a local shopkeeper»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a local shopkeeper»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did Rania buy at the craft exhibition?",
@@ -1077,7 +1135,8 @@
               "postcard"
             ],
             "evidence": "Rania watched an artist making colourful baskets and bought a postcard for her friend.",
-            "explanationAr": "توضح الفقرة أن «a postcard»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a postcard»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Why did her brother decide not to visit the waterfall?",
@@ -1087,7 +1146,8 @@
               "getting late"
             ],
             "evidence": "Her brother took several photographs but decided not to visit the waterfall because it was getting late.",
-            "explanationAr": "توضح الفقرة أن «it was getting late»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «it was getting late»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers."
@@ -1145,7 +1205,7 @@
               "drum"
             ],
             "images": [
-              "violin-stage-g7d",
+              "violin-stage-g7d-v7d",
               "flute-school-g7d",
               "hand-drum-g7d"
             ],
@@ -1227,31 +1287,36 @@
             "stem": "Huda's class presented a puppet show about a journey.",
             "answer": true,
             "evidence": "We prepared a puppet show based on a traditional journey through the mountains. Younger children helped us choose the characters, and our art teacher showed us how to make the puppets.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The pupils bought expensive new materials for their puppets.",
             "answer": false,
             "evidence": "No. Most puppets were made from clean cardboard boxes, old fabric and wooden sticks. We wanted the project to cost very little and avoid unnecessary waste.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Strong winds caused the performance to move indoors.",
             "answer": true,
             "evidence": "At first we chose the courtyard beside the old fort. Unfortunately, strong winds were forecast for that evening, so the library let us use its large activity room.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The children refused to help move the chairs.",
             "answer": false,
             "evidence": "Moving the stage took time, but the children helped carry the chairs. We practised the songs once more before the visitors arrived.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Some parents offered to help with another performance.",
             "answer": true,
             "evidence": "They laughed at the funny scenes and asked questions about the journey afterwards. Several parents offered to help with a second show next month.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to Community Stories. Huda, what special event did your class organise last month?\nHuda: We prepared a puppet show based on a traditional journey through the mountains. Younger children helped us choose the characters, and our art teacher showed us how to make the puppets.\nInterviewer: Did you buy expensive materials?\nHuda: No. Most puppets were made from clean cardboard boxes, old fabric and wooden sticks. We wanted the project to cost very little and avoid unnecessary waste.\nInterviewer: Where did you plan to perform?\nHuda: At first we chose the courtyard beside the old fort. Unfortunately, strong winds were forecast for that evening, so the library let us use its large activity room.\nInterviewer: Were the changes difficult?\nHuda: Moving the stage took time, but the children helped carry the chairs. We practised the songs once more before the visitors arrived.\nInterviewer: How did the audience react?\nHuda: They laughed at the funny scenes and asked questions about the journey afterwards. Several parents offered to help with a second show next month.\nInterviewer: What did your class learn?\nHuda: Working together and adapting our plan were just as important as acting on stage.",
@@ -1274,7 +1339,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "نستخدم المضارع البسيط leaves مع الجداول والمواعيد الثابتة للقطار، حتى لو كانت الرحلة في المستقبل.",
-            "ruleAr": "نستخدم المضارع البسيط leaves مع الجداول والمواعيد الثابتة للقطار، حتى لو كانت الرحلة في المستقبل."
+            "ruleAr": "نستخدم المضارع البسيط leaves مع الجداول والمواعيد الثابتة للقطار، حتى لو كانت الرحلة في المستقبل.",
+            "images": []
           },
           {
             "options": [
@@ -1285,7 +1351,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "صيغة الخطة المستقبلية هي am going to + فعل مجرد، لذلك I am going to bring.",
-            "ruleAr": "صيغة الخطة المستقبلية هي am going to + فعل مجرد، لذلك I am going to bring."
+            "ruleAr": "صيغة الخطة المستقبلية هي am going to + فعل مجرد، لذلك I am going to bring.",
+            "images": []
           },
           {
             "options": [
@@ -1296,7 +1363,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "المتحف opens at nine موعد ثابت، ويأتي الفعل مع s لأن museum مفرد.",
-            "ruleAr": "المتحف opens at nine موعد ثابت، ويأتي الفعل مع s لأن museum مفرد."
+            "ruleAr": "المتحف opens at nine موعد ثابت، ويأتي الفعل مع s لأن museum مفرد.",
+            "images": []
           },
           {
             "options": [
@@ -1307,7 +1375,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "timetable يعني جدول المواعيد، ونراجعه لمعرفة أوقات القطارات أو الرحلات.",
-            "meaningAr": "جدول المواعيد"
+            "meaningAr": "جدول المواعيد",
+            "images": []
           },
           {
             "options": [
@@ -1318,7 +1387,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "في الشرط الأول If it rains نستخدم will + فعل مجرد في النتيجة: we will take umbrellas.",
-            "ruleAr": "في الشرط الأول If it rains نستخدم will + فعل مجرد في النتيجة: we will take umbrellas."
+            "ruleAr": "في الشرط الأول If it rains نستخدم will + فعل مجرد في النتيجة: we will take umbrellas.",
+            "images": []
           },
           {
             "options": [
@@ -1329,7 +1399,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "بعد thinks نستطيع استخدام will be للتوقع المستقبلي: the trip will be exciting.",
-            "ruleAr": "بعد thinks نستطيع استخدام will be للتوقع المستقبلي: the trip will be exciting."
+            "ruleAr": "بعد thinks نستطيع استخدام will be للتوقع المستقبلي: the trip will be exciting.",
+            "images": []
           },
           {
             "options": [
@@ -1340,7 +1411,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "station تعني محطة القطار، وهي المكان الذي يجتمع فيه الطلاب لبدء رحلة القطار.",
-            "meaningAr": "محطة"
+            "meaningAr": "محطة",
+            "images": []
           },
           {
             "options": [
@@ -1351,7 +1423,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "platform تعني رصيف القطار الذي يغادر منه القطار، وهو ما يبحث عنه المرشد داخل المحطة.",
-            "meaningAr": "رصيف القطار"
+            "meaningAr": "رصيف القطار",
+            "images": []
           },
           {
             "options": [
@@ -1362,7 +1435,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "نستخدم are مع we في تركيب المستقبل be going to: We are going to visit.",
-            "ruleAr": "نستخدم are مع we في تركيب المستقبل be going to: We are going to visit."
+            "ruleAr": "نستخدم are مع we في تركيب المستقبل be going to: We are going to visit.",
+            "images": []
           },
           {
             "options": [
@@ -1373,7 +1447,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "نستخدم will + الفعل المجرد للتعبير عن أمل يتعلق بالمستقبل: the journey will finish on time.",
-            "ruleAr": "نستخدم will + الفعل المجرد للتعبير عن أمل يتعلق بالمستقبل: the journey will finish on time."
+            "ruleAr": "نستخدم will + الفعل المجرد للتعبير عن أمل يتعلق بالمستقبل: the journey will finish on time.",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C.",
@@ -1426,7 +1501,8 @@
               "because people get too close"
             ],
             "evidence": "She had expected to photograph every creature, but the ranger explained that wildlife often hides when people approach too closely.",
-            "explanationAr": "توضح الفقرة أن «people approach too closely»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «people approach too closely»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did the pupils find in the soft sand?",
@@ -1436,7 +1512,8 @@
               "tracks in the sand"
             ],
             "evidence": "Huda saw tracks in the soft sand and guessed that they belonged to a turtle.",
-            "explanationAr": "توضح الفقرة أن «tracks»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «tracks»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What material was tangled among the plants?",
@@ -1445,7 +1522,8 @@
               "plastic bag"
             ],
             "evidence": "Later, the pupils found a plastic bag tangled among the plants.",
-            "explanationAr": "توضح الفقرة أن «a plastic bag»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a plastic bag»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Where did the group watch birds drinking?",
@@ -1454,7 +1532,8 @@
               "shaded observation point"
             ],
             "evidence": "As the sun became hotter, the students moved to a shaded observation point.",
-            "explanationAr": "توضح الفقرة أن «a shaded observation point»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a shaded observation point»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did the class agree to bring on future visits?",
@@ -1463,7 +1542,8 @@
               "reusable water bottles"
             ],
             "evidence": "They agreed to bring reusable bottles on future visits and to remind visitors to stay on marked paths.",
-            "explanationAr": "توضح الفقرة أن «reusable bottles»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «reusable bottles»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers.",
@@ -1526,8 +1606,8 @@
             ],
             "answer": 1,
             "images": [
-              "sun",
-              "cloud-rain",
+              "sun-v8a",
+              "cloud-rain-v8a",
               "wind"
             ],
             "script": "Our class is visiting the nature reserve tomorrow, so I checked the forecast again. Yesterday it showed sunshine, and this morning someone mentioned strong winds. However, the latest forecast now predicts heavy rain in the afternoon. We should take waterproof jackets and follow our teacher's advice."
@@ -1556,8 +1636,8 @@
             ],
             "answer": 2,
             "images": [
-              "fish",
-              "bird",
+              "fish-v8a",
+              "bird-v8a",
               "turtle"
             ],
             "script": "On Friday, we saw birds flying above the beach and small fish swimming close to the rocks. Suddenly, my sister noticed a young turtle trapped in plastic. We called the rescue team, who carefully freed it and checked that it could swim safely again."
@@ -1572,8 +1652,8 @@
             "answer": 0,
             "images": [
               "trees",
-              "library",
-              "camera"
+              "library-v8a",
+              "camera-v8a"
             ],
             "script": "Some members of the eco-club wanted to take wildlife photographs, and others suggested visiting the library. The club leader said both ideas could wait. On Saturday, everyone will plant new trees beside the playground, where they can provide shade for younger children."
           },
@@ -1587,7 +1667,7 @@
             "answer": 2,
             "images": [
               "umbrella",
-              "backpack",
+              "backpack-v8a",
               "bottle-water"
             ],
             "script": "We are collecting rubbish from the beach on Thursday. Gloves and bags will be provided, and there is no need to bring an umbrella because the forecast is dry. You may bring a small backpack, but everyone must carry a reusable bottle of drinking water."
@@ -1607,31 +1687,36 @@
             "stem": "Hind explains why wadis can become dangerous during heavy rain.",
             "answer": true,
             "evidence": "Heavy rain can fill a dry wadi very quickly. The water may look shallow, but it can be strong enough to move a car.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Hind recommends driving through moving floodwater.",
             "answer": false,
             "evidence": "They should check official information, keep away from flooded roads and move to a safe place if advised. Nobody should try to cross flowing water.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Weather alerts can help families choose safe actions.",
             "answer": true,
             "evidence": "They should check official information, keep away from flooded roads and move to a safe place if advised. Nobody should try to cross flowing water.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Only adults are allowed to help prepare a school safety plan.",
             "answer": false,
             "evidence": "No. Young people can remind others to avoid danger, save water at home and take weather warnings seriously. Even small actions matter.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Students practised moving calmly to a safer place at school.",
             "answer": true,
             "evidence": "At our school, pupils helped make an emergency plan. We practised moving calmly to the upper floor and learned where the first-aid supplies were stored.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Today we are speaking to Hind, a young weather scientist, about staying safe during floods. Why do wadis sometimes become dangerous?\nHind: Heavy rain can fill a dry wadi very quickly. The water may look shallow, but it can be strong enough to move a car.\nInterviewer: What should families do when an alert arrives?\nHind: They should check official information, keep away from flooded roads and move to a safe place if advised. Nobody should try to cross flowing water.\nInterviewer: How can students prepare?\nHind: At our school, pupils helped make an emergency plan. We practised moving calmly to the upper floor and learned where the first-aid supplies were stored.\nInterviewer: Is safety only the responsibility of adults?\nHind: No. Young people can remind others to avoid danger, save water at home and take weather warnings seriously. Even small actions matter.\nInterviewer: What did you learn from the last exercise?\nHind: The most useful lesson was to prepare before a storm, not while the water is rising. Clear instructions helped everyone feel confident.",
@@ -1656,7 +1741,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "وجود last week يدل على حدث مكتمل في الماضي، لذلك نستعمل الماضي البسيط organised.",
-            "ruleAr": "وجود last week يدل على حدث مكتمل في الماضي، لذلك نستعمل الماضي البسيط organised."
+            "ruleAr": "وجود last week يدل على حدث مكتمل في الماضي، لذلك نستعمل الماضي البسيط organised.",
+            "images": []
           },
           {
             "options": [
@@ -1667,7 +1753,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "must فعل ناقص للتعبير عن الواجب، ويأتي بعده الفعل المجرد من دون to: must protect.",
-            "ruleAr": "must فعل ناقص للتعبير عن الواجب، ويأتي بعده الفعل المجرد من دون to: must protect."
+            "ruleAr": "must فعل ناقص للتعبير عن الواجب، ويأتي بعده الفعل المجرد من دون to: must protect.",
+            "images": []
           },
           {
             "options": [
@@ -1678,7 +1765,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "بعد told us نستخدم not to + verb للنهي: told us not to throw.",
-            "ruleAr": "بعد told us نستخدم not to + verb للنهي: told us not to throw."
+            "ruleAr": "بعد told us نستخدم not to + verb للنهي: told us not to throw.",
+            "images": []
           },
           {
             "options": [
@@ -1689,7 +1777,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "why أداة سؤال عن السبب: asked why plastic could harm turtles، بينما because تُستخدم غالبًا في الإجابة عن السبب.",
-            "ruleAr": "why أداة سؤال عن السبب: asked why plastic could harm turtles، بينما because تُستخدم غالبًا في الإجابة عن السبب."
+            "ruleAr": "why أداة سؤال عن السبب: asked why plastic could harm turtles، بينما because تُستخدم غالبًا في الإجابة عن السبب.",
+            "images": []
           },
           {
             "options": [
@@ -1700,7 +1789,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "recycled مواد أُعيد تدويرها؛ هنا نحتاج صفة قبل materials لتصف المواد المعاد تدويرها.",
-            "meaningAr": "مُعاد تدويرها"
+            "meaningAr": "مُعاد تدويرها",
+            "images": []
           },
           {
             "options": [
@@ -1711,7 +1801,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "reuse يعني إعادة استعمال الزجاجات. بعد how to يأتي الفعل المجرد reuse، لا reusing أو reused.",
-            "meaningAr": "يعيد الاستعمال"
+            "meaningAr": "يعيد الاستعمال",
+            "images": []
           },
           {
             "options": [
@@ -1722,7 +1813,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "drought يعني جفافًا، وهو نقص طويل في الأمطار قد يؤدي إلى شح المياه، لا فيضانًا أو إعصارًا.",
-            "meaningAr": "جفاف"
+            "meaningAr": "جفاف",
+            "images": []
           },
           {
             "options": [
@@ -1733,7 +1825,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "flood يعني فيضانًا، وهو ارتفاع المياه الذي يظهر في الصور بعد الأمطار الغزيرة.",
-            "meaningAr": "فيضان"
+            "meaningAr": "فيضان",
+            "images": []
           },
           {
             "options": [
@@ -1744,7 +1837,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "بعد should يأتي الفعل المجرد دون to: should switch off؛ للتعبير عن نصيحة.",
-            "ruleAr": "بعد should يأتي الفعل المجرد دون to: should switch off؛ للتعبير عن نصيحة."
+            "ruleAr": "بعد should يأتي الفعل المجرد دون to: should switch off؛ للتعبير عن نصيحة.",
+            "images": []
           },
           {
             "options": [
@@ -1755,7 +1849,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "renewable تعني متجددة، وهي صفة تصف energy مثل الطاقة الشمسية أو طاقة الرياح.",
-            "meaningAr": "متجددة"
+            "meaningAr": "متجددة",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C."
@@ -1803,7 +1898,8 @@
               "pieces of fishing line"
             ],
             "evidence": "However, a marine researcher showed them small pieces of fishing line hidden between the rocks.",
-            "explanationAr": "توضح الفقرة أن «fishing line»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «fishing line»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "How many plastic items did Mariam's group count on the first morning?",
@@ -1813,7 +1909,8 @@
               "thirty six"
             ],
             "evidence": "Mariam's group counted thirty-six plastic items on the first morning, but the researcher reminded them that a single day's figures could be misleading.",
-            "explanationAr": "عدّت مجموعة مريم 36 قطعة بلاستيكية في الصباح الأول، كما يذكر النص بوضوح."
+            "explanationAr": "عدّت مجموعة مريم 36 قطعة بلاستيكية في الصباح الأول، كما يذكر النص بوضوح.",
+            "images": []
           },
           {
             "stem": "Why did the team return to the beach more than once?",
@@ -1823,7 +1920,8 @@
               "one day's figures could be misleading"
             ],
             "evidence": "Mariam's group counted thirty-six plastic items on the first morning, but the researcher reminded them that a single day's figures could be misleading.",
-            "explanationAr": "عاد الفريق لأن نتائج يوم واحد قد تكون مضللة؛ لذلك كرروا الزيارة وجمعوا معلومات إضافية قبل استخلاص النتائج."
+            "explanationAr": "عاد الفريق لأن نتائج يوم واحد قد تكون مضللة؛ لذلك كرروا الزيارة وجمعوا معلومات إضافية قبل استخلاص النتائج.",
+            "images": []
           },
           {
             "stem": "What change did the council agree to try?",
@@ -1833,7 +1931,8 @@
               "adding recycling points"
             ],
             "evidence": "Instead of blaming visitors, the students suggested adding labelled recycling points at the entrance.",
-            "explanationAr": "توضح الفقرة أن «labelled recycling points»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «labelled recycling points»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did Mariam ask younger pupils to continue doing?",
@@ -1842,7 +1941,8 @@
               "collect data"
             ],
             "evidence": "She presented the results at school and asked younger pupils to continue collecting data.",
-            "explanationAr": "توضح الفقرة أن «collecting data»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «collecting data»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers."
@@ -2006,31 +2106,36 @@
             "stem": "Faris went camping with trained instructors.",
             "answer": true,
             "evidence": "We went to a mountain campsite with two trained instructors. I had packed everything the night before, but I still forgot my torch.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "He remembered to pack his own torch.",
             "answer": false,
             "evidence": "We went to a mountain campsite with two trained instructors. I had packed everything the night before, but I still forgot my torch.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "The group was told to keep away from the edge of a narrow path.",
             "answer": true,
             "evidence": "We crossed a narrow path in the afternoon. The wind became stronger, so the leader told us to move slowly and keep a safe distance from the edge.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The students continued walking despite the stronger wind.",
             "answer": false,
             "evidence": "No. We changed our plans, returned to the campsite and cooked dinner together. The next morning, the weather was calmer, and we watched the sunrise.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Faris thinks preparation is important for adventure activities.",
             "answer": true,
             "evidence": "Definitely. I learned that being prepared is more important than being brave. You should always listen to experienced guides and check the forecast before you travel.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to Adventure Hour. Faris, tell us about your first overnight camping trip.\nFaris: We went to a mountain campsite with two trained instructors. I had packed everything the night before, but I still forgot my torch.\nInterviewer: Did that cause a problem?\nFaris: Not really. My friend had brought a spare one, and we checked the equipment together before setting off. The instructors reminded us never to walk away from the group by ourselves.\nInterviewer: What was the most difficult activity?\nFaris: We crossed a narrow path in the afternoon. The wind became stronger, so the leader told us to move slowly and keep a safe distance from the edge.\nInterviewer: Did the bad weather spoil the whole trip?\nFaris: No. We changed our plans, returned to the campsite and cooked dinner together. The next morning, the weather was calmer, and we watched the sunrise.\nInterviewer: Would you go again?\nFaris: Definitely. I learned that being prepared is more important than being brave. You should always listen to experienced guides and check the forecast before you travel.",
@@ -2055,7 +2160,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "نستخدم had + التصريف الثالث في الماضي التام: had checked، للدلالة على أن فحص الطقس سبق الرحلة.",
-            "ruleAr": "نستخدم had + التصريف الثالث في الماضي التام: had checked، للدلالة على أن فحص الطقس سبق الرحلة."
+            "ruleAr": "نستخدم had + التصريف الثالث في الماضي التام: had checked، للدلالة على أن فحص الطقس سبق الرحلة.",
+            "images": []
           },
           {
             "options": [
@@ -2066,7 +2172,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "We had packed تعني أننا جهزنا الخوذ قبل وصول الحافلة؛ الفعل حدث قبل حدث آخر في الماضي.",
-            "ruleAr": "We had packed تعني أننا جهزنا الخوذ قبل وصول الحافلة؛ الفعل حدث قبل حدث آخر في الماضي."
+            "ruleAr": "We had packed تعني أننا جهزنا الخوذ قبل وصول الحافلة؛ الفعل حدث قبل حدث آخر في الماضي.",
+            "images": []
           },
           {
             "options": [
@@ -2077,7 +2184,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "rock climbing اسم نشاط تسلق الصخور، وهو التعبير الصحيح، لا rocks climbing ولا rock climb في هذا الموضع.",
-            "meaningAr": "تسلق الصخور"
+            "meaningAr": "تسلق الصخور",
+            "images": []
           },
           {
             "options": [
@@ -2088,7 +2196,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "valley يعني واديًا، وهو مسار طبيعي يمر عبر الجبال، بخلاف receipt أو customer.",
-            "meaningAr": "وادٍ"
+            "meaningAr": "وادٍ",
+            "images": []
           },
           {
             "options": [
@@ -2099,7 +2208,8 @@
             "answer": 2,
             "topicType": "grammar",
             "explanationAr": "نستخدم ourselves لأن الفاعل us/we يشير إلى جماعة تشمل المتكلم: protect ourselves.",
-            "ruleAr": "نستخدم ourselves لأن الفاعل us/we يشير إلى جماعة تشمل المتكلم: protect ourselves."
+            "ruleAr": "نستخدم ourselves لأن الفاعل us/we يشير إلى جماعة تشمل المتكلم: protect ourselves.",
+            "images": []
           },
           {
             "options": [
@@ -2110,7 +2220,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "himself ضمير انعكاسي يعود على student المفرد المذكر: hurt himself.",
-            "ruleAr": "himself ضمير انعكاسي يعود على student المفرد المذكر: hurt himself."
+            "ruleAr": "himself ضمير انعكاسي يعود على student المفرد المذكر: hurt himself.",
+            "images": []
           },
           {
             "options": [
@@ -2121,7 +2232,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "By lunchtime يدل على وقت اكتمل الفعل قبله، لذا نستخدم had reached في الماضي التام.",
-            "ruleAr": "By lunchtime يدل على وقت اكتمل الفعل قبله، لذا نستخدم had reached في الماضي التام."
+            "ruleAr": "By lunchtime يدل على وقت اكتمل الفعل قبله، لذا نستخدم had reached في الماضي التام.",
+            "images": []
           },
           {
             "options": [
@@ -2132,7 +2244,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "tide يعني المدّ البحري أو مستوى ارتفاع مياه البحر، ولذلك توصف موجة المد بأنها high.",
-            "meaningAr": "المدّ"
+            "meaningAr": "المدّ",
+            "images": []
           },
           {
             "options": [
@@ -2143,7 +2256,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "but تربط بين فكرتين مختلفتين: الاستمتاع بالمناظر مع اتباع تعليمات السلامة.",
-            "ruleAr": "but تربط بين فكرتين مختلفتين: الاستمتاع بالمناظر مع اتباع تعليمات السلامة."
+            "ruleAr": "but تربط بين فكرتين مختلفتين: الاستمتاع بالمناظر مع اتباع تعليمات السلامة.",
+            "images": []
           },
           {
             "options": [
@@ -2154,7 +2268,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "ourselves ضمير انعكاسي يعود على الجميع «نحن» ويؤكد أننا أتممنا الرحلة بأنفسنا.",
-            "ruleAr": "ourselves ضمير انعكاسي يعود على الجميع «نحن» ويؤكد أننا أتممنا الرحلة بأنفسنا."
+            "ruleAr": "ourselves ضمير انعكاسي يعود على الجميع «نحن» ويؤكد أننا أتممنا الرحلة بأنفسنا.",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C."
@@ -2202,7 +2317,8 @@
               "flat roads"
             ],
             "evidence": "He had ridden on flat roads many times, but he had never explored a rocky mountain track.",
-            "explanationAr": "توضح الفقرة أن «on flat roads»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «on flat roads»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What had Hamad forgotten to fill?",
@@ -2211,7 +2327,8 @@
               "water bottle"
             ],
             "evidence": "Hamad realised that he had forgotten to fill his water bottle, so he returned to the tent while the others waited.",
-            "explanationAr": "توضح الفقرة أن «his water bottle»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «his water bottle»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What caused his front wheel to slip?",
@@ -2220,7 +2337,8 @@
               "stones on the path"
             ],
             "evidence": "Hamad tried to overtake another rider, but his front wheel slipped on loose stones.",
-            "explanationAr": "توضح الفقرة أن «loose stones»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «loose stones»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Where did the cyclists stop at midday?",
@@ -2229,7 +2347,8 @@
               "shaded rest area"
             ],
             "evidence": "At midday, the cyclists reached a shaded rest area.",
-            "explanationAr": "توضح الفقرة أن «a shaded rest area»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a shaded rest area»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did Hamad decide to practise after the trip?",
@@ -2238,7 +2357,8 @@
               "balance"
             ],
             "evidence": "He decided to practise his balance and learn more about mountain safety before attempting a harder route.",
-            "explanationAr": "توضح الفقرة أن «his balance»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «his balance»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers."
@@ -2402,31 +2522,36 @@
             "stem": "Dana wanted to save money for a second-hand bicycle.",
             "answer": true,
             "evidence": "Each pupil chose a personal goal and recorded spending for four weeks. I wanted to save for a second-hand bicycle, while my friend hoped to buy a tablet.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "The teacher told pupils not to record small purchases.",
             "answer": false,
             "evidence": "No. I often bought snacks without checking how much I had left. Our teacher suggested writing down every purchase before deciding whether it was necessary.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "The class learned why receipts can be useful.",
             "answer": true,
             "evidence": "We compared prices at several shops and learned to keep receipts. One student exchanged a damaged item rather than throwing it away. We also discovered that buying something on sale does not always mean saving money.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Dana immediately bought a bicycle without checking it.",
             "answer": false,
             "evidence": "I had saved enough for the bicycle, but I decided to wait until I could check its condition carefully. Some students donated part of their savings to a local charity.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Some pupils donated money to a local charity.",
             "answer": true,
             "evidence": "I had saved enough for the bicycle, but I decided to wait until I could check its condition carefully. Some students donated part of their savings to a local charity.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to Money Matters. Dana, your class recently tried a saving challenge. How did it work?\nDana: Each pupil chose a personal goal and recorded spending for four weeks. I wanted to save for a second-hand bicycle, while my friend hoped to buy a tablet.\nInterviewer: Was saving easy at first?\nDana: No. I often bought snacks without checking how much I had left. Our teacher suggested writing down every purchase before deciding whether it was necessary.\nInterviewer: Did the class learn anything about shopping?\nDana: We compared prices at several shops and learned to keep receipts. One student exchanged a damaged item rather than throwing it away. We also discovered that buying something on sale does not always mean saving money.\nInterviewer: What happened at the end?\nDana: I had saved enough for the bicycle, but I decided to wait until I could check its condition carefully. Some students donated part of their savings to a local charity.\nInterviewer: What advice would you give younger pupils?\nDana: Choose a realistic goal, compare prices and think before you buy. A little patience can make your money go much further.",
@@ -2451,7 +2576,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "customer هو الزبون الذي اشترى المنتج وله حق السؤال عن استرجاع المال إذا كان المنتج تالفًا.",
-            "meaningAr": "زبون"
+            "meaningAr": "زبون",
+            "images": []
           },
           {
             "options": [
@@ -2462,7 +2588,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "refund يعني استرجاع المال المدفوع عند إعادة منتج، لا sunrise أو valley.",
-            "meaningAr": "استرداد المال"
+            "meaningAr": "استرداد المال",
+            "images": []
           },
           {
             "options": [
@@ -2473,7 +2600,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "receipt هي فاتورة/إيصال الشراء، وتُحفظ لإثبات الدفع عند الإرجاع.",
-            "meaningAr": "إيصال الشراء"
+            "meaningAr": "إيصال الشراء",
+            "images": []
           },
           {
             "options": [
@@ -2484,7 +2612,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "الجملة شرط أول: if + مضارع بسيط، ومع people نستخدم manage دون s، ثم will في النتيجة.",
-            "ruleAr": "الجملة شرط أول: if + مضارع بسيط، ومع people نستخدم manage دون s، ثم will في النتيجة."
+            "ruleAr": "الجملة شرط أول: if + مضارع بسيط، ومع people نستخدم manage دون s، ثم will في النتيجة.",
+            "images": []
           },
           {
             "options": [
@@ -2495,7 +2624,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "second-hand صفة تعني مستعملًا، وتأتي قبل books لتصف الكتب التي ليست جديدة.",
-            "meaningAr": "مستعمل"
+            "meaningAr": "مستعمل",
+            "images": []
           },
           {
             "options": [
@@ -2506,7 +2636,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "في الشرط الثاني نستخدم if + past simple: if he had more money، ثم would + الفعل المجرد.",
-            "ruleAr": "في الشرط الثاني نستخدم if + past simple: if he had more money، ثم would + الفعل المجرد."
+            "ruleAr": "في الشرط الثاني نستخدم if + past simple: if he had more money، ثم would + الفعل المجرد.",
+            "images": []
           },
           {
             "options": [
@@ -2517,7 +2648,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "would do تُستخدم في السؤال غير المباشر عن موقف افتراضي: what she would do if she won.",
-            "ruleAr": "would do تُستخدم في السؤال غير المباشر عن موقف افتراضي: what she would do if she won."
+            "ruleAr": "would do تُستخدم في السؤال غير المباشر عن موقف افتراضي: what she would do if she won.",
+            "images": []
           },
           {
             "options": [
@@ -2528,7 +2660,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "card هنا بطاقة بنكية تساعد على الدفع إلكترونيًا: bank card.",
-            "meaningAr": "بطاقة"
+            "meaningAr": "بطاقة",
+            "images": []
           },
           {
             "options": [
@@ -2539,7 +2672,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "prices فاعل جمع، ومع usually نستخدم المضارع البسيط fall دون s، أي تنخفض الأسعار عادة.",
-            "ruleAr": "prices فاعل جمع، ومع usually نستخدم المضارع البسيط fall دون s، أي تنخفض الأسعار عادة."
+            "ruleAr": "prices فاعل جمع، ومع usually نستخدم المضارع البسيط fall دون s، أي تنخفض الأسعار عادة.",
+            "images": []
           },
           {
             "options": [
@@ -2550,7 +2684,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "في الشرط الثاني: If I found ... I would return it؛ نستخدم would + الفعل المجرد للحديث عن موقف افتراضي.",
-            "ruleAr": "في الشرط الثاني: If I found ... I would return it؛ نستخدم would + الفعل المجرد للحديث عن موقف افتراضي."
+            "ruleAr": "في الشرط الثاني: If I found ... I would return it؛ نستخدم would + الفعل المجرد للحديث عن موقف افتراضي.",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C."
@@ -2598,7 +2733,8 @@
               "camera"
             ],
             "evidence": "For several months, Reem had wanted to buy a camera.",
-            "explanationAr": "توضح الفقرة أن «a camera»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a camera»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Who suggested comparing prices?",
@@ -2608,7 +2744,8 @@
               "her brother"
             ],
             "evidence": "Her older brother suggested comparing prices before making a decision.",
-            "explanationAr": "توضح الفقرة أن «her older brother»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «her older brother»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What problem did the second-hand camera have?",
@@ -2618,7 +2755,8 @@
               "loose button"
             ],
             "evidence": "One button was loose, so Reem asked how much a repair would cost.",
-            "explanationAr": "توضح الفقرة أن «a loose button»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a loose button»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Whose camera did Reem borrow for the exhibition?",
@@ -2628,7 +2766,8 @@
               "cousin's camera"
             ],
             "evidence": "She enjoyed taking photographs with her phone, but her cousin owned a camera that could produce clearer pictures.",
-            "explanationAr": "توضح الفقرة أن «her cousin's camera»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «her cousin's camera»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did Reem learn from the experience?",
@@ -2639,7 +2778,8 @@
               "waiting and asking questions helped"
             ],
             "evidence": "She realised that waiting and asking questions had helped her make a better decision.",
-            "explanationAr": "تعلمت ريم أن التريث وطرح الأسئلة ساعداها على اتخاذ قرار أفضل بدل التسرع في الشراء."
+            "explanationAr": "تعلمت ريم أن التريث وطرح الأسئلة ساعداها على اتخاذ قرار أفضل بدل التسرع في الشراء.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers."
@@ -2805,31 +2945,36 @@
             "stem": "Sam's class held the swap day at a community centre.",
             "answer": true,
             "evidence": "We held a swap day at the community centre. Families brought useful things they no longer needed, including books, school bags and sports equipment.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Families had to pay money to exchange items.",
             "answer": false,
             "evidence": "Not at all. We wanted to show that an item can be useful to someone else without being thrown away. Nobody paid money to exchange an item.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Volunteers checked the condition and safety of items.",
             "answer": true,
             "evidence": "We asked everyone to clean their items first and write a small label explaining their condition. Volunteers checked that the equipment was safe before placing it on the tables.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           },
           {
             "stem": "Fewer people came than the organisers expected.",
             "answer": false,
             "evidence": "We expected about thirty visitors, but more than sixty arrived. At first there were long queues, so our teacher opened a second table and two classmates helped record exchanges.",
-            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt."
+            "explanation": "The statement contradicts the speaker's information. The correct detail is shown in the transcript excerpt.",
+            "images": []
           },
           {
             "stem": "Suitable remaining items were donated with their owners' permission.",
             "answer": true,
             "evidence": "With permission from their owners, we gave suitable items to a local charity. We kept damaged items out of the donation boxes.",
-            "explanation": "The statement matches the information given by the speaker."
+            "explanation": "The statement matches the information given by the speaker.",
+            "images": []
           }
         ],
         "script": "Interviewer: Welcome to Better Choices. Sam, can you explain the event your class organised last Saturday?\nSam: We held a swap day at the community centre. Families brought useful things they no longer needed, including books, school bags and sports equipment.\nInterviewer: Was the idea to encourage people to buy more new products?\nSam: Not at all. We wanted to show that an item can be useful to someone else without being thrown away. Nobody paid money to exchange an item.\nInterviewer: How did you keep the event organised?\nSam: We asked everyone to clean their items first and write a small label explaining their condition. Volunteers checked that the equipment was safe before placing it on the tables.\nInterviewer: Did everything go as planned?\nSam: We expected about thirty visitors, but more than sixty arrived. At first there were long queues, so our teacher opened a second table and two classmates helped record exchanges.\nInterviewer: What happened to the things that remained?\nSam: With permission from their owners, we gave suitable items to a local charity. We kept damaged items out of the donation boxes.\nInterviewer: What is the next step?\nSam: We will review the feedback at our club meeting. We have not decided whether to repeat the event next term.",
@@ -2852,7 +2997,8 @@
             "answer": 0,
             "topicType": "vocabulary",
             "explanationAr": "customer هو الزبون الذي اشترى المنتج وله حق السؤال عن استرجاع المال إذا كان المنتج تالفًا.",
-            "meaningAr": "زبون"
+            "meaningAr": "زبون",
+            "images": []
           },
           {
             "options": [
@@ -2863,7 +3009,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "refund يعني استرجاع المال المدفوع عند إعادة منتج، لا sunrise أو valley.",
-            "meaningAr": "استرداد المال"
+            "meaningAr": "استرداد المال",
+            "images": []
           },
           {
             "options": [
@@ -2874,7 +3021,8 @@
             "answer": 1,
             "topicType": "vocabulary",
             "explanationAr": "receipt هي فاتورة/إيصال الشراء، وتُحفظ لإثبات الدفع عند الإرجاع.",
-            "meaningAr": "إيصال الشراء"
+            "meaningAr": "إيصال الشراء",
+            "images": []
           },
           {
             "options": [
@@ -2885,7 +3033,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "الجملة شرط أول: if + مضارع بسيط، ومع people نستخدم manage دون s، ثم will في النتيجة.",
-            "ruleAr": "الجملة شرط أول: if + مضارع بسيط، ومع people نستخدم manage دون s، ثم will في النتيجة."
+            "ruleAr": "الجملة شرط أول: if + مضارع بسيط، ومع people نستخدم manage دون s، ثم will في النتيجة.",
+            "images": []
           },
           {
             "options": [
@@ -2896,7 +3045,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "second-hand صفة تعني مستعملًا، وتأتي قبل books لتصف الكتب التي ليست جديدة.",
-            "meaningAr": "مستعمل"
+            "meaningAr": "مستعمل",
+            "images": []
           },
           {
             "options": [
@@ -2907,7 +3057,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "في الشرط الثاني نستخدم if + past simple: if he had more money، ثم would + الفعل المجرد.",
-            "ruleAr": "في الشرط الثاني نستخدم if + past simple: if he had more money، ثم would + الفعل المجرد."
+            "ruleAr": "في الشرط الثاني نستخدم if + past simple: if he had more money، ثم would + الفعل المجرد.",
+            "images": []
           },
           {
             "options": [
@@ -2918,7 +3069,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "would do تُستخدم في السؤال غير المباشر عن موقف افتراضي: what she would do if she won.",
-            "ruleAr": "would do تُستخدم في السؤال غير المباشر عن موقف افتراضي: what she would do if she won."
+            "ruleAr": "would do تُستخدم في السؤال غير المباشر عن موقف افتراضي: what she would do if she won.",
+            "images": []
           },
           {
             "options": [
@@ -2929,7 +3081,8 @@
             "answer": 2,
             "topicType": "vocabulary",
             "explanationAr": "card هنا بطاقة بنكية تساعد على الدفع إلكترونيًا: bank card.",
-            "meaningAr": "بطاقة"
+            "meaningAr": "بطاقة",
+            "images": []
           },
           {
             "options": [
@@ -2940,7 +3093,8 @@
             "answer": 1,
             "topicType": "grammar",
             "explanationAr": "prices فاعل جمع، ومع usually نستخدم المضارع البسيط fall دون s، أي تنخفض الأسعار عادة.",
-            "ruleAr": "prices فاعل جمع، ومع usually نستخدم المضارع البسيط fall دون s، أي تنخفض الأسعار عادة."
+            "ruleAr": "prices فاعل جمع، ومع usually نستخدم المضارع البسيط fall دون s، أي تنخفض الأسعار عادة.",
+            "images": []
           },
           {
             "options": [
@@ -2951,7 +3105,8 @@
             "answer": 0,
             "topicType": "grammar",
             "explanationAr": "في الشرط الثاني: If I found ... I would return it؛ نستخدم would + الفعل المجرد للحديث عن موقف افتراضي.",
-            "ruleAr": "في الشرط الثاني: If I found ... I would return it؛ نستخدم would + الفعل المجرد للحديث عن موقف افتراضي."
+            "ruleAr": "في الشرط الثاني: If I found ... I would return it؛ نستخدم would + الفعل المجرد للحديث عن موقف افتراضي.",
+            "images": []
           }
         ],
         "instructions": "Read the text. For each gap (1–10), choose the correct option A, B or C.",
@@ -3003,7 +3158,8 @@
               "flat roads"
             ],
             "evidence": "He had ridden on flat roads many times, but he had never explored a rocky mountain track.",
-            "explanationAr": "توضح الفقرة أن «on flat roads»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «on flat roads»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What had Hamad forgotten to fill?",
@@ -3012,7 +3168,8 @@
               "water bottle"
             ],
             "evidence": "Hamad realised that he had forgotten to fill his water bottle, so he returned to the tent while the others waited.",
-            "explanationAr": "توضح الفقرة أن «his water bottle»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «his water bottle»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What caused his front wheel to slip?",
@@ -3021,7 +3178,8 @@
               "stones on the path"
             ],
             "evidence": "Hamad tried to overtake another rider, but his front wheel slipped on loose stones.",
-            "explanationAr": "توضح الفقرة أن «loose stones»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «loose stones»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "Where did the cyclists stop at midday?",
@@ -3030,7 +3188,8 @@
               "shaded rest area"
             ],
             "evidence": "At midday, the cyclists reached a shaded rest area.",
-            "explanationAr": "توضح الفقرة أن «a shaded rest area»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «a shaded rest area»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           },
           {
             "stem": "What did Hamad decide to practise after the trip?",
@@ -3039,7 +3198,8 @@
               "balance"
             ],
             "evidence": "He decided to practise his balance and learn more about mountain safety before attempting a harder route.",
-            "explanationAr": "توضح الفقرة أن «his balance»، وهي المعلومة التي تجيب مباشرة عن السؤال."
+            "explanationAr": "توضح الفقرة أن «his balance»، وهي المعلومة التي تجيب مباشرة عن السؤال.",
+            "images": []
           }
         ],
         "instructions": "Read the narrative. Answer questions 1–5 in SHORT answers.",
