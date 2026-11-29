@@ -406,7 +406,13 @@
         }
       ],
       "audio": "audio/g5-b-listening-1.mp3",
-      "unitTheme": "Then and Now"
+      "unitTheme": "Then and Now",
+      "pictureFiles": {
+        "bicycle": "bicycle-v5b",
+        "book": "book-v5b",
+        "bus": "bus-v5b",
+        "camera": "camera-v5b"
+      }
     },
     {
       "id": "g5-b-listening-2",
@@ -529,7 +535,12 @@
           "explanationAr": "الصورة تمثّل «market»؛ مكان تُباع فيه البضائع. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة."
         }
       ],
-      "unitTheme": "Then and now"
+      "unitTheme": "Then and now",
+      "pictureFiles": {
+        "computer": "computer-v5b",
+        "kite": "kite-v5b",
+        "library": "library-v5b"
+      }
     },
     {
       "id": "g5-b-grammar",
@@ -636,7 +647,12 @@
           "answer": 2
         }
       ],
-      "unitTheme": "Then and now"
+      "unitTheme": "Then and now",
+      "pictureFiles": {
+        "gift": "gift-v5b",
+        "museum": "museum-v5b",
+        "park": "park-v5b"
+      }
     },
     {
       "id": "g5-b-reading-2",
@@ -882,7 +898,13 @@
           "explanationAr": "الصورة تمثّل «beach»؛ مكان رملي بجانب البحر. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة."
         }
       ],
-      "unitTheme": "Let’s explore!"
+      "unitTheme": "Let’s explore!",
+      "pictureFiles": {
+        "camera": "camera-v5c",
+        "clock": "clock-v5c",
+        "computer": "computer-v5c",
+        "robot": "robot-v5c"
+      }
     },
     {
       "id": "g5-c-grammar",
@@ -989,7 +1011,13 @@
           "answer": 2
         }
       ],
-      "unitTheme": "Let’s explore!"
+      "unitTheme": "Let’s explore!",
+      "pictureFiles": {
+        "boat": "boat-v5c",
+        "bridge": "bridge-v5c",
+        "library": "library-v5c",
+        "museum": "museum-v5c"
+      }
     },
     {
       "id": "g5-c-reading-2",
@@ -1112,7 +1140,13 @@
         }
       ],
       "audio": "audio/g5-d-listening-1.mp3",
-      "unitTheme": "Off to the Shops"
+      "unitTheme": "Off to the Shops",
+      "pictureFiles": {
+        "book": "book-v5d",
+        "cake": "cake-v5d",
+        "gift": "gift-v5d",
+        "market": "market-v5d"
+      }
     },
     {
       "id": "g5-d-listening-2",
@@ -1235,7 +1269,13 @@
           "explanationAr": "الصورة تمثّل «paintbrush»؛ تُستخدم للرسم بالألوان. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة."
         }
       ],
-      "unitTheme": "Off to the shops"
+      "unitTheme": "Off to the shops",
+      "pictureFiles": {
+        "bicycle": "bicycle-v5d",
+        "camera": "camera-v5d",
+        "clock": "clock-v5d",
+        "paintbrush": "paintbrush-v5d"
+      }
     },
     {
       "id": "g5-d-grammar",
@@ -1342,7 +1382,14 @@
           "answer": 2
         }
       ],
-      "unitTheme": "Off to the shops"
+      "unitTheme": "Off to the shops",
+      "pictureFiles": {
+        "computer": "computer-v5d",
+        "drum": "drum-v5d",
+        "kite": "kite-v5d",
+        "piano": "piano-v5d",
+        "robot": "robot-v5d"
+      }
     },
     {
       "id": "g5-d-reading-2",
@@ -1465,7 +1512,14 @@
         }
       ],
       "audio": "audio/g6-a-listening-1.mp3",
-      "unitTheme": "Free-time Fun"
+      "unitTheme": "Free-time Fun",
+      "pictureFiles": {
+        "bicycle": "bicycle-v6a",
+        "drum": "drum-v6a",
+        "kite": "kite-v6a",
+        "paintbrush": "paintbrush-v6a",
+        "piano": "piano-v6a"
+      }
     },
     {
       "id": "g6-a-listening-2",
@@ -1580,7 +1634,14 @@
           "explanationAr": "الصورة تمثّل «clock»؛ تُستخدم لمعرفة الوقت. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة."
         }
       ],
-      "unitTheme": "Free-time fun"
+      "unitTheme": "Free-time fun",
+      "pictureFiles": {
+        "boat": "boat-v6a",
+        "book": "book-v6a",
+        "camera": "camera-v6a",
+        "clock": "clock-v6a",
+        "gift": "gift-v6a"
+      }
     },
     {
       "id": "g6-a-grammar",
@@ -1757,7 +1818,12 @@
         "park",
         "beach",
         "bus"
-      ]
+      ],
+      "pictureFiles": {
+        "beach": "beach-v6a",
+        "bus": "bus-v6a",
+        "park": "park-v6a"
+      }
     },
     {
       "id": "g6-a-writing-2",
@@ -1818,7 +1884,14 @@
         }
       ],
       "audio": "audio/g6-b-listening-1.mp3",
-      "unitTheme": "Technology"
+      "unitTheme": "Technology",
+      "pictureFiles": {
+        "book": "book-v6b",
+        "bus": "bus-v6b",
+        "camera": "camera-v6b",
+        "computer": "computer-v6b",
+        "robot": "robot-v6b"
+      }
     },
     {
       "id": "g6-b-listening-2",
@@ -1933,7 +2006,14 @@
           "explanationAr": "الصورة تمثّل «planet»؛ جرم سماوي يدور حول نجم. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة."
         }
       ],
-      "unitTheme": "Technology"
+      "unitTheme": "Technology",
+      "pictureFiles": {
+        "moon": "moon-v6b",
+        "planet": "planet-v6b",
+        "rocket": "rocket-v6b",
+        "satellite": "satellite-v6b",
+        "telescope": "telescope-v6b"
+      }
     },
     {
       "id": "g6-b-grammar",
@@ -2110,7 +2190,10 @@
         "recycling-station",
         "magnifying-leaf",
         "library"
-      ]
+      ],
+      "pictureFiles": {
+        "library": "library-v6b"
+      }
     },
     {
       "id": "g6-b-writing-2",
@@ -2171,7 +2254,14 @@
         }
       ],
       "audio": "audio/g6-c-listening-1.mp3",
-      "unitTheme": "Places"
+      "unitTheme": "Places",
+      "pictureFiles": {
+        "beach": "beach-v6c",
+        "library": "library-v6c",
+        "market": "market-v6c",
+        "museum": "museum-v6c",
+        "park": "park-v6c"
+      }
     },
     {
       "id": "g6-c-listening-2",
@@ -2286,7 +2376,14 @@
           "explanationAr": "الصورة تمثّل «bicycle»؛ نركب الدراجة في التنقل والرياضة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة."
         }
       ],
-      "unitTheme": "Places"
+      "unitTheme": "Places",
+      "pictureFiles": {
+        "bicycle": "bicycle-v6c",
+        "bridge": "bridge-v6c",
+        "bus": "bus-v6c",
+        "clock": "clock-v6c",
+        "computer": "computer-v6c"
+      }
     },
     {
       "id": "g6-c-grammar",
@@ -2463,7 +2560,10 @@
         "boat",
         "mountain",
         "backpack"
-      ]
+      ],
+      "pictureFiles": {
+        "boat": "boat-v6c"
+      }
     },
     {
       "id": "g6-c-writing-2",
@@ -2525,7 +2625,12 @@
         "studio-microphone"
       ],
       "unitTheme": "Comprehensive practice — technology, local places and free time",
-      "title": "Listening 1 · Match five different texts to pictures"
+      "title": "Listening 1 · Match five different texts to pictures",
+      "pictureFiles": {
+        "compass-hiking": "compass-hiking-v6d",
+        "magnifying-leaf": "magnifying-leaf-v6d",
+        "recycling-station": "recycling-station-v6d"
+      }
     },
     {
       "id": "g6-d-listening-2",
@@ -2644,7 +2749,14 @@
       "sourceModel": "C",
       "sourceActivityId": "g6-c-vocabulary",
       "mediaId": "g6-c-vocabulary",
-      "unitTheme": "Comprehensive semester review"
+      "unitTheme": "Comprehensive semester review",
+      "pictureFiles": {
+        "clinic": "clinic-v6d",
+        "library": "library-v6d",
+        "market": "market-v6d",
+        "museum": "museum-v6d",
+        "park": "park-v6d"
+      }
     },
     {
       "id": "g6-d-grammar",
@@ -2824,7 +2936,12 @@
       ],
       "sourceModel": "C",
       "sourceActivityId": "g6-c-writing-1",
-      "mediaId": "g6-c-writing-1"
+      "mediaId": "g6-c-writing-1",
+      "pictureFiles": {
+        "beach": "beach-v6d",
+        "boat": "boat-v6d",
+        "bridge": "bridge-v6d"
+      }
     },
     {
       "id": "g6-d-writing-2",
