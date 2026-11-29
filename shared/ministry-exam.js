@@ -1,13 +1,17 @@
 /* Ministry-style interactive exam engine (My Exams).
-   Renders the 9-section Grade 12 paper as paged sheets mirroring the
-   official diploma paper, with clickable bubbles, writable lines,
+   Renders the 9-section diploma paper (Grades 11-12) as paged sheets mirroring
+   the official paper, with clickable bubbles, writable lines,
    a paged navigation bar, countdown timer and objective marking. */
 (function (g) {
 'use strict';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const SESSION_HDR = "Diploma, English 'Core', Semester One - First Session";
-const YEAR = '2026/2027';
+let SESSION_HDR = "Diploma, English 'Core', Semester One - First Session";
+let YEAR = '2026/2027';
+let DURATION_AR = 'ثلاث ساعات';
+let TOTAL_MARKS = 70;
+const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
+const arNum = n => String(n).replace(/\d/g, d => AR_DIGITS[Number(d)]);
 const ORDER = ['lst1', 'lst2', 'grm', 'vcb', 'rdg1', 'rdg2', 'rdg3', 'wrt1', 'wrt2'];
 const NAMES = { lst1: 'Listening 1', lst2: 'Listening 2', grm: 'Grammar', vcb: 'Vocabulary', rdg1: 'Reading 1', rdg2: 'Reading 2', rdg3: 'Reading 3', wrt1: 'Writing 1', wrt2: 'Writing 2' };
 const BUB = '<span class="mbub" aria-hidden="true"></span>';
@@ -72,7 +76,7 @@ function coverSheet(cfg) {
     '<div class="plabel">' + esc(cfg.paperLabel) + '</div>' +
     '<div class="abox"><div class="inforow">' +
     '<div><span class="hd">تنبيه:</span><div style="margin-top:6px"><b>المادة:</b> <span class="ltr">English Language ‘Core’</span></div></div>' +
-    '<div><div>• زمن الإجابة: ثلاث ساعات.</div><div>• الأسئلة في ( ١٤ ) صفحة.</div><div>• الإجابة في الورقة نفسها.</div></div>' +
+    '<div><div>• زمن الإجابة: ' + esc(DURATION_AR) + '.</div><div>• الأسئلة في ( ' + arNum(cfg.printedPages || 14) + ' ) صفحة.</div><div>• الإجابة في الورقة نفسها.</div></div>' +
     '</div></div>' +
     '<div class="abox"><div class="hd" style="text-align:center">تعليمات مهمة:</div><ul style="margin-top:8px">' +
     '<li>- يجب الحضور إلى قاعة الامتحان قبل عشر دقائق على الأقل من بدء زمن الامتحان.</li>' +
@@ -136,7 +140,6 @@ function buildSheets(cfg, selected, questions) {
   }
   const sheets = [];
   const full = selected.length === ORDER.length;
-  if (full) sheets.push({ title: 'Cover', label: 'الغلاف', html: coverSheet(cfg), cover: true });
 
   let pageNo = 0;
   const nextNo = () => ++pageNo;
@@ -144,14 +147,14 @@ function buildSheets(cfg, selected, questions) {
   for (const key of selected) {
     const sec = S[key], st = starts[key];
     if (key === 'lst1') {
-      let b = secHeader('Listening 1  (Items ' + st + ' – ' + (st + 6) + ')', sec.marks);
+      let b = secHeader('Listening 1  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       b += '<div class="minstr">You are going to hear a conversation.<br>Listen, and shade in the bubble (' + BUB + ') next to the correct option.</div>';
       b += listenBox(cfg.audio.lst1, sec.verifiedAudio);
       if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
       sec.questions.forEach((q, i) => { const id = key + '-' + i; questions.push({ id, key, q }); b += mcItem(id, st + i, q.stem, q.options); });
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
     } else if (key === 'lst2') {
-      let b = secHeader('Listening 2  (Items ' + st + ' – ' + (st + 7) + ')', sec.marks);
+      let b = secHeader('Listening 2  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Part One</u></b>: <i>For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).</i></div>';
       b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
       if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
@@ -163,13 +166,13 @@ function buildSheets(cfg, selected, questions) {
       });
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
     } else if (key === 'grm') {
-      let b = secHeader('Grammar  (Items ' + st + ' – ' + (st + 4) + ')', sec.marks);
+      let b = secHeader('Grammar  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       b += '<div class="minstr">For each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
       sec.questions.forEach((q, i) => questions.push({ id: key + '-' + i, key, q }));
       b += dialogueHTML(sec, st, sec.questions, key);
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'left') });
     } else if (key === 'vcb') {
-      let b = secHeader('Vocabulary  (Items ' + st + ' – ' + (st + 4) + ')', sec.marks);
+      let b = secHeader('Vocabulary  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       b += '<div class="minstr">For each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
       sec.questions.forEach((q, i) => questions.push({ id: key + '-' + i, key, q }));
       b += vocabHTML(sec, st, sec.questions);
@@ -177,7 +180,7 @@ function buildSheets(cfg, selected, questions) {
     } else if (key === 'rdg1') {
       const halves = [sec.texts.slice(0, 3), sec.texts.slice(3)];
       halves.forEach((half, h) => {
-        let b = h === 0 ? secHeader('Reading 1  (Items ' + st + ' – ' + (st + 6) + ')', sec.marks) : secHeader('Reading 1', 0, true);
+        let b = h === 0 ? secHeader('Reading 1  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks) : secHeader('Reading 1', 0, true);
         if (h === 0) b += '<div class="minstr">Read the texts. Are the statements which follow each text <b>True</b> or <b>False</b>?<br>For each item, shade in the bubble (' + BUB + ') under the correct option.</div>';
         half.forEach((t, j) => {
           const i = h === 0 ? j : j + 3;
@@ -188,15 +191,15 @@ function buildSheets(cfg, selected, questions) {
         sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), h === 0 ? 'left' : 'right') });
       });
     } else if (key === 'rdg2') {
-      let a = secHeader('Reading 2  (Items ' + st + ' – ' + (st + 7) + ')', sec.marks);
-      a += '<div class="minstr">Read the emails. Then for each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
+      let a = secHeader('Reading 2  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
+      a += '<div class="minstr">' + esc(sec.instr || 'Read the emails.') + ' Then for each item, shade in the bubble (' + BUB + ') next to the correct option.</div>';
       a += '<div class="mpass">' + esc(sec.passage) + '</div>';
       sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
       let b = secHeader('Reading 2', 0, true);
       sec.questions.forEach((q, i) => { const id = key + '-' + i; questions.push({ id, key, q }); b += mcItem(id, st + i, q.stem, q.options); });
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
     } else if (key === 'rdg3') {
-      let a = secHeader('Reading 3  (Items ' + st + ' – ' + (st + 9) + ')', sec.marks);
+      let a = secHeader('Reading 3  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       a += '<div class="minstr">Read the text. Then complete the tasks.</div>';
       a += '<div class="mpass">' + esc(sec.passage) + '</div>';
       sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
@@ -230,10 +233,15 @@ function buildSheets(cfg, selected, questions) {
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
     }
   }
+  if (full) sheets.unshift({ title: 'Cover', label: 'الغلاف', html: coverSheet({ ...cfg, printedPages: pageNo }), cover: true });
   return { sheets, pageCount: pageNo };
 }
 
 function start(cfg) {
+  SESSION_HDR = cfg.sessionHdr || SESSION_HDR;
+  YEAR = cfg.year || YEAR;
+  DURATION_AR = cfg.durationTextAr || DURATION_AR;
+  TOTAL_MARKS = cfg.totalMarks || TOTAL_MARKS;
   const mount = cfg.mount;
   const selected = cfg.mode === 'full' ? ORDER.slice() : [cfg.skill];
   const questions = [];
