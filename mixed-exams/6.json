@@ -12,11 +12,11 @@
           "grid": "images",
           "options": [
             "grades5-6/images/football.webp",
-            "grades5-6/images/bicycle.webp",
-            "grades5-6/images/drum.webp",
-            "grades5-6/images/piano.webp",
-            "grades5-6/images/kite.webp",
-            "grades5-6/images/paintbrush.webp"
+            "grades5-6/images/bicycle-v6a.webp",
+            "grades5-6/images/drum-v6a.webp",
+            "grades5-6/images/piano-v6a.webp",
+            "grades5-6/images/kite-v6a.webp",
+            "grades5-6/images/paintbrush-v6a.webp"
           ],
           "audio": "grades5-6/audio-reviewed/g6-a-listening-1.mp3",
           "script": "",
@@ -64,28 +64,28 @@
               "stem": "Text 2",
               "answer": 2,
               "kind": "short",
-              "target": "grades5-6/images/drum.webp",
+              "target": "grades5-6/images/drum-v6a.webp",
               "script": "I joined the school music club to learn the drum. We practise rhythms every Monday with our teacher."
             },
             {
               "stem": "Text 3",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/bicycle.webp",
+              "target": "grades5-6/images/bicycle-v6a.webp",
               "script": "I love riding my bicycle on quiet paths. My father checks my helmet before we leave the house."
             },
             {
               "stem": "Text 4",
               "answer": 4,
               "kind": "short",
-              "target": "grades5-6/images/kite.webp",
+              "target": "grades5-6/images/kite-v6a.webp",
               "script": "The wind is strong today, so we will fly our kite in the open park away from roads and power lines."
             },
             {
               "stem": "Text 5",
               "answer": 5,
               "kind": "short",
-              "target": "grades5-6/images/paintbrush.webp",
+              "target": "grades5-6/images/paintbrush-v6a.webp",
               "script": "During the holiday I started painting. My aunt lent me a paintbrush and I made a picture of our garden."
             }
           ]
@@ -156,7 +156,7 @@
               "stem": "Write the word.",
               "answer": "camera",
               "kind": "short",
-              "picture": "grades5-6/images/camera.webp",
+              "picture": "grades5-6/images/camera-v6a.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «camera»؛ تُستخدم لالتقاط الصور. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -166,7 +166,7 @@
               "stem": "Write the word.",
               "answer": "book",
               "kind": "short",
-              "picture": "grades5-6/images/book.webp",
+              "picture": "grades5-6/images/book-v6a.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «book»؛ نقرأ الكتاب للحصول على معرفة أو للمتعة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -176,7 +176,7 @@
               "stem": "Write the word.",
               "answer": "boat",
               "kind": "short",
-              "picture": "grades5-6/images/boat.webp",
+              "picture": "grades5-6/images/boat-v6a.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «boat»؛ يُستخدم للتنقل فوق الماء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -186,7 +186,7 @@
               "stem": "Write the word.",
               "answer": "gift",
               "kind": "short",
-              "picture": "grades5-6/images/gift.webp",
+              "picture": "grades5-6/images/gift-v6a.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «gift»؛ يُقدَّم الشيء لشخص في مناسبة مثل عيد الميلاد. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -196,7 +196,7 @@
               "stem": "Write the word.",
               "answer": "clock",
               "kind": "short",
-              "picture": "grades5-6/images/clock.webp",
+              "picture": "grades5-6/images/clock-v6a.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «clock»؛ تُستخدم لمعرفة الوقت. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -389,9 +389,9 @@
           "prompt": "Look at the three pictures. Write a story of at least 50 words about joining a new free-time sports club. Explain what happened first, next and finally. Use past-time expressions.",
           "minWords": 50,
           "images": [
-            "grades5-6/images/park.webp",
-            "grades5-6/images/beach.webp",
-            "grades5-6/images/bus.webp"
+            "grades5-6/images/park-v6a.webp",
+            "grades5-6/images/beach-v6a.webp",
+            "grades5-6/images/bus-v6a.webp"
           ]
         },
         {
@@ -411,12 +411,12 @@
           "marks": 5,
           "grid": "images",
           "options": [
-            "grades5-6/images/robot.webp",
-            "grades5-6/images/computer.webp",
-            "grades5-6/images/camera.webp",
+            "grades5-6/images/robot-v6b.webp",
+            "grades5-6/images/computer-v6b.webp",
+            "grades5-6/images/camera-v6b.webp",
             "grades5-6/images/clock.webp",
-            "grades5-6/images/bus.webp",
-            "grades5-6/images/book.webp"
+            "grades5-6/images/bus-v6b.webp",
+            "grades5-6/images/book-v6b.webp"
           ],
           "audio": "grades5-6/audio-reviewed/g6-b-listening-1.mp3",
           "script": "",
@@ -457,21 +457,21 @@
               "stem": "Text 1",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/computer.webp",
+              "target": "grades5-6/images/computer-v6b.webp",
               "script": "I am using a computer to design our class poster. It is easier to correct the headings on the screen."
             },
             {
               "stem": "Text 2",
               "answer": 0,
               "kind": "short",
-              "target": "grades5-6/images/robot.webp",
+              "target": "grades5-6/images/robot-v6b.webp",
               "script": "Our science team built a small robot that follows a black line. It moves because of the program we wrote."
             },
             {
               "stem": "Text 3",
               "answer": 2,
               "kind": "short",
-              "target": "grades5-6/images/camera.webp",
+              "target": "grades5-6/images/camera-v6b.webp",
               "script": "We will use a camera to record the experiment. We can compare the results before and after adding water."
             },
             {
@@ -485,7 +485,7 @@
               "stem": "Text 5",
               "answer": 5,
               "kind": "short",
-              "target": "grades5-6/images/book.webp",
+              "target": "grades5-6/images/book-v6b.webp",
               "script": "I borrowed a book about inventions from the library. It explains how technology changed life in the past."
             }
           ]
@@ -556,7 +556,7 @@
               "stem": "Write the word.",
               "answer": "satellite",
               "kind": "short",
-              "picture": "grades5-6/images/satellite.webp",
+              "picture": "grades5-6/images/satellite-v6b.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «satellite»؛ جهاز يدور في الفضاء لأغراض مثل الاتصال. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -566,7 +566,7 @@
               "stem": "Write the word.",
               "answer": "telescope",
               "kind": "short",
-              "picture": "grades5-6/images/telescope.webp",
+              "picture": "grades5-6/images/telescope-v6b.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «telescope»؛ أداة لرؤية الأجسام البعيدة في الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -576,7 +576,7 @@
               "stem": "Write the word.",
               "answer": "rocket",
               "kind": "short",
-              "picture": "grades5-6/images/rocket.webp",
+              "picture": "grades5-6/images/rocket-v6b.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «rocket»؛ مركبة يمكن إطلاقها إلى الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -586,7 +586,7 @@
               "stem": "Write the word.",
               "answer": "moon",
               "kind": "short",
-              "picture": "grades5-6/images/moon.webp",
+              "picture": "grades5-6/images/moon-v6b.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «moon»؛ جرم سماوي يدور حول الأرض. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -596,7 +596,7 @@
               "stem": "Write the word.",
               "answer": "planet",
               "kind": "short",
-              "picture": "grades5-6/images/planet.webp",
+              "picture": "grades5-6/images/planet-v6b.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «planet»؛ جرم سماوي يدور حول نجم. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -791,7 +791,7 @@
           "images": [
             "grades5-6/images/recycling-station.webp",
             "grades5-6/images/magnifying-leaf.webp",
-            "grades5-6/images/library.webp"
+            "grades5-6/images/library-v6b.webp"
           ]
         },
         {
@@ -811,12 +811,12 @@
           "marks": 5,
           "grid": "images",
           "options": [
-            "grades5-6/images/market.webp",
-            "grades5-6/images/library.webp",
-            "grades5-6/images/museum.webp",
-            "grades5-6/images/park.webp",
+            "grades5-6/images/market-v6c.webp",
+            "grades5-6/images/library-v6c.webp",
+            "grades5-6/images/museum-v6c.webp",
+            "grades5-6/images/park-v6c.webp",
             "grades5-6/images/clinic.webp",
-            "grades5-6/images/beach.webp"
+            "grades5-6/images/beach-v6c.webp"
           ],
           "audio": "grades5-6/audio-reviewed/g6-c-listening-1.mp3",
           "script": "",
@@ -857,14 +857,14 @@
               "stem": "Text 1",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/library.webp",
+              "target": "grades5-6/images/library-v6c.webp",
               "script": "I need a book about Omani history, so I am visiting the public library near the roundabout. It closes at six."
             },
             {
               "stem": "Text 2",
               "answer": 2,
               "kind": "short",
-              "target": "grades5-6/images/museum.webp",
+              "target": "grades5-6/images/museum-v6c.webp",
               "script": "The old wooden boats are displayed inside the museum beside the fort. A guide tells visitors about sea trade."
             },
             {
@@ -878,14 +878,14 @@
               "stem": "Text 4",
               "answer": 0,
               "kind": "short",
-              "target": "grades5-6/images/market.webp",
+              "target": "grades5-6/images/market-v6c.webp",
               "script": "We buy vegetables and fresh fish at the market behind the bus station. It is busiest in the morning."
             },
             {
               "stem": "Text 5",
               "answer": 5,
               "kind": "short",
-              "target": "grades5-6/images/beach.webp",
+              "target": "grades5-6/images/beach-v6c.webp",
               "script": "Our family walked along the beach at the weekend. We collected litter, but did not swim because the waves were strong."
             }
           ]
@@ -956,7 +956,7 @@
               "stem": "Write the word.",
               "answer": "bridge",
               "kind": "short",
-              "picture": "grades5-6/images/bridge.webp",
+              "picture": "grades5-6/images/bridge-v6c.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «bridge»؛ طريق يربط بين ضفتين أو فوق وادٍ. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -966,7 +966,7 @@
               "stem": "Write the word.",
               "answer": "clock",
               "kind": "short",
-              "picture": "grades5-6/images/clock.webp",
+              "picture": "grades5-6/images/clock-v6c.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «clock»؛ تُستخدم لمعرفة الوقت. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -976,7 +976,7 @@
               "stem": "Write the word.",
               "answer": "computer",
               "kind": "short",
-              "picture": "grades5-6/images/computer.webp",
+              "picture": "grades5-6/images/computer-v6c.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «computer»؛ جهاز لإجراء الأعمال الرقمية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -986,7 +986,7 @@
               "stem": "Write the word.",
               "answer": "bus",
               "kind": "short",
-              "picture": "grades5-6/images/bus.webp",
+              "picture": "grades5-6/images/bus-v6c.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «bus»؛ مركبة تنقل مجموعة من الركاب. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -996,7 +996,7 @@
               "stem": "Write the word.",
               "answer": "bicycle",
               "kind": "short",
-              "picture": "grades5-6/images/bicycle.webp",
+              "picture": "grades5-6/images/bicycle-v6c.webp",
               "maxWords": 1,
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «bicycle»؛ نركب الدراجة في التنقل والرياضة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -1189,7 +1189,7 @@
           "prompt": "Look at the three pictures. Write a story of at least 50 words about exploring an unfamiliar place in Oman. Include your journey, something you discovered and how you returned home.",
           "minWords": 50,
           "images": [
-            "grades5-6/images/boat.webp",
+            "grades5-6/images/boat-v6c.webp",
             "grades5-6/images/mountain.svg",
             "grades5-6/images/backpack.svg"
           ]

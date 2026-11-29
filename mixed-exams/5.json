@@ -405,11 +405,11 @@
           "grid": "images",
           "options": [
             "grades5-6/images/boat.webp",
-            "grades5-6/images/camera.webp",
+            "grades5-6/images/camera-v5b.webp",
             "grades5-6/images/clock.webp",
-            "grades5-6/images/bus.webp",
-            "grades5-6/images/bicycle.webp",
-            "grades5-6/images/book.webp"
+            "grades5-6/images/bus-v5b.webp",
+            "grades5-6/images/bicycle-v5b.webp",
+            "grades5-6/images/book-v5b.webp"
           ],
           "audio": "grades5-6/audio-reviewed/g5-b-listening-1.mp3",
           "script": "",
@@ -457,7 +457,7 @@
               "stem": "Text 2",
               "answer": 4,
               "kind": "short",
-              "target": "grades5-6/images/bicycle.webp",
+              "target": "grades5-6/images/bicycle-v5b.webp",
               "script": "My grandmother rode a bicycle to school every morning. Today, many children take the school bus."
             },
             {
@@ -471,14 +471,14 @@
               "stem": "Text 4",
               "answer": 3,
               "kind": "short",
-              "target": "grades5-6/images/bus.webp",
+              "target": "grades5-6/images/bus-v5b.webp",
               "script": "My father walked to school when he was little, but I take a bus because our home is much farther away."
             },
             {
               "stem": "Text 5",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/camera.webp",
+              "target": "grades5-6/images/camera-v5b.webp",
               "script": "My mother took family photographs using a camera with film. Today we can see pictures immediately on our phones."
             }
           ]
@@ -558,7 +558,7 @@
               "stem": "Picture 1",
               "answer": 5,
               "kind": "short",
-              "picture": "grades5-6/images/kite.webp",
+              "picture": "grades5-6/images/kite-v5b.webp",
               "target": "kite",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «kite»؛ تطير الطائرة الورقية في الهواء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -568,7 +568,7 @@
               "stem": "Picture 2",
               "answer": 4,
               "kind": "short",
-              "picture": "grades5-6/images/library.webp",
+              "picture": "grades5-6/images/library-v5b.webp",
               "target": "library",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «library»؛ مكان يمكن استعارة الكتب وقراءتها. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -588,7 +588,7 @@
               "stem": "Picture 4",
               "answer": 2,
               "kind": "short",
-              "picture": "grades5-6/images/computer.webp",
+              "picture": "grades5-6/images/computer-v5b.webp",
               "target": "computer",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «computer»؛ جهاز لإجراء الأعمال الرقمية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -682,11 +682,11 @@
           "marks": 5,
           "grid": "images",
           "options": [
-            "grades5-6/images/museum.webp",
-            "grades5-6/images/park.webp",
+            "grades5-6/images/museum-v5b.webp",
+            "grades5-6/images/park-v5b.webp",
             "grades5-6/images/robot.webp",
             "grades5-6/images/football.webp",
-            "grades5-6/images/gift.webp"
+            "grades5-6/images/gift-v5b.webp"
           ],
           "questions": [
             {
@@ -699,19 +699,19 @@
               "stem": "The old museum displays objects that people used long ago.",
               "answer": 0,
               "kind": "short",
-              "target": "grades5-6/images/museum.webp"
+              "target": "grades5-6/images/museum-v5b.webp"
             },
             {
               "stem": "People once wrapped a birthday gift in brown paper instead of using a modern gift bag.",
               "answer": 4,
               "kind": "short",
-              "target": "grades5-6/images/gift.webp"
+              "target": "grades5-6/images/gift-v5b.webp"
             },
             {
               "stem": "Children played traditional games in the park before electronic games became popular.",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/park.webp"
+              "target": "grades5-6/images/park-v5b.webp"
             },
             {
               "stem": "Today a robot can do jobs that people once completed by hand.",
@@ -951,7 +951,7 @@
               "stem": "Picture 1",
               "answer": 2,
               "kind": "short",
-              "picture": "grades5-6/images/robot.webp",
+              "picture": "grades5-6/images/robot-v5c.webp",
               "target": "robot",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «robot»؛ آلة تؤدي أعمالًا آلية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -961,7 +961,7 @@
               "stem": "Picture 2",
               "answer": 4,
               "kind": "short",
-              "picture": "grades5-6/images/computer.webp",
+              "picture": "grades5-6/images/computer-v5c.webp",
               "target": "computer",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «computer»؛ جهاز لإجراء الأعمال الرقمية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -971,7 +971,7 @@
               "stem": "Picture 3",
               "answer": 0,
               "kind": "short",
-              "picture": "grades5-6/images/camera.webp",
+              "picture": "grades5-6/images/camera-v5c.webp",
               "target": "camera",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «camera»؛ تُستخدم لالتقاط الصور. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -981,7 +981,7 @@
               "stem": "Picture 4",
               "answer": 5,
               "kind": "short",
-              "picture": "grades5-6/images/clock.webp",
+              "picture": "grades5-6/images/clock-v5c.webp",
               "target": "clock",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «clock»؛ تُستخدم لمعرفة الوقت. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -1076,17 +1076,17 @@
           "grid": "images",
           "options": [
             "grades5-6/images/compass-hiking.webp",
-            "grades5-6/images/boat.webp",
-            "grades5-6/images/museum.webp",
-            "grades5-6/images/bridge.webp",
-            "grades5-6/images/library.webp"
+            "grades5-6/images/boat-v5c.webp",
+            "grades5-6/images/museum-v5c.webp",
+            "grades5-6/images/bridge-v5c.webp",
+            "grades5-6/images/library-v5c.webp"
           ],
           "questions": [
             {
               "stem": "The team crossed a bridge to reach the other side of the valley.",
               "answer": 3,
               "kind": "short",
-              "target": "grades5-6/images/bridge.webp"
+              "target": "grades5-6/images/bridge-v5c.webp"
             },
             {
               "stem": "The explorer used a compass to find the correct path through the hills.",
@@ -1098,19 +1098,19 @@
               "stem": "Before the expedition, the pupils read about the desert in the library.",
               "answer": 4,
               "kind": "short",
-              "target": "grades5-6/images/library.webp"
+              "target": "grades5-6/images/library-v5c.webp"
             },
             {
               "stem": "The children travelled by boat to explore the small island.",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/boat.webp"
+              "target": "grades5-6/images/boat-v5c.webp"
             },
             {
               "stem": "The young scientists visited a museum to learn about discoveries.",
               "answer": 2,
               "kind": "short",
-              "target": "grades5-6/images/museum.webp"
+              "target": "grades5-6/images/museum-v5c.webp"
             }
           ]
         },
@@ -1190,11 +1190,11 @@
           "marks": 5,
           "grid": "images",
           "options": [
-            "grades5-6/images/market.webp",
+            "grades5-6/images/market-v5d.webp",
             "grades5-6/images/apple.webp",
-            "grades5-6/images/cake.webp",
-            "grades5-6/images/gift.webp",
-            "grades5-6/images/book.webp",
+            "grades5-6/images/cake-v5d.webp",
+            "grades5-6/images/gift-v5d.webp",
+            "grades5-6/images/book-v5d.webp",
             "grades5-6/images/cup.webp"
           ],
           "audio": "grades5-6/audio-reviewed/g5-d-listening-1.mp3",
@@ -1243,14 +1243,14 @@
               "stem": "Text 2",
               "answer": 3,
               "kind": "short",
-              "target": "grades5-6/images/gift.webp",
+              "target": "grades5-6/images/gift-v5d.webp",
               "script": "I saved three rials to buy my cousin a birthday gift. I will compare prices before choosing something useful."
             },
             {
               "stem": "Text 3",
               "answer": 4,
               "kind": "short",
-              "target": "grades5-6/images/book.webp",
+              "target": "grades5-6/images/book-v5d.webp",
               "script": "I found a book about sea animals at the bookshop. It costs two rials, and I have saved exactly that amount."
             },
             {
@@ -1264,7 +1264,7 @@
               "stem": "Text 5",
               "answer": 0,
               "kind": "short",
-              "target": "grades5-6/images/market.webp",
+              "target": "grades5-6/images/market-v5d.webp",
               "script": "My father and I visit the local market on Friday mornings. We buy vegetables from several different stalls."
             }
           ]
@@ -1344,7 +1344,7 @@
               "stem": "Picture 1",
               "answer": 4,
               "kind": "short",
-              "picture": "grades5-6/images/camera.webp",
+              "picture": "grades5-6/images/camera-v5d.webp",
               "target": "camera",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «camera»؛ تُستخدم لالتقاط الصور. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -1364,7 +1364,7 @@
               "stem": "Picture 3",
               "answer": 2,
               "kind": "short",
-              "picture": "grades5-6/images/bicycle.webp",
+              "picture": "grades5-6/images/bicycle-v5d.webp",
               "target": "bicycle",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «bicycle»؛ نركب الدراجة في التنقل والرياضة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -1374,7 +1374,7 @@
               "stem": "Picture 4",
               "answer": 3,
               "kind": "short",
-              "picture": "grades5-6/images/clock.webp",
+              "picture": "grades5-6/images/clock-v5d.webp",
               "target": "clock",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «clock»؛ تُستخدم لمعرفة الوقت. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -1384,7 +1384,7 @@
               "stem": "Picture 5",
               "answer": 1,
               "kind": "short",
-              "picture": "grades5-6/images/paintbrush.webp",
+              "picture": "grades5-6/images/paintbrush-v5d.webp",
               "target": "paintbrush",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «paintbrush»؛ تُستخدم للرسم بالألوان. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
@@ -1468,42 +1468,42 @@
           "marks": 5,
           "grid": "images",
           "options": [
-            "grades5-6/images/piano.webp",
-            "grades5-6/images/kite.webp",
-            "grades5-6/images/computer.webp",
-            "grades5-6/images/drum.webp",
-            "grades5-6/images/robot.webp"
+            "grades5-6/images/piano-v5d.webp",
+            "grades5-6/images/kite-v5d.webp",
+            "grades5-6/images/computer-v5d.webp",
+            "grades5-6/images/drum-v5d.webp",
+            "grades5-6/images/robot-v5d.webp"
           ],
           "questions": [
             {
               "stem": "The children found a small drum in the musical instrument shop.",
               "answer": 3,
               "kind": "short",
-              "target": "grades5-6/images/drum.webp"
+              "target": "grades5-6/images/drum-v5d.webp"
             },
             {
               "stem": "The music shop displayed a new piano in its front window.",
               "answer": 0,
               "kind": "short",
-              "target": "grades5-6/images/piano.webp"
+              "target": "grades5-6/images/piano-v5d.webp"
             },
             {
               "stem": "The toy shop had a robot on sale for a special price.",
               "answer": 4,
               "kind": "short",
-              "target": "grades5-6/images/robot.webp"
+              "target": "grades5-6/images/robot-v5d.webp"
             },
             {
               "stem": "Hamed saved his money to buy a colourful kite from the toy shop.",
               "answer": 1,
               "kind": "short",
-              "target": "grades5-6/images/kite.webp"
+              "target": "grades5-6/images/kite-v5d.webp"
             },
             {
               "stem": "The shop assistant used a computer to check the price of an item.",
               "answer": 2,
               "kind": "short",
-              "target": "grades5-6/images/computer.webp"
+              "target": "grades5-6/images/computer-v5d.webp"
             }
           ]
         },
