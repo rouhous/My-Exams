@@ -382,6 +382,8 @@ function start(cfg) {
     '<button type="button" data-mnext>Next ›</button>' +
     (full ? '<span class="mclock" data-mclock></span>' : '') +
     '<button type="button" class="mfin" data-mfinish>Finish and review</button>' +
+    '<button type="button" class="mtool" data-mpdf title="Print or save as PDF">PDF \u2B07</button>' +
+    '<button type="button" class="mtool" data-moff title="Save listening audio for offline use">Offline \u2B07</button>' +
     '<button type="button" class="mexit" data-mexit>Back to selection</button>' +
     '</div>' +
     '<div class="mpaper">' + sheets.map(s => s.html).join('') + '</div>';
@@ -393,6 +395,24 @@ function start(cfg) {
   const next = mount.querySelector('[data-mnext]');
   const clockEl = mount.querySelector('[data-mclock]');
   let index = 0, submitted = false, interval = null, seconds = full ? (cfg.durationMinutes || 180) * 60 : 0;
+
+  const pdfBtn = mount.querySelector('[data-mpdf]');
+  if (pdfBtn) pdfBtn.addEventListener('click', () => { sheetEls.forEach(el => { el.hidden = false; }); setTimeout(() => { window.print(); setTimeout(() => show(index), 300); }, 150); });
+  const offBtn = mount.querySelector('[data-moff]');
+  if (offBtn) offBtn.addEventListener('click', async () => {
+    const urls = Object.values(cfg.audio || {}).filter(Boolean).map(u => new URL(u, location.href).href);
+    if (!('caches' in window)) { offBtn.textContent = 'Offline not supported'; return; }
+    offBtn.disabled = true; offBtn.textContent = 'Saving…';
+    try {
+      const c = await caches.open('my-exams-media-v5');
+      for (const u of urls) { const r = await fetch(u); if (!r.ok) throw new Error('audio'); await c.put(u, r); }
+      const shellName = (await caches.keys()).filter(k => k.indexOf('my-exams-shell-v') === 0).sort().pop();
+      const pc = await caches.open(shellName || 'my-exams-shell-v1');
+      try { const r = await fetch(location.pathname, {cache: 'no-store'}); if (r.ok) await pc.put(location.pathname, r); } catch (e) {}
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+      offBtn.textContent = urls.length ? 'Saved offline ✓ (' + urls.length + ' audio)' : 'Saved offline ✓';
+    } catch (e) { offBtn.textContent = 'Save failed - retry'; offBtn.disabled = false; }
+  });
 
   function show(i, user) {
     if (i < 0 || i >= sheetEls.length) return;
