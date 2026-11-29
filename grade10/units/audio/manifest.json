@@ -1,0 +1,27 @@
+{
+ "unit1-listening1-original-draft.json": {
+  "sourceFile": "grade10/units/unit1-listening1-original-draft.json",
+  "scriptSha256": "c9adc2cbb1363955755675bb48981ebfc0dd5a34d9669fa9f92c063960364407",
+  "mp3": "unit1-listening1.mp3",
+  "status": "pending_generation",
+  "durationSeconds": 402.47,
+  "bytes": 4829981,
+  "voices": [
+   "en-GB-RyanNeural",
+   "en-GB-LibbyNeural"
+  ],
+  "scriptReadTwice": true
+ },
+ "unit1-listening2-original-draft.json": {
+  "sourceFile": "grade10/units/unit1-listening2-original-draft.json",
+  "scriptSha256": "fa7022488b82a2f5a02fc8edf2231aa0e56d0ddc1c7969d4f5454ecf19827e89",
+  "mp3": "unit1-listening2.mp3",
+  "status": "pending_generation",
+  "durationSeconds": 273.48,
+  "bytes": 3282069,
+  "voices": [
+   "en-GB-LibbyNeural"
+  ],
+  "scriptReadTwice": true
+ }
+}
