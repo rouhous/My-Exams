@@ -197,89 +197,97 @@
           "group": "unit1-question1",
           "stem": "Which project shows how Mariam wants to introduce herself?",
           "answer": 1,
-          "script": "Mariam is preparing a display for visitors who have never met her. She wants them to see her photograph with short notes about what she likes and what she does well. A family tree would show her relatives, and a map would show her neighbourhood. Neither would tell visitors enough about her own interests."
+          "script": "Hi, I'm Mariam. I'm helping to plan the identity week display. At first I wanted to bring a family tree, because my grandparents have so many relatives, but my teacher said a poster about me would be better. So I'm making one with my photo, my favourite colours and a few lines about what I enjoy."
         },
         {
           "group": "unit1-question2",
           "stem": "Which hobby is Layla most interested in?",
           "answer": 2,
-          "script": "Layla is confident but rather quiet in large groups. Her brother plays football and her cousin enjoys photography. Layla, however, is brilliant at drawing, and she is spending this month learning how to use watercolours. Her family is buying her an art palette for the exhibition."
+          "script": "My cousin takes photographs and my brother plays football every evening, but Layla prefers to paint. She has a new set of watercolours, and she spends hours in the art room trying to get the colours of the sea just right."
         },
         {
           "group": "unit1-question3",
           "stem": "Which picture best shows Rashid's usual behaviour with new classmates?",
           "answer": 0,
-          "script": "Rashid enjoys meeting people. When someone new joins the class, he usually waves, walks over and introduces himself. His brother prefers reading on his own, and his cousin often feels too nervous to enter a room full of strangers. Rashid is the one who makes new pupils feel welcome."
+          "script": "Rashid is always the first to speak when a new pupil arrives. Yesterday a boy came into our class looking lost, and Rashid went straight over, said hello and showed him where to sit. He does it every time."
         },
         {
           "group": "unit1-question4",
           "stem": "Which family tradition is Salma learning?",
           "answer": 2,
-          "script": "Salma comes from a family that enjoys making things by hand. Her uncle plays the oud and her cousin makes pots from clay. Salma is learning from her grandmother to fold strips of palm leaf over and under one another. She hopes to make a small basket for their next family gathering."
+          "script": "Hello, I'm Salma. At our family gatherings my uncle plays the oud and my cousin sells his pots, but my grandmother is teaching me something different. Last week I learned to weave palm leaves, and I hope to finish a small basket for our next gathering."
         },
         {
           "group": "unit1-question5",
           "stem": "Which family activity does Rana usually enjoy at weekends?",
           "answer": 1,
-          "script": "Rana says her family sometimes visits the beach and occasionally goes shopping. They usually prefer spending a night outdoors, however, because everyone enjoys talking beneath the stars. They are preparing their tents for this weekend, so camping is the activity she describes in her personal profile."
+          "script": "Hi, I am Rana. We sometimes go to the beach, and my mum likes shopping, but what my family really loves is camping. This weekend we are packing the tents again, and I can't wait to sit outside and talk under the stars."
         }
       ],
       "interview": [
         [
           "Interviewer",
-          "Welcome to our school identity programme. What encouraged you to make a personal photo board, Huda?"
+          "Huda, your photo board was the most popular display in identity week. How did you get the idea?"
         ],
         [
           "Huda",
-          "I noticed that classmates who seemed different often shared hobbies, so I wanted to help people discover them."
+          "I noticed that classmates who seem very different often have the same hobbies. I wanted to help people find that out."
         ],
         [
           "Interviewer",
-          "Did the first display focus only on people's appearance, or did you include their interests as well?"
+          "Was the board only about photographs?"
         ],
         [
           "Huda",
-          "We included their hobbies, family traditions and personal strengths. Appearance cannot explain the whole story of someone's identity."
+          "No, we added more. Next to each photo there were the person's hobbies, a family tradition and something they are good at."
         ],
         [
           "Interviewer",
-          "Where did your team first collect information for the project, and how did you ask pupils to contribute?"
+          "How did you find out all that information?"
         ],
         [
           "Huda",
-          "We visited three classes and offered simple questionnaires. Everyone was free to answer privately or leave a question blank."
+          "We went to three classes with short questionnaires. People could answer privately, and they could leave a question empty if they wanted to."
         ],
         [
           "Interviewer",
-          "When did you begin preparing the photographs, and how long did your work take altogether?"
+          "I see you wrote the captions in two languages."
         ],
         [
           "Huda",
-          "We started in October and worked for nearly three weeks before the first display was ready."
+          "Yes, Arabic and English. Our English teacher helped us, and more families could read them that way."
         ],
         [
           "Interviewer",
-          "Who helped you organise the captions, and which languages did you decide to use?"
+          "Did everything go to plan?"
         ],
         [
           "Huda",
-          "Our English teacher helped us. We wrote short captions in both Arabic and English so more families could understand."
+          "Almost. One girl changed her mind about her photo the day before the display."
         ],
         [
           "Interviewer",
-          "What happened when one classmate changed her mind about showing a photograph? Did this cause an argument?"
+          "What did you do?"
         ],
         [
           "Huda",
-          "No. We removed her picture immediately and used a drawing instead. Respecting someone's choice matters more than a display."
+          "We took it down straight away and put a drawing there instead. It was her choice."
         ],
         [
           "Interviewer",
-          "How did the project change the way students talked to one another at school?"
+          "Has the project changed anything at school?"
         ],
         [
           "Huda",
-          "People began asking about interests rather than making quick assumptions. Several shy pupils also joined clubs that suited them."
+          "Yes. People ask each other about their interests now, and a few shy students have joined clubs."
+        ],
+        [
+          "Interviewer",
+          "Well done, Huda, and thank you for talking to us."
+        ],
+        [
+          "Huda",
+          "Thank you for inviting me."
         ]
       ],
       "interviewQs": [
@@ -340,7 +348,7 @@
         "B: Learn to paint and design personal posters that show your ideas, interests and individual style.",
         "C: Join a football team that welcomes new players and values teamwork, respect and regular practice.",
         "D: Listen to students share family traditions and create a short bilingual collection of personal memories.",
-        "E: Compete in an advanced mathematics competition with no preparation sessions."
+        "E: Chess club: learn new openings and play friendly matches every Wednesday after school."
       ],
       "matchAnswers": [
         1,
@@ -386,89 +394,97 @@
           "group": "unit2-question1",
           "stem": "How did the students speak to their partner class?",
           "answer": 2,
-          "script": "Our class wanted to ask students in another town about the expressions they use at home. A letter would take several days, and our partner class could not travel to see us. We were able to see their faces on the screen and ask them questions straight away while the call was running."
+          "script": "Last week our class spoke to a school in Salalah. A letter would have taken days, and we couldn't travel, so we put a screen in the classroom and talked to them live. It was great to see their faces and ask our questions straight away."
         },
         {
           "group": "unit2-question2",
           "stem": "Which device did the team use to keep a record of the interview?",
           "answer": 1,
-          "script": "We wanted to capture our grandparents’ voices and the gestures they made as they spoke. A handheld recorder could only save the sound, and our phone was almost out of power. In the end we put the device on a tripod and used its top microphone to capture both the picture and the sound."
+          "script": "We wanted to record our grandparents' stories properly. A voice recorder would only keep the sound, and my phone was nearly out of battery. In the end we borrowed the school's video camera and put it on a tripod, so we kept the pictures and the voices."
         },
         {
           "group": "unit2-question3",
           "stem": "How did the visitor communicate with the students?",
           "answer": 0,
-          "script": "The visitor showed us that you can have a conversation without speaking. She did not point to pictures on a board and she did not speak into a microphone. Instead, she made different movements with her hands while using her face to show how she felt. We tried to reply in the same way."
+          "script": "A deaf visitor came to our school last Thursday. She didn't use a board or a microphone. She talked to us with her hands and her face, and a teacher helped us understand. Afterwards we learned a few signs ourselves."
         },
         {
           "group": "unit2-question4",
           "stem": "What were the pupils recording for their language project?",
           "answer": 2,
-          "script": "Some pupils thought the project would involve reading quietly or typing examples from a book. Our teacher wanted to collect language as people really use it. So I sat with my grandmother and listened as she told me about her childhood in the village. I recorded her voice with her permission."
+          "script": "For our language project, I sat with my grandmother and listened while she told me about her childhood in the village. I asked her permission first, and then I recorded her story. We are not reading from a book or typing anything."
         },
         {
           "group": "unit2-question5",
           "stem": "What helped Hana understand the visitor's message?",
           "answer": 1,
-          "script": "At the exhibition, a visitor showed Hana a short message in a language she was still learning. Hana could not find the right page in the leaflet, and she did not need to call anybody. She opened a tool on her phone, chose both languages and showed the visitor the new version of the message."
+          "script": "Hana was helping at the exhibition when a visitor showed her a message in a language she was still learning. She didn't look in the leaflet or ask anyone. She just opened an app on her phone, chose both languages and showed the visitor the translation."
         }
       ],
       "interview": [
         [
           "Interviewer",
-          "Today we are discussing how young people can protect languages and share stories. Why did your class begin this project, Bilal?"
+          "Bilal, your class made a collection of recorded conversations. Why did you start the project?"
         ],
         [
           "Bilal",
-          "We realised that some children understood their grandparents' words but rarely tried speaking the same language themselves."
+          "We noticed that many of us understand our grandparents but hardly ever speak their language ourselves."
         ],
         [
           "Interviewer",
-          "Were you studying only written words, or were you interested in conversations and stories as well?"
+          "So were you studying written words?"
         ],
         [
           "Bilal",
-          "We focused on conversations. A language lives through the people who use it and tell stories in it."
+          "No, we were more interested in conversations and stories. A language stays alive when people use it to tell stories."
         ],
         [
           "Interviewer",
-          "Where did your first interview take place, and who was the guest that day?"
+          "Tell me about your first interview."
         ],
         [
           "Bilal",
-          "We recorded our first interview at the community centre with my grandmother, who loves telling family stories."
+          "We recorded it at the community centre with my grandmother. She loves telling family stories."
         ],
         [
           "Interviewer",
-          "What happened while you were checking the recording, and how did your team respond to the problem?"
+          "Did anything go wrong?"
         ],
         [
           "Bilal",
-          "The microphone stopped working for a few minutes. We checked the batteries and repeated that section patiently."
+          "Yes, the microphone stopped working for a few minutes. We checked the batteries and then repeated that part of the interview."
         ],
         [
           "Interviewer",
-          "What language did the grandparents speak during the interview? Did you translate anything for younger students?"
+          "Your grandparents spoke Arabic. Did you translate anything?"
         ],
         [
           "Bilal",
-          "They spoke Arabic, and two pupils added short English summaries so the whole class could learn from them."
+          "Two of us wrote short English summaries, so the whole class could learn from the recordings."
         ],
         [
           "Interviewer",
-          "When did you share the collection, and how did you protect personal information in the recordings?"
+          "Were the families happy to share their voices?"
         ],
         [
           "Bilal",
-          "We shared it on Tuesday during the school exhibition, but we used only recordings that families had approved."
+          "They were, but we only used recordings that the families had approved."
         ],
         [
           "Interviewer",
-          "What was the most important lesson you learned about communication through this project?"
+          "What was the most important lesson?"
         ],
         [
           "Bilal",
-          "Listening respectfully is as important as speaking clearly. We should ask questions instead of pretending we understand."
+          "That listening is as important as speaking. If you don't understand something, you should ask."
+        ],
+        [
+          "Interviewer",
+          "Thank you, Bilal."
+        ],
+        [
+          "Bilal",
+          "Thank you."
         ]
       ],
       "interviewQs": [
@@ -529,7 +545,7 @@
         "B: Pronunciation circle: practise listening carefully and saying unfamiliar words with friendly feedback.",
         "C: Family memories: plan respectful questions and record older relatives telling stories about the past.",
         "D: Translation workshop: compare messages in two languages and learn how to explain a meaning accurately.",
-        "E: Weekend mountain climbing for athletes with advanced equipment."
+        "E: Sports day committee: help to plan the races, the prizes and the timetable for sports day."
       ],
       "matchAnswers": [
         2,
@@ -575,89 +591,97 @@
           "group": "unit3-question1",
           "stem": "Which invention will carry supplies across the valley?",
           "answer": 0,
-          "script": "The village team wants to deliver small parcels after heavy rain closes the road. A driverless car still needs a road, and a wheeled robot cannot cross the flooded path. The engineers are going to try a device with four rotors. It will lift each parcel into the air and carry it across the valley."
+          "script": "After the heavy rain, the road to our village is closed, and the path is too flooded to walk. The engineers have a plan. A small drone with four rotors will fly over the valley and carry the parcels across."
         },
         {
           "group": "unit3-question2",
           "stem": "Which system will Ali use to check whether plants are healthy?",
           "answer": 2,
-          "script": "Ali is developing a useful tool for people who grow vegetables at home. It will not water the plants or switch their lights on. A device will take a close picture of each leaf and send it to a computer. The program will compare the picture with examples of healthy and unhealthy leaves."
+          "script": "Ali is growing tomatoes on his balcony. He is going to use an old phone to take a close picture of each leaf and send it to a computer program. The program will tell him whether the plant is healthy."
         },
         {
           "group": "unit3-question3",
           "stem": "Which smart-home device will help the family save energy?",
           "answer": 1,
-          "script": "The family is testing a new way to use less electricity at home. They considered a smart speaker and a robot vacuum, but neither manages the heating. Their new device will measure the temperature in the room and turn the heating down automatically when everyone leaves the house."
+          "script": "Our flat is always cold in winter, so my dad is going to fit a smart thermostat. It measures the temperature in each room and turns the heating down automatically when we all go out. He says it will cut our electricity bill."
         },
         {
           "group": "unit3-question4",
           "stem": "What kind of robot is the team going to build?",
           "answer": 0,
-          "script": "Our team is going to make a robot that collects empty bottles outside. A fixed arm could reach only one spot, and a robot that walks would be difficult to build. We chose a low machine with four wheels that can travel along a path and use a claw to pick up litter."
+          "script": "For the school clean-up day, our team is building a robot. It will have four wheels so it can travel along the path, and a claw at the front to pick up empty bottles and other litter. We decided that a walking robot would be too difficult."
         },
         {
           "group": "unit3-question5",
           "stem": "Which device can check the wearer's skin temperature?",
           "answer": 2,
-          "script": "The health club is testing three types of technology. A phone can show a report and an earbud can play a reminder, but neither will touch the skin on the wrist. The device we will test has a strap and a small screen. Its sensor can check the temperature at the wrist."
+          "script": "My sister has just bought a smartwatch. It has a strap, a small screen and a sensor on the back that touches her wrist and checks her temperature. It also counts her steps when she goes running."
         }
       ],
       "interview": [
         [
           "Interviewer",
-          "Welcome to Future Voices. What kind of technology is your science club developing, Noura, and who might benefit from it?"
+          "Welcome to Future Voices. Noura, what is your science club building?"
         ],
         [
           "Noura",
-          "We are building a simple device that reminds older people to drink water at regular times during the day."
+          "A simple device that reminds older people to drink water during the day."
         ],
         [
           "Interviewer",
-          "Did the idea come from a famous inventor, or did someone in your local community suggest it?"
+          "Where did the idea come from?"
         ],
         [
           "Noura",
-          "My grandmother suggested it when she forgot to drink enough water during a busy afternoon last year."
+          "From my grandmother. Last year she forgot to drink enough on a hot afternoon, and she got a headache."
         ],
         [
           "Interviewer",
-          "How will the device work, and does it use artificial intelligence to make medical decisions for its user?"
+          "How does it work?"
         ],
         [
           "Noura",
-          "A timer activates a small light and a sound. It never gives medical advice; people still make their own decisions."
+          "There is a timer inside. When it is time to drink, it switches on a light and makes a sound."
         ],
         [
           "Interviewer",
-          "Where are the students going to test the prototype, and who is supervising the trial?"
+          "Does it give any medical advice?"
         ],
         [
           "Noura",
-          "We are going to test it in the science laboratory next month with our teacher and a volunteer engineer."
+          "No, never. People still make their own decisions."
         ],
         [
           "Interviewer",
-          "What happened when you tried an early version, and how are you changing the design because of that problem?"
+          "Have you tried it yet?"
         ],
         [
           "Noura",
-          "The warning was too quiet, so we are adding a brighter signal as well as a clearer button."
+          "Only an early version. The sound was too quiet, so now we are adding a brighter light and a bigger button."
         ],
         [
           "Interviewer",
-          "When is your team meeting the engineer again? Is the appointment already confirmed with the school?"
+          "And what happens next?"
         ],
         [
           "Noura",
-          "We are meeting her on Wednesday. The school timetable confirms that she will arrive before the second break."
+          "Next month we are going to test it in the science lab with our teacher and an engineer who is volunteering to help us."
         ],
         [
           "Interviewer",
-          "What advice would you give other students who want to design useful technology for families?"
+          "What advice would you give other students who want to design something useful?"
         ],
         [
           "Noura",
-          "Ask people what they need, test your ideas carefully and remember that technology should support human judgement."
+          "Ask people what they need, and test your ideas carefully."
+        ],
+        [
+          "Interviewer",
+          "Thank you, Noura."
+        ],
+        [
+          "Noura",
+          "Thank you."
         ]
       ],
       "interviewQs": [
@@ -718,7 +742,7 @@
         "B: Health design workshop: create and test simple reminder devices that support people's everyday routines.",
         "C: Image technology group: learn how software identifies patterns and why humans must verify results.",
         "D: Sports technology workshop: compare distance and movement information from safe wearable sensors.",
-        "E: A historical costume workshop about traditional clothing from previous centuries."
+        "E: Cooking club: learn to prepare simple, healthy meals for the family."
       ],
       "matchAnswers": [
         1,
