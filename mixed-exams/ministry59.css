@@ -65,3 +65,6 @@ body.listen-only #paper>.exam-part:not(#listening1):not(#listening2){display:non
 body.listen-only #paper>#listening1,body.listen-only #paper>#listening2{display:block!important;min-height:0;box-shadow:none}
 body.listen-only #paper .question,body.listen-only #paper .minstr,body.listen-only #paper .passage,body.listen-only #paper .exam-ar-instruction,body.listen-only #paper .answer-grid,body.listen-only #paper .paper-strip,body.listen-only #paper .mpageno,body.listen-only #paper .listen-qr,body.listen-only .exam-bar,body.listen-only .exam-page-nav,body.listen-only .offline,body.listen-only #retry,body.listen-only #newPaper{display:none!important}
 body.listen-only .paper-shell>h1{font-size:1.3rem}
+
+body.mm .exam-part:focus,body.mm .exam-part:focus-visible,body.mm .exam-part h2:focus{outline:none}
+body.mm .exam-part h2{border-top:0;border-left:0;border-right:0;outline:0}

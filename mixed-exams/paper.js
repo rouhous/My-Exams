@@ -253,7 +253,7 @@
   }
 
   function renderSection(s, idx) {
-    const device = s.audio ? '<p>Listen to texts 1–5, then listen to the same texts again.</p><button type="button" id="' + s.key +
+    const device = s.audio ? (mm ? '' : '<p>Listen to texts 1–5, then listen to the same texts again.</p>') + '<button type="button" id="' + s.key +
       '-prepare">Prepare recording</button><p id="' + s.key + '-audio-status" role="status"></p><audio controls hidden></audio>' : '';
     s.audio?.forEach(({ path }) => file(path));
     let i = 0;
@@ -416,7 +416,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=2', './paper.js?v=16', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=17', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
