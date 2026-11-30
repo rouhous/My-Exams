@@ -265,3 +265,42 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
   .mstem, .mdlg, .mvtext, .mpass, .mpara, .msheet p, .mvtext { text-align: left !important; word-spacing: normal; }
   .mstem, .mdlg, .mvtext { font-size: 14px; line-height: 1.65; }
 }
+
+/* v59: no "Do not write" furniture, narrow margins, one-line options, ruled writing, listening QR */
+.mstrip, .mbot { display: none !important; }
+.msheet { padding: 44px 30px 46px; min-height: 0; }
+.msheet.mcover { padding: 22px 34px 36px; }
+.mhdr { left: 30px; right: 30px; }
+@media (max-width: 700px) {
+  .msheet { padding: 38px 14px 40px; margin: 6px 3px; }
+  .msheet.mcover { padding: 18px 14px 30px; }
+  .mhdr { left: 14px; right: 14px; }
+}
+.mopts { gap: 4px 24px; margin-left: 30px; }
+@media (min-width: 701px) {
+  .mopt { white-space: nowrap; }
+  .mopt .ot { overflow-wrap: normal; }
+}
+.q.mq { break-inside: avoid; page-break-inside: avoid; }
+
+.wbox { position: relative; height: calc(var(--rows, 11) * 34px); margin: 4px 0 2px; }
+.wbox .wl { position: absolute; left: 0; right: 0; top: 0; bottom: 0; pointer-events: none; }
+.wbox .wl i { display: block; height: 34px; box-sizing: border-box; border-bottom: 1px solid #666; }
+.wbox textarea.ruled { position: relative; width: 100%; height: 100%; min-height: 0; margin: 0; resize: none; background: transparent !important; line-height: 34px; padding: 0 6px; border: 0; display: block; }
+
+.mqr { display: none; }
+@page { size: A4; margin: 5mm; }
+@media print {
+  .msheet { height: 282mm !important; padding: 36px 26px 40px; }
+  .msheet.mcover { padding: 18px 30px 30px; }
+  .mhdr { left: 26px; right: 26px; }
+  .msheet[style*="--fit"] > *:not(.mwm):not(.mhdr):not(.mpageno) { zoom: var(--fit); }
+  .mlisten, .mnote { display: none !important; }
+  .mqr { display: flex; align-items: center; gap: 12px; border: 1px solid #000; padding: 6px 10px; margin: 4px 0 10px; break-inside: avoid; }
+  .mqr .qrimg { width: 84px; height: 84px; flex: none; }
+  .mqr .qrimg svg { width: 100%; height: 100%; display: block; }
+  .mqr .qrtxt { font-size: 12.5px; line-height: 1.4; }
+  .mqr .qrtxt span { font-size: 10px; word-break: break-all; color: #333; }
+  .wbox .wl i { border-bottom: 1px solid #444; }
+  .mqr, .wbox .wl, .wbox .wl i { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
