@@ -32,7 +32,7 @@
     7: [['listening1', 'Listening 1'], ['listening2', 'Listening 2'],
       ['grammarvocabulary', 'Grammar & Vocabulary'], ['reading1', 'Reading 1'],
       ['reading2', 'Reading 2'], ['writing1', 'Writing 1'], ['writing2', 'Writing 2']],
-    10: [['listening', 'Listening'], ...standard.slice(2), ['dataAnalysis', 'Data Analysis · Charts']]
+    10: [...upperCore.slice(0, 6), ...upperCore.slice(7)]
   };
   gradeSkills[8] = gradeSkills[7];
   gradeSkills[9] = gradeSkills[7];
@@ -72,7 +72,7 @@
       const task = gradeSkills[9].findIndex(([key]) => key === skill);
       return './grade9/unit-exams/index.html?unit=' + (index + 1) + (task < 0 ? '&mode=full' : '&mode=skill&skill=' + task) + '&open=1';
     }
-    if (grade === 10) return './grade10/index.html?model=' + model + (skill ? '&mode=practice&skill=' + skill : '&mode=exam');
+    if (grade === 10) return './grade10/units/paper-' + model.toLowerCase() + '-preview.html?' + (skill ? 'mode=skill&skill=' + skill : 'mode=full') + '&open=1';
     const paper = grade === 12 && track === 'elective' ? 'a' : model.toLowerCase();
     const unitQuery = grade === 12 && track === 'elective' ? 'unit=' + (index + 1) + '&' : '';
     return './grade' + grade + '/' + track + '/units/paper-' + paper + '-preview.html?' + unitQuery + (skill ? 'mode=skill&skill=' + skill : 'mode=full') + '&open=1';
