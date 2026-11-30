@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#073b2d"><title>Grade 10 · Comprehensive · Ministry-style 60-mark Unit Exam</title>
+<style>
+:root{--green:#0b543c;--gold:#b2873d;--ink:#173c32;--bg:#faf6ed;--line:#dce7df}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,Arial,sans-serif}
+header{background:linear-gradient(115deg,#073b2d,#155c44);border-bottom:3px solid #cfaa58;padding:20px 4vw;color:#fffdf5}header a{color:#fae0a6}
+main{max-width:1000px;margin:auto;padding:14px 12px 60px}h1{font-size:clamp(24px,4vw,33px);margin:6px 0}
+.setup{background:#fff;border:1px solid var(--line);padding:20px;border-radius:13px;margin:14px 0}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.setup label{display:block;margin:6px 0}select,input,button{font:inherit}
+select{width:100%;max-width:420px;border:1px solid #bdd2c5;border-radius:8px;padding:9px}
+#start{background:var(--green);color:#fff;border:0;padding:12px 22px;border-radius:9px;cursor:pointer;font-weight:bold;font-size:17px;margin-top:12px}
+#start:disabled{opacity:.55}
+.meta{color:#53705e;font-size:14px}#ready{font-weight:600}
+@media(max-width:640px){.controls{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="../../shared/exam-tools.css?v=3"><script src="../../shared/short-answer-marking.js"></script><script id="short-answer-critical">
+/* English short answer marking for My Exams.
+   Accept the expected answer as a complete contiguous phrase, with up to four
+   words above the question's stated maximum. This checks text, not meaning. */
+(function(g){
+"use strict";
+function words(value){
+ return String(value==null?"":value)
+ .normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'")
+ .replace(/\b(\d+)\s*[-–]\s*(\d+)\b/g,"$1 $2")
+ .replace(/[^\p{L}\p{N}]+/gu," ").trim().split(/\s+/).filter(Boolean);
+}
+function evaluate(value,question){
+ const typed=words(value),limit=Number(question&&question.maxWords);
+ const maxWords=Number.isFinite(limit)&&limit>0?Math.floor(limit):4;
+ const permitted=maxWords+4;
+ const variants=[...(Array.isArray(question&&question.answers)?question.answers:[]),question&&question.answer]
+   .filter(x=>typeof x==="string"&&x.trim()).flatMap(x=>x.split(/\s+(?:\/|\bor\b)\s+/i));
+ const reference=variants.length?variants[0]:"";
+ if(!typed.length)return {correct:false,reason:"empty",wordCount:0,maxWords,permitted,reference};
+ if(typed.length>permitted)return {correct:false,reason:"too-long",wordCount:typed.length,maxWords,permitted,reference};
+ for(const v of variants){
+  const target=words(v);
+  if(!target.length)continue;
+  for(let i=0;i<=typed.length-target.length;i++){
+   if(target.every((word,j)=>typed[i+j]===word)){
+    return {correct:true,reason:"matched",wordCount:typed.length,maxWords,permitted,reference};
+   }
+  }
+ }
+ return {correct:false,reason:variants.length?"no-match":"manual",wordCount:typed.length,maxWords,permitted,reference};
+}
+g.MyExamsShortAnswers={evaluate,words};
+})(window);
+</script><script src="../../shared/data-charts.js"></script><script src="../../shared/learning-feedback.js?v=7"></script><link rel="stylesheet" href="../../shared/assessment-theme.css?v=28"><link rel="stylesheet" href="../../shared/ministry-exam.css?v=2"><script src="../../shared/ministry-exam.js?v=2"></script><script defer src="../../shared/journey-results.js"></script></head><body data-study-tools="compact">
+<header><a href="../index.html">← اختبارات الصف العاشر</a>
+<h1>Grade 10 · Comprehensive Paper 1 (Units 1-4)</h1><p>Ministry-style interactive paper · 8 sections · 45 items · 60 marks</p></header>
+<main>
+
+<section class="setup" id="setup"><div class="controls"><label>Activity mode<select id="mode"><option value="full">Full paper · 150-minute timer</option><option value="skill">One skill · no timer</option></select></label><label id="skillWrap" hidden>Skill<select id="skill"><option value="lst1">Listening 1 · 7 marks</option><option value="lst2">Listening 2 · 8 marks</option><option value="vcb">Vocabulary · 5 marks</option><option value="grm">Grammar · 5 marks</option><option value="rdg1">Reading 1 · 10 marks</option><option value="rdg2">Reading 2 · 10 marks</option><option value="wrt1">Writing 1 · 5 marks</option><option value="wrt2">Writing 2 · 10 marks</option></select></label></div>
+<p class="meta">The full paper opens as paged sheets with the exact official ministry exam layout: cover, page furniture, bubbles and writing lines — solved on screen.</p>
+<p id="ready">Checking all eight sections and source-matched recordings…</p><button id="start" disabled>Start practice</button></section>
+<div id="paper" hidden></div>
+</main><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const PAPER={main:'comprehensive-1-paper.json',l1:'unit1-listening1-original-draft.json',l2:'unit3-listening2-original-draft.json',scope:'الوحدات ١ - ٤',label:'Comprehensive Paper 1 - Units 1-4',journey:'unit-E'};
+const ORDER=['lst1','lst2','vcb','grm','rdg1','rdg2','wrt1','wrt2'];
+let sections={},audioManifest={},loaded=false;
+$('mode').onchange=()=>$('skillWrap').hidden=$('mode').value!=='skill';
+async function digest(s){if(!crypto.subtle)return'';const bytes=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)));return Array.from(bytes).map(b=>b.toString(16).padStart(2,'0')).join('')}
+async function initialize(){
+ try{const [r,a,b,m]=await Promise.all([fetch(PAPER.main),fetch(PAPER.l1),fetch(PAPER.l2),fetch('audio/manifest.json',{cache:'no-store'}).catch(()=>null)]);
+ if(!r.ok||!a.ok||!b.ok)throw Error('One original section source is missing');
+ const data=await r.json(),l1=await a.json(),l2=await b.json();audioManifest=m&&m.ok?await m.json():{};
+ sections={...data.sections,lst1:l1,lst2:l2};
+ if(ORDER.reduce((n,k)=>n+Number(sections[k]?.marks||0),0)!==60||l1.questions.length!==7||l2.questions.length!==8)throw Error('Structure not validated');
+ for(const k of ['lst1','lst2']){const src=k==='lst1'?PAPER.l1:PAPER.l2,entry=audioManifest[src];sections[k].verifiedAudio=!!(entry&&entry.scriptSha256&&entry.scriptSha256===await digest(sections[k].script));sections[k].audioFile=sections[k].verifiedAudio?'audio/'+entry.mp3:null}
+ loaded=true;$('ready').textContent='Eight sections available · 60 marks. Source-matched Listening MP3: '+['lst1','lst2'].filter(k=>sections[k].verifiedAudio).length+' / 2. Short answers and writing remain teacher-reviewed.';$('start').disabled=false;
+ if(direct.get('open')==='1'&&(direct.get('mode')==='full'||direct.get('mode')==='skill'&&ORDER.includes(direct.get('skill'))))startExam();
+ }catch(e){$('ready').textContent='Paper unavailable: '+e.message}
+}
+function startExam(){
+ if(!loaded)return;
+ $('setup').hidden=true;$('paper').hidden=false;
+ window.__exam=window.MyExamsMinistry.start({
+  mount:$('paper'),sections,mode:$('mode').value,skill:$('skill').value,order:ORDER,layout:'g10',coverModel:'g10',
+  durationMinutes:150,totalMarks:60,
+  sessionHdr:'ENGLISH, GRADE 10, SEMESTER ONE, 1st SESSION',year:'2026/2027',zYear:'2026/2027',
+  audio:{lst1:sections.lst1.audioFile||null,lst2:sections.lst2.audioFile||null},
+  scopeLine:PAPER.scope,paperLabel:'Grade 10 · '+PAPER.label,
+  logoBase:'../../shared/ministry/',journeyModel:PAPER.journey,initialPage:Math.max(0,parseInt(direct.get('page')||'0',10)||0),
+  onExit:()=>{$('paper').hidden=true;$('paper').innerHTML='';$('setup').hidden=false;window.scrollTo(0,0)}
+ });
+}
+const direct=new URLSearchParams(location.search);
+if(direct.get('mode')==='skill'&&ORDER.includes(direct.get('skill'))){$('mode').value='skill';$('skill').value=direct.get('skill');$('mode').onchange()}
+$('start').onclick=startExam;if(direct.get('finish')==='1')setTimeout(()=>window.__exam&&window.__exam.finish(),400);initialize();
+</script><script defer src="../../shared/exam-tools.js?v=3"></script></body></html>

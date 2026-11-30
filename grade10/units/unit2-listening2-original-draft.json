@@ -1,0 +1,111 @@
+{
+ "id": "g10-unit2-lst2-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 2,
+  "title": "Climate Change"
+ },
+ "skill": "Listening 2",
+ "genre": "talk",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 2 Climate Change",
+ "voice": "female",
+ "script": "Part One\nMy name is Dr Hind, and I work with a team that studies how heat affects cities. Today I would like to tell you about a simple idea that is helping many cities stay cooler: the green roof.\nA green roof is a normal roof that is covered with soil and plants. It might look like a small garden in the sky. Many people think that green roofs are only for beauty, but they have three serious advantages.\nFirst, plants give shade and also release water into the air, which cools the building. On a hot summer afternoon, a dark concrete roof can reach seventy degrees, but a roof covered with plants can stay about thirty degrees lower.\nSecond, a green roof protects the building. The soil acts like a blanket, so less heat enters the rooms below. Offices and homes then use less air conditioning, and the owners save money on electricity.\nThird, green roofs help with heavy rain. In a city, the water from a storm usually runs quickly down the streets and sometimes causes floods. Plants and soil, however, can hold up to half of the rainwater, so the streets stay safer.\nPart Two\nOf course, green roofs are not perfect. They cost more to build than ordinary roofs, and the building needs to be strong enough to carry the weight of wet soil. A roof also needs a special waterproof layer, otherwise water can enter the ceiling.\nIn a hot country such as Oman, the choice of plant is very important. Experts recommend local plants that need very little water, such as aloe and certain small desert flowers. Some of these plants can live for months with only a little rain, and a simple drip system gives them the water they need.\nSeveral cities have already started projects. In one city, a school added a green roof to its library. The students planted the roof themselves and now they measure its temperature every month. They have learned that the room under the roof is two degrees cooler than the other rooms.\nSo what can you do? You do not need to own a building. You can ask your school or your community centre to consider a small green roof, or you can begin with a few plants on your own balcony. Small steps like these can start a big change.\nThank you for listening.",
+ "passage": "Part One\nMy name is Dr Hind, and I work with a team that studies how heat affects cities. Today I would like to tell you about a simple idea that is helping many cities stay cooler: the green roof.\nA green roof is a normal roof that is covered with soil and plants. It might look like a small garden in the sky. Many people think that green roofs are only for beauty, but they have three serious advantages.\nFirst, plants give shade and also release water into the air, which cools the building. On a hot summer afternoon, a dark concrete roof can reach seventy degrees, but a roof covered with plants can stay about thirty degrees lower.\nSecond, a green roof protects the building. The soil acts like a blanket, so less heat enters the rooms below. Offices and homes then use less air conditioning, and the owners save money on electricity.\nThird, green roofs help with heavy rain. In a city, the water from a storm usually runs quickly down the streets and sometimes causes floods. Plants and soil, however, can hold up to half of the rainwater, so the streets stay safer.\nPart Two\nOf course, green roofs are not perfect. They cost more to build than ordinary roofs, and the building needs to be strong enough to carry the weight of wet soil. A roof also needs a special waterproof layer, otherwise water can enter the ceiling.\nIn a hot country such as Oman, the choice of plant is very important. Experts recommend local plants that need very little water, such as aloe and certain small desert flowers. Some of these plants can live for months with only a little rain, and a simple drip system gives them the water they need.\nSeveral cities have already started projects. In one city, a school added a green roof to its library. The students planted the roof themselves and now they measure its temperature every month. They have learned that the room under the roof is two degrees cooler than the other rooms.\nSo what can you do? You do not need to own a building. You can ask your school or your community centre to consider a small green roof, or you can begin with a few plants on your own balcony. Small steps like these can start a big change.\nThank you for listening.",
+ "wordCount": 400,
+ "marks": 8,
+ "questions": [
+  {
+   "type": "short",
+   "stem": "What does a green roof look like?",
+   "answer": "a small garden in the sky",
+   "answers": [
+    "a small garden in the sky",
+    "a small garden"
+   ],
+   "maxWords": 4,
+   "evidence": "It might look like a small garden in the sky."
+  },
+  {
+   "type": "short",
+   "stem": "How hot can a dark concrete roof become?",
+   "answer": "seventy degrees",
+   "answers": [
+    "seventy degrees",
+    "70 degrees",
+    "70"
+   ],
+   "maxWords": 4,
+   "evidence": "can reach seventy degrees"
+  },
+  {
+   "type": "short",
+   "stem": "How much rainwater can plants and soil hold?",
+   "answer": "up to half",
+   "answers": [
+    "up to half",
+    "half",
+    "up to half of the rainwater"
+   ],
+   "maxWords": 4,
+   "evidence": "can hold up to half of the rainwater"
+  },
+  {
+   "type": "short",
+   "stem": "Which plants do experts recommend for Oman?",
+   "answer": "local plants",
+   "answers": [
+    "local plants",
+    "local plants that need very little water",
+    "aloe"
+   ],
+   "maxWords": 4,
+   "evidence": "Experts recommend local plants that need very little water"
+  },
+  {
+   "type": "tf",
+   "stem": "A green roof is only for beauty.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Many people think that green roofs are only for beauty, but they have three serious advantages."
+  },
+  {
+   "type": "tf",
+   "stem": "Green roofs cost less to build than ordinary roofs.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "They cost more to build than ordinary roofs"
+  },
+  {
+   "type": "tf",
+   "stem": "The students measure the temperature of their roof every month.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "now they measure its temperature every month"
+  },
+  {
+   "type": "tf",
+   "stem": "The speaker says you must own a building to start a green roof.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "You do not need to own a building."
+  }
+ ],
+ "audioStatus": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+}

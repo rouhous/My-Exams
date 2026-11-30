@@ -1,0 +1,105 @@
+{
+ "id": "g10-unit4-lst1-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 4,
+  "title": "Civilisation"
+ },
+ "skill": "Listening 1",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 4 Civilisation",
+ "script": "Sara: Khalid, I heard that you went to the old fort at Al Hosn during the holiday, and I would love to hear about it.\nKhalid: Yes, my uncle took the whole family. It was my first visit.\nSara: What did you think of it?\nKhalid: It is enormous. The walls are made of mud bricks, and some of them are over three metres thick.\nSara: Why are they so thick?\nKhalid: The guide said that the thick walls kept the rooms cool in summer and protected the people from enemies.\nSara: That's clever. Did you see inside?\nKhalid: Yes, we walked through more than twenty rooms, including a kitchen, a meeting room and a small prison.\nSara: A prison! Was it frightening?\nKhalid: A little. It was very dark, and the door was made of heavy wood.\nSara: What else did you see?\nKhalid: A tall tower where guards used to watch the road. We climbed eighty steps to reach the top.\nSara: Eighty steps! Were you tired?\nKhalid: Very, but the view was incredible. You can see the palm trees and the mountains in the distance.\nSara: How old is the fort?\nKhalid: Parts of it are many centuries old, but it was repaired several times, and the last repairs were completed carefully.\nSara: Did you take photographs?\nKhalid: Hundreds. I also bought a book about the fort in the gift shop, and it cost three rials, which I thought was fair.\nSara: Was there a guide?\nKhalid: Yes, a very friendly man called Mr Hamed, and he spoke good English.\nSara: Perhaps I could visit with my class. Is it far from here?\nKhalid: It takes about two hours by car. Early morning is the best time, because it is much cooler.\nSara: Is the entrance expensive?\nKhalid: Not at all. Students pay half a rial.\nSara: That's cheap! I think I will ask our teacher about a trip.\nKhalid: Good idea. I will lend you my book, if you like.\nSara: Thank you, Khalid. That would be very kind.",
+ "passage": "Sara: Khalid, I heard that you went to the old fort at Al Hosn during the holiday, and I would love to hear about it.\nKhalid: Yes, my uncle took the whole family. It was my first visit.\nSara: What did you think of it?\nKhalid: It is enormous. The walls are made of mud bricks, and some of them are over three metres thick.\nSara: Why are they so thick?\nKhalid: The guide said that the thick walls kept the rooms cool in summer and protected the people from enemies.\nSara: That's clever. Did you see inside?\nKhalid: Yes, we walked through more than twenty rooms, including a kitchen, a meeting room and a small prison.\nSara: A prison! Was it frightening?\nKhalid: A little. It was very dark, and the door was made of heavy wood.\nSara: What else did you see?\nKhalid: A tall tower where guards used to watch the road. We climbed eighty steps to reach the top.\nSara: Eighty steps! Were you tired?\nKhalid: Very, but the view was incredible. You can see the palm trees and the mountains in the distance.\nSara: How old is the fort?\nKhalid: Parts of it are many centuries old, but it was repaired several times, and the last repairs were completed carefully.\nSara: Did you take photographs?\nKhalid: Hundreds. I also bought a book about the fort in the gift shop, and it cost three rials, which I thought was fair.\nSara: Was there a guide?\nKhalid: Yes, a very friendly man called Mr Hamed, and he spoke good English.\nSara: Perhaps I could visit with my class. Is it far from here?\nKhalid: It takes about two hours by car. Early morning is the best time, because it is much cooler.\nSara: Is the entrance expensive?\nKhalid: Not at all. Students pay half a rial.\nSara: That's cheap! I think I will ask our teacher about a trip.\nKhalid: Good idea. I will lend you my book, if you like.\nSara: Thank you, Khalid. That would be very kind.",
+ "wordCount": 343,
+ "speakerTurns": 27,
+ "speakers": [
+  "Sara",
+  "Khalid"
+ ],
+ "speakersLabel": "Sara and Khalid",
+ "marks": 7,
+ "questions": [
+  {
+   "type": "mc",
+   "stem": "Khalid visited the fort at Al Hosn with his ____________.",
+   "options": [
+    "friends",
+    "family",
+    "class"
+   ],
+   "answer": 1,
+   "evidence": "my uncle took the whole family"
+  },
+  {
+   "type": "mc",
+   "stem": "The walls of the fort are made of ____________.",
+   "options": [
+    "mud bricks",
+    "white marble",
+    "red stone"
+   ],
+   "answer": 0,
+   "evidence": "The walls are made of mud bricks"
+  },
+  {
+   "type": "mc",
+   "stem": "Khalid walked through more than ____________ rooms.",
+   "options": [
+    "fifty",
+    "ten",
+    "twenty"
+   ],
+   "answer": 2,
+   "evidence": "more than twenty rooms"
+  },
+  {
+   "type": "mc",
+   "stem": "Khalid climbed ____________ steps to reach the top of the tower.",
+   "options": [
+    "one hundred",
+    "eighty",
+    "eighteen"
+   ],
+   "answer": 1,
+   "evidence": "We climbed eighty steps"
+  },
+  {
+   "type": "mc",
+   "stem": "The book from the gift shop cost ____________.",
+   "options": [
+    "three rials",
+    "thirteen rials",
+    "one rial"
+   ],
+   "answer": 0,
+   "evidence": "it cost three rials"
+  },
+  {
+   "type": "mc",
+   "stem": "The guide's name was Mr ____________.",
+   "options": [
+    "Salim",
+    "Nasser",
+    "Hamed"
+   ],
+   "answer": 2,
+   "evidence": "a very friendly man called Mr Hamed"
+  },
+  {
+   "type": "mc",
+   "stem": "Students pay ____________ to enter the fort.",
+   "options": [
+    "half a rial",
+    "two rials",
+    "nothing"
+   ],
+   "answer": 0,
+   "evidence": "Students pay half a rial"
+  }
+ ],
+ "audioStatus": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+}

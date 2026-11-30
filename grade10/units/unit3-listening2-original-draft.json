@@ -1,0 +1,112 @@
+{
+ "id": "g10-unit3-lst2-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 3,
+  "title": "Renewable Energy"
+ },
+ "skill": "Listening 2",
+ "genre": "talk",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 3 Renewable Energy",
+ "voice": "male",
+ "script": "Part One\nGood morning, everyone. My name is Mr Omar, and I am an engineer at a solar power station. This morning I would like to describe a normal day at my work, and I hope it will help some of you think about a future career.\nMy day begins at six in the morning, before the sun is high. The first task is to check the computer screens in the control room. They show how much electricity each part of the station is producing. If a number is lower than usual, I look for the reason. Often the cause is simple, such as dust or a bird's nest on a panel.\nAt about eight o'clock, the cleaning team arrives. We use special machines with soft brushes and a little water, because strong cleaning can scratch the glass. On average, one team cleans four hundred panels in an hour. It is important work, because clean panels produce almost twenty per cent more electricity.\nPart Two\nAround noon, the sun is at its highest and the station produces the most power. This is also the hottest time of day, so we stay in the air-conditioned control room and watch the screens. Interestingly, panels are slightly less efficient in extreme heat, which surprises many visitors.\nIn the afternoon, we take care of the batteries. They store extra electricity so that families can use solar power in the evening. Without batteries, the lights would go off when the sun sets. Each battery room must stay cool, so one engineer checks the temperature every hour.\nAt the end of the day I write a short report. It includes the total power produced, any problems we found and the plan for tomorrow. My favourite part of the job is knowing that thousands of families use the clean energy we make.\nIf you enjoy science and mathematics, I suggest you think about engineering. You can study at a university in Oman, and many companies now offer training to young graduates. Thank you for listening.",
+ "passage": "Part One\nGood morning, everyone. My name is Mr Omar, and I am an engineer at a solar power station. This morning I would like to describe a normal day at my work, and I hope it will help some of you think about a future career.\nMy day begins at six in the morning, before the sun is high. The first task is to check the computer screens in the control room. They show how much electricity each part of the station is producing. If a number is lower than usual, I look for the reason. Often the cause is simple, such as dust or a bird's nest on a panel.\nAt about eight o'clock, the cleaning team arrives. We use special machines with soft brushes and a little water, because strong cleaning can scratch the glass. On average, one team cleans four hundred panels in an hour. It is important work, because clean panels produce almost twenty per cent more electricity.\nPart Two\nAround noon, the sun is at its highest and the station produces the most power. This is also the hottest time of day, so we stay in the air-conditioned control room and watch the screens. Interestingly, panels are slightly less efficient in extreme heat, which surprises many visitors.\nIn the afternoon, we take care of the batteries. They store extra electricity so that families can use solar power in the evening. Without batteries, the lights would go off when the sun sets. Each battery room must stay cool, so one engineer checks the temperature every hour.\nAt the end of the day I write a short report. It includes the total power produced, any problems we found and the plan for tomorrow. My favourite part of the job is knowing that thousands of families use the clean energy we make.\nIf you enjoy science and mathematics, I suggest you think about engineering. You can study at a university in Oman, and many companies now offer training to young graduates. Thank you for listening.",
+ "wordCount": 338,
+ "marks": 8,
+ "questions": [
+  {
+   "type": "short",
+   "stem": "At what time does Mr Omar's working day begin?",
+   "answer": "six in the morning",
+   "answers": [
+    "six in the morning",
+    "six o'clock",
+    "6 am",
+    "six"
+   ],
+   "maxWords": 4,
+   "evidence": "My day begins at six in the morning"
+  },
+  {
+   "type": "short",
+   "stem": "What shows how much electricity each part of the station is producing?",
+   "answer": "computer screens",
+   "answers": [
+    "computer screens",
+    "the computer screens",
+    "screens"
+   ],
+   "maxWords": 4,
+   "evidence": "computer screens in the control room. They show how much electricity each part of the station is producing"
+  },
+  {
+   "type": "short",
+   "stem": "How many panels can one team clean in an hour?",
+   "answer": "four hundred",
+   "answers": [
+    "four hundred",
+    "400"
+   ],
+   "maxWords": 4,
+   "evidence": "one team cleans four hundred panels in an hour"
+  },
+  {
+   "type": "short",
+   "stem": "Why is each battery room kept cool?",
+   "answer": "because batteries must stay cool",
+   "answers": [
+    "because batteries must stay cool",
+    "batteries must stay cool",
+    "to protect the batteries"
+   ],
+   "maxWords": 4,
+   "evidence": "Each battery room must stay cool"
+  },
+  {
+   "type": "tf",
+   "stem": "Strong cleaning is safe for the glass of the panels.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "strong cleaning can scratch the glass"
+  },
+  {
+   "type": "tf",
+   "stem": "The station produces the most power around noon.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Around noon, the sun is at its highest and the station produces the most power"
+  },
+  {
+   "type": "tf",
+   "stem": "Panels are slightly more efficient in extreme heat.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "panels are slightly less efficient in extreme heat"
+  },
+  {
+   "type": "tf",
+   "stem": "Some companies in Oman offer training to young graduates.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "many companies now offer training to young graduates"
+  }
+ ],
+ "audioStatus": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+}

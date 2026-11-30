@@ -1,0 +1,110 @@
+{
+ "id": "g10-unit4-lst2-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 4,
+  "title": "Civilisation"
+ },
+ "skill": "Listening 2",
+ "genre": "talk",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 4 Civilisation",
+ "voice": "female",
+ "script": "Part One\nHello, everyone. My name is Dr Amina, and I work in a museum. Today I will talk about one of the most remarkable inventions in the history of Oman: the falaj, an ancient system of water channels.\nA falaj is a long, narrow channel that carries water from an underground source to villages and farms. In a country with very little rain, it was a clever solution. Some of these channels were dug more than a thousand years ago, and several are still used today.\nHow does a falaj work? Water flows naturally downhill, so the builders only needed to find a high source and create a gentle slope. The channel was often covered, so that the water did not evaporate in the hot sun.\nThe water was shared fairly. Each family received a turn, and the length of the turn was measured by a simple clock. In the daytime people watched the shadow of a stick, and at night they watched the stars. A trusted person, called the arif, was chosen to manage the schedule.\nPart Two\nThe falaj gave life to the villages. Date palms, lemon trees and vegetables were grown along its path, and families could drink fresh water throughout the year. Because the channels were built together, the work also made communities stronger.\nToday, many of these systems are protected as part of Oman's heritage. Experts clean the channels and repair the stone walls, and visitors can walk beside the water and learn how the system was operated.\nHowever, there are some problems. In a few villages, the water level has dropped because modern wells are used heavily. For this reason, local people and scientists are measuring the water every month and planning how to share it carefully.\nIf you visit a falaj, I recommend going early in the morning, when it is cool and quiet. You can see the water moving slowly through the stone, just as it did a thousand years ago.\nThank you for listening.",
+ "passage": "Part One\nHello, everyone. My name is Dr Amina, and I work in a museum. Today I will talk about one of the most remarkable inventions in the history of Oman: the falaj, an ancient system of water channels.\nA falaj is a long, narrow channel that carries water from an underground source to villages and farms. In a country with very little rain, it was a clever solution. Some of these channels were dug more than a thousand years ago, and several are still used today.\nHow does a falaj work? Water flows naturally downhill, so the builders only needed to find a high source and create a gentle slope. The channel was often covered, so that the water did not evaporate in the hot sun.\nThe water was shared fairly. Each family received a turn, and the length of the turn was measured by a simple clock. In the daytime people watched the shadow of a stick, and at night they watched the stars. A trusted person, called the arif, was chosen to manage the schedule.\nPart Two\nThe falaj gave life to the villages. Date palms, lemon trees and vegetables were grown along its path, and families could drink fresh water throughout the year. Because the channels were built together, the work also made communities stronger.\nToday, many of these systems are protected as part of Oman's heritage. Experts clean the channels and repair the stone walls, and visitors can walk beside the water and learn how the system was operated.\nHowever, there are some problems. In a few villages, the water level has dropped because modern wells are used heavily. For this reason, local people and scientists are measuring the water every month and planning how to share it carefully.\nIf you visit a falaj, I recommend going early in the morning, when it is cool and quiet. You can see the water moving slowly through the stone, just as it did a thousand years ago.\nThank you for listening.",
+ "wordCount": 334,
+ "marks": 8,
+ "questions": [
+  {
+   "type": "short",
+   "stem": "What is a falaj?",
+   "answer": "an ancient system of water channels",
+   "answers": [
+    "an ancient system of water channels",
+    "a system of water channels",
+    "a water channel"
+   ],
+   "maxWords": 4,
+   "evidence": "an ancient system of water channels"
+  },
+  {
+   "type": "short",
+   "stem": "Why was the channel often covered?",
+   "answer": "so the water did not evaporate",
+   "answers": [
+    "so the water did not evaporate",
+    "to stop the water evaporating",
+    "so that the water did not evaporate"
+   ],
+   "maxWords": 4,
+   "evidence": "so that the water did not evaporate in the hot sun"
+  },
+  {
+   "type": "short",
+   "stem": "What did people watch at night to measure the turn?",
+   "answer": "the stars",
+   "answers": [
+    "the stars",
+    "stars"
+   ],
+   "maxWords": 4,
+   "evidence": "at night they watched the stars"
+  },
+  {
+   "type": "short",
+   "stem": "What is the trusted person who manages the schedule called?",
+   "answer": "the arif",
+   "answers": [
+    "the arif",
+    "arif"
+   ],
+   "maxWords": 4,
+   "evidence": "called the arif"
+  },
+  {
+   "type": "tf",
+   "stem": "The falaj carries water from an underground source.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "carries water from an underground source"
+  },
+  {
+   "type": "tf",
+   "stem": "Every family received water for the same number of hours at night only.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Each family received a turn"
+  },
+  {
+   "type": "tf",
+   "stem": "Some villages have a lower water level because of modern wells.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "the water level has dropped because modern wells are used heavily"
+  },
+  {
+   "type": "tf",
+   "stem": "The speaker recommends visiting a falaj at midday.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "I recommend going early in the morning"
+  }
+ ],
+ "audioStatus": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+}

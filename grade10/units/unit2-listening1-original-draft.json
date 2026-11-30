@@ -1,0 +1,105 @@
+{
+ "id": "g10-unit2-lst1-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 2,
+  "title": "Climate Change"
+ },
+ "skill": "Listening 1",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 2 Climate Change",
+ "script": "Hamad: Reem, have you got a moment? I want to ask you about the recycling project.\nReem: Of course, Hamad. Are you thinking of joining the eco-club?\nHamad: Yes, my science teacher, Mrs Salma, told me you started it last September.\nReem: That's right. At first there were only five of us, but now there are twenty-two members.\nHamad: Twenty-two! What was the first thing you did?\nReem: We counted the bottles in the canteen bins for a whole week. We found more than six hundred plastic bottles.\nHamad: That's a lot. What did you do with that information?\nReem: We put a big recycling box in every corridor, and each box has a colour: blue for plastic and yellow for paper.\nHamad: Does it work? Do students really use the boxes?\nReem: Mostly, yes. In the first month we collected nearly four hundred bottles instead of throwing them away.\nHamad: What happens to the bottles after that?\nReem: A local company collects them every Wednesday and turns them into plastic chairs for primary schools.\nHamad: That's clever. I didn't know plastic could be used like that.\nReem: Neither did I until we visited the factory.\nHamad: Do teachers help you as well?\nReem: Yes, but the best help comes from the cleaners. They noticed that the boxes were often full, so they suggested bigger ones.\nHamad: Good idea. What is the next step for the club?\nReem: We want to reduce the electricity we use. We plan to put stickers beside the light switches in every classroom.\nHamad: Stickers? Will that really make a difference?\nReem: Last term we tried it in four rooms, and those rooms used about fifteen per cent less electricity.\nHamad: That is impressive! When do you meet?\nReem: Every Monday during the long break, in the science lab.\nHamad: Perfect. I have football practice after school, so Monday is good for me.\nReem: Great. Bring a friend, because we need volunteers for Green Week.\nHamad: When is Green Week?\nReem: It starts on the third of next month, and we want to plant thirty small trees in the school garden.\nHamad: I would love to help with that. Should I bring anything?\nReem: Just a hat, because the garden is very sunny.\nHamad: Of course. Thank you, Reem. See you on Monday.\nReem: See you, Hamad. I'm glad you are joining us.",
+ "passage": "Hamad: Reem, have you got a moment? I want to ask you about the recycling project.\nReem: Of course, Hamad. Are you thinking of joining the eco-club?\nHamad: Yes, my science teacher, Mrs Salma, told me you started it last September.\nReem: That's right. At first there were only five of us, but now there are twenty-two members.\nHamad: Twenty-two! What was the first thing you did?\nReem: We counted the bottles in the canteen bins for a whole week. We found more than six hundred plastic bottles.\nHamad: That's a lot. What did you do with that information?\nReem: We put a big recycling box in every corridor, and each box has a colour: blue for plastic and yellow for paper.\nHamad: Does it work? Do students really use the boxes?\nReem: Mostly, yes. In the first month we collected nearly four hundred bottles instead of throwing them away.\nHamad: What happens to the bottles after that?\nReem: A local company collects them every Wednesday and turns them into plastic chairs for primary schools.\nHamad: That's clever. I didn't know plastic could be used like that.\nReem: Neither did I until we visited the factory.\nHamad: Do teachers help you as well?\nReem: Yes, but the best help comes from the cleaners. They noticed that the boxes were often full, so they suggested bigger ones.\nHamad: Good idea. What is the next step for the club?\nReem: We want to reduce the electricity we use. We plan to put stickers beside the light switches in every classroom.\nHamad: Stickers? Will that really make a difference?\nReem: Last term we tried it in four rooms, and those rooms used about fifteen per cent less electricity.\nHamad: That is impressive! When do you meet?\nReem: Every Monday during the long break, in the science lab.\nHamad: Perfect. I have football practice after school, so Monday is good for me.\nReem: Great. Bring a friend, because we need volunteers for Green Week.\nHamad: When is Green Week?\nReem: It starts on the third of next month, and we want to plant thirty small trees in the school garden.\nHamad: I would love to help with that. Should I bring anything?\nReem: Just a hat, because the garden is very sunny.\nHamad: Of course. Thank you, Reem. See you on Monday.\nReem: See you, Hamad. I'm glad you are joining us.",
+ "wordCount": 398,
+ "speakerTurns": 30,
+ "speakers": [
+  "Hamad",
+  "Reem"
+ ],
+ "speakersLabel": "Hamad and Reem",
+ "marks": 7,
+ "questions": [
+  {
+   "type": "mc",
+   "stem": "The eco-club began last ____________.",
+   "options": [
+    "September",
+    "January",
+    "June"
+   ],
+   "answer": 0,
+   "evidence": "you started it last September"
+  },
+  {
+   "type": "mc",
+   "stem": "There are now ____________ members in the club.",
+   "options": [
+    "forty-two",
+    "twelve",
+    "twenty-two"
+   ],
+   "answer": 2,
+   "evidence": "now there are twenty-two members"
+  },
+  {
+   "type": "mc",
+   "stem": "In the canteen bins the club found more than six hundred ____________.",
+   "options": [
+    "paper cups",
+    "plastic bottles",
+    "food boxes"
+   ],
+   "answer": 1,
+   "evidence": "We found more than six hundred plastic bottles."
+  },
+  {
+   "type": "mc",
+   "stem": "A local company collects the bottles every ____________.",
+   "options": [
+    "Wednesday",
+    "Friday",
+    "Monday"
+   ],
+   "answer": 0,
+   "evidence": "A local company collects them every Wednesday"
+  },
+  {
+   "type": "mc",
+   "stem": "The cleaners suggested using ____________ recycling boxes.",
+   "options": [
+    "coloured",
+    "smaller",
+    "bigger"
+   ],
+   "answer": 2,
+   "evidence": "so they suggested bigger ones"
+  },
+  {
+   "type": "mc",
+   "stem": "The rooms with stickers used about ____________ less electricity.",
+   "options": [
+    "five per cent",
+    "fifteen per cent",
+    "fifty per cent"
+   ],
+   "answer": 1,
+   "evidence": "those rooms used about fifteen per cent less electricity"
+  },
+  {
+   "type": "mc",
+   "stem": "Hamad should bring a ____________ to the tree planting.",
+   "options": [
+    "spade",
+    "camera",
+    "hat"
+   ],
+   "answer": 2,
+   "evidence": "Just a hat, because the garden is very sunny."
+  }
+ ],
+ "audioStatus": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+}

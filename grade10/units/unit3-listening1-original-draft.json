@@ -1,0 +1,105 @@
+{
+ "id": "g10-unit3-lst1-new",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 3,
+  "title": "Renewable Energy"
+ },
+ "skill": "Listening 1",
+ "status": "original_theme_aligned_script_and_questions__audio_pending",
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "bookReference": "English for Me 10, Unit 3 Renewable Energy",
+ "script": "Yousuf: Alya, you look excited. What happened?\nAlya: Our class visited the wind farm yesterday with Mrs Huda, our science teacher, and it was amazing.\nYousuf: A wind farm? Is it near the school?\nAlya: No, it took us two hours by bus, but the journey was worth it.\nYousuf: How many turbines are there?\nAlya: Fifty. Each one is as tall as a twenty-storey building, and the blades are very long.\nYousuf: Wow! Could you go inside?\nAlya: Only into the bottom of one turbine. An engineer called Mr Ali showed us the machines.\nYousuf: What did he say about them?\nAlya: He said the blades turn slowly, but they produce enough electricity for thousands of homes.\nYousuf: Does the wind blow every day there?\nAlya: Almost every day. The farm was built on a flat plain because the wind is steady there.\nYousuf: What about the noise? I heard that turbines are very loud.\nAlya: Not really. Standing underneath, it sounded like a quiet fan, and we could talk without shouting.\nYousuf: Interesting. Did the engineer talk about problems?\nAlya: Yes. The biggest problem is the cost. One turbine costs several million rials.\nYousuf: That's a lot of money. Is it worth it?\nAlya: He said it is, because the wind is free, and the farm will pay for itself in about ten years.\nYousuf: Ten years is a long time.\nAlya: True, but each turbine can work for twenty-five years.\nYousuf: Did the visit change your mind about anything?\nAlya: Yes. I used to think wind farms were ugly, but now I think they look elegant against the sky.\nYousuf: Maybe I'll visit with my family. When is it open?\nAlya: Every Saturday, from nine in the morning until two in the afternoon.\nYousuf: Do I need to book?\nAlya: Yes, you must book online, and the tickets are free for students.\nYousuf: Excellent! Could you send me the website?\nAlya: Of course. I will send it tonight, together with the photographs I took.\nYousuf: Thanks, Alya. I can't wait to go.",
+ "passage": "Yousuf: Alya, you look excited. What happened?\nAlya: Our class visited the wind farm yesterday with Mrs Huda, our science teacher, and it was amazing.\nYousuf: A wind farm? Is it near the school?\nAlya: No, it took us two hours by bus, but the journey was worth it.\nYousuf: How many turbines are there?\nAlya: Fifty. Each one is as tall as a twenty-storey building, and the blades are very long.\nYousuf: Wow! Could you go inside?\nAlya: Only into the bottom of one turbine. An engineer called Mr Ali showed us the machines.\nYousuf: What did he say about them?\nAlya: He said the blades turn slowly, but they produce enough electricity for thousands of homes.\nYousuf: Does the wind blow every day there?\nAlya: Almost every day. The farm was built on a flat plain because the wind is steady there.\nYousuf: What about the noise? I heard that turbines are very loud.\nAlya: Not really. Standing underneath, it sounded like a quiet fan, and we could talk without shouting.\nYousuf: Interesting. Did the engineer talk about problems?\nAlya: Yes. The biggest problem is the cost. One turbine costs several million rials.\nYousuf: That's a lot of money. Is it worth it?\nAlya: He said it is, because the wind is free, and the farm will pay for itself in about ten years.\nYousuf: Ten years is a long time.\nAlya: True, but each turbine can work for twenty-five years.\nYousuf: Did the visit change your mind about anything?\nAlya: Yes. I used to think wind farms were ugly, but now I think they look elegant against the sky.\nYousuf: Maybe I'll visit with my family. When is it open?\nAlya: Every Saturday, from nine in the morning until two in the afternoon.\nYousuf: Do I need to book?\nAlya: Yes, you must book online, and the tickets are free for students.\nYousuf: Excellent! Could you send me the website?\nAlya: Of course. I will send it tonight, together with the photographs I took.\nYousuf: Thanks, Alya. I can't wait to go.",
+ "wordCount": 345,
+ "speakerTurns": 29,
+ "speakers": [
+  "Yousuf",
+  "Alya"
+ ],
+ "speakersLabel": "Yousuf and Alya",
+ "marks": 7,
+ "questions": [
+  {
+   "type": "mc",
+   "stem": "The class travelled to the wind farm by ____________.",
+   "options": [
+    "bus",
+    "train",
+    "boat"
+   ],
+   "answer": 0,
+   "evidence": "it took us two hours by bus"
+  },
+  {
+   "type": "mc",
+   "stem": "There are ____________ turbines at the wind farm.",
+   "options": [
+    "five hundred",
+    "fifteen",
+    "fifty"
+   ],
+   "answer": 2,
+   "evidence": "Fifty."
+  },
+  {
+   "type": "mc",
+   "stem": "The engineer who showed the class the machines is Mr ____________.",
+   "options": [
+    "Salim",
+    "Ali",
+    "Omar"
+   ],
+   "answer": 1,
+   "evidence": "An engineer called Mr Ali"
+  },
+  {
+   "type": "mc",
+   "stem": "The wind farm was built on a flat ____________.",
+   "options": [
+    "plain",
+    "mountain",
+    "beach"
+   ],
+   "answer": 0,
+   "evidence": "built on a flat plain because the wind is steady there"
+  },
+  {
+   "type": "mc",
+   "stem": "The farm will pay for itself in about ____________ years.",
+   "options": [
+    "twenty-five",
+    "two",
+    "ten"
+   ],
+   "answer": 2,
+   "evidence": "will pay for itself in about ten years"
+  },
+  {
+   "type": "mc",
+   "stem": "Each turbine can work for ____________ years.",
+   "options": [
+    "ten",
+    "twenty-five",
+    "fifty"
+   ],
+   "answer": 1,
+   "evidence": "each turbine can work for twenty-five years"
+  },
+  {
+   "type": "mc",
+   "stem": "The wind farm is open every ____________.",
+   "options": [
+    "Sunday",
+    "Friday",
+    "Saturday"
+   ],
+   "answer": 2,
+   "evidence": "Every Saturday"
+  }
+ ],
+ "audioStatus": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+}
