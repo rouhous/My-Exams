@@ -91,8 +91,11 @@
   function gridFor(sources, questions, rng) {
     const count = sources[0].options.length;
     const targets = questions.map(q => q.target);
+    const subject = option => String(option).split('/').pop().replace(/\.[a-z0-9]+$/i, '').replace(/-(?:[a-z]{0,3}\d?[a-z]?\d?[a-z]|v\d+[a-z]?)$/i, '');
+    const used = new Set(targets.map(subject));
     const distractors = [...new Set(sources.flatMap(s => s.options))].filter(option => !targets.includes(option));
-    const options = shuffle([...targets, ...shuffle(distractors, rng).slice(0, count - targets.length)], rng);
+    const unique = shuffle(distractors, rng).filter(option => !used.has(subject(option)) && used.add(subject(option)));
+    const options = shuffle([...targets, ...unique.slice(0, count - targets.length)], rng);
     return { kind: sources[0].grid, options };
   }
 
