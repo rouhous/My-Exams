@@ -10,9 +10,10 @@
   const scope = grade < 11 ? String(grade) : grade + '-' + track;
   const newSeed = () => crypto.getRandomValues(new Uint32Array(1))[0];
   const validSeed = /^\d{1,10}$/.test(params.get('seed') || '') && Number(params.get('seed')) <= 0xffffffff;
-  const seed = randomExam ? (validSeed ? Number(params.get('seed')) : newSeed()) : 20261120;
-  const title = randomExam ? 'Random exam' : 'Comprehensive exam';
-  const paperKey = 'my-exams-mixed-v1:' + scope + ':' + (randomExam ? 'random-' : 'fixed-') + seed;
+  const seed = randomExam ? (validSeed ? Number(params.get('seed')) : newSeed()) : 20261120 + (grade <= 9 && /^\d$/.test(params.get('unit') || '') ? Number(params.get('unit')) : 0);
+  const unitNo = grade >= 5 && grade <= 9 && !randomExam && /^\d$/.test(params.get('unit') || '') ? Number(params.get('unit')) : 0;
+  const title = unitNo ? 'Unit ' + unitNo + ' exam' : randomExam ? 'Random exam' : 'Comprehensive exam';
+  const paperKey = 'my-exams-mixed-v1:' + scope + ':' + (unitNo ? 'unit' + unitNo + '-' : randomExam ? 'random-' : 'fixed-') + seed;
   const storageKey = window.MyExamsJourney?.storageKey(paperKey) || paperKey;
   const cachedPaper = 'my-exams-downloaded-papers-v1';
   const emptyState = () => ({ attemptId: window.MyExamsJourney ? crypto.randomUUID() : null, version: 2, started: null, page: 0, answers: {}, finished: false });
@@ -377,7 +378,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './paper.js?v=13', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './paper.js?v=14', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
@@ -400,6 +401,7 @@
   async function init() {
     if (!/^(?:[5-9]|10|1[12]-(?:core|elective))$/.test(scope)) throw Error('Choose a grade from the exam portal.');
     const query = new URLSearchParams({ grade: String(grade), mode: randomExam ? 'random' : 'exam' });
+    if (unitNo) query.set('unit', String(unitNo));
     if (grade >= 11) query.set('track', track);
     if (randomExam) {
       $('newPaper').href = '?' + query.toString();
@@ -423,6 +425,11 @@
     }
     if (!response || !response.ok) throw Error('The question bank could not be loaded. Check the connection and reload the page.');
     bank = await response.json();
+    if (unitNo) {
+      const only = bank.units.filter(u => u.unit === unitNo);
+      if (!only.length) throw Error('This unit is not available for this grade.');
+      bank = { ...bank, units: only };
+    }
     sections = window.MyExamsMixed.build(bank, seed);
     if (grade >= 7 && grade <= 9) prepareMatching(sections.find(section => section.key === 'reading1'));
     $('title').textContent = title + ' · Grade ' + grade + (grade >= 11 ? ' ' + titleFor(track) : '');
