@@ -253,172 +253,172 @@
     "rdg2": {
       "title": "Reading 2: Interactive university email",
       "marks": 8,
-      "passage": "Dear Mariam,\n\nThank you for asking about my first month at university. I was excited when I arrived, but the timetable was quite different from school. Some lectures finished early while others were followed by laboratory sessions, so I had to plan independent study rather than wait for homework instructions. I now keep a weekly schedule that includes revision, meals, exercise and time to contact my family. It is not perfect, but it helps me avoid leaving assignments until the final evening. I check it each Sunday and change my plan when a group project requires extra preparation.\n\nYou asked how I chose my course. Before applying, I compared the official descriptions of several programmes. I checked entry requirements, practical modules and the support available to first-year students. I also attended an open day and spoke to current students. Their experiences were different, so I did not assume that one person's opinion represented everyone. The admissions office answered a question about a deadline that had been reported incorrectly on social media.\n\nLiving away from home has taught me to manage money carefully. I record transport, food and study expenses, then review the totals every weekend. I still make mistakes, especially when I buy things without planning, but I am learning to make realistic choices. My roommate and I also share responsibility for keeping our study area tidy. We disagree occasionally, yet discussing expectations calmly has helped us work together. We have even agreed on quiet hours before important assessments.\n\nIf you are worried about making friends, remember that many new students feel uncertain. I joined a small science club, where we work on practical projects and discuss our interests. I also attended a study-skills workshop after finding my first research assignment difficult. The adviser showed us how to locate reliable sources and ask questions during tutorials.\n\nPlease do not think you must solve every problem alone. University independence means taking responsibility, but it also means knowing when to ask for help. I hope you can visit a campus before making your final choice. Write back and tell me which subjects interest you most.\n\nBest wishes,\nSalim",
-      "wordCount": 356,
+      "passage": "Email 1: From Salim to his cousin Mariam\n\nHi Mariam,\n\nHow are you? Thanks for your message. You asked how my first month at university has been, so here is the honest answer: busy, but good. The timetable is nothing like school. On Monday I have lectures from eight until twelve, and then nothing until a laboratory session at four. At first I wasted those empty hours on my phone, but now I use them in the library. Nobody tells you to do your homework here. You have to decide for yourself.\n\nThe food in the canteen is not bad, though I miss my mother's cooking. Living in the student residence has been the biggest change. My roommate, Hamad, comes from Salalah, and we have already agreed on a plan: quiet after ten o'clock on weekdays, and the cleaning is shared equally.\n\nHow about you? Have you decided which course to apply for?\n\nSalim\n\nEmail 2: From Mariam to Salim\n\nDear Salim,\n\nIt sounds exciting! I am still undecided. I like biology, but my father thinks I should study engineering because there are more jobs. Last week I went to an open day at a university, and I spoke to a student who said that she nearly changed course after the first semester. That made me feel better, because it means you are allowed to change your mind.\n\nDo you have any advice about money? I worry that I will spend everything in the first month.\n\nMariam\n\nEmail 3: From Salim to Mariam\n\nHi Mariam,\n\nDo not worry about changing your mind. A boy in my group started in engineering and moved to computer science after six weeks. As for money, I write down everything I spend in a small notebook, and every Friday I add it up. It sounds boring, but I found out that I spent nearly ten rials on snacks in one week!\n\nMy best advice is to join a club. I joined the science club, and I have met people from other courses. It makes the university feel smaller and friendlier.\n\nGood luck, and tell me what you decide.\n\nSalim",
+      "wordCount": 354,
       "questions": [
         {
           "type": "mc",
-          "stem": "What was different about Salim's timetable?",
+          "stem": "What does Salim say about his first month?",
           "options": [
-            "All classes ended at the same time",
-            "He had to plan independent study",
-            "There were no practical sessions"
+            "It has been boring",
+            "It has been busy but good",
+            "It has been very easy"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "How did Salim compare courses?",
+          "stem": "What does Salim do now with the empty hours on Mondays?",
           "options": [
-            "By reading official programme details",
-            "By copying a friend's choice",
-            "By following advertisements only"
+            "He studies in the library",
+            "He sleeps in his room",
+            "He goes home"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "Who corrected the application deadline information?",
+          "stem": "What did Salim and Hamad agree on?",
           "options": [
-            "A sports coach",
-            "His roommate",
-            "The admissions office"
+            "To eat together every day",
+            "To study the same course",
+            "Quiet after ten o'clock and shared cleaning"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "How often does Salim review his expenses?",
+          "stem": "What does Mariam's father think she should study?",
           "options": [
-            "Every morning",
-            "Every weekend",
-            "Once a year"
+            "Biology",
+            "Engineering",
+            "Art"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What helped Salim and his roommate?",
+          "stem": "Why did the open day make Mariam feel better?",
           "options": [
-            "Calmly discussing expectations",
-            "Ignoring disagreements",
-            "Avoiding shared responsibilities"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "Which club did Salim join?",
-          "options": [
-            "A drama club",
-            "A travel club",
-            "A science club"
+            "She met her future roommate",
+            "She won a prize",
+            "She learned that students can change course"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "Where did Salim learn to locate reliable sources?",
+          "stem": "What happened to the boy in Salim's group?",
           "options": [
-            "At a study-skills workshop",
-            "At a shopping centre",
-            "During a sports match"
+            "He changed from engineering to computer science",
+            "He left university",
+            "He failed an exam"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What does Salim believe university independence includes?",
+          "stem": "How does Salim keep control of his money?",
           "options": [
-            "Never asking questions",
-            "Taking responsibility and seeking help",
-            "Avoiding all difficult tasks"
+            "He asks his parents",
+            "He writes down what he spends and adds it up on Fridays",
+            "He uses only cash"
           ],
           "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why does Salim recommend joining a club?",
+          "options": [
+            "It is free",
+            "It helps with exams",
+            "It makes university feel smaller and friendlier"
+          ],
+          "answer": 2
         }
       ]
     },
     "rdg3": {
       "title": "Reading 3: First semester university narrative",
       "marks": 10,
-      "passage": "When Abdullah received an offer to study at university, he was pleased but nervous. He had worked hard at school, yet he had never lived away from his family. His first concern was accommodation. He compared the university residence with a rented room, checking costs, transport and the distance from lectures. After discussing the options with his parents, he chose the residence for the first semester.\n\nDuring orientation week, Abdullah met students from different towns. Some were confident speaking to strangers, while others were quiet. He joined a small group exploring the library and science laboratories. A student guide explained how to borrow books, reserve study spaces and contact an academic adviser. Abdullah wrote down the information because he knew he would not remember every detail from the tour. He also learned where to find the official timetable and how to check changes to lecture rooms.\n\nHis first group assignment was more difficult than expected. Four students had to prepare a presentation about reducing water use on campus. Abdullah wanted to start collecting facts immediately, but another member suggested dividing the responsibilities first. They agreed that two people would research reliable sources, one would design the slides and Abdullah would organise the speaking order.\n\nA week later, the team discovered that one of their figures came from an outdated report. The presentation was due soon, and Abdullah considered keeping the number to save time. His classmate reminded him that accurate information mattered more than finishing early. They checked the university library database, found a newer report and changed their conclusion. The extra work made the presentation clearer and more trustworthy.\n\nAt the same time, Abdullah struggled to balance lectures with independent study. He sometimes spent too long on his phone and then rushed through homework. After attending a study-skills workshop, he began using a weekly timetable with short breaks. He also started walking in the evenings and contacting his family regularly. These changes did not remove every difficulty, but they helped him feel more organised. His roommate encouraged him to keep trying even when a difficult week interrupted the new routine.\n\nAt the end of the semester, Abdullah realised that university independence did not mean solving every problem alone. He had learned to compare reliable information, discuss decisions, respect teammates and ask advisers for support when necessary. He was still learning, but he felt better prepared for the next stage of his studies.",
-      "wordCount": 403,
+      "passage": "Starting university: what nobody tells you\n\nEvery September, thousands of young people leave home to begin university. They have usually worked hard for years to reach this moment, and most are excited. But ask any second-year student about their first weeks and you will hear a different story: a mixture of freedom, confusion and surprise.\n\nThe first surprise is how much time you have. At school, the day is organised for you, with bells, lessons and homework. At university, a student may have only fifteen hours of lectures a week, and the remaining time is for reading and projects. Many beginners think this means they can relax, and only discover in the third week that their reading list is very long. Successful students quickly learn to plan their own week, and some write their deadlines on a large calendar above the desk.\n\nThe second surprise is money. For the first time, many students have to pay for food, transport and books themselves. A simple budget is the best protection. Experienced students suggest dividing the money into weekly amounts rather than looking at the total at the start of the term, because a large sum seems bigger than it really is.\n\nThird, there is the question of friends. Some students make friends on the first day, while others take months. This is perfectly normal. Societies and clubs are a good way to meet people with the same interests, and many universities hold a fair during the first week where each society has a stall. Students who join even one activity usually feel at home sooner than those who stay in their rooms.\n\nThere is also the matter of food and daily routine. Many students who have always eaten at home find themselves choosing between the canteen and a quick sandwich, and washing their own clothes for the first time. These small tasks seem unimportant, but they take time, and a student who ignores them can soon feel tired and behind with work.\n\nFinally, there is homesickness. Almost everybody feels it at some point, often when the excitement of the first weeks has faded. Calling the family regularly helps, but staying busy helps even more. Most universities also offer free advice from trained staff, and it is a sign of good sense, not weakness, to ask for it.\n\nUniversity is not only about qualifications. It is also the first time many people learn to look after themselves, and that may be the most valuable lesson of all.",
+      "wordCount": 415,
       "questions": [
         {
           "type": "short",
-          "stem": "Where did Abdullah decide to live during his first semester?",
-          "answer": "the university residence",
+          "stem": "How many hours of lectures may a student have each week?",
+          "answer": "about fifteen",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What did the student guide explain how to reserve?",
-          "answer": "study spaces",
+          "stem": "When do many beginners discover their reading list is long?",
+          "answer": "in the third week",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What topic did Abdullah's group investigate?",
-          "answer": "reducing water use",
+          "stem": "What should students divide their money into?",
+          "answer": "weekly amounts",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What was wrong with one research figure?",
-          "answer": "it was outdated",
+          "stem": "Where can students meet people with the same interests?",
+          "answer": "societies and clubs",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "Where did the team find a newer report?",
-          "answer": "the university library database",
+          "stem": "When do many students feel homesick?",
+          "answer": "when the excitement fades",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What helped Abdullah organise independent study?",
-          "answer": "a weekly timetable",
+          "stem": "Who offers free advice at most universities?",
+          "answer": "trained staff",
           "maxWords": 4
         },
         {
           "type": "mc",
-          "stem": "Why did Abdullah choose the residence?",
+          "stem": "What is the main idea of the text?",
           "options": [
-            "After comparing practical options",
-            "Because a friend demanded it",
-            "Without checking costs"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "What did the group do before collecting research?",
-          "options": [
-            "Cancel the presentation",
-            "Divide responsibilities",
-            "Ignore the deadline"
+            "University is easier than school",
+            "Students face several surprises when they start university",
+            "Students should not leave home"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "Why did they replace the old figure?",
+          "stem": "Why is a large sum of money misleading?",
           "options": [
-            "It looked unattractive",
-            "It was too short",
-            "Accuracy was important"
+            "It seems bigger than it really is",
+            "It is always spent quickly",
+            "It is taken by the university"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What happens to students who join an activity?",
+          "options": [
+            "They fail exams",
+            "They stay in their rooms",
+            "They usually feel at home sooner"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What did Abdullah learn about independence?",
+          "stem": "How does the writer describe asking for advice?",
           "options": [
-            "It can include asking for support",
-            "It means refusing teamwork",
-            "It removes every difficulty"
+            "A waste of time",
+            "A sign of good sense",
+            "Embarrassing"
           ],
-          "answer": 0
+          "answer": 1
         }
       ]
     }

@@ -135,45 +135,45 @@
       "marks": 7,
       "texts": [
         {
-          "passage": "Visitor notice: The visitor welcome programme will take place at the heritage guesthouse on Wednesday afternoon. Participants must register before joining and should arrive ten minutes early. There is no fee for school pupils. Please contact the organisers for further information.",
-          "statement": "Participants must register before attending.",
+          "passage": "Welcome to the Al Noor Hotel. Breakfast is served daily from 6.30 to 10.00 in the garden restaurant. Guests who would like a late checkout should ask at the front desk before noon. A small extra charge may apply.",
+          "statement": "Guests may ask for a late checkout.",
           "answer": 0
         },
         {
-          "passage": "Email: Dear Salim, we discovered an incorrect booking time in our original notice. We checked the confirmed reservation and corrected the information. Please use the new version when contacting visitors and avoid distributing the old message.",
-          "statement": "Salim should use the inaccurate notice.",
+          "passage": "Dear Mr Hamdan, thank you for your booking. Unfortunately, the sea-view room you requested is not available on 12 March. We can offer a garden room at the same price. Please reply by Friday to confirm. Best wishes, Reservations",
+          "statement": "The hotel offered a more expensive room.",
           "answer": 1
         },
         {
-          "passage": "Information desk: Our programme provides simple explanations for visiting families. Visitors can ask about accessibility and practical arrangements. The organisers will answer politely and direct people to an appropriate member of staff when they need further assistance.",
-          "statement": "The information desk refuses to answer visitors' questions.",
+          "passage": "Tourist guide wanted for weekend work at the fort. Applicants must speak two languages, enjoy meeting people and be over eighteen. Previous experience is helpful but not essential. Training is provided during the first two weeks.",
+          "statement": "Applicants must have previous experience.",
           "answer": 1
         },
         {
-          "passage": "Survey report: Thirty participants answered questions after the visit. Eighteen found the revised information clearer, seven requested extra detail and five were uncertain. The team agreed to review these comments before preparing another event. Please contact the organisers for further information.",
-          "statement": "Eighteen participants found the revision clearer.",
+          "passage": "Review: We stayed three nights at the guesthouse and loved it. The owner welcomed us with coffee and dates and recommended a quiet beach. The room was small, but spotless. We would happily stay again.",
+          "statement": "The reviewer enjoyed the stay.",
           "answer": 0
         },
         {
-          "passage": "Coordinator's note: The hotel supervisor will check the final announcement before publication. Students should record all changes, especially those affecting safety or schedules. The purpose is trustworthy information rather than collecting followers on social media.",
-          "statement": "The final announcement will be published without checking.",
+          "passage": "A survey of 300 visitors to the old souq found that 180 came to buy gifts, 70 came for the food and 50 came to take photographs. Most said the friendly sellers made the visit enjoyable.",
+          "statement": "Most visitors came to the souq for the food.",
           "answer": 1
         },
         {
-          "passage": "Community message: The event will use reusable materials wherever practical, and participants should leave shared spaces clean. Volunteers are asked to respect local residents, follow safety advice and report any concerns to the organising teacher.",
-          "statement": "Volunteers should keep public spaces clean.",
+          "passage": "Notice to staff: Because of heavy rain, tomorrow's mountain tour is cancelled. Please phone every booked guest this evening, apologise politely and offer them a different date. Refunds, where needed, will be arranged by the manager.",
+          "statement": "Guests will be offered a different date.",
           "answer": 0
         },
         {
-          "passage": "Reminder: The visitor welcome programme is designed for learning and will not replace official professional services. Visitors should confirm important arrangements directly with staff and ask questions whenever a detail in the printed information seems unclear.",
-          "statement": "The school activity replaces all professional services.",
+          "passage": "Cruise ships bring thousands of visitors to the port each winter. Local shops and taxi drivers say that business is much busier then, but some residents complain that the streets then become very crowded and noisy.",
+          "statement": "All residents enjoy the busy streets.",
           "answer": 1
         }
       ],
       "questions": [
         {
           "type": "tf",
-          "stem": "Participants must register before attending.",
+          "stem": "Guests may ask for a late checkout.",
           "options": [
             "True",
             "False"
@@ -182,7 +182,7 @@
         },
         {
           "type": "tf",
-          "stem": "Salim should use the inaccurate notice.",
+          "stem": "The hotel offered a more expensive room.",
           "options": [
             "True",
             "False"
@@ -191,7 +191,7 @@
         },
         {
           "type": "tf",
-          "stem": "The information desk refuses to answer visitors' questions.",
+          "stem": "Applicants must have previous experience.",
           "options": [
             "True",
             "False"
@@ -200,7 +200,7 @@
         },
         {
           "type": "tf",
-          "stem": "Eighteen participants found the revision clearer.",
+          "stem": "The reviewer enjoyed the stay.",
           "options": [
             "True",
             "False"
@@ -209,7 +209,7 @@
         },
         {
           "type": "tf",
-          "stem": "The final announcement will be published without checking.",
+          "stem": "Most visitors came to the souq for the food.",
           "options": [
             "True",
             "False"
@@ -218,7 +218,7 @@
         },
         {
           "type": "tf",
-          "stem": "Volunteers should keep public spaces clean.",
+          "stem": "Guests will be offered a different date.",
           "options": [
             "True",
             "False"
@@ -227,7 +227,7 @@
         },
         {
           "type": "tf",
-          "stem": "The school activity replaces all professional services.",
+          "stem": "All residents enjoy the busy streets.",
           "options": [
             "True",
             "False"
@@ -253,172 +253,172 @@
     "rdg2": {
       "title": "Reading 2: Interactive university email",
       "marks": 8,
-      "passage": "Email 1 — From Sara to the visitor information team\n\nDear Team,\n\nI am preparing a school group visit connected with tourism and hospitality. Your website describes visitor welcome programme, but I would like to confirm the meeting arrangements. Several pupils are travelling from different areas, and one student needs information about accessibility. I would also appreciate advice about what to bring and how much time to allow for the activity.\n\nAn earlier message mentioned a different starting time. Could you please confirm which information is current? Our teacher has asked us to verify the details before collecting any payments or arranging transport. Thank you for helping us plan responsibly.\n\nBest wishes,\nSara\n\nEmail 2 — From the information team\n\nDear Sara,\n\nThank you for your message. We apologise for the confusion caused by an incorrect booking time. The current information is recorded in the confirmed reservation, and we have corrected our public notice. The hotel supervisor will make sure that staff use the revised version.\n\nThe programme will begin at the announced meeting point in the heritage guesthouse. Please contact us before your visit if any pupil requires additional assistance. We can discuss suitable arrangements and give clear instructions. There is no school participation fee, although families should consider their own travel expenses.\n\nKind regards,\nInformation Team\n\nEmail 3 — From Sara\n\nDear Team,\n\nThank you for checking the details. I appreciate your clear explanation and your willingness to consider different visitors' needs. I will share only the revised information with our group and remind pupils to ask questions respectfully. After the activity, I hope we can send feedback about what we learned.\n\nBest wishes,\nSara The organisers reminded students that reliable information matters more than a confident voice or an attractive photograph. They recorded where each statement came from and checked whether the source had changed recently. Some people needed simple explanations, so the group prepared clear words and invited further questions. The teacher encouraged everyone to discuss uncertainty honestly rather than present a guess as a fact. Different students contributed through careful research, writing, practical organisation and respectful discussion with visitors.",
-      "wordCount": 354,
+      "passage": "Email 1: From Sara Al Harthy to the Mountain View Lodge\n\nDear Sir or Madam,\n\nI am writing to ask about a stay for my family in the first week of April. There will be six of us, including my grandmother, who finds stairs difficult, and my young cousin, who is allergic to nuts. I saw on your website that two rooms are available on the ground floor, but the page does not say whether they can be booked together. Could you also tell me whether breakfast is included in the price and what time we can arrive on the first day? My father will be driving from Muscat, and we are likely to reach the lodge in the afternoon.\n\nI look forward to hearing from you.\n\nYours faithfully,\nSara Al Harthy\n\nEmail 2: From the Mountain View Lodge\n\nDear Ms Al Harthy,\n\nThank you for your enquiry. I am pleased to say that both ground-floor rooms are free that week and they are next to each other, so your family can be together. Breakfast is included, and our chef can prepare meals without nuts if you tell us in advance. Check-in begins at two in the afternoon, but if you arrive earlier we will keep your luggage safe while the rooms are made ready.\n\nIt is cool at this height in the evenings, so bring warm clothes. If you would like to book, please reply with your dates and a contact number.\n\nKind regards,\nKhalid, Guest Services\n\nEmail 3: From Sara Al Harthy\n\nDear Khalid,\n\nThat is wonderful news, thank you. We would like to book both rooms from Sunday 2 April for five nights. My phone number is at the bottom of this message. One more question: does the lodge arrange walks with a guide? My brothers are keen on hiking, and they would like to see the old terraced fields and villages in the area if possible.\n\nMany thanks,\nSara\n\nEmail 4: From the Mountain View Lodge\n\nDear Sara,\n\nI have reserved both rooms for you. We do offer guided walks every morning at seven, before the sun gets too hot. They take about three hours and cost five rials each, and the guide will happily take you through the old village. Please let us know how many people wish to join.\n\nWe look forward to welcoming you.\n\nKhalid",
+      "wordCount": 392,
       "questions": [
         {
           "type": "mc",
-          "stem": "Why does Sara contact the team?",
+          "stem": "Why does Sara write to the lodge?",
           "options": [
-            "To confirm visiting arrangements",
-            "To complain about a sports match",
-            "To order a new phone"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "What information does one pupil need?",
-          "options": [
-            "A football timetable",
-            "Accessibility arrangements",
-            "A shopping voucher"
+            "To complain about a bill",
+            "To ask about a family stay",
+            "To apply for a job"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What caused confusion?",
+          "stem": "Why does Sara want ground-floor rooms?",
           "options": [
-            "A missing photograph",
-            "A library closure",
-            "Different starting times"
+            "Her grandmother finds stairs difficult",
+            "They are cheaper",
+            "They have a sea view"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What does Sara want to know about the two rooms?",
+          "options": [
+            "Whether they have television",
+            "Whether they are cheap",
+            "Whether they can be booked together"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "Who will make sure staff use the corrected version?",
+          "stem": "What does the lodge offer for the cousin who is allergic to nuts?",
           "options": [
-            "The hotel supervisor",
-            "A singer",
-            "A tour bus driver"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "Where is the meeting point?",
-          "options": [
-            "At a football stadium",
-            "At the heritage guesthouse",
-            "Inside an aircraft"
+            "A separate kitchen",
+            "Meals prepared without nuts",
+            "A doctor on call"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What should families consider?",
+          "stem": "What happens if the family arrives before two o'clock?",
           "options": [
-            "Only a competition prize",
-            "The cost of uniforms",
-            "Their own travel expenses"
+            "They must wait outside",
+            "They pay extra",
+            "Their luggage will be kept safely"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "How much is the school participation fee?",
+          "stem": "Why does Khalid mention warm clothes?",
           "options": [
-            "There is no fee",
-            "Ten rials",
-            "Twenty rials"
+            "Evenings are cool at that height",
+            "It rains every day",
+            "The rooms have no heating"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What does Sara offer after the visit?",
+          "stem": "What does Sara ask about in her second email?",
           "options": [
-            "A public advertisement",
-            "Feedback on the experience",
-            "A new booking system"
+            "Airport transfer",
+            "Walks with a guide",
+            "A swimming pool"
           ],
           "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why do the guided walks start at seven?",
+          "options": [
+            "The guide is busy later",
+            "Breakfast ends at eight",
+            "It is cooler before the sun gets hot"
+          ],
+          "answer": 2
         }
       ]
     },
     "rdg3": {
       "title": "Reading 3: First semester university narrative",
       "marks": 10,
-      "passage": "Reliable tourism and hospitality information is important because people make real decisions based on what they read. Visitors may compare prices, travel times, accessibility and safety rules before choosing a service. An attractive advertisement cannot replace a clear explanation of the actual arrangements.\n\nGood organisations prepare accurate public notices and revise them whenever circumstances change. The team managing visitor welcome programme must check dates and conditions against authoritative sources. A mistake such as an incorrect booking time can inconvenience families and damage public trust. When an error is discovered, a responsible organisation should explain the correction openly.\n\nCommunication is another essential skill. Staff should listen before answering and avoid assuming that every person has the same needs. Somebody travelling with a child, an older relative or a person with limited mobility may require different practical information. Using simple language and inviting questions helps people understand the service without embarrassment.\n\nTraining and teamwork also affect the quality of a visitor's experience. Different staff members may handle bookings, safety checks and information. They need a shared, updated record so that visitors do not receive conflicting answers. A group can practise realistic conversations and review how an unexpected problem should be handled.\n\nCosts and environmental responsibilities deserve attention too. Organisations can reduce unnecessary printing, use durable materials and encourage people to respect shared places. However, environmental claims should be supported by evidence rather than repeated simply because they sound positive. Visitors benefit when choices and limitations are explained honestly.\n\nStudents learning about tourism and hospitality can develop these habits through small supervised projects. They should compare official information, identify missing details, prepare questions and discuss the possible effects of inaccurate claims. The aim is not to memorise one perfect response. It is to practise responsible judgement, cooperation and clear communication.\n\nUltimately, respectful customer service depends on reliable evidence and respect for different people. A service becomes more trustworthy when it welcomes feedback, corrects mistakes promptly and helps visitors make informed choices. The organisers reminded students that reliable information matters more than a confident voice or an attractive photograph. They recorded where each statement came from and checked whether the source had changed recently. Some people needed simple explanations, so the group prepared clear words and invited further questions. The teacher encouraged everyone to discuss uncertainty honestly rather than present a guess as a fact. Different students contributed through careful research, writing, practical organisation and respectful discussion with visitors.",
-      "wordCount": 405,
+      "passage": "Behind every smooth holiday: the work of hospitality\n\nWhen tourists arrive at a hotel in the evening and find a warm welcome, a clean room and a cold drink waiting, they rarely think about the people who made it possible. Yet hospitality is a demanding industry, and it employs millions of people around the world, from receptionists and chefs to drivers and cleaners.\n\nA hotel never really sleeps. While guests are in their rooms, night staff are preparing the dining room for the next morning, checking the building and answering calls from travellers who have just landed. Early in the morning, the kitchen team arrives to prepare hundreds of breakfasts, and housekeepers begin to clean the rooms that were left empty at checkout. By the time the first guests walk downstairs, much of the day's work is already done.\n\nGood communication is the skill that employers value most. A receptionist may have to deal with a guest who has lost a passport, a family whose booking was not recorded and a tour group that arrives two hours early, all in the same morning. Staff learn to stay calm, to listen carefully and to find a solution without blaming anybody. Speaking more than one language is a real advantage, especially in places which welcome visitors from many countries.\n\nTechnology has changed some of this work. Many guests now book online, check in on a screen and send messages to the hotel instead of phoning, so staff must be comfortable with computers as well as people. Even so, most guests still want to speak to a real person when something goes wrong.\n\nMany people start in simple jobs. A young man who carries luggage in his first year may become a supervisor later, and a kitchen assistant may eventually become head chef. Large hotels often offer training courses, and some even pay for staff to study at hospitality colleges. This makes the industry attractive to school leavers who do not yet know what they want to do.\n\nHowever, the job has its difficulties. Hours can be long and irregular, because guests need help at weekends, on holidays and late at night. In busy seasons, employees may work for many days without a day off, and the pay for beginners is often modest.\n\nDespite this, workers often say that the best part is the people. A guest who returns the following year and asks for the same member of staff by name is the best reward, because it shows that a small act of kindness was remembered.",
+      "wordCount": 424,
       "questions": [
         {
           "type": "short",
-          "stem": "Name one factor visitors may compare before choosing a service.",
-          "answer": "travel times",
+          "stem": "Which two groups of staff does the text name first as jobs in hospitality?",
+          "answer": "receptionists and chefs",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What source should staff use to check changed arrangements?",
-          "answer": "authoritative sources",
+          "stem": "When does the kitchen team arrive?",
+          "answer": "early in the morning",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "Name one problem that can inconvenience families.",
-          "answer": "an incorrect booking time",
+          "stem": "Which skill do employers value most?",
+          "answer": "good communication",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What kind of language helps people understand services?",
-          "answer": "simple language",
+          "stem": "What may a young man who carries luggage become later?",
+          "answer": "a supervisor",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "Name one duty handled by different staff members.",
-          "answer": "bookings",
+          "stem": "Who may pay for staff to study at hospitality colleges?",
+          "answer": "large hotels",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What should support environmental claims?",
-          "answer": "evidence",
+          "stem": "What do workers say is the best part of the job?",
+          "answer": "the people",
           "maxWords": 4
         },
         {
           "type": "mc",
-          "stem": "What can conflicting information damage?",
+          "stem": "What is the main idea of the first paragraph?",
           "options": [
-            "Public trust",
-            "Only a sports result",
-            "A school uniform"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "Why should staff listen carefully?",
-          "options": [
-            "Every visitor has identical needs",
-            "People have different needs",
-            "Questions are not allowed"
+            "Hotels are always empty",
+            "Hospitality workers are often unnoticed by guests",
+            "Tourists prefer to cook"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What helps a group respond to unexpected problems?",
+          "stem": "Why is speaking more than one language useful?",
           "options": [
-            "Ignoring complaints",
-            "Guessing explanations",
-            "Training and shared records"
+            "Visitors come from many countries",
+            "Hotels are very large",
+            "Menus are long"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Why is the industry attractive to school leavers?",
+          "options": [
+            "The pay is very high",
+            "The hours are short",
+            "They can start in simple jobs and receive training"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What is the writer's overall message?",
+          "stem": "What does a guest returning and asking for a member of staff by name show?",
           "options": [
-            "Evidence and respect are essential",
-            "Popularity guarantees accuracy",
-            "Corrections should be hidden"
+            "The hotel is cheap",
+            "A small act of kindness was remembered",
+            "The staff are new"
           ],
-          "answer": 0
+          "answer": 1
         }
       ]
     }

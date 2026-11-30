@@ -327,84 +327,84 @@
     "rdg3": {
       "title": "Reading 3: Consumer choices",
       "marks": 10,
-      "passage": "People often think that a low price automatically makes a purchase a good decision. In reality, responsible shopping involves several separate questions. A buyer should consider whether an item is needed, how long it may last, what the complete cost will be and what happens if the product develops a fault. These questions apply to traditional markets, shopping centres and online stores.\n\nAdvertisements can provide useful information, but their main purpose is often to persuade customers. A slogan might draw attention to a large discount without mentioning delivery fees or accessories that must be bought separately. Good shoppers therefore read the detailed description and compare similar products. They also recognise that an attractive photograph cannot demonstrate the quality of an item on its own.\n\nA receipt is another important part of a purchase. It normally shows the date, amount paid and details of the product. Keeping a receipt helps a customer explain a problem accurately and may be necessary when asking for an exchange or refund. In an online transaction, the confirmation email can serve a similar purpose. Customers should save this information in a safe place rather than share private payment details publicly.\n\nConsumers must also understand the difference between a warranty and a return policy. A warranty may explain what happens if a product stops working under certain conditions, while a return policy describes when the shop will accept an item back. The exact rules can differ, so assumptions based on another seller's policy may be unreliable. Asking a clear question before payment is usually easier than solving a misunderstanding afterwards.\n\nResponsible shopping also has environmental and community benefits. Repairing an item, choosing durable materials or using a reusable bag can reduce unnecessary waste. Buying from a local seller may make it easier to inspect goods and ask about their origin, although local products are not automatically better in every situation. What matters is comparing evidence rather than relying on a single attractive claim.\n\nStudents can practise these skills by examining two advertisements for similar products. They can identify the essential features, calculate the total price and discuss which questions remain unanswered. Such exercises teach financial awareness and careful communication. The goal is not to avoid every purchase, but to make decisions that are informed, fair and suitable for a person's actual needs.\n\nEvery school can develop these habits through classroom discussions, consumer-awareness workshops and community projects that involve both families and students.",
-      "wordCount": 405,
+      "passage": "The thrill of the bargain\n\nEvery year, on the last Friday of November, shops around the world fill with people who are desperate to buy things at half price. Some queue outside before dawn. Others spend the night online, refreshing their screens. A price cut is exciting, and shopping has become, for many people, a hobby as much as a necessity.\n\nWhy does a bargain feel so good? Psychologists say that the pleasure comes not from owning the item, but from the feeling of having won. A sign saying \"Save 50%\" tells our brains that we have beaten the shop. The danger is that we then buy things we do not need. A cupboard full of half-price clothes that we never wear is not a bargain at all.\n\nShops understand this very well. A product is placed at the end of a row so that customers see it first. A clock counts down the minutes of an offer, which makes buyers hurry. Prices end in ninety-nine because 4.99 seems much cheaper than 5.00. None of this is dishonest, but it is designed to make us spend, and it works.\n\nSo how can we shop sensibly? Many people make a list before they leave home and refuse to buy anything outside it. Others wait a day before buying an expensive item. If they still want it tomorrow, they buy it; if not, they have saved their money. It also helps to compare the price in two or three shops, and to ask how often the item will really be used.\n\nAdvertising also plays its part. A famous footballer holding a pair of boots, or a smiling family around a new car, makes us connect the product with happiness. Yet the boots will not make us play like the champion. It is worth asking, before buying, whether we want the product itself or only the picture that the advertisement gave us.\n\nOnline shopping makes things easier, but also more dangerous, because it takes only a moment to pay. Keeping the receipt or the confirmation email is wise, in case the product is faulty and has to be returned.\n\nFriends can influence us too. When everybody in a group buys the same new phone, it is hard to be the only one without it, and many young shoppers admit that they bought something simply to fit in.\n\nShopping is not wrong. A new pair of shoes or a good meal can bring real pleasure. The secret is to remain the one who decides, rather than letting the shop decide for us.",
+      "wordCount": 428,
       "questions": [
         {
           "type": "short",
-          "stem": "Besides price, name one factor shoppers should consider.",
-          "answer": "durability",
+          "stem": "When do shops fill with people looking for bargains?",
+          "answer": "last Friday of November",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What extra charges may be missing from a discount slogan?",
-          "answer": "delivery fees",
+          "stem": "What do psychologists say the pleasure comes from?",
+          "answer": "the feeling of winning",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "Name one detail normally shown on a receipt.",
-          "answer": "date",
+          "stem": "Where is a product placed so customers see it first?",
+          "answer": "at the end of a row",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "Which electronic message can prove an online transaction?",
-          "answer": "confirmation email",
+          "stem": "What do prices ending in ninety-nine make us think?",
+          "answer": "that it is cheaper",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What explains what happens if a product stops working?",
-          "answer": "a warranty",
+          "stem": "What do many people make before they leave home?",
+          "answer": "a list",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What should students compare to practise responsible shopping?",
-          "answer": "two advertisements",
+          "stem": "What should we keep in case a product is faulty?",
+          "answer": "the receipt",
           "maxWords": 4
         },
         {
           "type": "mc",
-          "stem": "What is the primary purpose of many advertisements?",
+          "stem": "What is the writer's main point?",
           "options": [
-            "To persuade customers",
-            "To guarantee every product lasts forever",
-            "To replace receipts"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "According to the text, an attractive photograph cannot prove…",
-          "options": [
-            "a product's quality",
-            "the shop's address",
-            "the season"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "What is one advantage of visiting a local seller?",
-          "options": [
-            "Every product is automatically better",
-            "Customers can inspect goods and ask questions",
-            "There are no prices"
+            "Shopping is wrong",
+            "Shoppers should stay in control of their buying",
+            "Bargains do not exist"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What is the overall recommendation?",
+          "stem": "Why is a cupboard of unworn half-price clothes 'not a bargain'?",
           "options": [
-            "Avoid all purchases",
-            "Choose the cheapest item",
-            "Make informed and fair decisions"
+            "The clothes were never needed",
+            "The clothes were expensive",
+            "The shop was closed"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Why does a countdown clock make buyers hurry?",
+          "options": [
+            "It shows the time in shops",
+            "It stops the queue",
+            "It shows the offer will end soon"
           ],
           "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "Why is online shopping more dangerous?",
+          "options": [
+            "Prices are higher",
+            "Paying takes only a moment",
+            "Shops are far away"
+          ],
+          "answer": 1
         }
       ]
     },

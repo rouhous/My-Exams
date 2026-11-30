@@ -12,85 +12,85 @@
   "status": "original_unit_teacher_review_draft",
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
-  "passage": "When Abdullah received an offer to study at university, he was pleased but nervous. He had worked hard at school, yet he had never lived away from his family. His first concern was accommodation. He compared the university residence with a rented room, checking costs, transport and the distance from lectures. After discussing the options with his parents, he chose the residence for the first semester.\n\nDuring orientation week, Abdullah met students from different towns. Some were confident speaking to strangers, while others were quiet. He joined a small group exploring the library and science laboratories. A student guide explained how to borrow books, reserve study spaces and contact an academic adviser. Abdullah wrote down the information because he knew he would not remember every detail from the tour. He also learned where to find the official timetable and how to check changes to lecture rooms.\n\nHis first group assignment was more difficult than expected. Four students had to prepare a presentation about reducing water use on campus. Abdullah wanted to start collecting facts immediately, but another member suggested dividing the responsibilities first. They agreed that two people would research reliable sources, one would design the slides and Abdullah would organise the speaking order.\n\nA week later, the team discovered that one of their figures came from an outdated report. The presentation was due soon, and Abdullah considered keeping the number to save time. His classmate reminded him that accurate information mattered more than finishing early. They checked the university library database, found a newer report and changed their conclusion. The extra work made the presentation clearer and more trustworthy.\n\nAt the same time, Abdullah struggled to balance lectures with independent study. He sometimes spent too long on his phone and then rushed through homework. After attending a study-skills workshop, he began using a weekly timetable with short breaks. He also started walking in the evenings and contacting his family regularly. These changes did not remove every difficulty, but they helped him feel more organised. His roommate encouraged him to keep trying even when a difficult week interrupted the new routine.\n\nAt the end of the semester, Abdullah realised that university independence did not mean solving every problem alone. He had learned to compare reliable information, discuss decisions, respect teammates and ask advisers for support when necessary. He was still learning, but he felt better prepared for the next stage of his studies.",
-  "wordCount": 403,
+  "passage": "Starting university: what nobody tells you\n\nEvery September, thousands of young people leave home to begin university. They have usually worked hard for years to reach this moment, and most are excited. But ask any second-year student about their first weeks and you will hear a different story: a mixture of freedom, confusion and surprise.\n\nThe first surprise is how much time you have. At school, the day is organised for you, with bells, lessons and homework. At university, a student may have only fifteen hours of lectures a week, and the remaining time is for reading and projects. Many beginners think this means they can relax, and only discover in the third week that their reading list is very long. Successful students quickly learn to plan their own week, and some write their deadlines on a large calendar above the desk.\n\nThe second surprise is money. For the first time, many students have to pay for food, transport and books themselves. A simple budget is the best protection. Experienced students suggest dividing the money into weekly amounts rather than looking at the total at the start of the term, because a large sum seems bigger than it really is.\n\nThird, there is the question of friends. Some students make friends on the first day, while others take months. This is perfectly normal. Societies and clubs are a good way to meet people with the same interests, and many universities hold a fair during the first week where each society has a stall. Students who join even one activity usually feel at home sooner than those who stay in their rooms.\n\nThere is also the matter of food and daily routine. Many students who have always eaten at home find themselves choosing between the canteen and a quick sandwich, and washing their own clothes for the first time. These small tasks seem unimportant, but they take time, and a student who ignores them can soon feel tired and behind with work.\n\nFinally, there is homesickness. Almost everybody feels it at some point, often when the excitement of the first weeks has faded. Calling the family regularly helps, but staying busy helps even more. Most universities also offer free advice from trained staff, and it is a sign of good sense, not weakness, to ask for it.\n\nUniversity is not only about qualifications. It is also the first time many people learn to look after themselves, and that may be the most valuable lesson of all.",
+  "wordCount": 415,
   "marks": 10,
   "questions": [
     {
       "type": "short",
-      "stem": "Where did Abdullah decide to live during his first semester?",
-      "answer": "the university residence",
+      "stem": "How many hours of lectures may a student have each week?",
+      "answer": "about fifteen",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What did the student guide explain how to reserve?",
-      "answer": "study spaces",
+      "stem": "When do many beginners discover their reading list is long?",
+      "answer": "in the third week",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What topic did Abdullah's group investigate?",
-      "answer": "reducing water use",
+      "stem": "What should students divide their money into?",
+      "answer": "weekly amounts",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What was wrong with one research figure?",
-      "answer": "it was outdated",
+      "stem": "Where can students meet people with the same interests?",
+      "answer": "societies and clubs",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Where did the team find a newer report?",
-      "answer": "the university library database",
+      "stem": "When do many students feel homesick?",
+      "answer": "when the excitement fades",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What helped Abdullah organise independent study?",
-      "answer": "a weekly timetable",
+      "stem": "Who offers free advice at most universities?",
+      "answer": "trained staff",
       "maxWords": 4
     },
     {
       "type": "mc",
-      "stem": "Why did Abdullah choose the residence?",
+      "stem": "What is the main idea of the text?",
       "options": [
-        "After comparing practical options",
-        "Because a friend demanded it",
-        "Without checking costs"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mc",
-      "stem": "What did the group do before collecting research?",
-      "options": [
-        "Cancel the presentation",
-        "Divide responsibilities",
-        "Ignore the deadline"
+        "University is easier than school",
+        "Students face several surprises when they start university",
+        "Students should not leave home"
       ],
       "answer": 1
     },
     {
       "type": "mc",
-      "stem": "Why did they replace the old figure?",
+      "stem": "Why is a large sum of money misleading?",
       "options": [
-        "It looked unattractive",
-        "It was too short",
-        "Accuracy was important"
+        "It seems bigger than it really is",
+        "It is always spent quickly",
+        "It is taken by the university"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mc",
+      "stem": "What happens to students who join an activity?",
+      "options": [
+        "They fail exams",
+        "They stay in their rooms",
+        "They usually feel at home sooner"
       ],
       "answer": 2
     },
     {
       "type": "mc",
-      "stem": "What did Abdullah learn about independence?",
+      "stem": "How does the writer describe asking for advice?",
       "options": [
-        "It can include asking for support",
-        "It means refusing teamwork",
-        "It removes every difficulty"
+        "A waste of time",
+        "A sign of good sense",
+        "Embarrassing"
       ],
-      "answer": 0
+      "answer": 1
     }
   ]
 }
