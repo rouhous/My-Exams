@@ -23,7 +23,9 @@
     return String(text || '').trim().toLowerCase().replace(/\s+/g, ' ');
   }
 
+  let looseIdentity = false;
   function identity(q, source) {
+    if (looseIdentity) return normalized(q.stem) + '|' + (q.options ? normalized(q.options[q.answer]) : '');
     if (q.point) return q.point;
     if (source.key === 'vocabulary' && q.options) return normalized(q.options[q.answer]);
     return q.target || q.picture || normalized([q.passage || source.passage, q.stem].filter(Boolean).join('\n'));
@@ -35,19 +37,26 @@
   }
 
   function select(sources, rng) {
+    looseIdentity = false;
+    try { return selectOnce(sources, rng); }
+    catch (error) { looseIdentity = true; try { return selectOnce(sources, rng); } finally { looseIdentity = false; } }
+  }
+
+  function selectOnce(sources, rng) {
     const template = sources[0];
+    const count = template.items || template.marks;
     const isNumbered = Boolean(template.timing);
     const planned = shuffle(sources, rng);
     const perUnit = new Map(planned.map((source, i) => [
-      source.unit, Math.floor(template.marks / planned.length) + Number(i < template.marks % planned.length)
+      source.unit, Math.floor(count / planned.length) + Number(i < count % planned.length)
     ]));
     const used = new Set();
     const usedImages = new Set();
     let requireDistinctImages = true;
     const results = [];
-    const slots = Array.from({ length: template.marks }, (_, i) => template.questions[i]);
+    const slots = Array.from({ length: count }, (_, i) => template.questions[i]);
     const candidates = slots.map((slot, index) => {
-      const kind = ['grammar', 'vocabulary'].includes(template.key) ? null : slot?.kind;
+      const kind = ['grammar', 'vocabulary', 'grammarvocabulary'].includes(template.key) ? null : slot?.kind;
       const first = index % planned.length;
       return [...planned.slice(first), ...planned.slice(0, first)].flatMap(source => {
         const entries = isNumbered

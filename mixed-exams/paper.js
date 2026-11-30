@@ -26,6 +26,7 @@
   }
 
   function titleFor(key) {
+    if (key === 'grammarvocabulary') return 'Grammar / Vocabulary';
     return key[0].toUpperCase() + key.slice(1).replace(/(\d+)$/, ' $1');
   }
 
@@ -212,7 +213,7 @@
             : '<div class="passage">' + escape(source.passage) + '</div>') +
           questions.map(q => renderQuestion(q, i++, s)).join('') + '</div>').join('')
       : s.questions.map(q => renderQuestion(q, i++, s)).join('');
-    return '<section class="exam-part" id="' + s.key + '"><h2>' + titleFor(s.key) + '<small>' + s.marks + ' marks</small></h2>' +
+    return '<section class="exam-part" id="' + s.key + '"><h2>' + titleFor(s.key) + '<small>' + (s.marks === 2.5 ? '2½' : s.marks) + ' marks</small></h2>' +
       arabicExamInstruction(s) + device + content + '</section>';
   }
 
