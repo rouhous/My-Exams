@@ -24,7 +24,7 @@
   }
 
   function mixedModel(grade, model) {
-    return Boolean(model) && (grade >= 10 || grade === 5 ? /^[EF]$/ : /^[DEFR]$/).test(model);
+    return Boolean(model) && (grade >= 10 || grade === 5 ? /^[EF]$/ : grade === 9 ? /^[A-GR]$/ : /^[DEFR]$/).test(model);
   }
 
   function open({ grade, track }, random, replace) {
