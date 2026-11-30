@@ -134,44 +134,35 @@
       "marks": 5,
       "texts": [
         {
-          "passage": "Notice: The media club will meet in the media room on Tuesday to plan student news bulletin. Participants must register before attending. The activity is free and everyone should bring a notebook and follow the teacher's instructions.",
-          "statement": "Registration is required for the workshop.",
-          "answer": 0
-        },
-        {
-          "passage": "Email: Dear Bilal, I noticed an incorrect activity date in our first report. We checked the official school calendar and corrected it. Please do not share the earlier version before the revised announcement is approved and published.",
-          "statement": "Bilal should distribute the incorrect version immediately.",
+          "passage": "Notice: The school radio club is looking for new presenters. Auditions will be held in the library on Wednesday at 1.15. Candidates should prepare a one-minute talk about a favourite hobby. No experience is necessary.",
+          "statement": "Candidates need previous experience.",
           "answer": 1
         },
         {
-          "passage": "School information: Pupils have prepared student news bulletin for visiting families. No fee is required, but everyone should follow the instructions and show respect. Students may ask the organisers questions whenever an explanation is unclear.",
-          "statement": "Visitors must pay an admission fee.",
-          "answer": 1
-        },
-        {
-          "passage": "Survey: Thirty pupils reviewed the materials. Eighteen preferred the revised explanation, seven wanted more detail and five were uncertain. Organisers planned another session so that everyone could ask questions and offer useful suggestions. Please ask the teacher for further details.",
-          "statement": "Eighteen pupils preferred the revised explanation.",
+          "passage": "Hi Nadia, sorry I missed your call last night. My phone ran out of battery during the match. I will be at home all evening, so please ring me after eight. If I do not answer, send a message. Yusuf",
+          "statement": "Yusuf missed the call because his battery was empty.",
           "answer": 0
         },
         {
-          "passage": "Coordinator: The final student news bulletin must be checked by English teacher before publication. Errors can be reported privately. Our purpose is accurate information and useful learning, not simply attracting attention on social media. Please ask the teacher for further details.",
-          "statement": "The final project can be published without checking.",
+          "passage": "Get the new Zeta phone for only 79 rials. The price includes a protective case and a free screen cover. The offer ends on Saturday, and the phone comes with a full one-year guarantee from the shop.",
+          "statement": "The offer is available for a limited time.",
+          "answer": 0
+        },
+        {
+          "passage": "A survey of 200 teenagers shows that 120 use messaging apps every day to talk to friends, while 50 prefer to phone and only 30 write emails. Most said that messages are quicker and cheaper than calls.",
+          "statement": "Most teenagers in the survey prefer to phone their friends.",
+          "answer": 1
+        },
+        {
+          "passage": "Library rules: Mobile phones must be switched to silent mode. Calls may be taken in the entrance hall, but not in the reading room. Anyone who ignores this rule will be politely asked to leave the library.",
+          "statement": "Students may answer calls in the reading room.",
           "answer": 1
         }
       ],
       "questions": [
         {
           "type": "tf",
-          "stem": "Registration is required for the workshop.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "tf",
-          "stem": "Bilal should distribute the incorrect version immediately.",
+          "stem": "Candidates need previous experience.",
           "options": [
             "True",
             "False"
@@ -180,16 +171,7 @@
         },
         {
           "type": "tf",
-          "stem": "Visitors must pay an admission fee.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": 1
-        },
-        {
-          "type": "tf",
-          "stem": "Eighteen pupils preferred the revised explanation.",
+          "stem": "Yusuf missed the call because his battery was empty.",
           "options": [
             "True",
             "False"
@@ -198,7 +180,25 @@
         },
         {
           "type": "tf",
-          "stem": "The final project can be published without checking.",
+          "stem": "The offer is available for a limited time.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "Most teenagers in the survey prefer to phone their friends.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Students may answer calls in the reading room.",
           "options": [
             "True",
             "False"
@@ -210,150 +210,150 @@
     "rdg2": {
       "title": "Reading 2: Evaluative",
       "marks": 7,
-      "passage": "School projects about communication can develop valuable skills. Supporters say that producing student news bulletin helps students apply knowledge to practical situations. Members must discuss ideas, plan their responsibilities and think about the people who will benefit. The best outcomes are supported by evidence rather than attractive appearances.\n\nAnother benefit is learning how to check information. The media club can consult English teacher and compare reliable sources. This helps pupils recognise rumours and explains why confident claims are not always correct. Quieter students may contribute through research and careful writing, even when they prefer not to speak in public.\n\nHowever, practical work can be time-consuming. A first version may contain an incorrect activity date, and sharing it without checking could confuse visitors. Students must consider privacy and safety. Teachers should supervise unfamiliar equipment and give clear instructions.\n\nFairness matters as well. Some pupils cannot afford expensive materials or remain at school after lessons. Groups should therefore offer varied roles and use accessible resources. Criticism should be about the evidence and the decisions, not personal disagreements.\n\nIn my opinion, responsible school projects are worthwhile when pupils check the official school calendar, correct mistakes and invite useful feedback. The strongest result is a class that learns to ask questions, explain uncertainty and improve its work. Responsible judgement is more important than publicity. Our teacher encouraged every student to record sources and explain the evidence before making public claims. We also compared different ideas, invited questions and made sure our explanations were accessible to younger pupils. Different people contributed through research, writing, careful planning and respectful discussion of unexpected problems. The group learned that correcting an error is a responsible choice rather than a reason for embarrassment. Parents appreciated being able to ask questions and receive clear answers supported by reliable information. This experience showed why patience and independent checking matter just as much as creative ideas.",
-      "wordCount": 314,
+      "passage": "Is texting ruining our writing?\n\nWhenever teenagers receive a poor mark for an essay, someone is certain to blame their phones. Messages full of shortcuts such as \"u\" for \"you\" and \"gr8\" for \"great\", the argument goes, are teaching young people to write badly. But is that really true?\n\nCritics say that texting encourages careless habits. When students are used to writing without capital letters or punctuation, they may forget these rules when they sit an examination. Some teachers also complain that pupils now write short, unconnected sentences because they are used to quick messages, and that their essays lack the clear structure which longer writing needs. A few employers say that young applicants send emails that are far too informal.\n\nSupporters of texting reply that the evidence points the other way. One study of schoolchildren found that those who sent more messages scored slightly better in spelling tests. The reason is simple: to make a shortcut, you first need to know how the word is spelled. Texting also means that teenagers write far more than earlier generations did, and every message is a chance to practise putting thoughts into words. Language, they remind us, has always changed. Many words in our dictionaries began as slang.\n\nPerhaps the real issue is knowing when to use which style. Most teenagers do not confuse a message to a friend with a letter to a headteacher, just as we do not speak to our grandparents in the same way as we speak to our classmates. Teachers can help by showing students how to change their style for different readers.\n\nIn my opinion, texting is not the enemy of good writing. It is a useful skill, provided that young people also read widely and practise writing longer texts at school. The danger is not the phone, but the idea that there is only one way to write.",
+      "wordCount": 313,
       "questions": [
         {
           "type": "mc",
-          "stem": "What do supporters value?",
+          "stem": "What do critics say about texting?",
           "options": [
-            "Practical skills",
-            "Avoiding work",
-            "Only gaining fame"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "Who can help check evidence?",
-          "options": [
-            "A celebrity",
-            "English teacher",
-            "A football coach"
+            "It makes students read more",
+            "It encourages careless habits",
+            "It improves examination results"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What can an uncorrected error cause?",
+          "stem": "Why might essays lack clear structure, according to some teachers?",
           "options": [
-            "More prizes",
-            "No effect",
-            "Confusion for visitors"
-          ],
-          "answer": 2
-        },
-        {
-          "type": "mc",
-          "stem": "What supports fair participation?",
-          "options": [
-            "Affordable materials",
-            "Expensive equipment only",
-            "No supervision"
+            "Pupils are used to writing quick, short messages",
+            "Pupils do not own phones",
+            "Essays are too long"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What should criticism focus on?",
+          "stem": "What did the study of schoolchildren find?",
           "options": [
-            "Personal insults",
-            "Evidence and decisions",
-            "Social-media followers"
+            "Texting made spelling worse",
+            "Messages had no connection with school",
+            "Those who sent more messages did slightly better in spelling"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "Why does making a shortcut help with spelling?",
+          "options": [
+            "The phone corrects the word",
+            "You must first know how the word is spelled",
+            "Shortcuts are in the dictionary"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What is one disadvantage of projects?",
+          "stem": "What does the writer say about language?",
           "options": [
-            "They need no time",
-            "They are always perfect",
-            "They require supervision"
+            "It never changes",
+            "It should not be used for jokes",
+            "It has always changed"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What is the writer's final position?",
+          "stem": "How can teachers help?",
           "options": [
-            "Responsible projects are valuable",
-            "All projects must be banned",
-            "Evidence is unimportant"
+            "By showing students how to change style for different readers",
+            "By banning phones",
+            "By giving less homework"
           ],
           "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What is the writer's overall opinion?",
+          "options": [
+            "Texting should be forbidden",
+            "Texting is not the enemy of good writing",
+            "Writing is no longer important"
+          ],
+          "answer": 1
         }
       ]
     },
     "rdg3": {
       "title": "Reading 3: Narrative",
       "marks": 8,
-      "passage": "When Aisha joined the media club, she wanted to learn new skills. The students were preparing student news bulletin. Aisha liked organising research, but she felt nervous about speaking in public. Her friend Mariam explained that a team needs different strengths.\n\nThe group met in the media room with English teacher. Pupils divided the responsibilities, and Aisha recorded facts and sources. Mariam prepared a small presentation, while two classmates arranged materials. The teacher reminded the group to keep clear notes.\n\nDuring preparation, Aisha discovered an incorrect activity date. One student wanted to ignore the problem because the deadline was approaching. Aisha disagreed politely and suggested checking the official school calendar. The group examined the source, corrected its explanation and recorded the reason. Everyone appreciated that the improved version was more reliable.\n\nA younger class then tested the project. Some pupils requested simpler language and clearer instructions. Aisha collected their comments and helped rewrite the explanation. She also practised speaking about one section of the work until she felt comfortable answering questions.\n\nOn exhibition day, visitors examined the project. One person asked why the group had revised its first version. Aisha explained the original error and the evidence used to correct it. The teacher praised the students for accepting criticism without becoming defensive.\n\nAfterwards, Aisha wrote a reflection. She realised that confidence can grow through preparation, patience and teamwork. Her experience showed that honest decisions matter more than a perfect-looking display. Our teacher encouraged every student to record sources and explain the evidence before making public claims. We also compared different ideas, invited questions and made sure our explanations were accessible to younger pupils. Different people contributed through research, writing, careful planning and respectful discussion of unexpected problems. The group learned that correcting an error is a responsible choice rather than a reason for embarrassment. Parents appreciated being able to ask questions and receive clear answers supported by reliable information. This experience showed why patience and independent checking matter just as much as creative ideas. Our group agreed to review the final version carefully before sharing it with other classes. The teachers reminded us that every useful project needs an honest explanation of its limitations.",
-      "wordCount": 364,
+      "passage": "On Thursday evening, Salma sent a message to her best friend Huda: \"Can we move our study meeting to Friday? I have a dentist appointment tomorrow.\" Huda was in the middle of a television programme, and she was tired after a long day of exams. She typed back one word, \"Fine.\", and put her phone down.\n\nSalma read the message three times. It sounded cold. Usually Huda added a smiling face or a joke, and this time there was nothing. She wondered whether she had done something wrong. She typed, \"Are you angry with me?\" and then deleted it, because it seemed silly. Instead she sent, \"OK, no problem.\" Then she lay awake for an hour, trying to imagine what she might have said to make Huda unhappy.\n\nAt the same moment, Huda was feeling puzzled. Salma's reply seemed short as well, and nobody wrote \"no problem\" unless there was a problem. She decided that Salma was upset about the change of plan and, being too proud to apologise, she did not write again.\n\nOn Friday morning, the two girls walked past each other in the corridor without speaking. During the break, Salma's cousin Rana, who was in the same class, noticed their faces and asked what had happened. Salma explained about the messages. Rana burst out laughing. \"Show me,\" she said. She read the two short messages and shook her head. \"You are both being silly. A message cannot show your voice or your smile. Why don't you just talk?\"\n\nAfter school, Salma found Huda at the school gate. \"Are you angry with me?\" she asked at once. Huda looked astonished. \"No! I thought you were angry with me. I was just tired.\" They stared at each other and then both began to laugh.\n\nThat evening, Salma wrote in her notebook: \"If something is important, say it in person or phone.\" The next time Huda was tired, she wrote, \"Fine, see you tomorrow\" and added a big smiling face. It was a small change, but it made a big difference to their friendship, and neither girl lost any more sleep over a message.",
+      "wordCount": 354,
       "questions": [
         {
           "type": "short",
-          "stem": "Which club did Aisha join?",
-          "answer": "media club",
+          "stem": "What did Salma ask Huda to move to Friday?",
+          "answer": "their study meeting",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "Where did the group meet?",
-          "answer": "media room",
+          "stem": "Which one word did Huda reply with?",
+          "answer": "Fine",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What error did Aisha find?",
-          "answer": "an incorrect activity date",
+          "stem": "Who noticed the girls' faces during the break?",
+          "answer": "Rana",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What evidence did they check?",
-          "answer": "the official school calendar",
+          "stem": "Where did Salma find Huda after school?",
+          "answer": "at the school gate",
           "maxWords": 4
         },
         {
           "type": "mc",
-          "stem": "Why did Aisha first prefer research?",
+          "stem": "Why did Huda reply with only one word?",
           "options": [
-            "She felt nervous speaking",
-            "She disliked all pupils",
-            "She was absent"
-          ],
-          "answer": 0
-        },
-        {
-          "type": "mc",
-          "stem": "What did younger pupils request?",
-          "options": [
-            "Expensive prizes",
-            "Clearer instructions",
-            "Longer holidays"
+            "She was angry about the dentist",
+            "She was tired",
+            "She had no phone credit"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What did Aisha explain during the exhibition?",
+          "stem": "Why did Salma delete the message 'Are you angry with me?'",
           "options": [
-            "A football game",
-            "A shopping trip",
-            "Why an error was corrected"
+            "It seemed silly",
+            "She had no battery",
+            "It was too long"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What does Rana say a message cannot show?",
+          "options": [
+            "The time of day",
+            "Where you are",
+            "Your voice or your smile"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What did Aisha learn?",
+          "stem": "What lesson does the story suggest?",
           "options": [
-            "Preparation can build confidence",
-            "Quiet students cannot help",
-            "Mistakes should be hidden"
+            "Never use a phone",
+            "Important things are best said in person",
+            "Friends should not study together"
           ],
-          "answer": 0
+          "answer": 1
         }
       ]
     },
