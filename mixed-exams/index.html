@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#073b2d">
   <title>Semester Review | My Exams</title>
+  <script>
+  (function(){var q=new URLSearchParams(location.search);if(q.get('layout')==='online')return;
+  var g=Number(q.get('grade'));var rnd=q.get('mode')==='random';
+  if(g===10){var seed=q.get('seed');location.replace('../grade10/units/'+(rnd?'random-comprehensive.html?mode=full&open=1'+(seed?'&seed='+encodeURIComponent(seed):''):'comprehensive-1-preview.html?mode=full&open=1'));}
+  })();
+  </script>
   <link rel="stylesheet" href="../shared/oman-theme.css?v=29">
   <link rel="stylesheet" href="paper.css?v=9">
   <script defer src="../shared/short-answer-marking.js"></script>
