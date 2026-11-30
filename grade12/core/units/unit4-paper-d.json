@@ -22,15 +22,15 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Maha: I (1) _____ the latest travel and transport information when you called me yesterday.\nSalim: (2) _____ you checked the official details yet?\nMaha: Yes. The supervisor (3) _____ the document carefully this morning.\nSalim: You (4) _____ tell visitors about any important correction as soon as possible.\nMaha: If another mistake appears, I (5) _____ report it to the organisers immediately.",
-      "wordCount": 63,
+      "passage": "Ali: I (1) _____ for the airport bus when you sent me the message.\nSara: (2) _____ the flight been delayed again?\nAli: Yes. We (3) _____ at the gate for two hours now.\nSara: The airline said that passengers (4) _____ to the hotel by coach.\nAli: If the delay lasts any longer, I (5) _____ the booking.",
+      "wordCount": 59,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
-            "was reading",
-            "read now"
+            "was waiting",
+            "have waited"
           ],
           "answer": 0
         },
@@ -38,8 +38,8 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "Have",
-            "Does"
+            "Has",
+            "Is"
           ],
           "answer": 0
         },
@@ -47,8 +47,8 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "checked",
-            "checking"
+            "have been waiting",
+            "waited"
           ],
           "answer": 0
         },
@@ -56,8 +56,8 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "should",
-            "should to"
+            "would be taken",
+            "would take"
           ],
           "answer": 0
         },
@@ -65,8 +65,8 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "will",
-            "had"
+            "will cancel",
+            "would cancelling"
           ],
           "answer": 0
         }
@@ -75,16 +75,16 @@
     "vcb": {
       "title": "Vocabulary: Travel and Transport cloze",
       "marks": 5,
-      "passage": "Planning a travel and transport activity requires accurate information. The (1) _____ describes arrangements and explains when visitors may arrive. A friendly (2) _____ should listen carefully and respond politely to questions. Staff need to check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for people to understand the available choices. A respectful attitude improves the overall visitor (5) _____. Students can practise these skills by working together, comparing official sources and correcting inaccurate details before anyone is inconvenienced. Such preparation encourages responsibility and cooperation.",
-      "wordCount": 90,
+      "passage": "Public transport helps cities reduce traffic. A passenger who is late for a flight should contact the airline about a new (1) _____. At a busy station, clear (2) _____ tell travellers which platform to use. Drivers must follow the speed (3) _____ on every road. Cyclists wear a helmet for (4) _____, and cities build special lanes for them. Many people choose trains because the (5) _____ is usually cheaper than a taxi.",
+      "wordCount": 74,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
-            "schedule",
-            "football",
-            "passport"
+            "departure",
+            "decoration",
+            "description"
           ],
           "answer": 0
         },
@@ -92,9 +92,9 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "representative",
-            "football",
-            "passport"
+            "announcements",
+            "accommodations",
+            "arguments"
           ],
           "answer": 0
         },
@@ -102,9 +102,9 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "reservation",
-            "football",
-            "passport"
+            "limit",
+            "lamp",
+            "lesson"
           ],
           "answer": 0
         },
@@ -112,9 +112,9 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "communication",
-            "football",
-            "passport"
+            "safety",
+            "salary",
+            "silence"
           ],
           "answer": 0
         },
@@ -122,9 +122,9 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "experience",
-            "football",
-            "passport"
+            "fare",
+            "farm",
+            "fame"
           ],
           "answer": 0
         }
@@ -135,45 +135,45 @@
       "marks": 7,
       "texts": [
         {
-          "passage": "Visitor notice: The public transport information guide will take place at the transport centre on Wednesday afternoon. Participants must register before joining and should arrive ten minutes early. There is no fee for school pupils.",
-          "statement": "Participants must register before attending.",
+          "passage": "Airline notice: Passengers on flight WY 704 to Dubai should go to Gate 12 at 9.15. Boarding will close twenty minutes before departure. Please keep your passport and boarding pass ready, and place liquids in a clear plastic bag.",
+          "statement": "Boarding closes twenty minutes before the plane leaves.",
           "answer": 0
         },
         {
-          "passage": "Email: Dear Salim, we discovered an outdated departure time in our original notice. We checked the official route timetable and corrected the information. Please use the new version when contacting visitors and avoid distributing the old message.",
-          "statement": "Salim should use the inaccurate notice.",
+          "passage": "Email: Dear Mr Hilal, I am sorry to tell you that the Salalah bus will leave at 7.00 tomorrow instead of 6.00. The change is because of road repairs near Adam. Your ticket stays valid, and no extra payment is needed. Kind regards, Customer Service.",
+          "statement": "Passengers must pay extra for the later bus.",
           "answer": 1
         },
         {
-          "passage": "Information desk: Our programme provides simple explanations for daily passengers. Visitors can ask about accessibility and practical arrangements. The organisers will answer politely and direct people to an appropriate member of staff when they need further assistance.",
-          "statement": "The information desk refuses to answer visitors' questions.",
+          "passage": "Station information: Tickets for the metro can be bought at the machine or on the mobile app. Children under five travel free with an adult. The last train leaves the central station at midnight.",
+          "statement": "Children under five need their own ticket.",
           "answer": 1
         },
         {
-          "passage": "Survey report: Thirty participants answered questions after the visit. Eighteen found the revised information clearer, seven requested extra detail and five were uncertain. The team agreed to review these comments before preparing another event. Please contact the organisers for further information.",
-          "statement": "Eighteen participants found the revision clearer.",
+          "passage": "Survey: Of the 120 employees at a company, seventy-two drive to work alone, thirty-six use the company bus and twelve cycle. The company wants to encourage staff to share cars to reduce traffic near the office.",
+          "statement": "Most employees at the company drive to work alone.",
           "answer": 0
         },
         {
-          "passage": "Coordinator's note: The transport coordinator will check the final announcement before publication. Students should record all changes, especially those affecting safety or schedules. The purpose is trustworthy information rather than collecting followers on social media.",
-          "statement": "The final announcement will be published without checking.",
-          "answer": 1
-        },
-        {
-          "passage": "Community message: The event will use reusable materials wherever practical, and participants should leave shared spaces clean. Volunteers are asked to respect local residents, follow safety advice and report any concerns to the organising teacher.",
-          "statement": "Volunteers should keep public spaces clean.",
+          "passage": "Bus company notice: Season tickets are valid for thirty days from the date of the first journey. Lost tickets cannot be replaced. Students must show a valid card each time they board the bus.",
+          "statement": "Students need to show their card on every journey.",
           "answer": 0
         },
         {
-          "passage": "Reminder: The public transport information guide is designed for learning and will not replace official professional services. Visitors should confirm important arrangements directly with staff and ask questions whenever a detail in the printed information seems unclear.",
-          "statement": "The school activity replaces all professional services.",
+          "passage": "Travel blog: Last summer I took the overnight train across the country. The seats were comfortable and the staff were friendly, but the train arrived ninety minutes late because of a signal fault.",
+          "statement": "The writer's train arrived on time.",
           "answer": 1
+        },
+        {
+          "passage": "Car-hire notice: Customers must be over twenty-one and show a valid licence. The car should be returned with a full tank of fuel. Any damage must be reported to the office at once, and customers must not smoke inside the vehicle.",
+          "statement": "Customers should return the car with a full tank.",
+          "answer": 0
         }
       ],
       "questions": [
         {
           "type": "tf",
-          "stem": "Participants must register before attending.",
+          "stem": "Boarding closes twenty minutes before the plane leaves.",
           "options": [
             "True",
             "False"
@@ -182,7 +182,7 @@
         },
         {
           "type": "tf",
-          "stem": "Salim should use the inaccurate notice.",
+          "stem": "Passengers must pay extra for the later bus.",
           "options": [
             "True",
             "False"
@@ -191,7 +191,7 @@
         },
         {
           "type": "tf",
-          "stem": "The information desk refuses to answer visitors' questions.",
+          "stem": "Children under five need their own ticket.",
           "options": [
             "True",
             "False"
@@ -200,7 +200,7 @@
         },
         {
           "type": "tf",
-          "stem": "Eighteen participants found the revision clearer.",
+          "stem": "Most employees at the company drive to work alone.",
           "options": [
             "True",
             "False"
@@ -209,16 +209,7 @@
         },
         {
           "type": "tf",
-          "stem": "The final announcement will be published without checking.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": 1
-        },
-        {
-          "type": "tf",
-          "stem": "Volunteers should keep public spaces clean.",
+          "stem": "Students need to show their card on every journey.",
           "options": [
             "True",
             "False"
@@ -227,12 +218,21 @@
         },
         {
           "type": "tf",
-          "stem": "The school activity replaces all professional services.",
+          "stem": "The writer's train arrived on time.",
           "options": [
             "True",
             "False"
           ],
           "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Customers should return the car with a full tank.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
         }
       ]
     },
@@ -240,183 +240,187 @@
       "title": "Writing 1: Evaluative essay",
       "marks": 10,
       "minWords": 100,
-      "prompt": "Write an evaluative essay of at least 100 words discussing the benefits and difficulties of travel and transport for local communities. Explain both sides and give your justified opinion.",
+      "prompt": "Write an evaluative essay of at least 100 words discussing whether cities should spend more money on public transport or on new roads. Explain both sides and give your justified opinion.",
       "marking": "teacher five-level rubric"
     },
     "wrt2": {
       "title": "Writing 2: Narrative",
       "marks": 10,
       "minWords": 100,
-      "prompt": "Write a narrative of at least 100 words beginning: 'We arrived at the meeting point, but the information on our ticket did not match the official notice.' Explain what happened, how the problem was solved and what you learned.",
+      "prompt": "Write a narrative of at least 100 words beginning: 'The announcement said that our flight would be delayed, so I decided to look for something useful to do at the airport.' Explain what happened, how you used the time and what you learned.",
       "marking": "teacher five-level rubric"
     },
     "rdg2": {
       "title": "Reading 2: Interactive university email",
       "marks": 8,
-      "passage": "Email 1 — From Sara to the visitor information team\n\nDear Team,\n\nI am preparing a school group visit connected with travel and transport. Your website describes public transport information guide, but I would like to confirm the meeting arrangements. Several pupils are travelling from different areas, and one student needs information about accessibility. I would also appreciate advice about what to bring and how much time to allow for the activity.\n\nAn earlier message mentioned a different starting time. Could you please confirm which information is current? Our teacher has asked us to verify the details before collecting any payments or arranging transport. Thank you for helping us plan responsibly.\n\nBest wishes,\nSara\n\nEmail 2 — From the information team\n\nDear Sara,\n\nThank you for your message. We apologise for the confusion caused by an outdated departure time. The current information is recorded in the official route timetable, and we have corrected our public notice. The transport coordinator will make sure that staff use the revised version.\n\nThe programme will begin at the announced meeting point in the transport centre. Please contact us before your visit if any pupil requires additional assistance. We can discuss suitable arrangements and give clear instructions. There is no school participation fee, although families should consider their own travel expenses.\n\nKind regards,\nInformation Team\n\nEmail 3 — From Sara\n\nDear Team,\n\nThank you for checking the details. I appreciate your clear explanation and your willingness to consider different visitors' needs. I will share only the revised information with our group and remind pupils to ask questions respectfully. After the activity, I hope we can send feedback about what we learned.\n\nBest wishes,\nSara The organisers reminded students that reliable information matters more than a confident voice or an attractive photograph. They recorded where each statement came from and checked whether the source had changed recently. Some people needed simple explanations, so the group prepared clear words and invited further questions. The teacher encouraged everyone to discuss uncertainty honestly rather than present a guess as a fact. Different students contributed through careful research, writing, practical organisation and respectful discussion with visitors.",
-      "wordCount": 356,
+      "passage": "Every day, millions of people move around cities by car, bus, train and bicycle, and the way we travel affects everyone. Supporters of public transport say that a single bus can carry as many passengers as thirty cars. This means less traffic, less noise and cleaner air, especially in crowded city centres.\n\nPublic transport is also fairer. Not everyone can afford a car, and young people, elderly people and those with disabilities depend on buses and trains to reach schools, hospitals and workplaces. When a city has a reliable service, more people can take part in education and work.\n\nHowever, public transport has its weaknesses. Services may be late, and routes do not always reach quiet areas on the edge of the city. Some travellers find buses crowded in the morning and prefer the comfort of their own car. In hot weather, waiting at an open bus stop can be unpleasant.\n\nCities are trying different solutions. Some have built metro lines and special bus lanes so that buses avoid traffic. Others offer cheaper tickets in the hours when the buses are empty. A few have created shared bicycles that people can rent for a short ride between stations.\n\nIn my view, no single solution is enough. Cities should improve public transport, but they should also make walking and cycling safer. If people have a real choice, many of them will leave their cars at home.",
+      "wordCount": 235,
       "questions": [
         {
           "type": "mc",
-          "stem": "Why does Sara contact the team?",
+          "stem": "How many cars can one bus replace, according to supporters?",
           "options": [
-            "To confirm visiting arrangements",
-            "To complain about a sports match",
-            "To order a new phone"
+            "About thirty",
+            "About three",
+            "About three hundred"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What information does one pupil need?",
+          "stem": "Why do some people depend on public transport?",
           "options": [
-            "A football timetable",
-            "Accessibility arrangements",
-            "A shopping voucher"
+            "They enjoy long journeys",
+            "They cannot afford a car or cannot drive",
+            "They live near the airport"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What caused confusion?",
+          "stem": "What is one weakness of public transport?",
           "options": [
-            "A missing photograph",
-            "A library closure",
-            "Different starting times"
+            "It is always free",
+            "It never stops",
+            "Services may be late"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "Who will make sure staff use the corrected version?",
+          "stem": "Why do some travellers prefer their own car?",
           "options": [
-            "The transport coordinator",
-            "A singer",
-            "A tour bus driver"
+            "For the comfort",
+            "For the cheaper cost",
+            "For the better view"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "Where is the meeting point?",
+          "stem": "What is the purpose of special bus lanes?",
           "options": [
-            "At a football stadium",
-            "At the transport centre",
-            "Inside an aircraft"
+            "To make buses louder",
+            "To help buses avoid traffic",
+            "To make journeys longer"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What should families consider?",
+          "stem": "What do shared bicycles allow people to do?",
           "options": [
-            "Only a competition prize",
-            "The cost of uniforms",
-            "Their own travel expenses"
+            "Buy a bicycle at a low price",
+            "Cycle only at weekends",
+            "Rent a bicycle for a short ride between stations"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "How much is the school participation fee?",
+          "stem": "Where do some cities offer cheaper tickets?",
           "options": [
-            "There is no fee",
-            "Ten rials",
-            "Twenty rials"
+            "During hours when buses are empty",
+            "Only for tourists",
+            "On weekends only"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What does Sara offer after the visit?",
+          "stem": "What is the writer's final opinion?",
           "options": [
-            "A public advertisement",
-            "Feedback on the experience",
-            "A new booking system"
+            "Cities need several solutions, including safe walking and cycling",
+            "Buses are the only answer",
+            "Cars should be forbidden"
           ],
-          "answer": 1
+          "answer": 0
         }
       ]
     },
     "rdg3": {
       "title": "Reading 3: First semester university narrative",
       "marks": 10,
-      "passage": "Reliable travel and transport information is important because people make real decisions based on what they read. Visitors may compare prices, travel times, accessibility and safety rules before choosing a service. An attractive advertisement cannot replace a clear explanation of the actual arrangements.\n\nGood organisations prepare accurate public notices and revise them whenever circumstances change. The team managing public transport information guide must check dates and conditions against authoritative sources. A mistake such as an outdated departure time can inconvenience families and damage public trust. When an error is discovered, a responsible organisation should explain the correction openly.\n\nCommunication is another essential skill. Staff should listen before answering and avoid assuming that every person has the same needs. Somebody travelling with a child, an older relative or a person with limited mobility may require different practical information. Using simple language and inviting questions helps people understand the service without embarrassment.\n\nTraining and teamwork also affect the quality of a visitor's experience. Different staff members may handle bookings, safety checks and information. They need a shared, updated record so that visitors do not receive conflicting answers. A group can practise realistic conversations and review how an unexpected problem should be handled.\n\nCosts and environmental responsibilities deserve attention too. Organisations can reduce unnecessary printing, use durable materials and encourage people to respect shared places. However, environmental claims should be supported by evidence rather than repeated simply because they sound positive. Visitors benefit when choices and limitations are explained honestly.\n\nStudents learning about travel and transport can develop these habits through small supervised projects. They should compare official information, identify missing details, prepare questions and discuss the possible effects of inaccurate claims. The aim is not to memorise one perfect response. It is to practise responsible judgement, cooperation and clear communication.\n\nUltimately, reliable transport information depends on reliable evidence and respect for different people. A service becomes more trustworthy when it welcomes feedback, corrects mistakes promptly and helps visitors make informed choices. The organisers reminded students that reliable information matters more than a confident voice or an attractive photograph. They recorded where each statement came from and checked whether the source had changed recently. Some people needed simple explanations, so the group prepared clear words and invited further questions. The teacher encouraged everyone to discuss uncertainty honestly rather than present a guess as a fact. Different students contributed through careful research, writing, practical organisation and respectful discussion with visitors.",
-      "wordCount": 406,
+      "passage": "Sara had been looking forward to her trip to Salalah for months. Her cousins lived there, and she planned to spend the school holiday with them. She packed her bag the night before and set her alarm for five o'clock, because her coach was leaving at half past six.\n\nAt the bus station the next morning, an announcement said that the coach was delayed by one hour. Sara sat on a bench and started to read, but after an hour the coach had still not arrived. She asked a young man at the information desk, who explained that the driver had been waiting for a replacement tyre.\n\nWhile she waited, Sara noticed an elderly woman who seemed confused. The woman held a ticket for the same coach but could not read the small print. Sara showed her where to sit and explained the new departure time. The woman, whose name was Mrs Amna, thanked her and shared some dates from her bag.\n\nWhen the coach finally arrived, the driver apologised and offered everyone a bottle of water. During the long journey, Sara and Mrs Amna talked about the places they had visited. Mrs Amna said that she was travelling to see her granddaughter, and that she often took the bus because she liked to watch the desert change colour through the window.\n\nThey arrived four hours late, but Sara's cousins were waiting at the station with a sign that said \"Welcome\". Sara realised that the delay had not spoiled her trip. She had made a new friend, and she promised to write to Mrs Amna on her birthday.",
+      "wordCount": 268,
       "questions": [
         {
           "type": "short",
-          "stem": "Name one factor visitors may compare before choosing a service.",
-          "answer": "travel times",
+          "stem": "Why did Sara set her alarm for five o'clock?",
+          "answer": "her coach left at half past six",
+          "maxWords": 6
+        },
+        {
+          "type": "short",
+          "stem": "What caused the delay of the coach?",
+          "answer": "a replacement tyre",
+          "maxWords": 3
+        },
+        {
+          "type": "short",
+          "stem": "What was the elderly woman's name?",
+          "answer": "Mrs Amna",
+          "maxWords": 3
+        },
+        {
+          "type": "short",
+          "stem": "What did the driver give everyone?",
+          "answer": "a bottle of water",
           "maxWords": 4
         },
         {
           "type": "short",
-          "stem": "What source should staff use to check changed arrangements?",
-          "answer": "authoritative sources",
-          "maxWords": 4
-        },
-        {
-          "type": "short",
-          "stem": "Name one problem that can inconvenience families.",
-          "answer": "an outdated departure time",
-          "maxWords": 4
-        },
-        {
-          "type": "short",
-          "stem": "What kind of language helps people understand services?",
-          "answer": "simple language",
-          "maxWords": 4
-        },
-        {
-          "type": "short",
-          "stem": "Name one duty handled by different staff members.",
-          "answer": "bookings",
-          "maxWords": 4
-        },
-        {
-          "type": "short",
-          "stem": "What should support environmental claims?",
-          "answer": "evidence",
-          "maxWords": 4
+          "stem": "What did Sara show Mrs Amna?",
+          "answer": "where to sit",
+          "maxWords": 3
         },
         {
           "type": "mc",
-          "stem": "What can conflicting information damage?",
+          "stem": "How long was the first announced delay?",
           "options": [
-            "Public trust",
-            "Only a sports result",
-            "A school uniform"
+            "One hour",
+            "Two hours",
+            "Four hours"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "Why should staff listen carefully?",
+          "stem": "Why could Mrs Amna not understand her ticket?",
           "options": [
-            "Every visitor has identical needs",
-            "People have different needs",
-            "Questions are not allowed"
+            "She had lost it",
+            "She could not read the small print",
+            "It was in another language"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What helps a group respond to unexpected problems?",
+          "stem": "Why did Mrs Amna often take the bus?",
           "options": [
-            "Ignoring complaints",
-            "Guessing explanations",
-            "Training and shared records"
+            "It was cheaper than a taxi",
+            "She did not have a passport",
+            "She liked watching the desert change colour"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What is the writer's overall message?",
+          "stem": "What did Sara promise at the end?",
           "options": [
-            "Evidence and respect are essential",
-            "Popularity guarantees accuracy",
-            "Corrections should be hidden"
+            "To write to Mrs Amna on her birthday",
+            "To take the train next time",
+            "To visit the station again"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "How did Sara feel about the delay at the end of the story?",
+          "options": [
+            "It had not spoiled her trip",
+            "It had ruined her holiday",
+            "She wanted to go home"
           ],
           "answer": 0
         }

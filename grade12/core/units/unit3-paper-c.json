@@ -22,15 +22,15 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Maha: I (1) _____ the latest tourism and hospitality information when you called me yesterday.\nSalim: (2) _____ you checked the official details yet?\nMaha: Yes. The supervisor (3) _____ the document carefully this morning.\nSalim: You (4) _____ tell visitors about any important correction as soon as possible.\nMaha: If another mistake appears, I (5) _____ report it to the organisers immediately.",
-      "wordCount": 63,
+      "passage": "Maha: I (1) _____ about the new hotel when you phoned me yesterday.\nSalim: (2) _____ you checked the official details yet?\nMaha: Yes. The supervisor (3) _____ the document carefully this morning.\nSalim: You (4) _____ tell visitors about any correction as soon as possible.\nMaha: If another mistake appears, I (5) _____ it to the organisers immediately.",
+      "wordCount": 59,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "was reading",
-            "read now"
+            "have read"
           ],
           "answer": 0
         },
@@ -48,7 +48,7 @@
           "stem": "Gap 3",
           "options": [
             "checked",
-            "checking"
+            "has checking"
           ],
           "answer": 0
         },
@@ -57,7 +57,7 @@
           "stem": "Gap 4",
           "options": [
             "should",
-            "should to"
+            "ought"
           ],
           "answer": 0
         },
@@ -65,8 +65,8 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "will",
-            "had"
+            "will report",
+            "would reported"
           ],
           "answer": 0
         }
@@ -75,16 +75,16 @@
     "vcb": {
       "title": "Vocabulary: Tourism and Hospitality cloze",
       "marks": 5,
-      "passage": "Planning a tourism and hospitality activity requires accurate information. The (1) _____ describes arrangements and explains when visitors may arrive. A friendly (2) _____ should listen carefully and respond politely to questions. Staff need to check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for people to understand the available choices. A respectful attitude improves the overall visitor (5) _____. Students can practise these skills by working together, comparing official sources and correcting inaccurate details before anyone is inconvenienced. Such preparation encourages responsibility and cooperation.",
-      "wordCount": 90,
+      "passage": "Planning a tourism and hospitality event requires accurate information. The (1) _____ describes the arrangements and explains when guests may arrive. A friendly (2) _____ should listen carefully and answer questions politely. Staff must check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for guests to find their way. A respectful attitude improves the overall guest (5) _____.",
+      "wordCount": 63,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "schedule",
-            "football",
-            "passport"
+            "souvenir",
+            "scenery"
           ],
           "answer": 0
         },
@@ -92,9 +92,9 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "representative",
-            "football",
-            "passport"
+            "receptionist",
+            "reception",
+            "recipe"
           ],
           "answer": 0
         },
@@ -103,8 +103,8 @@
           "stem": "Gap 3",
           "options": [
             "reservation",
-            "football",
-            "passport"
+            "reputation",
+            "revolution"
           ],
           "answer": 0
         },
@@ -112,9 +112,9 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "communication",
-            "football",
-            "passport"
+            "signage",
+            "scenery",
+            "silence"
           ],
           "answer": 0
         },
@@ -123,8 +123,8 @@
           "stem": "Gap 5",
           "options": [
             "experience",
-            "football",
-            "passport"
+            "expense",
+            "exercise"
           ],
           "answer": 0
         }

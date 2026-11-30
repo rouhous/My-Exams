@@ -22,7 +22,7 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Customer: I (1) _____ a jacket yesterday, but the size is wrong.\nAssistant: Was it bought here?\nCustomer: Yes. The receipt (2) _____ inside the bag.\nAssistant: We can exchange it if the label is still attached.\nCustomer: I (3) _____ not remove the label. Can I try another size?\nAssistant: Certainly. The jackets (4) _____ displayed upstairs.\nCustomer: Thank you. If this one fits, I (5) _____ take it.",
+      "passage": "Customer: I (1) _____ a jacket yesterday, but the size is wrong.\nAssistant: Was it bought in this branch?\nCustomer: Yes. The receipt (2) _____ inside the bag.\nAssistant: We can exchange it if the label is still attached.\nCustomer: I (3) _____ remove the label. May I try another size?\nAssistant: Certainly. The larger jackets (4) _____ upstairs.\nCustomer: Thank you. If this one fits, I (5) _____ it.",
       "wordCount": 70,
       "questions": [
         {
@@ -30,7 +30,7 @@
           "stem": "Gap 1",
           "options": [
             "bought",
-            "buy"
+            "have bought"
           ],
           "answer": 0
         },
@@ -38,8 +38,8 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "was",
-            "were"
+            "is",
+            "are"
           ],
           "answer": 0
         },
@@ -47,17 +47,17 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "was",
-            "did"
+            "did not",
+            "have not"
           ],
-          "answer": 1
+          "answer": 0
         },
         {
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "are",
-            "is"
+            "are displayed",
+            "displays"
           ],
           "answer": 0
         },
@@ -65,8 +65,8 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "will",
-            "would"
+            "will take",
+            "would take"
           ],
           "answer": 0
         }
@@ -75,16 +75,16 @@
     "vcb": {
       "title": "Vocabulary: Cloze",
       "marks": 5,
-      "passage": "Buying something at a discount can feel exciting, but customers read the full (1) _____ before paying. A colourful (2) _____ may attract attention without explaining every condition. Shoppers should compare the final price, ask about the product's (3) _____ and keep the (4) _____ as proof of payment. If an item is faulty, a clear return (5) _____ helps both the customer and the seller understand what to do. Responsible shopping is not simply about finding the lowest price; it is also about avoiding waste and making informed decisions.",
-      "wordCount": 90,
+      "passage": "Buying something at a discount can feel exciting, but customers should read the full (1) _____ before they pay. A colourful (2) _____ may attract attention without explaining every condition. Shoppers should compare the final price, ask about the product's (3) _____ and keep the (4) _____ as proof of payment. If an item is faulty, a clear return (5) _____ helps both the customer and the seller. Responsible shopping is about avoiding waste as well as finding the lowest price.",
+      "wordCount": 81,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "description",
-            "destination",
-            "discussion"
+            "distance",
+            "decoration"
           ],
           "answer": 0
         },
@@ -93,8 +93,8 @@
           "stem": "Gap 2",
           "options": [
             "advertisement",
-            "appointment",
-            "argument"
+            "argument",
+            "appointment"
           ],
           "answer": 0
         },
@@ -103,8 +103,8 @@
           "stem": "Gap 3",
           "options": [
             "warranty",
-            "timetable",
-            "passport"
+            "vacancy",
+            "salary"
           ],
           "answer": 0
         },
@@ -113,8 +113,8 @@
           "stem": "Gap 4",
           "options": [
             "receipt",
-            "opinion",
-            "survey"
+            "recipe",
+            "reception"
           ],
           "answer": 0
         },
@@ -123,8 +123,8 @@
           "stem": "Gap 5",
           "options": [
             "policy",
-            "photograph",
-            "preference"
+            "politician",
+            "pattern"
           ],
           "answer": 0
         }

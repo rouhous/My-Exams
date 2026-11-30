@@ -22,15 +22,15 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Huda: I (1) _____ the official university website when you called.\nSalim: (2) _____ you visited the university campus yet?\nHuda: Not yet, but I (3) _____ attend the open day next week.\nSalim: You (4) _____ check the entry requirements carefully.\nHuda: If I get more information, I (5) _____ update my comparison table before the final application deadline.",
-      "wordCount": 60,
+      "passage": "Huda: I (1) _____ the university website when you called me.\nSalim: (2) _____ you visited the campus yet?\nHuda: Not yet, but I (3) _____ the open day next week.\nSalim: You (4) _____ check the entry requirements carefully.\nHuda: If I find more information, I (5) _____ my comparison table before the deadline.",
+      "wordCount": 55,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "was checking",
-            "check"
+            "have checked"
           ],
           "answer": 0
         },
@@ -39,7 +39,7 @@
           "stem": "Gap 2",
           "options": [
             "Have",
-            "Did already"
+            "Did"
           ],
           "answer": 0
         },
@@ -47,8 +47,8 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "am going to",
-            "was going to yesterday"
+            "am attending",
+            "attended"
           ],
           "answer": 0
         },
@@ -57,7 +57,7 @@
           "stem": "Gap 4",
           "options": [
             "should",
-            "must to"
+            "ought"
           ],
           "answer": 0
         },
@@ -65,8 +65,8 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "will",
-            "had"
+            "will update",
+            "would update"
           ],
           "answer": 0
         }
@@ -75,16 +75,16 @@
     "vcb": {
       "title": "Vocabulary: University cloze",
       "marks": 5,
-      "passage": "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas, while others enjoy working with classmates on shared (4) _____. A weekly schedule should include lessons, revision, exercise and rest. Students who need advice can contact an academic (5) _____. Making informed decisions and asking thoughtful questions are important parts of becoming independent and responsible.",
-      "wordCount": 90,
+      "passage": "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps new students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas, while others enjoy working with classmates on shared (4) _____. Students who need advice can contact an academic (5) _____ at any time.",
+      "wordCount": 69,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "research",
-            "advertising",
-            "fashion"
+            "revenge",
+            "reaction"
           ],
           "answer": 0
         },
@@ -93,8 +93,8 @@
           "stem": "Gap 2",
           "options": [
             "requirements",
-            "receipts",
-            "passengers"
+            "refreshments",
+            "reductions"
           ],
           "answer": 0
         },
@@ -103,8 +103,8 @@
           "stem": "Gap 3",
           "options": [
             "facilities",
-            "invoices",
-            "competitions"
+            "fabrics",
+            "factories"
           ],
           "answer": 0
         },
@@ -112,9 +112,9 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "projects",
-            "souvenirs",
-            "discounts"
+            "assignments",
+            "ornaments",
+            "ingredients"
           ],
           "answer": 0
         },
@@ -123,8 +123,8 @@
           "stem": "Gap 5",
           "options": [
             "adviser",
-            "customer",
-            "passenger"
+            "advertiser",
+            "adventurer"
           ],
           "answer": 0
         }
