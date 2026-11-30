@@ -16,13 +16,13 @@
   "wordCount": 406,
   "paragraphs": 6,
   "headings": [
-    "How quickly new information fades",
-    "Why sleep helps us remember",
-    "Feelings and senses as memory triggers",
-    "Memories that can change",
     "Simple habits for a better memory",
+    "Why sleep helps us remember",
+    "A traditional shopping festival",
+    "Memories that can change",
+    "How quickly new information fades",
     "The history of the telescope",
-    "A traditional shopping festival"
+    "Feelings and senses as memory triggers"
   ],
   "marks": 10,
   "questions": [
@@ -30,11 +30,11 @@
       "type": "mc",
       "stem": "What does the writer say about short-term memory?",
       "options": [
-        "It keeps a few items for a short time",
         "It stores information for many years",
+        "It keeps a few items for a short time",
         "It only works while we sleep"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
@@ -52,33 +52,33 @@
       "type": "mc",
       "stem": "According to paragraph C, what happens while we sleep?",
       "options": [
-        "The brain moves important events into long-term memory",
         "The brain stops working completely",
-        "The brain forgets the whole day"
+        "The brain forgets the whole day",
+        "The brain moves important events into long-term memory"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "Why do two honest witnesses sometimes describe an accident differently?",
       "options": [
-        "The brain rebuilds memories and details can change",
         "They always want to hide something",
+        "The brain rebuilds memories and details can change",
         "They saw different cameras"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "The word temporary in paragraph A is closest to ____.",
       "options": [
-        "lasting a short time",
         "very expensive",
-        "easy to see"
+        "easy to see",
+        "lasting a short time"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "meaning"
     },
     {
@@ -96,28 +96,28 @@
       "type": "match",
       "stem": "Match Paragraph B with a suitable heading.",
       "options": [
-        "How quickly new information fades",
-        "Why sleep helps us remember",
-        "Feelings and senses as memory triggers",
-        "Memories that can change",
         "Simple habits for a better memory",
+        "Why sleep helps us remember",
+        "A traditional shopping festival",
+        "Memories that can change",
+        "How quickly new information fades",
         "The history of the telescope",
-        "A traditional shopping festival"
+        "Feelings and senses as memory triggers"
       ],
-      "answer": 0,
+      "answer": 4,
       "kind": "match"
     },
     {
       "type": "match",
       "stem": "Match Paragraph C with a suitable heading.",
       "options": [
-        "How quickly new information fades",
-        "Why sleep helps us remember",
-        "Feelings and senses as memory triggers",
-        "Memories that can change",
         "Simple habits for a better memory",
+        "Why sleep helps us remember",
+        "A traditional shopping festival",
+        "Memories that can change",
+        "How quickly new information fades",
         "The history of the telescope",
-        "A traditional shopping festival"
+        "Feelings and senses as memory triggers"
       ],
       "answer": 1,
       "kind": "match"
@@ -126,28 +126,28 @@
       "type": "match",
       "stem": "Match Paragraph D with a suitable heading.",
       "options": [
-        "How quickly new information fades",
-        "Why sleep helps us remember",
-        "Feelings and senses as memory triggers",
-        "Memories that can change",
         "Simple habits for a better memory",
+        "Why sleep helps us remember",
+        "A traditional shopping festival",
+        "Memories that can change",
+        "How quickly new information fades",
         "The history of the telescope",
-        "A traditional shopping festival"
+        "Feelings and senses as memory triggers"
       ],
-      "answer": 2,
+      "answer": 6,
       "kind": "match"
     },
     {
       "type": "match",
       "stem": "Match Paragraph E with a suitable heading.",
       "options": [
-        "How quickly new information fades",
-        "Why sleep helps us remember",
-        "Feelings and senses as memory triggers",
-        "Memories that can change",
         "Simple habits for a better memory",
+        "Why sleep helps us remember",
+        "A traditional shopping festival",
+        "Memories that can change",
+        "How quickly new information fades",
         "The history of the telescope",
-        "A traditional shopping festival"
+        "Feelings and senses as memory triggers"
       ],
       "answer": 3,
       "kind": "match"

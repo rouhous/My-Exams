@@ -17,24 +17,24 @@
   "marks": 10,
   "paragraphs": 6,
   "headings": [
-    "Jobs that are new to our century",
-    "Building programs for phones",
-    "Cameras that fly",
-    "Speaking for an organisation online",
     "Careers in clean energy",
+    "Building programs for phones",
+    "A famous cooking competition",
+    "Speaking for an organisation online",
+    "Jobs that are new to our century",
     "What successful workers share",
-    "A famous cooking competition"
+    "Cameras that fly"
   ],
   "questions": [
     {
       "type": "mc",
       "stem": "What has created many of today's new jobs?",
       "options": [
-        "Technology and new industries",
         "Longer school days",
+        "Technology and new industries",
         "Shorter working hours"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
@@ -52,33 +52,33 @@
       "type": "mc",
       "stem": "Why must a drone pilot stay calm?",
       "options": [
-        "Something unexpected can happen high above the ground",
         "The drones are very noisy",
-        "The pay is low"
+        "The pay is low",
+        "Something unexpected can happen high above the ground"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "Why does a social media manager need good judgement?",
       "options": [
-        "A careless message can be seen by thousands quickly",
         "The work is very easy",
+        "A careless message can be seen by thousands quickly",
         "Messages cannot be answered"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "The word dramatic in paragraph C is closest to ____.",
       "options": [
-        "exciting and striking",
         "quiet and slow",
-        "cheap and ordinary"
+        "cheap and ordinary",
+        "exciting and striking"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "meaning"
     },
     {
@@ -96,13 +96,13 @@
       "type": "match",
       "stem": "Match Paragraph B with a suitable heading.",
       "options": [
-        "Jobs that are new to our century",
-        "Building programs for phones",
-        "Cameras that fly",
-        "Speaking for an organisation online",
         "Careers in clean energy",
+        "Building programs for phones",
+        "A famous cooking competition",
+        "Speaking for an organisation online",
+        "Jobs that are new to our century",
         "What successful workers share",
-        "A famous cooking competition"
+        "Cameras that fly"
       ],
       "answer": 1,
       "kind": "match"
@@ -111,28 +111,28 @@
       "type": "match",
       "stem": "Match Paragraph C with a suitable heading.",
       "options": [
-        "Jobs that are new to our century",
-        "Building programs for phones",
-        "Cameras that fly",
-        "Speaking for an organisation online",
         "Careers in clean energy",
+        "Building programs for phones",
+        "A famous cooking competition",
+        "Speaking for an organisation online",
+        "Jobs that are new to our century",
         "What successful workers share",
-        "A famous cooking competition"
+        "Cameras that fly"
       ],
-      "answer": 2,
+      "answer": 6,
       "kind": "match"
     },
     {
       "type": "match",
       "stem": "Match Paragraph D with a suitable heading.",
       "options": [
-        "Jobs that are new to our century",
-        "Building programs for phones",
-        "Cameras that fly",
-        "Speaking for an organisation online",
         "Careers in clean energy",
+        "Building programs for phones",
+        "A famous cooking competition",
+        "Speaking for an organisation online",
+        "Jobs that are new to our century",
         "What successful workers share",
-        "A famous cooking competition"
+        "Cameras that fly"
       ],
       "answer": 3,
       "kind": "match"
@@ -141,15 +141,15 @@
       "type": "match",
       "stem": "Match Paragraph E with a suitable heading.",
       "options": [
-        "Jobs that are new to our century",
-        "Building programs for phones",
-        "Cameras that fly",
-        "Speaking for an organisation online",
         "Careers in clean energy",
+        "Building programs for phones",
+        "A famous cooking competition",
+        "Speaking for an organisation online",
+        "Jobs that are new to our century",
         "What successful workers share",
-        "A famous cooking competition"
+        "Cameras that fly"
       ],
-      "answer": 4,
+      "answer": 0,
       "kind": "match"
     }
   ]

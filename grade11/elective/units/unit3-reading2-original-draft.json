@@ -17,24 +17,24 @@
   "wordCount": 407,
   "paragraphs": 6,
   "headings": [
-    "Why the past matters",
-    "Finding the right place",
-    "Careful digging, square by square",
-    "Working out age and origin",
     "Ancient tombs in Oman",
+    "Finding the right place",
+    "A new kind of mobile phone",
+    "Working out age and origin",
+    "Why the past matters",
     "Threats to old sites",
-    "A new kind of mobile phone"
+    "Careful digging, square by square"
   ],
   "questions": [
     {
       "type": "mc",
       "stem": "Why are the remains of the past so important to archaeologists?",
       "options": [
-        "Written records exist for only a small part of history",
         "They are worth a lot of money",
+        "Written records exist for only a small part of history",
         "They are easy to find"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
@@ -52,33 +52,33 @@
       "type": "mc",
       "stem": "Why is the position of an object recorded before it is lifted?",
       "options": [
-        "Its position can be as important as the object itself",
         "It makes the photograph more beautiful",
-        "It saves time in the laboratory"
+        "It saves time in the laboratory",
+        "Its position can be as important as the object itself"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "What does the writer say about the tombs near Bat?",
       "options": [
-        "They are more than four thousand years old",
         "They were built in 1988",
+        "They are more than four thousand years old",
         "They were found by farmers"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "The word evidence in paragraph C is closest to ____.",
       "options": [
-        "facts that help to prove something",
         "money for the team",
-        "tools for digging"
+        "tools for digging",
+        "facts that help to prove something"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "meaning"
     },
     {
@@ -96,13 +96,13 @@
       "type": "match",
       "stem": "Match Paragraph B with a suitable heading.",
       "options": [
-        "Why the past matters",
-        "Finding the right place",
-        "Careful digging, square by square",
-        "Working out age and origin",
         "Ancient tombs in Oman",
+        "Finding the right place",
+        "A new kind of mobile phone",
+        "Working out age and origin",
+        "Why the past matters",
         "Threats to old sites",
-        "A new kind of mobile phone"
+        "Careful digging, square by square"
       ],
       "answer": 1,
       "kind": "match"
@@ -111,28 +111,28 @@
       "type": "match",
       "stem": "Match Paragraph C with a suitable heading.",
       "options": [
-        "Why the past matters",
-        "Finding the right place",
-        "Careful digging, square by square",
-        "Working out age and origin",
         "Ancient tombs in Oman",
+        "Finding the right place",
+        "A new kind of mobile phone",
+        "Working out age and origin",
+        "Why the past matters",
         "Threats to old sites",
-        "A new kind of mobile phone"
+        "Careful digging, square by square"
       ],
-      "answer": 2,
+      "answer": 6,
       "kind": "match"
     },
     {
       "type": "match",
       "stem": "Match Paragraph D with a suitable heading.",
       "options": [
-        "Why the past matters",
-        "Finding the right place",
-        "Careful digging, square by square",
-        "Working out age and origin",
         "Ancient tombs in Oman",
+        "Finding the right place",
+        "A new kind of mobile phone",
+        "Working out age and origin",
+        "Why the past matters",
         "Threats to old sites",
-        "A new kind of mobile phone"
+        "Careful digging, square by square"
       ],
       "answer": 3,
       "kind": "match"
@@ -141,13 +141,13 @@
       "type": "match",
       "stem": "Match Paragraph F with a suitable heading.",
       "options": [
-        "Why the past matters",
-        "Finding the right place",
-        "Careful digging, square by square",
-        "Working out age and origin",
         "Ancient tombs in Oman",
+        "Finding the right place",
+        "A new kind of mobile phone",
+        "Working out age and origin",
+        "Why the past matters",
         "Threats to old sites",
-        "A new kind of mobile phone"
+        "Careful digging, square by square"
       ],
       "answer": 5,
       "kind": "match"

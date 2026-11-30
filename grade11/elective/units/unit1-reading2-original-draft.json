@@ -14,24 +14,24 @@
   "wordCount": 409,
   "paragraphs": 6,
   "headings": [
-    "The beginning of online video",
-    "How creators make money",
-    "The problems of being watched",
-    "Skills that last longer than fame",
     "Why a phone is enough to start",
+    "How creators make money",
+    "A famous football tournament",
+    "Skills that last longer than fame",
+    "The beginning of online video",
     "How to build a following",
-    "A famous football tournament"
+    "The problems of being watched"
   ],
   "questions": [
     {
       "type": "mc",
       "stem": "According to paragraph A, what do people need to become famous online today?",
       "options": [
-        "A phone and an idea",
         "A film studio",
+        "A phone and an idea",
         "A record company"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
@@ -49,33 +49,33 @@
       "type": "mc",
       "stem": "Why do companies pay influencers to mention their products?",
       "options": [
-        "Followers often trust someone they feel they know",
         "Influencers work for the company",
-        "Products become cheaper"
+        "Products become cheaper",
+        "Followers often trust someone they feel they know"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "What do successful creators usually do?",
       "options": [
-        "Post on a regular schedule",
         "Delete their old videos",
+        "Post on a regular schedule",
         "Avoid reading comments"
       ],
-      "answer": 0,
+      "answer": 1,
       "kind": "mc"
     },
     {
       "type": "mc",
       "stem": "The word unpredictable in paragraph C means ____.",
       "options": [
-        "difficult to know in advance",
         "very large",
-        "easy to understand"
+        "easy to understand",
+        "difficult to know in advance"
       ],
-      "answer": 0,
+      "answer": 2,
       "kind": "meaning"
     },
     {
@@ -93,28 +93,28 @@
       "type": "match",
       "stem": "Match Paragraph B with a suitable heading.",
       "options": [
-        "The beginning of online video",
-        "How creators make money",
-        "The problems of being watched",
-        "Skills that last longer than fame",
         "Why a phone is enough to start",
+        "How creators make money",
+        "A famous football tournament",
+        "Skills that last longer than fame",
+        "The beginning of online video",
         "How to build a following",
-        "A famous football tournament"
+        "The problems of being watched"
       ],
-      "answer": 0,
+      "answer": 4,
       "kind": "match"
     },
     {
       "type": "match",
       "stem": "Match Paragraph C with a suitable heading.",
       "options": [
-        "The beginning of online video",
-        "How creators make money",
-        "The problems of being watched",
-        "Skills that last longer than fame",
         "Why a phone is enough to start",
+        "How creators make money",
+        "A famous football tournament",
+        "Skills that last longer than fame",
+        "The beginning of online video",
         "How to build a following",
-        "A famous football tournament"
+        "The problems of being watched"
       ],
       "answer": 1,
       "kind": "match"
@@ -123,28 +123,28 @@
       "type": "match",
       "stem": "Match Paragraph E with a suitable heading.",
       "options": [
-        "The beginning of online video",
-        "How creators make money",
-        "The problems of being watched",
-        "Skills that last longer than fame",
         "Why a phone is enough to start",
+        "How creators make money",
+        "A famous football tournament",
+        "Skills that last longer than fame",
+        "The beginning of online video",
         "How to build a following",
-        "A famous football tournament"
+        "The problems of being watched"
       ],
-      "answer": 2,
+      "answer": 6,
       "kind": "match"
     },
     {
       "type": "match",
       "stem": "Match Paragraph F with a suitable heading.",
       "options": [
-        "The beginning of online video",
-        "How creators make money",
-        "The problems of being watched",
-        "Skills that last longer than fame",
         "Why a phone is enough to start",
+        "How creators make money",
+        "A famous football tournament",
+        "Skills that last longer than fame",
+        "The beginning of online video",
         "How to build a following",
-        "A famous football tournament"
+        "The problems of being watched"
       ],
       "answer": 3,
       "kind": "match"
