@@ -233,6 +233,25 @@
     return '<div class="minstr">' + text + '</div>';
   }
 
+  function listenUrl() {
+    const u = new URL(location.href);
+    u.hash = '';
+    const keep = new URLSearchParams();
+    keep.set('grade', String(grade));
+    if (track) keep.set('track', track);
+    keep.set('mode', randomExam ? 'random' : 'exam');
+    if (randomExam) keep.set('seed', String(seed));
+    if (unitNo) keep.set('unit', String(unitNo));
+    keep.set('listen', '1');
+    u.search = '?' + keep.toString();
+    return u.href;
+  }
+  function listenQr() {
+    const svg = window.MyExamsMinistry && window.MyExamsMinistry.qrSvg ? window.MyExamsMinistry.qrSvg(listenUrl()) : '';
+    return svg ? '<div class="listen-qr"><div class="qrimg">' + svg + '</div><div><b>Scan to listen</b><br>Each recording is played twice.<br><small>' +
+      escape(listenUrl().replace(/^https?:\/\//, '')) + '</small></div></div>' : '';
+  }
+
   function renderSection(s, idx) {
     const device = s.audio ? '<p>Listen to texts 1–5, then listen to the same texts again.</p><button type="button" id="' + s.key +
       '-prepare">Prepare recording</button><p id="' + s.key + '-audio-status" role="status"></p><audio controls hidden></audio>' : '';
@@ -256,7 +275,7 @@
       : s.questions.map(q => renderQuestion(q, i++, s)).join('');
     const last = idx === sections.length - 1;
     return '<section class="exam-part" id="' + s.key + '">' + paperStrip() + '<h2>' + titleFor(s.key) + '<small>' + (s.marks === 2.5 ? '2½' : s.marks) + ' marks</small></h2>' +
-      (mm ? minstr(s) : '') + arabicExamInstruction(s) + device + content +
+      (mm ? minstr(s) : '') + arabicExamInstruction(s) + (mm && s.key.startsWith('listening') ? listenQr() : '') + device + content +
       (mm && last ? '<div class="mend">[ End of Examination ]</div>' : '') + (mm ? '<div class="mpageno">' + (idx + 1) + '</div>' : '') + '</section>';
   }
 
@@ -397,7 +416,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=1', './paper.js?v=15', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=2', './paper.js?v=16', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
@@ -477,6 +496,8 @@
     }, true);
     sections.filter(s => s.audio).forEach(s => { $(s.key + '-prepare').onclick = () => prepareAudio(s); });
     $('download').onclick = download;
+    if (params.get('listen') === '1') document.body.classList.add('listen-only');
+    if (mm && $('printPaper')) $('printPaper').onclick = () => window.print();
     $('finish').onclick = () => finish();
     $('retry').onclick = () => {
       state = emptyState();

@@ -54,3 +54,14 @@ body.mm button{border-radius:6px}
 }
 body.mm .listen-qr{display:none;align-items:center;gap:12px;border:1px solid #000;padding:8px 10px;margin:8px 0 12px;font:13px/1.35 Arial,sans-serif}
 body.mm .listen-qr svg{width:84px;height:84px;flex:none}
+
+#printPaper{display:none}
+body.mm #printPaper{display:inline-block}
+body.mm .listen-qr .qrimg{width:84px;height:84px;flex:none}
+body.mm .listen-qr small{word-break:break-all;font-size:10px}
+@media print{body.mm [id$=-audio-status]{display:none!important}}
+/* Listening-only page opened from the printed QR code. */
+body.listen-only #paper>.exam-part:not(#listening1):not(#listening2){display:none!important}
+body.listen-only #paper>#listening1,body.listen-only #paper>#listening2{display:block!important;min-height:0;box-shadow:none}
+body.listen-only #paper .question,body.listen-only #paper .minstr,body.listen-only #paper .passage,body.listen-only #paper .exam-ar-instruction,body.listen-only #paper .answer-grid,body.listen-only #paper .paper-strip,body.listen-only #paper .mpageno,body.listen-only #paper .listen-qr,body.listen-only .exam-bar,body.listen-only .exam-page-nav,body.listen-only .offline,body.listen-only #retry,body.listen-only #newPaper{display:none!important}
+body.listen-only .paper-shell>h1{font-size:1.3rem}
