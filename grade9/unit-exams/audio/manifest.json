@@ -1,56 +1,56 @@
 {
   "g9-U1-L1": {
-    "sourceHash": "f44fe7f8ab3d2f64eda1d979e93cd6d4576c9055928a3e15805f1d554419a65c",
-    "sourceTranscriptSha256": "a424c6c0697dd54814c286a2bf71a96a3f63107df114869fe7b9ca7e6fa9b26b",
+    "sourceHash": "4be0ec3f5b29e309ed9544d3c7b43c0b3d33f5ef4513813fcb7752e2da04dd93",
+    "sourceTranscriptSha256": "6f83be2e099a6381d670c991d3c7aaf4550cdb98a520a5d659fe49047f9efe09",
     "mp3": "g9-u1-unit-v2-listening-1-two-pass.mp3",
     "sourceModel": "U1",
-    "seconds": 277.51,
-    "bytes": 1110284,
+    "seconds": 224.99,
+    "bytes": 2700270,
     "playedTwice": true
   },
   "g9-U1-L2": {
-    "sourceHash": "8ef29a29a577bd400edabbfa82525026db273c7e9a57e4f14657001ba4c85b72",
-    "sourceTranscriptSha256": "00c013575b37c784c988c8209d1defc75c6ad23b09a4d7ef08fbbb833b32ea3f",
+    "sourceHash": "c30da53bee72ef5c92014a558d9054d544209cf0ccae7f1aec293d6218799f60",
+    "sourceTranscriptSha256": "6791e53a874d56c04072f7abac3089055fd4a9e6e96ba528fcfb144f14282098",
     "mp3": "g9-u1-listening-2.mp3",
     "sourceModel": "U1",
-    "seconds": 246.2,
-    "bytes": 2954806,
+    "seconds": 213.45,
+    "bytes": 2561716,
     "playedTwice": true
   },
   "g9-U2-L1": {
-    "sourceHash": "afd7272ef55334410cc3803ef280abb06207b3279512ea674d622605dd10e7db",
-    "sourceTranscriptSha256": "46d7e82e4c286cca79e206199349380066254258073a3bef5b11da9ac7ed78a9",
+    "sourceHash": "7aa78add415ac7f3aa3a86037da6837a8f0b9d4636e3ebc8839def64bfedc09b",
+    "sourceTranscriptSha256": "f7939d022599ad7a4762c084bd2e69e900e57873d788fde93b56546c198cca12",
     "mp3": "g9-u2-unit-v2-listening-1-two-pass.mp3",
     "sourceModel": "U2",
-    "seconds": 264.5,
-    "bytes": 1058252,
+    "seconds": 219.3,
+    "bytes": 2631934,
     "playedTwice": true
   },
   "g9-U2-L2": {
-    "sourceHash": "a9e4a787e9d26b24a7e6090745332fa13519cdf3ee8e121fe1c6e9069567b2c1",
-    "sourceTranscriptSha256": "f817ad1a56dab990c2fa7df65067e952eabf1d2df7120a4e70af2932e8a1035e",
+    "sourceHash": "caa37b1d1463c29c82227079ea44f22a8a03b7043b923ae043cb6616f914490e",
+    "sourceTranscriptSha256": "8f1f37796eebcc72ce0af4c717124ee4350c828bbbdd17aeddc97e62f69c0fea",
     "mp3": "g9-u2-listening-2.mp3",
     "sourceModel": "U2",
-    "seconds": 233.93,
-    "bytes": 2807475,
+    "seconds": 199.81,
+    "bytes": 2398085,
     "playedTwice": true
   },
   "g9-U3-L1": {
-    "sourceHash": "985bd054b8181b7b65b9cd30e9c4686516ca614c29cd06e90e49aee87fa710f5",
-    "sourceTranscriptSha256": "364882534eb2cd6b9543a28be36a9bf86af3caf836769e570dbd3432e7261f54",
+    "sourceHash": "7eb99593948759c700099720447681b84f70dd0dd7c9f8d3abdd4307b61a5e63",
+    "sourceTranscriptSha256": "fe88bb6f5e369182ba01597048d6f522b191e5001f3af072ba3a5928191985eb",
     "mp3": "g9-u3-unit-v2-listening-1-two-pass.mp3",
     "sourceModel": "U3",
-    "seconds": 259.8,
-    "bytes": 1039436,
+    "seconds": 206.65,
+    "bytes": 2480214,
     "playedTwice": true
   },
   "g9-U3-L2": {
-    "sourceHash": "b7488bdc4fa26df393303ca1f43173cf8bef525910602b5bb4876eaef4281f91",
-    "sourceTranscriptSha256": "5959f343fc5942e77cdb4402995247400b4049939121882e150c632b2668e5b3",
+    "sourceHash": "f6511d560a20813f17e25d40a6b2c6dff43d046794a8c834228050e2e4e2bb3f",
+    "sourceTranscriptSha256": "193f624b05307bc920ce0c2793692028203346bbffd166409220daf08fe8e8cd",
     "mp3": "g9-u3-listening-2.mp3",
     "sourceModel": "U3",
-    "seconds": 231.68,
-    "bytes": 2780517,
+    "seconds": 182.73,
+    "bytes": 2193076,
     "playedTwice": true
   }
 }
