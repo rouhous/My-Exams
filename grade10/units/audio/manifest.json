@@ -1,27 +1,102 @@
 {
- "unit1-listening1-original-draft.json": {
-  "sourceFile": "grade10/units/unit1-listening1-original-draft.json",
-  "scriptSha256": "c9adc2cbb1363955755675bb48981ebfc0dd5a34d9669fa9f92c063960364407",
-  "mp3": "unit1-listening1.mp3",
-  "status": "pending_generation",
-  "durationSeconds": 402.47,
-  "bytes": 4829981,
-  "voices": [
-   "en-GB-RyanNeural",
-   "en-GB-LibbyNeural"
-  ],
-  "scriptReadTwice": true
- },
- "unit1-listening2-original-draft.json": {
-  "sourceFile": "grade10/units/unit1-listening2-original-draft.json",
-  "scriptSha256": "fa7022488b82a2f5a02fc8edf2231aa0e56d0ddc1c7969d4f5454ecf19827e89",
-  "mp3": "unit1-listening2.mp3",
-  "status": "pending_generation",
-  "durationSeconds": 273.48,
-  "bytes": 3282069,
-  "voices": [
-   "en-GB-LibbyNeural"
-  ],
-  "scriptReadTwice": true
- }
+  "unit1-listening1-original-draft.json": {
+    "sourceFile": "grade10/units/unit1-listening1-original-draft.json",
+    "scriptSha256": "c9adc2cbb1363955755675bb48981ebfc0dd5a34d9669fa9f92c063960364407",
+    "mp3": "unit1-listening1.mp3",
+    "status": "pending_generation",
+    "durationSeconds": 402.47,
+    "bytes": 4829981,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true
+  },
+  "unit1-listening2-original-draft.json": {
+    "sourceFile": "grade10/units/unit1-listening2-original-draft.json",
+    "scriptSha256": "fa7022488b82a2f5a02fc8edf2231aa0e56d0ddc1c7969d4f5454ecf19827e89",
+    "mp3": "unit1-listening2.mp3",
+    "status": "pending_generation",
+    "durationSeconds": 273.48,
+    "bytes": 3282069,
+    "voices": [
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true
+  },
+  "unit4-listening2-original-draft.json": {
+    "sourceFile": "grade10/units/unit4-listening2-original-draft.json",
+    "scriptSha256": "e3f098012d40e8860b713ee855622ca9a6296aaaf4953f19a80f7d650c40eadc",
+    "mp3": "unit4-listening2.mp3",
+    "durationSeconds": 274.16,
+    "bytes": 3290219,
+    "voices": [
+      "en-GB-SoniaNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit3-listening2-original-draft.json": {
+    "sourceFile": "grade10/units/unit3-listening2-original-draft.json",
+    "scriptSha256": "f88e8c5cdb32a7410090772e069a8aeb8622b5f998fff42e7c0f74d54bc7c188",
+    "mp3": "unit3-listening2.mp3",
+    "durationSeconds": 279.43,
+    "bytes": 3353540,
+    "voices": [
+      "en-GB-RyanNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit4-listening1-original-draft.json": {
+    "sourceFile": "grade10/units/unit4-listening1-original-draft.json",
+    "scriptSha256": "3df2c10d94c50d89401b558129eeeb163203bd3af9f6e4bbc359c24b341c057e",
+    "mp3": "unit4-listening1.mp3",
+    "durationSeconds": 334.5,
+    "bytes": 4014334,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit2-listening2-original-draft.json": {
+    "sourceFile": "grade10/units/unit2-listening2-original-draft.json",
+    "scriptSha256": "4f098fdd3e2354d4986b47805c7d74c4a9b22f1ae0a71e8d8ca62a63caf67a06",
+    "mp3": "unit2-listening2.mp3",
+    "durationSeconds": 313.7,
+    "bytes": 3764812,
+    "voices": [
+      "en-GB-SoniaNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit2-listening1-original-draft.json": {
+    "sourceFile": "grade10/units/unit2-listening1-original-draft.json",
+    "scriptSha256": "cd0c1f68f3daec528cc652144c774aca1322770107b1c3801c906f7e23aa87eb",
+    "mp3": "unit2-listening1.mp3",
+    "durationSeconds": 410.62,
+    "bytes": 4927783,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit3-listening1-original-draft.json": {
+    "sourceFile": "grade10/units/unit3-listening1-original-draft.json",
+    "scriptSha256": "8f6b673a3c24c1b0904798a424b344886eb15cb6a969171b41ef40d18d93876f",
+    "mp3": "unit3-listening1.mp3",
+    "durationSeconds": 368.93,
+    "bytes": 4427486,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  }
 }
