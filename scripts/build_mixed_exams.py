@@ -122,7 +122,7 @@ WORDS9 = [
      ("A _____ has a strap and can record steps while you wear it.", "smartwatch", "laptop", "projector")],
 ]
 WORDS11 = {
-    3: [("A local _____ showed visitors the safest route through the old town.", "guide", "passenger", "driver"),
+    3: [("A local _____ showed visitors the safest route through the old town.", "guide", "passenger", "receptionist"),
         ("The fort became a popular tourist _____ after it reopened.", "attraction", "reservation", "departure"),
         ("We booked our _____ early so that we would have a room near the beach.", "accommodation", "transport", "itinerary"),
         ("Before the trip, we received an _____ listing the places and times of our visits.", "itinerary", "souvenir", "passport"),
@@ -347,16 +347,16 @@ GRAMMAR_POINTS = {
         "passive degree-adverb passive focusing-adverb passive",
     ],
     "11-core": [
-        "past-continuous present-perfect past-simple advice conditional",
+        "past-continuous present-perfect passive advice conditional",
         "past-continuous past-simple advice past-simple conditional",
-        "past-continuous present-perfect past-simple advice conditional",
-        "past-continuous present-perfect past-simple advice conditional",
+        "present-perfect past-continuous reported-speech obligation conditional",
+        "present-perfect present-perfect passive modal modal",
     ],
     "12-core": [
         "past-simple past-be past-negative passive conditional",
         "past-continuous present-perfect future-plan advice conditional",
         "past-continuous present-perfect past-simple advice conditional",
-        "past-continuous present-perfect past-simple advice conditional",
+        "past-continuous present-perfect present-perfect-continuous passive conditional",
     ],
 }
 
