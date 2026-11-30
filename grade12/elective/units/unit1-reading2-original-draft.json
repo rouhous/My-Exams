@@ -1,197 +1,197 @@
 {
- "id": "g12-elective-unit1-rdg2-draft-20261114",
- "grade": 12,
- "track": "elective",
- "semester": 1,
- "unit": {
-  "number": 1,
-  "title": "The arts"
- },
- "skill": "Reading 2",
- "genre": "five-paragraph narrative",
- "status": "original_450_500_word_teacher_review_draft",
- "certifiedTextbookMatch": false,
- "readyForStudentExam": false,
- "marks": 13,
- "passage": "Paragraph A\nOn the morning of the school art exhibition, Mariam opened a wooden box that her grandfather had kept in a cupboard for years. Inside were faded photographs, two small brushes and a landscape painting of a harbour. She was hesitant to touch the canvas because the paint looked fragile. Her aunt told her that Grandfather had created the picture when he was young. Mariam liked the idea of displaying something made by her family, so she carried it to the library where the exhibition was being prepared. The organiser offered a place near the entrance.\n\nParagraph B\nMariam wrote a label describing the painting as her grandfather's earliest masterpiece. Then she telephoned him to confirm the title. He sounded surprised. He explained that he had bought the picture from a market stall many years earlier and had never claimed to be its painter. Her aunt had remembered the story incorrectly. Mariam felt embarrassed because her label was already printed, and the doors would open in less than an hour. Some classmates suggested removing the name quietly and keeping the rest of the description. But Mariam wanted visitors to receive accurate information.\n\nParagraph C\nThe school librarian offered to help with a meticulous investigation. Together they examined the frame without touching the painting itself. On the back they found an old postcard with a handwritten date, 1978, and a few letters that might have been an artist's initials. The librarian explained that a date and an incomplete signature could not establish who had painted the scene. They photographed the evidence, wrote down what Grandfather could remember, and asked the art teacher to check whether the paint needed special handling. No one was allowed to make a dramatic claim from uncertain clues.\n\nParagraph D\nThe organiser asked Mariam to decide what should happen before the opening. Mariam could remove the landscape entirely, but she believed its story might still teach students something important about art. She replaced the original label with a new one saying, Artist not confirmed. Underneath, she explained how the picture came into the family's possession and why the postcard did not prove its creator's identity. Her friends helped adjust the display so visitors could read the new account comfortably. The painting remained beside the entrance, but the misleading attribution disappeared.\n\nParagraph E\nThat afternoon an elderly visitor stopped to look at the painting. She recognised a detail in the harbour and remembered seeing a similar picture in a small shop decades earlier. She could not name the artist, but she offered to write down her memory and contact the organiser if she found an old photograph. Mariam felt relieved. The visitor had not solved the mystery, yet she had shown why honesty encourages people to share useful information. At the end of the exhibition, Mariam placed the postcard and every visitor note in a labelled folder, ready for future research.",
- "wordCount": 484,
- "paragraphs": 5,
- "questions": [
-  {
-   "type": "mc",
-   "kind": "meaning",
-   "stem": "The word hesitant in paragraph A is closest in meaning to ____.",
-   "options": [
-    "uncertain",
-    "impatient",
-    "careless"
-   ],
-   "answer": 0
+  "id": "g12-elective-unit1-rdg2-draft-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 1,
+    "title": "The arts"
   },
-  {
-   "type": "mc",
-   "kind": "meaning",
-   "stem": "The word meticulous in paragraph C is closest in meaning to ____.",
-   "options": [
-    "hasty",
-    "very careful",
-    "unnecessary"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "mc",
-   "kind": "meaning",
-   "stem": "The word relieved in paragraph E means Mariam felt ____.",
-   "options": [
-    "angrier",
-    "more worried",
-    "less worried"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "mc",
-   "kind": "detail",
-   "stem": "What did Mariam initially believe about the painting?",
-   "options": [
-    "Her grandfather had painted it.",
-    "It belonged to a museum.",
-    "It was bought by the librarian."
-   ],
-   "answer": 0
-  },
-  {
-   "type": "mc",
-   "kind": "detail",
-   "stem": "Where did Mariam and the librarian find a dated postcard?",
-   "options": [
-    "Under the library desk",
-    "Behind the frame",
-    "Inside a market bag"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "mc",
-   "kind": "inference",
-   "stem": "Why did the librarian refuse to identify the artist immediately?",
-   "options": [
-    "The art teacher disliked landscapes.",
-    "The painting was too large.",
-    "A postcard and incomplete initials were insufficient evidence."
-   ],
-   "answer": 2
-  },
-  {
-   "type": "mc",
-   "kind": "detail",
-   "stem": "Which label did Mariam finally put beside the painting?",
-   "options": [
-    "Artist not confirmed",
-    "Painted in the library",
-    "Grandfather's masterpiece"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "mc",
-   "kind": "inference",
-   "stem": "Why did the visitor offer to write down her memory?",
-   "options": [
-    "To ask for a refund",
-    "To help with further research",
-    "To claim ownership of the painting"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for paragraph A.",
-   "options": [
-    "A surprising find",
-    "A mistaken family assumption",
-    "A careful investigation",
-    "Choosing an honest label",
-    "An unexpected visitor's clue",
-    "An expensive international sale",
-    "A long journey overseas",
-    "Preparing a musical performance"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for paragraph B.",
-   "options": [
-    "A surprising find",
-    "A mistaken family assumption",
-    "A careful investigation",
-    "Choosing an honest label",
-    "An unexpected visitor's clue",
-    "An expensive international sale",
-    "A long journey overseas",
-    "Preparing a musical performance"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for paragraph C.",
-   "options": [
-    "A surprising find",
-    "A mistaken family assumption",
-    "A careful investigation",
-    "Choosing an honest label",
-    "An unexpected visitor's clue",
-    "An expensive international sale",
-    "A long journey overseas",
-    "Preparing a musical performance"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for paragraph D.",
-   "options": [
-    "A surprising find",
-    "A mistaken family assumption",
-    "A careful investigation",
-    "Choosing an honest label",
-    "An unexpected visitor's clue",
-    "An expensive international sale",
-    "A long journey overseas",
-    "Preparing a musical performance"
-   ],
-   "answer": 3
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for paragraph E.",
-   "options": [
-    "A surprising find",
-    "A mistaken family assumption",
-    "A careful investigation",
-    "Choosing an honest label",
-    "An unexpected visitor's clue",
-    "An expensive international sale",
-    "A long journey overseas",
-    "Preparing a musical performance"
-   ],
-   "answer": 4
-  }
- ],
- "headings": [
-  "A surprising find",
-  "A mistaken family assumption",
-  "A careful investigation",
-  "Choosing an honest label",
-  "An unexpected visitor's clue",
-  "An expensive international sale",
-  "A long journey overseas",
-  "Preparing a musical performance"
- ],
- "officialTaskPattern": "8 MCQ with 3 meaning-in-context + 5 heading matches with 3 extra headings",
- "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg2",
- "notes": "Original fictional narrative about accurate attribution of an artwork; answer key indexes are normalized to the question's options."
+  "skill": "Reading 2",
+  "genre": "five-paragraph narrative",
+  "status": "original_450_500_word_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 13,
+  "passage": "Paragraph A\nMaryam had wanted to play the oud since she was six years old. On summer evenings her grandfather used to sit on the roof and play slow, old songs while the sky turned orange, and she listened from the stairs. When she was twelve, he began to teach her on Friday afternoons, using his own oud, which had a thin crack near the bottom and smelled faintly of wood and coffee. By fifteen she could play a dozen songs, but she had never played for anyone except him. The idea of an audience made her stomach tighten.\n\nParagraph B\nSo when her music teacher announced the school concert and asked her to take part, Maryam was reluctant. She said that she was not ready and that other students were much better. That evening she told her grandfather what had happened. He listened quietly, then said, \"A song that nobody hears is like a letter that is never posted.\" Maryam laughed, but the sentence stayed in her mind. The next morning she told her teacher yes, and for a month she practised every evening, even when her fingers hurt.\n\nParagraph C\nOn the night of the concert the hall was full. Backstage, Maryam watched a boy tuning a violin and a group of girls practising a folk dance, and her hands felt cold. When the teacher called her name, her legs felt heavy, as if she were walking through water. The stage lights were brighter than she had expected. She sat down, placed the oud on her knee and looked up. In the third row she could see her grandfather, sitting very straight with one hand on his chest.\n\nParagraph D\nHalfway through the second song, there was a sharp noise. A string had snapped. Somebody in the audience laughed, and for a moment Maryam could not move. Then she remembered another thing her grandfather often said: \"If a string breaks, the song does not.\" She took a breath and began to sing the melody quietly, without the instrument. After a few seconds, people in the front rows started to clap gently in time with her voice. She picked up the oud again and played on with the strings that were left.\n\nParagraph E\nWhen she finished, the applause lasted much longer than she had imagined. Her teacher told her it was the most memorable moment of the evening. Afterwards, her grandfather waited by the door with the old oud in his hands. \"It is yours now,\" he said. \"The crack makes it special.\" Maryam understood that the audience had not wanted a perfect performance. They had wanted to hear something honest. Before she went home, she asked the teacher to put her name down for next year's concert.",
+  "wordCount": 450,
+  "paragraphs": 5,
+  "questions": [
+    {
+      "type": "mc",
+      "stem": "Why had Maryam never played in front of an audience?",
+      "options": [
+        "She did not own an oud",
+        "She felt too shy",
+        "Her grandfather forbade it"
+      ],
+      "answer": 1,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word reluctant in paragraph B means ____.",
+      "options": [
+        "unwilling",
+        "excited",
+        "confused"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "What did Maryam's grandfather mean by the letter that is never posted?",
+      "options": [
+        "Letters are better than songs",
+        "Music should be practised in secret",
+        "A song is meant to be shared"
+      ],
+      "answer": 2,
+      "kind": "inference"
+    },
+    {
+      "type": "mc",
+      "stem": "The word snapped in paragraph D is closest in meaning to ____.",
+      "options": [
+        "slipped quietly",
+        "broke suddenly",
+        "grew loose"
+      ],
+      "answer": 1,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "What did Maryam do immediately after the string broke?",
+      "options": [
+        "She left the stage",
+        "She asked for a new oud",
+        "She sang the melody without the oud"
+      ],
+      "answer": 2,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word memorable in paragraph E means ____.",
+      "options": [
+        "easy to remember",
+        "very short",
+        "difficult to hear"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "Why did her grandfather give her the oud?",
+      "options": [
+        "He wanted to buy a new one",
+        "He felt that she had earned it",
+        "The school asked him to"
+      ],
+      "answer": 1,
+      "kind": "inference"
+    },
+    {
+      "type": "mc",
+      "stem": "What did Maryam learn from the concert?",
+      "options": [
+        "Instruments should never be old",
+        "She should avoid playing in public",
+        "Audiences value honesty more than perfection"
+      ],
+      "answer": 2,
+      "kind": "inference"
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph A.",
+      "options": [
+        "An unexpected problem",
+        "Learning to paint with watercolours",
+        "A dream that began on the roof",
+        "A visit to a music shop",
+        "Waiting to go on stage",
+        "A school trip abroad",
+        "A hard decision",
+        "A gift and a lesson"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph B.",
+      "options": [
+        "An unexpected problem",
+        "Learning to paint with watercolours",
+        "A dream that began on the roof",
+        "A visit to a music shop",
+        "Waiting to go on stage",
+        "A school trip abroad",
+        "A hard decision",
+        "A gift and a lesson"
+      ],
+      "answer": 6
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph C.",
+      "options": [
+        "An unexpected problem",
+        "Learning to paint with watercolours",
+        "A dream that began on the roof",
+        "A visit to a music shop",
+        "Waiting to go on stage",
+        "A school trip abroad",
+        "A hard decision",
+        "A gift and a lesson"
+      ],
+      "answer": 4
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph D.",
+      "options": [
+        "An unexpected problem",
+        "Learning to paint with watercolours",
+        "A dream that began on the roof",
+        "A visit to a music shop",
+        "Waiting to go on stage",
+        "A school trip abroad",
+        "A hard decision",
+        "A gift and a lesson"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph E.",
+      "options": [
+        "An unexpected problem",
+        "Learning to paint with watercolours",
+        "A dream that began on the roof",
+        "A visit to a music shop",
+        "Waiting to go on stage",
+        "A school trip abroad",
+        "A hard decision",
+        "A gift and a lesson"
+      ],
+      "answer": 7
+    }
+  ],
+  "headings": [
+    "An unexpected problem",
+    "Learning to paint with watercolours",
+    "A dream that began on the roof",
+    "A visit to a music shop",
+    "Waiting to go on stage",
+    "A school trip abroad",
+    "A hard decision",
+    "A gift and a lesson"
+  ],
+  "officialTaskPattern": "8 MCQ with 3 meaning-in-context + 5 heading matches with 3 extra headings",
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg2",
+  "notes": "Original fictional narrative about accurate attribution of an artwork; answer key indexes are normalized to the question's options."
 }

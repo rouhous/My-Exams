@@ -13,182 +13,182 @@
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
   "marks": 13,
-  "passage": "Paragraph A\nSamira had always imagined studying at university, but she had never considered how many decisions the application process would involve. She enjoyed design and mathematics and wanted a career solving practical problems. When her school organised a higher education fair, Samira collected brochures from several institutions. One offered a four-year engineering degree, while another provided a shorter technical diploma with workplace training. At first, she judged the degree to be automatically superior. Her teacher suggested that she examine what each course actually taught before deciding.\n\nParagraph B\nAt home, Samira compared modules, tuition costs and travel arrangements. She was surprised to discover that the diploma included a substantial internship, whereas the university degree offered more advanced theoretical study. Her family encouraged her to keep both options open. Samira prepared a detailed table listing entry requirements and important dates. She also contacted current students, who described both the advantages and the difficulties of their programmes. The conversations challenged her initial assumptions, and she realised that choosing a course required more than following friends.\n\nParagraph C\nA week later, Samira attended an interview for a small fictional scholarship. She had prepared examples of her school projects, including a bridge model that collapsed during testing. When the interviewer asked about failure, Samira was tempted to describe only her team's final success. Instead, she explained how she had measured the problem and changed the design. The interviewer appreciated her candour and asked what she would do differently next time. Samira answered that she would test the materials earlier and ask for specialist advice. She remembered that even unsuccessful experiments could demonstrate patience, teamwork and a willingness to learn from evidence.\n\nParagraph D\nThe scholarship committee requested one additional document before making its decision. Samira initially panicked because she thought her application had been rejected. The message, however, simply asked for a clearer copy of her school certificate. She scanned the original again and uploaded it through the official portal. She also checked that she had not accidentally included personal financial details in a public folder. Her older sister reminded her that careful administration was part of the process, not a sign that something had gone wrong.\n\nParagraph E\nWhen the results arrived, Samira received an offer of financial support but decided not to choose immediately. She returned to the two course handbooks and discussed her long-term aims with a careers adviser. Eventually she selected the option that combined strong practical teaching with opportunities for further study. She wrote polite messages to the institutions she would not attend. Looking back, Samira understood that informed decisions depended on honest self-reflection, reliable information and a willingness to revise early opinions. Her choice felt deliberate rather than hurried.",
-  "wordCount": 452,
+  "passage": "Paragraph A\nYousuf had dreamed of studying computer science abroad since he was fourteen, but nothing prepared him for the moment he stepped out of the airport into the cold wind. The university was in a large English city, hundreds of miles from his family. He had a heavy suitcase, a map that his father had printed and an address written on a piece of paper. After two buses and a long walk, he reached the student residence at nine o'clock, wet, tired and hungry, and discovered that his room key was waiting at a different building across town.\n\nParagraph B\nThe next morning a student at the reception, a cheerful young man called Daniel, noticed Yousuf's worried face and offered to take him there. On the way, they talked about football and food, and Yousuf discovered that Daniel was studying engineering and had also arrived a few days earlier. By lunchtime Yousuf had his key, a bed and a new friend. The residence was a brick building with a long corridor, a shared kitchen and a noticeboard covered with colourful posters for clubs and societies. He phoned his mother to tell her that everything was fine, though he did not mention the bus or the rain.\n\nParagraph C\nThe first lecture was a different story. The hall held more than three hundred students, and the professor spoke quickly, with an accent that Yousuf found difficult to follow. He wrote as much as he could, but by the end of the hour his notes looked like a puzzle with half the pieces missing. Walking out, he felt more isolated than ever. Everyone else seemed to understand. That evening, he sat in his room, looking at the notes and thinking about his family's kitchen at home.\n\nParagraph D\nThen someone knocked on the door. It was Daniel, with two classmates, Mei and Omar. They had decided to form a study group, and they asked Yousuf whether he would like to join. They met in the library the next day, compared notes and asked each other questions. To Yousuf's surprise, nobody had understood the whole lecture. Mei had caught the first half, Omar had understood the second half, and between the four of them the notes were complete.\n\nParagraph E\nBy the end of the term, Yousuf had learned two lessons. The first was that confusion is part of learning, and that asking for help is a sign of intelligence, not weakness. The second was that people are usually kinder than we expect, especially when they are in the same situation. When he phoned his mother in December, he did not say that everything was fine. He said that he was happy, and that he had found a second family, four thousand miles from home.",
+  "wordCount": 453,
   "paragraphs": 5,
   "headings": [
-    "A choice becomes more complicated",
-    "Comparing programmes instead of reputations",
-    "Learning through an honest interview",
-    "Solving a document problem",
-    "Making an informed final decision",
-    "A journey to an overseas museum",
-    "Planning a football tournament",
-    "An unexpected family holiday"
+    "An unexpected visit",
+    "Buying books for the course",
+    "A difficult arrival",
+    "A trip to the football stadium",
+    "A confusing lecture",
+    "A letter from the professor",
+    "A friendly stranger",
+    "What the first term taught him"
   ],
   "questions": [
     {
       "type": "mc",
-      "kind": "meaning",
-      "stem": "The word substantial in paragraph B means ____.",
+      "stem": "Why was Yousuf wet and tired when he reached the residence?",
       "options": [
-        "significant",
-        "unpaid",
-        "irrelevant"
+        "His flight had been cancelled",
+        "He had taken two buses and walked a long way",
+        "He had lost his suitcase"
       ],
-      "answer": 0
+      "answer": 1,
+      "kind": "detail"
     },
     {
       "type": "mc",
-      "kind": "meaning",
-      "stem": "The word candour in paragraph C refers to ____.",
+      "stem": "The word cheerful in paragraph B is closest in meaning to ____.",
       "options": [
-        "speed",
-        "honesty",
-        "anger"
+        "happy and friendly",
+        "angry and tired",
+        "quiet and shy"
       ],
-      "answer": 1
+      "answer": 0,
+      "kind": "meaning"
     },
     {
       "type": "mc",
-      "kind": "meaning",
-      "stem": "The word deliberate in paragraph E is closest to ____.",
+      "stem": "Why did Yousuf not mention the bus or the rain to his mother?",
       "options": [
-        "thoughtful",
-        "accidental",
-        "impossible"
+        "He had forgotten about them",
+        "His mother was not interested",
+        "He did not want her to worry"
       ],
-      "answer": 0
+      "answer": 2,
+      "kind": "inference"
     },
     {
       "type": "mc",
-      "kind": "detail",
-      "stem": "Which subjects does Samira enjoy?",
+      "stem": "What made the first lecture difficult for Yousuf?",
       "options": [
-        "Art and sport",
-        "Design and mathematics",
-        "History and music"
+        "The hall was empty",
+        "The professor spoke quickly with an unfamiliar accent",
+        "The lecture was in a different subject"
       ],
-      "answer": 1
+      "answer": 1,
+      "kind": "detail"
     },
     {
       "type": "mc",
-      "kind": "detail",
-      "stem": "What did Samira's teacher encourage her to compare?",
+      "stem": "The word isolated in paragraph C means ____.",
       "options": [
-        "The courses' actual content",
-        "Only campus photographs",
-        "Students' social media profiles"
+        "excited",
+        "well prepared",
+        "alone and cut off"
       ],
-      "answer": 0
+      "answer": 2,
+      "kind": "meaning"
     },
     {
       "type": "mc",
-      "kind": "inference",
-      "stem": "Why did Samira discuss her failed bridge model during the interview?",
+      "stem": "What did the study group discover about the lecture?",
       "options": [
-        "To blame another student",
-        "To show what she learned and changed",
-        "To avoid answering the question"
+        "Nobody had understood all of it",
+        "Everyone had understood it",
+        "The professor had made a mistake"
       ],
-      "answer": 1
+      "answer": 0,
+      "kind": "detail"
     },
     {
       "type": "mc",
-      "kind": "detail",
-      "stem": "What extra document did the committee need?",
+      "stem": "The word intelligence in paragraph E is closest in meaning to ____.",
       "options": [
-        "A passport photograph",
-        "A new internship contract",
-        "A clearer school certificate"
+        "good luck",
+        "the ability to learn and understand",
+        "physical strength"
       ],
-      "answer": 2
+      "answer": 1,
+      "kind": "meaning"
     },
     {
       "type": "mc",
-      "kind": "inference",
-      "stem": "What was Samira's main lesson from the application process?",
+      "stem": "What does the writer suggest about Yousuf at the end of the story?",
       "options": [
-        "Choose immediately when offered funding",
-        "Trust informal rumours first",
-        "Compare evidence and reconsider assumptions"
+        "He wanted to return home immediately",
+        "He preferred to study alone",
+        "He had become confident and felt at home"
       ],
-      "answer": 2
+      "answer": 2,
+      "kind": "inference"
     },
     {
       "type": "match",
       "stem": "Choose the best heading for paragraph A.",
       "options": [
-        "A choice becomes more complicated",
-        "Comparing programmes instead of reputations",
-        "Learning through an honest interview",
-        "Solving a document problem",
-        "Making an informed final decision",
-        "A journey to an overseas museum",
-        "Planning a football tournament",
-        "An unexpected family holiday"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "match",
-      "stem": "Choose the best heading for paragraph B.",
-      "options": [
-        "A choice becomes more complicated",
-        "Comparing programmes instead of reputations",
-        "Learning through an honest interview",
-        "Solving a document problem",
-        "Making an informed final decision",
-        "A journey to an overseas museum",
-        "Planning a football tournament",
-        "An unexpected family holiday"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "match",
-      "stem": "Choose the best heading for paragraph C.",
-      "options": [
-        "A choice becomes more complicated",
-        "Comparing programmes instead of reputations",
-        "Learning through an honest interview",
-        "Solving a document problem",
-        "Making an informed final decision",
-        "A journey to an overseas museum",
-        "Planning a football tournament",
-        "An unexpected family holiday"
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
       ],
       "answer": 2
     },
     {
       "type": "match",
+      "stem": "Choose the best heading for paragraph B.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 6
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph C.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 4
+    },
+    {
+      "type": "match",
       "stem": "Choose the best heading for paragraph D.",
       "options": [
-        "A choice becomes more complicated",
-        "Comparing programmes instead of reputations",
-        "Learning through an honest interview",
-        "Solving a document problem",
-        "Making an informed final decision",
-        "A journey to an overseas museum",
-        "Planning a football tournament",
-        "An unexpected family holiday"
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "type": "match",
       "stem": "Choose the best heading for paragraph E.",
       "options": [
-        "A choice becomes more complicated",
-        "Comparing programmes instead of reputations",
-        "Learning through an honest interview",
-        "Solving a document problem",
-        "Making an informed final decision",
-        "A journey to an overseas museum",
-        "Planning a football tournament",
-        "An unexpected family holiday"
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
       ],
-      "answer": 4
+      "answer": 7
     }
   ],
   "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg2",

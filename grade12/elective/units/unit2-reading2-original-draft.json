@@ -13,183 +13,183 @@
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
   "marks": 13,
-  "passage": "Paragraph A\nRashid joined his school's volunteer group because he wanted to practise speaking with people he did not know. On Saturday morning, the group helped organise a community sports day. His first job was to carry drinking water from a storage room to a table near the entrance. The building was crowded with families, and volunteers moved between several rooms. While looking for a missing trolley, Rashid noticed a small envelope under a chair. It contained 50 OMR and a note saying, For the children's prizes. There was no name or telephone number.\n\nParagraph B\nRashid was tempted to hand the envelope directly to the prize team, but he realised that he could not know whether the money belonged to them. His friend Khalid suggested leaving it on the registration desk so its owner could collect it. Another volunteer thought they should count it together and add it to the event's donations. The suggestions sounded practical, yet none provided reliable evidence about who owned the money. Rashid remembered that the school had appointed an adult coordinator to handle lost property, so he decided to ask her.\n\nParagraph C\nThe coordinator, Ms Safiya, thanked Rashid for bringing the envelope without opening any more papers. She wrote down the time and place where he had found it, then placed it in a sealed bag. Two adults signed the record. Ms Safiya announced that anyone who had lost an envelope could speak privately with her, but she did not disclose the amount. The person claiming it would need to describe the envelope and its contents accurately. Rashid returned to carrying water, unsure whether the owner would appear.\n\nParagraph D\nJust before the sports day ended, a woman approached the coordinator. She explained that the envelope had contained money collected by several parents to buy prizes for younger children. She described the note, the amount and the colour of the envelope. Ms Safiya checked these details against the record before handing it back. The woman offered Rashid a small reward, but he declined politely. He said that returning the money was simply the right thing to do, not a service he expected to be paid for.\n\nParagraph E\nLater, the volunteer group discussed how the incident could improve future events. They agreed to label the collection boxes more clearly and provide a secure place for lost property. Rashid also realised that good intentions were not enough to make a decision trustworthy: a clear procedure protected the owner, the volunteers and the organisers. At the next school assembly, Ms Safiya praised the whole team without revealing the woman's identity. Rashid felt more confident speaking with strangers, but he valued the lesson about integrity even more.",
-  "wordCount": 451,
+  "passage": "Paragraph A\nRashid joined his school's volunteer group because he wanted to meet people outside his usual circle of friends. On Saturday morning the group helped to organise a community sports day at the stadium. His first job was simple: carry cartons of water from a storage room to a table near the entrance. The building was crowded with families, and volunteers hurried from one room to another. While searching for a missing trolley, Rashid noticed a small envelope under a plastic chair. Inside were fifty rials and a note that said only, \"For the children's prizes.\" There was no name and no telephone number.\n\nParagraph B\nFor a moment, Rashid was tempted to take the envelope to the prize table and say nothing more. But he realised that he could not be sure the money belonged to them. His friend Khalid suggested leaving it on the registration desk, where the owner might look first. Another volunteer thought that they should count it, add it to the donations and move on. Both ideas sounded practical, yet neither gave any proof about who owned the money. Then Rashid remembered that the organisers had appointed an adult to deal with lost property, so he decided to go and find her.\n\nParagraph C\nThe coordinator, Ms Safiya, thanked him for not opening any other papers. She wrote down the time and place where the envelope was found and put it into a sealed bag. Two adults signed the record. Then she announced that anyone who had lost an envelope could speak to her privately, but she did not mention the amount. The person claiming it would have to describe the envelope and its contents accurately. Rashid returned to carrying water, wondering whether anyone would really come.\n\nParagraph D\nJust before the event ended, a woman approached the information desk. She looked tired and worried. She explained that she had been collecting money from neighbours for several weeks so that the children's races could have proper medals, and that she had dropped the envelope while helping to put up banners. She described the colour of the envelope, the note and the exact amount. Ms Safiya checked the record, asked her to sign her name and handed the bag back. The woman looked as if she might cry with relief.\n\nParagraph E\nLater, the woman found Rashid by the water table and shook his hand. She told him that the donation had come from many small contributions, and that losing it would have meant cancelling the medals. Rashid was embarrassed and said that he had only done what anyone would do. Ms Safiya smiled and replied that it was not always true. That afternoon the children received their medals, and Rashid, standing at the back, realised that doing the right thing had felt much better than the easy option.",
+  "wordCount": 464,
   "paragraphs": 5,
   "questions": [
     {
       "type": "mc",
-      "kind": "meaning",
-      "stem": "The word tempted in paragraph B suggests Rashid ____.",
+      "stem": "Why did Rashid not simply take the envelope to the prize team?",
       "options": [
-        "considered doing something",
-        "had already taken a decision",
-        "was unable to move"
+        "He was afraid of the crowd",
+        "He could not be sure the money was theirs",
+        "He wanted to keep it"
       ],
-      "answer": 0
+      "answer": 1,
+      "kind": "detail"
     },
     {
       "type": "mc",
-      "kind": "meaning",
-      "stem": "The word reliable in paragraph B is closest in meaning to ____.",
+      "stem": "The word tempted in paragraph B is closest in meaning to ____.",
       "options": [
-        "expensive",
-        "trustworthy",
-        "unusual"
+        "attracted to the idea",
+        "forced",
+        "unable"
       ],
-      "answer": 1
+      "answer": 0,
+      "kind": "meaning"
     },
     {
       "type": "mc",
-      "kind": "meaning",
-      "stem": "The word declined in paragraph D means ____.",
+      "stem": "Why did Rashid reject the suggestions of Khalid and the other volunteer?",
       "options": [
-        "refused",
-        "requested",
-        "forgot"
+        "They were too expensive",
+        "Ms Safiya had forbidden them",
+        "Neither idea showed who owned the money"
       ],
-      "answer": 0
+      "answer": 2,
+      "kind": "inference"
     },
     {
       "type": "mc",
-      "kind": "detail",
-      "stem": "Where did Rashid find the envelope?",
+      "stem": "Why did Ms Safiya not mention the amount?",
       "options": [
-        "In a sports bag",
-        "Under a chair",
-        "On the prize table"
+        "She had forgotten it",
+        "The real owner would need to describe it",
+        "It was a secret from the organisers"
       ],
-      "answer": 1
+      "answer": 1,
+      "kind": "inference"
     },
     {
       "type": "mc",
-      "kind": "detail",
-      "stem": "How much money did the envelope contain?",
+      "stem": "The word accurately in paragraph C means ____.",
       "options": [
-        "20 OMR",
-        "75 OMR",
-        "50 OMR"
+        "quickly",
+        "quietly",
+        "correctly and exactly"
       ],
-      "answer": 2
+      "answer": 2,
+      "kind": "meaning"
     },
     {
       "type": "mc",
-      "kind": "inference",
-      "stem": "Why did Ms Safiya avoid announcing the amount of money?",
+      "stem": "Why had the woman collected the money?",
       "options": [
-        "To help verify genuine claims",
-        "Because she had lost the record",
-        "To keep the money herself"
+        "To pay for medals for the children's races",
+        "To buy new banners",
+        "To repair the stadium"
       ],
-      "answer": 0
+      "answer": 0,
+      "kind": "detail"
     },
     {
       "type": "mc",
-      "kind": "detail",
-      "stem": "What did the woman offer Rashid?",
+      "stem": "The word contributions in paragraph E is closest in meaning to ____.",
       "options": [
-        "A new trolley",
-        "A small reward",
-        "A school certificate"
+        "mistakes",
+        "gifts that people give",
+        "announcements"
       ],
-      "answer": 1
+      "answer": 1,
+      "kind": "meaning"
     },
     {
       "type": "mc",
-      "kind": "inference",
-      "stem": "Which lesson did the group draw from the incident?",
+      "stem": "How did Rashid feel at the end of the story?",
       "options": [
-        "Good intentions are always enough",
-        "Volunteers should never speak to visitors",
-        "Clear procedures protect everyone"
+        "Annoyed with Ms Safiya",
+        "Worried about his friends",
+        "Proud that he had made the honest choice"
       ],
-      "answer": 2
+      "answer": 2,
+      "kind": "inference"
     },
     {
       "type": "match",
       "stem": "Choose the best heading for paragraph A.",
       "options": [
-        "Discovering an unclaimed envelope",
-        "Choosing a reliable procedure",
-        "A careful record and private announcement",
-        "The owner identifies her property",
-        "A lesson for future volunteers",
-        "An unexpected trip abroad",
-        "A disagreement about a football match",
-        "A damaged sports building"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "match",
-      "stem": "Choose the best heading for paragraph B.",
-      "options": [
-        "Discovering an unclaimed envelope",
-        "Choosing a reliable procedure",
-        "A careful record and private announcement",
-        "The owner identifies her property",
-        "A lesson for future volunteers",
-        "An unexpected trip abroad",
-        "A disagreement about a football match",
-        "A damaged sports building"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "match",
-      "stem": "Choose the best heading for paragraph C.",
-      "options": [
-        "Discovering an unclaimed envelope",
-        "Choosing a reliable procedure",
-        "A careful record and private announcement",
-        "The owner identifies her property",
-        "A lesson for future volunteers",
-        "An unexpected trip abroad",
-        "A disagreement about a football match",
-        "A damaged sports building"
+        "The owner appears",
+        "Training for a running race",
+        "A strange discovery",
+        "A visit to the stadium shop",
+        "Following the correct procedure",
+        "A lesson in first aid",
+        "A tempting shortcut",
+        "A grateful reward"
       ],
       "answer": 2
     },
     {
       "type": "match",
+      "stem": "Choose the best heading for paragraph B.",
+      "options": [
+        "The owner appears",
+        "Training for a running race",
+        "A strange discovery",
+        "A visit to the stadium shop",
+        "Following the correct procedure",
+        "A lesson in first aid",
+        "A tempting shortcut",
+        "A grateful reward"
+      ],
+      "answer": 6
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph C.",
+      "options": [
+        "The owner appears",
+        "Training for a running race",
+        "A strange discovery",
+        "A visit to the stadium shop",
+        "Following the correct procedure",
+        "A lesson in first aid",
+        "A tempting shortcut",
+        "A grateful reward"
+      ],
+      "answer": 4
+    },
+    {
+      "type": "match",
       "stem": "Choose the best heading for paragraph D.",
       "options": [
-        "Discovering an unclaimed envelope",
-        "Choosing a reliable procedure",
-        "A careful record and private announcement",
-        "The owner identifies her property",
-        "A lesson for future volunteers",
-        "An unexpected trip abroad",
-        "A disagreement about a football match",
-        "A damaged sports building"
+        "The owner appears",
+        "Training for a running race",
+        "A strange discovery",
+        "A visit to the stadium shop",
+        "Following the correct procedure",
+        "A lesson in first aid",
+        "A tempting shortcut",
+        "A grateful reward"
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "type": "match",
       "stem": "Choose the best heading for paragraph E.",
       "options": [
-        "Discovering an unclaimed envelope",
-        "Choosing a reliable procedure",
-        "A careful record and private announcement",
-        "The owner identifies her property",
-        "A lesson for future volunteers",
-        "An unexpected trip abroad",
-        "A disagreement about a football match",
-        "A damaged sports building"
+        "The owner appears",
+        "Training for a running race",
+        "A strange discovery",
+        "A visit to the stadium shop",
+        "Following the correct procedure",
+        "A lesson in first aid",
+        "A tempting shortcut",
+        "A grateful reward"
       ],
-      "answer": 4
+      "answer": 7
     }
   ],
   "headings": [
-    "Discovering an unclaimed envelope",
-    "Choosing a reliable procedure",
-    "A careful record and private announcement",
-    "The owner identifies her property",
-    "A lesson for future volunteers",
-    "An unexpected trip abroad",
-    "A disagreement about a football match",
-    "A damaged sports building"
+    "The owner appears",
+    "Training for a running race",
+    "A strange discovery",
+    "A visit to the stadium shop",
+    "Following the correct procedure",
+    "A lesson in first aid",
+    "A tempting shortcut",
+    "A grateful reward"
   ],
   "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg2",
   "notes": "Original fictional story: honesty and verifying ownership. Eight MCQ (3 vocabulary meaning) plus 5 headings and 3 distractors."

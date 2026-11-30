@@ -13,79 +13,79 @@
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
   "marks": 12,
-  "passage": "Email 1 — From Amina, Grade 12 student, to the College Admissions Office.\n\nDear Admissions Team,\nI am interested in your environmental engineering diploma and would like to clarify a few requirements before submitting my application. The website says students must provide their final school results and a personal statement. However, a friend told me that applicants also need a year of paid work experience. I cannot find that condition in the current handbook. Could you confirm whether it is necessary?\n\nI am also considering an internship after my first year. Does the college arrange placements with local organisations, or are students expected to find them independently? I hope to choose a programme that combines academic knowledge with practical skills.\n\nYours faithfully,\nAmina\n\nEmail 2 — From College Admissions Office to Amina.\n\nDear Amina,\nThank you for contacting us. You do not need paid work experience to apply for the diploma. The official requirements are listed in the current course handbook, and applicants should rely on those details rather than informal messages. We require school certificates, a personal statement and one academic reference. Students are responsible for checking that uploaded documents can be read clearly.\n\nThe internship normally takes place in the second year. Our careers team helps students identify suitable organisations, but a placement depends on the employer's availability and safety requirements. We recommend attending our online information session next Thursday.\n\nKind regards,\nAdmissions Team\n\nEmail 3 — From Amina to the Scholarship Office.\n\nDear Scholarship Officer,\nI have received information about the college diploma and now want to understand whether I could apply for financial support. My family may be able to contribute to tuition, but transport and equipment are additional costs. I have read that your scholarship might cover tuition fees, while a separate grant may help with study materials. Could you explain the difference and confirm the deadline?\n\nI am preparing a simple budget and do not want to assume that every expense will be paid. I would also appreciate advice about the documents needed to demonstrate financial eligibility.\n\nBest regards,\nAmina\n\nEmail 4 — From Scholarship Office to Amina.\n\nDear Amina,\nScholarships and grants may have different conditions. In this example programme, the scholarship supports tuition only, whereas the equipment grant is awarded separately. Applications for both close on 20 April. You will need your admission offer, a budget summary and the required family income documents. Please submit them using our secure portal rather than sending private financial information through social media.\n\nYou may apply for both forms of support, but an application does not guarantee funding. Read the assessment criteria carefully and keep copies of all confirmation messages. If you have questions, contact the office directly before the deadline.\n\nYours sincerely,\nScholarship Office",
-  "wordCount": 459,
+  "passage": "Email 1 — From Amina to her sister Maha\n\nDear Maha,\n\nHow is your second year going? Mum says that you are working very hard for your exams, so I will keep this short. I have a big decision to make, and you are the only person I trust to give me an honest answer. My results should be good enough to apply for engineering at a university in Muscat, but my teacher has also told me about a scholarship to study abroad. The application closes at the end of next month.\n\nI love the idea of studying in another country, but I am also frightened. I have never lived away from home, and I am not sure that I could cope with cooking, washing and studying all by myself. What was it like for you when you moved into the hostel?\n\nLove,\nAmina\n\nEmail 2 — From Maha to Amina\n\nDear Amina,\n\nThank you for asking me. My honest answer is that moving into the hostel was both the best and the hardest thing I have ever done. During the first week I cried every night, because I missed Mum's cooking so much. Then I met three girls on my floor who were in the same situation, and we began to cook together on Fridays. After a month I felt as if I had known them for years. The campus is big, but it soon begins to feel like a small town, with its own library, cafe and mosque.\n\nI think the question is not whether you can cope, because you can. The question is what you want from the experience. Studying abroad gives you a new language, new friends and a different way of thinking. But it can also be expensive, and a scholarship usually covers only part of the cost. If you stay in Oman, you will be near the family, and you can still apply for a scholarship later, for a master's degree.\n\nMy advice is to apply for both. You lose nothing by trying, and you may discover which one you prefer when you read the details. Why don't you come to the open day at my university on the twelfth? You can see the laboratories and talk to the engineering students.\n\nMaha\n\nEmail 3 — From Amina to Maha\n\nDear Maha,\n\nYou have helped me to think clearly, as always. I have started both applications, and I am going to prepare the personal statement for the scholarship this weekend. Dad has said that he will drive me to your university on the twelfth, and I have already written a list of questions for the engineering students.\n\nI will let you know what I decide.\n\nWith love,\nAmina",
+  "wordCount": 453,
   "questions": [
     {
       "type": "short",
-      "stem": "Which diploma does Amina want to study?",
-      "answer": "environmental engineering",
+      "stem": "What does Amina want to study?",
+      "answer": "engineering",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What false requirement did Amina's friend mention?",
-      "answer": "paid work experience",
+      "stem": "When does the scholarship application close?",
+      "answer": "end of next month",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "How many academic references does the college require?",
-      "answer": "one",
+      "stem": "Where did Maha live in her first year?",
+      "answer": "in the hostel",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "When will the internship normally take place?",
-      "answer": "the second year",
+      "stem": "Why did Maha cry every night in the first week?",
+      "answer": "She missed Mum's cooking",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Which team helps students find placements?",
-      "answer": "the careers team",
+      "stem": "How often did Maha and her friends cook together?",
+      "answer": "on Fridays",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What additional costs concern Amina?",
-      "answer": "transport and equipment",
+      "stem": "Which later degree might Amina apply for a scholarship for?",
+      "answer": "a master's degree",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "When do scholarship and grant applications close?",
-      "answer": "20 April",
+      "stem": "Who will drive Amina to the open day?",
+      "answer": "Dad",
       "maxWords": 4
     },
     {
       "type": "gap",
-      "stem": "Applicants should rely on the current course ______.",
-      "answer": "handbook",
+      "stem": "Amina's teacher told her about a ______ to study abroad.",
+      "answer": "scholarship",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "Applicants must upload a ______ as part of the application.",
-      "answer": "personal statement",
+      "stem": "Studying abroad gives you a new language and new ______.",
+      "answer": "friends",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "The scholarship in this example covers ______ only.",
-      "answer": "tuition",
+      "stem": "Maha says a scholarship usually covers only ______ of the cost.",
+      "answer": "part",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "Private financial documents should be submitted through a ______.",
-      "answer": "secure portal",
+      "stem": "Amina will prepare a personal ______ this weekend.",
+      "answer": "statement",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "Applying for funding does not ______ an award.",
-      "answer": "guarantee",
+      "stem": "The open day is on the ______.",
+      "answer": "twelfth",
       "maxWords": 3
     }
   ],

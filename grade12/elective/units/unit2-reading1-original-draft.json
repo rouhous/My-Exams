@@ -13,79 +13,79 @@
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
   "marks": 12,
-  "passage": "Email 1 — From Hana, School Environment Club, to Dr Amal, community adviser.\n\nDear Dr Amal,\nOur club is organising a recycling campaign for neighbourhood families. We hope to collect used batteries and small electronic devices that must not be placed in ordinary household bins. A local shop has offered to advertise the campaign, but its poster includes a photograph of a student who has not agreed to appear on it. Some members think we should accept the poster because printing another one will cost money. I believe we should ask for permission first. Could you help us explain the issue to the shop without damaging our relationship?\n\nKind regards,\nHana\n\nEmail 2 — From Dr Amal to Hana.\n\nDear Hana,\nYou are right to consider the student's wishes. A generous offer does not remove the need for consent. Thank the shop for its support and suggest replacing the photograph with a drawing of a recycling box. Explain that the project is about community responsibility and that showing respect is part of its message. Remember that collecting batteries requires safe storage and an approved company to handle the materials. Before announcing a collection point, ask the municipal environment officer for advice and check which items the contractor can legally accept.\n\nBest wishes,\nDr Amal\n\nEmail 3 — From Hana to Dr Amal.\n\nDear Dr Amal,\nWe followed your advice. The shop has agreed to a new poster with no personal photograph. The environment officer recommended a covered collection point inside the community centre and asked volunteers not to open or repair any batteries. We have booked the centre for Saturday morning. A licensed collection company will transport the materials after the campaign. Our volunteers can explain the instructions, but only trained adults will handle any damaged items.\n\nWe still have a problem with information online. One student shared a message promising that every donated device would be repaired and given to another family. The contractor has not made that promise. We removed the message quickly, but several people had already shared it. What is the fairest way to correct the mistake?\n\nKind regards,\nHana\n\nEmail 4 — From Dr Amal to Hana.\n\nDear Hana,\nPublish a clear correction in the same places where the original announcement appeared. State that reusable items may be assessed, while unsuitable ones will be handled according to the contractor's procedures. Do not blame an individual volunteer publicly; explain what your team has learned and name a contact person who can answer questions. At the event, display a short list of accepted devices and provide a sealed box for questions from visitors.\n\nAfter the campaign, report how many items were collected and whether the agreed safety instructions were followed. Avoid promising environmental benefits you cannot measure. Integrity means telling people what you know, acknowledging what remains uncertain, and correcting information when necessary. Your club can still run a successful campaign by putting those principles into practice.\n\nKind regards,\nDr Amal",
-  "wordCount": 494,
+  "passage": "Email 1 — From Laila to her cousin Huda\n\nDear Huda,\n\nI need your advice, and I need it quickly. You know my best friend Salma. Her father was in hospital for three weeks last month, and she has fallen behind in chemistry. Yesterday she asked me to send her photographs of my answers for the online homework, because it counts towards our final mark and the deadline is on Thursday. Our teacher, Mr Khalid, has said very clearly that students must not share answers.\n\nI feel awful. Salma has done so much for me over the years, and I hate the thought of saying no. But I also know that if I say yes, we could both lose marks, and she would not really understand the lesson anyway. What would you do in my place?\n\nLove,\nLaila\n\nEmail 2 — From Huda to Laila\n\nDear Laila,\n\nI am sorry that you are in this position. Being asked by a close friend is much harder than being asked by a stranger. When I was your age, I let a classmate copy my English essay because she was upset. The teacher noticed, and both of us received zero. I felt guilty for weeks, because I had not really helped her at all.\n\nI think you can say no and still be a good friend. Tell Salma calmly that you want to help, but not by sending the answers. Offer to study with her instead. Two evenings with someone explaining each question is worth more than a photograph. I would also suggest that she speak to Mr Khalid. Teachers are often kinder than we expect, especially when a student has a serious family problem. He may give her extra time.\n\nOn Thursday afternoon I will be at the library, where I volunteer as a reading helper for younger children. Why don't you come with me? It will take your mind off things.\n\nHuda\n\nEmail 3 — From Laila to Huda\n\nDear Huda,\n\nI followed your advice, and it was not easy. Salma was angry at first and did not speak to me for a whole day. Then she sent me a message saying that she was sorry and had felt very stressed. On Tuesday and Wednesday evenings we studied together at her house, and I explained the questions one by one. She finally understood how to balance the equations, and she even drew me a funny little diagram to say thank you!\n\nSalma also spoke to Mr Khalid, who agreed to give her an extension until Monday. She finished the homework herself and scored seven out of ten. She was delighted, and so was I.\n\nI would love to join you at the library on Thursday. What time should I arrive?\n\nWith thanks,\nLaila",
+  "wordCount": 462,
   "questions": [
     {
       "type": "short",
-      "stem": "What items will Hana's club collect?",
-      "answer": "batteries and electronic devices",
+      "stem": "Why has Salma fallen behind in chemistry?",
+      "answer": "Her father was ill",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Whose permission is missing from the shop's poster?",
-      "answer": "a student's permission",
+      "stem": "What does the online homework count towards?",
+      "answer": "the final mark",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What should replace the personal photograph?",
-      "answer": "a recycling box drawing",
+      "stem": "Who is Mr Khalid?",
+      "answer": "their teacher",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Who advised the club about safe collection?",
-      "answer": "the municipal environment officer",
+      "stem": "What happened to Huda and her classmate after the essay was copied?",
+      "answer": "They both got zero",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Where will the covered collection point be?",
-      "answer": "inside the community centre",
+      "stem": "What does Huda suggest Laila offers Salma instead of answers?",
+      "answer": "to study together",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Who will handle damaged batteries?",
-      "answer": "trained adults",
+      "stem": "What does Huda do at the library?",
+      "answer": "reading helper",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What promise in the shared message was incorrect?",
-      "answer": "all devices repaired",
+      "stem": "How long did Salma not speak to Laila?",
+      "answer": "a whole day",
       "maxWords": 4
     },
     {
       "type": "gap",
-      "stem": "The shop accepted a poster without a ______.",
-      "answer": "personal photograph",
+      "stem": "Laila's best friend is called ______.",
+      "answer": "Salma",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "The collection event is booked for ______.",
-      "answer": "Saturday morning",
+      "stem": "Huda says teachers are often ______ than we expect.",
+      "answer": "kinder",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "A ______ will transport the collected materials.",
-      "answer": "licensed collection company",
+      "stem": "Laila and Salma studied on Tuesday and ______ evenings.",
+      "answer": "Wednesday",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "Dr Amal suggests posting a ______ in the same online locations.",
-      "answer": "clear correction",
+      "stem": "Mr Khalid gave Salma an ______ until Monday.",
+      "answer": "extension",
       "maxWords": 3
     },
     {
       "type": "gap",
-      "stem": "Visitors can leave questions in a ______.",
-      "answer": "sealed box",
+      "stem": "Salma scored ______ out of ten.",
+      "answer": "seven",
       "maxWords": 3
     }
   ],
