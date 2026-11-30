@@ -406,7 +406,7 @@
           "options": [
             "grades5-6/images/boat.webp",
             "grades5-6/images/camera-v5b.webp",
-            "grades5-6/images/clock.webp",
+            "grades5-6/images/clock-v5b.webp",
             "grades5-6/images/bus-v5b.webp",
             "grades5-6/images/bicycle-v5b.webp",
             "grades5-6/images/book-v5b.webp"
@@ -464,7 +464,7 @@
               "stem": "Text 3",
               "answer": 2,
               "kind": "short",
-              "target": "grades5-6/images/clock.webp",
+              "target": "grades5-6/images/clock-v5b.webp",
               "script": "The old classroom had a large clock above the board. There were no computers in the room."
             },
             {
@@ -685,7 +685,7 @@
             "grades5-6/images/museum-v5b.webp",
             "grades5-6/images/park-v5b.webp",
             "grades5-6/images/robot.webp",
-            "grades5-6/images/football.webp",
+            "grades5-6/images/football-v5b.webp",
             "grades5-6/images/gift-v5b.webp"
           ],
           "questions": [
@@ -693,7 +693,7 @@
               "stem": "Our grandparents played football with their neighbours after school.",
               "answer": 3,
               "kind": "short",
-              "target": "grades5-6/images/football.webp"
+              "target": "grades5-6/images/football-v5b.webp"
             },
             {
               "stem": "The old museum displays objects that people used long ago.",
@@ -1354,7 +1354,7 @@
               "stem": "Picture 2",
               "answer": 5,
               "kind": "short",
-              "picture": "grades5-6/images/football.webp",
+              "picture": "grades5-6/images/football-v5d.webp",
               "target": "football",
               "topicType": "vocabulary",
               "explanationAr": "الصورة تمثّل «football»؛ تُستخدم في لعبة كرة القدم. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",

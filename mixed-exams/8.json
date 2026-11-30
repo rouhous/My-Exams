@@ -56,7 +56,7 @@
               "images": [
                 "grades7-8/assets/illustrations/sun-v8a.webp",
                 "grades7-8/assets/illustrations/cloud-rain-v8a.webp",
-                "grades7-8/assets/illustrations/wind.webp"
+                "grades7-8/assets/illustrations/wind-v8a.webp"
               ],
               "script": "Our class is visiting the nature reserve tomorrow, so I checked the forecast again. Yesterday it showed sunshine, and this morning someone mentioned strong winds. However, the latest forecast now predicts heavy rain in the afternoon. We should take waterproof jackets and follow our teacher's advice."
             },
@@ -88,7 +88,7 @@
               "images": [
                 "grades7-8/assets/illustrations/fish-v8a.webp",
                 "grades7-8/assets/illustrations/bird-v8a.webp",
-                "grades7-8/assets/illustrations/turtle.webp"
+                "grades7-8/assets/illustrations/turtle-v8a.webp"
               ],
               "script": "On Friday, we saw birds flying above the beach and small fish swimming close to the rocks. Suddenly, my sister noticed a young turtle trapped in plastic. We called the rescue team, who carefully freed it and checked that it could swim safely again."
             },
@@ -102,7 +102,7 @@
               "answer": 0,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/trees.webp",
+                "grades7-8/assets/illustrations/trees-v8a.webp",
                 "grades7-8/assets/illustrations/library-v8a.webp",
                 "grades7-8/assets/illustrations/camera-v8a.webp"
               ],
@@ -118,7 +118,7 @@
               "answer": 2,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/umbrella.webp",
+                "grades7-8/assets/illustrations/umbrella-v8a.webp",
                 "grades7-8/assets/illustrations/backpack-v8a.webp",
                 "grades7-8/assets/illustrations/bottle-water.webp"
               ],
@@ -546,9 +546,9 @@
               "answer": 0,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/bike.webp",
-                "grades7-8/assets/illustrations/sailboat.webp",
-                "grades7-8/assets/illustrations/trees.webp"
+                "grades7-8/assets/illustrations/bike-v8b.webp",
+                "grades7-8/assets/illustrations/sailboat-v8b.webp",
+                "grades7-8/assets/illustrations/trees-v8b.webp"
               ],
               "script": "Our activity leader offered three choices for Saturday. We could sail near the harbour, walk through the forest, or follow the cycling track across the hills. Most pupils had already tried sailing and walking, so we finally voted for mountain biking."
             },
@@ -562,9 +562,9 @@
               "answer": 1,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/camera.webp",
-                "grades7-8/assets/illustrations/backpack.webp",
-                "grades7-8/assets/illustrations/umbrella.webp"
+                "grades7-8/assets/illustrations/camera-v8b.webp",
+                "grades7-8/assets/illustrations/backpack-v8b.webp",
+                "grades7-8/assets/illustrations/umbrella-v8b.webp"
               ],
               "script": "Before the hike, the guide checked our equipment. A camera was optional, and we did not need an umbrella because the weather was expected to stay dry. However, everybody had to carry a small backpack with a first-aid kit, water and a snack."
             },
@@ -578,9 +578,9 @@
               "answer": 0,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/bus.webp",
-                "grades7-8/assets/illustrations/train-front.webp",
-                "grades7-8/assets/illustrations/plane.webp"
+                "grades7-8/assets/illustrations/bus-v8b.webp",
+                "grades7-8/assets/illustrations/train-front-v8b.webp",
+                "grades7-8/assets/illustrations/plane-v8b.webp"
               ],
               "script": "We first considered travelling by train, but there is no station near the climbing centre. Flying would be unnecessary for such a short journey. Our school has booked a bus instead. It will collect us outside the main gate at seven thirty."
             },
@@ -594,9 +594,9 @@
               "answer": 1,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/sun.webp",
-                "grades7-8/assets/illustrations/wind.webp",
-                "grades7-8/assets/illustrations/cloud-rain.webp"
+                "grades7-8/assets/illustrations/sun-v8b.webp",
+                "grades7-8/assets/illustrations/wind-v8b.webp",
+                "grades7-8/assets/illustrations/cloud-rain-v8b.webp"
               ],
               "script": "The forecast shows a sunny morning for our kayaking lesson. Rain is unlikely until late at night. By the afternoon, however, the wind will become much stronger, so the instructor has decided to finish the lesson early and return all the boats to shore."
             },
@@ -610,9 +610,9 @@
               "answer": 2,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/castle.webp",
-                "grades7-8/assets/illustrations/tree-pine.webp",
-                "grades7-8/assets/illustrations/waves.webp"
+                "grades7-8/assets/illustrations/castle-v8b.webp",
+                "grades7-8/assets/illustrations/tree-pine-v8b.webp",
+                "grades7-8/assets/illustrations/waves-v8b.webp"
               ],
               "script": "Our instructor explained that beginners should not kayak on the open sea. We also cannot practise near the old fort because there is no safe place to launch the boats. Tomorrow's lesson will take place in a sheltered bay where the water is usually calm."
             }
@@ -1037,9 +1037,9 @@
               "answer": 0,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/book.webp",
+                "grades7-8/assets/illustrations/book-v8c.webp",
                 "grades7-8/assets/illustrations/smartphone.webp",
-                "grades7-8/assets/illustrations/camera.webp"
+                "grades7-8/assets/illustrations/camera-v8c.webp"
               ],
               "script": "I had saved enough money for a new phone case, but then I found a useful book about photography. My friend suggested buying a camera instead, although it was far too expensive. In the end, I chose the book and kept the rest of my money."
             },
@@ -1053,9 +1053,9 @@
               "answer": 0,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/bike.webp",
+                "grades7-8/assets/illustrations/bike-v8c.webp",
                 "grades7-8/assets/illustrations/phonecase-g8d.webp",
-                "grades7-8/assets/illustrations/guitar.webp"
+                "grades7-8/assets/illustrations/guitar-v8c.webp"
               ],
               "script": "Amal really enjoys music, but she can borrow a guitar from her sister. Her phone still works well, so she does not need another one. She has decided to save her pocket money for a bicycle because she wants to ride to the sports centre."
             },
@@ -1069,9 +1069,9 @@
               "answer": 1,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/train-front.webp",
-                "grades7-8/assets/illustrations/bus.webp",
-                "grades7-8/assets/illustrations/plane.webp"
+                "grades7-8/assets/illustrations/train-front-v8c.webp",
+                "grades7-8/assets/illustrations/bus-v8c.webp",
+                "grades7-8/assets/illustrations/plane-v8c.webp"
               ],
               "script": "My parents planned a shopping trip to the city. We checked the train times first, but the station was too far from home. Flying was clearly unnecessary. We travelled by bus and used the money we saved to buy lunch together."
             },
@@ -1101,9 +1101,9 @@
               "answer": 1,
               "kind": "mc",
               "images": [
-                "grades7-8/assets/illustrations/lamp-desk.webp",
-                "grades7-8/assets/illustrations/backpack.webp",
-                "grades7-8/assets/illustrations/piano.webp"
+                "grades7-8/assets/illustrations/lamp-desk-v8c.webp",
+                "grades7-8/assets/illustrations/backpack-v8c.webp",
+                "grades7-8/assets/illustrations/piano-v8c.webp"
               ],
               "script": "There were many special offers in the shop window. The desk lamp looked attractive, and my brother liked the small piano, but neither had a lower price. The blue backpack was on sale for half its usual cost, so we bought it."
             }

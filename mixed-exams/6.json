@@ -11,7 +11,7 @@
           "marks": 5,
           "grid": "images",
           "options": [
-            "grades5-6/images/football.webp",
+            "grades5-6/images/football-v6a.webp",
             "grades5-6/images/bicycle-v6a.webp",
             "grades5-6/images/drum-v6a.webp",
             "grades5-6/images/piano-v6a.webp",
@@ -57,7 +57,7 @@
               "stem": "Text 1",
               "answer": 0,
               "kind": "short",
-              "target": "grades5-6/images/football.webp",
+              "target": "grades5-6/images/football-v6a.webp",
               "script": "After finishing my homework I play football with my neighbours at the small field. We meet there three evenings a week."
             },
             {
@@ -414,7 +414,7 @@
             "grades5-6/images/robot-v6b.webp",
             "grades5-6/images/computer-v6b.webp",
             "grades5-6/images/camera-v6b.webp",
-            "grades5-6/images/clock.webp",
+            "grades5-6/images/clock-v6b.webp",
             "grades5-6/images/bus-v6b.webp",
             "grades5-6/images/book-v6b.webp"
           ],
@@ -478,7 +478,7 @@
               "stem": "Text 4",
               "answer": 3,
               "kind": "short",
-              "target": "grades5-6/images/clock.webp",
+              "target": "grades5-6/images/clock-v6b.webp",
               "script": "The classroom has a digital clock that shows the lesson time clearly. We use it during short group challenges."
             },
             {
