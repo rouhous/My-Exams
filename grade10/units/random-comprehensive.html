@@ -66,6 +66,7 @@ const R=rng(SEED);
 const UNITS=[1,2,3,4],LET={1:'a',2:'b',3:'c',4:'d'};
 const PICK={};['lst1','lst2','vcb','grm','rdg1','rdg2','wrt1','wrt2'].forEach(k=>{PICK[k]=UNITS[Math.floor(R()*4)]});
 const PAPER={l1:'unit'+PICK.lst1+'-listening1-original-draft.json',l2:'unit'+PICK.lst2+'-listening2-original-draft.json',scope:'الوحدات ١ - ٤ (عشوائي)',label:'Random Comprehensive Paper - Units 1-4',journey:'unit-F'};
+const ORDER=['lst1','lst2','vcb','grm','rdg1','rdg2','wrt1','wrt2'];
 let sections={},audioManifest={},loaded=false;
 $('mode').onchange=()=>$('skillWrap').hidden=$('mode').value!=='skill';
 async function digest(s){if(!crypto.subtle)return'';const bytes=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)));return Array.from(bytes).map(b=>b.toString(16).padStart(2,'0')).join('')}
