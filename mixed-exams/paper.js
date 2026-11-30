@@ -194,6 +194,27 @@
     return '<p class="exam-ar-instruction" lang="ar" dir="rtl">' + guidance + '</p>';
   }
 
+  const gradeWords = ['', '', '', '', '', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE'];
+  const ministryPaper = grade >= 5 && grade <= 9;
+  function paperStrip() {
+    return ministryPaper ? '<div class="paper-strip"><span>ENGLISH, GRADE ' + grade + ', SEMESTER ONE, 1st SESSION</span><span>2026/2027</span></div>' : '';
+  }
+  function coverSection() {
+    if (!ministryPaper) return '';
+    const sum = prefix => sections.filter(x => x.key.startsWith(prefix)).reduce((n, x) => n + Number(x.marks), 0);
+    const gv = sections.filter(x => x.key === 'grammarvocabulary' || x.key === 'grammar' || x.key === 'vocabulary').reduce((n, x) => n + Number(x.marks), 0);
+    const hours = bank.minutes >= 120 ? bank.minutes / 60 + ' hours' : (bank.minutes === 90 ? '1\u00bd hours' : bank.minutes + ' minutes');
+    const row = (a, n) => '<tr><th scope="row">' + a + '</th><td>' + n + '</td><td></td><td></td><td></td><td></td></tr>';
+    return '<section class="exam-part paper-cover" id="cover"><div class="cover-title"><h2>ENGLISH LANGUAGE TEST</h2><h3>GRADE ' + gradeWords[grade] +
+      '</h3><p>Academic Year 2026/2027</p><p>Semester One - First Session</p><p class="cover-kind">' + escape(title) + '</p></div>' +
+      '<dl class="cover-fields"><div><dt>GOVERNORATE</dt><dd></dd></div><div><dt>Name</dt><dd></dd></div><div><dt>School</dt><dd></dd></div><div><dt>Class</dt><dd></dd></div></dl>' +
+      '<p class="cover-note">Write your answers on the Test Paper</p><p class="cover-time">Time: ' + hours + '</p>' +
+      '<table class="cover-marks"><thead><tr><th rowspan="2">ELEMENT</th><th rowspan="2">Marks</th><th colspan="2">Marks awarded</th><th colspan="2">Signature with Name</th></tr>' +
+      '<tr><th>In Numbers</th><th>In Words</th><th>First Marker</th><th>Second Marker</th></tr></thead><tbody>' +
+      row('LISTENING', sum('listening')) + row('GRM/VCB', gv) + row('READING', sum('reading')) + row('WRITING', sum('writing')) +
+      '<tr><th scope="row">TOTAL</th><td>' + bank.marks + '</td><td></td><td></td><td></td><td></td></tr></tbody></table></section>';
+  }
+
   function renderSection(s) {
     const device = s.audio ? '<p>Listen to texts 1–5, then listen to the same texts again.</p><button type="button" id="' + s.key +
       '-prepare">Prepare recording</button><p id="' + s.key + '-audio-status" role="status"></p><audio controls hidden></audio>' : '';
@@ -213,7 +234,7 @@
             : '<div class="passage">' + escape(source.passage) + '</div>') +
           questions.map(q => renderQuestion(q, i++, s)).join('') + '</div>').join('')
       : s.questions.map(q => renderQuestion(q, i++, s)).join('');
-    return '<section class="exam-part" id="' + s.key + '"><h2>' + titleFor(s.key) + '<small>' + (s.marks === 2.5 ? '2½' : s.marks) + ' marks</small></h2>' +
+    return '<section class="exam-part" id="' + s.key + '">' + paperStrip() + '<h2>' + titleFor(s.key) + '<small>' + (s.marks === 2.5 ? '2½' : s.marks) + ' marks</small></h2>' +
       arabicExamInstruction(s) + device + content + '</section>';
   }
 
@@ -354,7 +375,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=9', './paper.js?v=11', '../shared/journey-results.js', './assemble.js?v=5',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './paper.js?v=12', '../shared/journey-results.js', './assemble.js?v=5',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
@@ -406,7 +427,7 @@
     document.title = $('title').textContent + ' | My Exams';
     $('mobileExamTitle').textContent = title + ' · Grade ' + grade + (grade >= 11 ? ' ' + titleFor(track) : '');
     $('paperMarks').textContent = bank.marks + ' marks · ' + bank.minutes + ' minutes';
-    $('paper').innerHTML = sections.map(renderSection).join('');
+    $('paper').innerHTML = coverSection() + sections.map(renderSection).join('');
     $('paper').addEventListener('submit', e => e.preventDefault());
     $('paper').addEventListener('play', event => {
       for (const audio of $('paper').querySelectorAll('audio')) {
