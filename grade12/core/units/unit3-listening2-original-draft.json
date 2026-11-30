@@ -1,86 +1,86 @@
 {
- "id": "g12-core-u3-l2-original",
- "grade": 12,
- "track": "core",
- "semester": 1,
- "unit": {
-  "number": 3,
-  "title": "Tourism and Hospitality"
- },
- "skill": "Listening 2",
- "marks": 8,
- "script": "Part One\n\nMy name is Noura. When a retired couple arrived at our local heritage guesthouse one full hour before their room was ready, I understood for the first time why hospitality work is serious. I was there as part of a visitor welcome programme organised by our class, and that morning became the most useful lesson of the entire project.\n\nThe programme had started two weeks earlier with a first meeting at the local heritage guesthouse itself. Our teacher wanted us to learn from professionals rather than from pictures on the internet, so a hotel supervisor explained the ordinary responsibilities of her work: confirming bookings, welcoming guests at the door, and answering questions about local customs in a way that makes every visitor feel respected. After that meeting, we prepared information cards about the town's traditions and practised welcoming guests in clear English, checking every fact twice before we printed anything.\n\nPart Two\n\nOur first trial nearly failed because of one small line of text. We had printed an incorrectly recorded booking time on a welcome card, and a family almost missed a traditional dinner they had been looking forward to for months. One student suggested leaving the information unchanged because reprinting the cards would take time. I disagreed. We checked the confirmed reservation on the guesthouse computer, corrected the card, and apologised to the family with times we could actually prove.\n\nA week later, we invited visiting families to test our explanations during a real open day at the guesthouse. Some participants requested clearer instructions, while others asked for more details about prayer facilities and local transport. We wrote down every request and improved the cards that same evening, then asked the hotel supervisor to check the new versions before they were placed in the guest rooms.\n\nThe project convinced me that hospitality is a promise. Guests trust information they cannot check themselves, so accuracy and respect matter far more than decoration or confident speaking. A single wrong time can damage a whole journey, and a single corrected card can save it, which is why our class now checks every welcome card twice before any guest ever sees it.",
- "wordCount": 361,
- "questions": [
-  {
-   "type": "short",
-   "stem": "Where did the first meeting take place?",
-   "answer": "local heritage guesthouse",
-   "maxWords": 4
+  "id": "g12-core-u3-l2-original",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "Tourism and Hospitality"
   },
-  {
-   "type": "short",
-   "stem": "Who explained professional responsibilities?",
-   "answer": "hotel supervisor",
-   "maxWords": 4
-  },
-  {
-   "type": "short",
-   "stem": "What problem appeared in the first trial?",
-   "answer": "an incorrectly recorded booking time",
-   "maxWords": 4
-  },
-  {
-   "type": "short",
-   "stem": "What document helped correct the mistake?",
-   "answer": "the confirmed reservation",
-   "maxWords": 4
-  },
-  {
-   "type": "mc",
-   "stem": "What did pupils prepare?",
-   "options": [
-    "information cards",
-    "football tickets",
-    "library certificates"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "mc",
-   "stem": "Who tested the explanations?",
-   "options": [
-    "A famous band",
-    "visiting families",
-    "Only the school principal"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "mc",
-   "stem": "What did people request during the test?",
-   "options": [
-    "More sports equipment",
-    "A longer holiday",
-    "Clearer instructions"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "mc",
-   "stem": "What does the narrator believe matters most?",
-   "options": [
-    "Accuracy and respect",
-    "Online popularity alone",
-    "Finishing without checking"
-   ],
-   "answer": 0
-  }
- ],
- "status": "original_unit_teacher_review_draft",
- "certifiedTextbookMatch": false,
- "readyForStudentExam": false,
- "audioStatus": "pending_source_verified_MP3",
- "speaker": "Noura",
- "voice": "single female speaker"
+  "skill": "Listening 2",
+  "marks": 8,
+  "script": "Part One\n\nMy name is Noura, and last winter I learned what hospitality really means. My school asked students to help at a small guesthouse in an old village during a local festival, and I volunteered because I thought it would be fun. I did not expect it to teach me so much.\n\nOn the first day, the owner, Mrs Fatma, gathered all of us in the courtyard. She explained that a guesthouse is not only a place to sleep. Visitors come to see a different way of life, and every little thing, from the first cup of coffee to the way you say goodbye, becomes part of their memory. Then she gave us our jobs. Some of us were to greet guests, others to help in the kitchen, and I was asked to look after the information desk.\n\nPart Two\n\nAt the desk, my first visitor was an elderly man who spoke very little English. He wanted to find a pharmacy, and I did not know the word in his language. I felt helpless until I drew a small map on a piece of paper and pointed to a green cross on a shop sign. He smiled, thanked me and patted my shoulder. That tiny moment made me feel that I was useful.\n\nThe busiest day was Friday, when the festival began. More than forty guests arrived at the same time, and the kitchen ran out of bread by ten in the morning. Mrs Fatma did not shout or panic. She sent two of us to the village bakery, asked another student to serve tea to the waiting guests and apologised politely to everyone in the courtyard. Within half an hour, breakfast was ready, and nobody was angry.\n\nWhen the festival ended, a family from abroad left a note in the guest book. They wrote that what they remembered most was not the building, but how warmly they had been treated. I realised that good service is mostly about attention: noticing what a person needs before they have to ask.\n\nNow, when I visit a hotel or restaurant, I look at the staff in a new way. I know how hard they work, and I always remember to say thank you.",
+  "wordCount": 372,
+  "questions": [
+    {
+      "type": "short",
+      "stem": "Where did the students volunteer?",
+      "answer": "at a small guesthouse",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Who owned the guesthouse?",
+      "answer": "Mrs Fatma",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What did Noura draw for the elderly man?",
+      "answer": "a small map",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What ran out in the kitchen on Friday?",
+      "answer": "bread",
+      "maxWords": 4
+    },
+    {
+      "type": "mc",
+      "stem": "What was Noura asked to look after?",
+      "options": [
+        "The kitchen",
+        "The information desk",
+        "The garden"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "stem": "How did Mrs Fatma behave when the guesthouse was busy?",
+      "options": [
+        "She shouted at the students",
+        "She closed the courtyard",
+        "She stayed calm and found solutions"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "stem": "What did the family write in the guest book?",
+      "options": [
+        "They remembered how warmly they were treated",
+        "They complained about the bread",
+        "They asked for a cheaper room"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mc",
+      "stem": "What does Noura believe good service is mostly about?",
+      "options": [
+        "Working very fast",
+        "Speaking many languages",
+        "Noticing what a person needs"
+      ],
+      "answer": 2
+    }
+  ],
+  "status": "rewritten_natural_monologue__audio_regenerated",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "audioStatus": "pending_source_verified_MP3",
+  "speaker": "Noura",
+  "voice": "single female speaker"
 }

@@ -9,88 +9,92 @@
   },
   "skill": "Listening 1",
   "marks": 7,
-  "speakerTurns": 27,
-  "script": "Presenter: Mariam, I heard your class helped at the heritage guesthouse last week. How did that start?\nMariam: Our teacher asked us to learn what welcoming visitors is really like, so we arranged a visit and met the hotel supervisor.\nPresenter: Was it just a tour, or did you get to try anything?\nMariam: We did a short training session on Thursday afternoon. We practised greeting guests and explaining local customs.\nPresenter: That sounds useful. Did the staff give you anything to work from?\nMariam: Yes, we were given visitor information cards. The supervisor checked the details with us first.\nPresenter: What sort of things did you have to explain?\nMariam: Simple things, like where to find places nearby and how to behave respectfully at local sites.\nPresenter: Did everything go smoothly?\nMariam: Not quite. We noticed that one booking time on our information sheet was wrong.\nPresenter: Oh, that could have caused a problem for a visitor.\nMariam: Exactly. We checked the confirmed reservation, corrected the notice and told the rest of the group.\nPresenter: Was anyone annoyed that you had to change the sheet?\nMariam: A little, because we had already printed copies. But it was better to fix it than leave incorrect information.\nPresenter: What did the supervisor say about dealing with visitors?\nMariam: He said people have different needs, so we should listen first instead of making assumptions.\nPresenter: Did you have a chance to practise that?\nMariam: Yes. One visitor needed extra support, and we learned to ask politely what would help.\nPresenter: How did you divide the work?\nMariam: Some students checked facts, some prepared the cards, and others practised conversations with guests.\nPresenter: Did you get feedback at the end?\nMariam: We did. We wrote it down and changed a few explanations that were not clear enough.\nPresenter: Are you going back?\nMariam: Next term, we hope to help with a guided visitor welcome programme.\nMariam: We also checked that the directions were easy for visiting families to follow.\nPresenter: What will you take away from the experience?\nMariam: Accuracy and patience matter. A friendly welcome is important, but the information must be right too.",
-  "wordCount": 362,
+  "speakerTurns": 28,
+  "script": "Presenter: Today I am talking to Hamad, who spent his summer holiday working at a small hotel. Hamad, how did you get the job?\nHamad: My uncle knows the manager. She needed an extra person at the front desk for July and August, so I applied.\nPresenter: Had you ever worked in a hotel before?\nHamad: Never. On the first morning I was so nervous that I forgot my own name when a guest asked me for it.\nPresenter: That sounds embarrassing! What did you actually do all day?\nHamad: Mostly I welcomed guests, carried a few bags, answered the phone and helped people book tours.\nPresenter: What was the hardest part?\nHamad: The telephone, definitely. People talk quickly, and it is difficult to understand them when you cannot see their faces.\nPresenter: Did anything go wrong?\nHamad: Once I gave a family the wrong key. They walked into somebody else's room, and the guest inside was fast asleep.\nPresenter: Oh no. What happened next?\nHamad: I apologised to everyone, and the manager was very kind. She told me that everybody makes mistakes in the first week.\nPresenter: Did you work long hours?\nHamad: Eight hours a day, six days a week. The evening shift was the busiest, because most guests arrived after the flights landed.\nPresenter: Which languages did you use?\nHamad: Arabic and English, mainly, but a German couple stayed for two weeks and I learned a few words from them.\nPresenter: What did you enjoy most?\nHamad: Meeting people from so many countries. A retired teacher from Canada even sent me a postcard when she got home.\nPresenter: And the worst thing?\nHamad: Standing for hours. By the end of the day my feet were aching, and I slept very well every night.\nPresenter: Did you earn much?\nHamad: Not a lot, but I saved enough to buy a laptop for university, and my parents were proud of me.\nPresenter: Would you recommend this kind of work to other students?\nHamad: Yes, but only if you enjoy being around people. You need to stay patient, even when a guest is rude.\nPresenter: Has the job changed your plans for the future?\nHamad: It has. I used to want to study engineering, but now I am thinking about hotel management.\nPresenter: Well, good luck with that, Hamad, and thank you for talking to us.\nHamad: Thank you for inviting me.",
+  "wordCount": 402,
   "questions": [
     {
       "type": "mc",
-      "stem": "What is the project's main topic?",
+      "stem": "What did Hamad do during his summer holiday?",
       "options": [
-        "student hospitality training for local visitors",
-        "a football championship",
-        "a music competition"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mc",
-      "stem": "Where did students meet visitors?",
-      "options": [
-        "At a shopping mall",
-        "heritage guesthouse",
-        "At the airport runway"
+        "He studied engineering",
+        "He worked at a small hotel",
+        "He travelled to Canada"
       ],
       "answer": 1
     },
     {
       "type": "mc",
-      "stem": "When did the training session take place?",
+      "stem": "How did Hamad get the job?",
       "options": [
-        "Saturday midnight",
-        "Sunday evening",
-        "Thursday afternoon"
+        "He answered an advertisement",
+        "His school arranged it",
+        "His uncle knew the manager"
       ],
       "answer": 2
     },
     {
       "type": "mc",
-      "stem": "What document helped with preparation?",
+      "stem": "What did Hamad find hardest?",
       "options": [
-        "visitor information card",
-        "a sports ticket",
-        "an examination certificate"
+        "Using the telephone",
+        "Carrying bags",
+        "Learning German"
       ],
       "answer": 0
     },
     {
       "type": "mc",
-      "stem": "Who provided professional advice?",
+      "stem": "What mistake did Hamad make?",
       "options": [
-        "A famous singer",
-        "hotel supervisor",
-        "A football manager"
+        "He lost a booking",
+        "He missed a shift",
+        "He gave a family the wrong key"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "stem": "When was the hotel busiest?",
+      "options": [
+        "In the early morning",
+        "In the evening",
+        "At lunchtime"
       ],
       "answer": 1
     },
     {
       "type": "mc",
-      "stem": "Which problem required correction?",
+      "stem": "What did Hamad buy with his savings?",
       "options": [
-        "A missing uniform",
-        "A broken television",
-        "an incorrect booking time"
+        "A laptop",
+        "A phone",
+        "A watch"
       ],
-      "answer": 2
+      "answer": 0
     },
     {
       "type": "mc",
-      "stem": "What did the team value most?",
+      "stem": "What is Hamad thinking about studying now?",
       "options": [
-        "respectful customer service",
-        "Ignoring feedback",
-        "Making unsupported guesses"
+        "Engineering",
+        "Languages",
+        "Hotel management"
       ],
-      "answer": 0
+      "answer": 2
     }
   ],
-  "status": "revised_natural_conversation__audio_regeneration_triggered",
+  "status": "rewritten_natural_conversation__audio_regenerated",
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
   "audioStatus": "pending_source_verified_MP3",
-  "passage": "Presenter: Mariam, I heard your class helped at the heritage guesthouse last week. How did that start?\nMariam: Our teacher asked us to learn what welcoming visitors is really like, so we arranged a visit and met the hotel supervisor.\nPresenter: Was it just a tour, or did you get to try anything?\nMariam: We did a short training session on Thursday afternoon. We practised greeting guests and explaining local customs.\nPresenter: That sounds useful. Did the staff give you anything to work from?\nMariam: Yes, we were given visitor information cards. The supervisor checked the details with us first.\nPresenter: What sort of things did you have to explain?\nMariam: Simple things, like where to find places nearby and how to behave respectfully at local sites.\nPresenter: Did everything go smoothly?\nMariam: Not quite. We noticed that one booking time on our information sheet was wrong.\nPresenter: Oh, that could have caused a problem for a visitor.\nMariam: Exactly. We checked the confirmed reservation, corrected the notice and told the rest of the group.\nPresenter: Was anyone annoyed that you had to change the sheet?\nMariam: A little, because we had already printed copies. But it was better to fix it than leave incorrect information.\nPresenter: What did the supervisor say about dealing with visitors?\nMariam: He said people have different needs, so we should listen first instead of making assumptions.\nPresenter: Did you have a chance to practise that?\nMariam: Yes. One visitor needed extra support, and we learned to ask politely what would help.\nPresenter: How did you divide the work?\nMariam: Some students checked facts, some prepared the cards, and others practised conversations with guests.\nPresenter: Did you get feedback at the end?\nMariam: We did. We wrote it down and changed a few explanations that were not clear enough.\nPresenter: Are you going back?\nMariam: Next term, we hope to help with a guided visitor welcome programme.\nMariam: We also checked that the directions were easy for visiting families to follow.\nPresenter: What will you take away from the experience?\nMariam: Accuracy and patience matter. A friendly welcome is important, but the information must be right too.",
+  "passage": "Presenter: Today I am talking to Hamad, who spent his summer holiday working at a small hotel. Hamad, how did you get the job?\nHamad: My uncle knows the manager. She needed an extra person at the front desk for July and August, so I applied.\nPresenter: Had you ever worked in a hotel before?\nHamad: Never. On the first morning I was so nervous that I forgot my own name when a guest asked me for it.\nPresenter: That sounds embarrassing! What did you actually do all day?\nHamad: Mostly I welcomed guests, carried a few bags, answered the phone and helped people book tours.\nPresenter: What was the hardest part?\nHamad: The telephone, definitely. People talk quickly, and it is difficult to understand them when you cannot see their faces.\nPresenter: Did anything go wrong?\nHamad: Once I gave a family the wrong key. They walked into somebody else's room, and the guest inside was fast asleep.\nPresenter: Oh no. What happened next?\nHamad: I apologised to everyone, and the manager was very kind. She told me that everybody makes mistakes in the first week.\nPresenter: Did you work long hours?\nHamad: Eight hours a day, six days a week. The evening shift was the busiest, because most guests arrived after the flights landed.\nPresenter: Which languages did you use?\nHamad: Arabic and English, mainly, but a German couple stayed for two weeks and I learned a few words from them.\nPresenter: What did you enjoy most?\nHamad: Meeting people from so many countries. A retired teacher from Canada even sent me a postcard when she got home.\nPresenter: And the worst thing?\nHamad: Standing for hours. By the end of the day my feet were aching, and I slept very well every night.\nPresenter: Did you earn much?\nHamad: Not a lot, but I saved enough to buy a laptop for university, and my parents were proud of me.\nPresenter: Would you recommend this kind of work to other students?\nHamad: Yes, but only if you enjoy being around people. You need to stay patient, even when a guest is rude.\nPresenter: Has the job changed your plans for the future?\nHamad: It has. I used to want to study engineering, but now I am thinking about hotel management.\nPresenter: Well, good luck with that, Hamad, and thank you for talking to us.\nHamad: Thank you for inviting me.",
   "speakers": [
     "Presenter",
-    "Mariam"
-  ]
+    "Hamad"
+  ],
+  "speakerGenders": {
+    "Presenter": "female",
+    "Hamad": "male"
+  }
 }
