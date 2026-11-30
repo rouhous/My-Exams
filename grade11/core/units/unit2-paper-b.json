@@ -21,15 +21,15 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Mariam: I (1) _____ homework when the phone rang.\nHuda: Did you finish it?\nMariam: Yes, but I (2) _____ to sleep late.\nHuda: You (3) _____ take a break if tired.\nMariam: My brother (4) _____ me useful advice yesterday.\nHuda: If we organise our time, we (5) _____ feel confident.",
-      "wordCount": 52,
+      "passage": "Mariam: I (1) _____ my homework when the phone rang.\nHuda: Did you finish it?\nMariam: Yes, but I (2) _____ late last night because of the exam.\nHuda: You (3) _____ take a short break if you feel tired.\nMariam: My brother (4) _____ me some useful advice yesterday.\nHuda: If we organise our time well, we (5) _____ feel more confident.",
+      "wordCount": 63,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "was doing",
-            "did"
+            "have done"
           ],
           "answer": 0
         },
@@ -37,8 +37,8 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "went",
-            "go"
+            "went to sleep",
+            "was going to sleep"
           ],
           "answer": 0
         },
@@ -47,7 +47,7 @@
           "stem": "Gap 3",
           "options": [
             "should",
-            "would to"
+            "ought"
           ],
           "answer": 0
         },
@@ -56,7 +56,7 @@
           "stem": "Gap 4",
           "options": [
             "gave",
-            "give"
+            "has given"
           ],
           "answer": 0
         },
@@ -65,7 +65,7 @@
           "stem": "Gap 5",
           "options": [
             "will",
-            "were"
+            "would"
           ],
           "answer": 0
         }
@@ -74,16 +74,16 @@
     "vcb": {
       "title": "Vocabulary cloze",
       "marks": 5,
-      "passage": "Teenagers want greater (1) _____ as they grow older, but they need understanding. A good friend shows (2) _____ by listening without interrupting. Comparing ourselves with online photographs may create unnecessary (3) _____. It is sensible to make a study (4) _____ that includes sleep, family and exercise. When a problem feels difficult, asking a trusted adult for (5) _____ can help. Learning to make thoughtful choices is an important part of becoming responsible, independent and respectful of other people.",
-      "wordCount": 80,
+      "passage": "Teenagers want greater (1) _____ as they grow older, but they still need understanding. A good friend shows (2) _____ by listening without interrupting. Comparing ourselves with online photographs may create unnecessary (3) _____. It is sensible to make a study (4) _____ that includes sleep, family time and exercise. When a problem feels difficult, asking a trusted adult for (5) _____ can help. Learning to make thoughtful choices is an important part of becoming responsible.",
+      "wordCount": 76,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
             "independence",
-            "destination",
-            "competition"
+            "isolation",
+            "ambition"
           ],
           "answer": 0
         },
@@ -92,8 +92,8 @@
           "stem": "Gap 2",
           "options": [
             "respect",
-            "risk",
-            "fashion"
+            "rumour",
+            "revenge"
           ],
           "answer": 0
         },
@@ -102,8 +102,8 @@
           "stem": "Gap 3",
           "options": [
             "pressure",
-            "equipment",
-            "tourism"
+            "pleasure",
+            "fortune"
           ],
           "answer": 0
         },
@@ -112,8 +112,8 @@
           "stem": "Gap 4",
           "options": [
             "timetable",
-            "celebrity",
-            "receipt"
+            "souvenir",
+            "catalogue"
           ],
           "answer": 0
         },
@@ -122,8 +122,8 @@
           "stem": "Gap 5",
           "options": [
             "support",
-            "performance",
-            "transport"
+            "suspicion",
+            "silence"
           ],
           "answer": 0
         }

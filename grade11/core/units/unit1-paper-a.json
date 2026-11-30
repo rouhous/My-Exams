@@ -21,15 +21,15 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Maha: I (1) _____ a report about our communication project when you called yesterday.\nHamid: (2) _____ you finished the report yet?\nMaha: Yes. Our teacher (3) _____ every detail carefully this morning.\nHamid: You (4) _____ verify the facts before sharing information.\nMaha: I agree. If another mistake appears, we (5) _____ correct it immediately.",
-      "wordCount": 56,
+      "passage": "Maha: I (1) _____ the school newsletter when you called yesterday.\nHamid: (2) _____ you sent the announcement to the teachers yet?\nMaha: Yes. The message (3) _____ by our teacher before we posted it.\nHamid: Good. We (4) _____ share information that we have not verified.\nMaha: If we make a mistake, we (5) _____ correct it immediately.",
+      "wordCount": 59,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
-            "was preparing",
-            "prepare"
+            "was writing",
+            "have written"
           ],
           "answer": 0
         },
@@ -38,7 +38,7 @@
           "stem": "Gap 2",
           "options": [
             "Have",
-            "Does"
+            "Do"
           ],
           "answer": 0
         },
@@ -46,8 +46,8 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "checked",
-            "checking"
+            "was checked",
+            "checked"
           ],
           "answer": 0
         },
@@ -55,8 +55,8 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "should",
-            "should to"
+            "should not",
+            "not should"
           ],
           "answer": 0
         },
@@ -65,7 +65,7 @@
           "stem": "Gap 5",
           "options": [
             "will",
-            "had"
+            "would"
           ],
           "answer": 0
         }
@@ -74,16 +74,16 @@
     "vcb": {
       "title": "Vocabulary cloze",
       "marks": 5,
-      "passage": "Our school media club organised a useful project about communication. The first (1) _____ described the activity and its meeting time. Students identified their intended (2) _____ and prepared clear information. They collected (3) _____ before publishing the final version. Each important (4) _____ was checked using reliable evidence. This attention to (5) _____ reduced confusion and made the group more responsible. Pupils also learned to cooperate, discuss different views and improve their work.",
-      "wordCount": 74,
+      "passage": "Good communication starts with listening. A speaker should think about the (1) _____ before choosing words, because a message for young children is different from one for teachers. (2) _____ from listeners shows whether the message was understood. People who share news online must check each (3) _____ carefully, because a false claim can spread quickly. A video call can fail if the internet (4) _____ is weak. Finally, everyone should avoid sharing private (5) _____ such as passwords or home addresses.",
+      "wordCount": 82,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
-            "announcement",
-            "journey",
-            "bicycle"
+            "audience",
+            "headline",
+            "microphone"
           ],
           "answer": 0
         },
@@ -91,9 +91,9 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "audience",
-            "journey",
-            "bicycle"
+            "Feedback",
+            "Equipment",
+            "Punctuation"
           ],
           "answer": 0
         },
@@ -101,9 +101,9 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "feedback",
-            "journey",
-            "bicycle"
+            "source",
+            "gesture",
+            "slogan"
           ],
           "answer": 0
         },
@@ -111,9 +111,9 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "message",
-            "journey",
-            "bicycle"
+            "connection",
+            "translation",
+            "signature"
           ],
           "answer": 0
         },
@@ -121,9 +121,9 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "accuracy",
-            "journey",
-            "bicycle"
+            "information",
+            "exercise",
+            "discussion"
           ],
           "answer": 0
         }
@@ -361,14 +361,14 @@
       "title": "Writing 1: Informative",
       "marks": 5,
       "minWords": 85,
-      "prompt": "Write an informative text of at least 85 words about how communication can benefit students and their community. Include examples and a clear conclusion.",
+      "prompt": "Write an informative text of at least 85 words about how good communication helps students at school and at home. Give two examples and a clear conclusion.",
       "grading": "teacher review"
     },
     "wrt2": {
       "title": "Writing 2: Interactive email",
       "marks": 10,
       "minWords": 100,
-      "prompt": "Write a polite email of at least 100 words describing your class student news bulletin. Explain its purpose, a problem you solved, and what you learned.",
+      "prompt": "Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct.",
       "grading": "teacher review"
     }
   }

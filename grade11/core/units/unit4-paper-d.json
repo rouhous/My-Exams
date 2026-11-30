@@ -21,15 +21,15 @@
     "grm": {
       "title": "Grammar: Dialogue cloze",
       "marks": 5,
-      "passage": "Maha: I (1) _____ a report about our innovation project when you called yesterday.\nHamid: (2) _____ you finished the report yet?\nMaha: Yes. Our teacher (3) _____ every detail carefully this morning.\nHamid: You (4) _____ verify the facts before sharing information.\nMaha: I agree. If another mistake appears, we (5) _____ correct it immediately.",
-      "wordCount": 56,
+      "passage": "Khalid: Our team (1) _____ a solar-powered lamp for the science fair.\nNoor: (2) _____ the prototype been tested yet?\nKhalid: Yes, it (3) _____ in the laboratory yesterday afternoon.\nNoor: The engineer said we (4) _____ use a stronger battery.\nKhalid: If the new design works, we (5) _____ the first prize.",
+      "wordCount": 53,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
-            "was preparing",
-            "prepare"
+            "has designed",
+            "designing"
           ],
           "answer": 0
         },
@@ -37,8 +37,8 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "Have",
-            "Does"
+            "Has",
+            "Did have"
           ],
           "answer": 0
         },
@@ -46,8 +46,8 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "checked",
-            "checking"
+            "was tested",
+            "tested"
           ],
           "answer": 0
         },
@@ -55,8 +55,8 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "should",
-            "should to"
+            "could",
+            "able"
           ],
           "answer": 0
         },
@@ -64,8 +64,8 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "will",
-            "had"
+            "might win",
+            "might winning"
           ],
           "answer": 0
         }
@@ -74,16 +74,16 @@
     "vcb": {
       "title": "Vocabulary cloze",
       "marks": 5,
-      "passage": "Our school science club organised a useful project about innovation. The first (1) _____ described the activity and its meeting time. Students identified their intended (2) _____ and prepared clear information. They collected (3) _____ before publishing the final version. Each important (4) _____ was checked using reliable evidence. This attention to (5) _____ reduced confusion and made the group more responsible. Pupils also learned to cooperate, discuss different views and improve their work.",
-      "wordCount": 74,
+      "passage": "An (1) _____ is a new idea, tool or method that solves a problem in a better way. Before building something, a team makes a (2) _____ to test whether the idea can work. Engineers record each (3) _____ so that others can repeat the test and check the results. Some technology is expensive, so designers try to reduce the (4) _____ of the materials. A good design should also be safe for the (5) _____ and for the people around it.",
+      "wordCount": 82,
       "questions": [
         {
           "type": "mc",
           "stem": "Gap 1",
           "options": [
-            "announcement",
-            "journey",
-            "bicycle"
+            "invention",
+            "invitation",
+            "instruction"
           ],
           "answer": 0
         },
@@ -91,9 +91,9 @@
           "type": "mc",
           "stem": "Gap 2",
           "options": [
-            "audience",
-            "journey",
-            "bicycle"
+            "prototype",
+            "reservation",
+            "presentation"
           ],
           "answer": 0
         },
@@ -101,9 +101,9 @@
           "type": "mc",
           "stem": "Gap 3",
           "options": [
-            "feedback",
-            "journey",
-            "bicycle"
+            "measurement",
+            "entertainment",
+            "announcement"
           ],
           "answer": 0
         },
@@ -111,9 +111,9 @@
           "type": "mc",
           "stem": "Gap 4",
           "options": [
-            "message",
-            "journey",
-            "bicycle"
+            "cost",
+            "speed",
+            "height"
           ],
           "answer": 0
         },
@@ -121,9 +121,9 @@
           "type": "mc",
           "stem": "Gap 5",
           "options": [
-            "accuracy",
-            "journey",
-            "bicycle"
+            "environment",
+            "competition",
+            "advertisement"
           ],
           "answer": 0
         }
@@ -134,35 +134,35 @@
       "marks": 5,
       "texts": [
         {
-          "passage": "Notice: The science club will meet in the science laboratory on Tuesday to plan electricity-saving sensor. Participants must register before attending. The activity is free and everyone should bring a notebook and follow the teacher's instructions.",
-          "statement": "Registration is required for the workshop.",
+          "passage": "Notice: The Science Club invites all pupils to an Innovation Day on Thursday in the school hall. Teams will show their inventions to the judges at ten o'clock. Pupils who want to take part should give their team name to Ms Laila by Monday.",
+          "statement": "Pupils must give their team name to Ms Laila before the event.",
           "answer": 0
         },
         {
-          "passage": "Email: Dear Bilal, I noticed an unreliable movement reading in our first report. We checked the recorded test results and corrected it. Please do not share the earlier version before the revised announcement is approved and published.",
-          "statement": "Bilal should distribute the incorrect version immediately.",
+          "passage": "Email: Dear Khalid, thank you for sending the drawing of your solar lamp. The idea is good, but the battery is too small to give light for a whole evening. Could you test a bigger battery and send me the results next week? Best wishes, Mr Anwar.",
+          "statement": "Mr Anwar thinks the battery in the lamp is big enough.",
           "answer": 1
         },
         {
-          "passage": "School information: Pupils have prepared electricity-saving sensor for visiting families. No fee is required, but everyone should follow the instructions and show respect. Students may ask the organisers questions whenever an explanation is unclear. Please ask the teacher for further details.",
-          "statement": "Visitors must pay an admission fee.",
+          "passage": "Product label: This water bottle has a built-in filter that cleans tap water in thirty seconds. Replace the filter every three months. Do not use the bottle for hot drinks, because the plastic may become soft.",
+          "statement": "The bottle can be used for very hot drinks.",
           "answer": 1
         },
         {
-          "passage": "Survey: Thirty pupils reviewed the materials. Eighteen preferred the revised explanation, seven wanted more detail and five were uncertain. Organisers planned another session so that everyone could ask questions and offer useful suggestions. Please ask the teacher for further details.",
-          "statement": "Eighteen pupils preferred the revised explanation.",
+          "passage": "Survey: Of the fifty pupils asked, thirty-five use a tablet for homework and ten use a laptop. Five pupils said they prefer paper books. Most pupils said that technology saves time but can also be a distraction.",
+          "statement": "Most pupils in the survey use a tablet for homework.",
           "answer": 0
         },
         {
-          "passage": "Coordinator: The final electricity-saving sensor must be checked by school engineer before publication. Errors can be reported privately. Our purpose is accurate information and useful learning, not simply attracting attention on social media. Please ask the teacher for further details.",
-          "statement": "The final project can be published without checking.",
+          "passage": "Library notice: The new 3D printer is available on Wednesday and Thursday after school. Pupils must book a session on the library computer and bring their design on a memory stick. A teacher must be present when the printer is switched on.",
+          "statement": "Pupils can use the printer without a teacher.",
           "answer": 1
         }
       ],
       "questions": [
         {
           "type": "tf",
-          "stem": "Registration is required for the workshop.",
+          "stem": "Pupils must give their team name to Ms Laila before the event.",
           "options": [
             "True",
             "False"
@@ -171,7 +171,7 @@
         },
         {
           "type": "tf",
-          "stem": "Bilal should distribute the incorrect version immediately.",
+          "stem": "Mr Anwar thinks the battery in the lamp is big enough.",
           "options": [
             "True",
             "False"
@@ -180,7 +180,7 @@
         },
         {
           "type": "tf",
-          "stem": "Visitors must pay an admission fee.",
+          "stem": "The bottle can be used for very hot drinks.",
           "options": [
             "True",
             "False"
@@ -189,7 +189,7 @@
         },
         {
           "type": "tf",
-          "stem": "Eighteen pupils preferred the revised explanation.",
+          "stem": "Most pupils in the survey use a tablet for homework.",
           "options": [
             "True",
             "False"
@@ -198,7 +198,7 @@
         },
         {
           "type": "tf",
-          "stem": "The final project can be published without checking.",
+          "stem": "Pupils can use the printer without a teacher.",
           "options": [
             "True",
             "False"
@@ -210,148 +210,148 @@
     "rdg2": {
       "title": "Reading 2: Evaluative",
       "marks": 7,
-      "passage": "School projects about innovation can develop valuable skills. Supporters say that producing electricity-saving sensor helps students apply knowledge to practical situations. Members must discuss ideas, plan their responsibilities and think about the people who will benefit. The best outcomes are supported by evidence rather than attractive appearances.\n\nAnother benefit is learning how to check information. The science club can consult school engineer and compare reliable sources. This helps pupils recognise rumours and explains why confident claims are not always correct. Quieter students may contribute through research and careful writing, even when they prefer not to speak in public.\n\nHowever, practical work can be time-consuming. A first version may contain an unreliable movement reading, and sharing it without checking could confuse visitors. Students must consider privacy and safety. Teachers should supervise unfamiliar equipment and give clear instructions.\n\nFairness matters as well. Some pupils cannot afford expensive materials or remain at school after lessons. Groups should therefore offer varied roles and use accessible resources. Criticism should be about the evidence and the decisions, not personal disagreements.\n\nIn my opinion, responsible school projects are worthwhile when pupils check the recorded test results, correct mistakes and invite useful feedback. The strongest result is a class that learns to ask questions, explain uncertainty and improve its work. Responsible judgement is more important than publicity. Our teacher encouraged every student to record sources and explain the evidence before making public claims. We also compared different ideas, invited questions and made sure our explanations were accessible to younger pupils. Different people contributed through research, writing, careful planning and respectful discussion of unexpected problems. The group learned that correcting an error is a responsible choice rather than a reason for embarrassment. Parents appreciated being able to ask questions and receive clear answers supported by reliable information. This experience showed why patience and independent checking matter just as much as creative ideas.",
-      "wordCount": 313,
+      "passage": "New technology changes the way we live, but not everyone agrees that every invention is a good thing. Supporters point out that smartphones, electric cars and solar panels have made life easier and cleaner in many ways. A student can now find information in seconds, and doctors can send test results across the world in a minute.\n\nInnovation can also protect the environment. Solar panels produce electricity without smoke, and electric cars are quieter than petrol cars. In Oman, some villages already use solar power for water pumps, which saves fuel and money.\n\nHowever, new technology has its disadvantages. Many gadgets are expensive, so families with lower incomes may be left behind. Some people spend so much time on their screens that they forget to talk to the people around them. Old phones and batteries also become waste, and it is not always easy to recycle them safely.\n\nAnother worry is that machines may take over jobs which people used to do. Cashiers, drivers and factory workers may lose work when computers can do the same tasks. Experts say that schools should therefore teach pupils skills such as problem solving and teamwork, which machines cannot easily copy.\n\nOverall, I believe that innovation is useful when people use it wisely. We should ask whether a new product is safe, whether it is fair to everyone and whether it helps the planet. If the answer is yes, then it deserves our support.",
+      "wordCount": 240,
       "questions": [
         {
           "type": "mc",
-          "stem": "What do supporters value?",
+          "stem": "What can doctors do because of new technology?",
           "options": [
-            "Practical skills",
-            "Avoiding work",
-            "Only gaining fame"
+            "Send test results across the world quickly",
+            "Work without any equipment",
+            "Stop visiting patients"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "Who can help check evidence?",
+          "stem": "Why are electric cars described as better than petrol cars?",
           "options": [
-            "A celebrity",
-            "school engineer",
-            "A football coach"
+            "They are cheaper to buy",
+            "They are quieter",
+            "They are faster"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What can an uncorrected error cause?",
+          "stem": "How do some Omani villages use solar power?",
           "options": [
-            "More prizes",
-            "No effect",
-            "Confusion for visitors"
+            "For television",
+            "For lighting the roads",
+            "For water pumps"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What supports fair participation?",
+          "stem": "Why may families with lower incomes be left behind?",
           "options": [
-            "Affordable materials",
-            "Expensive equipment only",
-            "No supervision"
+            "Many gadgets are expensive",
+            "Schools forbid gadgets",
+            "Gadgets do not work at home"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What should criticism focus on?",
+          "stem": "What problem do old phones and batteries cause?",
           "options": [
-            "Personal insults",
-            "Evidence and decisions",
-            "Social-media followers"
+            "They become waste that is hard to recycle",
+            "They make a lot of noise",
+            "They are too heavy to carry"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What should schools teach, according to experts?",
+          "options": [
+            "How to repair machines",
+            "Problem solving and teamwork",
+            "How to avoid computers"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What is one disadvantage of projects?",
+          "stem": "What question should we ask about a new product?",
           "options": [
-            "They need no time",
-            "They are always perfect",
-            "They require supervision"
+            "Is it popular on the internet?",
+            "Is it safe, fair and good for the planet?",
+            "Is it made abroad?"
           ],
-          "answer": 2
-        },
-        {
-          "type": "mc",
-          "stem": "What is the writer's final position?",
-          "options": [
-            "Responsible projects are valuable",
-            "All projects must be banned",
-            "Evidence is unimportant"
-          ],
-          "answer": 0
+          "answer": 1
         }
       ]
     },
     "rdg3": {
       "title": "Reading 3: Narrative",
       "marks": 8,
-      "passage": "When Aisha joined the science club, she wanted to learn new skills. The students were preparing electricity-saving sensor. Aisha liked organising research, but she felt nervous about speaking in public. Her friend Mariam explained that a team needs different strengths.\n\nThe group met in the science laboratory with school engineer. Pupils divided the responsibilities, and Aisha recorded facts and sources. Mariam prepared a small presentation, while two classmates arranged materials. The teacher reminded the group to keep clear notes.\n\nDuring preparation, Aisha discovered an unreliable movement reading. One student wanted to ignore the problem because the deadline was approaching. Aisha disagreed politely and suggested checking the recorded test results. The group examined the source, corrected its explanation and recorded the reason. Everyone appreciated that the improved version was more reliable.\n\nA younger class then tested the project. Some pupils requested simpler language and clearer instructions. Aisha collected their comments and helped rewrite the explanation. She also practised speaking about one section of the work until she felt comfortable answering questions.\n\nOn exhibition day, visitors examined the project. One person asked why the group had revised its first version. Aisha explained the original error and the evidence used to correct it. The teacher praised the students for accepting criticism without becoming defensive.\n\nAfterwards, Aisha wrote a reflection. She realised that confidence can grow through preparation, patience and teamwork. Her experience showed that honest decisions matter more than a perfect-looking display. Our teacher encouraged every student to record sources and explain the evidence before making public claims. We also compared different ideas, invited questions and made sure our explanations were accessible to younger pupils. Different people contributed through research, writing, careful planning and respectful discussion of unexpected problems. The group learned that correcting an error is a responsible choice rather than a reason for embarrassment. Parents appreciated being able to ask questions and receive clear answers supported by reliable information. This experience showed why patience and independent checking matter just as much as creative ideas. Our group agreed to review the final version carefully before sharing it with other classes. The teachers reminded us that every useful project needs an honest explanation of its limitations.",
-      "wordCount": 363,
+      "passage": "Noor loved making things. At home she kept a box of wires, small motors and old toys, and her younger brother Yusuf often asked her to repair his broken cars. When her teacher announced the Innovation Day competition, Noor decided to build a machine that could water the school garden by itself.\n\nShe worked with her friend Maryam after school for two weeks. First they drew a plan. Then they connected a small pump to a battery and a plastic tank. The first test did not go well. The pump worked for a minute and then stopped, and the garden stayed dry.\n\nNoor was close to giving up, but her teacher, Mr Anwar, asked her to explain every step of the plan to him. While she was talking, she realised that the wire between the battery and the pump was too thin. She replaced it with a thicker wire, and the pump ran for ten minutes without stopping.\n\nOn the day of the competition, the girls explained their machine to the judges. One judge asked what would happen if there was no electricity. Noor smiled and said that they had added a small solar panel to charge the battery. The judges were impressed and gave them second prize.\n\nNoor did not win first place, but she was not disappointed. She had learned that mistakes can show you what to change, and that talking about a problem can help you to find the answer. The next week she started a new plan for a machine that cleans the sports hall.",
+      "wordCount": 259,
       "questions": [
         {
           "type": "short",
-          "stem": "Which club did Aisha join?",
-          "answer": "science club",
-          "maxWords": 4
+          "stem": "What did Noor keep in a box at home?",
+          "answer": "wires, small motors and old toys",
+          "maxWords": 6
         },
         {
           "type": "short",
-          "stem": "Where did the group meet?",
-          "answer": "science laboratory",
-          "maxWords": 4
+          "stem": "Who worked with Noor on the machine?",
+          "answer": "Maryam",
+          "maxWords": 3
         },
         {
           "type": "short",
-          "stem": "What error did Aisha find?",
-          "answer": "an unreliable movement reading",
-          "maxWords": 4
+          "stem": "What was wrong with the first test?",
+          "answer": "the pump stopped after a minute",
+          "maxWords": 6
         },
         {
           "type": "short",
-          "stem": "What evidence did they check?",
-          "answer": "the recorded test results",
+          "stem": "Which prize did the girls win?",
+          "answer": "second prize",
           "maxWords": 4
         },
         {
           "type": "mc",
-          "stem": "Why did Aisha first prefer research?",
+          "stem": "What did Noor decide to build?",
           "options": [
-            "She felt nervous speaking",
-            "She disliked all pupils",
-            "She was absent"
+            "A machine to water the school garden",
+            "A robot for her brother",
+            "A solar car"
           ],
           "answer": 0
         },
         {
           "type": "mc",
-          "stem": "What did younger pupils request?",
+          "stem": "What was the problem with the wire?",
           "options": [
-            "Expensive prizes",
-            "Clearer instructions",
-            "Longer holidays"
+            "It was too short",
+            "It was too thin",
+            "It was broken"
           ],
           "answer": 1
         },
         {
           "type": "mc",
-          "stem": "What did Aisha explain during the exhibition?",
+          "stem": "How did Mr Anwar help Noor?",
           "options": [
-            "A football game",
-            "A shopping trip",
-            "Why an error was corrected"
+            "He built the pump for her",
+            "He told her the answer",
+            "He asked her to explain every step"
           ],
           "answer": 2
         },
         {
           "type": "mc",
-          "stem": "What did Aisha learn?",
+          "stem": "What did Noor learn from the experience?",
           "options": [
-            "Preparation can build confidence",
-            "Quiet students cannot help",
-            "Mistakes should be hidden"
+            "Mistakes can show you what to change",
+            "Only the first prize matters",
+            "Machines never fail"
           ],
           "answer": 0
         }
@@ -361,14 +361,14 @@
       "title": "Writing 1: Informative",
       "marks": 5,
       "minWords": 85,
-      "prompt": "Write an informative text of at least 85 words about how innovation can benefit students and their community. Include examples and a clear conclusion.",
+      "prompt": "Write an informative text of at least 85 words about an invention that has made life easier for students. Explain how it works and give a clear conclusion.",
       "grading": "teacher review"
     },
     "wrt2": {
       "title": "Writing 2: Interactive email",
       "marks": 10,
       "minWords": 100,
-      "prompt": "Write a polite email of at least 100 words describing your class electricity-saving sensor. Explain its purpose, a problem you solved, and what you learned.",
+      "prompt": "You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it.",
       "grading": "teacher review"
     }
   }
