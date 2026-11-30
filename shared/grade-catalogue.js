@@ -66,6 +66,7 @@
   const topics = units[isUpper ? grade + '-' + track : grade];
   function unitLink(index, skill) {
     const model = 'ABCD'[index];
+    if (grade >= 5 && grade <= 9 && !skill) return './mixed-exams/index.html?grade=' + grade + '&unit=' + (index + 1) + '&mode=exam';
     if (grade <= 6) return './grades5-6/index.html?grade=' + grade + '&model=' + model + (skill ? '&skill=' + skill : '&mode=exam');
     if (grade <= 8) return './grades7-8/index.html?grade=' + grade + '&model=' + model + (skill ? '&mode=practice&skill=' + skill : '&mode=exam');
     if (grade === 9) {
