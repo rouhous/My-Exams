@@ -458,7 +458,7 @@
             ],
             "answer": 1,
             "images": [
-              "football",
+              "football-v7b",
               "backpack",
               "piano-v7b"
             ],
@@ -801,7 +801,7 @@
             "answer": 2,
             "images": [
               "umbrella",
-              "football",
+              "football-v7c",
               "camera-v7c"
             ],
             "script": "Sara checked her bag before leaving for the mountains. She had already packed a hat and a bottle of water, and no rain was expected, so she did not need an umbrella. She left her football at home but remembered her camera for the scenery."
@@ -816,7 +816,7 @@
             "answer": 1,
             "images": [
               "sun-v7c",
-              "wind",
+              "wind-v7c",
               "cloud-rain-v7c"
             ],
             "script": "The weather forecast shows a dry morning, with plenty of sunshine and almost no chance of rain. Strong winds are expected after lunch, however. The guide has decided to visit the exposed viewpoint early and move to the sheltered museum in the afternoon."
@@ -1528,7 +1528,7 @@
             "images": [
               "sun-v8a",
               "cloud-rain-v8a",
-              "wind"
+              "wind-v8a"
             ],
             "script": "Our class is visiting the nature reserve tomorrow, so I checked the forecast again. Yesterday it showed sunshine, and this morning someone mentioned strong winds. However, the latest forecast now predicts heavy rain in the afternoon. We should take waterproof jackets and follow our teacher's advice."
           },
@@ -1558,7 +1558,7 @@
             "images": [
               "fish-v8a",
               "bird-v8a",
-              "turtle"
+              "turtle-v8a"
             ],
             "script": "On Friday, we saw birds flying above the beach and small fish swimming close to the rocks. Suddenly, my sister noticed a young turtle trapped in plastic. We called the rescue team, who carefully freed it and checked that it could swim safely again."
           },
@@ -1571,7 +1571,7 @@
             ],
             "answer": 0,
             "images": [
-              "trees",
+              "trees-v8a",
               "library-v8a",
               "camera-v8a"
             ],
@@ -1586,7 +1586,7 @@
             ],
             "answer": 2,
             "images": [
-              "umbrella",
+              "umbrella-v8a",
               "backpack-v8a",
               "bottle-water"
             ],
@@ -1925,9 +1925,9 @@
             ],
             "answer": 0,
             "images": [
-              "bike",
-              "sailboat",
-              "trees"
+              "bike-v8b",
+              "sailboat-v8b",
+              "trees-v8b"
             ],
             "script": "Our activity leader offered three choices for Saturday. We could sail near the harbour, walk through the forest, or follow the cycling track across the hills. Most pupils had already tried sailing and walking, so we finally voted for mountain biking."
           },
@@ -1940,9 +1940,9 @@
             ],
             "answer": 1,
             "images": [
-              "camera",
-              "backpack",
-              "umbrella"
+              "camera-v8b",
+              "backpack-v8b",
+              "umbrella-v8b"
             ],
             "script": "Before the hike, the guide checked our equipment. A camera was optional, and we did not need an umbrella because the weather was expected to stay dry. However, everybody had to carry a small backpack with a first-aid kit, water and a snack."
           },
@@ -1955,9 +1955,9 @@
             ],
             "answer": 0,
             "images": [
-              "bus",
-              "train-front",
-              "plane"
+              "bus-v8b",
+              "train-front-v8b",
+              "plane-v8b"
             ],
             "script": "We first considered travelling by train, but there is no station near the climbing centre. Flying would be unnecessary for such a short journey. Our school has booked a bus instead. It will collect us outside the main gate at seven thirty."
           },
@@ -1970,9 +1970,9 @@
             ],
             "answer": 1,
             "images": [
-              "sun",
-              "wind",
-              "cloud-rain"
+              "sun-v8b",
+              "wind-v8b",
+              "cloud-rain-v8b"
             ],
             "script": "The forecast shows a sunny morning for our kayaking lesson. Rain is unlikely until late at night. By the afternoon, however, the wind will become much stronger, so the instructor has decided to finish the lesson early and return all the boats to shore."
           },
@@ -1985,9 +1985,9 @@
             ],
             "answer": 2,
             "images": [
-              "castle",
-              "tree-pine",
-              "waves"
+              "castle-v8b",
+              "tree-pine-v8b",
+              "waves-v8b"
             ],
             "script": "Our instructor explained that beginners should not kayak on the open sea. We also cannot practise near the old fort because there is no safe place to launch the boats. Tomorrow's lesson will take place in a sheltered bay where the water is usually calm."
           }
@@ -2321,9 +2321,9 @@
             ],
             "answer": 0,
             "images": [
-              "book",
+              "book-v8c",
               "smartphone",
-              "camera"
+              "camera-v8c"
             ],
             "script": "I had saved enough money for a new phone case, but then I found a useful book about photography. My friend suggested buying a camera instead, although it was far too expensive. In the end, I chose the book and kept the rest of my money."
           },
@@ -2336,9 +2336,9 @@
             ],
             "answer": 0,
             "images": [
-              "bike",
+              "bike-v8c",
               "phonecase-g8d",
-              "guitar"
+              "guitar-v8c"
             ],
             "script": "Amal really enjoys music, but she can borrow a guitar from her sister. Her phone still works well, so she does not need another one. She has decided to save her pocket money for a bicycle because she wants to ride to the sports centre."
           },
@@ -2351,9 +2351,9 @@
             ],
             "answer": 1,
             "images": [
-              "train-front",
-              "bus",
-              "plane"
+              "train-front-v8c",
+              "bus-v8c",
+              "plane-v8c"
             ],
             "script": "My parents planned a shopping trip to the city. We checked the train times first, but the station was too far from home. Flying was clearly unnecessary. We travelled by bus and used the money we saved to buy lunch together."
           },
@@ -2381,9 +2381,9 @@
             ],
             "answer": 1,
             "images": [
-              "lamp-desk",
-              "backpack",
-              "piano"
+              "lamp-desk-v8c",
+              "backpack-v8c",
+              "piano-v8c"
             ],
             "script": "There were many special offers in the shop window. The desk lamp looked attractive, and my brother liked the small piano, but neither had a lower price. The blue backpack was on sale for half its usual cost, so we bought it."
           }
@@ -2768,9 +2768,9 @@
               "phone case"
             ],
             "images": [
-              "schoolbag-repair-g8d",
+              "schoolbag-repair-g8d-v8d",
               "bicycle-tyre-repair-g8d",
-              "phonecase-g8d"
+              "phonecase-g8d-v8d"
             ],
             "answer": 1,
             "script": "Mariam noticed that her bicycle had a damaged tyre. She could have bought a new bicycle or left it unused, but the repair shop replaced the tyre. Now she can cycle to school again without wasting a useful bike."
