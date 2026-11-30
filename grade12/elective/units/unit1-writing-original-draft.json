@@ -25,7 +25,7 @@
     "minWords": 150,
     "prompt": "The chart shows the number of visitors to four activities at a fictional school arts festival in 2024 and 2025. Summarise the main features and make relevant comparisons. Include accurate numbers. Write at least 150 words.",
     "chart": {
-      "chartType": "grouped_bar",
+      "chartType": "grouped_column",
       "title": "Visitors to school arts festival activities (2024–2025)",
       "unit": "people",
       "categories": [
