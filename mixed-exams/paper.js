@@ -386,8 +386,18 @@
     $('gradeLink').href = grade === 12 ? '../grade12-skills.html?track=' + track
       : '../grade-skills.html?grade=' + grade + (grade === 11 ? '&track=' + track : '');
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { updateViaCache: 'none' }).catch(() => {});
-    const response = await fetch('./' + scope + '.json');
-    if (!response.ok) throw Error('The question bank could not be loaded. Reload the page to try again.');
+    let response;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const ctl = new AbortController();
+        const timer = setTimeout(() => ctl.abort(), 20000);
+        response = await fetch('./' + scope + '.json', { signal: ctl.signal });
+        clearTimeout(timer);
+        if (response.ok) break;
+      } catch (e) { response = null; }
+      await new Promise(r => setTimeout(r, 800));
+    }
+    if (!response || !response.ok) throw Error('The question bank could not be loaded. Check the connection and reload the page.');
     bank = await response.json();
     sections = window.MyExamsMixed.build(bank, seed);
     if (grade >= 7 && grade <= 9) prepareMatching(sections.find(section => section.key === 'reading1'));
@@ -408,6 +418,13 @@
       if (event.target.tagName === 'TEXTAREA') countWords(event.target);
       persist();
     });
+    $('paper').addEventListener('error', event => {
+      const img = event.target;
+      if (img && img.tagName === 'IMG' && !img.dataset.retried) {
+        img.dataset.retried = '1';
+        setTimeout(() => { img.src = img.src.split('#')[0] + (img.src.includes('?') ? '&' : '?') + 'r=' + Date.now(); }, 700);
+      }
+    }, true);
     sections.filter(s => s.audio).forEach(s => { $(s.key + '-prepare').onclick = () => prepareAudio(s); });
     $('download').onclick = download;
     $('finish').onclick = () => finish();
@@ -434,5 +451,5 @@
     else interval = setInterval(tick, 1000);
   }
 
-  init().catch(error => { $('status').textContent = error.message; });
+  init().catch(error => { $('status').textContent = error.message + ' (' + (error.name || 'Error') + ')'; });
 })();
