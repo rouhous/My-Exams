@@ -58,10 +58,10 @@ g.MyExamsShortAnswers={evaluate,words};
 <header><h1>My Exams · Grade 10</h1><p>English Language · Semester 1</p><a href="../grade-skills.html?grade=10">← اختبارات الصف العاشر</a></header>
 <main>
 
-<div class="panel notice" style="border-left-color:#0b543c;background:#f2faf5"><b>جديد · نموذج الوزارة الرسمي:</b> <a href="units/paper-a-preview.html">الوحدة الأولى · New Media — اختبار تفاعلي بنموذج امتحان الوزارة (٦٠ درجة، بالغلاف الرسمي وتسجيلَي استماع)</a>. بقية الوحدات والاختبارات الشاملة بالنموذج الرسمي قادمة تباعًا؛ الاختبارات أدناه بالنموذج القديم وتعمل كالمعتاد.</div>
+<div class="panel notice" style="border-left-color:#0b543c;background:#f2faf5"><b>جديد · نموذج الوزارة الرسمي:</b> <a href="units/paper-a-preview.html">الوحدة الأولى · New Media — اختبار تفاعلي بنموذج امتحان الوزارة (٦٠ درجة، بالغلاف الرسمي وتسجيلَي استماع)</a>. الوحدة الأولى متوفرة بنسخة رسمية واحدة فقط. بقية الوحدات والاختبارات الشاملة بالنموذج الرسمي قادمة تباعًا؛ الاختبارات أدناه بالنموذج القديم وتعمل كالمعتاد.</div>
 
 <div class="panel"><div class="controls">
-<label>الاختبار <select id="model"><option value="A">الوحدة الأولى · New Media</option><option value="B">الوحدة الثانية · Climate Change</option><option value="C">الوحدة الثالثة · Renewable Energy</option><option value="D">الوحدة الرابعة · Civilisation</option><option value="E">اختبار شامل</option><option value="F">اختبار شامل إضافي</option></select></label>
+<label>الاختبار <select id="model"><option value="A">الوحدة الأولى · New Media (النموذج الرسمي)</option><option value="B">الوحدة الثانية · Climate Change</option><option value="C">الوحدة الثالثة · Renewable Energy</option><option value="D">الوحدة الرابعة · Civilisation</option><option value="E">اختبار شامل</option><option value="F">اختبار شامل إضافي</option></select></label>
 <label>Mode <select id="mode"><option value="exam">Full exam · timed</option><option value="practice">Single skill · untimed</option></select></label>
 <label id="skillWrap" class="hidden">Skill <select id="skill"><option value="listening">Listening</option><option value="vocabulary">Vocabulary</option><option value="grammar">Grammar</option><option value="reading1">Reading 1</option><option value="reading2">Reading 2</option><option value="writing1">Writing 1</option><option value="writing2">Writing 2</option><option value="dataAnalysis">Data Analysis · Charts (practice)</option></select></label>
 <button id="start" disabled>Start</button><button id="random" class="alt" disabled>New random comprehensive</button><button id="offline" class="alt" disabled>Save selected model offline</button>
@@ -177,6 +177,7 @@ async function init(){
   for(const id of ['start','random','offline'])$(id).disabled=false;
   const params=new URLSearchParams(location.search);
   const model=params.get('model'), mode=params.get('mode'), skill=params.get('skill');
+  if(model==='A'){location.replace('units/paper-a-preview.html');return}
   const modelSelected=Boolean(find(model));
   const skillSelected=[...$('skill').options].some(option=>option.value===skill);
   if(modelSelected)$('model').value=model;
@@ -195,7 +196,7 @@ async function init(){
 }
 $('model').addEventListener('change',()=>{choiceModel=null});
 $('mode').addEventListener('change',()=>{$('skillWrap').classList.toggle('hidden',$('mode').value!=='practice')});
-$('start').addEventListener('click',()=>{choiceModel=null;start()});
+$('start').addEventListener('click',()=>{choiceModel=null;if($('model').value==='A'){location.href='units/paper-a-preview.html';return}start()});
 $('random').addEventListener('click',()=>{choiceModel=buildRandom();if(!choiceModel)return;start()});
 $('submit').addEventListener('click',evaluateAnswers);
 $('offline').addEventListener('click',prepareOffline);
