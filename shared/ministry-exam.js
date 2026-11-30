@@ -3012,5 +3012,5 @@ function start(cfg) {
   return { finish, stopTimer, show };
 }
 
-g.MyExamsMinistry = { start, _buildSheets: buildSheets };
+g.MyExamsMinistry = { start, _buildSheets: buildSheets, qrSvg };
 })(window);
