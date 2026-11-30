@@ -385,7 +385,14 @@
           "marks": 5,
           "prompt": "Write at least 40 words describing a friend who wants to take part in a talent show. Describe the friend's appearance, personality, hobbies and strongest talent.",
           "minWords": 40,
-          "images": []
+          "images": [],
+          "wordBox": [
+            "tall",
+            "friendly",
+            "dance",
+            "sing",
+            "brave"
+          ]
         },
         {
           "key": "writing2",
@@ -778,7 +785,14 @@
           "marks": 5,
           "prompt": "Write at least 40 words describing how people communicated in Oman long ago and how they communicate today. Compare letters, telephones and mobile devices.",
           "minWords": 40,
-          "images": []
+          "images": [],
+          "wordBox": [
+            "letter",
+            "telephone",
+            "mobile phone",
+            "message",
+            "long ago"
+          ]
         },
         {
           "key": "writing2",
@@ -1171,7 +1185,14 @@
           "marks": 5,
           "prompt": "Write at least 40 words describing a visit to a space exhibition. Mention the Moon, a rocket or a telescope, and what you hope to explore in the future.",
           "minWords": 40,
-          "images": []
+          "images": [],
+          "wordBox": [
+            "Moon",
+            "rocket",
+            "telescope",
+            "planet",
+            "explore"
+          ]
         },
         {
           "key": "writing2",
@@ -1564,7 +1585,14 @@
           "marks": 5,
           "prompt": "Write at least 40 words describing a small shop near your home. Mention the items it sells, their prices, and how customers ask for help.",
           "minWords": 40,
-          "images": []
+          "images": [],
+          "wordBox": [
+            "price",
+            "customer",
+            "buy",
+            "cheap",
+            "help"
+          ]
         },
         {
           "key": "writing2",

@@ -43,12 +43,33 @@ body.mm .mend{text-align:center;font-weight:700;margin:26px 0 8px;letter-spacing
 body.mm button{border-radius:6px}
 @media(max-width:700px){body.mm #paper>.exam-part{padding:40px 14px 56px;min-height:0;margin:10px 0}body.mm .paper-strip{left:14px;right:14px;font-size:9px}body.mm .answers{margin-left:6px;gap:5px 18px}body.mm .exam-part h2{font-size:17px}}
 @media print{
- @page{size:A4;margin:6mm}
- body.mm{background:#fff}
- body.mm .om-top,body.mm .paper-shell>h1,body.mm .exam-bar,body.mm .exam-page-nav,body.mm .offline,body.mm #result,body.mm button,body.mm #skills,body.mm #newPaper{display:none!important}
- body.mm .paper-shell{width:auto;margin:0}
- body.mm #paper>.exam-part,body.mm #paper>.exam-part[hidden],body.mm [data-exam-page][hidden]{display:block!important;box-shadow:none;margin:0;width:auto;height:275mm;min-height:0;overflow:hidden;break-after:page;page-break-after:always}
- body.mm #paper>.exam-part:last-child{break-after:auto;page-break-after:auto}
+ @page{size:A4;margin:12mm 10mm 14mm;@bottom-center{content:counter(page);font:12px Arial,sans-serif}}
+ html,body.mm{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body.mm .om-top,body.mm .paper-shell>h1,body.mm .exam-bar,body.mm .exam-page-nav,body.mm .offline,body.mm #result,body.mm button,body.mm #skills,body.mm #newPaper,body.mm .mex-ai-panel,body.mm [class^="mex-ai"],body.mm [class*=" mex-ai"],body.mm .mex-fb,body.mm .mex-fb-ar,body.mm .mpageno,body.mm .exam-ar-instruction,body.mm #printPaper{display:none!important}
+ body.mm .paper-shell{width:auto;margin:0;max-width:none}
+ body.mm #paper>.exam-part,body.mm #paper>.exam-part[hidden],body.mm [data-exam-page][hidden]{display:block!important;position:static;box-shadow:none;margin:0;width:auto;height:auto;min-height:0;overflow:visible;padding:0;break-before:page;page-break-before:always;break-after:auto}
+ body.mm #paper>.exam-part:first-of-type,body.mm #paper>.exam-part.paper-cover{break-before:auto;page-break-before:auto}
+ body.mm #paper>.exam-part.paper-cover{break-after:page;page-break-after:always}
+ body.mm .exam-part::after{position:fixed}
+ body.mm .paper-strip{position:static;margin:0 0 8px}
+ body.mm .exam-part h2,body.mm .source-group>h3,body.mm .minstr,body.mm .exam-part h3{break-after:avoid;page-break-after:avoid}
+ body.mm .question,body.mm .passage,body.mm .source-group>h3+*,body.mm .answer-grid,body.mm .answer-grid tr,body.mm .listen-qr,body.mm .mex-chart,body.mm figure,body.mm .writing-task>*,body.mm .words,body.mm .words li,body.mm textarea,body.mm .mend,body.mm .source-group>p,body.mm .exam-part>div>h3,body.mm table{break-inside:avoid;page-break-inside:avoid}
+ body.mm textarea{min-height:260px}body.mm [id$="-words"]{display:none!important}body.mm .exam-part::after{color:rgba(0,0,0,.045)}
+ body.mm .exam-letter-row,body.mm .exam-match-text,body.mm .exam-match-cell,body.mm .exam-letter-cell,body.mm .exam-dual-panel>strong,body.mm .exam-dual-panel section>h3{break-inside:avoid;page-break-inside:avoid}
+ body.mm .exam-dual-panel>strong,body.mm .exam-dual-panel section>h3{break-after:avoid;page-break-after:avoid}
+ body.mm .exam-dual-grid{display:block!important}
+ body.mm .exam-dual-panel{overflow:visible!important;max-height:none!important;height:auto!important;border:0}
+ body.mm .passage{font-size:14px;line-height:1.42;padding:8px 12px}
+ body.mm .exam-match-text{font-size:13.5px;line-height:1.35;margin:0;padding:5px 0}
+ body.mm .minstr{margin:2px 0 8px;font-size:14px}
+ body.mm .question{margin:0 0 10px}
+ body.mm .mex-chart{padding:8px;margin:8px 0}
+ body.mm .mex-pie-layout{gap:10px}body.mm .mex-pie{width:170px;flex-basis:170px}
+ body.mm .mex-group{margin-bottom:6px}
+ body.mm .mex-cols{max-width:520px}
+ body.mm .mex-pie-one{flex-basis:200px}
+ body.mm img{max-height:56mm;width:auto}
+ body.mm #reading1 img,body.mm #writing1 img,body.mm #writing2 img{max-height:34mm}
  body.mm audio{display:none!important}
  body.mm .listen-qr{display:flex!important}
 }
@@ -68,3 +89,7 @@ body.listen-only .paper-shell>h1{font-size:1.3rem}
 
 body.mm .exam-part:focus,body.mm .exam-part:focus-visible,body.mm .exam-part h2:focus{outline:none}
 body.mm .exam-part h2{border-top:0;border-left:0;border-right:0;outline:0}
+
+body.mm .story-pics{display:flex;gap:10px;justify-content:center;align-items:stretch;margin:8px 0}
+body.mm .story-pics img{flex:1 1 0;min-width:0;max-width:33%;height:auto;max-height:46mm;object-fit:contain;border:1px solid #000;padding:3px;background:#fff}
+body.mm .word-box{border:1.5px solid #000;padding:8px 12px;margin:8px 0 10px;font:15px/1.5 'Liberation Serif',serif;break-inside:avoid}
