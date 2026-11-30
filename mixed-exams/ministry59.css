@@ -1,0 +1,56 @@
+/* Ministry paper look for grades 5-9 (same sheet, bubble and header design as the G10-12 papers). */
+body.mm{background:#e9e6dc}
+body.mm .paper-shell{width:min(100% - 16px,860px)}
+body.mm .paper-shell>h1{font-size:1.15rem;margin:.4rem 0}
+body.mm .exam-bar,body.mm .exam-page-nav{background:#073b2d;color:#fff;border:0;border-bottom:3px solid #cfaa58;border-radius:0}
+body.mm .exam-page-nav{position:sticky;top:0;margin:0}
+body.mm .exam-bar button,body.mm .exam-page-nav button{background:#fff;color:#073b2d;font-weight:700;border-radius:6px}
+body.mm .exam-page-nav button:disabled{opacity:.45}
+body.mm #clock,body.mm #paperMarks{color:#fff}
+body.mm #finish{background:#f0c94a;color:#1d1d1d}
+body.mm #paper>.exam-part{position:relative;background:#fff;color:#000;border:0;border-radius:0;box-shadow:0 3px 16px rgba(0,0,0,.28);margin:18px auto;padding:46px 56px 70px;min-height:900px;overflow:hidden;font-family:'Liberation Sans',Arial,sans-serif}
+body.mm #paper>.exam-part.paper-cover{padding:26px 46px 40px;min-height:0}
+body.mm .exam-part::after{content:"Mr. Houssem Rouatbi";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-45deg);font-size:44px;font-weight:700;color:rgba(0,0,0,.06);white-space:nowrap;pointer-events:none}
+body.mm .paper-strip{position:absolute;top:15px;left:56px;right:56px;font:400 11.5px/1.3 Arial,sans-serif;border-bottom:1px solid #000;padding:0 0 4px;margin:0}
+body.mm .mpageno{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:14px}
+body.mm .exam-part h2{color:#000;font-size:20px;font-weight:700;text-transform:uppercase;border-bottom:1.5px solid #000;padding-bottom:3px;margin:6px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+body.mm .exam-part h2 small{color:#000;font-size:15px;font-weight:700;text-transform:none}
+body.mm .paper-cover h2{border:0;display:block;text-transform:none;text-align:center}
+body.mm .exam-ar-instruction{display:none}
+body.mm .minstr{font:italic 15.5px/1.45 'Liberation Serif','Times New Roman',serif;margin:4px 0 14px}
+body.mm .minstr b{font-style:normal}
+body.mm .passage{background:#fff;border:1px solid #000;border-radius:0;border-inline-start:1px solid #000;padding:10px 14px;font-family:'Liberation Serif','Times New Roman',serif;font-size:16px;line-height:1.5}
+body.mm .cloze-text{line-height:2}
+body.mm .source-group{border:0;padding:0;margin:14px 0}
+body.mm .source-group>h3{font-size:16px;font-weight:700;text-decoration:underline}
+body.mm .question{border:0;padding:0;margin:0 0 16px}
+body.mm .question h3{font-size:16px;font-weight:400;margin:0 0 6px}
+body.mm .answers{display:flex;flex-wrap:wrap;gap:6px 36px;margin:6px 0 0 30px}
+body.mm .answer{display:flex;align-items:center;gap:7px;min-height:0;padding:0;background:none;font-size:15px}
+body.mm .answer:has(input:checked),body.mm td:has(input:checked){background:none}
+body.mm input[type=radio]{-webkit-appearance:none;appearance:none;width:22px;height:12px;flex:none;border:1.6px solid #000;border-radius:7px;background:#fff;margin:0;accent-color:#000;cursor:pointer}
+body.mm input[type=radio]:checked{background:#000}
+body.mm input[type=radio]:hover{box-shadow:0 0 0 2px #cfcfcf}
+body.mm input[type=radio]:focus-visible{outline:2px solid #a8771e;outline-offset:2px}
+body.mm .image-options .answer{flex-direction:column;border:0;background:none}
+body.mm .answer-grid th{background:#fff;border:1px solid #000;font-weight:700}
+body.mm .answer-grid td{border:1px solid #000}
+body.mm .words li{background:#fff;border:1px solid #000;border-radius:0}
+body.mm input[type=text]{border:0;border-bottom:1.5px dotted #000;border-radius:0;background:transparent;padding:6px 2px}
+body.mm select{border:1px solid #000;border-radius:0}
+body.mm textarea{border:1px solid #000;border-radius:0;background:repeating-linear-gradient(#fff 0,#fff 29px,#8a8a8a 29px,#8a8a8a 30px);line-height:30px;padding:0 8px;min-height:330px;resize:none}
+body.mm .mend{text-align:center;font-weight:700;margin:26px 0 8px;letter-spacing:.04em}
+body.mm button{border-radius:6px}
+@media(max-width:700px){body.mm #paper>.exam-part{padding:40px 14px 56px;min-height:0;margin:10px 0}body.mm .paper-strip{left:14px;right:14px;font-size:9px}body.mm .answers{margin-left:6px;gap:5px 18px}body.mm .exam-part h2{font-size:17px}}
+@media print{
+ @page{size:A4;margin:6mm}
+ body.mm{background:#fff}
+ body.mm .om-top,body.mm .paper-shell>h1,body.mm .exam-bar,body.mm .exam-page-nav,body.mm .offline,body.mm #result,body.mm button,body.mm #skills,body.mm #newPaper{display:none!important}
+ body.mm .paper-shell{width:auto;margin:0}
+ body.mm #paper>.exam-part,body.mm #paper>.exam-part[hidden],body.mm [data-exam-page][hidden]{display:block!important;box-shadow:none;margin:0;width:auto;height:275mm;min-height:0;overflow:hidden;break-after:page;page-break-after:always}
+ body.mm #paper>.exam-part:last-child{break-after:auto;page-break-after:auto}
+ body.mm audio{display:none!important}
+ body.mm .listen-qr{display:flex!important}
+}
+body.mm .listen-qr{display:none;align-items:center;gap:12px;border:1px solid #000;padding:8px 10px;margin:8px 0 12px;font:13px/1.35 Arial,sans-serif}
+body.mm .listen-qr svg{width:84px;height:84px;flex:none}

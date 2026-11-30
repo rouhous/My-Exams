@@ -51,7 +51,7 @@
       '<label class="answer"><b>' + letters[i] + '</b><img src="' + file(src) + '" alt="Picture ' + letters[i] + '">' +
       radio(id, i, 'Option ' + letters[i]) + '</label>').join('') + '</div>';
     return '<div class="answers">' + q.options.map((label, i) =>
-      '<label class="answer">' + radio(id, i, label) + '<span>' + letters[i] + '. ' + escape(label) + '</span></label>').join('') + '</div>';
+      '<label class="answer">' + radio(id, i, label) + '<span>' + (mm ? '' : letters[i] + '. ') + escape(label) + '</span></label>').join('') + '</div>';
   }
 
   function renderQuestion(q, i, s, omitPassage = false) {
@@ -197,6 +197,8 @@
 
   const gradeWords = ['', '', '', '', '', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE'];
   const ministryPaper = grade >= 5 && grade <= 9;
+  const mm = ministryPaper && params.get('layout') !== 'online';
+  if (mm) document.body.classList.add('mm');
   function paperStrip() {
     return ministryPaper ? '<div class="paper-strip"><span>ENGLISH, GRADE ' + grade + ', SEMESTER ONE, 1st SESSION</span><span>2026/2027</span></div>' : '';
   }
@@ -216,7 +218,22 @@
       '<tr><th scope="row">TOTAL</th><td>' + bank.marks + '</td><td></td><td></td><td></td><td></td></tr></tbody></table></section>';
   }
 
-  function renderSection(s) {
+  function minstr(s) {
+    const B = '<b>shade in the bubble</b>';
+    const qs = s.questions || [];
+    const noOpts = qs.length && qs.every(q => !q.options);
+    let text;
+    if (s.writing) text = 'Complete the task below.' + (s.writing.minWords ? ' Write at least <b>' + s.writing.minWords + ' words</b>.' : '') + ' Your writing should be <b>clear</b> and <b>well-organised</b>.';
+    else if (s.matching) text = 'Read the texts. Match each text with the correct option by shading in the bubble. There is <b>one extra option</b>.';
+    else if (s.grid) text = s.key.startsWith('listening') ? 'Listen to the recording twice. Match each text with the correct option by shading in the bubble under it.' : 'Look at the pictures and words. For each item, shade in the bubble under the correct option.';
+    else if (s.cloze) text = 'Read the text. For each gap, ' + B + ' next to the correct option.';
+    else if (s.key.startsWith('listening')) text = 'You are going to hear some recordings. Listen, then for each item ' + B + ' next to the correct option. You will hear each recording <b>twice</b>.';
+    else if (s.key.startsWith('reading')) text = noOpts ? 'Read the text. For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).' : 'Read the text. Then, for each item, ' + B + ' next to the correct option.';
+    else text = noOpts ? 'For each item, write your answer in the space provided.' : 'For each item, ' + B + ' next to the correct option.';
+    return '<div class="minstr">' + text + '</div>';
+  }
+
+  function renderSection(s, idx) {
     const device = s.audio ? '<p>Listen to texts 1–5, then listen to the same texts again.</p><button type="button" id="' + s.key +
       '-prepare">Prepare recording</button><p id="' + s.key + '-audio-status" role="status"></p><audio controls hidden></audio>' : '';
     s.audio?.forEach(({ path }) => file(path));
@@ -237,8 +254,10 @@
             : '<div class="passage">' + escape(source.passage) + '</div>') +
           questions.map(q => renderQuestion(q, i++, s)).join('') + '</div>').join('')
       : s.questions.map(q => renderQuestion(q, i++, s)).join('');
+    const last = idx === sections.length - 1;
     return '<section class="exam-part" id="' + s.key + '">' + paperStrip() + '<h2>' + titleFor(s.key) + '<small>' + (s.marks === 2.5 ? '2½' : s.marks) + ' marks</small></h2>' +
-      arabicExamInstruction(s) + device + content + '</section>';
+      (mm ? minstr(s) : '') + arabicExamInstruction(s) + device + content +
+      (mm && last ? '<div class="mend">[ End of Examination ]</div>' : '') + (mm ? '<div class="mpageno">' + (idx + 1) + '</div>' : '') + '</section>';
   }
 
   const sampleRate = 24000;
@@ -378,7 +397,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './paper.js?v=14', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=1', './paper.js?v=15', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
