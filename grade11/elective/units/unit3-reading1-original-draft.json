@@ -13,48 +13,48 @@
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
   "marks": 10,
-  "passage": "Museums sometimes invite visitors to experience a reconstructed historical home. Supporters believe these displays make the past easier to understand. Instead of reading a list of dates, pupils can see how a kitchen was arranged, how people stored water and which tools they used. A well-designed reconstruction may encourage questions about everyday life that traditional exhibitions rarely inspire.\n\nSome educators also argue that practical activities improve engagement. Students who compare an old writing instrument with a modern pen can notice how technology affects ordinary routines. Reconstructed rooms can support conversations between generations, especially when grandparents recognise familiar objects. For young people who find history difficult, handling safe replicas may provide a memorable starting point for research. Students may then search for reliable documents and compare the museum's explanation with accounts written by people who lived at the time.\n\nHowever, reconstructions can create a misleading impression of certainty. Historians rarely possess every detail about the past. A museum may know the approximate shape of a room but not the exact colour of its walls. If visitors are not told which features are based on evidence and which are educated guesses, they might assume the entire display is historically accurate. Attractive decorations are not proof.\n\nAnother concern is that displays often focus on wealthy families or famous people. Ordinary workers, children and people from less powerful groups may be overlooked because fewer objects have survived. A reconstruction that ignores these voices risks presenting an incomplete picture of society. Museums should explain why certain evidence is missing and consider letters, oral accounts and photographs from different communities.\n\nCost matters too. Building a realistic room can require specialist materials and considerable maintenance. Some institutions might spend so much on visual effects that they have little money left for research or accessibility. A simpler exhibition with clear labels and reliable sources could sometimes offer more educational value than an expensive attraction. Visitors should be able to understand the evidence without needing special technology.\n\nIn my opinion, reconstructed spaces can be useful if museums are open about their limitations. Labels should distinguish original objects from copies, and visitors should be invited to compare different interpretations. Teachers can ask pupils to identify a claim, find its source and discuss what remains unknown. The goal should not be to make the past look perfect. It should be to help people ask better questions about lives that were different from their own.",
+  "passage": "Should old buildings become hotels and cafes?\n\nWalk through the old part of almost any town and you will see them: forts with empty rooms, merchants' houses with cracked walls, markets that nobody uses any more. Their owners often cannot afford repairs, so a growing number of historic buildings are being turned into hotels, restaurants and museums. Is this a clever way to save the past, or does it spoil it?\n\nSupporters make a practical point. An empty building falls down. Rain gets in, roofs collapse and, within a few decades, a place that stood for hundreds of years can be lost for ever. A hotel or a cafe brings visitors, and visitors bring money for repairs. Because the owners need the building to stay attractive, they have a good reason to look after it carefully. Local people also gain jobs as guides, cooks and cleaners, and the old streets become lively again instead of silent.\n\nCritics reply that something is lost when history becomes a business. To make an old house comfortable, builders must add bathrooms, air conditioning and electric wiring, and these changes can damage the original walls and floors. Some owners go further and remove features that do not suit modern tastes. The result may look old, but it is really a modern building wearing an old costume. Prices can also be a problem. If a historic house in the centre of town becomes an expensive hotel, local families may never walk through its door again.\n\nBoth sides, however, agree on one thing: doing nothing is not a good plan. The real question is how the work is done. Experts suggest that every project should begin with a careful study of the building, so that the most important parts are protected. New additions should be easy to remove and should not copy the old style falsely. It also helps if part of the building is kept open to the public at low cost, perhaps as a small exhibition about its history.\n\nIn my opinion, giving an old building a new purpose is usually better than leaving it to decay. A cafe in a restored courtyard keeps the past in everyday life, where people can see it, touch it and enjoy it. But the rules must be strict, and the owners must remember that they are looking after something that belongs to everybody, including the generations who are not yet born.",
   "wordCount": 403,
   "questions": [
     {
       "type": "short",
-      "stem": "Name one place that museums may reconstruct.",
-      "answer": "a historical home",
+      "stem": "What happens to an empty building within a few decades?",
+      "answer": "it falls down",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What can pupils compare with a modern pen?",
-      "answer": "an old writing instrument",
+      "stem": "What do visitors bring to a historic building?",
+      "answer": "money for repairs",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What may historians not know about a room?",
-      "answer": "its exact wall colour",
+      "stem": "Which job comes first in the list of jobs that local people gain?",
+      "answer": "guides",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Which groups can be overlooked in displays?",
-      "answer": "ordinary workers and children",
+      "stem": "Which item is listed first among the things builders must add to an old house?",
+      "answer": "bathrooms",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What can consume a museum's research budget?",
-      "answer": "expensive visual effects",
+      "stem": "What should every project begin with, according to experts?",
+      "answer": "a careful study",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What should labels distinguish?",
-      "answer": "original objects from copies",
+      "stem": "Where can people see and touch the past, according to the writer?",
+      "answer": "in everyday life",
       "maxWords": 4
     },
     {
       "type": "tf",
-      "stem": "Every detail in a reconstructed room is always historically certain.",
+      "stem": "The writer says that most owners can easily afford repairs.",
       "options": [
         "True",
         "False"
@@ -63,7 +63,7 @@
     },
     {
       "type": "tf",
-      "stem": "Practical activities may make historical learning memorable.",
+      "stem": "Critics worry that repairs can damage original walls and floors.",
       "options": [
         "True",
         "False"
@@ -72,7 +72,7 @@
     },
     {
       "type": "tf",
-      "stem": "The writer argues that all reconstructions should be banned.",
+      "stem": "Experts think new additions should copy the old style exactly.",
       "options": [
         "True",
         "False"
@@ -81,7 +81,7 @@
     },
     {
       "type": "tf",
-      "stem": "Museums should be open about what is still unknown.",
+      "stem": "The writer prefers new uses for old buildings to leaving them to decay.",
       "options": [
         "True",
         "False"

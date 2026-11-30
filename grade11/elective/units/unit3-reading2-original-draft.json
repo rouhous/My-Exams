@@ -1,148 +1,156 @@
 {
- "id": "g11-elective-unit3-rdg2-original",
- "grade": 11,
- "track": "elective",
- "semester": 1,
- "unit": {
-  "number": 3,
-  "title": "In the Past"
- },
- "skill": "Reading 2",
- "genre": "six-paragraph informative",
- "status": "original_unit_teacher_review_draft",
- "certifiedTextbookMatch": false,
- "readyForStudentExam": false,
- "marks": 10,
- "passage": "Paragraph A\nA family photograph may seem like a simple record, but it often raises more questions than it answers. The people pictured might be identified while the date remains uncertain. Researchers begin by asking who kept the photograph, whether the location can be recognised and what other records might confirm the information. An honest description should state clearly when evidence is incomplete. Comparing clothing or objects in the background can sometimes suggest a period, but such clues must be checked against reliable documents.\n\nParagraph B\nLetters and diaries offer details that official reports sometimes omit. They may describe journeys, celebrations, work or everyday difficulties. However, a writer usually presents events from a personal point of view. Historians therefore compare several accounts instead of assuming that one diary tells the complete story. Differences between memories can reveal how individuals experienced the same event. A private letter may also include unfamiliar expressions that need careful explanation rather than modern replacement.\n\nParagraph C\nOlder buildings can provide evidence about local materials and construction methods. A traditional house may show how families adapted to climate and available resources. Conservators document damage before repairs and try to protect original features. Replacing everything with modern materials might make a building look attractive while removing valuable clues about its past. Photographs taken before and after restoration can help future researchers understand exactly what was changed.\n\nParagraph D\nOral-history interviews allow people to describe experiences that were never recorded in books. Interviewers should ask open questions, listen patiently and obtain permission before recording. Names and private details must be handled respectfully. A good researcher checks uncertain dates and allows participants to review summaries so that their words are not represented unfairly. Recording a person's exact words is especially important when different generations remember the same event differently.\n\nParagraph E\nDigital archives can help pupils study objects without travelling to distant collections. Clear photographs, searchable records and recorded explanations make some evidence easier to access. Nevertheless, an image on a screen cannot always show an object's weight, texture or condition. Online descriptions also require checking because mistakes can be copied from one website to another. Students should record the original archive name and reference number when using an image.\n\nParagraph F\nA responsible exhibition brings different kinds of evidence together. Students can place photographs beside interview extracts and labels explaining where each source came from. They should separate confirmed information from possible interpretations and invite visitors to ask questions. When new evidence appears, the display can be updated rather than pretending that the original explanation was perfect.",
- "wordCount": 429,
- "paragraphs": 6,
- "headings": [
-  "Questioning family photographs",
-  "Personal accounts and their limits",
-  "Buildings as historical evidence",
-  "Recording people's memories ethically",
-  "Benefits and limits of digital archives",
-  "Famous battles of ancient armies",
-  "Modern sports technology"
- ],
- "questions": [
-  {
-   "type": "mc",
-   "stem": "The word omit in Paragraph B means ____.",
-   "options": [
-    "leave out",
-    "carefully repair",
-    "write twice"
-   ],
-   "answer": 0,
-   "kind": "meaning"
+  "id": "g11-elective-unit3-rdg2-original",
+  "grade": 11,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "In the Past"
   },
-  {
-   "type": "mc",
-   "stem": "The word conservators in Paragraph C refers to people who ____.",
-   "options": [
-    "design new museum buildings",
-    "protect historic objects and places",
-    "write labels for gift-shop items"
-   ],
-   "answer": 1,
-   "kind": "meaning"
-  },
-  {
-   "type": "mc",
-   "stem": "Why should researchers compare different diaries?",
-   "options": [
-    "Dates never matter",
-    "All diaries are identical",
-    "Writers present personal viewpoints"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "mc",
-   "stem": "What should happen before recording an interview?",
-   "options": [
-    "Get permission",
-    "Publish private details",
-    "Remove all questions"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "mc",
-   "stem": "What is one limitation of digital images?",
-   "options": [
-    "They can never be shared",
-    "They cannot show all physical qualities",
-    "They always contain accurate descriptions"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "mc",
-   "stem": "What should an exhibition do when new evidence appears?",
-   "options": [
-    "Ignore it",
-    "Hide the original labels",
-    "Update its explanation"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph A.",
-   "options": [
-    "Questioning family photographs",
-    "Personal accounts and their limits",
-    "Buildings as historical evidence",
-    "Recording people's memories ethically",
-    "Benefits and limits of digital archives",
-    "Famous battles of ancient armies",
-    "Modern sports technology"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph B.",
-   "options": [
-    "Questioning family photographs",
-    "Personal accounts and their limits",
-    "Buildings as historical evidence",
-    "Recording people's memories ethically",
-    "Benefits and limits of digital archives",
-    "Famous battles of ancient armies",
-    "Modern sports technology"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph C.",
-   "options": [
-    "Questioning family photographs",
-    "Personal accounts and their limits",
-    "Buildings as historical evidence",
-    "Recording people's memories ethically",
-    "Benefits and limits of digital archives",
-    "Famous battles of ancient armies",
-    "Modern sports technology"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph D.",
-   "options": [
-    "Questioning family photographs",
-    "Personal accounts and their limits",
-    "Buildings as historical evidence",
-    "Recording people's memories ethically",
-    "Benefits and limits of digital archives",
-    "Famous battles of ancient armies",
-    "Modern sports technology"
-   ],
-   "answer": 3
-  }
- ]
+  "skill": "Reading 2",
+  "genre": "six-paragraph informative",
+  "status": "original_unit_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 10,
+  "passage": "Paragraph A\nArchaeologists are sometimes imagined as adventurers who hunt for gold, but the real work is slower and much more careful. Archaeology is the study of the past through the objects, buildings and bones that people left behind. Since written records exist for only a small part of human history, these remains are often the only way to learn how ordinary people lived, worked and prayed thousands of years ago.\n\nParagraph B\nThe first step is finding the right place to dig. Researchers study old maps, read local stories and look at photographs taken from aircraft, where lines in the ground can show the shape of buried walls. Today they also use machines that send signals into the soil and show what lies below without any digging at all. Even so, many important sites are found by chance, for example by farmers or builders.\n\nParagraph C\nOnce a site is chosen, the ground is divided into squares with string and pegs. The team removes the soil a few centimetres at a time, using small tools such as trowels and brushes. A single mistake can destroy evidence that took four thousand years to survive. Every object is photographed exactly where it lies before it is lifted, because its position can be as important as the object itself.\n\nParagraph D\nAfter the dig, the real detective work begins in the laboratory. Pieces of pottery are washed, matched and drawn. Experts can work out the age of wood, seeds or bones by measuring a special kind of carbon that slowly disappears over time. Other specialists examine the shape and decoration of a bowl to say where it was made and who might have used it.\n\nParagraph E\nOman has many places where this work has revealed the past. Near the town of Bat, in the interior, stand round stone tombs that are about five thousand years old. Together with the nearby sites of Al-Khutm and Al-Ayn, they have been protected as a World Heritage site since 1988. The tombs, and the pottery found around them, tell us about villages whose names are no longer known.\n\nParagraph F\nSadly, ancient sites face serious dangers. Thieves dig illegally and sell what they find, and in doing so they destroy the story that the objects could have told. Heavy rain, building projects and careless visitors cause damage too. That is why many countries have strict laws, and why archaeologists encourage anyone who finds an old object to report it instead of keeping it.",
+  "wordCount": 406,
+  "paragraphs": 6,
+  "headings": [
+    "Why the past matters",
+    "Finding the right place",
+    "Careful digging, square by square",
+    "Working out age and origin",
+    "Ancient tombs in Oman",
+    "Threats to old sites",
+    "A new kind of mobile phone"
+  ],
+  "questions": [
+    {
+      "type": "mc",
+      "stem": "Why are the remains of the past so important to archaeologists?",
+      "options": [
+        "Written records exist for only a small part of history",
+        "They are worth a lot of money",
+        "They are easy to find"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "How can photographs taken from aircraft help researchers?",
+      "options": [
+        "Lines in the ground can show buried walls",
+        "They show where gold is hidden",
+        "They replace the need to dig"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "Why is the position of an object recorded before it is lifted?",
+      "options": [
+        "Its position can be as important as the object itself",
+        "It makes the photograph more beautiful",
+        "It saves time in the laboratory"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "What does the writer say about the tombs near Bat?",
+      "options": [
+        "They are about five thousand years old",
+        "They were built in 1988",
+        "They were found by farmers"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "The word evidence in paragraph C is closest to ____.",
+      "options": [
+        "facts that help to prove something",
+        "money for the team",
+        "tools for digging"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "The word illegally in paragraph F means ____.",
+      "options": [
+        "against the law",
+        "with great care",
+        "without a plan"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph B with a suitable heading.",
+      "options": [
+        "Why the past matters",
+        "Finding the right place",
+        "Careful digging, square by square",
+        "Working out age and origin",
+        "Ancient tombs in Oman",
+        "Threats to old sites",
+        "A new kind of mobile phone"
+      ],
+      "answer": 1,
+      "kind": "match"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph C with a suitable heading.",
+      "options": [
+        "Why the past matters",
+        "Finding the right place",
+        "Careful digging, square by square",
+        "Working out age and origin",
+        "Ancient tombs in Oman",
+        "Threats to old sites",
+        "A new kind of mobile phone"
+      ],
+      "answer": 2,
+      "kind": "match"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph D with a suitable heading.",
+      "options": [
+        "Why the past matters",
+        "Finding the right place",
+        "Careful digging, square by square",
+        "Working out age and origin",
+        "Ancient tombs in Oman",
+        "Threats to old sites",
+        "A new kind of mobile phone"
+      ],
+      "answer": 3,
+      "kind": "match"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph F with a suitable heading.",
+      "options": [
+        "Why the past matters",
+        "Finding the right place",
+        "Careful digging, square by square",
+        "Working out age and origin",
+        "Ancient tombs in Oman",
+        "Threats to old sites",
+        "A new kind of mobile phone"
+      ],
+      "answer": 5,
+      "kind": "match"
+    }
+  ]
 }

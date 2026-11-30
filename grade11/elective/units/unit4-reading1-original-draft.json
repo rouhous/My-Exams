@@ -12,49 +12,49 @@
   "status": "original_unit_teacher_review_draft",
   "certifiedTextbookMatch": false,
   "readyForStudentExam": false,
-  "passage": "Some schools encourage pupils to choose a future career before they finish secondary education. Supporters say an early decision helps teenagers select appropriate subjects and develop useful skills. A student who hopes to become an engineer, for example, may be motivated to strengthen mathematics and investigate university requirements. Clear goals can make revision feel more purposeful and help families plan for possible costs.\n\nCareer planning can also introduce young people to the realities of work. Visiting a company, interviewing a professional or joining a community project may reveal responsibilities that job titles do not explain. Students can learn about teamwork, safety, communication and the need for continuous training. Such experiences are especially valuable when a teenager has only seen a profession represented in films or online advertisements. Teachers can help students prepare respectful questions before these visits and reflect on what they have learned afterwards.\n\nHowever, insisting on one permanent choice can create unnecessary pressure. Many students discover new interests as they grow older. Some professions change rapidly because of technology, while entirely new types of work may appear. A young person who feels locked into an early decision might avoid subjects or opportunities that could lead to a more suitable path. Planning should not be confused with predicting every detail of the future.\n\nAccess to information is another concern. Pupils from different backgrounds may have unequal opportunities to meet professionals or pay for extra courses. Advice based only on a family's personal experience can unintentionally narrow a student's choices. Schools should therefore offer reliable information about several routes, including vocational training, higher education and work-based learning. Students should be encouraged to check official requirements rather than trust rumours.\n\nSome critics argue that flexible plans encourage indecision. Yet reviewing a goal does not mean abandoning responsibility. A student can research a profession carefully, practise relevant skills and still change direction after gaining new evidence. Good advisers help young people explain their reasons, consider alternatives and understand the consequences of each option. These conversations build judgement instead of rewarding a single answer.\n\nI believe schools should teach career exploration rather than demand an unchangeable career choice. Students need time to discover strengths, ask questions and try manageable responsibilities. A useful plan identifies the next sensible step while leaving room for revision. Success should be measured not by how early pupils name a job, but by how thoughtfully they prepare for the opportunities and challenges ahead.",
-  "wordCount": 404,
+  "passage": "Is a university degree still the best way to a good job?\n\nFor generations, the advice given to teenagers was simple: study hard, go to university and a good job will follow. Today, however, more and more people are asking whether that road is still the best one. Degrees are expensive, the job market changes quickly, and some employers say that they care more about what a person can do than about the certificate on the wall.\n\nThere are strong reasons to defend the traditional route. On average, graduates earn more over a lifetime than people who left school at eighteen, and some careers, such as medicine, law and engineering, cannot be entered without a degree at all. University also teaches skills that last: how to research a topic, how to argue a point and how to work independently. Many students say that the friends they made and the confidence they gained were as valuable as the lessons, and that three or four years of study helped them to discover who they really were.\n\nEven so, a degree is not a magic key. In several countries, thousands of graduates struggle to find work in the subject they studied, and some end up in jobs for which a degree is not needed. Meanwhile, there is a shortage of qualified electricians, technicians and mechanics, who can earn a very good salary and often start work two or three years earlier than their classmates, without any debt. Training programmes in which young people learn while they are paid are growing quickly for this reason.\n\nAnother point is that talent comes in many forms. A student who loves taking things apart may be happier, and more successful, in a technical college than in a lecture hall. Forcing everyone into the same path wastes ability and produces unhappy workers. Families sometimes put pressure on young people to choose a degree because it sounds impressive, not because it suits them, and the result can be a student who feels lost in a course that he or she never really wanted.\n\nMy own view is that the question should not be 'university or not?' but 'what is right for me?'. Students should research the jobs they are interested in, talk to people who do them and find out how those people started. A degree is an excellent choice for some, and a practical course or apprenticeship is an excellent choice for others. What matters is to choose with open eyes and to keep learning, whichever road we take.",
+  "wordCount": 421,
   "marks": 10,
   "questions": [
     {
       "type": "short",
-      "stem": "Name one subject a future engineer may strengthen.",
-      "answer": "mathematics",
+      "stem": "What did the old advice say would follow university?",
+      "answer": "a good job",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What can students learn about through workplace visits?",
-      "answer": "teamwork and communication",
+      "stem": "On average, who earns more over a lifetime, according to the text?",
+      "answer": "graduates",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What can change rapidly because of technology?",
-      "answer": "some professions",
+      "stem": "Which career is listed first among those that cannot be entered without a degree?",
+      "answer": "medicine",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What may unequal family backgrounds affect?",
-      "answer": "access to career information",
+      "stem": "Which workers are mentioned first as being in short supply?",
+      "answer": "electricians",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "Name one route besides higher education mentioned.",
-      "answer": "vocational training",
+      "stem": "How many years earlier may technicians start work?",
+      "answer": "two or three",
       "maxWords": 4
     },
     {
       "type": "short",
-      "stem": "What should a useful career plan leave room for?",
-      "answer": "revision",
+      "stem": "Why do families sometimes push young people towards a degree?",
+      "answer": "it sounds impressive",
       "maxWords": 4
     },
     {
       "type": "tf",
-      "stem": "The writer believes every teenager must keep the same career choice forever.",
+      "stem": "Employers always prefer a certificate to practical skill.",
       "options": [
         "True",
         "False"
@@ -63,7 +63,7 @@
     },
     {
       "type": "tf",
-      "stem": "A workplace visit may reveal responsibilities not shown by job titles.",
+      "stem": "Some graduates work in jobs that do not need a degree.",
       "options": [
         "True",
         "False"
@@ -72,21 +72,21 @@
     },
     {
       "type": "tf",
-      "stem": "Changing a goal always means avoiding responsibility.",
+      "stem": "Some training programmes pay young people while they learn.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "stem": "The writer says that everyone should go to university.",
       "options": [
         "True",
         "False"
       ],
       "answer": 1
-    },
-    {
-      "type": "tf",
-      "stem": "The writer values thoughtful preparation over naming a career early.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0
     }
   ]
 }

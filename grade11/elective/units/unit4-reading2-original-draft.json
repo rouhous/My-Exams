@@ -1,148 +1,156 @@
 {
- "id": "g11-elective-unit4-rdg2-original",
- "grade": 11,
- "track": "elective",
- "semester": 1,
- "unit": {
-  "number": 4,
-  "title": "Careers"
- },
- "skill": "Reading 2",
- "genre": "six-paragraph informative",
- "status": "original_unit_teacher_review_draft",
- "certifiedTextbookMatch": false,
- "readyForStudentExam": false,
- "passage": "Paragraph A\nA career interview is most useful when students prepare questions in advance. Asking about a typical working day can reveal tasks that do not appear in advertisements. Pupils should listen carefully, request examples and thank the professional for their time. After the meeting, a short written summary can help them compare what they expected with what they actually learned. Such conversations often challenge unrealistic assumptions. Students may also ask which skills the professional learned after starting the job.\n\nParagraph B\nUniversity entry requirements vary between institutions and may change from one year to the next. Students should use official course pages rather than rely entirely on advice shared online. They need to check required subjects, application dates and any additional assessments. A school adviser can explain unfamiliar terms, but applicants remain responsible for verifying current information before making decisions. Keeping a dated record of each source can prevent confusion later.\n\nParagraph C\nWorkplace visits can introduce pupils to safety procedures, teamwork and professional behaviour. Visitors may observe meetings or ask staff about how projects are organised. They must respect confidential information and follow instructions from supervisors. Even a short experience can help teenagers discover whether they enjoy the everyday routines associated with a particular career. Reflecting on an ordinary task is often more useful than photographing an impressive office.\n\nParagraph D\nVolunteering provides opportunities to practise transferable skills. Helping organise a community event may require planning, communication and solving unexpected problems. These abilities can be useful in many professions, even when the volunteer's eventual job is completely different. Students should keep accurate records of their responsibilities and reflect on what they would improve next time. A teacher can help turn these experiences into clear examples for future applications.\n\nParagraph E\nCareer decisions can be influenced by family expectations and social media. Supportive relatives may offer valuable experience, but one person's career path is not suitable for everyone. Online videos often show exciting moments rather than routine work. Comparing several trustworthy sources helps young people make decisions based on evidence instead of popularity or pressure. It is sensible to discuss different possibilities respectfully with family members.\n\nParagraph F\nA flexible career plan includes both goals and opportunities to review them. A pupil might choose a subject to strengthen, arrange a professional interview and attend an open day. After each step, they can reconsider their interests and identify further questions. Changing direction after thoughtful research is not necessarily a failure; it can be evidence of better understanding.",
- "wordCount": 417,
- "marks": 10,
- "paragraphs": 6,
- "headings": [
-  "Preparing useful career interviews",
-  "Checking official university information",
-  "Learning through workplace visits",
-  "Building skills by volunteering",
-  "Family and online influences",
-  "How to become a famous actor",
-  "The history of computer games"
- ],
- "questions": [
-  {
-   "type": "mc",
-   "stem": "The word confidential in Paragraph C means ____.",
-   "options": [
-    "private",
-    "popular",
-    "inexpensive"
-   ],
-   "answer": 0,
-   "kind": "meaning"
+  "id": "g11-elective-unit4-rdg2-original",
+  "grade": 11,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 4,
+    "title": "Careers"
   },
-  {
-   "type": "mc",
-   "stem": "The word transferable in Paragraph D describes skills that ____.",
-   "options": [
-    "are only used in one school",
-    "can help in different jobs",
-    "must remain secret"
-   ],
-   "answer": 1,
-   "kind": "meaning"
-  },
-  {
-   "type": "mc",
-   "stem": "Why should students prepare interview questions?",
-   "options": [
-    "To make a video famous",
-    "To avoid listening",
-    "To discover real daily tasks"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "mc",
-   "stem": "Where should applicants check course requirements?",
-   "options": [
-    "Official university pages",
-    "Old advertisements only",
-    "Unverified comments"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "mc",
-   "stem": "What should visitors do at a workplace?",
-   "options": [
-    "Publish private records",
-    "Follow supervisors' instructions",
-    "Ignore safety rules"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "mc",
-   "stem": "What can a flexible plan include?",
-   "options": [
-    "A single permanent decision",
-    "Only online popularity",
-    "Goals and review points"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph A.",
-   "options": [
-    "Preparing useful career interviews",
-    "Checking official university information",
-    "Learning through workplace visits",
-    "Building skills by volunteering",
-    "Family and online influences",
-    "How to become a famous actor",
-    "The history of computer games"
-   ],
-   "answer": 0
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph B.",
-   "options": [
-    "Preparing useful career interviews",
-    "Checking official university information",
-    "Learning through workplace visits",
-    "Building skills by volunteering",
-    "Family and online influences",
-    "How to become a famous actor",
-    "The history of computer games"
-   ],
-   "answer": 1
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph C.",
-   "options": [
-    "Preparing useful career interviews",
-    "Checking official university information",
-    "Learning through workplace visits",
-    "Building skills by volunteering",
-    "Family and online influences",
-    "How to become a famous actor",
-    "The history of computer games"
-   ],
-   "answer": 2
-  },
-  {
-   "type": "match",
-   "stem": "Choose the best heading for Paragraph D.",
-   "options": [
-    "Preparing useful career interviews",
-    "Checking official university information",
-    "Learning through workplace visits",
-    "Building skills by volunteering",
-    "Family and online influences",
-    "How to become a famous actor",
-    "The history of computer games"
-   ],
-   "answer": 3
-  }
- ]
+  "skill": "Reading 2",
+  "genre": "six-paragraph informative",
+  "status": "original_unit_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "passage": "Paragraph A\nChoosing a career used to mean choosing from a short list: doctor, teacher, engineer, or the family business. Today the list is far longer, and many of the jobs on it did not exist when your parents were at school. Technology, new industries and changing habits have created work that earlier generations could hardly have imagined.\n\nParagraph B\nTake the app developer, for example. Smartphones appeared only about fifteen years ago, yet millions of people now earn a living by designing the programs that run on them. A developer might work for a bank, a game studio or a hospital. Most spend their days writing code, testing it and fixing the mistakes that users discover. Some are self-employed and sell their programs directly to customers all over the world, which would have been unthinkable a generation ago.\n\nParagraph C\nAnother new job is the drone pilot. Small flying cameras are now used by farmers to check their crops, by builders to inspect tall buildings and by film crews to capture dramatic scenes. A pilot must learn the safety rules, understand the weather and be able to keep calm when something unexpected happens high above the ground. The industry is growing fast, and training courses for pilots now exist in many countries.\n\nParagraph D\nSocial media managers are employed by shops, schools and even police stations. Their task is to speak for an organisation online, to answer questions and to share news in a friendly but accurate way. It sounds easy, but a careless message can be seen by thousands of people within minutes, so the work demands excellent writing and good judgement. A good manager can become the voice that people trust.\n\nParagraph E\nSome of the fastest-growing jobs are linked to energy. Wind farms and solar power stations need technicians who can climb towers, repair equipment and read data from computers. Many of these workers do not hold a university degree. They train at a technical college and then learn more on the job. Because these systems are built to last for twenty years or more, the demand for skilled staff is likely to continue.\n\nParagraph F\nWhat do these careers have in common? Almost all of them need flexibility. People who succeed in them keep learning new skills, are not afraid to change direction and are willing to work in a team. Employers often say that they can teach a particular program in a few weeks, but that it is much harder to teach curiosity and a positive attitude.",
+  "wordCount": 411,
+  "marks": 10,
+  "paragraphs": 6,
+  "headings": [
+    "Jobs that are new to our century",
+    "Building programs for phones",
+    "Cameras that fly",
+    "Speaking for an organisation online",
+    "Careers in clean energy",
+    "What successful workers share",
+    "A famous cooking competition"
+  ],
+  "questions": [
+    {
+      "type": "mc",
+      "stem": "What has created many of today's new jobs?",
+      "options": [
+        "Technology and new industries",
+        "Longer school days",
+        "Shorter working hours"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "What do most app developers spend their days doing?",
+      "options": [
+        "Writing code and fixing mistakes",
+        "Selling phones in shops",
+        "Taking photographs"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "Why must a drone pilot stay calm?",
+      "options": [
+        "Something unexpected can happen high above the ground",
+        "The drones are very noisy",
+        "The pay is low"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "Why does a social media manager need good judgement?",
+      "options": [
+        "A careless message can be seen by thousands quickly",
+        "The work is very easy",
+        "Messages cannot be answered"
+      ],
+      "answer": 0,
+      "kind": "mc"
+    },
+    {
+      "type": "mc",
+      "stem": "The word dramatic in paragraph C is closest to ____.",
+      "options": [
+        "exciting and striking",
+        "quiet and slow",
+        "cheap and ordinary"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "The word flexibility in paragraph F means ____.",
+      "options": [
+        "willingness to change and adapt",
+        "a large salary",
+        "a university certificate"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph B with a suitable heading.",
+      "options": [
+        "Jobs that are new to our century",
+        "Building programs for phones",
+        "Cameras that fly",
+        "Speaking for an organisation online",
+        "Careers in clean energy",
+        "What successful workers share",
+        "A famous cooking competition"
+      ],
+      "answer": 1,
+      "kind": "match"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph C with a suitable heading.",
+      "options": [
+        "Jobs that are new to our century",
+        "Building programs for phones",
+        "Cameras that fly",
+        "Speaking for an organisation online",
+        "Careers in clean energy",
+        "What successful workers share",
+        "A famous cooking competition"
+      ],
+      "answer": 2,
+      "kind": "match"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph D with a suitable heading.",
+      "options": [
+        "Jobs that are new to our century",
+        "Building programs for phones",
+        "Cameras that fly",
+        "Speaking for an organisation online",
+        "Careers in clean energy",
+        "What successful workers share",
+        "A famous cooking competition"
+      ],
+      "answer": 3,
+      "kind": "match"
+    },
+    {
+      "type": "match",
+      "stem": "Match Paragraph E with a suitable heading.",
+      "options": [
+        "Jobs that are new to our century",
+        "Building programs for phones",
+        "Cameras that fly",
+        "Speaking for an organisation online",
+        "Careers in clean energy",
+        "What successful workers share",
+        "A famous cooking competition"
+      ],
+      "answer": 4,
+      "kind": "match"
+    }
+  ]
 }
