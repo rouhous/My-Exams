@@ -488,7 +488,29 @@ function buildSheets(cfg, selected, questions) {
   return { sheets, pageCount: pageNo };
 }
 
+/* Spread the correct answer across positions (deterministic per question), so the key is never mostly option 1. */
+function spreadAnswers(sections) {
+  let n = 0;
+  Object.keys(sections || {}).forEach(key => {
+    const sec = sections[key];
+    (sec && sec.questions || []).forEach((q, i) => {
+      if (!q || q.__spread || !Array.isArray(q.options) || q.options.length < 2 || typeof q.answer !== 'number') return;
+      if (q.type === 'tf' || q.type === 'match' || q.type === 'gap') return;
+      if (q.options.some(o => /^(true|false)$/i.test(String(o)) || /above|both|none of|all of/i.test(String(o)))) return;
+      q.__spread = true;
+      const L = q.options.length; let hsh = 7;
+      const s = key + '|' + i + '|' + (q.stem || '');
+      for (let k = 0; k < s.length; k++) hsh = (hsh * 31 + s.charCodeAt(k)) >>> 0;
+      const target = (hsh + n++) % L, right = q.options[q.answer];
+      const others = q.options.filter((_, j) => j !== q.answer);
+      others.splice(target, 0, right);
+      q.options = others; q.answer = target;
+    });
+  });
+}
+
 function start(cfg) {
+  spreadAnswers(cfg.sections);
   const ORDER = cfg.order || CORE_ORDER;
   SESSION_HDR = cfg.sessionHdr || SESSION_HDR;
   YEAR = cfg.year || YEAR;
