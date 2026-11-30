@@ -224,6 +224,8 @@
       s.questions.length === 5 && s.questions.every(q => q.picture);
     const content = spellingGrid ? '<div class="mixed-five-spelling-grid">' +
         s.questions.map((q,index) => renderQuestion(q,index,s)).join('') + '</div>'
+      : s.cloze ? '<div class="passage cloze-text">' + escape(s.cloze).replace(/\((\d+)\)/g, '<b>($1)</b> ______') + '</div>' +
+          s.questions.map(q => renderQuestion({ ...q, stem: 'Gap ' + (i + 1) }, i++, s)).join('')
       : s.writing ? renderWriting(s.writing)
       : s.matching ? renderMatching(s)
       : s.grid ? renderGrid(s)
@@ -375,7 +377,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './paper.js?v=12', '../shared/journey-results.js', './assemble.js?v=5',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './paper.js?v=13', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];

@@ -129,6 +129,17 @@
         const source = sources.find(s => s.unit === writingOrder[Number(key.slice(-1)) - 1].unit);
         return { key, marks: template.marks, writing: source };
       }
+      if (key === 'grammarvocabulary' && sources.every(s => s.cloze)) {
+        const unit = shuffle(sources, rng)[0];
+        const questions = unit.cloze.gaps.map(i => {
+          const q = { ...unit.questions[i], source: unit, sourceIndex: i };
+          const order = shuffle(q.options.map((_, k) => k), rng);
+          q.options = order.map(k => q.options[k]);
+          q.answer = order.indexOf(q.answer);
+          return q;
+        });
+        return { key, marks: template.marks, questions, cloze: unit.cloze.text };
+      }
       const selected = select(sources, rng);
       const grid = template.grid ? gridFor(sources, selected, rng) : null;
       for (const q of selected) {
