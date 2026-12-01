@@ -383,15 +383,19 @@
         {
           "key": "writing1",
           "marks": 5,
-          "prompt": "Write at least 40 words describing a friend who wants to take part in a talent show. Describe the friend's appearance, personality, hobbies and strongest talent.",
+          "prompt": "Look at the three pictures. Write a story of at least 40 words about a girl who takes part in a talent show. Say what happened first, next and finally.",
           "minWords": 40,
-          "images": [],
+          "images": [
+            "grades5-6/images/g5-story-1a.webp",
+            "grades5-6/images/g5-story-1b.webp",
+            "grades5-6/images/g5-story-1c.webp"
+          ],
           "wordBox": [
-            "tall",
-            "friendly",
-            "dance",
-            "sing",
-            "brave"
+            "practise",
+            "stage",
+            "clap",
+            "prize",
+            "proud"
           ]
         },
         {
@@ -783,15 +787,19 @@
         {
           "key": "writing1",
           "marks": 5,
-          "prompt": "Write at least 40 words describing how people communicated in Oman long ago and how they communicate today. Compare letters, telephones and mobile devices.",
+          "prompt": "Look at the three pictures. Write a story of at least 40 words about a boy who wants to talk to his grandmother. Say what happened first, next and finally.",
           "minWords": 40,
-          "images": [],
+          "images": [
+            "grades5-6/images/g5-story-2a.webp",
+            "grades5-6/images/g5-story-2b.webp",
+            "grades5-6/images/g5-story-2c.webp"
+          ],
           "wordBox": [
             "letter",
-            "telephone",
-            "mobile phone",
-            "message",
-            "long ago"
+            "write",
+            "post",
+            "tablet",
+            "grandmother"
           ]
         },
         {
@@ -1183,14 +1191,18 @@
         {
           "key": "writing1",
           "marks": 5,
-          "prompt": "Write at least 40 words describing a visit to a space exhibition. Mention the Moon, a rocket or a telescope, and what you hope to explore in the future.",
+          "prompt": "Look at the three pictures. Write a story of at least 40 words about a girl's visit to a space exhibition. Say what happened first, next and finally.",
           "minWords": 40,
-          "images": [],
+          "images": [
+            "grades5-6/images/g5-story-3a.webp",
+            "grades5-6/images/g5-story-3b.webp",
+            "grades5-6/images/g5-story-3c.webp"
+          ],
           "wordBox": [
-            "Moon",
+            "exhibition",
             "rocket",
             "telescope",
-            "planet",
+            "Moon",
             "explore"
           ]
         },
@@ -1583,15 +1595,19 @@
         {
           "key": "writing1",
           "marks": 5,
-          "prompt": "Write at least 40 words describing a small shop near your home. Mention the items it sells, their prices, and how customers ask for help.",
+          "prompt": "Look at the three pictures. Write a story of at least 40 words about a boy who goes shopping at a small fruit shop. Say what happened first, next and finally.",
           "minWords": 40,
-          "images": [],
+          "images": [
+            "grades5-6/images/g5-story-4a.webp",
+            "grades5-6/images/g5-story-4b.webp",
+            "grades5-6/images/g5-story-4c.webp"
+          ],
           "wordBox": [
+            "shop",
             "price",
-            "customer",
-            "buy",
-            "cheap",
-            "help"
+            "pay",
+            "fruit",
+            "bag"
           ]
         },
         {

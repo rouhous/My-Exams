@@ -93,3 +93,6 @@ body.mm .exam-part h2{border-top:0;border-left:0;border-right:0;outline:0}
 body.mm .story-pics{display:flex;gap:10px;justify-content:center;align-items:stretch;margin:8px 0}
 body.mm .story-pics img{flex:1 1 0;min-width:0;max-width:33%;height:auto;max-height:46mm;object-fit:contain;border:1px solid #000;padding:3px;background:#fff}
 body.mm .word-box{border:1.5px solid #000;padding:8px 12px;margin:8px 0 10px;font:15px/1.5 'Liberation Serif',serif;break-inside:avoid}
+body.mm .word-box,body.mm textarea,body.mm .story-pics{box-sizing:border-box;max-width:100%}
+@media print{body.mm textarea{width:100%!important}}
+@media print{body.mm #paper>.exam-part{padding-right:4px!important;box-sizing:border-box}}
