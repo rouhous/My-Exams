@@ -314,6 +314,3 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
   select.mmatch { -webkit-appearance: none; appearance: none; border: 0; border-bottom: 1.5px solid #000; border-radius: 0; background: none; color: transparent; width: 180px; min-height: 20px; }
   .mex-ai-panel, [class*="ai-panel"], .mwc, [id$="-words"] { display: none !important; }
 }
-@media print {
-  .msheet:not(.mcover) > *:not(.mwm):not(.mhdr):not(.mstrip):not(.mbot):not(.mpageno) { zoom: calc(var(--fit, 1) * 0.82) !important; }
-}

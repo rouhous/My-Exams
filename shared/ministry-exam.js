@@ -2809,7 +2809,7 @@ function measureFit(mount) {
       const doc = f.contentDocument, outs = [...doc.querySelectorAll('.msheet')];
       const furniture = el => /\b(mwm|mhdr|mstrip|mbot|mpageno)\b/.test(el.className);
       outs.forEach((s, i) => {
-        const limit = s.clientHeight - 125;
+        const limit = Math.min(s.clientHeight, 960) - (/grade=10/.test(location.search) ? 125 : 190) - (s.querySelector('.mqr') ? 115 : 0); /* sized for Letter, the shorter page */
         const pt = parseFloat(doc.defaultView.getComputedStyle(s).paddingTop) || 0;
         const bottom = () => { let b = 0; const top = s.getBoundingClientRect().top;
           [...s.children].filter(c => !furniture(c)).forEach(c => { const r = c.getBoundingClientRect();
@@ -2821,7 +2821,20 @@ function measureFit(mount) {
           k = Math.max(0.55, Math.floor(k * (limit - pt) / (b - pt) * 100) / 100 - 0.005);
           s.style.setProperty('--fit', String(k));
         }
-        if (k < 1 && sheets[i]) sheets[i].style.setProperty('--fit', String(k));
+        /* readability: a short sheet is enlarged to fill the page (zoom keeps wrapping, so height grows in proportion) */
+        if (k === 1 && !/\bmcover\b/.test(s.className)) {
+          const b0 = bottom();
+          if (b0 > pt && b0 < limit) {
+            let g = Math.min(1.4, Math.floor((limit - pt) / (b0 - pt) * 0.78 * 100) / 100);
+            if (g > 1.02) {
+              s.style.setProperty('--fit', String(g));
+              for (let n = 0; n < 6 && bottom() > limit && g > 1; n++) { g = Math.max(1, Math.round((g - 0.04) * 100) / 100); s.style.setProperty('--fit', String(g)); }
+              k = g;
+            }
+          }
+        }
+        if (k < 1) k = Math.max(0.5, Math.floor(k * 0.86 * 100) / 100); /* the printed page runs a little taller than this hidden frame */
+        if (k !== 1 && sheets[i]) sheets[i].style.setProperty('--fit', String(k));
       });
     } catch (e) { /* printing still works without the fit */ }
     setTimeout(() => f.remove(), 0);
