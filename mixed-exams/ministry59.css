@@ -125,3 +125,10 @@ body.mm .exam-part h2 small{margin-left:12px;white-space:nowrap}
  body.mm #listening1 .question{margin:0 0 2px!important;line-height:1.15!important}
  body.mm #listening1 .image-options b,body.mm #listening1 .image-options span{line-height:1.1!important}
 }
+/* v97 print readability: sections that leave much of the page empty are enlarged (zoom keeps wrapping, blocks stay unbreakable). */
+@media print{
+ body.mm #grammarvocabulary{zoom:1.08}
+ body.mm:has(#grammarvocabulary) #reading1{zoom:1.12}
+ body.mm:has(#grammarvocabulary) #reading2 .exam-dual-grid>.exam-dual-panel:nth-child(1){zoom:1.18}
+ body.mm:has(#grammarvocabulary) #reading2 .exam-dual-grid>.exam-dual-panel:nth-child(2){zoom:1.12}
+}
