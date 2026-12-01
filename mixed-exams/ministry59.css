@@ -118,3 +118,10 @@ body.mm .exam-part h2 small{margin-left:12px;white-space:nowrap}
  body.mm #listening1 .question{margin:0 0 4px!important}
  body.mm #listening1 .listen-qr{margin:4px 0!important}
 }
+@media print{
+ body.mm #listening1 .image-options img,body.mm #listening1 .answer-grid img,body.mm #listening1 figure>img{width:16mm!important;height:16mm!important}
+ body.mm #listening1 .listen-qr{padding:3px 8px!important;margin:3px 0!important}
+ body.mm #listening1 .listen-qr img,body.mm #listening1 .listen-qr canvas,body.mm #listening1 .listen-qr svg{width:14mm!important;height:14mm!important}
+ body.mm #listening1 .question{margin:0 0 2px!important;line-height:1.15!important}
+ body.mm #listening1 .image-options b,body.mm #listening1 .image-options span{line-height:1.1!important}
+}
