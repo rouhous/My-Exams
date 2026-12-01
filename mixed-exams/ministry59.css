@@ -97,3 +97,24 @@ body.mm .word-box,body.mm textarea,body.mm .story-pics{box-sizing:border-box;max
 @media print{body.mm textarea{width:100%!important}}
 @media print{body.mm #paper>.exam-part{padding-right:4px!important;box-sizing:border-box}}
 body.mm .exam-part h2 small{margin-left:12px;white-space:nowrap}
+/* v94 print: option pictures have a fixed size, so pagination does not depend on when images finish loading; smaller cover; unbreakable question blocks. */
+@media print{
+ body.mm .image-options img,body.mm .image-options figure img,body.mm .answer-grid img,body.mm figure>img{width:20mm!important;height:20mm!important;max-height:none!important;max-width:none!important;object-fit:contain;display:block;margin:0 auto}
+ body.mm .image-options{break-inside:avoid;page-break-inside:avoid}
+ body.mm .question,body.mm .question>*{break-inside:avoid;page-break-inside:avoid}
+ body.mm .question>.minstr,body.mm .question>p:first-child{break-after:avoid;page-break-after:avoid}
+ body.mm .paper-cover{padding-top:10px!important}
+ body.mm .paper-cover .cover-title{margin:0 0 8px}
+ body.mm .paper-cover .cover-title h2{font-size:22px}body.mm .paper-cover .cover-title h3{font-size:19px;margin:0 0 4px}body.mm .paper-cover .cover-title p{font-size:14px;margin:1px 0}
+ body.mm .paper-cover .cover-fields{margin:8px 0;gap:6px 18px}body.mm .paper-cover .cover-fields dd{height:20px}
+ body.mm .paper-cover .cover-note{margin:8px 0 2px}body.mm .paper-cover .cover-time{margin:2px 0 8px}
+ body.mm .paper-cover .cover-marks th,body.mm .paper-cover .cover-marks td{padding:4px 5px}
+ body.mm .paper-cover{break-inside:avoid;page-break-inside:avoid}
+}
+@media print{
+ body.mm #reading2 .exam-dual-grid>.exam-dual-panel:nth-child(2){break-before:page;page-break-before:always}
+}
+@media print{
+ body.mm #listening1 .question{margin:0 0 4px!important}
+ body.mm #listening1 .listen-qr{margin:4px 0!important}
+}
