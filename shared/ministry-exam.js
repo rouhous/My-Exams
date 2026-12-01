@@ -2809,7 +2809,7 @@ function measureFit(mount) {
       const doc = f.contentDocument, outs = [...doc.querySelectorAll('.msheet')];
       const furniture = el => /\b(mwm|mhdr|mstrip|mbot|mpageno)\b/.test(el.className);
       outs.forEach((s, i) => {
-        const limit = s.clientHeight - 44;
+        const limit = s.clientHeight - 125;
         const pt = parseFloat(doc.defaultView.getComputedStyle(s).paddingTop) || 0;
         const bottom = () => { let b = 0; const top = s.getBoundingClientRect().top;
           [...s.children].filter(c => !furniture(c)).forEach(c => { const r = c.getBoundingClientRect();

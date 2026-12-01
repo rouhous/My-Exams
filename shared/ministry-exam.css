@@ -304,3 +304,16 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
   .wbox .wl i { border-bottom: 1px solid #444; }
   .mqr, .wbox .wl, .wbox .wl i { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* v93 print: sheets flow instead of being clipped. A sheet that is longer than one page continues on the next page. */
+@media print {
+  .msheet { height: auto !important; min-height: 0 !important; overflow: visible !important; padding-bottom: 40px !important; position: relative; }
+  .msheet .mpageno { bottom: 14px; }
+  .msheet .q, .msheet .mq, .msheet .mchart, .msheet figure, .msheet .mtf, .msheet table, .msheet .mqr, .msheet .wbox { break-inside: avoid; page-break-inside: avoid; }
+  .msheet h2, .msheet h3, .msheet .minstr, .msheet .mpart { break-after: avoid; page-break-after: avoid; }
+  select.mmatch { -webkit-appearance: none; appearance: none; border: 0; border-bottom: 1.5px solid #000; border-radius: 0; background: none; color: transparent; width: 180px; min-height: 20px; }
+  .mex-ai-panel, [class*="ai-panel"], .mwc, [id$="-words"] { display: none !important; }
+}
+@media print {
+  .msheet:not(.mcover) > *:not(.mwm):not(.mhdr):not(.mstrip):not(.mbot):not(.mpageno) { zoom: calc(var(--fit, 1) * 0.82) !important; }
+}
