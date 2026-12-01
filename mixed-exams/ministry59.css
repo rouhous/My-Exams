@@ -96,3 +96,4 @@ body.mm .word-box{border:1.5px solid #000;padding:8px 12px;margin:8px 0 10px;fon
 body.mm .word-box,body.mm textarea,body.mm .story-pics{box-sizing:border-box;max-width:100%}
 @media print{body.mm textarea{width:100%!important}}
 @media print{body.mm #paper>.exam-part{padding-right:4px!important;box-sizing:border-box}}
+body.mm .exam-part h2 small{margin-left:12px;white-space:nowrap}
