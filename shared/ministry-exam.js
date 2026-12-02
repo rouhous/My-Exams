@@ -2965,6 +2965,21 @@ function start(cfg) {
       }
     }
 
+    const fullReview = [];
+    if (cfg.mode !== 'skill' && g.MyExamsLearning) {
+      for (const { id, key, q } of questions) {
+        if (!Array.isArray(q.options) || !q.options.length) continue;
+        const sel = mount.querySelector('select[name="' + id + '"]');
+        const chk = mount.querySelector('input[name="' + id + '"]:checked');
+        const val = sel ? sel.value : chk ? chk.value : '';
+        if (val !== '' && Number(val) === q.answer) continue;
+        try {
+          const part = cfg.sections[key] || {};
+          fullReview.push('<section class="mrev"><h3>' + esc(NAMES[key]) + ' · ' + esc(q.stem) + '</h3>' + (val === '' ? '<p dir="rtl" lang="ar">لم تُجب عن هذا السؤال.</p>' : '') +
+            g.MyExamsLearning.feedback(q, { skill: key, passage: part.passage, script: part.script || part.transcript }, false) + '</section>');
+        } catch (e) { /* score still shows */ }
+      }
+    }
     if (cfg.mode === 'skill' && g.MyExamsLearning) {
       for (const { id, key, q } of questions) {
         const input = mount.querySelector('input[name="' + id + '"]:checked') || mount.querySelector('input[name="' + id + '"]');
@@ -2997,6 +3012,7 @@ function start(cfg) {
         '<p>' + manual + ' unmatched answers and ' + writings.length + ' writing tasks require teacher review. <b>No total 70-mark examination grade is assigned automatically.</b></p>' +
         (writings.length ? '<p>' + writings.map(esc).join(' · ') + '</p>' : '');
     }
+    if (fullReview.length) rh += '<h3 dir="rtl" lang="ar">مراجعة الإجابات الخاطئة (' + fullReview.length + ')</h3>' + fullReview.join('');
     rh += (rows.length ? '<details><summary>Answer key and teacher-review checklist</summary><ol>' + rows.join('') + '</ol></details>' : '');
 
     const resSheet = sheet(rh, null, 'left', 'mresults');
