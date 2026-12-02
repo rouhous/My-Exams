@@ -106,11 +106,11 @@
   function renderWriting(task) {
     const figures = [...(task.survey || []), ...(task.chart ? [task.chart] : [])];
     const charts = figures.map(c => window.MyExamsCharts.render(c)).join('');
-    const facts = task.facts ? '<ul>' + task.facts.map(x => '<li>' + escape(x) + '</li>').join('') + '</ul>' : '';
+    const facts = task.facts ? (task.title ? '<div class="fact-box"><b class="fact-title">' + escape(task.title) + '</b><ul>' : '<ul>') + task.facts.map(x => '<li>' + escape(x) + '</li>').join('') + (task.title ? '</ul></div>' : '</ul>') : '';
     const imgs = (task.images || []).map((src, i) => '<img class="stem-image" src="' + file(src) + '" alt="Writing picture ' + (i + 1) + '">').join('');
     const images = (imgs ? '<div class="story-pics">' + imgs + '</div>' : '') + (task.wordBox ? '<div class="word-box"><b>Useful words:</b> ' + task.wordBox.map(escape).join(' &nbsp;·&nbsp; ') + '</div>' : '');
     return '<div class="writing-task" data-unit="' + task.unit + '">' + charts + facts + images +
-      '<p class="prompt">' + escape(task.prompt) + '</p><textarea name="' + task.key + '" data-writing data-min-words="' +
+      '<p class="prompt">' + escape(task.prompt) + '</p>' + (task.starter ? '<p class="starter">' + escape(task.starter) + '</p>' : '') + '<textarea name="' + task.key + '" data-writing data-min-words="' +
       escape(task.minWords || '') + '" aria-label="Write your answer"></textarea><p id="' + task.key + '-words"></p></div>';
   }
 
