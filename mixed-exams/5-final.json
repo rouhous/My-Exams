@@ -1,0 +1,416 @@
+{
+ "grade": 5,
+ "minutes": 90,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 1,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/boat.webp",
+      "grades5-6/images/apple.webp",
+      "grades5-6/images/cup.webp",
+      "grades5-6/images/moon.webp",
+      "grades5-6/images/piano.webp",
+      "grades5-6/images/camera.webp"
+     ],
+     "audio": "grades5-6/audio-natural/g5-final-listening1.mp3",
+     "script": "",
+     "timing": {
+      "intro": [
+       0,
+       12.6
+      ],
+      "repeat": [
+       72.168,
+       74.04
+      ],
+      "items": [
+       [
+        15.168,
+        25.032
+       ],
+       [
+        27.6,
+        38.112
+       ],
+       [
+        40.68,
+        47.904
+       ],
+       [
+        50.472,
+        57.984
+       ],
+       [
+        60.552,
+        69.6
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "stem": "Text 1",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/moon.webp",
+       "script": "Look at the sky tonight. The moon is big and bright, and I can see it from my window."
+      },
+      {
+       "stem": "Text 2",
+       "answer": 5,
+       "kind": "short",
+       "target": "grades5-6/images/camera.webp",
+       "script": "My grandfather has an old camera. He took photographs of our village when he was young."
+      },
+      {
+       "stem": "Text 3",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/apple.webp",
+       "script": "I bought a red apple and some bread from the shop near my house."
+      },
+      {
+       "stem": "Text 4",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/piano.webp",
+       "script": "My friend Salma plays the piano at the school concert tomorrow."
+      },
+      {
+       "stem": "Text 5",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/boat.webp",
+       "script": "My uncle has a small boat. We go fishing on it every summer."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "grades5-6/audio-natural/g5-final-listening2.mp3",
+     "script": "Interviewer: Welcome to Weekend Club. Where will you go on Friday, Khalid? Khalid: To the science museum. Interviewer: How will you get there? Khalid: By bus with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will you meet there? Khalid: A guide who explains old machines. Interviewer: When will you come back? Khalid: Before five o'clock.",
+     "questions": [
+      {
+       "stem": "Where will Khalid go?",
+       "options": [
+        "To the beach",
+        "To the park",
+        "To the science museum"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      },
+      {
+       "stem": "How will he get there?",
+       "options": [
+        "By bus",
+        "By car",
+        "By boat"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "What will he take?",
+       "options": [
+        "A football",
+        "A notebook and water",
+        "A camera"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "Who will he meet?",
+       "options": [
+        "A doctor",
+        "A farmer",
+        "A guide"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      },
+      {
+       "stem": "When will he come back?",
+       "options": [
+        "At noon",
+        "Before five o'clock",
+        "After seven"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "grid": "words",
+     "options": [
+      "moon",
+      "bridge",
+      "apple",
+      "library",
+      "robot",
+      "cup"
+     ],
+     "questions": [
+      {
+       "stem": "Picture 1",
+       "answer": 4,
+       "kind": "short",
+       "picture": "grades5-6/images/robot.webp",
+       "target": "robot",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «robot»؛ آلة تقوم ببعض الأعمال بدلاً من الإنسان. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "روبوت"
+      },
+      {
+       "stem": "Picture 2",
+       "answer": 1,
+       "kind": "short",
+       "picture": "grades5-6/images/bridge.webp",
+       "target": "bridge",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «bridge»؛ نعبر به فوق النهر أو الطريق. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "جسر"
+      },
+      {
+       "stem": "Picture 3",
+       "answer": 2,
+       "kind": "short",
+       "picture": "grades5-6/images/apple.webp",
+       "target": "apple",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «apple»؛ فاكهة نأكلها وتكون غالباً حمراء أو خضراء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "تفاحة"
+      },
+      {
+       "stem": "Picture 4",
+       "answer": 0,
+       "kind": "short",
+       "picture": "grades5-6/images/moon.webp",
+       "target": "moon",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «moon»؛ يظهر في السماء ليلاً. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "قمر"
+      },
+      {
+       "stem": "Picture 5",
+       "answer": 3,
+       "kind": "short",
+       "picture": "grades5-6/images/library.webp",
+       "target": "library",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «library»؛ مكان نستعير منه الكتب ونقرأ فيه. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "مكتبة"
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "My brother is ____ than me.",
+       "options": [
+        "tall",
+        "taller",
+        "tallest"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "comparative",
+       "topicType": "grammar",
+       "explanationAr": "نقارن بين شخصين (than)؛ لذلك نضيف er إلى الصفة القصيرة: taller.",
+       "ruleAr": "نقارن بين شخصين (than)؛ لذلك نضيف er إلى الصفة القصيرة: taller."
+      },
+      {
+       "stem": "Yesterday we ____ to the park by bus.",
+       "options": [
+        "go",
+        "went",
+        "going"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "past-simple",
+       "topicType": "grammar",
+       "explanationAr": "Yesterday تدل على الماضي؛ والماضي من go هو went.",
+       "ruleAr": "Yesterday تدل على الماضي؛ والماضي من go هو went."
+      },
+      {
+       "stem": "I think it ____ rain tomorrow.",
+       "options": [
+        "will",
+        "was",
+        "does"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "future-will",
+       "topicType": "grammar",
+       "explanationAr": "tomorrow تدل على المستقبل؛ نستخدم will مع الفعل في صيغته الأصلية: will rain.",
+       "ruleAr": "tomorrow تدل على المستقبل؛ نستخدم will مع الفعل في صيغته الأصلية: will rain."
+      },
+      {
+       "stem": "This is the girl ____ won the race.",
+       "options": [
+        "who",
+        "which",
+        "where"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "relative-clause",
+       "topicType": "grammar",
+       "explanationAr": "نستخدم who للإشارة إلى شخص (the girl).",
+       "ruleAr": "نستخدم who للإشارة إلى شخص (the girl)."
+      },
+      {
+       "stem": "When I was young, I ____ swim, but now I can.",
+       "options": [
+        "can't",
+        "couldn't",
+        "won't"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "could-couldn't",
+       "topicType": "grammar",
+       "explanationAr": "When I was young تشير إلى الماضي؛ والنفي في الماضي لـ can هو couldn't.",
+       "ruleAr": "When I was young تشير إلى الماضي؛ والنفي في الماضي لـ can هو couldn't."
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/market.webp",
+      "grades5-6/images/boat.webp",
+      "grades5-6/images/bus.webp",
+      "grades5-6/images/telescope.webp",
+      "grades5-6/images/cake.webp"
+     ],
+     "questions": [
+      {
+       "stem": "The children went to the town by bus.",
+       "answer": 2,
+       "kind": "short",
+       "target": "grades5-6/images/bus.webp"
+      },
+      {
+       "stem": "Mum baked a cake for my brother's birthday.",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/cake.webp"
+      },
+      {
+       "stem": "We looked at the stars through a telescope.",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/telescope.webp"
+      },
+      {
+       "stem": "Grandfather buys fresh fish from the market.",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/market.webp"
+      },
+      {
+       "stem": "The fishermen sailed out in a small boat.",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/boat.webp"
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 5,
+     "passage": "Last Friday, our class visited the science museum in Muscat. We went by bus and arrived at nine o'clock. First, a guide showed us an old clock that was made two hundred years ago. Then we watched a short film about space. Layla asked the guide a question about the Moon, and he answered it with a model. At noon we had lunch in the garden outside. I took photographs with my father's camera, but I forgot to bring a notebook. In the end, everyone wanted to come back next year.",
+     "questions": [
+      {
+       "stem": "The class went to the museum by bus.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The old clock was made fifty years ago.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The film was about animals.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Layla asked about the Moon.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The writer brought a notebook.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "Look at the three pictures. Write a story of at least 40 words about a girl who goes to the park to fly her kite. Say what happened first, next and finally.",
+     "minWords": 40,
+     "images": [
+      "grades5-6/images/park.webp",
+      "grades5-6/images/kite.webp",
+      "grades5-6/images/cake.webp"
+     ],
+     "wordBox": [
+      "park",
+      "kite",
+      "windy",
+      "picnic",
+      "happy"
+     ]
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "prompt": "Write an email to a friend about your last weekend. Say where you went, who you were with, what you did and how you felt. Write at least 40 words.",
+     "minWords": 40,
+     "images": []
+    }
+   ]
+  }
+ ]
+}
