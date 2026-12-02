@@ -1,0 +1,626 @@
+{
+ "grade": 12,
+ "minutes": 180,
+ "marks": 70,
+ "units": [
+  {
+   "unit": 5,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 7,
+     "audio": "mixed-exams/audio/final-12-core-listening1.mp3",
+     "script": "Presenter: This morning I am talking to Hamed, a Grade Twelve student who spent his summer working in a hotel in Salalah during the khareef season. Hamed, how did you get the job?\nHamed: My school has a partnership with three hotels. Twenty students applied, and six of us were chosen after interviews.\nPresenter: What was the interview like?\nHamed: Surprisingly friendly. The manager asked me one difficult question: what would I do if an angry guest shouted at me?\nPresenter: And what did you answer?\nHamed: That I would listen first, and apologise before explaining. She told me later that this answer got me the job.\nPresenter: What was your job at the hotel?\nHamed: I started at the reception desk, checking in guests. After two weeks, they moved me to the restaurant for the breakfast shift.\nPresenter: Which did you prefer?\nHamed: The restaurant, strangely. It was busier, but the guests were happier in the morning, especially before their coffee!\nPresenter: What was the hardest thing you had to learn?\nHamed: The computer system, without a doubt. Every booking, every room change, every complaint goes into it. One wrong click and a family has no room.\nPresenter: Did that ever happen?\nHamed: Once, to me. A guest arrived at midnight, and I had accidentally cancelled his reservation that afternoon.\nPresenter: Oh no. What did you do?\nHamed: I told the truth immediately, and my supervisor found him a better room at the same price. He left a good review, amazingly.\nPresenter: What did the khareef season teach you about tourists?\nHamed: That they forgive mistakes, but they never forgive dishonesty.\nPresenter: Would you work in tourism again?\nHamed: Definitely. I am applying to study hospitality management next year.\nPresenter: Hamed, thank you, and good luck.\nHamed: Thank you.",
+     "questions": [
+      {
+       "stem": "Hamed worked in Salalah during ____________.",
+       "options": [
+        "the winter",
+        "the khareef season",
+        "the exam period"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "working in a hotel in Salalah during the khareef season"
+      },
+      {
+       "stem": "How many students were chosen for the hotel jobs?",
+       "options": [
+        "six",
+        "twenty",
+        "three"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "Twenty students applied, and six of us were chosen after interviews."
+      },
+      {
+       "stem": "In the interview, Hamed was asked about ____________.",
+       "options": [
+        "his computer skills",
+        "an angry guest",
+        "his English"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "what would I do if an angry guest shouted at me?"
+      },
+      {
+       "stem": "Hamed started his job ____________.",
+       "options": [
+        "in the restaurant",
+        "at the reception desk",
+        "in the kitchen"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "I started at the reception desk, checking in guests."
+      },
+      {
+       "stem": "Hamed preferred the restaurant because the guests were ____________.",
+       "options": [
+        "quieter",
+        "happier",
+        "richer"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "It was busier, but the guests were happier in the morning"
+      },
+      {
+       "stem": "The hardest thing to learn was ____________.",
+       "options": [
+        "the computer system",
+        "the breakfast menu",
+        "speaking politely"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "The computer system, without a doubt."
+      },
+      {
+       "stem": "The angry guest at midnight left ____________.",
+       "options": [
+        "a complaint",
+        "without a room",
+        "a good review"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "He left a good review, amazingly."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 8,
+     "audio": "mixed-exams/audio/final-12-core-listening2.mp3",
+     "script": "Part One\nMy name is Mariam. Last month, our class organised a Consumer Rights Day at school, and it taught us more about shopping than twelve years of buying things ever did.\nThe idea began with a bad purchase. Our classmate Bilal bought expensive headphones online, and they stopped working after two days. The shop refused to refund them. Bilal felt helpless, so our teacher suggested we learn what the law actually says.\nWe invited an inspector from the Consumer Protection Authority, and her talk shocked us. We learned that every buyer has the right to a clear receipt, that shops must show prices including tax, and that a damaged product can be returned within fifteen days. The inspector also explained that advertisements must not lie: if a poster says \"half price\", the product really was sold at the full price before.\nPart Two\nAfter the talk, we built a \"complaint clinic\" in the school hall. Students brought real problems: a phone with a cracked screen, a football that lost its air in a week, a jacket whose zip broke immediately. We helped them write polite but firm complaint letters, and we practised the conversations they needed in shops.\nThe results surprised everyone. The phone was repaired for free. The football was replaced. The jacket was refunded. Only one shop refused to answer, and the Authority promised to contact it.\nOur head teacher now wants every grade to learn these rights. Bilal says the day changed him forever. \"I used to think complaining was rude,\" he told us. \"Now I know that accepting bad service is worse.\" As for his headphones, the shop sent him new ones, and an apology.",
+     "questions": [
+      {
+       "stem": "What did Bilal buy online?",
+       "answer": "headphones",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "headphones",
+        "expensive headphones"
+       ],
+       "evidence": "Our classmate Bilal bought expensive headphones online"
+      },
+      {
+       "stem": "Who did the class invite to speak?",
+       "answer": "an inspector",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "an inspector",
+        "an inspector from the Consumer Protection Authority"
+       ],
+       "evidence": "We invited an inspector from the Consumer Protection Authority"
+      },
+      {
+       "stem": "Within how many days can a damaged product be returned?",
+       "answer": "fifteen days",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "fifteen days",
+        "15 days"
+       ],
+       "evidence": "a damaged product can be returned within fifteen days"
+      },
+      {
+       "stem": "Where was the complaint clinic?",
+       "answer": "in the school hall",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "in the school hall",
+        "the school hall"
+       ],
+       "evidence": "we built a \"complaint clinic\" in the school hall"
+      },
+      {
+       "stem": "Bilal's headphones stopped working after a week.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "they stopped working after two days"
+      },
+      {
+       "stem": "Shops must show prices including tax.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "shops must show prices including tax"
+      },
+      {
+       "stem": "All the shops solved the students' problems.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Only one shop refused to answer"
+      },
+      {
+       "stem": "The head teacher wants every grade to learn consumer rights.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "Our head teacher now wants every grade to learn these rights."
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "By the time we arrived, the shop _____ .",
+       "options": [
+        "had closed",
+        "has closed"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "نستخدم الماضي التام (had closed) للفعل الأقدم بين فعلين في الماضي.",
+       "category": "grammar"
+      },
+      {
+       "stem": "The tickets _____ online last week.",
+       "options": [
+        "were bought",
+        "bought"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "نستخدم المبني للمجهول في الماضي: were bought، لأن الفعل وقع على التذاكر.",
+       "category": "grammar"
+      },
+      {
+       "stem": "You _____ book early; the hotel is full in khareef.",
+       "options": [
+        "should",
+        "would"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "should تعني ينبغي للنصيحة: You should book early.",
+       "category": "grammar"
+      },
+      {
+       "stem": "Sara: I _____ for the bus when it started to rain.",
+       "options": [
+        "was waiting",
+        "waited"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "نستخدم الماضي المستمر (was waiting) لفعل طويل قطعه فعل قصير (started).",
+       "category": "grammar"
+      },
+      {
+       "stem": "If I save enough money, I _____ to Salalah this summer.",
+       "options": [
+        "will travel",
+        "would travel"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "في الشرطية الأولى: If + مضارع بسيط، والجواب will + المصدر: will travel.",
+       "category": "grammar"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "The shop gave me a full _____ when I returned the broken watch.",
+       "options": [
+        "refund",
+        "receipt",
+        "discount"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "استرداد المال",
+       "explanationAr": "refund تعني استرداد المبلغ المدفوع.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "Our first _____ at university starts at eight in the morning.",
+       "options": [
+        "lecture",
+        "holiday",
+        "meal"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "محاضرة",
+       "explanationAr": "lecture تعني محاضرة جامعية.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "The bus _____ to the airport has doubled this year.",
+       "options": [
+        "fare",
+        "seat",
+        "driver"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "الأجرة",
+       "explanationAr": "fare تعني أجرة المواصلات.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "The hotel _____ asked for a room with a sea view.",
+       "options": [
+        "guest",
+        "owner",
+        "chef"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "النزيل",
+       "explanationAr": "guest تعني النزيل في الفندق.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "Because of the fog, there was a long _____ at the airport.",
+       "options": [
+        "delay",
+        "flight",
+        "queue"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "تأخير",
+       "explanationAr": "delay تعني تأخير.",
+       "category": "vocabulary"
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 7,
+     "questions": [
+      {
+       "stem": "The book sale lasts for three days.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "this Thursday only",
+       "passage": "Notice: The school library holds its annual book sale this Thursday only, from 9.00 to 1.00. All books cost between one and three rials. Bring a bag for your books."
+      },
+      {
+       "stem": "Passengers must show a printed ticket.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "a printed copy is no longer necessary",
+       "passage": "Travel update: From next month, intercity bus passengers can show their ticket on their phone; a printed copy is no longer necessary. Please arrive at the station twenty minutes before departure."
+      },
+      {
+       "stem": "The hotel apologised for the noise.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "We are very sorry that the building work disturbed your sleep.",
+       "passage": "Dear guest, thank you for your message. We are very sorry that the building work disturbed your sleep. The work ends this week. We have moved you to a quiet room on the top floor at no extra cost."
+      },
+      {
+       "stem": "Students can register for the course online.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "Students may register online",
+       "passage": "University preparation course: Registration for the autumn course opens on Sunday. Students may register online or visit the admissions office between 8.00 and 2.00. Bring your school report and one photograph."
+      },
+      {
+       "stem": "The flight leaves earlier than planned.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "departure is delayed by ninety minutes",
+       "passage": "Important message for passengers on flight WY612 to Salalah: because of strong winds, departure is delayed by ninety minutes. The new departure time is 19.30. Dinner will be served on board."
+      },
+      {
+       "stem": "Members get a discount every day.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "every Friday",
+       "passage": "From the City Sports Club: Members receive a twenty per cent discount on swimming lessons every Friday. Please show your membership card at the reception desk."
+      },
+      {
+       "stem": "The café is closed on public holidays.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "closed on all public holidays",
+       "passage": "Notice to customers: Our café will be closed on all public holidays this year. We are open every other day from 7.00 in the morning until 11.00 at night. Thank you for your understanding."
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 8,
+     "passage": "Should every student take a gap year before university?\n\nIn many countries, the year between school and university has become a tradition. Students work, travel or volunteer, and return to their studies a year older. Supporters say this year is precious. A student who has worked in a shop understands money differently. A student who has volunteered in a hospital knows why she wants to study medicine. Universities, supporters add, welcome gap-year students because they arrive more mature, more organised and clearer about their goals. Some research even suggests they get better marks.\n\nOpponents see the matter differently. A gap year, they argue, is a gap in learning. Mathematics and languages fade quickly when they are not used, and some students never return to their books at all. There is also the question of money. Travel programmes can cost thousands of rials, which turns the gap year into a privilege for rich families. A student who needs to earn money for university, opponents say, gains nothing from a year of expensive adventures.\n\nPerhaps the wisest voices belong to the gap-year students themselves. Many say the year taught them things no classroom could: how to speak to strangers, how to solve problems alone, how to fail and continue. But they also admit that the year succeeded only because it had a plan. A year of work, service or careful travel changed them. A year of simply waiting, they agree, would have changed nothing.\n\nSo the real question may not be whether to take a gap year, but what to do with it. A planned year can open doors. An empty one is just twelve months older.",
+     "questions": [
+      {
+       "stem": "Supporters say universities welcome gap-year students because they are more ____________.",
+       "options": [
+        "wealthy",
+        "mature",
+        "relaxed"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "they arrive more mature, more organised and clearer about their goals"
+      },
+      {
+       "stem": "Opponents say mathematics and languages fade ____________.",
+       "options": [
+        "slowly",
+        "quickly",
+        "never"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Mathematics and languages fade quickly when they are not used"
+      },
+      {
+       "stem": "Travel programmes can cost ____________.",
+       "options": [
+        "nothing",
+        "thousands of rials",
+        "a few rials"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Travel programmes can cost thousands of rials"
+      },
+      {
+       "stem": "Opponents call the gap year a privilege for ____________ families.",
+       "options": [
+        "large",
+        "poor",
+        "rich"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "turns the gap year into a privilege for rich families"
+      },
+      {
+       "stem": "Gap-year students say the year succeeded only because it had ____________.",
+       "options": [
+        "a plan",
+        "money",
+        "travel"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "the year succeeded only because it had a plan"
+      },
+      {
+       "stem": "Students learned how to speak to ____________.",
+       "options": [
+        "teachers",
+        "strangers",
+        "managers"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "how to speak to strangers, how to solve problems alone"
+      },
+      {
+       "stem": "The writer concludes that an empty gap year is just ____________.",
+       "options": [
+        "twelve months older",
+        "a wasted dream",
+        "a good rest"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "An empty one is just twelve months older."
+      },
+      {
+       "stem": "Supporters mention that a student who worked in a shop understands ____________ differently.",
+       "options": [
+        "people",
+        "money",
+        "study"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "A student who has worked in a shop understands money differently."
+      }
+     ]
+    },
+    {
+     "key": "reading3",
+     "marks": 10,
+     "passage": "Khalid's flight to Muscat was at six in the morning, which meant the airport bus left his town at three. His mother offered to drive him, but he refused politely. He was eighteen, accepted at the university of his dreams, and he wanted to begin his new life by managing the journey alone.\n\nAt the bus station, an elderly man sat beside him on the bench. \"First time travelling alone?\" the man asked, smiling. Khalid admitted that it was. The man, whose name was Salim, was a retired pilot. For the next three hours, as the bus moved through the dark mountains, Salim told stories about airports, storms and the kindness of strangers in strange cities.\n\nWhen the bus stopped for a break, Khalid bought two coffees and offered one to Salim. They talked about engineering, the subject Khalid would study. Salim listened seriously to the young man's plans and said something Khalid wrote in his notebook later: \"Travel teaches you that the world is larger than your fears.\"\n\nAt the airport, Salim helped Khalid find the right check-in desk and then shook his hand. \"You will do well,\" he said, \"because you ask good questions.\" Khalid watched the old man walk away and realised he had forgotten to ask where Salim was travelling to.\n\nDuring the flight, Khalid thought about the conversation. University suddenly seemed less frightening. If a three-hour bus ride could bring a friend, what could four years bring?\n\nYears later, after graduating as an engineer, Khalid still keeps the notebook. On its first page are the pilot's words, and under them Khalid added his own: \"Say yes to conversations. They are the cheapest education in the world.\" He tells this story to every student he meets who is afraid of the first journey.",
+     "questions": [
+      {
+       "stem": "What time was Khalid's flight?",
+       "answer": "six in the morning",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "six in the morning",
+        "at six",
+        "6 am",
+        "six"
+       ],
+       "evidence": "Khalid's flight to Muscat was at six in the morning"
+      },
+      {
+       "stem": "What did Khalid's mother offer to do?",
+       "answer": "drive him",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "drive him",
+        "to drive him"
+       ],
+       "evidence": "His mother offered to drive him"
+      },
+      {
+       "stem": "What was Salim's job before he retired?",
+       "answer": "pilot",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "pilot",
+        "a pilot",
+        "a retired pilot"
+       ],
+       "evidence": "The man, whose name was Salim, was a retired pilot."
+      },
+      {
+       "stem": "What subject will Khalid study?",
+       "answer": "engineering",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "engineering"
+       ],
+       "evidence": "They talked about engineering, the subject Khalid would study."
+      },
+      {
+       "stem": "What did Khalid forget to ask Salim?",
+       "answer": "where he was travelling to",
+       "maxWords": 5,
+       "kind": "short",
+       "answers": [
+        "where he was travelling to",
+        "where Salim was travelling to"
+       ],
+       "evidence": "he had forgotten to ask where Salim was travelling to."
+      },
+      {
+       "stem": "How long will Khalid's university course take?",
+       "answer": "four years",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "four years",
+        "4 years"
+       ],
+       "evidence": "what could four years bring?"
+      },
+      {
+       "stem": "Khalid accepted his mother's offer to drive him.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "His mother offered to drive him, but he refused politely."
+      },
+      {
+       "stem": "The bus journey took three hours.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "For the next three hours, as the bus moved through the dark mountains"
+      },
+      {
+       "stem": "Salim paid for the coffees.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Khalid bought two coffees and offered one to Salim."
+      },
+      {
+       "stem": "Khalid tells his story to students who fear their first journey.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "He tells this story to every student he meets who is afraid of the first journey."
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 10,
+     "prompt": "Many students read online reviews before buying a product, while others trust advertisements or friends' advice. Evaluate the benefits and drawbacks of online reviews, and explain how students can shop wisely. Write at least 100 words.",
+     "minWords": 100
+    },
+    {
+     "key": "writing2",
+     "marks": 10,
+     "prompt": "Write a story of at least 100 words beginning: 'When the receptionist said there was no reservation in my name, I felt my face go hot.' Describe what happened, how you solved the problem and what you learned.",
+     "minWords": 100
+    }
+   ]
+  }
+ ]
+}

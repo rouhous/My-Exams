@@ -1,0 +1,507 @@
+{
+ "grade": 11,
+ "minutes": 150,
+ "marks": 60,
+ "units": [
+  {
+   "unit": 5,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 10,
+     "audio": "mixed-exams/audio/final-11-elective-listening1.mp3",
+     "script": "Interviewer: Welcome to our school careers programme. Today we meet Rashid Al Amri, who left this school eight years ago and is now one of Oman's best-known young chefs. Rashid, welcome.\nRashid: Thank you. It is strange to sit here again. I used to fail my exams in this room!\nInterviewer: Did you always want to cook?\nRashid: Always. My grandmother taught me. She could make twenty dishes from the same five ingredients.\nInterviewer: So why did you study engineering first?\nRashid: My father believed cooking was a hobby, not a job. I studied for two years, and I was miserable.\nInterviewer: What changed his mind?\nRashid: A food festival in Muscat. I cooked my grandmother's shuwa, and a hotel offered me a job the same evening.\nInterviewer: Was it easy to become famous?\nRashid: Fame came slowly, then suddenly. For three years, almost nobody watched my videos. Then one video about Omani bread was shared by a food writer, and everything changed.\nInterviewer: How many followers do you have now?\nRashid: About half a million. But I still answer students' messages myself, because people answered mine when I was starting.\nInterviewer: What is the hardest part of your job?\nRashid: The hours. Chefs work when other people celebrate: weekends, holidays, evenings.\nInterviewer: And the best part?\nRashid: Watching an old person taste a dish and remember their childhood. That is worth more than any prize.\nInterviewer: What advice do you have for our students?\nRashid: Learn from the old cooks before their recipes disappear. And do not chase fame. Chase skill. Fame follows skill, never the other way round.\nInterviewer: Rashid Al Amri, thank you very much.\nRashid: My pleasure. Come to the restaurant, all of you. The first meal is on me.",
+     "questions": [
+      {
+       "stem": "Rashid learned to cook from his ____________.",
+       "options": [
+        "father",
+        "grandmother",
+        "teachers"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "My grandmother taught me. She could make twenty dishes from the same five ingredients."
+      },
+      {
+       "stem": "At first, Rashid studied ____________.",
+       "options": [
+        "engineering",
+        "cooking",
+        "business"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "So why did you study engineering first?"
+      },
+      {
+       "stem": "A hotel offered Rashid a job after ____________.",
+       "options": [
+        "he won a TV competition",
+        "a food festival in Muscat",
+        "he finished university"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "A food festival in Muscat. I cooked my grandmother's shuwa, and a hotel offered me a job the same evening."
+      },
+      {
+       "stem": "Rashid became famous after a video about ____________.",
+       "options": [
+        "shuwa",
+        "his restaurant",
+        "Omani bread"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "Then one video about Omani bread was shared by a food writer, and everything changed."
+      },
+      {
+       "stem": "Rashid has about ____________ followers.",
+       "options": [
+        "three thousand",
+        "half a million",
+        "a million"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "About half a million."
+      },
+      {
+       "stem": "The hardest part of Rashid's job is ____________.",
+       "options": [
+        "the hours",
+        "the travel",
+        "writing recipes"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "The hours. Chefs work when other people celebrate: weekends, holidays, evenings."
+      },
+      {
+       "stem": "Rashid's videos were popular from the very beginning.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "For three years, almost nobody watched my videos."
+      },
+      {
+       "stem": "Rashid answers students' messages himself.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "I still answer students' messages myself"
+      },
+      {
+       "stem": "Rashid thinks fame is more important than skill.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Fame follows skill, never the other way round."
+      },
+      {
+       "stem": "Rashid invites the students to his restaurant.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "Come to the restaurant, all of you. The first meal is on me."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 10,
+     "audio": "mixed-exams/audio/final-11-elective-listening2.mp3",
+     "script": "My name is Salma, and I want to tell you about a workshop that changed how I study. Last term, our school invited a memory trainer named Dr Laila, and she taught us a method that is two thousand years old: the memory palace.\n\nThe idea is simple. Your brain forgets lists, but it remembers places. So you take a place you know well, like your house, and you put the things you want to remember inside it, one in each room. The stranger the picture, the better you remember it.\n\nDr Laila tested us immediately. She read twenty words, and we had to remember them in order. I put an elephant in my kitchen, a bicycle in the bathroom, and a book on my bed. I remembered nineteen words. Before the workshop, I usually remembered seven.\n\nThen we used the method for real subjects. For history, I walked through my grandmother's house and found a date in every room. For English vocabulary, I placed new words along my walk to school. The shop on the corner became \"ancient\", the big tree became \"valuable\".\n\nDr Laila gave us three rules. Review after one hour, then after one day, then after one week. Sleep enough, because the brain saves memories during sleep. And never study with your phone beside you, because every notification breaks the palace into pieces.\n\nThe workshop lasted only two hours, but our class still talks about it. My marks in history went up by twenty per cent this term. More importantly, I stopped being afraid of long lists. My brain, it turns out, was never bad at remembering. I was just using it the wrong way.",
+     "questions": [
+      {
+       "stem": "Who taught the workshop?",
+       "answer": "Dr Laila",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "Dr Laila",
+        "a memory trainer",
+        "Dr Laila, a memory trainer"
+       ],
+       "evidence": "our school invited a memory trainer named Dr Laila"
+      },
+      {
+       "stem": "How old is the memory palace method?",
+       "answer": "2000 years old",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "2000 years old",
+        "two thousand years old",
+        "two thousand years"
+       ],
+       "evidence": "a method that is two thousand years old"
+      },
+      {
+       "stem": "How many words did Salma remember in the test?",
+       "answer": "nineteen",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "nineteen",
+        "19"
+       ],
+       "evidence": "I remembered nineteen words."
+      },
+      {
+       "stem": "How many words did she usually remember before?",
+       "answer": "seven",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "seven",
+        "7"
+       ],
+       "evidence": "Before the workshop, I usually remembered seven."
+      },
+      {
+       "stem": "By how much did her history marks go up?",
+       "answer": "twenty per cent",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "twenty per cent",
+        "20%",
+        "20 per cent"
+       ],
+       "evidence": "My marks in history went up by twenty per cent"
+      },
+      {
+       "stem": "How long did the workshop last?",
+       "answer": "two hours",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "two hours",
+        "2 hours"
+       ],
+       "evidence": "The workshop lasted only two hours"
+      },
+      {
+       "stem": "Complete: You put the things you want to remember inside a _____ you know well.",
+       "answer": "place",
+       "maxWords": 1,
+       "kind": "gap",
+       "evidence": "you take a place you know well, like your house"
+      },
+      {
+       "stem": "Complete: The stranger the picture, the _____ you remember it.",
+       "answer": "better",
+       "maxWords": 1,
+       "kind": "gap",
+       "evidence": "The stranger the picture, the better you remember it."
+      },
+      {
+       "stem": "Complete: The brain saves memories during _____.",
+       "answer": "sleep",
+       "maxWords": 1,
+       "kind": "gap",
+       "evidence": "the brain saves memories during sleep"
+      },
+      {
+       "stem": "Complete: Every notification breaks the _____ into pieces.",
+       "answer": "palace",
+       "maxWords": 1,
+       "kind": "gap",
+       "evidence": "every notification breaks the palace into pieces"
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 10,
+     "passage": "Is social media fame a real job?\n\nAsk a class of fifteen-year-olds what they want to be, and several will answer: famous. Not famous for anything in particular, just famous. Researchers who study teenage ambitions say this is new, and it worries them. A generation ago, young people wanted to be doctors, pilots or teachers. Today, many want to be content creators.\n\nThe dream is not completely false. A small number of creators earn good money from videos, and a few become genuinely wealthy. In Oman and the Gulf, young chefs, gamers and comedians have built real careers online. They work with cameras, editing software and advertisers, and some employ whole teams.\n\nBut the numbers tell a harder story. For every creator who earns a living, thousands earn almost nothing. Studies of video platforms show that most channels never reach a thousand subscribers. Fame online is also fragile: an account can lose its audience in a month when tastes change or the platform changes its rules. Many creators describe constant pressure to post every day, and many say they feel unable to stop, even when they are exhausted.\n\nTeachers suggest a middle path. Learn the real skills behind the screen: writing, filming, speaking well, understanding numbers. These skills are useful in journalism, marketing and business, whether or not fame arrives. A student who can tell a good story has something to offer. A student who can only count followers has nothing when the followers leave.\n\nPerhaps the wisest advice comes from the creators themselves. Again and again, they say the same thing: make videos because you love the subject, not because you love the attention. Attention is a bad boss, but passion is a good teacher.",
+     "questions": [
+      {
+       "stem": "What do many teenagers want to be today?",
+       "answer": "famous",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "famous",
+        "content creators",
+        "famous content creators"
+       ],
+       "evidence": "several will answer: famous."
+      },
+      {
+       "stem": "What did young people want to be a generation ago?",
+       "answer": "doctors, pilots or teachers",
+       "maxWords": 5,
+       "kind": "short",
+       "answers": [
+        "doctors, pilots or teachers",
+        "doctors pilots or teachers"
+       ],
+       "evidence": "young people wanted to be doctors, pilots or teachers"
+      },
+      {
+       "stem": "How many subscribers do most channels never reach?",
+       "answer": "a thousand",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "a thousand",
+        "1000",
+        "one thousand"
+       ],
+       "evidence": "most channels never reach a thousand subscribers"
+      },
+      {
+       "stem": "How quickly can an account lose its audience?",
+       "answer": "in a month",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "in a month",
+        "a month"
+       ],
+       "evidence": "an account can lose its audience in a month"
+      },
+      {
+       "stem": "What do many creators feel unable to do?",
+       "answer": "stop",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "stop",
+        "to stop",
+        "stop posting"
+       ],
+       "evidence": "many say they feel unable to stop, even when they are exhausted"
+      },
+      {
+       "stem": "Which skills do teachers suggest learning?",
+       "answer": "writing, filming, speaking well",
+       "maxWords": 6,
+       "kind": "short",
+       "answers": [
+        "writing, filming, speaking well",
+        "writing filming speaking well",
+        "writing, filming, speaking"
+       ],
+       "evidence": "Learn the real skills behind the screen: writing, filming, speaking well, understanding numbers."
+      },
+      {
+       "stem": "A generation ago, teenagers wanted to be content creators.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "A generation ago, young people wanted to be doctors, pilots or teachers."
+      },
+      {
+       "stem": "Some online creators employ whole teams.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "some employ whole teams"
+      },
+      {
+       "stem": "Most video channels earn good money.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "For every creator who earns a living, thousands earn almost nothing."
+      },
+      {
+       "stem": "Creators advise making videos for the attention.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "make videos because you love the subject, not because you love the attention."
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 10,
+     "passage": "Paragraph A\nThirty years ago, if a family in Oman wanted news, they waited for the evening broadcast or bought the morning paper. Photographs were taken on cameras with film, and you could not see a picture until it was printed days later. Letters to relatives abroad took two weeks, and a phone call to another country cost more than a good meal.\n\nParagraph B\nThen came the mobile phone, and after it, the smartphone. Suddenly the whole day's news arrived every minute. Families separated by oceans saw each other's faces on small screens. A photograph taken in the morning in Muscat could make a grandmother smile in Zanzibar before lunch.\n\nParagraph C\nThe change brought real gifts. Students in mountain villages joined online classes with teachers in the capital. Small shops in the souq found customers in Europe. During storms, warnings reached every phone in minutes, and lives were saved.\n\nParagraph D\nBut the change also took things away. Neighbours who once talked for hours on doorsteps now send short messages. Children who played in the street watch screens in their rooms. Older people sometimes feel that the world is talking too fast for them to join.\n\nParagraph E\nToday, families are trying to find a balance. Some have a simple rule: no phones during dinner. Others keep Friday for visits, the old way, with coffee and conversation. The technology is not going away, and perhaps it should not. The question is no longer whether we use it, but whether we control it, or it controls us.",
+     "questions": [
+      {
+       "stem": "Thirty years ago, how did families in Oman get their news?",
+       "options": [
+        "from the evening broadcast or morning paper",
+        "from smartphones",
+        "from online classes"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "they waited for the evening broadcast or bought the morning paper"
+      },
+      {
+       "stem": "Letters to relatives abroad took ____________.",
+       "options": [
+        "two days",
+        "two weeks",
+        "a month"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Letters to relatives abroad took two weeks"
+      },
+      {
+       "stem": "What arrived every minute after the smartphone?",
+       "options": [
+        "letters",
+        "photographs",
+        "the whole day's news"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "Suddenly the whole day's news arrived every minute."
+      },
+      {
+       "stem": "During storms, warnings reached every phone in ____________.",
+       "options": [
+        "minutes",
+        "hours",
+        "days"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "During storms, warnings reached every phone in minutes"
+      },
+      {
+       "stem": "Small shops in the souq found customers in ____________.",
+       "options": [
+        "the capital",
+        "Europe",
+        "mountain villages"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Small shops in the souq found customers in Europe."
+      },
+      {
+       "stem": "Neighbours now communicate by ____________.",
+       "options": [
+        "talking on doorsteps",
+        "short messages",
+        "long letters"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Neighbours who once talked for hours on doorsteps now send short messages."
+      },
+      {
+       "stem": "Choose the best heading for paragraph A.",
+       "options": [
+        "Life before the smartphone",
+        "New technology arrives",
+        "Real gifts of the change",
+        "What the change took away",
+        "Finding a balance",
+        "The future of news"
+       ],
+       "answer": 0,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph B.",
+       "options": [
+        "Life before the smartphone",
+        "New technology arrives",
+        "Real gifts of the change",
+        "What the change took away",
+        "Finding a balance",
+        "The future of news"
+       ],
+       "answer": 1,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph C.",
+       "options": [
+        "Life before the smartphone",
+        "New technology arrives",
+        "Real gifts of the change",
+        "What the change took away",
+        "Finding a balance",
+        "The future of news"
+       ],
+       "answer": 2,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph D.",
+       "options": [
+        "Life before the smartphone",
+        "New technology arrives",
+        "Real gifts of the change",
+        "What the change took away",
+        "Finding a balance",
+        "The future of news"
+       ],
+       "answer": 3,
+       "kind": "match"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 10,
+     "prompt": "The chart shows the number of students joining four after-school clubs during one term. Describe the trend for each club, compare the numbers and suggest a reason for one change. Write at least 100 words.",
+     "minWords": 100,
+     "chart": {
+      "title": "Students joining after-school clubs (one term)",
+      "unit": "students",
+      "categories": [
+       "Week 1",
+       "Week 3",
+       "Week 6",
+       "Week 9"
+      ],
+      "series": [
+       {
+        "label": "Photography club",
+        "values": [
+         10,
+         22,
+         35,
+         40
+        ]
+       }
+      ],
+      "chartType": "column"
+     }
+    },
+    {
+     "key": "writing2",
+     "marks": 10,
+     "prompt": "Write a formal email of at least 100 words to the director of a local museum. Ask permission for your class to visit the museum, explain what your class is studying about the past, and ask if a guide can speak to the students.",
+     "minWords": 100
+    }
+   ]
+  }
+ ]
+}

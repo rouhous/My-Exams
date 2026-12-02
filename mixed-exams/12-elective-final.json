@@ -1,0 +1,546 @@
+{
+ "grade": 12,
+ "minutes": 180,
+ "marks": 70,
+ "units": [
+  {
+   "unit": 5,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 10,
+     "audio": "mixed-exams/audio/final-12-elective-listening1.mp3",
+     "script": "Maha: Mr Yousuf, have you seen the wall beside the sports hall yet?\nYousuf: I have. Twenty metres of grey concrete. It looks like a prison wall.\nMaha: That is exactly what we want to change. The art club wants to paint a huge mural there.\nYousuf: A mural of what?\nMaha: Omani wildlife. The Arabian leopard, the green turtle, the houbara. Animals that need our protection.\nYousuf: Who chose those animals?\nMaha: The students did. We held a vote last week. Three hundred and forty students voted, and the leopard won easily.\nYousuf: I am not surprised. But a wall that size needs permission, you know.\nMaha: We know. The head teacher has already agreed, on one condition.\nYousuf: Which is?\nMaha: That a professional artist guides us. So we wrote to Maryam Al Balushi. You know, the painter from Nizwa.\nYousuf: I know her work. Did she answer?\nMaha: Yesterday! She will come twice a week, and she refuses to take any money.\nYousuf: Excellent. And the paint? Murals are expensive.\nMaha: A paint company in Muscat is donating everything, after they saw our designs on the school website.\nYousuf: You have thought of everything. When do you start?\nMaha: Next month, after the exams. We need four weeks to finish.\nYousuf: Will every art club member paint?\nMaha: All twenty of us. And each animal will have a small sign with its name and one fact about it.\nYousuf: So the wall will teach as well as decorate.\nMaha: That is the dream. In five years, I want new students to say: this wall taught me about my country.\nYousuf: Then it will be the most important wall in the school. Come, show me the designs.",
+     "questions": [
+      {
+       "stem": "The art club wants to paint ____________.",
+       "options": [
+        "the sports hall",
+        "a wall beside the sports hall",
+        "the school gate"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "The art club wants to paint a huge mural there."
+      },
+      {
+       "stem": "The mural will show ____________.",
+       "options": [
+        "famous footballers",
+        "Omani history",
+        "Omani wildlife"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "Omani wildlife. The Arabian leopard, the green turtle, the houbara."
+      },
+      {
+       "stem": "The students chose the animals by ____________.",
+       "options": [
+        "voting",
+        "drawing lots",
+        "asking teachers"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "We held a vote last week. Three hundred and forty students voted"
+      },
+      {
+       "stem": "The head teacher agreed on condition that ____________.",
+       "options": [
+        "the club pays for the paint",
+        "a professional artist guides them",
+        "the work finishes in two weeks"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "That a professional artist guides us."
+      },
+      {
+       "stem": "Maryam Al Balushi will come ____________.",
+       "options": [
+        "every day",
+        "once a week",
+        "twice a week"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "She will come twice a week, and she refuses to take any money."
+      },
+      {
+       "stem": "The paint is donated by ____________.",
+       "options": [
+        "a company in Muscat",
+        "the head teacher",
+        "the students' families"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "A paint company in Muscat is donating everything"
+      },
+      {
+       "stem": "The wall currently looks like a garden wall.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Twenty metres of grey concrete. It looks like a prison wall."
+      },
+      {
+       "stem": "The Arabian leopard won the student vote.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "the leopard won easily."
+      },
+      {
+       "stem": "The painting will start before the exams.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Next month, after the exams. We need four weeks to finish."
+      },
+      {
+       "stem": "Each animal will have a sign with one fact about it.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "each animal will have a small sign with its name and one fact about it."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 10,
+     "audio": "mixed-exams/audio/final-12-elective-listening2.mp3",
+     "script": "Good morning. My name is Noura, and I coordinate our school's Green Hands volunteer programme. Today I want to tell you about our biggest project this year: cleaning Al Haffa beach.\n\nThe idea started in October, when our science teacher showed us photographs of turtles caught in plastic. We decided to act. Forty students volunteered, and we divided the beach into six zones. Each zone had a team leader and a simple map.\n\nWe worked every Friday morning for eight weeks. The rules were strict. Everyone wore gloves and strong shoes. Sharp objects, like broken glass, were collected only by the team leaders. We weighed every bag before we left, because we wanted real numbers, not guesses.\n\nThe numbers told a sad story. In eight weeks, we collected six hundred and twenty kilograms of rubbish. Three quarters of it was plastic: bottles, bags and fishing line. The strangest object was an entire car door. The oldest was a glass bottle from the 1980s.\n\nBut the project achieved more than a clean beach. A restaurant near the shore now keeps a bin on the sand, and fishermen told us they stopped throwing nets into the sea. The municipality heard about our work and gave the school an environmental award.\n\nNext year, we will adopt a second beach. My message to you is simple. You do not need permission to care. You need gloves, friends and one free morning. The beach does not belong to us, but its future does.",
+     "questions": [
+      {
+       "stem": "Project name: Green _____ volunteer programme",
+       "answer": "Hands",
+       "maxWords": 1,
+       "kind": "note",
+       "evidence": "our school's Green Hands volunteer programme"
+      },
+      {
+       "stem": "Number of zones on the beach: _____",
+       "answer": "six",
+       "maxWords": 1,
+       "kind": "note",
+       "evidence": "we divided the beach into six zones"
+      },
+      {
+       "stem": "Number of weeks they worked: _____",
+       "answer": "eight",
+       "maxWords": 1,
+       "kind": "note",
+       "evidence": "We worked every Friday morning for eight weeks."
+      },
+      {
+       "stem": "Total rubbish collected: _____ kilograms",
+       "answer": "620",
+       "maxWords": 3,
+       "kind": "note",
+       "answers": [
+        "620",
+        "six hundred and twenty"
+       ],
+       "evidence": "we collected six hundred and twenty kilograms of rubbish"
+      },
+      {
+       "stem": "Fraction that was plastic: three _____",
+       "answer": "quarters",
+       "maxWords": 1,
+       "kind": "note",
+       "evidence": "Three quarters of it was plastic"
+      },
+      {
+       "stem": "What did the science teacher show the students?",
+       "answer": "photographs of turtles",
+       "maxWords": 5,
+       "kind": "short",
+       "answers": [
+        "photographs of turtles",
+        "photographs of turtles caught in plastic"
+       ],
+       "evidence": "our science teacher showed us photographs of turtles caught in plastic"
+      },
+      {
+       "stem": "Who collected the sharp objects?",
+       "answer": "the team leaders",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "the team leaders",
+        "team leaders"
+       ],
+       "evidence": "Sharp objects, like broken glass, were collected only by the team leaders."
+      },
+      {
+       "stem": "What was the strangest object found?",
+       "answer": "a car door",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "a car door",
+        "an entire car door"
+       ],
+       "evidence": "The strangest object was an entire car door."
+      },
+      {
+       "stem": "Who gave the school an environmental award?",
+       "answer": "the municipality",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "the municipality"
+       ],
+       "evidence": "The municipality heard about our work and gave the school an environmental award."
+      },
+      {
+       "stem": "What will the programme adopt next year?",
+       "answer": "a second beach",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "a second beach"
+       ],
+       "evidence": "Next year, we will adopt a second beach."
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 12,
+     "passage": "Email 1 — From Amal to her cousin Zainab\n\nDear Zainab,\nI hope your first term at college is going well. I need your advice, because I have to choose my courses soon, and my heart and my head are fighting.\n\nYou know I have loved drawing since I was six. My art teacher says I should study fine art, and the idea makes me happy every time I think about it. But my father worries. He says artists cannot find jobs, and he wants me to study nursing, because hospitals always need nurses. The strange thing is, I like biology too. I am just not sure I want to do it every day for forty years.\n\nLast week, something interesting happened. The school nurse saw my drawings of the human body in my biology notebook, and she told me about a job I had never heard of: medical illustration. Artists draw the pictures in medical books and hospital posters. They need to understand both science and drawing. It sounds like the perfect bridge between my two worlds.\n\nThe problem is that no university in Oman teaches it. I would have to study abroad, which is expensive, or study nursing here and learn the art part alone.\n\nWhat do you think I should do? You chose your path last year, and you seem so sure of it.\n\nWith love,\nAmal\n\nEmail 2 — From Zainab to Amal\n\nDear Amal,\nThank you for your honest letter. I smiled when I read it, because last year I was exactly where you are now.\n\nMy advice is simple: do not choose between your head and your heart yet. Choose the degree that keeps both doors open. If you study nursing, you can still draw every day. If you study fine art, returning to science later is much harder. Your father's point about jobs is real, but so is your talent. A nurse who draws beautifully is rare, and rare people are needed.\n\nAbout studying abroad: wait. Universities change their courses every year, and scholarships appear when you least expect them. Finish your first degree, build a small collection of your medical drawings, and then decide.\n\nWhatever you choose, choose it with your eyes open, not to win an argument with your father.\n\nWrite back soon,\nZainab",
+     "questions": [
+      {
+       "stem": "What subject does Amal's art teacher want her to study?",
+       "answer": "fine art",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "fine art"
+       ],
+       "evidence": "My art teacher says I should study fine art"
+      },
+      {
+       "stem": "What job does Amal's father want for her?",
+       "answer": "nursing",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "nursing",
+        "a nurse",
+        "nurse"
+       ],
+       "evidence": "he wants me to study nursing"
+      },
+      {
+       "stem": "Which science subject does Amal like?",
+       "answer": "biology",
+       "maxWords": 3,
+       "kind": "short",
+       "answers": [
+        "biology"
+       ],
+       "evidence": "I like biology too"
+      },
+      {
+       "stem": "Who told Amal about medical illustration?",
+       "answer": "the school nurse",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "the school nurse"
+       ],
+       "evidence": "The school nurse saw my drawings of the human body in my biology notebook, and she told me about a job"
+      },
+      {
+       "stem": "Where did the nurse see Amal's drawings?",
+       "answer": "in her biology notebook",
+       "maxWords": 5,
+       "kind": "short",
+       "answers": [
+        "in her biology notebook",
+        "her biology notebook"
+       ],
+       "evidence": "saw my drawings of the human body in my biology notebook"
+      },
+      {
+       "stem": "What did Zainab do last year?",
+       "answer": "chose her path",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "chose her path",
+        "she chose her path"
+       ],
+       "evidence": "You chose your path last year"
+      },
+      {
+       "stem": "What should Amal build before deciding about studying abroad?",
+       "answer": "a small collection",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "a small collection",
+        "a small collection of her medical drawings"
+       ],
+       "evidence": "build a small collection of your medical drawings, and then decide"
+      },
+      {
+       "stem": "Amal has loved drawing since she was _____.",
+       "answer": "six",
+       "maxWords": 2,
+       "kind": "gap",
+       "evidence": "You know I have loved drawing since I was six."
+      },
+      {
+       "stem": "Medical illustrators draw pictures in medical books and hospital _____.",
+       "answer": "posters",
+       "maxWords": 2,
+       "kind": "gap",
+       "evidence": "Artists draw the pictures in medical books and hospital posters."
+      },
+      {
+       "stem": "No university in _____ teaches medical illustration.",
+       "answer": "Oman",
+       "maxWords": 2,
+       "kind": "gap",
+       "evidence": "The problem is that no university in Oman teaches it."
+      },
+      {
+       "stem": "Zainab says returning to science later is much _____.",
+       "answer": "harder",
+       "maxWords": 2,
+       "kind": "gap",
+       "evidence": "If you study fine art, returning to science later is much harder."
+      },
+      {
+       "stem": "Zainab advises Amal not to choose just to win an _____ with her father.",
+       "answer": "argument",
+       "maxWords": 2,
+       "kind": "gap",
+       "evidence": "not to win an argument with your father."
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 13,
+     "passage": "Paragraph A\nEvery morning in Muscat, thousands of drivers sit in the same long line of cars, moving slower than a bicycle. The city's roads carry far more vehicles than they were designed for, and the problem grows every year. Engineers call it congestion; everyone else calls it the morning headache.\n\nParagraph B\nSome cities have attacked this problem with technology. Sensors count the cars at every junction, and computers change the traffic lights second by second. In one district, this \"smart\" system reduced waiting time by a quarter, without building a single new road.\n\nParagraph C\nOther cities have chosen a different tool: price. Drivers who enter the centre at busy hours pay a fee, and the money pays for buses and trains. At first, people hated the idea. Years later, most citizens support it, because the centre is calmer, the air is cleaner, and the buses are full.\n\nParagraph D\nThen there are cities that simply removed the cars. Streets that once carried traffic now carry tables, trees and bicycles. Shop owners feared they would lose customers, but the opposite happened: people stay longer where they can walk safely, and they spend more.\n\nParagraph E\nOman's cities are still young enough to choose. The roads being built today will shape how people move for fifty years. Planners say the question is not how to make space for more cars, but how to make a city where nobody needs one for every journey.\n\nParagraph F\nChange will not be easy. Habits are strong, and the car is a comfortable habit. But every city that succeeded began the same way: with one street, one experiment, and the courage to measure the results honestly.",
+     "questions": [
+      {
+       "stem": "Engineers call the problem of too many cars ____________.",
+       "options": [
+        "the morning headache",
+        "congestion",
+        "the slow line"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Engineers call it congestion"
+      },
+      {
+       "stem": "In the district with the smart system, waiting time fell by ____________.",
+       "options": [
+        "half",
+        "a quarter",
+        "a third"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "this \"smart\" system reduced waiting time by a quarter"
+      },
+      {
+       "stem": "The smart system did not require building ____________.",
+       "options": [
+        "new computers",
+        "new sensors",
+        "a single new road"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "without building a single new road"
+      },
+      {
+       "stem": "The money from the driving fee pays for ____________.",
+       "options": [
+        "buses and trains",
+        "new roads",
+        "cheaper fuel"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "the money pays for buses and trains"
+      },
+      {
+       "stem": "After some years, most citizens ____________ the fee.",
+       "options": [
+        "hate",
+        "ignore",
+        "support"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "most citizens support it, because the centre is calmer"
+      },
+      {
+       "stem": "On car-free streets, people ____________.",
+       "options": [
+        "spend less",
+        "stay longer",
+        "drive faster"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "people stay longer where they can walk safely, and they spend more"
+      },
+      {
+       "stem": "The roads built today will shape movement for ____________ years.",
+       "options": [
+        "ten",
+        "fifty",
+        "a hundred"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "will shape how people move for fifty years"
+      },
+      {
+       "stem": "Every successful city began with ____________.",
+       "options": [
+        "a big budget",
+        "one street and one experiment",
+        "a new law"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "with one street, one experiment, and the courage to measure the results honestly"
+      },
+      {
+       "stem": "Choose the best heading for paragraph A.",
+       "options": [
+        "Paying to enter the centre",
+        "A problem on the roads",
+        "Technology that thinks",
+        "Life without cars",
+        "A choice for young cities",
+        "The first step"
+       ],
+       "answer": 1,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph B.",
+       "options": [
+        "Paying to enter the centre",
+        "A problem on the roads",
+        "Technology that thinks",
+        "Life without cars",
+        "A choice for young cities",
+        "The first step"
+       ],
+       "answer": 2,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph C.",
+       "options": [
+        "Paying to enter the centre",
+        "A problem on the roads",
+        "Technology that thinks",
+        "Life without cars",
+        "A choice for young cities",
+        "The first step"
+       ],
+       "answer": 0,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph D.",
+       "options": [
+        "Paying to enter the centre",
+        "A problem on the roads",
+        "Technology that thinks",
+        "Life without cars",
+        "A choice for young cities",
+        "The first step"
+       ],
+       "answer": 3,
+       "kind": "match"
+      },
+      {
+       "stem": "Choose the best heading for paragraph F.",
+       "options": [
+        "Paying to enter the centre",
+        "A problem on the roads",
+        "Technology that thinks",
+        "Life without cars",
+        "A choice for young cities",
+        "The first step"
+       ],
+       "answer": 5,
+       "kind": "match"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 15,
+     "prompt": "Some people believe that public art, such as murals and statues, makes towns better places to live. Others think public money should be spent only on practical needs like roads and hospitals. Discuss both views and give your own opinion. Write at least 150 words.",
+     "minWords": 150
+    },
+    {
+     "key": "writing2",
+     "marks": 10,
+     "prompt": "The chart shows the number of volunteers in four school activities in 2024 and 2025. Summarise the main features and make relevant comparisons. Include accurate numbers. Write at least 150 words.",
+     "minWords": 150,
+     "chart": {
+      "chartType": "grouped_column",
+      "title": "Volunteers in school activities (2024–2025)",
+      "unit": "volunteers",
+      "categories": [
+       "Beach clean-up",
+       "Reading to children",
+       "Tree planting",
+       "Charity market"
+      ],
+      "series": [
+       {
+        "year": "2024",
+        "values": [
+         30,
+         15,
+         25,
+         20
+        ]
+       },
+       {
+        "year": "2025",
+        "values": [
+         55,
+         25,
+         40,
+         35
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

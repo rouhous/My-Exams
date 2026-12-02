@@ -1,0 +1,603 @@
+{
+ "grade": 10,
+ "minutes": 150,
+ "marks": 60,
+ "units": [
+  {
+   "unit": 5,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 7,
+     "audio": "mixed-exams/audio/final-10-listening1.mp3",
+     "script": "Rashid: Dana, come and look at this old photograph. It is my grandfather in front of the frankincense market in Salalah.\nDana: What a wonderful picture! When was it taken?\nRashid: In 1975. My grandfather sold frankincense there for forty years.\nDana: Are you scanning these photographs for the heritage club?\nRashid: Yes. We are recording the stories of older people and putting them on a website.\nDana: Who gave you the idea?\nRashid: Mrs Amina, our history teacher. She said young people forget the old stories too quickly.\nDana: My grandmother tells amazing stories about the sea. Could I record her?\nRashid: Of course! That is exactly what we need. Does she still have her old jewellery?\nDana: She does, and she has my grandfather's fishing boat too. Well, a model of it.\nRashid: Perfect. We photograph the objects and record the story behind each one.\nDana: How long is each video?\nRashid: About three minutes. People do not watch long videos online.\nDana: That is true. Where do you record?\nRashid: In the school library every Tuesday, because it is quiet. The art room was too noisy.\nDana: And who checks the facts in the stories?\nRashid: Khalid does. He is very careful. Last week he found a mistake about the date of the old fort.\nDana: Good thing he checked! A wrong date online can travel far.\nRashid: Exactly. Then Maitha writes short English descriptions under each video.\nDana: Why English and not Arabic?\nRashid: Both, actually. English first, because tourists visit the site too, then Arabic below.\nDana: How many videos have you finished?\nRashid: Twelve so far. We want twenty before the school open day in March.\nDana: Do you show the videos to the old people first?\nRashid: Always. My grandfather laughed when he saw himself, but he asked us to change one sentence.\nDana: What was wrong with it?\nRashid: We wrote that he sold spices, but he only sold frankincense. He was very proud of that.\nDana: Fair enough! Can I help with the next recording?\nRashid: I was hoping you would ask. Bring your grandmother on Tuesday.\nDana: I will call her tonight. She will be delighted.",
+     "questions": [
+      {
+       "stem": "Rashid's grandfather sold ____________ in Salalah.",
+       "options": [
+        "frankincense",
+        "spices",
+        "fishing boats"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "My grandfather sold frankincense there for forty years."
+      },
+      {
+       "stem": "The idea of recording old stories came from ____________.",
+       "options": [
+        "Rashid's grandfather",
+        "the history teacher",
+        "Dana's grandmother"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Mrs Amina, our history teacher. She said young people forget the old stories too quickly."
+      },
+      {
+       "stem": "Dana's grandmother has a model of a ____________.",
+       "options": [
+        "fishing boat",
+        "frankincense tree",
+        "market shop"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "she has my grandfather's fishing boat too. Well, a model of it."
+      },
+      {
+       "stem": "Each video is about ____________ long.",
+       "options": [
+        "three minutes",
+        "twelve minutes",
+        "twenty minutes"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "About three minutes. People do not watch long videos online."
+      },
+      {
+       "stem": "They record in the library because it is ____________.",
+       "options": [
+        "modern",
+        "large",
+        "quiet"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "In the school library every Tuesday, because it is quiet. The art room was too noisy."
+      },
+      {
+       "stem": "Khalid's job is to ____________.",
+       "options": [
+        "write the English descriptions",
+        "check the facts",
+        "photograph the objects"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Khalid does. He is very careful."
+      },
+      {
+       "stem": "The club wants to finish ____________ videos before the open day.",
+       "options": [
+        "twelve",
+        "twenty",
+        "forty"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Twelve so far. We want twenty before the school open day in March."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 8,
+     "audio": "mixed-exams/audio/final-10-listening2.mp3",
+     "script": "Part One\nGood morning, everyone. My name is Mr Salim, and I want to tell you what happened during our school's first Green Week last term. The idea came from the science club, because students were worried about how much electricity the school was using. For five days, every class measured the energy it used. The results surprised us all. The computer room used the most electricity, mainly because the screens were never switched off at lunchtime. The science laboratories came second, and the art room used the least.\nEach class then chose three ways to save energy. My class decided to open the curtains instead of switching on the lights, to turn off the air conditioning during break time, and to charge our tablets from the new solar panels in the playground. Those panels were a gift from a local company, and they can charge thirty tablets at the same time.\nPart Two\nBy Friday, our class had reduced its electricity use by twenty per cent. The best class, Grade Nine B, reduced theirs by thirty-five per cent, and they won a trip to the solar power station in Ibri. More than two hundred students also planted ghaf trees behind the sports field. We chose the ghaf because it needs very little water, and it gives shade for birds and people.\nNext term, we will do it again, but this time each class will also study the water it uses. Our head teacher says the project taught us something more important than saving money: small daily habits, repeated by many people, really do change a community.",
+     "questions": [
+      {
+       "stem": "Which group suggested the Green Week?",
+       "answer": "the science club",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "the science club",
+        "science club"
+       ],
+       "evidence": "The idea came from the science club"
+      },
+      {
+       "stem": "Which room used the most electricity?",
+       "answer": "the computer room",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "the computer room",
+        "computer room"
+       ],
+       "evidence": "The computer room used the most electricity"
+      },
+      {
+       "stem": "How many tablets can the solar panels charge at the same time?",
+       "answer": "thirty",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "thirty",
+        "30"
+       ],
+       "evidence": "they can charge thirty tablets at the same time"
+      },
+      {
+       "stem": "Where did the students plant the trees?",
+       "answer": "behind the sports field",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "behind the sports field"
+       ],
+       "evidence": "planted ghaf trees behind the sports field"
+      },
+      {
+       "stem": "The screens in the computer room were switched off at lunchtime.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "the screens were never switched off at lunchtime."
+      },
+      {
+       "stem": "Mr Salim's class reduced its electricity use by thirty-five per cent.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "By Friday, our class had reduced its electricity use by twenty per cent."
+      },
+      {
+       "stem": "Grade Nine B won a trip to a solar power station.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "The best class, Grade Nine B, reduced theirs by thirty-five per cent, and they won a trip to the solar power station in Ibri."
+      },
+      {
+       "stem": "Next term, the classes will measure their water use.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "Next term, we will do it again, but this time each class will also study the water it uses."
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Have you ___ the new video yet?",
+       "options": [
+        "watched",
+        "watch"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "بعد Have you نستخدم التصريف الثالث للفعل (watched) لتكوين المضارع التام: Have you watched.",
+       "category": "grammar"
+      },
+      {
+       "stem": "___ it was very hot, the workers continued.",
+       "options": [
+        "Although",
+        "Because"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "Although تعني بالرغم من أن وتأتي قبل جملة كاملة: Although it was very hot. أما Because فتعني لأن وهنا المعنى تناقض وليس سبب.",
+       "category": "grammar"
+      },
+      {
+       "stem": "Our village ___ a lot of rain last winter.",
+       "options": [
+        "had",
+        "has had"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "مع last winter نستخدم الماضي البسيط (had) لأن الزمن محدد وانتهى.",
+       "category": "grammar"
+      },
+      {
+       "stem": "Wind power is ___ than diesel.",
+       "options": [
+        "cheaper",
+        "cheapest"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "عند المقارنة بين شيئين نستخدم المقارنة مع than: cheaper than.",
+       "category": "grammar"
+      },
+      {
+       "stem": "The old mosque ___ restored two years ago.",
+       "options": [
+        "was",
+        "is"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "ruleAr": "نستخدم المبني للمجهول في الماضي: was restored لأن الفعل وقع على المسجد.",
+       "category": "grammar"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Our teacher asked us to record one _____ of our podcast every week.",
+       "options": [
+        "episode",
+        "shelf",
+        "engine"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "حلقة",
+       "explanationAr": "episode تعني حلقة من برنامج أو بودكاست: one episode every week.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "We _____ paper and plastic at school, so we use the materials again.",
+       "options": [
+        "recycle",
+        "destroy",
+        "forget"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "نعيد التدوير",
+       "explanationAr": "recycle تعني نعيد التدوير لاستخدام المواد مرة أخرى.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "_____ panels change sunlight into electricity.",
+       "options": [
+        "Solar",
+        "Wooden",
+        "Plastic"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "شمسية",
+       "explanationAr": "solar panels تعني ألواح شمسية تحول ضوء الشمس إلى كهرباء.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "The museum protects _____ objects that are thousands of years old.",
+       "options": [
+        "modern",
+        "ancient",
+        "cheap"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "meaningAr": "قديمة جداً",
+       "explanationAr": "ancient تعني قديم جداً منذ آلاف السنين.",
+       "category": "vocabulary"
+      },
+      {
+       "stem": "A new road will _____ the village to the city.",
+       "options": [
+        "connect",
+        "close",
+        "hide"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "meaningAr": "يربط",
+       "explanationAr": "connect تعني يربط مكاناً بمكان آخر.",
+       "category": "vocabulary"
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 10,
+     "passage": "When fifteen-year-old Maitha joined her school's digital heritage team, she did not expect to become a detective. The team in her school in Mirbat had one goal: to record the stories of the town's oldest fishermen before those stories were forgotten.\n\nThe project began in October. Every Thursday after school, Maitha and three classmates visited an old fisherman named Said. He showed them his wooden boat, his nets, and a small box of photographs from the 1960s. At first, Said spoke slowly and gave short answers. Then Maitha brought an old map of the coast, and everything changed. Said put his finger on the map and talked for two hours about a storm in 1968, when the fishermen helped each other to pull the boats onto the beach.\n\nThe team recorded every visit with a small microphone. Back at school, they learned to cut the recordings into short stories and to add English subtitles. Their teacher, Mr Nasser, checked every fact. One afternoon, Maitha wrote that Said had sailed to India. Mr Nasser asked her to check again. She listened to the recording a second time and heard the truth: Said's father had sailed to India, not Said himself. \"Details matter,\" Mr Nasser said. \"History is made of details.\"\n\nBy February, the team had finished fifteen short videos. The town museum heard about the project and asked to show the videos on a screen near its entrance. On the first day, Said came with his grandson. He watched his own story, smiled, and said to Maitha, \"Now my stories will live longer than my boat.\" The team is now teaching younger students how to do interviews, so the project can continue next year.",
+     "questions": [
+      {
+       "stem": "Maitha's team wanted to record the stories of old ____________.",
+       "options": [
+        "teachers",
+        "fishermen",
+        "shopkeepers"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "to record the stories of the town's oldest fishermen before those stories were forgotten."
+      },
+      {
+       "stem": "The project began in ____________.",
+       "options": [
+        "October",
+        "February",
+        "March"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "The project began in October."
+      },
+      {
+       "stem": "Said talked for two hours after Maitha showed him ____________.",
+       "options": [
+        "a wooden boat",
+        "an old map",
+        "a photograph"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "Then Maitha brought an old map of the coast, and everything changed. Said put his finger on the map and talked for two hours"
+      },
+      {
+       "stem": "The students added English ____________ to the videos.",
+       "options": [
+        "songs",
+        "subtitles",
+        "advertisements"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "evidence": "they learned to cut the recordings into short stories and to add English subtitles."
+      },
+      {
+       "stem": "Maitha's mistake was about ____________.",
+       "options": [
+        "who had sailed to India",
+        "the date of the storm",
+        "the price of the boat"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "evidence": "Said's father had sailed to India, not Said himself."
+      },
+      {
+       "stem": "The museum decided to ____________ the videos.",
+       "options": [
+        "sell",
+        "translate",
+        "show"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "evidence": "The town museum heard about the project and asked to show the videos on a screen near its entrance."
+      },
+      {
+       "stem": "How many fishermen's stories did Said tell about the 1968 storm?",
+       "answer": "one",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "one",
+        "1",
+        "one story"
+       ],
+       "evidence": "talked for two hours about a storm in 1968"
+      },
+      {
+       "stem": "Who checked the facts in the stories?",
+       "answer": "Mr Nasser",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "Mr Nasser",
+        "their teacher",
+        "the teacher"
+       ],
+       "evidence": "Their teacher, Mr Nasser, checked every fact."
+      },
+      {
+       "stem": "How many videos did the team finish?",
+       "answer": "fifteen",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "fifteen",
+        "15"
+       ],
+       "evidence": "the team had finished fifteen short videos."
+      },
+      {
+       "stem": "Who came to the museum with Said?",
+       "answer": "his grandson",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "his grandson",
+        "Said's grandson"
+       ],
+       "evidence": "Said came with his grandson."
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 10,
+     "passage": "The sun shines on Oman for more than three hundred days every year. For most of history, this sunshine was simply part of life. Today, it is becoming one of the country's most valuable resources, because Oman is turning sunlight into electricity.\n\nThe change is easy to see in Ibri, in the north of the country. There, a field of solar panels wider than one hundred football pitches produces enough electricity for a small city. Solar power stations like this one work quietly, do not burn fuel, and do not produce smoke. Once the panels are built, the energy they make is almost free.\n\nBut solar energy in Oman also has enemies. Dust is the biggest one. A thin layer of dust on a panel can reduce its power by a fifth, so workers clean the panels with special robots that use very little water. Heat is another problem. Panels work best in bright, cool weather, and the hottest summer days actually reduce their power a little. Engineers are testing new materials that stay efficient in high temperatures.\n\nSchools are joining the change too. Some schools now have small solar panels that power their lights and computers. Students check the panels' daily numbers on a screen in the corridor and learn how weather changes the results. Teachers say the panels are a lesson that students can see every day.\n\nExperts believe that solar energy will not replace oil and gas soon, but it can reduce how much of them Oman burns at home. That means more of the country's resources can be saved or sold abroad, and the air stays cleaner for everyone.",
+     "questions": [
+      {
+       "stem": "How many days a year does the sun shine on Oman?",
+       "answer": "more than 300",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "more than 300",
+        "more than three hundred",
+        "300",
+        "three hundred"
+       ],
+       "evidence": "The sun shines on Oman for more than three hundred days every year."
+      },
+      {
+       "stem": "Where is the solar power station in the north?",
+       "answer": "Ibri",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "Ibri",
+        "in Ibri"
+       ],
+       "evidence": "The change is easy to see in Ibri, in the north of the country."
+      },
+      {
+       "stem": "How much can dust reduce a panel's power?",
+       "answer": "by a fifth",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "by a fifth",
+        "a fifth",
+        "20%",
+        "twenty per cent"
+       ],
+       "evidence": "A thin layer of dust on a panel can reduce its power by a fifth"
+      },
+      {
+       "stem": "What cleans the panels?",
+       "answer": "special robots",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "special robots",
+        "robots"
+       ],
+       "evidence": "workers clean the panels with special robots"
+      },
+      {
+       "stem": "What do some schools power with solar panels?",
+       "answer": "lights and computers",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "lights and computers",
+        "their lights and computers"
+       ],
+       "evidence": "Some schools now have small solar panels that power their lights and computers."
+      },
+      {
+       "stem": "Where do students check the panels' daily numbers?",
+       "answer": "on a screen",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "on a screen",
+        "on a screen in the corridor",
+        "a screen in the corridor"
+       ],
+       "evidence": "Students check the panels' daily numbers on a screen in the corridor"
+      },
+      {
+       "stem": "Solar power stations burn fuel to make electricity.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Solar power stations like this one work quietly, do not burn fuel, and do not produce smoke."
+      },
+      {
+       "stem": "Solar panels work best on the hottest summer days.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Panels work best in bright, cool weather, and the hottest summer days actually reduce their power a little."
+      },
+      {
+       "stem": "Engineers are testing materials that stay efficient in heat.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf",
+       "evidence": "Engineers are testing new materials that stay efficient in high temperatures."
+      },
+      {
+       "stem": "Solar energy will soon replace oil and gas completely.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Experts believe that solar energy will not replace oil and gas soon"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "The chart below compares the hours per week that 60 boys and 60 girls in Grade 10 spend on different media activities. Describe the chart. Write at least 80 words. Compare boys and girls, and mention the most and the least popular activities.",
+     "minWords": 80,
+     "chart": {
+      "chartType": "column",
+      "title": "Weekly hours spent on media activities by Grade 10 students (60 boys, 60 girls)",
+      "unit": "hours",
+      "categories": [
+       "Watching videos",
+       "Social media",
+       "Online games",
+       "Reading news",
+       "Podcasts"
+      ],
+      "series": [
+       {
+        "name": "Boys",
+        "values": [
+         10,
+         8,
+         12,
+         2,
+         1
+        ]
+       },
+       {
+        "name": "Girls",
+        "values": [
+         9,
+         11,
+         4,
+         3,
+         2
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "key": "writing2",
+     "marks": 10,
+     "prompt": "Your English friend Alex wants to know how your school helps the environment. Write an email of at least 100 words to Alex. Describe two things your class does to save energy or protect the environment, and explain why they are important.",
+     "minWords": 100
+    }
+   ]
+  }
+ ]
+}
