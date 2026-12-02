@@ -1,0 +1,517 @@
+{
+ "grade": 8,
+ "minutes": 120,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 4,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 5,
+     "audio": "mixed-exams/final-audio/g8-final-listening1.mp3",
+     "script": "",
+     "timing": {
+      "intro": [
+       0,
+       9.216
+      ],
+      "repeat": [
+       138.884,
+       140.756
+      ],
+      "items": [
+       [
+        12.516,
+        36.56
+       ],
+       [
+        40.06,
+        60.096
+       ],
+       [
+        63.596,
+        84.088
+       ],
+       [
+        87.588,
+        108.92
+       ],
+       [
+        112.42,
+        135.384
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "stem": "Which animal did the volunteers see on the beach this morning?",
+       "options": [
+        "turtle",
+        "fish",
+        "bird"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grades7-8/assets/illustrations/turtle-v8a.webp",
+        "grades7-8/assets/illustrations/fish-v8a.webp",
+        "grades7-8/assets/illustrations/bird-v8a.webp"
+       ],
+       "script": "Early this morning, our volunteer group walked along the shore to check for rubbish. We expected to find fish washed up after the storm, and a few birds were standing near the rocks. Then Rashid pointed to the sand. A young turtle was slowly crossing the beach towards the sea, so we stayed quiet and watched."
+      },
+      {
+       "stem": "Which sport did Layla's brother try for the first time?",
+       "options": [
+        "kayaking",
+        "sailing",
+        "cycling"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grades7-8/assets/illustrations/kayak-lake-g8d.webp",
+        "grades7-8/assets/illustrations/sailboat-v8b.webp",
+        "grades7-8/assets/illustrations/bike-v8c.webp"
+       ],
+       "script": "My brother loves cycling, and he has been sailing with our uncle twice. Last weekend the adventure club took him to the lake, where he sat in a kayak for the very first time. He fell in once, but he laughed and wanted to try again."
+      },
+      {
+       "stem": "Which equipment did the instructor check most carefully?",
+       "options": [
+        "rope bridge",
+        "backpack",
+        "binoculars"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grades7-8/assets/illustrations/rope-bridge-g8d.webp",
+        "grades7-8/assets/illustrations/backpack-v8c.webp",
+        "grades7-8/assets/illustrations/binoculars-g7d.webp"
+       ],
+       "script": "Before we crossed the valley, the instructor reminded us to wear helmets. He looked at our backpacks quickly, and Salim had brought binoculars to watch the birds. But the instructor spent the most time testing the rope bridge, because he said it was the part that could cause an accident."
+      },
+      {
+       "stem": "What did Sami buy with his savings?",
+       "options": [
+        "smartphone",
+        "book",
+        "camera"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "images": [
+        "grades7-8/assets/illustrations/smartphone.webp",
+        "grades7-8/assets/illustrations/book-v8c.webp",
+        "grades7-8/assets/illustrations/camera-v8b.webp"
+       ],
+       "script": "Sami had been saving his pocket money for five months. At first he wanted a new smartphone, but it was too expensive. He also looked at some books about nature. In the end he bought a second-hand camera, because he wants to photograph wildlife on weekend trips."
+      },
+      {
+       "stem": "What did the family decide to repair instead of replacing?",
+       "options": [
+        "phone case",
+        "bicycle tyre",
+        "schoolbag"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "images": [
+        "grades7-8/assets/illustrations/phonecase-g8d.webp",
+        "grades7-8/assets/illustrations/bicycle-tyre-repair-g8d.webp",
+        "grades7-8/assets/illustrations/schoolbag-repair-g8d.webp"
+       ],
+       "script": "The zip on Hana's schoolbag broke last week. Her father said a new bag would cost too much and that the shop could mend it cheaply. They had also thought about a new phone case and a bicycle tyre, but those were still fine. So they took the schoolbag to the repair shop."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "mixed-exams/final-audio/g8-final-listening2.mp3",
+     "script": "Interviewer: Welcome to Youth Voices. Maha, you organised an eco-adventure weekend for your school. What was the plan?\nMaha: We wanted to go hiking in the mountains and clean the paths at the same time. Thirty students joined us.\nInterviewer: Adventure trips can be expensive. How did you manage the budget?\nMaha: We had saved money from a book sale, so the trip cost each student only five rials. If we had hired a bus company, it would have cost three times more, so we asked parents to share their cars.\nInterviewer: Did you have any problems?\nMaha: Yes, one. On the first morning we had forgotten the first-aid kit. A teacher drove back to get it, and we started two hours late.\nInterviewer: What did the students do with the rubbish they found?\nMaha: They separated it into plastic, metal and paper. We took everything to a recycling centre on the way home.\nInterviewer: Will you organise another trip?\nMaha: Definitely. Next time we will ask a local expert to explain how to protect the mountain plants.",
+     "questions": [
+      {
+       "stem": "Thirty students joined the eco-adventure weekend.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf"
+      },
+      {
+       "stem": "Each student paid ten rials for the trip.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf"
+      },
+      {
+       "stem": "Parents shared their cars to keep the cost low.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf"
+      },
+      {
+       "stem": "The group forgot to bring water.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf"
+      },
+      {
+       "stem": "Next time Maha wants an expert to talk about mountain plants.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "kind": "tf"
+      }
+     ]
+    },
+    {
+     "key": "grammarvocabulary",
+     "marks": 10,
+     "items": 10,
+     "questions": [
+      {
+       "stem": "Before the event began, the teachers _____ the whole route and marked every dangerous place.",
+       "options": [
+        "checked",
+        "had checked",
+        "have checked"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "past-perfect",
+       "topicType": "grammar",
+       "explanationAr": "had checked: الماضي التام للحدث الذي تم قبل حدث ماضٍ آخر (قبل بدء الفعالية).",
+       "ruleAr": "had checked: الماضي التام للحدث الذي تم قبل حدث ماضٍ آخر (قبل بدء الفعالية)."
+      },
+      {
+       "stem": "The guide told us _____ our helmets at all times.",
+       "options": [
+        "wear",
+        "wearing",
+        "to wear"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "point": "reported-instruction",
+       "topicType": "grammar",
+       "explanationAr": "to wear: في الأمر المنقول نستعمل told + مفعول + to + فعل.",
+       "ruleAr": "to wear: في الأمر المنقول نستعمل told + مفعول + to + فعل."
+      },
+      {
+       "stem": "One pupil asked _____ she could take photographs of the turtles.",
+       "options": [
+        "that",
+        "if",
+        "what"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "reported-question",
+       "topicType": "grammar",
+       "explanationAr": "if: في السؤال المنقول (نعم/لا) نستعمل if أو whether.",
+       "ruleAr": "if: في السؤال المنقول (نعم/لا) نستعمل if أو whether."
+      },
+      {
+       "stem": "The visitors enjoyed _____ the beach, but they were careful.",
+       "options": [
+        "to explore",
+        "explore",
+        "exploring"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "point": "gerund",
+       "topicType": "grammar",
+       "explanationAr": "exploring: بعد الفعل enjoy نستعمل الفعل بصيغة ing.",
+       "ruleAr": "exploring: بعد الفعل enjoy نستعمل الفعل بصيغة ing."
+      },
+      {
+       "stem": "They were careful not to hurt _____ on the sharp rocks.",
+       "options": [
+        "themselves",
+        "himself",
+        "ourselves"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "reflexive",
+       "topicType": "grammar",
+       "explanationAr": "themselves: ضمير انعكاسي يعود على الفاعل they.",
+       "ruleAr": "themselves: ضمير انعكاسي يعود على الفاعل they."
+      },
+      {
+       "stem": "We raised money by selling _____ bags.",
+       "options": [
+        "reuse",
+        "reusable",
+        "reusing"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": null,
+       "topicType": "vocabulary",
+       "explanationAr": "reusable صفة تصف bags وتعني قابلة لإعادة الاستعمال.",
+       "meaningAr": "قابل لإعادة الاستعمال"
+      },
+      {
+       "stem": "If we _____ enough, we would buy solar lamps for the school.",
+       "options": [
+        "raise",
+        "raised",
+        "will raise"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "second-conditional",
+       "topicType": "grammar",
+       "explanationAr": "raised: الشرط الثاني: If + ماضٍ بسيط ... would + فعل.",
+       "ruleAr": "raised: الشرط الثاني: If + ماضٍ بسيط ... would + فعل."
+      },
+      {
+       "stem": "If the weather _____ bad, the walk will be cancelled.",
+       "options": [
+        "is",
+        "was",
+        "would be"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "first-conditional",
+       "topicType": "grammar",
+       "explanationAr": "is: الشرط الأول: If + مضارع بسيط ... will + فعل.",
+       "ruleAr": "is: الشرط الأول: If + مضارع بسيط ... will + فعل."
+      },
+      {
+       "stem": "Taking care of our _____ is a duty for all citizens.",
+       "options": [
+        "environment",
+        "environmental",
+        "environmentally"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": null,
+       "topicType": "vocabulary",
+       "explanationAr": "environment اسم يعني البيئة؛ نحتاج اسماً بعد our.",
+       "meaningAr": "البيئة"
+      },
+      {
+       "stem": "Our treasurer kept a record of every _____ so that nobody wasted money.",
+       "options": [
+        "expensive",
+        "expense",
+        "expensively"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": null,
+       "topicType": "vocabulary",
+       "explanationAr": "expense اسم يعني مصروف أو نفقة؛ نحتاج اسماً بعد every.",
+       "meaningAr": "مصروف / نفقة"
+      }
+     ],
+     "cloze": {
+      "text": "Our school's eco-adventure day was a great success. Before the event began, the teachers (1) the whole route and marked every dangerous place. The guide told us (2) our helmets at all times. One pupil asked (3) she could take photographs of the turtles. The visitors enjoyed (4) the beach, but they were careful not to hurt (5) on the sharp rocks. We raised money by selling (6) bags, and we agreed that if we (7) enough, we would buy solar lamps for the school. Next year, if the weather (8) bad, the walk will be cancelled. Everyone said that taking care of our (9) is a duty for all citizens. Our treasurer kept a record of every (10) so that nobody wasted money.",
+      "gaps": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     }
+    },
+    {
+     "key": "reading1",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Yousuf wants to learn how to protect sea animals and would like to help clean the shore at weekends.",
+       "options": [
+        "Beach guardians: join our Saturday clean-up and learn how to protect turtles and other sea life.",
+        "Climbing for beginners: all equipment and a trained instructor are provided.",
+        "Bargain week: discounts of up to half price on school bags and stationery.",
+        "Money matters workshop: learn to set a goal, track your spending and save a little each week.",
+        "Zero-waste canteen project: help replace plastic cups and bags with reusable ones.",
+        "Lake kayaking: calm water, life jackets included and short lessons for new paddlers."
+       ],
+       "answer": 0,
+       "kind": "match"
+      },
+      {
+       "stem": "Dana loves exciting outdoor activities, but she has never climbed before and needs a qualified instructor.",
+       "options": [
+        "Beach guardians: join our Saturday clean-up and learn how to protect turtles and other sea life.",
+        "Climbing for beginners: all equipment and a trained instructor are provided.",
+        "Bargain week: discounts of up to half price on school bags and stationery.",
+        "Money matters workshop: learn to set a goal, track your spending and save a little each week.",
+        "Zero-waste canteen project: help replace plastic cups and bags with reusable ones.",
+        "Lake kayaking: calm water, life jackets included and short lessons for new paddlers."
+       ],
+       "answer": 1,
+       "kind": "match"
+      },
+      {
+       "stem": "Faris is saving for a bicycle and wants advice on how to plan his pocket money.",
+       "options": [
+        "Beach guardians: join our Saturday clean-up and learn how to protect turtles and other sea life.",
+        "Climbing for beginners: all equipment and a trained instructor are provided.",
+        "Bargain week: discounts of up to half price on school bags and stationery.",
+        "Money matters workshop: learn to set a goal, track your spending and save a little each week.",
+        "Zero-waste canteen project: help replace plastic cups and bags with reusable ones.",
+        "Lake kayaking: calm water, life jackets included and short lessons for new paddlers."
+       ],
+       "answer": 3,
+       "kind": "match"
+      },
+      {
+       "stem": "Mina's class would like to reduce the plastic waste produced in the school canteen.",
+       "options": [
+        "Beach guardians: join our Saturday clean-up and learn how to protect turtles and other sea life.",
+        "Climbing for beginners: all equipment and a trained instructor are provided.",
+        "Bargain week: discounts of up to half price on school bags and stationery.",
+        "Money matters workshop: learn to set a goal, track your spending and save a little each week.",
+        "Zero-waste canteen project: help replace plastic cups and bags with reusable ones.",
+        "Lake kayaking: calm water, life jackets included and short lessons for new paddlers."
+       ],
+       "answer": 4,
+       "kind": "match"
+      },
+      {
+       "stem": "Hamdan wants a quiet water sport and prefers to stay on a lake rather than go out to sea.",
+       "options": [
+        "Beach guardians: join our Saturday clean-up and learn how to protect turtles and other sea life.",
+        "Climbing for beginners: all equipment and a trained instructor are provided.",
+        "Bargain week: discounts of up to half price on school bags and stationery.",
+        "Money matters workshop: learn to set a goal, track your spending and save a little each week.",
+        "Zero-waste canteen project: help replace plastic cups and bags with reusable ones.",
+        "Lake kayaking: calm water, life jackets included and short lessons for new paddlers."
+       ],
+       "answer": 5,
+       "kind": "match"
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 5,
+     "passage": "Salim had wanted a pair of professional climbing shoes since his cousin showed him a photograph of a mountain trail near Jebel Shams. The shoes cost thirty-two rials, and his pocket money was only two rials a week. At first he planned to borrow the money from his brother, but his father suggested a different solution. \"If you save a little every week, you will learn something useful,\" he said.\n\nSalim wrote down the price and made a simple chart on his bedroom wall. He stopped buying sweets after school and, instead of buying a new notebook, he used the empty pages of an old one. His friend Hamdan, who cared about the environment, helped him sell old books and bottles to a recycling shop. After three months, Salim had enough money.\n\nThe shop assistant showed him two pairs. One was cheaper, but its sole was thin, so Salim chose the stronger pair. The following Saturday his club visited the mountain. The guide checked everyone's equipment and praised Salim for choosing wisely. At the top, the group stopped to rest and watched a bird of prey above the valley. Salim realised that the best part of the journey was not the shoes, but the effort he had made to reach his goal.",
+     "questions": [
+      {
+       "stem": "How much did the climbing shoes cost?",
+       "answers": [
+        "thirty-two rials",
+        "32 rials",
+        "thirty two rials"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "Who suggested saving a little every week?",
+       "answers": [
+        "his father",
+        "father",
+        "Salim's father"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "What did Salim use instead of buying a new notebook?",
+       "answers": [
+        "the empty pages of an old one",
+        "empty pages of an old notebook",
+        "the empty pages of an old notebook",
+        "an old notebook"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "What did Hamdan help Salim sell?",
+       "answers": [
+        "old books and bottles",
+        "books and bottles"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "Why did Salim choose the stronger pair of shoes?",
+       "answers": [
+        "the cheaper pair had a thin sole",
+        "the other sole was thin",
+        "its sole was thin",
+        "the cheaper one had a thin sole"
+       ],
+       "kind": "short"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
+     "minWords": 80,
+     "survey": [
+      {
+       "chartType": "bar",
+       "title": "Do you save part of your pocket money?",
+       "labels": [
+        "Yes",
+        "No",
+        "Sometimes"
+       ],
+       "values": [
+        58,
+        27,
+        15
+       ],
+       "unit": "%"
+      },
+      {
+       "chartType": "pie",
+       "title": "What do students save for?",
+       "labels": [
+        "A new phone",
+        "Sports equipment",
+        "A trip",
+        "Books"
+       ],
+       "values": [
+        31,
+        26,
+        24,
+        19
+       ],
+       "unit": "%"
+      }
+     ]
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "prompt": "Write an email to a friend inviting him or her to join an eco-adventure weekend. Mention what to bring, two safety rules and how the weekend will help the environment. Write at least 80 words.",
+     "minWords": 80
+    }
+   ]
+  }
+ ]
+}
