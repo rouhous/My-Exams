@@ -1,0 +1,160 @@
+{
+ "skill": "Reading 2",
+ "marks": 13,
+ "passage": "Paragraph A\nEvery morning in Muscat, thousands of drivers sit in the same long line of cars, moving slower than a bicycle. The city's roads carry far more vehicles than they were designed for, and the problem grows every year. Engineers call it congestion; everyone else calls it the morning headache.\n\nParagraph B\nSome cities have attacked this problem with technology. Sensors count the cars at every junction, and computers change the traffic lights second by second. In one district, this \"smart\" system reduced waiting time by a quarter, without building a single new road.\n\nParagraph C\nOther cities have chosen a different tool: price. Drivers who enter the centre at busy hours pay a fee, and the money pays for buses and trains. At first, people hated the idea. Years later, most citizens support it, because the centre is calmer, the air is cleaner, and the buses are full.\n\nParagraph D\nThen there are cities that simply removed the cars. Streets that once carried traffic now carry tables, trees and bicycles. Shop owners feared they would lose customers, but the opposite happened: people stay longer where they can walk safely, and they spend more.\n\nParagraph E\nOman's cities are still young enough to choose. The roads being built today will shape how people move for fifty years. Planners say the question is not how to make space for more cars, but how to make a city where nobody needs one for every journey.\n\nParagraph F\nChange will not be easy. Habits are strong, and the car is a comfortable habit. But every city that succeeded began the same way: with one street, one experiment, and the courage to measure the results honestly.",
+ "questions": [
+  {
+   "stem": "Engineers call the problem of too many cars ____________.",
+   "options": [
+    "the morning headache",
+    "congestion",
+    "the slow line"
+   ],
+   "answer": 1,
+   "evidence": "Engineers call it congestion",
+   "type": "mc"
+  },
+  {
+   "stem": "In the district with the smart system, waiting time fell by ____________.",
+   "options": [
+    "half",
+    "a quarter",
+    "a third"
+   ],
+   "answer": 1,
+   "evidence": "this \"smart\" system reduced waiting time by a quarter",
+   "type": "mc"
+  },
+  {
+   "stem": "The smart system did not require building ____________.",
+   "options": [
+    "new computers",
+    "new sensors",
+    "a single new road"
+   ],
+   "answer": 2,
+   "evidence": "without building a single new road",
+   "type": "mc"
+  },
+  {
+   "stem": "The money from the driving fee pays for ____________.",
+   "options": [
+    "buses and trains",
+    "new roads",
+    "cheaper fuel"
+   ],
+   "answer": 0,
+   "evidence": "the money pays for buses and trains",
+   "type": "mc"
+  },
+  {
+   "stem": "After some years, most citizens ____________ the fee.",
+   "options": [
+    "hate",
+    "ignore",
+    "support"
+   ],
+   "answer": 2,
+   "evidence": "most citizens support it, because the centre is calmer",
+   "type": "mc"
+  },
+  {
+   "stem": "On car-free streets, people ____________.",
+   "options": [
+    "spend less",
+    "stay longer",
+    "drive faster"
+   ],
+   "answer": 1,
+   "evidence": "people stay longer where they can walk safely, and they spend more",
+   "type": "mc"
+  },
+  {
+   "stem": "The roads built today will shape movement for ____________ years.",
+   "options": [
+    "ten",
+    "fifty",
+    "a hundred"
+   ],
+   "answer": 1,
+   "evidence": "will shape how people move for fifty years",
+   "type": "mc"
+  },
+  {
+   "stem": "Every successful city began with ____________.",
+   "options": [
+    "a big budget",
+    "one street and one experiment",
+    "a new law"
+   ],
+   "answer": 1,
+   "evidence": "with one street, one experiment, and the courage to measure the results honestly",
+   "type": "mc"
+  },
+  {
+   "stem": "Choose the best heading for paragraph A.",
+   "options": [
+    "Paying to enter the centre",
+    "A problem on the roads",
+    "Technology that thinks",
+    "Life without cars",
+    "A choice for young cities",
+    "The first step"
+   ],
+   "answer": 1,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph B.",
+   "options": [
+    "Paying to enter the centre",
+    "A problem on the roads",
+    "Technology that thinks",
+    "Life without cars",
+    "A choice for young cities",
+    "The first step"
+   ],
+   "answer": 2,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph C.",
+   "options": [
+    "Paying to enter the centre",
+    "A problem on the roads",
+    "Technology that thinks",
+    "Life without cars",
+    "A choice for young cities",
+    "The first step"
+   ],
+   "answer": 0,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph D.",
+   "options": [
+    "Paying to enter the centre",
+    "A problem on the roads",
+    "Technology that thinks",
+    "Life without cars",
+    "A choice for young cities",
+    "The first step"
+   ],
+   "answer": 3,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph F.",
+   "options": [
+    "Paying to enter the centre",
+    "A problem on the roads",
+    "Technology that thinks",
+    "Life without cars",
+    "A choice for young cities",
+    "The first step"
+   ],
+   "answer": 5,
+   "type": "match"
+  }
+ ]
+}

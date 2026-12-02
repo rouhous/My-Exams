@@ -1,0 +1,102 @@
+{
+ "id": "final-12-elective-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 10,
+ "script": "Good morning. My name is Noura, and I coordinate our school's Green Hands volunteer programme. Today I want to tell you about our biggest project this year: cleaning Al Haffa beach.\n\nThe idea started in October, when our science teacher showed us photographs of turtles caught in plastic. We decided to act. Forty students volunteered, and we divided the beach into six zones. Each zone had a team leader and a simple map.\n\nWe worked every Friday morning for eight weeks. The rules were strict. Everyone wore gloves and strong shoes. Sharp objects, like broken glass, were collected only by the team leaders. We weighed every bag before we left, because we wanted real numbers, not guesses.\n\nThe numbers told a sad story. In eight weeks, we collected six hundred and twenty kilograms of rubbish. Three quarters of it was plastic: bottles, bags and fishing line. The strangest object was an entire car door. The oldest was a glass bottle from the 1980s.\n\nBut the project achieved more than a clean beach. A restaurant near the shore now keeps a bin on the sand, and fishermen told us they stopped throwing nets into the sea. The municipality heard about our work and gave the school an environmental award.\n\nNext year, we will adopt a second beach. My message to you is simple. You do not need permission to care. You need gloves, friends and one free morning. The beach does not belong to us, but its future does.",
+ "passage": "Good morning. My name is Noura, and I coordinate our school's Green Hands volunteer programme. Today I want to tell you about our biggest project this year: cleaning Al Haffa beach.\n\nThe idea started in October, when our science teacher showed us photographs of turtles caught in plastic. We decided to act. Forty students volunteered, and we divided the beach into six zones. Each zone had a team leader and a simple map.\n\nWe worked every Friday morning for eight weeks. The rules were strict. Everyone wore gloves and strong shoes. Sharp objects, like broken glass, were collected only by the team leaders. We weighed every bag before we left, because we wanted real numbers, not guesses.\n\nThe numbers told a sad story. In eight weeks, we collected six hundred and twenty kilograms of rubbish. Three quarters of it was plastic: bottles, bags and fishing line. The strangest object was an entire car door. The oldest was a glass bottle from the 1980s.\n\nBut the project achieved more than a clean beach. A restaurant near the shore now keeps a bin on the sand, and fishermen told us they stopped throwing nets into the sea. The municipality heard about our work and gave the school an environmental award.\n\nNext year, we will adopt a second beach. My message to you is simple. You do not need permission to care. You need gloves, friends and one free morning. The beach does not belong to us, but its future does.",
+ "questions": [
+  {
+   "stem": "Project name: Green _____ volunteer programme",
+   "answer": "Hands",
+   "maxWords": 1,
+   "evidence": "our school's Green Hands volunteer programme",
+   "type": "note"
+  },
+  {
+   "stem": "Number of zones on the beach: _____",
+   "answer": "six",
+   "maxWords": 1,
+   "evidence": "we divided the beach into six zones",
+   "type": "note"
+  },
+  {
+   "stem": "Number of weeks they worked: _____",
+   "answer": "eight",
+   "maxWords": 1,
+   "evidence": "We worked every Friday morning for eight weeks.",
+   "type": "note"
+  },
+  {
+   "stem": "Total rubbish collected: _____ kilograms",
+   "answer": "620",
+   "maxWords": 3,
+   "answers": [
+    "620",
+    "six hundred and twenty"
+   ],
+   "evidence": "we collected six hundred and twenty kilograms of rubbish",
+   "type": "note"
+  },
+  {
+   "stem": "Fraction that was plastic: three _____",
+   "answer": "quarters",
+   "maxWords": 1,
+   "evidence": "Three quarters of it was plastic",
+   "type": "note"
+  },
+  {
+   "stem": "What did the science teacher show the students?",
+   "answer": "photographs of turtles",
+   "maxWords": 5,
+   "answers": [
+    "photographs of turtles",
+    "photographs of turtles caught in plastic"
+   ],
+   "evidence": "our science teacher showed us photographs of turtles caught in plastic",
+   "type": "short"
+  },
+  {
+   "stem": "Who collected the sharp objects?",
+   "answer": "the team leaders",
+   "maxWords": 4,
+   "answers": [
+    "the team leaders",
+    "team leaders"
+   ],
+   "evidence": "Sharp objects, like broken glass, were collected only by the team leaders.",
+   "type": "short"
+  },
+  {
+   "stem": "What was the strangest object found?",
+   "answer": "a car door",
+   "maxWords": 4,
+   "answers": [
+    "a car door",
+    "an entire car door"
+   ],
+   "evidence": "The strangest object was an entire car door.",
+   "type": "short"
+  },
+  {
+   "stem": "Who gave the school an environmental award?",
+   "answer": "the municipality",
+   "maxWords": 4,
+   "answers": [
+    "the municipality"
+   ],
+   "evidence": "The municipality heard about our work and gave the school an environmental award.",
+   "type": "short"
+  },
+  {
+   "stem": "What will the programme adopt next year?",
+   "answer": "a second beach",
+   "maxWords": 4,
+   "answers": [
+    "a second beach"
+   ],
+   "evidence": "Next year, we will adopt a second beach.",
+   "type": "short"
+  }
+ ]
+}
