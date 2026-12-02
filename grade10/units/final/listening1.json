@@ -1,0 +1,87 @@
+{
+ "id": "final-10-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Rashid: Dana, come and look at this old photograph. It is my grandfather in front of the frankincense market in Salalah.\nDana: What a wonderful picture! When was it taken?\nRashid: In 1975. My grandfather sold frankincense there for forty years.\nDana: Are you scanning these photographs for the heritage club?\nRashid: Yes. We are recording the stories of older people and putting them on a website.\nDana: Who gave you the idea?\nRashid: Mrs Amina, our history teacher. She said young people forget the old stories too quickly.\nDana: My grandmother tells amazing stories about the sea. Could I record her?\nRashid: Of course! That is exactly what we need. Does she still have her old jewellery?\nDana: She does, and she has my grandfather's fishing boat too. Well, a model of it.\nRashid: Perfect. We photograph the objects and record the story behind each one.\nDana: How long is each video?\nRashid: About three minutes. People do not watch long videos online.\nDana: That is true. Where do you record?\nRashid: In the school library every Tuesday, because it is quiet. The art room was too noisy.\nDana: And who checks the facts in the stories?\nRashid: Khalid does. He is very careful. Last week he found a mistake about the date of the old fort.\nDana: Good thing he checked! A wrong date online can travel far.\nRashid: Exactly. Then Maitha writes short English descriptions under each video.\nDana: Why English and not Arabic?\nRashid: Both, actually. English first, because tourists visit the site too, then Arabic below.\nDana: How many videos have you finished?\nRashid: Twelve so far. We want twenty before the school open day in March.\nDana: Do you show the videos to the old people first?\nRashid: Always. My grandfather laughed when he saw himself, but he asked us to change one sentence.\nDana: What was wrong with it?\nRashid: We wrote that he sold spices, but he only sold frankincense. He was very proud of that.\nDana: Fair enough! Can I help with the next recording?\nRashid: I was hoping you would ask. Bring your grandmother on Tuesday.\nDana: I will call her tonight. She will be delighted.",
+ "passage": "Rashid: Dana, come and look at this old photograph. It is my grandfather in front of the frankincense market in Salalah.\nDana: What a wonderful picture! When was it taken?\nRashid: In 1975. My grandfather sold frankincense there for forty years.\nDana: Are you scanning these photographs for the heritage club?\nRashid: Yes. We are recording the stories of older people and putting them on a website.\nDana: Who gave you the idea?\nRashid: Mrs Amina, our history teacher. She said young people forget the old stories too quickly.\nDana: My grandmother tells amazing stories about the sea. Could I record her?\nRashid: Of course! That is exactly what we need. Does she still have her old jewellery?\nDana: She does, and she has my grandfather's fishing boat too. Well, a model of it.\nRashid: Perfect. We photograph the objects and record the story behind each one.\nDana: How long is each video?\nRashid: About three minutes. People do not watch long videos online.\nDana: That is true. Where do you record?\nRashid: In the school library every Tuesday, because it is quiet. The art room was too noisy.\nDana: And who checks the facts in the stories?\nRashid: Khalid does. He is very careful. Last week he found a mistake about the date of the old fort.\nDana: Good thing he checked! A wrong date online can travel far.\nRashid: Exactly. Then Maitha writes short English descriptions under each video.\nDana: Why English and not Arabic?\nRashid: Both, actually. English first, because tourists visit the site too, then Arabic below.\nDana: How many videos have you finished?\nRashid: Twelve so far. We want twenty before the school open day in March.\nDana: Do you show the videos to the old people first?\nRashid: Always. My grandfather laughed when he saw himself, but he asked us to change one sentence.\nDana: What was wrong with it?\nRashid: We wrote that he sold spices, but he only sold frankincense. He was very proud of that.\nDana: Fair enough! Can I help with the next recording?\nRashid: I was hoping you would ask. Bring your grandmother on Tuesday.\nDana: I will call her tonight. She will be delighted.",
+ "questions": [
+  {
+   "stem": "Rashid's grandfather sold ____________ in Salalah.",
+   "options": [
+    "frankincense",
+    "spices",
+    "fishing boats"
+   ],
+   "answer": 0,
+   "evidence": "My grandfather sold frankincense there for forty years.",
+   "type": "mc"
+  },
+  {
+   "stem": "The idea of recording old stories came from ____________.",
+   "options": [
+    "Rashid's grandfather",
+    "the history teacher",
+    "Dana's grandmother"
+   ],
+   "answer": 1,
+   "evidence": "Mrs Amina, our history teacher. She said young people forget the old stories too quickly.",
+   "type": "mc"
+  },
+  {
+   "stem": "Dana's grandmother has a model of a ____________.",
+   "options": [
+    "fishing boat",
+    "frankincense tree",
+    "market shop"
+   ],
+   "answer": 0,
+   "evidence": "she has my grandfather's fishing boat too. Well, a model of it.",
+   "type": "mc"
+  },
+  {
+   "stem": "Each video is about ____________ long.",
+   "options": [
+    "three minutes",
+    "twelve minutes",
+    "twenty minutes"
+   ],
+   "answer": 0,
+   "evidence": "About three minutes. People do not watch long videos online.",
+   "type": "mc"
+  },
+  {
+   "stem": "They record in the library because it is ____________.",
+   "options": [
+    "modern",
+    "large",
+    "quiet"
+   ],
+   "answer": 2,
+   "evidence": "In the school library every Tuesday, because it is quiet. The art room was too noisy.",
+   "type": "mc"
+  },
+  {
+   "stem": "Khalid's job is to ____________.",
+   "options": [
+    "write the English descriptions",
+    "check the facts",
+    "photograph the objects"
+   ],
+   "answer": 1,
+   "evidence": "Khalid does. He is very careful.",
+   "type": "mc"
+  },
+  {
+   "stem": "The club wants to finish ____________ videos before the open day.",
+   "options": [
+    "twelve",
+    "twenty",
+    "forty"
+   ],
+   "answer": 1,
+   "evidence": "Twelve so far. We want twenty before the school open day in March.",
+   "type": "mc"
+  }
+ ]
+}

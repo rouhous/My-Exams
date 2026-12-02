@@ -1,0 +1,93 @@
+{
+ "id": "final-10-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nGood morning, everyone. My name is Mr Salim, and I want to tell you what happened during our school's first Green Week last term. The idea came from the science club, because students were worried about how much electricity the school was using. For five days, every class measured the energy it used. The results surprised us all. The computer room used the most electricity, mainly because the screens were never switched off at lunchtime. The science laboratories came second, and the art room used the least.\nEach class then chose three ways to save energy. My class decided to open the curtains instead of switching on the lights, to turn off the air conditioning during break time, and to charge our tablets from the new solar panels in the playground. Those panels were a gift from a local company, and they can charge thirty tablets at the same time.\nPart Two\nBy Friday, our class had reduced its electricity use by twenty per cent. The best class, Grade Nine B, reduced theirs by thirty-five per cent, and they won a trip to the solar power station in Ibri. More than two hundred students also planted ghaf trees behind the sports field. We chose the ghaf because it needs very little water, and it gives shade for birds and people.\nNext term, we will do it again, but this time each class will also study the water it uses. Our head teacher says the project taught us something more important than saving money: small daily habits, repeated by many people, really do change a community.",
+ "passage": "Part One\nGood morning, everyone. My name is Mr Salim, and I want to tell you what happened during our school's first Green Week last term. The idea came from the science club, because students were worried about how much electricity the school was using. For five days, every class measured the energy it used. The results surprised us all. The computer room used the most electricity, mainly because the screens were never switched off at lunchtime. The science laboratories came second, and the art room used the least.\nEach class then chose three ways to save energy. My class decided to open the curtains instead of switching on the lights, to turn off the air conditioning during break time, and to charge our tablets from the new solar panels in the playground. Those panels were a gift from a local company, and they can charge thirty tablets at the same time.\nPart Two\nBy Friday, our class had reduced its electricity use by twenty per cent. The best class, Grade Nine B, reduced theirs by thirty-five per cent, and they won a trip to the solar power station in Ibri. More than two hundred students also planted ghaf trees behind the sports field. We chose the ghaf because it needs very little water, and it gives shade for birds and people.\nNext term, we will do it again, but this time each class will also study the water it uses. Our head teacher says the project taught us something more important than saving money: small daily habits, repeated by many people, really do change a community.",
+ "questions": [
+  {
+   "stem": "Which group suggested the Green Week?",
+   "answer": "the science club",
+   "maxWords": 4,
+   "answers": [
+    "the science club",
+    "science club"
+   ],
+   "evidence": "The idea came from the science club",
+   "type": "short"
+  },
+  {
+   "stem": "Which room used the most electricity?",
+   "answer": "the computer room",
+   "maxWords": 4,
+   "answers": [
+    "the computer room",
+    "computer room"
+   ],
+   "evidence": "The computer room used the most electricity",
+   "type": "short"
+  },
+  {
+   "stem": "How many tablets can the solar panels charge at the same time?",
+   "answer": "thirty",
+   "maxWords": 4,
+   "answers": [
+    "thirty",
+    "30"
+   ],
+   "evidence": "they can charge thirty tablets at the same time",
+   "type": "short"
+  },
+  {
+   "stem": "Where did the students plant the trees?",
+   "answer": "behind the sports field",
+   "maxWords": 4,
+   "answers": [
+    "behind the sports field"
+   ],
+   "evidence": "planted ghaf trees behind the sports field",
+   "type": "short"
+  },
+  {
+   "stem": "The screens in the computer room were switched off at lunchtime.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "the screens were never switched off at lunchtime.",
+   "type": "tf"
+  },
+  {
+   "stem": "Mr Salim's class reduced its electricity use by thirty-five per cent.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "By Friday, our class had reduced its electricity use by twenty per cent.",
+   "type": "tf"
+  },
+  {
+   "stem": "Grade Nine B won a trip to a solar power station.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "The best class, Grade Nine B, reduced theirs by thirty-five per cent, and they won a trip to the solar power station in Ibri.",
+   "type": "tf"
+  },
+  {
+   "stem": "Next term, the classes will measure their water use.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Next term, we will do it again, but this time each class will also study the water it uses.",
+   "type": "tf"
+  }
+ ]
+}
