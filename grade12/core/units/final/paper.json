@@ -1,0 +1,480 @@
+{
+ "id": "final-12-core-comprehensive",
+ "grade": 12,
+ "durationMinutes": 180,
+ "marks": 70,
+ "status": "final_all_new",
+ "sections": {
+  "vcb": {
+   "title": "Vocabulary cloze",
+   "marks": 5,
+   "passage": "Last week I returned a broken watch to the shop, and the manager gave me a full (1) _____ at once. Next month I start university, and our first (2) _____ begins at eight in the morning. I will take the bus, although the bus (3) _____ to the city has doubled this year. During the holidays my family stayed in a hotel in Salalah, where every (4) _____ asked for a room with a sea view. On the way home, because of the fog, there was a long (5) _____ at the airport.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "refund",
+      "receipt",
+      "discount"
+     ],
+     "answer": 0,
+     "meaningAr": "استرداد المال",
+     "explanationAr": "refund تعني استرداد المبلغ المدفوع.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "lecture",
+      "holiday",
+      "meal"
+     ],
+     "answer": 0,
+     "meaningAr": "محاضرة",
+     "explanationAr": "lecture تعني محاضرة جامعية.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "fare",
+      "seat",
+      "driver"
+     ],
+     "answer": 0,
+     "meaningAr": "الأجرة",
+     "explanationAr": "fare تعني أجرة المواصلات.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "guest",
+      "owner",
+      "chef"
+     ],
+     "answer": 0,
+     "meaningAr": "النزيل",
+     "explanationAr": "guest تعني النزيل في الفندق.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "delay",
+      "flight",
+      "queue"
+     ],
+     "answer": 0,
+     "meaningAr": "تأخير",
+     "explanationAr": "delay تعني تأخير.",
+     "category": "vocabulary",
+     "type": "mc"
+    }
+   ]
+  },
+  "grm": {
+   "title": "Grammar: Dialogue cloze",
+   "marks": 5,
+   "passage": "Huda: Did you get to the shop in time yesterday?\nSara: No. By the time we arrived, the shop (1) _____ .\nHuda: What a pity! I think the tickets (2) _____ online last week.\nSara: They were. But you (3) _____ book early; the hotel is full in khareef.\nHuda: Good advice. What happened to you on the way?\nSara: I (4) _____ for the bus when it started to rain.\nHuda: Poor you!\nSara: Never mind. If I save enough money, I (5) _____ to Salalah this summer.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "had closed",
+      "has closed"
+     ],
+     "answer": 0,
+     "ruleAr": "نستخدم الماضي التام (had closed) للفعل الأقدم بين فعلين في الماضي.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "were bought",
+      "bought"
+     ],
+     "answer": 0,
+     "ruleAr": "نستخدم المبني للمجهول في الماضي: were bought، لأن الفعل وقع على التذاكر.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "should",
+      "would"
+     ],
+     "answer": 0,
+     "ruleAr": "should تعني ينبغي للنصيحة: You should book early.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "was waiting",
+      "waited"
+     ],
+     "answer": 0,
+     "ruleAr": "نستخدم الماضي المستمر (was waiting) لفعل طويل قطعه فعل قصير (started).",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "will travel",
+      "would travel"
+     ],
+     "answer": 0,
+     "ruleAr": "في الشرطية الأولى: If + مضارع بسيط، والجواب will + المصدر: will travel.",
+     "category": "grammar",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg1": {
+   "title": "Reading 1: Short texts",
+   "marks": 7,
+   "texts": [
+    {
+     "passage": "Notice: The school library holds its annual book sale this Thursday only, from 9.00 to 1.00. All books cost between one and three rials. Bring a bag for your books.",
+     "statement": "The book sale lasts for three days.",
+     "answer": 1
+    },
+    {
+     "passage": "Travel update: From next month, intercity bus passengers can show their ticket on their phone; a printed copy is no longer necessary. Please arrive at the station twenty minutes before departure.",
+     "statement": "Passengers must show a printed ticket.",
+     "answer": 1
+    },
+    {
+     "passage": "Dear guest, thank you for your message. We are very sorry that the building work disturbed your sleep. The work ends this week. We have moved you to a quiet room on the top floor at no extra cost.",
+     "statement": "The hotel apologised for the noise.",
+     "answer": 0
+    },
+    {
+     "passage": "University preparation course: Registration for the autumn course opens on Sunday. Students may register online or visit the admissions office between 8.00 and 2.00. Bring your school report and one photograph.",
+     "statement": "Students can register for the course online.",
+     "answer": 0
+    },
+    {
+     "passage": "Important message for passengers on flight WY612 to Salalah: because of strong winds, departure is delayed by ninety minutes. The new departure time is 19.30. Dinner will be served on board.",
+     "statement": "The flight leaves earlier than planned.",
+     "answer": 1
+    },
+    {
+     "passage": "From the City Sports Club: Members receive a twenty per cent discount on swimming lessons every Friday. Please show your membership card at the reception desk.",
+     "statement": "Members get a discount every day.",
+     "answer": 1
+    },
+    {
+     "passage": "Notice to customers: Our café will be closed on all public holidays this year. We are open every other day from 7.00 in the morning until 11.00 at night. Thank you for your understanding.",
+     "statement": "The café is closed on public holidays.",
+     "answer": 0
+    }
+   ],
+   "questions": [
+    {
+     "stem": "The book sale lasts for three days.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "this Thursday only",
+     "type": "tf"
+    },
+    {
+     "stem": "Passengers must show a printed ticket.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "a printed copy is no longer necessary",
+     "type": "tf"
+    },
+    {
+     "stem": "The hotel apologised for the noise.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "We are very sorry that the building work disturbed your sleep.",
+     "type": "tf"
+    },
+    {
+     "stem": "Students can register for the course online.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Students may register online",
+     "type": "tf"
+    },
+    {
+     "stem": "The flight leaves earlier than planned.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "departure is delayed by ninety minutes",
+     "type": "tf"
+    },
+    {
+     "stem": "Members get a discount every day.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "every Friday",
+     "type": "tf"
+    },
+    {
+     "stem": "The café is closed on public holidays.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "closed on all public holidays",
+     "type": "tf"
+    }
+   ]
+  },
+  "rdg2": {
+   "title": "Reading 2",
+   "marks": 8,
+   "passage": "Should every student take a gap year before university?\n\nIn many countries, the year between school and university has become a tradition. Students work, travel or volunteer, and return to their studies a year older. Supporters say this year is precious. A student who has worked in a shop understands money differently. A student who has volunteered in a hospital knows why she wants to study medicine. Universities, supporters add, welcome gap-year students because they arrive more mature, more organised and clearer about their goals. Some research even suggests they get better marks.\n\nOpponents see the matter differently. A gap year, they argue, is a gap in learning. Mathematics and languages fade quickly when they are not used, and some students never return to their books at all. There is also the question of money. Travel programmes can cost thousands of rials, which turns the gap year into a privilege for rich families. A student who needs to earn money for university, opponents say, gains nothing from a year of expensive adventures.\n\nPerhaps the wisest voices belong to the gap-year students themselves. Many say the year taught them things no classroom could: how to speak to strangers, how to solve problems alone, how to fail and continue. But they also admit that the year succeeded only because it had a plan. A year of work, service or careful travel changed them. A year of simply waiting, they agree, would have changed nothing.\n\nSo the real question may not be whether to take a gap year, but what to do with it. A planned year can open doors. An empty one is just twelve months older.",
+   "questions": [
+    {
+     "stem": "Supporters say universities welcome gap-year students because they are more ____________.",
+     "options": [
+      "wealthy",
+      "mature",
+      "relaxed"
+     ],
+     "answer": 1,
+     "evidence": "they arrive more mature, more organised and clearer about their goals",
+     "type": "mc"
+    },
+    {
+     "stem": "Opponents say mathematics and languages fade ____________.",
+     "options": [
+      "slowly",
+      "quickly",
+      "never"
+     ],
+     "answer": 1,
+     "evidence": "Mathematics and languages fade quickly when they are not used",
+     "type": "mc"
+    },
+    {
+     "stem": "Travel programmes can cost ____________.",
+     "options": [
+      "nothing",
+      "thousands of rials",
+      "a few rials"
+     ],
+     "answer": 1,
+     "evidence": "Travel programmes can cost thousands of rials",
+     "type": "mc"
+    },
+    {
+     "stem": "Opponents call the gap year a privilege for ____________ families.",
+     "options": [
+      "large",
+      "poor",
+      "rich"
+     ],
+     "answer": 2,
+     "evidence": "turns the gap year into a privilege for rich families",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap-year students say the year succeeded only because it had ____________.",
+     "options": [
+      "a plan",
+      "money",
+      "travel"
+     ],
+     "answer": 0,
+     "evidence": "the year succeeded only because it had a plan",
+     "type": "mc"
+    },
+    {
+     "stem": "Students learned how to speak to ____________.",
+     "options": [
+      "teachers",
+      "strangers",
+      "managers"
+     ],
+     "answer": 1,
+     "evidence": "how to speak to strangers, how to solve problems alone",
+     "type": "mc"
+    },
+    {
+     "stem": "The writer concludes that an empty gap year is just ____________.",
+     "options": [
+      "twelve months older",
+      "a wasted dream",
+      "a good rest"
+     ],
+     "answer": 0,
+     "evidence": "An empty one is just twelve months older.",
+     "type": "mc"
+    },
+    {
+     "stem": "Supporters mention that a student who worked in a shop understands ____________ differently.",
+     "options": [
+      "people",
+      "money",
+      "study"
+     ],
+     "answer": 1,
+     "evidence": "A student who has worked in a shop understands money differently.",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg3": {
+   "title": "Reading 3",
+   "marks": 10,
+   "passage": "Khalid's flight to Muscat was at six in the morning, which meant the airport bus left his town at three. His mother offered to drive him, but he refused politely. He was eighteen, accepted at the university of his dreams, and he wanted to begin his new life by managing the journey alone.\n\nAt the bus station, an elderly man sat beside him on the bench. \"First time travelling alone?\" the man asked, smiling. Khalid admitted that it was. The man, whose name was Salim, was a retired pilot. For the next three hours, as the bus moved through the dark mountains, Salim told stories about airports, storms and the kindness of strangers in strange cities.\n\nWhen the bus stopped for a break, Khalid bought two coffees and offered one to Salim. They talked about engineering, the subject Khalid would study. Salim listened seriously to the young man's plans and said something Khalid wrote in his notebook later: \"Travel teaches you that the world is larger than your fears.\"\n\nAt the airport, Salim helped Khalid find the right check-in desk and then shook his hand. \"You will do well,\" he said, \"because you ask good questions.\" Khalid watched the old man walk away and realised he had forgotten to ask where Salim was travelling to.\n\nDuring the flight, Khalid thought about the conversation. University suddenly seemed less frightening. If a three-hour bus ride could bring a friend, what could four years bring?\n\nYears later, after graduating as an engineer, Khalid still keeps the notebook. On its first page are the pilot's words, and under them Khalid added his own: \"Say yes to conversations. They are the cheapest education in the world.\" He tells this story to every student he meets who is afraid of the first journey.",
+   "questions": [
+    {
+     "stem": "What time was Khalid's flight?",
+     "answer": "six in the morning",
+     "maxWords": 4,
+     "answers": [
+      "six in the morning",
+      "at six",
+      "6 am",
+      "six"
+     ],
+     "evidence": "Khalid's flight to Muscat was at six in the morning",
+     "type": "short"
+    },
+    {
+     "stem": "What did Khalid's mother offer to do?",
+     "answer": "drive him",
+     "maxWords": 4,
+     "answers": [
+      "drive him",
+      "to drive him"
+     ],
+     "evidence": "His mother offered to drive him",
+     "type": "short"
+    },
+    {
+     "stem": "What was Salim's job before he retired?",
+     "answer": "pilot",
+     "maxWords": 3,
+     "answers": [
+      "pilot",
+      "a pilot",
+      "a retired pilot"
+     ],
+     "evidence": "The man, whose name was Salim, was a retired pilot.",
+     "type": "short"
+    },
+    {
+     "stem": "What subject will Khalid study?",
+     "answer": "engineering",
+     "maxWords": 3,
+     "answers": [
+      "engineering"
+     ],
+     "evidence": "They talked about engineering, the subject Khalid would study.",
+     "type": "short"
+    },
+    {
+     "stem": "What did Khalid forget to ask Salim?",
+     "answer": "where he was travelling to",
+     "maxWords": 5,
+     "answers": [
+      "where he was travelling to",
+      "where Salim was travelling to"
+     ],
+     "evidence": "he had forgotten to ask where Salim was travelling to.",
+     "type": "short"
+    },
+    {
+     "stem": "How long will Khalid's university course take?",
+     "answer": "four years",
+     "maxWords": 3,
+     "answers": [
+      "four years",
+      "4 years"
+     ],
+     "evidence": "what could four years bring?",
+     "type": "short"
+    },
+    {
+     "stem": "Khalid accepted his mother's offer to drive him.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "His mother offered to drive him, but he refused politely.",
+     "type": "mc"
+    },
+    {
+     "stem": "The bus journey took three hours.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "For the next three hours, as the bus moved through the dark mountains",
+     "type": "mc"
+    },
+    {
+     "stem": "Salim paid for the coffees.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "Khalid bought two coffees and offered one to Salim.",
+     "type": "mc"
+    },
+    {
+     "stem": "Khalid tells his story to students who fear their first journey.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "He tells this story to every student he meets who is afraid of the first journey.",
+     "type": "mc"
+    }
+   ]
+  },
+  "wrt1": {
+   "marks": 10,
+   "prompt": "Many students read online reviews before buying a product, while others trust advertisements or friends' advice. Evaluate the benefits and drawbacks of online reviews, and explain how students can shop wisely. Write at least 100 words.",
+   "minWords": 100,
+   "title": "Writing 1",
+   "grading": "teacher review"
+  },
+  "wrt2": {
+   "marks": 10,
+   "prompt": "Write a story of at least 100 words beginning: 'When the receptionist said there was no reservation in my name, I felt my face go hot.' Describe what happened, how you solved the problem and what you learned.",
+   "minWords": 100,
+   "title": "Writing 2",
+   "grading": "teacher review"
+  }
+ }
+}
