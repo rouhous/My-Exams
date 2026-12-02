@@ -381,6 +381,7 @@
     $('paper').querySelectorAll('input').forEach(input => { input.disabled = true; });
     $('paper').querySelectorAll('textarea').forEach(area => { area.readOnly = true; });
     let correct = 0, unanswered = 0;
+    const review = [];
     for (const { id, q, skill } of assessed) {
       const selected = state.answers[id] || '';
       const normalized = selected.trim().toUpperCase();
@@ -389,14 +390,20 @@
         : window.MyExamsShortAnswers.evaluate(selected, q).correct);
       if (okay) correct++;
       if (!selected.trim()) unanswered++;
-      // Keep automated scoring, but do not expose answer keys or explanations
-      // inside timed comprehensive/random exam papers.
-
+      if (!okay && window.MyExamsLearning && q.options) {
+        try {
+          const n = id.split('-').pop();
+          const ctx = { skill: skill, passage: q.passage || q.source && q.source.passage || '', script: q.script || q.source && q.source.script || '' };
+          review.push('<section class="exam-review-item"><h3 lang="en" dir="ltr">' + escape(skill.replace(/(\d)$/, ' $1').toUpperCase()) + ' · Item ' + n + (q.stem ? ' · ' + escape(q.stem) : '') + '</h3>' +
+            (selected.trim() ? '' : '<p dir="rtl" lang="ar">لم تُجب عن هذا السؤال.</p>') + window.MyExamsLearning.feedback(q, ctx, false) + '</section>');
+        } catch (e) { /* the score still shows */ }
+      }
     }
     const result = $('result');
     result.hidden = false;
     result.innerHTML = '<h2>' + (expired ? 'Time is up · Result' : 'Your result') +
-      '</h2><p class="exam-final-score"><strong>' + correct + ' / ' + assessed.length + '</strong></p>';
+      '</h2><p class="exam-final-score"><strong>' + correct + ' / ' + assessed.length + '</strong></p>' +
+      (review.length ? '<h3 dir="rtl" lang="ar">مراجعة الإجابات الخاطئة (' + review.length + ')</h3>' + review.join('') : '');
 
     if (!wasFinished) window.MyExamsJourney?.report({earned:correct, possible:assessed.length,
       writingPending:sections.some(section => section.key.startsWith('writing')), attemptId:state.attemptId});
@@ -417,7 +424,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=17', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=19', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
