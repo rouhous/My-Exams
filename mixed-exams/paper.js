@@ -13,7 +13,10 @@
   const seed = randomExam ? (validSeed ? Number(params.get('seed')) : newSeed()) : 20261120 + (grade <= 9 && /^\d$/.test(params.get('unit') || '') ? Number(params.get('unit')) : 0);
   const unitNo = grade >= 5 && grade <= 9 && !randomExam && /^\d$/.test(params.get('unit') || '') ? Number(params.get('unit')) : 0;
   const title = unitNo ? 'Unit ' + unitNo + ' exam' : randomExam ? 'Random exam' : 'Comprehensive exam';
-  const paperKey = 'my-exams-mixed-v1:' + scope + ':' + (unitNo ? 'unit' + unitNo + '-' : randomExam ? 'random-' : 'fixed-') + seed;
+  /* The comprehensive exam uses its own all-new bank (<scope>-final.json) when that file exists; unit and random papers keep using <scope>.json. */
+  let finalBank = false;
+  if (!unitNo && !randomExam) { try { const x = new XMLHttpRequest(); x.open('HEAD', './' + scope + '-final.json', false); x.send(); finalBank = x.status === 200; } catch (e) { finalBank = false; } }
+  const paperKey = 'my-exams-mixed-v1:' + scope + ':' + (unitNo ? 'unit' + unitNo + '-' : randomExam ? 'random-' : finalBank ? 'final-' : 'fixed-') + seed;
   const storageKey = window.MyExamsJourney?.storageKey(paperKey) || paperKey;
   const cachedPaper = 'my-exams-downloaded-papers-v1';
   const emptyState = () => ({ attemptId: window.MyExamsJourney ? crypto.randomUUID() : null, version: 2, started: null, page: 0, answers: {}, finished: false });
@@ -424,7 +427,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=19', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + (finalBank ? '-final' : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=20', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
@@ -463,7 +466,7 @@
       try {
         const ctl = new AbortController();
         const timer = setTimeout(() => ctl.abort(), 20000);
-        response = await fetch('./' + scope + '.json', { signal: ctl.signal });
+        response = await fetch('./' + scope + (finalBank ? '-final' : '') + '.json', { signal: ctl.signal });
         clearTimeout(timer);
         if (response.ok) break;
       } catch (e) { response = null; }
