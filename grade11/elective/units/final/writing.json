@@ -1,0 +1,38 @@
+{
+ "writing1": {
+  "marks": 10,
+  "prompt": "The chart shows the number of students joining four after-school clubs during one term. Describe the trend for each club, compare the numbers and suggest a reason for one change. Write at least 100 words.",
+  "minWords": 100,
+  "chart": {
+   "title": "Students joining after-school clubs (one term)",
+   "unit": "students",
+   "categories": [
+    "Week 1",
+    "Week 3",
+    "Week 6",
+    "Week 9"
+   ],
+   "series": [
+    {
+     "label": "Photography club",
+     "values": [
+      10,
+      22,
+      35,
+      40
+     ]
+    }
+   ],
+   "chartType": "column"
+  },
+  "id": "wrt1",
+  "title": "Writing 1"
+ },
+ "writing2": {
+  "marks": 10,
+  "prompt": "Write a formal email of at least 100 words to the director of a local museum. Ask permission for your class to visit the museum, explain what your class is studying about the past, and ask if a guide can speak to the students.",
+  "minWords": 100,
+  "id": "wrt2",
+  "title": "Writing 2"
+ }
+}

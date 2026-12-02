@@ -1,0 +1,107 @@
+{
+ "id": "final-11-elective-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 10,
+ "script": "My name is Salma, and I want to tell you about a workshop that changed how I study. Last term, our school invited a memory trainer named Dr Laila, and she taught us a method that is two thousand years old: the memory palace.\n\nThe idea is simple. Your brain forgets lists, but it remembers places. So you take a place you know well, like your house, and you put the things you want to remember inside it, one in each room. The stranger the picture, the better you remember it.\n\nDr Laila tested us immediately. She read twenty words, and we had to remember them in order. I put an elephant in my kitchen, a bicycle in the bathroom, and a book on my bed. I remembered nineteen words. Before the workshop, I usually remembered seven.\n\nThen we used the method for real subjects. For history, I walked through my grandmother's house and found a date in every room. For English vocabulary, I placed new words along my walk to school. The shop on the corner became \"ancient\", the big tree became \"valuable\".\n\nDr Laila gave us three rules. Review after one hour, then after one day, then after one week. Sleep enough, because the brain saves memories during sleep. And never study with your phone beside you, because every notification breaks the palace into pieces.\n\nThe workshop lasted only two hours, but our class still talks about it. My marks in history went up by twenty per cent this term. More importantly, I stopped being afraid of long lists. My brain, it turns out, was never bad at remembering. I was just using it the wrong way.",
+ "passage": "My name is Salma, and I want to tell you about a workshop that changed how I study. Last term, our school invited a memory trainer named Dr Laila, and she taught us a method that is two thousand years old: the memory palace.\n\nThe idea is simple. Your brain forgets lists, but it remembers places. So you take a place you know well, like your house, and you put the things you want to remember inside it, one in each room. The stranger the picture, the better you remember it.\n\nDr Laila tested us immediately. She read twenty words, and we had to remember them in order. I put an elephant in my kitchen, a bicycle in the bathroom, and a book on my bed. I remembered nineteen words. Before the workshop, I usually remembered seven.\n\nThen we used the method for real subjects. For history, I walked through my grandmother's house and found a date in every room. For English vocabulary, I placed new words along my walk to school. The shop on the corner became \"ancient\", the big tree became \"valuable\".\n\nDr Laila gave us three rules. Review after one hour, then after one day, then after one week. Sleep enough, because the brain saves memories during sleep. And never study with your phone beside you, because every notification breaks the palace into pieces.\n\nThe workshop lasted only two hours, but our class still talks about it. My marks in history went up by twenty per cent this term. More importantly, I stopped being afraid of long lists. My brain, it turns out, was never bad at remembering. I was just using it the wrong way.",
+ "questions": [
+  {
+   "stem": "Who taught the workshop?",
+   "answer": "Dr Laila",
+   "maxWords": 3,
+   "answers": [
+    "Dr Laila",
+    "a memory trainer",
+    "Dr Laila, a memory trainer"
+   ],
+   "evidence": "our school invited a memory trainer named Dr Laila",
+   "type": "short"
+  },
+  {
+   "stem": "How old is the memory palace method?",
+   "answer": "2000 years old",
+   "maxWords": 4,
+   "answers": [
+    "2000 years old",
+    "two thousand years old",
+    "two thousand years"
+   ],
+   "evidence": "a method that is two thousand years old",
+   "type": "short"
+  },
+  {
+   "stem": "How many words did Salma remember in the test?",
+   "answer": "nineteen",
+   "maxWords": 3,
+   "answers": [
+    "nineteen",
+    "19"
+   ],
+   "evidence": "I remembered nineteen words.",
+   "type": "short"
+  },
+  {
+   "stem": "How many words did she usually remember before?",
+   "answer": "seven",
+   "maxWords": 3,
+   "answers": [
+    "seven",
+    "7"
+   ],
+   "evidence": "Before the workshop, I usually remembered seven.",
+   "type": "short"
+  },
+  {
+   "stem": "By how much did her history marks go up?",
+   "answer": "twenty per cent",
+   "maxWords": 4,
+   "answers": [
+    "twenty per cent",
+    "20%",
+    "20 per cent"
+   ],
+   "evidence": "My marks in history went up by twenty per cent",
+   "type": "short"
+  },
+  {
+   "stem": "How long did the workshop last?",
+   "answer": "two hours",
+   "maxWords": 3,
+   "answers": [
+    "two hours",
+    "2 hours"
+   ],
+   "evidence": "The workshop lasted only two hours",
+   "type": "short"
+  },
+  {
+   "stem": "Complete: You put the things you want to remember inside a _____ you know well.",
+   "answer": "place",
+   "maxWords": 1,
+   "evidence": "you take a place you know well, like your house",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: The stranger the picture, the _____ you remember it.",
+   "answer": "better",
+   "maxWords": 1,
+   "evidence": "The stranger the picture, the better you remember it.",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: The brain saves memories during _____.",
+   "answer": "sleep",
+   "maxWords": 1,
+   "evidence": "the brain saves memories during sleep",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: Every notification breaks the _____ into pieces.",
+   "answer": "palace",
+   "maxWords": 1,
+   "evidence": "every notification breaks the palace into pieces",
+   "type": "gap"
+  }
+ ]
+}

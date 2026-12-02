@@ -1,0 +1,117 @@
+{
+ "skill": "Reading 1",
+ "marks": 10,
+ "passage": "Is social media fame a real job?\n\nAsk a class of fifteen-year-olds what they want to be, and several will answer: famous. Not famous for anything in particular, just famous. Researchers who study teenage ambitions say this is new, and it worries them. A generation ago, young people wanted to be doctors, pilots or teachers. Today, many want to be content creators.\n\nThe dream is not completely false. A small number of creators earn good money from videos, and a few become genuinely wealthy. In Oman and the Gulf, young chefs, gamers and comedians have built real careers online. They work with cameras, editing software and advertisers, and some employ whole teams.\n\nBut the numbers tell a harder story. For every creator who earns a living, thousands earn almost nothing. Studies of video platforms show that most channels never reach a thousand subscribers. Fame online is also fragile: an account can lose its audience in a month when tastes change or the platform changes its rules. Many creators describe constant pressure to post every day, and many say they feel unable to stop, even when they are exhausted.\n\nTeachers suggest a middle path. Learn the real skills behind the screen: writing, filming, speaking well, understanding numbers. These skills are useful in journalism, marketing and business, whether or not fame arrives. A student who can tell a good story has something to offer. A student who can only count followers has nothing when the followers leave.\n\nPerhaps the wisest advice comes from the creators themselves. Again and again, they say the same thing: make videos because you love the subject, not because you love the attention. Attention is a bad boss, but passion is a good teacher.",
+ "questions": [
+  {
+   "stem": "What do many teenagers want to be today?",
+   "answer": "famous",
+   "maxWords": 3,
+   "answers": [
+    "famous",
+    "content creators",
+    "famous content creators"
+   ],
+   "evidence": "several will answer: famous.",
+   "type": "short"
+  },
+  {
+   "stem": "What did young people want to be a generation ago?",
+   "answer": "doctors, pilots or teachers",
+   "maxWords": 5,
+   "answers": [
+    "doctors, pilots or teachers",
+    "doctors pilots or teachers"
+   ],
+   "evidence": "young people wanted to be doctors, pilots or teachers",
+   "type": "short"
+  },
+  {
+   "stem": "How many subscribers do most channels never reach?",
+   "answer": "a thousand",
+   "maxWords": 3,
+   "answers": [
+    "a thousand",
+    "1000",
+    "one thousand"
+   ],
+   "evidence": "most channels never reach a thousand subscribers",
+   "type": "short"
+  },
+  {
+   "stem": "How quickly can an account lose its audience?",
+   "answer": "in a month",
+   "maxWords": 4,
+   "answers": [
+    "in a month",
+    "a month"
+   ],
+   "evidence": "an account can lose its audience in a month",
+   "type": "short"
+  },
+  {
+   "stem": "What do many creators feel unable to do?",
+   "answer": "stop",
+   "maxWords": 3,
+   "answers": [
+    "stop",
+    "to stop",
+    "stop posting"
+   ],
+   "evidence": "many say they feel unable to stop, even when they are exhausted",
+   "type": "short"
+  },
+  {
+   "stem": "Which skills do teachers suggest learning?",
+   "answer": "writing, filming, speaking well",
+   "maxWords": 6,
+   "answers": [
+    "writing, filming, speaking well",
+    "writing filming speaking well",
+    "writing, filming, speaking"
+   ],
+   "evidence": "Learn the real skills behind the screen: writing, filming, speaking well, understanding numbers.",
+   "type": "short"
+  },
+  {
+   "stem": "A generation ago, teenagers wanted to be content creators.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "A generation ago, young people wanted to be doctors, pilots or teachers.",
+   "type": "tf"
+  },
+  {
+   "stem": "Some online creators employ whole teams.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "some employ whole teams",
+   "type": "tf"
+  },
+  {
+   "stem": "Most video channels earn good money.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "For every creator who earns a living, thousands earn almost nothing.",
+   "type": "tf"
+  },
+  {
+   "stem": "Creators advise making videos for the attention.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "make videos because you love the subject, not because you love the attention.",
+   "type": "tf"
+  }
+ ]
+}

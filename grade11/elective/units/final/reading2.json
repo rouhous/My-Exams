@@ -1,0 +1,125 @@
+{
+ "skill": "Reading 2",
+ "marks": 10,
+ "passage": "Paragraph A\nThirty years ago, if a family in Oman wanted news, they waited for the evening broadcast or bought the morning paper. Photographs were taken on cameras with film, and you could not see a picture until it was printed days later. Letters to relatives abroad took two weeks, and a phone call to another country cost more than a good meal.\n\nParagraph B\nThen came the mobile phone, and after it, the smartphone. Suddenly the whole day's news arrived every minute. Families separated by oceans saw each other's faces on small screens. A photograph taken in the morning in Muscat could make a grandmother smile in Zanzibar before lunch.\n\nParagraph C\nThe change brought real gifts. Students in mountain villages joined online classes with teachers in the capital. Small shops in the souq found customers in Europe. During storms, warnings reached every phone in minutes, and lives were saved.\n\nParagraph D\nBut the change also took things away. Neighbours who once talked for hours on doorsteps now send short messages. Children who played in the street watch screens in their rooms. Older people sometimes feel that the world is talking too fast for them to join.\n\nParagraph E\nToday, families are trying to find a balance. Some have a simple rule: no phones during dinner. Others keep Friday for visits, the old way, with coffee and conversation. The technology is not going away, and perhaps it should not. The question is no longer whether we use it, but whether we control it, or it controls us.",
+ "questions": [
+  {
+   "stem": "Thirty years ago, how did families in Oman get their news?",
+   "options": [
+    "from the evening broadcast or morning paper",
+    "from smartphones",
+    "from online classes"
+   ],
+   "answer": 0,
+   "evidence": "they waited for the evening broadcast or bought the morning paper",
+   "type": "mc"
+  },
+  {
+   "stem": "Letters to relatives abroad took ____________.",
+   "options": [
+    "two days",
+    "two weeks",
+    "a month"
+   ],
+   "answer": 1,
+   "evidence": "Letters to relatives abroad took two weeks",
+   "type": "mc"
+  },
+  {
+   "stem": "What arrived every minute after the smartphone?",
+   "options": [
+    "letters",
+    "photographs",
+    "the whole day's news"
+   ],
+   "answer": 2,
+   "evidence": "Suddenly the whole day's news arrived every minute.",
+   "type": "mc"
+  },
+  {
+   "stem": "During storms, warnings reached every phone in ____________.",
+   "options": [
+    "minutes",
+    "hours",
+    "days"
+   ],
+   "answer": 0,
+   "evidence": "During storms, warnings reached every phone in minutes",
+   "type": "mc"
+  },
+  {
+   "stem": "Small shops in the souq found customers in ____________.",
+   "options": [
+    "the capital",
+    "Europe",
+    "mountain villages"
+   ],
+   "answer": 1,
+   "evidence": "Small shops in the souq found customers in Europe.",
+   "type": "mc"
+  },
+  {
+   "stem": "Neighbours now communicate by ____________.",
+   "options": [
+    "talking on doorsteps",
+    "short messages",
+    "long letters"
+   ],
+   "answer": 1,
+   "evidence": "Neighbours who once talked for hours on doorsteps now send short messages.",
+   "type": "mc"
+  },
+  {
+   "stem": "Choose the best heading for paragraph A.",
+   "options": [
+    "Life before the smartphone",
+    "New technology arrives",
+    "Real gifts of the change",
+    "What the change took away",
+    "Finding a balance",
+    "The future of news"
+   ],
+   "answer": 0,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph B.",
+   "options": [
+    "Life before the smartphone",
+    "New technology arrives",
+    "Real gifts of the change",
+    "What the change took away",
+    "Finding a balance",
+    "The future of news"
+   ],
+   "answer": 1,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph C.",
+   "options": [
+    "Life before the smartphone",
+    "New technology arrives",
+    "Real gifts of the change",
+    "What the change took away",
+    "Finding a balance",
+    "The future of news"
+   ],
+   "answer": 2,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph D.",
+   "options": [
+    "Life before the smartphone",
+    "New technology arrives",
+    "Real gifts of the change",
+    "What the change took away",
+    "Finding a balance",
+    "The future of news"
+   ],
+   "answer": 3,
+   "type": "match"
+  }
+ ]
+}
