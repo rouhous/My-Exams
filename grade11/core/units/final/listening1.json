@@ -1,0 +1,91 @@
+{
+ "id": "final-11-core-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Presenter: I am at the school innovation fair, standing next to a phone on a table. Beside it is Noor, a Grade Eleven student. Noor, what does your app do?\nNoor: It is called Path Finder. It shows tourists the small historical places in our town, not just the famous ones.\nPresenter: Small places like what?\nNoor: Old doors, traditional wells, tiny mosques. People walk past them every day and never notice them.\nPresenter: Where did the idea come from?\nNoor: From my uncle. He is a tour guide, and visitors always ask him the same question: what else is there to see?\nPresenter: So you built an app to answer it.\nNoor: With my friend Talal. He wrote the code, and I collected the information and the photographs.\nPresenter: How long did that take?\nNoor: Four months. The coding was fast, but checking the history took weeks. We asked the museum to read everything.\nPresenter: That was wise. What happens when a tourist opens the app near one of these places?\nNoor: The phone plays a one-minute recording. It tells the story of the place in English or Arabic.\nPresenter: Who recorded the voices?\nNoor: Students from our school drama club. Twelve of them. They loved doing it.\nPresenter: How many places are in the app now?\nNoor: Twenty-five. We want to reach forty by the end of the year.\nPresenter: And is the app free?\nNoor: Completely free. We won a small prize from the wilayat, and that paid for the internet costs.\nPresenter: What was the hardest part of the project?\nNoor: Believing that people would care. But three hundred people downloaded it in the first week.\nPresenter: What is next for Path Finder?\nNoor: Walking routes for families, with questions for children to answer along the way.\nPresenter: Noor, thank you. Good luck at the national competition in Muscat.\nNoor: Thank you. That is next month, and we are nervous already!",
+ "passage": "Presenter: I am at the school innovation fair, standing next to a phone on a table. Beside it is Noor, a Grade Eleven student. Noor, what does your app do?\nNoor: It is called Path Finder. It shows tourists the small historical places in our town, not just the famous ones.\nPresenter: Small places like what?\nNoor: Old doors, traditional wells, tiny mosques. People walk past them every day and never notice them.\nPresenter: Where did the idea come from?\nNoor: From my uncle. He is a tour guide, and visitors always ask him the same question: what else is there to see?\nPresenter: So you built an app to answer it.\nNoor: With my friend Talal. He wrote the code, and I collected the information and the photographs.\nPresenter: How long did that take?\nNoor: Four months. The coding was fast, but checking the history took weeks. We asked the museum to read everything.\nPresenter: That was wise. What happens when a tourist opens the app near one of these places?\nNoor: The phone plays a one-minute recording. It tells the story of the place in English or Arabic.\nPresenter: Who recorded the voices?\nNoor: Students from our school drama club. Twelve of them. They loved doing it.\nPresenter: How many places are in the app now?\nNoor: Twenty-five. We want to reach forty by the end of the year.\nPresenter: And is the app free?\nNoor: Completely free. We won a small prize from the wilayat, and that paid for the internet costs.\nPresenter: What was the hardest part of the project?\nNoor: Believing that people would care. But three hundred people downloaded it in the first week.\nPresenter: What is next for Path Finder?\nNoor: Walking routes for families, with questions for children to answer along the way.\nPresenter: Noor, thank you. Good luck at the national competition in Muscat.\nNoor: Thank you. That is next month, and we are nervous already!",
+ "questions": [
+  {
+   "stem": "Noor's app shows tourists ____________.",
+   "options": [
+    "famous restaurants",
+    "small historical places",
+    "hotel prices"
+   ],
+   "answer": 1,
+   "evidence": "It shows tourists the small historical places in our town, not just the famous ones.",
+   "type": "mc"
+  },
+  {
+   "stem": "The idea for the app came from Noor's ____________.",
+   "options": [
+    "teacher",
+    "uncle",
+    "friend"
+   ],
+   "answer": 1,
+   "evidence": "From my uncle. He is a tour guide",
+   "type": "mc"
+  },
+  {
+   "stem": "Talal's job in the project was ____________.",
+   "options": [
+    "writing the code",
+    "taking photographs",
+    "collecting information"
+   ],
+   "answer": 0,
+   "evidence": "He wrote the code, and I collected the information and the photographs.",
+   "type": "mc"
+  },
+  {
+   "stem": "The whole project took ____________.",
+   "options": [
+    "one month",
+    "four months",
+    "a year"
+   ],
+   "answer": 1,
+   "evidence": "Four months. The coding was fast, but checking the history took weeks.",
+   "type": "mc"
+  },
+  {
+   "stem": "Near a historical place, the phone plays ____________.",
+   "options": [
+    "a song",
+    "a one-minute recording",
+    "an advertisement"
+   ],
+   "answer": 1,
+   "evidence": "The phone plays a one-minute recording. It tells the story of the place in English or Arabic.",
+   "type": "mc"
+  },
+  {
+   "stem": "The voices in the app belong to ____________.",
+   "options": [
+    "students from the drama club",
+    "tour guides",
+    "museum workers"
+   ],
+   "answer": 0,
+   "evidence": "Students from our school drama club. Twelve of them.",
+   "type": "mc"
+  },
+  {
+   "stem": "The app has ____________ places now.",
+   "options": [
+    "twelve",
+    "twenty-five",
+    "forty"
+   ],
+   "answer": 1,
+   "evidence": "Twenty-five. We want to reach forty by the end of the year.",
+   "type": "mc"
+  }
+ ],
+ "speakerGenders": {
+  "Noor": "female",
+  "Talal": "male"
+ }
+}
