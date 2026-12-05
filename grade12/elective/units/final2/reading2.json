@@ -1,0 +1,160 @@
+{
+ "skill": "Reading 2",
+ "marks": 13,
+ "passage": "Paragraph A\nIn 2050, the planners tell us, our neighbourhood will not have a single power bill. Every roof will carry solar panels, and every home will make more electricity than it uses. Families will sell the extra power back to the city, turning each house into a tiny power station.\n\nParagraph B\nThe streets will look different too. Cars will park at the edge of the neighbourhood in shared electric vehicles, and the streets between the houses will belong to walkers, cyclists and children. Shops, the school and the clinic will all be within a ten-minute walk, so most families will rarely drive at all.\n\nParagraph C\nThe most surprising idea is vertical gardening. Balconies and walls will grow vegetables, and each building will have a shared garden on its roof. Neighbours will plant, water and harvest together, and the planners say a building of fifty flats could grow half the salad its residents eat.\n\nParagraph D\nWater, our scarcest treasure, will be used twice. Water from sinks and showers will be cleaned by small filters in each building and used again for the gardens. The planners call this greywater, and they promise it will cut a family's water bill by forty per cent.\n\nParagraph E\nSome of these ideas are already real. In one pilot project in Seeb, forty homes have shared a solar roof and a greywater garden for three years. The families there pay a third less for electricity, and their rooftop garden supplies the local market every Friday.\n\nParagraph F\nYet the planners insist the future neighbourhood is not really about panels or pipes. It is about the shared garden and the shared street, places designed so that neighbours meet daily. A neighbourhood, they say, is a machine for making friends, and the future simply oils the machine.",
+ "questions": [
+  {
+   "stem": "In 2050, homes will make ____________ electricity than they use.",
+   "options": [
+    "less",
+    "more",
+    "cheaper"
+   ],
+   "answer": 1,
+   "evidence": "every home will make more electricity than it uses",
+   "type": "mc"
+  },
+  {
+   "stem": "Cars will park ____________ of the neighbourhood.",
+   "options": [
+    "in the centre",
+    "in every street",
+    "at the edge"
+   ],
+   "answer": 2,
+   "evidence": "Cars will park at the edge of the neighbourhood",
+   "type": "mc"
+  },
+  {
+   "stem": "Everything a family needs will be within a ____________ walk.",
+   "options": [
+    "ten-minute",
+    "twenty-minute",
+    "five-minute"
+   ],
+   "answer": 0,
+   "evidence": "all be within a ten-minute walk",
+   "type": "mc"
+  },
+  {
+   "stem": "A building of fifty flats could grow half the ____________ its residents eat.",
+   "options": [
+    "bread",
+    "fruit",
+    "salad"
+   ],
+   "answer": 2,
+   "evidence": "could grow half the salad its residents eat",
+   "type": "mc"
+  },
+  {
+   "stem": "Greywater is cleaned water from ____________.",
+   "options": [
+    "the sea",
+    "sinks and showers",
+    "rain"
+   ],
+   "answer": 1,
+   "evidence": "Water from sinks and showers will be cleaned by small filters",
+   "type": "mc"
+  },
+  {
+   "stem": "The Seeb pilot project has run for ____________ years.",
+   "options": [
+    "three",
+    "two",
+    "forty"
+   ],
+   "answer": 0,
+   "evidence": "have shared a solar roof and a greywater garden for three years",
+   "type": "mc"
+  },
+  {
+   "stem": "Seeb families pay ____________ less for electricity.",
+   "options": [
+    "half",
+    "a quarter",
+    "a third"
+   ],
+   "answer": 2,
+   "evidence": "The families there pay a third less for electricity",
+   "type": "mc"
+  },
+  {
+   "stem": "The planners call a neighbourhood a machine for making ____________.",
+   "options": [
+    "money",
+    "friends",
+    "power"
+   ],
+   "answer": 1,
+   "evidence": "a machine for making friends",
+   "type": "mc"
+  },
+  {
+   "stem": "Choose the best heading for paragraph A.",
+   "options": [
+    "Homes that make their own power",
+    "Streets for people, not cars",
+    "A school project becomes real",
+    "Water that is never wasted",
+    "Gardens in the sky",
+    "Neighbours who know each other"
+   ],
+   "answer": 0,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph B.",
+   "options": [
+    "Homes that make their own power",
+    "Streets for people, not cars",
+    "A school project becomes real",
+    "Water that is never wasted",
+    "Gardens in the sky",
+    "Neighbours who know each other"
+   ],
+   "answer": 1,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph C.",
+   "options": [
+    "Homes that make their own power",
+    "Streets for people, not cars",
+    "A school project becomes real",
+    "Water that is never wasted",
+    "Gardens in the sky",
+    "Neighbours who know each other"
+   ],
+   "answer": 4,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph D.",
+   "options": [
+    "Homes that make their own power",
+    "Streets for people, not cars",
+    "A school project becomes real",
+    "Water that is never wasted",
+    "Gardens in the sky",
+    "Neighbours who know each other"
+   ],
+   "answer": 3,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph F.",
+   "options": [
+    "Homes that make their own power",
+    "Streets for people, not cars",
+    "A school project becomes real",
+    "Water that is never wasted",
+    "Gardens in the sky",
+    "Neighbours who know each other"
+   ],
+   "answer": 5,
+   "type": "match"
+  }
+ ]
+}

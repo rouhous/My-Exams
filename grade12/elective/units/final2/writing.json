@@ -1,0 +1,47 @@
+{
+ "writing1": {
+  "marks": 15,
+  "id": "wrt1",
+  "title": "Writing 1",
+  "minWords": 150,
+  "prompt": "Some people believe that charity work should be a required part of every school's programme. Others believe that school time should be spent only on academic subjects. Discuss both views and give your own opinion. Write at least 150 words."
+ },
+ "writing2": {
+  "marks": 10,
+  "id": "wrt2",
+  "title": "Writing 2",
+  "minWords": 150,
+  "prompt": "The chart shows the money raised by four stalls at the school charity market in 2024 and 2025. Summarise the main features and make relevant comparisons. Include accurate numbers. Write at least 150 words.",
+  "chart": {
+   "chartType": "grouped_column",
+   "title": "Money raised at the charity market (2024–2025)",
+   "unit": "rials",
+   "categories": [
+    "Food stall",
+    "Crafts stall",
+    "Book corner",
+    "Games corner"
+   ],
+   "series": [
+    {
+     "year": "2024",
+     "values": [
+      120,
+      60,
+      45,
+      80
+     ]
+    },
+    {
+     "year": "2025",
+     "values": [
+      150,
+      95,
+      70,
+      135
+     ]
+    }
+   ]
+  }
+ }
+}
