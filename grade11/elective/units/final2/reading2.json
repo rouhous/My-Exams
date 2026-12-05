@@ -1,0 +1,125 @@
+{
+ "skill": "Reading 2",
+ "marks": 10,
+ "passage": "Paragraph A\nYour memory is not a video camera. It does not record events exactly as they happened. Instead, the brain keeps the main idea of an experience and rebuilds the details later, and every rebuilding changes the memory a little. This is why two people can remember the same school day very differently.\n\nParagraph B\nMemory researchers divide remembering into three steps: encoding, storage and recall. Encoding happens when you first pay attention to something. Storage is keeping the information over time. Recall is pulling it back out when you need it, for example in an exam. A problem in any one step means the information is lost to you, even if the other steps worked.\n\nParagraph C\nSleep plays a surprising role. While you sleep, the brain sorts the day's experiences and moves important ones into long-term storage. Students who sleep badly after studying remember less than students who sleep well, even when both groups study the same hours. Cramming all night can therefore steal the very points it was meant to win.\n\nParagraph D\nThe good news is that memory responds to training. Spaced practice, where you review material after one day, then three days, then a week, beats one long study session. Teaching a topic to a friend is another powerful method, because explaining forces the brain to rebuild the memory clearly. Small habits, repeated, beat heroic all-night efforts.",
+ "questions": [
+  {
+   "stem": "The brain keeps ____________ of an experience.",
+   "options": [
+    "every detail",
+    "the main idea",
+    "nothing"
+   ],
+   "answer": 1,
+   "evidence": "the brain keeps the main idea of an experience",
+   "type": "mc"
+  },
+  {
+   "stem": "Two people can remember the same day ____________.",
+   "options": [
+    "very differently",
+    "exactly the same way",
+    "only in photographs"
+   ],
+   "answer": 0,
+   "evidence": "two people can remember the same school day very differently",
+   "type": "mc"
+  },
+  {
+   "stem": "The three steps of remembering are encoding, storage and ____________.",
+   "options": [
+    "sleep",
+    "recall",
+    "attention"
+   ],
+   "answer": 1,
+   "evidence": "encoding, storage and recall",
+   "type": "mc"
+  },
+  {
+   "stem": "During sleep, the brain moves important experiences into ____________.",
+   "options": [
+    "short-term memory",
+    "long-term storage",
+    "dreams"
+   ],
+   "answer": 1,
+   "evidence": "moves important ones into long-term storage",
+   "type": "mc"
+  },
+  {
+   "stem": "Cramming all night can ____________.",
+   "options": [
+    "steal the points it was meant to win",
+    "double your marks",
+    "replace sleep"
+   ],
+   "answer": 0,
+   "evidence": "Cramming all night can therefore steal the very points it was meant to win",
+   "type": "mc"
+  },
+  {
+   "stem": "In spaced practice, you review after one day, three days and ____________.",
+   "options": [
+    "one hour",
+    "a month",
+    "a week"
+   ],
+   "answer": 2,
+   "evidence": "after one day, then three days, then a week",
+   "type": "mc"
+  },
+  {
+   "stem": "Choose the best heading for paragraph A.",
+   "options": [
+    "Life before the smartphone",
+    "Memory is rebuilt, not replayed",
+    "The three steps of remembering",
+    "Why sleep matters for memory",
+    "Training your memory",
+    "The cost of cramming"
+   ],
+   "answer": 1,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph B.",
+   "options": [
+    "Life before the smartphone",
+    "Memory is rebuilt, not replayed",
+    "The three steps of remembering",
+    "Why sleep matters for memory",
+    "Training your memory",
+    "The cost of cramming"
+   ],
+   "answer": 2,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph C.",
+   "options": [
+    "Life before the smartphone",
+    "Memory is rebuilt, not replayed",
+    "The three steps of remembering",
+    "Why sleep matters for memory",
+    "Training your memory",
+    "The cost of cramming"
+   ],
+   "answer": 3,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph D.",
+   "options": [
+    "Life before the smartphone",
+    "Memory is rebuilt, not replayed",
+    "The three steps of remembering",
+    "Why sleep matters for memory",
+    "Training your memory",
+    "The cost of cramming"
+   ],
+   "answer": 4,
+   "type": "match"
+  }
+ ]
+}

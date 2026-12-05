@@ -1,0 +1,108 @@
+{
+ "id": "final-11-elective-f2-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 10,
+ "script": "Part One\nLast summer, I worked for six weeks in a big hotel in Muscat. My uncle manages the kitchen, but he refused to give me an easy job there. Instead, I worked at the front desk with the reception team, and I am grateful now that he said no.\nThe first week was terrible. I had to smile at angry guests, answer the phone in English and Arabic, and remember a hundred small rules: which floor the gym is on, when breakfast ends, how to find a booking on the computer.\nPart Two\nBy the third week, something changed. I stopped being afraid of the phone. I learned that an angry guest usually wants one thing: somebody who listens without arguing. My supervisor, Mrs Amal, told me I had the right character for hospitality work.\nThe job paid three rials an hour, but the real payment was different. I came home every evening knowing exactly which skills I needed to improve: my typing speed, my spoken English, and my patience.\nNext year I will study tourism at college. The summer job did not give me a career, but it gave me a direction, and a direction is worth more than six weeks of pocket money.",
+ "passage": "Part One\nLast summer, I worked for six weeks in a big hotel in Muscat. My uncle manages the kitchen, but he refused to give me an easy job there. Instead, I worked at the front desk with the reception team, and I am grateful now that he said no.\nThe first week was terrible. I had to smile at angry guests, answer the phone in English and Arabic, and remember a hundred small rules: which floor the gym is on, when breakfast ends, how to find a booking on the computer.\nPart Two\nBy the third week, something changed. I stopped being afraid of the phone. I learned that an angry guest usually wants one thing: somebody who listens without arguing. My supervisor, Mrs Amal, told me I had the right character for hospitality work.\nThe job paid three rials an hour, but the real payment was different. I came home every evening knowing exactly which skills I needed to improve: my typing speed, my spoken English, and my patience.\nNext year I will study tourism at college. The summer job did not give me a career, but it gave me a direction, and a direction is worth more than six weeks of pocket money.",
+ "questions": [
+  {
+   "stem": "Where did the speaker work last summer?",
+   "answer": "in a big hotel",
+   "maxWords": 5,
+   "answers": [
+    "in a big hotel",
+    "in a big hotel in Muscat",
+    "a big hotel in Muscat"
+   ],
+   "evidence": "I worked for six weeks in a big hotel in Muscat",
+   "type": "short"
+  },
+  {
+   "stem": "Who manages the kitchen?",
+   "answer": "his uncle",
+   "maxWords": 3,
+   "answers": [
+    "his uncle",
+    "my uncle",
+    "the speaker's uncle"
+   ],
+   "evidence": "My uncle manages the kitchen",
+   "type": "short"
+  },
+  {
+   "stem": "Which team did the speaker join?",
+   "answer": "the reception team",
+   "maxWords": 4,
+   "answers": [
+    "the reception team",
+    "reception",
+    "the front desk team"
+   ],
+   "evidence": "I worked at the front desk with the reception team",
+   "type": "short"
+  },
+  {
+   "stem": "When did the speaker stop fearing the phone?",
+   "answer": "by the third week",
+   "maxWords": 5,
+   "answers": [
+    "by the third week",
+    "in the third week",
+    "the third week"
+   ],
+   "evidence": "By the third week, something changed",
+   "type": "short"
+  },
+  {
+   "stem": "How much did the job pay per hour?",
+   "answer": "three rials",
+   "maxWords": 3,
+   "answers": [
+    "three rials",
+    "3 rials",
+    "three rials an hour"
+   ],
+   "evidence": "The job paid three rials an hour",
+   "type": "short"
+  },
+  {
+   "stem": "What will the speaker study at college?",
+   "answer": "tourism",
+   "maxWords": 2,
+   "answers": [
+    "tourism"
+   ],
+   "evidence": "Next year I will study tourism at college",
+   "type": "short"
+  },
+  {
+   "stem": "Complete: An angry guest usually wants somebody who _____ without arguing.",
+   "answer": "listens",
+   "maxWords": 1,
+   "evidence": "somebody who listens without arguing",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: The speaker's supervisor was called Mrs _____.",
+   "answer": "Amal",
+   "maxWords": 1,
+   "evidence": "My supervisor, Mrs Amal",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: The speaker wanted to improve his typing speed, spoken English and _____.",
+   "answer": "patience",
+   "maxWords": 1,
+   "evidence": "my typing speed, my spoken English, and my patience",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: The summer job gave the speaker a _____, not a career.",
+   "answer": "direction",
+   "maxWords": 1,
+   "evidence": "it gave me a direction",
+   "type": "gap"
+  }
+ ]
+}

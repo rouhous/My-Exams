@@ -1,0 +1,116 @@
+{
+ "skill": "Reading 1",
+ "marks": 10,
+ "passage": "In many Omani families, the most valuable book is not printed. It is a notebook, often old and soft at the corners, where grandmothers write their recipes by hand.\nThese notebooks matter because recipes were rarely written down in the past. A daughter learned to cook by standing beside her mother, watching how much salt to add and when to lower the fire. \"A little\" of this and \"until it smells right\" were the only measurements. When families moved to cities and life became faster, this chain of learning began to break.\nAisha Al Harthi, a university student from Nizwa, decided to save her own family's recipes before it was too late. During one summer, she cooked one dish with her grandmother every Friday and wrote everything down: real measurements, real times, and the small secrets, like adding cardamom at the end, not the beginning.\nBy September she had forty recipes. Her aunts heard about the project and added thirty more. The family printed fifty copies of the notebook for a wedding gift, and soon neighbours were asking for copies too.\nAisha says the project gave her more than recipes. \"I learned my grandmother's stories,\" she says. \"Every dish has a memory inside it. When I cook her harees, I hear her voice telling me to be patient.\"\nSchools have noticed projects like this. Two teachers in her town now ask students to record one family recipe each term, and the results are kept in a small school archive of local food.",
+ "questions": [
+  {
+   "stem": "Where do grandmothers write their recipes?",
+   "answer": "in a notebook",
+   "maxWords": 4,
+   "answers": [
+    "in a notebook",
+    "in notebooks",
+    "a notebook"
+   ],
+   "evidence": "It is a notebook, often old and soft at the corners, where grandmothers write their recipes by hand",
+   "type": "short"
+  },
+  {
+   "stem": "How did a daughter learn to cook in the past?",
+   "answer": "by watching her mother",
+   "maxWords": 5,
+   "answers": [
+    "by watching her mother",
+    "by standing beside her mother",
+    "standing beside her mother"
+   ],
+   "evidence": "A daughter learned to cook by standing beside her mother",
+   "type": "short"
+  },
+  {
+   "stem": "Where is Aisha from?",
+   "answer": "Nizwa",
+   "maxWords": 2,
+   "answers": [
+    "Nizwa"
+   ],
+   "evidence": "a university student from Nizwa",
+   "type": "short"
+  },
+  {
+   "stem": "How often did Aisha cook with her grandmother?",
+   "answer": "every Friday",
+   "maxWords": 3,
+   "answers": [
+    "every Friday",
+    "once a week"
+   ],
+   "evidence": "she cooked one dish with her grandmother every Friday",
+   "type": "short"
+  },
+  {
+   "stem": "How many recipes did Aisha have by September?",
+   "answer": "forty",
+   "maxWords": 2,
+   "answers": [
+    "forty",
+    "40",
+    "forty recipes"
+   ],
+   "evidence": "By September she had forty recipes",
+   "type": "short"
+  },
+  {
+   "stem": "How many copies did the family print?",
+   "answer": "fifty",
+   "maxWords": 2,
+   "answers": [
+    "fifty",
+    "50",
+    "fifty copies"
+   ],
+   "evidence": "The family printed fifty copies of the notebook",
+   "type": "short"
+  },
+  {
+   "stem": "In the past, recipes used exact measurements.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "A little of this and until it smells right were the only measurements",
+   "type": "tf"
+  },
+  {
+   "stem": "Aisha's aunts added thirty more recipes.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Her aunts heard about the project and added thirty more",
+   "type": "tf"
+  },
+  {
+   "stem": "The notebook was printed as a birthday gift.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "a wedding gift",
+   "type": "tf"
+  },
+  {
+   "stem": "Some schools now keep an archive of local food.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "the results are kept in a small school archive of local food",
+   "type": "tf"
+  }
+ ]
+}

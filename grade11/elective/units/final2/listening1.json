@@ -1,0 +1,116 @@
+{
+ "id": "final-11-elective-f2-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 10,
+ "script": "Interviewer: Welcome to career talk. Today we meet Nouf Al Balushi, who left this school five years ago and is now a professional photographer whose pictures appear in magazines. Nouf, welcome.\nNouf: Thank you. It is strange to be back here as a guest.\nInterviewer: Did you plan to become a photographer at school?\nNouf: Not at all. I wanted to be an engineer. Photography was only a hobby: I took pictures of my family at weekends with my father's old camera.\nInterviewer: So what changed?\nNouf: In Grade Eleven, the school asked me to photograph the National Day celebration. A teacher showed one picture to a newspaper, and they printed it. That one printed picture changed everything.\nInterviewer: Was it easy after that?\nNouf: No. For two years I carried heavy bags to weddings and school events for very little money. I almost quit twice. But every job taught me something about light, people and patience.\nInterviewer: And now?\nNouf: I have my own small studio, and last month a magazine sent me to photograph fishermen in Sur. That was the first time I felt: this is really my job.\nInterviewer: Your advice to students?\nNouf: Keep the hobby serious. You never know which skill is watching you, waiting for its chance.",
+ "passage": "Interviewer: Welcome to career talk. Today we meet Nouf Al Balushi, who left this school five years ago and is now a professional photographer whose pictures appear in magazines. Nouf, welcome.\nNouf: Thank you. It is strange to be back here as a guest.\nInterviewer: Did you plan to become a photographer at school?\nNouf: Not at all. I wanted to be an engineer. Photography was only a hobby: I took pictures of my family at weekends with my father's old camera.\nInterviewer: So what changed?\nNouf: In Grade Eleven, the school asked me to photograph the National Day celebration. A teacher showed one picture to a newspaper, and they printed it. That one printed picture changed everything.\nInterviewer: Was it easy after that?\nNouf: No. For two years I carried heavy bags to weddings and school events for very little money. I almost quit twice. But every job taught me something about light, people and patience.\nInterviewer: And now?\nNouf: I have my own small studio, and last month a magazine sent me to photograph fishermen in Sur. That was the first time I felt: this is really my job.\nInterviewer: Your advice to students?\nNouf: Keep the hobby serious. You never know which skill is watching you, waiting for its chance.",
+ "questions": [
+  {
+   "stem": "Nouf left school ____________ ago.",
+   "options": [
+    "five years",
+    "eight years",
+    "ten years"
+   ],
+   "answer": 0,
+   "evidence": "who left this school five years ago",
+   "type": "mc"
+  },
+  {
+   "stem": "At school, Nouf wanted to be ____________.",
+   "options": [
+    "a photographer",
+    "an engineer",
+    "a journalist"
+   ],
+   "answer": 1,
+   "evidence": "I wanted to be an engineer",
+   "type": "mc"
+  },
+  {
+   "stem": "She first photographed with ____________.",
+   "options": [
+    "her father's old camera",
+    "a school camera",
+    "her phone"
+   ],
+   "answer": 0,
+   "evidence": "I took pictures of my family at weekends with my father's old camera",
+   "type": "mc"
+  },
+  {
+   "stem": "A newspaper printed her picture of ____________.",
+   "options": [
+    "a wedding",
+    "a fishing village",
+    "the National Day celebration"
+   ],
+   "answer": 2,
+   "evidence": "A teacher showed one picture to a newspaper, and they printed it",
+   "type": "mc"
+  },
+  {
+   "stem": "For two years, her event work paid ____________.",
+   "options": [
+    "very little money",
+    "a good salary",
+    "nothing at all"
+   ],
+   "answer": 0,
+   "evidence": "I carried heavy bags to weddings and school events for very little money",
+   "type": "mc"
+  },
+  {
+   "stem": "In Sur, she photographed ____________.",
+   "options": [
+    "fishermen",
+    "engineers",
+    "students"
+   ],
+   "answer": 0,
+   "evidence": "a magazine sent me to photograph fishermen in Sur",
+   "type": "mc"
+  },
+  {
+   "stem": "Nouf planned her photography career while at school.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Not at all. I wanted to be an engineer",
+   "type": "tf"
+  },
+  {
+   "stem": "A teacher helped her picture reach a newspaper.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "A teacher showed one picture to a newspaper",
+   "type": "tf"
+  },
+  {
+   "stem": "Nouf never thought about quitting.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "I almost quit twice",
+   "type": "tf"
+  },
+  {
+   "stem": "Nouf now owns a small studio.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "I have my own small studio",
+   "type": "tf"
+  }
+ ]
+}
