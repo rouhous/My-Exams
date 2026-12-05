@@ -41,10 +41,10 @@
   },
   "writing2": {
     "id": "wrt2",
-    "title": "Writing 2: Formal Email",
+    "title": "Writing 2: Informal email",
     "marks": 10,
     "minWords": 100,
-    "prompt": "Write a formal email to your school principal proposing a practical workshop on memory strategies and managing exam worries. Explain its aims, two activities, how students could give feedback and why it would benefit the school. Write at least 100 words.",
+    "prompt": "Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help.",
     "grading": "human five-level rubric"
   }
 }
