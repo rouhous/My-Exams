@@ -961,63 +961,63 @@
      "marks": 5,
      "grid": "words",
      "options": [
-      "rocket",
-      "satellite",
-      "telescope",
-      "spacesuit",
+      "star",
       "comet",
-      "planet"
+      "sun",
+      "space station",
+      "Earth",
+      "solar system"
      ],
      "questions": [
       {
        "stem": "Picture 1",
-       "answer": 2,
+       "answer": 1,
        "kind": "short",
-       "picture": "grades5-6/images/telescope.webp",
-       "target": "telescope",
+       "picture": "grades5-6/images/comet.webp",
+       "target": "comet",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «telescope»؛ تلسكوب نشاهد به النجوم والقمر. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "تلسكوب"
+       "explanationAr": "الصورة تمثّل «comet»؛ جرم سماوي له ذيل مضيء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "مذنّب"
       },
       {
        "stem": "Picture 2",
        "answer": 0,
        "kind": "short",
-       "picture": "grades5-6/images/rocket.webp",
-       "target": "rocket",
+       "picture": "grades5-6/images/star.webp",
+       "target": "star",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «rocket»؛ صاروخ ينطلق إلى الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "صاروخ"
+       "explanationAr": "الصورة تمثّل «star»؛ جرم يلمع في سماء الليل. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "نجمة"
       },
       {
        "stem": "Picture 3",
-       "answer": 3,
+       "answer": 2,
        "kind": "short",
-       "picture": "grades5-6/images/spacesuit.webp",
-       "target": "spacesuit",
+       "picture": "grades5-6/images/sun.webp",
+       "target": "sun",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «spacesuit»؛ بدلة فضاء يلبسها رائد الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "بدلة فضاء"
+       "explanationAr": "الصورة تمثّل «sun»؛ النجم الذي يمنحنا الضوء والدفء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "الشمس"
       },
       {
        "stem": "Picture 4",
-       "answer": 1,
+       "answer": 3,
        "kind": "short",
-       "picture": "grades5-6/images/satellite.webp",
-       "target": "satellite",
+       "picture": "grades5-6/images/spacestation.webp",
+       "target": "space station",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «satellite»؛ قمر صناعي يدور حول الأرض. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "قمر صناعي"
+       "explanationAr": "الصورة تمثّل «space station»؛ مختبر يدور حول الأرض ويعيش فيه روّاد الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "محطة فضائية"
       },
       {
        "stem": "Picture 5",
        "answer": 4,
        "kind": "short",
-       "picture": "grades5-6/images/comet.webp",
-       "target": "comet",
+       "picture": "grades5-6/images/earth.webp",
+       "target": "Earth",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «comet»؛ مذنّب له ذيل طويل يعبر السماء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "مذنّب"
+       "explanationAr": "الصورة تمثّل «Earth»؛ الكوكب الذي نعيش عليه. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "الأرض"
       }
      ]
     },
