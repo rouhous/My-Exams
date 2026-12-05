@@ -1,0 +1,91 @@
+{
+ "id": "final-11-core-f2-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Presenter: I am in the school media room, where a small team records a weekly podcast. With me is Amal, a Grade Eleven student. Amal, who is your podcast for?\nAmal: It is called First Week. It is for new students who join our school in Grade Eleven and feel lost in the first days.\nPresenter: Lost how?\nAmal: They do not know where the science labs are, how the library card works, or who to ask about clubs. We answer all of that in fifteen minutes.\nPresenter: Where did the idea come from?\nAmal: From my own first week last year. I ate lunch alone for three days because I could not find the cafeteria. My friend Mazin had the same problem, so we decided to fix it.\nPresenter: So you record together.\nAmal: Mazin edits the sound, and I write the questions and interview the guests. Last week we spoke to the head girl about exam stress.\nPresenter: How many people listen?\nAmal: About two hundred each episode. The surprising thing is that older students listen too, not just the new ones.\nPresenter: What is the plan for next term?\nAmal: We want to add short video tours of the school. The podcast taught us that a friendly voice helps, but seeing the place is even better.",
+ "passage": "Presenter: I am in the school media room, where a small team records a weekly podcast. With me is Amal, a Grade Eleven student. Amal, who is your podcast for?\nAmal: It is called First Week. It is for new students who join our school in Grade Eleven and feel lost in the first days.\nPresenter: Lost how?\nAmal: They do not know where the science labs are, how the library card works, or who to ask about clubs. We answer all of that in fifteen minutes.\nPresenter: Where did the idea come from?\nAmal: From my own first week last year. I ate lunch alone for three days because I could not find the cafeteria. My friend Mazin had the same problem, so we decided to fix it.\nPresenter: So you record together.\nAmal: Mazin edits the sound, and I write the questions and interview the guests. Last week we spoke to the head girl about exam stress.\nPresenter: How many people listen?\nAmal: About two hundred each episode. The surprising thing is that older students listen too, not just the new ones.\nPresenter: What is the plan for next term?\nAmal: We want to add short video tours of the school. The podcast taught us that a friendly voice helps, but seeing the place is even better.",
+ "speakerGenders": {
+  "Amal": "female",
+  "Mazin": "male"
+ },
+ "questions": [
+  {
+   "stem": "The podcast is made for ____________.",
+   "options": [
+    "students who join the school in Grade 11",
+    "students in their final exams",
+    "new teachers"
+   ],
+   "answer": 0,
+   "evidence": "It is for new students who join our school in Grade Eleven and feel lost in the first days.",
+   "type": "mc"
+  },
+  {
+   "stem": "Each episode lasts about ____________.",
+   "options": [
+    "fifteen minutes",
+    "thirty minutes",
+    "one hour"
+   ],
+   "answer": 0,
+   "evidence": "We answer all of that in fifteen minutes.",
+   "type": "mc"
+  },
+  {
+   "stem": "Amal's idea came from ____________.",
+   "options": [
+    "a school survey",
+    "her own first week",
+    "a TV programme"
+   ],
+   "answer": 1,
+   "evidence": "From my own first week last year.",
+   "type": "mc"
+  },
+  {
+   "stem": "Mazin works on ____________.",
+   "options": [
+    "writing the questions",
+    "editing the sound",
+    "interviewing the guests"
+   ],
+   "answer": 1,
+   "evidence": "Mazin edits the sound, and I write the questions and interview the guests.",
+   "type": "mc"
+  },
+  {
+   "stem": "Last week's guest spoke about ____________.",
+   "options": [
+    "exam stress",
+    "school trips",
+    "sports day"
+   ],
+   "answer": 0,
+   "evidence": "Last week we spoke to the head girl about exam stress.",
+   "type": "mc"
+  },
+  {
+   "stem": "About ____________ people listen to each episode.",
+   "options": [
+    "one hundred",
+    "two hundred",
+    "four hundred"
+   ],
+   "answer": 1,
+   "evidence": "About two hundred each episode.",
+   "type": "mc"
+  },
+  {
+   "stem": "Next term the team wants to add ____________.",
+   "options": [
+    "video tours",
+    "a school radio station",
+    "a newspaper"
+   ],
+   "answer": 0,
+   "evidence": "We want to add short video tours of the school.",
+   "type": "mc"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "final-11-core-f2-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nMy name is Salim. In October, our class took part in a wellbeing survey. Everybody answered twenty questions about sleep, food, exercise and free time. When our teacher showed us the results, we were shocked: more than half of us slept less than six hours on school nights, and one third never ate breakfast.\nWe decided not to wait for adults to fix this. Our class council met twice and chose two small projects. The first was Calm Mornings: for ten minutes before the first lesson, we stretch, breathe slowly, or read something quiet. No phones, no talking about exams.\nPart Two\nThe second project was the breakfast table. Every Sunday and Tuesday, two students bring dates, bread and milk, and anybody who arrived without eating can sit and share. The food costs very little because each family gives what it can.\nAfter one month, we answered the same twenty questions again. The change was clear: the number of students sleeping six hours or more rose from half to almost three quarters, and only a few still skipped breakfast. Our attendance improved too.\nI learned that wellbeing is not a big programme. It is small habits that friends protect together.",
+ "passage": "Part One\nMy name is Salim. In October, our class took part in a wellbeing survey. Everybody answered twenty questions about sleep, food, exercise and free time. When our teacher showed us the results, we were shocked: more than half of us slept less than six hours on school nights, and one third never ate breakfast.\nWe decided not to wait for adults to fix this. Our class council met twice and chose two small projects. The first was Calm Mornings: for ten minutes before the first lesson, we stretch, breathe slowly, or read something quiet. No phones, no talking about exams.\nPart Two\nThe second project was the breakfast table. Every Sunday and Tuesday, two students bring dates, bread and milk, and anybody who arrived without eating can sit and share. The food costs very little because each family gives what it can.\nAfter one month, we answered the same twenty questions again. The change was clear: the number of students sleeping six hours or more rose from half to almost three quarters, and only a few still skipped breakfast. Our attendance improved too.\nI learned that wellbeing is not a big programme. It is small habits that friends protect together.",
+ "questions": [
+  {
+   "stem": "When did the class take the wellbeing survey?",
+   "answer": "in October",
+   "maxWords": 3,
+   "answers": [
+    "in October",
+    "October"
+   ],
+   "evidence": "In October, our class took part in a wellbeing survey.",
+   "type": "short"
+  },
+  {
+   "stem": "How many questions did everybody answer?",
+   "answer": "twenty",
+   "maxWords": 2,
+   "answers": [
+    "twenty",
+    "20",
+    "twenty questions",
+    "20 questions"
+   ],
+   "evidence": "Everybody answered twenty questions about sleep, food, exercise and free time.",
+   "type": "short"
+  },
+  {
+   "stem": "How many students slept less than six hours on school nights?",
+   "answer": "more than half",
+   "maxWords": 4,
+   "answers": [
+    "more than half",
+    "more than half of them",
+    "more than half of us"
+   ],
+   "evidence": "more than half of us slept less than six hours on school nights",
+   "type": "short"
+  },
+  {
+   "stem": "How long is Calm Mornings before the first lesson?",
+   "answer": "ten minutes",
+   "maxWords": 3,
+   "answers": [
+    "ten minutes",
+    "10 minutes"
+   ],
+   "evidence": "for ten minutes before the first lesson",
+   "type": "short"
+  },
+  {
+   "stem": "The class waited for adults to fix the problem.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "We decided not to wait for adults to fix this.",
+   "type": "mc"
+  },
+  {
+   "stem": "The breakfast table is open on Sunday and Tuesday.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Every Sunday and Tuesday, two students bring dates, bread and milk",
+   "type": "mc"
+  },
+  {
+   "stem": "Attendance improved after one month.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "Our attendance improved too.",
+   "type": "mc"
+  },
+  {
+   "stem": "Salim thinks wellbeing needs a big programme.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "wellbeing is not a big programme",
+   "type": "mc"
+  }
+ ]
+}

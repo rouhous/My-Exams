@@ -1,0 +1,418 @@
+{
+ "id": "final-11-core-final2",
+ "grade": 11,
+ "durationMinutes": 150,
+ "marks": 60,
+ "status": "final_all_new",
+ "sections": {
+  "vcb": {
+   "title": "Vocabulary cloze",
+   "marks": 5,
+   "passage": "Our school media club will (1) _____ a new podcast episode every week. The club says a short walk after dinner can (2) _____ stress before recording. Last week the club visited the old souq, which sells (3) _____ made of silver. Next month our class will (4) _____ a survey about sleep habits. For the science fair, an engineer showed us a working (5) _____ of the water pump.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "publish",
+      "borrow",
+      "repair"
+     ],
+     "answer": 0,
+     "meaningAr": "ينشر",
+     "explanationAr": "publish تعني ينشر إصداراً جديداً: publish a new episode.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "reduce",
+      "invent",
+      "invite"
+     ],
+     "answer": 0,
+     "meaningAr": "يقلل",
+     "explanationAr": "reduce تعني يقلل: reduce stress.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "jewellery",
+      "weather",
+      "furniture"
+     ],
+     "answer": 0,
+     "meaningAr": "مجوهرات",
+     "explanationAr": "jewellery تعني مجوهرات: jewellery made of silver.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "carry out",
+      "look after",
+      "give up"
+     ],
+     "answer": 0,
+     "meaningAr": "يجري",
+     "explanationAr": "carry out تعني يجري أو ينفذ: carry out a survey.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "model",
+      "noise",
+      "price"
+     ],
+     "answer": 0,
+     "meaningAr": "نموذج",
+     "explanationAr": "model تعني نموذج: a working model.",
+     "category": "vocabulary",
+     "type": "mc"
+    }
+   ]
+  },
+  "grm": {
+   "title": "Grammar: Dialogue cloze",
+   "marks": 5,
+   "passage": "Hamid: We (1) _____ football when the rain started.\nSalma: Bad luck! I (2) _____ finished my project yet, so the extra time helped me.\nHamid: Did you hear? The new sports hall (3) _____ opened last month.\nSalma: Yes. Remember, you (4) _____ wear a uniform when we visit it with the school.\nHamid: I know. If I (5) _____ free tomorrow, I will join the media club after lessons.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "were playing",
+      "played"
+     ],
+     "answer": 0,
+     "ruleAr": "نستخدم الماضي المستمر (were playing) لفعل طويل قطعه فعل قصير (started).",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "have not",
+      "did not"
+     ],
+     "answer": 0,
+     "ruleAr": "مع yet في النفي نستخدم المضارع التام: have not finished.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "was",
+      "is"
+     ],
+     "answer": 0,
+     "ruleAr": "نستخدم المبني للمجهول في الماضي: was opened، و last month تدل على الماضي.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "must",
+      "would"
+     ],
+     "answer": 0,
+     "ruleAr": "must تعني يجب للإلزام: You must wear a uniform.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "am",
+      "will be"
+     ],
+     "answer": 0,
+     "ruleAr": "في الشرطية الأولى: If + مضارع بسيط: If I am free، وفي الجملة الثانية will.",
+     "category": "grammar",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg1": {
+   "title": "Reading 1: Short texts",
+   "marks": 5,
+   "texts": [
+    {
+     "passage": "Notice: The media club meeting is moved from Wednesday to Thursday this week. We meet in Room 9 at 1.30. Bring your episode ideas and a notebook.",
+     "statement": "The media club meeting is on Wednesday.",
+     "answer": 1
+    },
+    {
+     "passage": "Hi Amal, I have a meeting until five, so I cannot pick you up at four. Take the school bus home. Your sandwich is in the blue box. Dad",
+     "statement": "Dad will collect Amal at four.",
+     "answer": 1
+    },
+    {
+     "passage": "Class reminder: bring your science fair model to the lab on Sunday morning. The judges arrive at ten, and late projects cannot enter the competition.",
+     "statement": "Late projects can still enter the competition.",
+     "answer": 1
+    },
+    {
+     "passage": "Dear parents, the school wellbeing workshop is on Tuesday, 19 May, at 6 pm in the main hall. Entrance is free. Please bring a notebook if you would like to take notes.",
+     "statement": "The workshop costs two rials.",
+     "answer": 1
+    },
+    {
+     "passage": "Library note: your library card expires this month. To renew it, bring your school ID to the desk before the 25th. Renewal takes one minute.",
+     "statement": "The card can be renewed at the desk.",
+     "answer": 0
+    }
+   ],
+   "questions": [
+    {
+     "stem": "The media club meeting is on Wednesday.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "moved from Wednesday to Thursday",
+     "type": "mc"
+    },
+    {
+     "stem": "Dad will collect Amal at four.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "I cannot pick you up at four",
+     "type": "mc"
+    },
+    {
+     "stem": "Late projects can still enter the competition.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "late projects cannot enter the competition",
+     "type": "mc"
+    },
+    {
+     "stem": "The workshop costs two rials.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "Entrance is free",
+     "type": "mc"
+    },
+    {
+     "stem": "The card can be renewed at the desk.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "bring your school ID to the desk before the 25th",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg2": {
+   "title": "Reading 2",
+   "marks": 7,
+   "passage": "Should schools teach students to make videos and podcasts?\n\nA few years ago, watching videos was something students did after school. Today, many schools ask students to make their own. Supporters of media production say it is the new writing: a student who can plan a three-minute video can also plan an essay, because both need a clear message, good order and respect for the audience.\n\nMaking media also teaches patience. A thirty-second scene may need ten attempts, and editing shows students that first drafts are never final. Teachers add that quiet students often speak more freely behind a microphone than in front of the class.\n\nCritics answer that cameras and editing software cost money that many schools do not have. They also worry that students spend more time choosing music and filters than thinking about their message. A video full of effects can hide weak ideas, they say, while a plain paragraph cannot.\n\nMost teachers now take a middle way. Media projects are welcome, but the message comes first: students write their script on paper and only record when the words are ready. Used this way, the camera does not replace writing. It gives good writing a louder voice.",
+   "questions": [
+    {
+     "stem": "Supporters of media production compare it to ____________.",
+     "options": [
+      "writing",
+      "sport",
+      "music"
+     ],
+     "answer": 0,
+     "evidence": "Supporters of media production say it is the new writing",
+     "type": "mc"
+    },
+    {
+     "stem": "A video and an essay both need ____________.",
+     "options": [
+      "expensive cameras",
+      "a clear message and good order",
+      "famous presenters"
+     ],
+     "answer": 1,
+     "evidence": "both need a clear message, good order and respect for the audience",
+     "type": "mc"
+    },
+    {
+     "stem": "Editing teaches students that first drafts ____________.",
+     "options": [
+      "are always perfect",
+      "are never final",
+      "should be deleted"
+     ],
+     "answer": 1,
+     "evidence": "editing shows students that first drafts are never final",
+     "type": "mc"
+    },
+    {
+     "stem": "Quiet students often speak more freely ____________.",
+     "options": [
+      "in front of the class",
+      "behind a microphone",
+      "during exams"
+     ],
+     "answer": 1,
+     "evidence": "quiet students often speak more freely behind a microphone than in front of the class",
+     "type": "mc"
+    },
+    {
+     "stem": "Critics worry that students focus on ____________.",
+     "options": [
+      "music and filters",
+      "their message",
+      "reading books"
+     ],
+     "answer": 0,
+     "evidence": "students spend more time choosing music and filters than thinking about their message",
+     "type": "mc"
+    },
+    {
+     "stem": "The middle way asks students to ____________ first.",
+     "options": [
+      "record the video",
+      "write their script on paper",
+      "choose the music"
+     ],
+     "answer": 1,
+     "evidence": "students write their script on paper and only record when the words are ready",
+     "type": "mc"
+    },
+    {
+     "stem": "The writer concludes that the camera gives good writing ____________.",
+     "options": [
+      "a louder voice",
+      "a higher price",
+      "a new language"
+     ],
+     "answer": 0,
+     "evidence": "It gives good writing a louder voice.",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg3": {
+   "title": "Reading 3",
+   "marks": 8,
+   "passage": "Mazoon's grandfather had worked in the old souq for fifty years. His tiny workshop sold silver rings that he made by hand, and the smell of polish and hot metal filled the shop every morning. Mazoon loved visiting him after school, but lately she noticed something sad: there were fewer customers every month. People said the new shopping malls had everything, so why walk through the old narrow streets?\n\nOne Friday, Mazoon's teacher gave the class a heritage project: each student had to document something old in the town that might disappear. Mazoon knew her answer immediately. For two weeks, she sat in the workshop with her notebook and phone. She photographed her grandfather's tools, recorded how he cut and shaped the silver, and wrote down the stories behind his oldest designs.\n\nHer teacher was impressed and asked her to present the project to the class. The next week, twenty students asked to visit the workshop. Mazoon's grandfather showed them how a flat piece of silver slowly became a ring, and the students could not stop asking questions. Three teachers ordered rings for their families, and the school invited him to speak at the heritage day.\n\nThe workshop did not close. These days it is busy again, and a small sign on the door says: school visits welcome. Mazoon learned that old crafts do not need pity. They need people to look closely, because a craft that is seen is a craft that stays alive.",
+   "questions": [
+    {
+     "stem": "How long had the grandfather worked in the souq?",
+     "answer": "fifty years",
+     "maxWords": 3,
+     "answers": [
+      "fifty years",
+      "50 years",
+      "for fifty years"
+     ],
+     "evidence": "had worked in the old souq for fifty years",
+     "type": "short"
+    },
+    {
+     "stem": "What did he sell in his workshop?",
+     "answer": "silver rings",
+     "maxWords": 4,
+     "answers": [
+      "silver rings",
+      "silver rings he made by hand",
+      "silver rings that he made by hand"
+     ],
+     "evidence": "His tiny workshop sold silver rings that he made by hand",
+     "type": "short"
+    },
+    {
+     "stem": "How long did Mazoon spend in the workshop?",
+     "answer": "two weeks",
+     "maxWords": 3,
+     "answers": [
+      "two weeks",
+      "for two weeks"
+     ],
+     "evidence": "For two weeks, she sat in the workshop",
+     "type": "short"
+    },
+    {
+     "stem": "Who asked to visit the workshop after her presentation?",
+     "answer": "twenty students",
+     "maxWords": 4,
+     "answers": [
+      "twenty students",
+      "20 students",
+      "twenty students from her class"
+     ],
+     "evidence": "twenty students asked to visit the workshop",
+     "type": "short"
+    },
+    {
+     "stem": "The grandfather made his rings by machine.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "silver rings that he made by hand",
+     "type": "mc"
+    },
+    {
+     "stem": "The project asked students to document something new.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "document something old in the town that might disappear",
+     "type": "mc"
+    },
+    {
+     "stem": "Three teachers ordered rings for their families.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Three teachers ordered rings for their families",
+     "type": "mc"
+    },
+    {
+     "stem": "The workshop closed in the end.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "The workshop did not close",
+     "type": "mc"
+    }
+   ]
+  },
+  "wrt1": {
+   "marks": 5,
+   "prompt": "Write an informative text of at least 85 words about how students can keep a healthy sleep routine. Give two clear examples and finish with a conclusion.",
+   "minWords": 85,
+   "title": "Writing 1",
+   "grading": "teacher review"
+  },
+  "wrt2": {
+   "marks": 10,
+   "prompt": "Your friend emails you: 'Our school wants to start a podcast. You made one, so what should we do first?' Write an email of at least 100 words to your friend. Explain how to plan, record and share a school podcast, and say what mistakes to avoid.",
+   "minWords": 100,
+   "title": "Writing 2",
+   "grading": "teacher review"
+  }
+ }
+}
