@@ -1,0 +1,479 @@
+{
+ "id": "final-12-core-final3",
+ "grade": 12,
+ "durationMinutes": 180,
+ "marks": 70,
+ "status": "final_all_new",
+ "sections": {
+  "vcb": {
+   "title": "Vocabulary cloze",
+   "marks": 5,
+   "passage": "The school fair rented a (1) _____ to every local farmer for one rial. Our class paid the camp (2) _____ of five rials per student two weeks before the trip. When we arrived at the hotel, the receptionist asked us to (3) _____ before going to our rooms. The university fair gave every visitor a (4) _____ with a map of all the stands. Our teacher set a Friday (5) _____ for the project, and late work lost marks.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "stall",
+      "wall",
+      "hall"
+     ],
+     "answer": 0,
+     "meaningAr": "كشك / طاولة عرض",
+     "explanationAr": "stall تعني كشك أو طاولة عرض في سوق: rented a stall.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "deposit",
+      "salary",
+      "bill"
+     ],
+     "answer": 0,
+     "meaningAr": "عربون / مقدم",
+     "explanationAr": "deposit تعني مبلغ مقدم للحجز: paid the camp deposit.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "check in",
+      "check out",
+      "check up"
+     ],
+     "answer": 0,
+     "meaningAr": "يسجل الوصول",
+     "explanationAr": "check in تعني تسجيل الوصول في الفندق.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "brochure",
+      "receipt",
+      "lecture"
+     ],
+     "answer": 0,
+     "meaningAr": "كتيب",
+     "explanationAr": "brochure تعني كتيّب إعلاني: gave every visitor a brochure.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "deadline",
+      "headline",
+      "outline"
+     ],
+     "answer": 0,
+     "meaningAr": "موعد نهائي",
+     "explanationAr": "deadline تعني الموعد النهائي للتسليم: set a Friday deadline.",
+     "category": "vocabulary",
+     "type": "mc"
+    }
+   ]
+  },
+  "grm": {
+   "title": "Grammar: Dialogue cloze",
+   "marks": 5,
+   "passage": "Fahad: Have you sent your university application yet?\nNoor: Yes. I (1) _____ it online last night.\nFahad: Well done. I wish I (2) _____ earlier, the deadline is tonight.\nNoor: My brother asked me what courses (3) _____ chosen.\nFahad: And what did you say?\nNoor: That I had decided on engineering. If I had known how hard physics was, I (4) _____ have chosen it. But now I love it.\nFahad: I (5) _____ studying for the entrance test since March.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "sent",
+      "have sent"
+     ],
+     "answer": 0,
+     "ruleAr": "مع last night نستخدم الماضي البسيط: I sent it online.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "had applied",
+      "applied"
+     ],
+     "answer": 0,
+     "ruleAr": "بعد wish عن الماضي نستخدم الماضي التام: I wish I had applied earlier.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "I had",
+      "had I"
+     ],
+     "answer": 0,
+     "ruleAr": "في السؤال المنقول نرتب الجملة عادياً: what courses I had chosen.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "would never",
+      "will never"
+     ],
+     "answer": 0,
+     "ruleAr": "في الشرطية الثالثة: If + past perfect, ... would have + participle.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "have been",
+      "had been"
+     ],
+     "answer": 0,
+     "ruleAr": "نستخدم المضارع التام المستمر (have been studying) لفعل بدأ في الماضي ومستمر حتى الآن مع since.",
+     "category": "grammar",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg1": {
+   "title": "Reading 1: Short texts",
+   "marks": 7,
+   "texts": [
+    {
+     "passage": "Fair announcement: the Responsible Shopping Fair opens at 9.00 this Saturday in the school hall. Entry is free. Please bring your own shopping bag, as plastic bags will not be provided.",
+     "statement": "Visitors should bring their own bags.",
+     "answer": 0
+    },
+    {
+     "passage": "Hi Noor, the repair corner needs two more volunteers on Saturday morning. Can you ask the boys in your class? Mr Yaqoob cannot manage forty broken fans alone! Thanks, Ms Salma",
+     "statement": "Mr Yaqoob needs more help.",
+     "answer": 0
+    },
+    {
+     "passage": "Camp rules: the fire is lit at 19.00 and put out at 22.30. Guests must not walk outside the camp lights after dark. Camels rest on Fridays, so no rides on Friday mornings.",
+     "statement": "Camel rides are available every morning.",
+     "answer": 1
+    },
+    {
+     "passage": "Dear students, the scholarship interviews are on 14 December in the administration building. Arrive fifteen minutes early and bring your certificates folder. Mobile phones must be switched off during the interview.",
+     "statement": "Students can keep their phones on.",
+     "answer": 1
+    },
+    {
+     "passage": "Souq opening hours: open every day 8.00 to 13.00 and 16.00 to 21.00, closed on Friday mornings. Friday evening, the souq opens after prayers at 17.00.",
+     "statement": "The souq opens on Friday morning.",
+     "answer": 1
+    },
+    {
+     "passage": "Class message from teacher: our charity collection for the book drive ends on Wednesday. We have 340 books so far. Our target is 400, so check your shelves at home tonight!",
+     "statement": "The class has already reached its target.",
+     "answer": 1
+    },
+    {
+     "passage": "Hotel note for group leaders: lunch for school groups is at 12.30 in the garden restaurant. Please confirm numbers at reception by 10.00. Water is provided; soft drinks are two rials each.",
+     "statement": "Group leaders should confirm numbers by ten o'clock.",
+     "answer": 0
+    }
+   ],
+   "questions": [
+    {
+     "stem": "Visitors should bring their own bags.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Please bring your own shopping bag",
+     "type": "tf"
+    },
+    {
+     "stem": "Mr Yaqoob needs more help.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "cannot manage forty broken fans alone",
+     "type": "tf"
+    },
+    {
+     "stem": "Camel rides are available every morning.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "no rides on Friday mornings",
+     "type": "tf"
+    },
+    {
+     "stem": "Students can keep their phones on.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "Mobile phones must be switched off during the interview",
+     "type": "tf"
+    },
+    {
+     "stem": "The souq opens on Friday morning.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "closed on Friday mornings",
+     "type": "tf"
+    },
+    {
+     "stem": "The class has already reached its target.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "We have 340 books so far. Our target is 400",
+     "type": "tf"
+    },
+    {
+     "stem": "Group leaders should confirm numbers by ten o'clock.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Please confirm numbers at reception by 10.00",
+     "type": "tf"
+    }
+   ]
+  },
+  "rdg2": {
+   "title": "Reading 2",
+   "marks": 8,
+   "passage": "Should every Omani student who can, study abroad?\n\nWhen exam results arrive each summer, thousands of families ask the same question: is a university seat in Oman enough, or should our children see the world? Supporters of studying abroad say a foreign degree is more than a certificate. A student who manages a cold winter, a strange accent and a strange kitchen alone returns home tougher, more independent and full of ideas that Oman can use.\n\nEmployers often agree. A graduate who has studied in two cultures, they say, learns to work with anyone. International friendships also become business connections twenty years later.\n\nCritics answer with numbers. A year at a foreign university can cost a family twenty thousand rials, and not every degree from abroad is respected at home. They add that Oman's own universities have improved enormously, and a student who stays keeps family, language and faith close while still earning a strong degree.\n\nThe wisest families, perhaps, ask a different question: not where should our child study, but what does our child want to build? An engineer who dreams of designing Omani ports may learn best in Muscat. A student of space science may need laboratories that Oman does not yet have. The right university is the one that fits the dream, not the one with the famous name.",
+   "questions": [
+    {
+     "stem": "Supporters say a student abroad returns home ____________.",
+     "options": [
+      "richer",
+      "tougher and more independent",
+      "with foreign friends only"
+     ],
+     "answer": 1,
+     "evidence": "returns home tougher, more independent and full of ideas",
+     "type": "mc"
+    },
+    {
+     "stem": "Employers value graduates who have studied in ____________ cultures.",
+     "options": [
+      "one",
+      "two",
+      "many"
+     ],
+     "answer": 1,
+     "evidence": "A graduate who has studied in two cultures",
+     "type": "mc"
+    },
+    {
+     "stem": "International friendships can become ____________ later.",
+     "options": [
+      "business connections",
+      "holidays",
+      "languages"
+     ],
+     "answer": 0,
+     "evidence": "International friendships also become business connections twenty years later",
+     "type": "mc"
+    },
+    {
+     "stem": "A year abroad can cost a family ____________ rials.",
+     "options": [
+      "two thousand",
+      "twenty thousand",
+      "two hundred thousand"
+     ],
+     "answer": 1,
+     "evidence": "can cost a family twenty thousand rials",
+     "type": "mc"
+    },
+    {
+     "stem": "Critics say Oman's universities have ____________.",
+     "options": [
+      "closed down",
+      "stayed the same",
+      "improved enormously"
+     ],
+     "answer": 2,
+     "evidence": "Oman's own universities have improved enormously",
+     "type": "mc"
+    },
+    {
+     "stem": "The wise question is what the child wants to ____________.",
+     "options": [
+      "earn",
+      "build",
+      "visit"
+     ],
+     "answer": 1,
+     "evidence": "what does our child want to build?",
+     "type": "mc"
+    },
+    {
+     "stem": "A space science student may need ____________ that Oman lacks.",
+     "options": [
+      "libraries",
+      "laboratories",
+      "teachers"
+     ],
+     "answer": 1,
+     "evidence": "may need laboratories that Oman does not yet have",
+     "type": "mc"
+    },
+    {
+     "stem": "The writer concludes the right university is the one that fits ____________.",
+     "options": [
+      "the family budget",
+      "the famous name",
+      "the dream"
+     ],
+     "answer": 2,
+     "evidence": "The right university is the one that fits the dream",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg3": {
+   "title": "Reading 3",
+   "marks": 10,
+   "passage": "Maryam cried quietly on the night bus from Sur to Muscat. She had won a place in the university dormitory, which sounded wonderful in June and terrifying in September. Her mother had packed enough food for a month, and her little sister had hidden a drawing of the family in her bag. Maryam found it when she unpacked in room 214, and cried again.\n\nThe first week was a blur of new faces and wrong turns. Everyone in the dormitory seemed to know someone except her. She ate dinner early so she would not have to sit alone, and she rang home every night.\n\nEverything changed on the second Friday. A poster on the lift door said: Desert Hiking Club, new members welcome, no experience needed. Maryam almost walked past it. Then she remembered her father's words: in a new place, say yes three times before you say no once. She wrote her name on the list.\n\nThe first hike was only five kilometres, but it felt like crossing a country. She walked beside a girl from Salalah named Huda who knew every bird by its call, and a boy from Nizwa who carried extra dates for everyone. By the third hike, Maryam had six new numbers in her phone and a reason to wake up on Fridays.\n\nShe still rings her mother every night. But now, her mother says, the crying has changed into stories.",
+   "questions": [
+    {
+     "stem": "Where did Maryam travel from?",
+     "answer": "Sur",
+     "maxWords": 2,
+     "answers": [
+      "Sur",
+      "from Sur"
+     ],
+     "evidence": "the night bus from Sur to Muscat",
+     "type": "short"
+    },
+    {
+     "stem": "What did her sister hide in her bag?",
+     "answer": "a drawing",
+     "maxWords": 3,
+     "answers": [
+      "a drawing",
+      "a drawing of the family"
+     ],
+     "evidence": "hidden a drawing of the family in her bag",
+     "type": "short"
+    },
+    {
+     "stem": "What was Maryam's room number?",
+     "answer": "214",
+     "maxWords": 3,
+     "answers": [
+      "214",
+      "room 214"
+     ],
+     "evidence": "she unpacked in room 214",
+     "type": "short"
+    },
+    {
+     "stem": "Where was the club's poster?",
+     "answer": "on the lift door",
+     "maxWords": 4,
+     "answers": [
+      "on the lift door",
+      "the lift door"
+     ],
+     "evidence": "A poster on the lift door",
+     "type": "short"
+    },
+    {
+     "stem": "What was the Salalah girl's name?",
+     "answer": "Huda",
+     "maxWords": 2,
+     "answers": [
+      "Huda"
+     ],
+     "evidence": "a girl from Salalah named Huda",
+     "type": "short"
+    },
+    {
+     "stem": "How long was the first hike?",
+     "answer": "five kilometres",
+     "maxWords": 3,
+     "answers": [
+      "five kilometres",
+      "5 kilometres",
+      "5 km",
+      "five km"
+     ],
+     "evidence": "The first hike was only five kilometres",
+     "type": "short"
+    },
+    {
+     "stem": "Maryam's mother packed food for her.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Her mother had packed enough food for a month",
+     "type": "mc"
+    },
+    {
+     "stem": "Maryam knew many people in the dormitory at first.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "Everyone in the dormitory seemed to know someone except her",
+     "type": "mc"
+    },
+    {
+     "stem": "The hiking club required experience.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "new members welcome, no experience needed",
+     "type": "mc"
+    },
+    {
+     "stem": "Maryam stopped ringing her mother at night.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "She still rings her mother every night",
+     "type": "mc"
+    }
+   ]
+  },
+  "wrt1": {
+   "marks": 10,
+   "title": "Writing 1",
+   "minWords": 100,
+   "grading": "teacher review",
+   "prompt": "Some students dream of studying at a university abroad, while others prefer to study in Oman close to their families. Evaluate the benefits and drawbacks of studying abroad, and explain how a student can prepare well for life in a foreign country. Write at least 100 words."
+  },
+  "wrt2": {
+   "marks": 10,
+   "title": "Writing 2",
+   "minWords": 100,
+   "grading": "teacher review",
+   "prompt": "Write a story of at least 100 words beginning: 'On my first morning at the desert camp, the manager handed me a torch and a list of tents and said, \"The guests arrive at four. Make sure everything is ready.\"' Describe what happened, how you solved any problems and what you learned."
+  }
+ }
+}

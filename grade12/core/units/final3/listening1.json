@@ -1,0 +1,87 @@
+{
+ "id": "final-12-core-final3-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Presenter: I am at Al Khuwair Secondary School, where the hall is full of stalls and visitors. With me is Noor, the Grade Twelve student who organised the school's first Responsible Shopping Fair. Noor, where did the idea come from?\nNoor: From our economics lessons. We learned that every rial we spend is a vote for the kind of world we want. I asked my teacher why we only talk about this, and she said: then do something.\nPresenter: So what is at the fair?\nNoor: Twenty stalls. Local farmers sell honey and dates, our grandmothers' craft group sells baskets and embroidery, and the most popular stall is the repair corner, where Mr Yaqoob fixes broken phones and fans for free.\nPresenter: Why free?\nNoor: Because the message is repair, do not replace. When he shows a student how a fan works, that student will think twice before throwing one away.\nPresenter: How many visitors have you had?\nNoor: About four hundred today, including eighty parents. We did not expect so many.\nPresenter: And the money from the stalls?\nNoor: The sellers keep their earnings. Our class keeps nothing. This was never about profit.\nPresenter: What happens next year?\nNoor: The school wants the fair every spring. Grade Eleven has already asked to run the repair corner, which is exactly what we hoped for.",
+ "passage": "Presenter: I am at Al Khuwair Secondary School, where the hall is full of stalls and visitors. With me is Noor, the Grade Twelve student who organised the school's first Responsible Shopping Fair. Noor, where did the idea come from?\nNoor: From our economics lessons. We learned that every rial we spend is a vote for the kind of world we want. I asked my teacher why we only talk about this, and she said: then do something.\nPresenter: So what is at the fair?\nNoor: Twenty stalls. Local farmers sell honey and dates, our grandmothers' craft group sells baskets and embroidery, and the most popular stall is the repair corner, where Mr Yaqoob fixes broken phones and fans for free.\nPresenter: Why free?\nNoor: Because the message is repair, do not replace. When he shows a student how a fan works, that student will think twice before throwing one away.\nPresenter: How many visitors have you had?\nNoor: About four hundred today, including eighty parents. We did not expect so many.\nPresenter: And the money from the stalls?\nNoor: The sellers keep their earnings. Our class keeps nothing. This was never about profit.\nPresenter: What happens next year?\nNoor: The school wants the fair every spring. Grade Eleven has already asked to run the repair corner, which is exactly what we hoped for.",
+ "questions": [
+  {
+   "stem": "The idea for the fair came from ____________.",
+   "options": [
+    "a newspaper",
+    "economics lessons",
+    "a TV show"
+   ],
+   "answer": 1,
+   "evidence": "From our economics lessons",
+   "type": "mc"
+  },
+  {
+   "stem": "The most popular stall is the ____________.",
+   "options": [
+    "honey stall",
+    "repair corner",
+    "craft stall"
+   ],
+   "answer": 1,
+   "evidence": "the most popular stall is the repair corner",
+   "type": "mc"
+  },
+  {
+   "stem": "Mr Yaqoob fixes phones and fans for ____________.",
+   "options": [
+    "free",
+    "one rial",
+    "students only"
+   ],
+   "answer": 0,
+   "evidence": "fixes broken phones and fans for free",
+   "type": "mc"
+  },
+  {
+   "stem": "The message of the repair corner is ____________.",
+   "options": [
+    "buy new things",
+    "repair, do not replace",
+    "throw nothing away"
+   ],
+   "answer": 1,
+   "evidence": "Because the message is repair, do not replace",
+   "type": "mc"
+  },
+  {
+   "stem": "About how many visitors came to the fair?",
+   "options": [
+    "four hundred",
+    "eighty",
+    "twenty"
+   ],
+   "answer": 0,
+   "evidence": "About four hundred today",
+   "type": "mc"
+  },
+  {
+   "stem": "The class kept ____________ of the money.",
+   "options": [
+    "half",
+    "all",
+    "nothing"
+   ],
+   "answer": 2,
+   "evidence": "Our class keeps nothing. This was never about profit",
+   "type": "mc"
+  },
+  {
+   "stem": "Next year, Grade Eleven will run the ____________.",
+   "options": [
+    "honey stall",
+    "whole fair",
+    "repair corner"
+   ],
+   "answer": 2,
+   "evidence": "Grade Eleven has already asked to run the repair corner",
+   "type": "mc"
+  }
+ ]
+}
