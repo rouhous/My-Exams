@@ -120,7 +120,11 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     let parted = false;
     qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'mc';
       if (ty === 'match' && !parted) { parted = true;
-        b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>Choose the most suitable heading for each paragraph from the list. There are <b>THREE extra headings</b> you do not need.</i></div>'; }
+        const mqs = qs.filter(x => (x.type || 'mc') === 'match');
+        const nExtra = Math.max(0, ((mqs[0].options || []).length) - mqs.length);
+        const NUMW = ['NO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE', 'TEN'];
+        const extraW = NUMW[nExtra] || String(nExtra);
+        b += '<div class="minstr" style="margin-top:14px"><b style="font-style:italic"><u>Task Two</u></b>: <i>Choose the most suitable heading for each paragraph from the list. There ' + (nExtra === 1 ? 'is' : 'are') + ' <b>' + extraW + ' extra heading' + (nExtra === 1 ? '' : 's') + '</b> you do not need.</i></div>'; }
       b += ty === 'match' ? matchItem(id, st + i, q.stem, q.options) : mcItem(id, st + i, q.stem, q.options); });
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
   } else {
