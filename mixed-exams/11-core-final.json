@@ -570,7 +570,17 @@
      "key": "writing2",
      "marks": 10,
      "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works.",
-     "minWords": 100
+     "minWords": 100,
+     "tasks": [
+      {
+       "type": "Formal email",
+       "prompt": "Your class wants to ask the school council to give students more say in school decisions. Write a formal email of at least 100 words to the head of the school council, Mrs Salma. Explain how your class discusses problems and agrees on rules, suggest how students could take part in decisions and say why this would help the school."
+      },
+      {
+       "type": "Informal email",
+       "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works."
+      }
+     ]
     }
    ]
   }

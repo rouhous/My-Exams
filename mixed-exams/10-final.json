@@ -595,7 +595,17 @@
      "key": "writing2",
      "marks": 10,
      "prompt": "Your English friend Alex wants to know how your school helps the environment. Write an email of at least 100 words to Alex. Describe two things your class does to save energy or protect the environment, and explain why they are important.",
-     "minWords": 100
+     "minWords": 100,
+     "tasks": [
+      {
+       "type": "Formal email",
+       "prompt": "You are a member of your school's eco-club. You would like to invite a speaker from a local environment centre to talk to your class.\nWrite a formal email to the manager of the centre, Mrs Aisha.\nIn your email, include the following:\n• who you are and why you are writing\n• a suitable date and time for the talk\n• two things you would like her to talk about\nWrite at least 100 words."
+      },
+      {
+       "type": "Informal email",
+       "prompt": "Your English friend Alex wants to know how your school helps the environment. Write an email of at least 100 words to Alex. Describe two things your class does to save energy or protect the environment, and explain why they are important."
+      }
+     ]
     }
    ]
   }

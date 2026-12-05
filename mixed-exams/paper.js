@@ -123,6 +123,12 @@
     const facts = task.facts ? (task.title ? '<div class="fact-box"><b class="fact-title">' + escape(task.title) + '</b><ul>' : '<ul>') + task.facts.map(x => '<li>' + escape(x) + '</li>').join('') + (task.title ? '</ul></div>' : '</ul>') : '';
     const imgs = (task.images || []).map((src, i) => '<img class="stem-image" src="' + file(src) + '" alt="Writing picture ' + (i + 1) + '">').join('');
     const images = (imgs ? '<div class="story-pics">' + imgs + '</div>' : '') + (task.wordBox ? '<div class="word-box"><b>Useful words:</b> ' + task.wordBox.map(escape).join(' &nbsp;·&nbsp; ') + '</div>' : '');
+    if (task.tasks && task.tasks.length) {
+      const labels = ['A', 'B'];
+      return '<div class="writing-task writing-pair" data-unit="' + task.unit + '"><p class="minstr-both">Complete <b>both</b> tasks. Write at least <b>' + escape(task.minWords || 100) + ' words</b> for each task.</p>' +
+        task.tasks.map((t, i) => '<div class="writing-sub"><p class="prompt"><b>Writing 2 ' + labels[i] + '</b> (' + escape(t.type) + ')\n' + escape(t.prompt) + '</p><textarea name="' + task.key + labels[i] + '" data-writing data-min-words="' +
+          escape(task.minWords || '') + '" aria-label="Write your answer for task ' + labels[i] + '"></textarea><p id="' + task.key + labels[i] + '-words"></p></div>').join('') + '</div>';
+    }
     return '<div class="writing-task" data-unit="' + task.unit + '">' + charts + facts + images +
       '<p class="prompt">' + escape(task.prompt) + '</p>' + (task.starter ? '<p class="starter">' + escape(task.starter) + '</p>' : '') + '<textarea name="' + task.key + '" data-writing data-min-words="' +
       escape(task.minWords || '') + '" aria-label="Write your answer"></textarea><p id="' + task.key + '-words"></p></div>';
@@ -454,7 +460,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=11', './paper.js?v=29', '../shared/journey-results.js', './assemble.js?v=7',
+      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=11', './paper.js?v=30', '../shared/journey-results.js', './assemble.js?v=7',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];

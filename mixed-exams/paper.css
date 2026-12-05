@@ -123,3 +123,7 @@ button[disabled] { opacity:.6; cursor:default; }
 .paper-cover .cover-marks th,.paper-cover .cover-marks td{border:1.5px solid #111;padding:7px 6px;text-align:center}
 .paper-cover .cover-marks tbody th{text-align:left}
 @media(max-width:560px){.paper-cover .cover-fields{grid-template-columns:1fr}.paper-cover .cover-marks{font-size:12px}}
+.writing-pair .minstr-both { margin:0 0 8px; font-weight:600; }
+.writing-pair .writing-sub { margin:0 0 14px; }
+.writing-pair .writing-sub .prompt { white-space:pre-line; }
+.writing-pair .writing-sub textarea { min-height:170px; }
