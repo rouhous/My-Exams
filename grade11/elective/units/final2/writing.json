@@ -1,8 +1,8 @@
 {
  "writing1": {
   "marks": 10,
-  "prompt": "The chart shows the number of Grade 11 students attending career talks during one term. Describe the trend, compare the numbers across the weeks and suggest a reason for the change. Write at least 100 words.",
-  "minWords": 100,
+  "prompt": "The chart shows the number of Grade 11 students attending career talks during one term.\nDescribe the findings from the chart in 150 to 200 words.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses.",
+  "minWords": 150,
   "chart": {
    "title": "Grade 11 students attending career talks (one term)",
    "unit": "students",
@@ -26,7 +26,34 @@
    "chartType": "column"
   },
   "id": "wrt1",
-  "title": "Writing 1"
+  "title": "Writing 1",
+  "chartGuide": {
+   "title": "Useful expressions",
+   "structure": [
+    "Paragraph 1: Introduce the chart.",
+    "Paragraph 2: Summarise the findings on the chart.",
+    "Paragraph 3: Use data/details to highlight a key feature of the chart.",
+    "Paragraph 4: Use data/details to contrast a key feature of the chart."
+   ],
+   "expressions": [
+    "The chart shows …",
+    "The chart illustrates …",
+    "Overall, …",
+    "It is clearly seen …",
+    "Finally, …"
+   ],
+   "numbers": [
+    "a half (50%) · a third (33%) · a quarter (25%)",
+    "almost one third · nearly one quarter · just over a half · approximately a fifth · exactly four-fifths"
+   ],
+   "checklist": [
+    "I organised my ideas logically.",
+    "I supported my description with data.",
+    "I used reference words and relative clauses."
+   ],
+   "source": "Insights 2, Student's Book, Unit 2 Writing, pages 27-28"
+  },
+  "grading": "teacher review; criteria from the textbook checklist: ideas organised logically in paragraphs, description supported with data, reference words and relative clauses, Useful expressions used"
  },
  "writing2": {
   "marks": 10,
