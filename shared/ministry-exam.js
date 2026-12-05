@@ -2956,6 +2956,88 @@ function start(cfg) {
     });
   });
 
+  const AI_API = 'https://xboracsbzikojobumcke.supabase.co/functions/v1/mej-writing-ai';
+  function aiGrade() {
+    const q = new URLSearchParams(location.search);
+    let gr = Number(q.get('grade'));
+    if (!(gr >= 5 && gr <= 12)) { const tr = String(q.get('track') || '').match(/^(11|12)/); gr = tr ? Number(tr[1]) : 0; }
+    if (!(gr >= 5 && gr <= 12)) { const m = location.pathname.match(/grade(\d+)/i); gr = m ? Number(m[1]) : 10; }
+    return Math.min(12, Math.max(5, gr));
+  }
+  function aiGenre(t) {
+    const s = String(t).toLowerCase();
+    if (/\bemail\b|\bletter\b/.test(s)) return 'email';
+    if (/\bstory\b|\bnarrative\b/.test(s)) return 'story';
+    if (/\bchart\b|\bgraph\b|\bdata\b|\bfigures\b/.test(s)) return 'description';
+    if (/\bopinion\b|\bdiscuss\b|\bevaluate\b|\badvantages?\b/.test(s)) return 'opinion';
+    return 'informative';
+  }
+  function aiTasks() {
+    const out = [];
+    selected.filter(k => k.startsWith('wrt')).forEach(k => {
+      const sec = cfg.sections[k] || {};
+      const v1 = (mount.querySelector('#write-' + k) || {}).value || '';
+      const v2 = (mount.querySelector('#write-' + k + '-cont') || {}).value || '';
+      if (k === 'wrt2' && mount.querySelector('[data-pair]') && sec.tasks) {
+        sec.tasks.slice(0, 2).forEach((t, i) => out.push({ label: 'Writing 2 ' + 'AB'[i] + ' (' + t.type + ')', text: (i ? v2 : v1).trim(), topic: t.prompt || '', max: 5 }));
+      } else {
+        out.push({ label: NAMES[k], text: (v1 + ' ' + v2).trim(), topic: sec.prompt || '', max: 10 });
+      }
+    });
+    return out;
+  }
+  function aiRun(box, tasks) {
+    const grade = aiGrade();
+    let i = 0, lastAt = 0;
+    const row = n => box.querySelector('[data-ai="' + n + '"]');
+    const setS = (n, h) => { const r = row(n); if (r) r.querySelector('.mai-body').innerHTML = h; };
+    const esc2 = esc;
+    async function next() {
+      if (i >= tasks.length) return;
+      const n = i++, t = tasks[n];
+      if (t.text.length < 50) { setS(n, '<p>لم تُكتب إجابة كافية (50 حرفًا على الأقل) للمراجعة.</p>'); return next(); }
+      const wait = Math.max(0, 62000 - (Date.now() - lastAt));
+      if (lastAt && wait > 0) {
+        let left = Math.ceil(wait / 1000);
+        const iv = setInterval(() => { left--; setS(n, '<p>في الانتظار... تبدأ المراجعة بعد ' + Math.max(left, 0) + ' ث (خدمة AI تقبل طلبًا واحدًا كل دقيقة)</p>'); }, 1000);
+        await new Promise(r => setTimeout(r, wait)); clearInterval(iv);
+      }
+      setS(n, '<p>جارٍ تحليل الكتابة...</p>');
+      lastAt = Date.now();
+      let attempt = 0;
+      while (true) {
+        attempt++;
+        try {
+          const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 45000);
+          const res = await fetch(AI_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, cache: 'no-store', signal: ctl.signal,
+            body: JSON.stringify({ text: t.text.slice(0, 7000), topic: String(t.topic).slice(0, 320), genre: aiGenre(t.label + ' ' + t.topic), grade, maxScore: t.max }) });
+          clearTimeout(tm);
+          const json = await res.json().catch(() => ({}));
+          if (res.status === 429 && attempt < 2) { setS(n, '<p>انتظار دقيقة ثم إعادة المحاولة...</p>'); await new Promise(r => setTimeout(r, 62000)); lastAt = Date.now(); continue; }
+          if (!res.ok || json.ok !== true || !json.feedback || !Array.isArray(json.feedback.five_points)) throw Error(json.message || 'Service unavailable');
+          const f = json.feedback;
+          const sc = json.score && Number.isFinite(Number(json.score.value)) ? Number(json.score.value) : (t.max === 10 ? Number(f.score5) * 2 : Number(f.score5));
+          let h = '<h4>التقدير: ' + esc2(sc) + ' / ' + t.max + '</h4><p>' + esc2(f.summary) + '</p><p>' + esc2(f.score_reason) + '</p><ol>';
+          f.five_points.forEach(p => { h += '<li><b>' + esc2(p.category) + '</b><p>✓ ' + esc2(p.what_works) + '</p><p>↗ ' + esc2(p.what_to_improve) + '</p>' + (p.short_example ? '<p>Example: ' + esc2(p.short_example) + '</p>' : '') + '</li>'; });
+          h += '</ol><p><strong>الخطوة التالية: </strong>' + esc2(f.next_step) + '</p>';
+          setS(n, h); break;
+        } catch (e) {
+          setS(n, '<p>تعذّرت مراجعة AI: ' + esc2(String((e && e.message) || 'Service unavailable').slice(0, 120)) + '. لم تُمنح درجة غير مؤكدة. <button type="button" class="mai-retry" data-retry="' + n + '">إعادة المحاولة</button></p>');
+          break;
+        }
+      }
+      return next();
+    }
+    box.addEventListener('click', ev => {
+      const b = ev.target.closest('[data-retry]'); if (!b) return;
+      const n = Number(b.dataset.retry); const t = tasks[n];
+      tasks.push(t); const m = tasks.length - 1;
+      const r = row(n); if (r) r.setAttribute('data-ai', String(m));
+      if (i >= tasks.length - 1) next();
+    });
+    next();
+  }
+
   function finish() {
     if (submitted) return;
     submitted = true;
@@ -3036,18 +3118,24 @@ function start(cfg) {
     let rh = '<h2>Result</h2><p class="score">' + correct + ' / ' + objective + '</p>';
     if (cfg.mode === 'skill') {
       rh = '<h2>Objective answers: ' + correct + ' / ' + objective + '</h2>' +
-        '<p>' + manual + ' unmatched answers and ' + writings.length + ' writing tasks require teacher review. <b>No total 70-mark examination grade is assigned automatically.</b></p>' +
+        '<p>' + manual + ' unmatched answers need teacher check; ' + writings.length + ' writing tasks get an AI estimate below (training only). <b>No total 70-mark examination grade is assigned automatically.</b></p>' +
         (writings.length ? '<p>' + writings.map(esc).join(' · ') + '</p>' : '');
     }
     if (fullReview.length) rh += '<h3 dir="rtl" lang="ar">مراجعة الإجابات الخاطئة (' + fullReview.length + ')</h3>' + fullReview.join('');
     rh += (rows.length ? '<details><summary>Answer key and teacher-review checklist</summary><ol>' + rows.join('') + '</ol></details>' : '');
 
+    const aiList = aiTasks();
+    if (aiList.length) {
+      rh += '<div class="mai-box" dir="rtl" lang="ar"><h3>تصحيح الكتابة بالذكاء الاصطناعي</h3><p class="mai-note">تقدير تدريبي من خدمة AI المستخدمة في تطبيق «رحلتي مع الإنجليزية»، وليس تقييمًا رسميًا. يُصحَّح كل نص على حدة.</p>' +
+        aiList.map((t, n) => '<div class="mai-item" data-ai="' + n + '"><h4 dir="ltr" lang="en">' + esc(t.label) + '</h4><div class="mai-body"><p>في الانتظار...</p></div></div>').join('') + '</div>';
+    }
     const resSheet = sheet(rh, null, 'left', 'mresults');
     mount.querySelector('.mpaper').insertAdjacentHTML('beforeend', resSheet);
     sheetEls.push(mount.querySelector('.mpaper .msheet:last-child'));
     sheets.push({ title: 'Result' });
     mount.querySelectorAll('[data-mfinish]').forEach(b => { b.disabled = true; });
     show(sheetEls.length - 1, true);
+    const aiBox = mount.querySelector('.mai-box'); if (aiBox) aiRun(aiBox, aiList);
     if (cfg.onFinished) cfg.onFinished({ correct, objective, manual, writings });
   }
 
