@@ -63,6 +63,14 @@
     $('enTitle').textContent += track === 'core' ? ' · Core' : ' · Elective';
   }
 
+  const revFile = isUpper ? grade + (track === 'core' ? 'c' : 'e') : String(grade);
+  const revBar = document.createElement('div');
+  revBar.className = 'om-actions rev-bar';
+  revBar.style.cssText = 'margin:0 0 10px';
+  revBar.innerHTML = '<a class="om-btn gold" style="width:100%;font-size:1.05rem" href="./revision/g' + revFile + '.html"><bdi dir="ltr">Revision · مراجعة</bdi></a>';
+  const gc = $('gradeContent');
+  if (gc) gc.insertBefore(revBar, gc.firstChild);
+
   const topics = units[isUpper ? grade + '-' + track : grade];
   function unitLink(index, skill) {
     const model = 'ABCD'[index];
