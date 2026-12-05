@@ -33,6 +33,16 @@
   "prompt": "Write a formal email of at least 100 words to a famous chef. Invite him or her to judge your school's cooking competition, explain what the competition is about, and suggest two possible dates.",
   "minWords": 100,
   "id": "wrt2",
-  "title": "Writing 2"
+  "title": "Writing 2",
+  "tasks": [
+   {
+    "type": "Formal email",
+    "prompt": "Write a formal email of at least 100 words to a famous chef. Invite him or her to judge your school's cooking competition, explain what the competition is about, and suggest two possible dates."
+   },
+   {
+    "type": "Informal email",
+    "prompt": "Your friend wants to enter your school's cooking competition. Write an email of at least 100 words to your friend. Explain what the competition is about, what kind of dish to prepare and why he or she should take part."
+   }
+  ]
  }
 }
