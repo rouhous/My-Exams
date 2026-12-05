@@ -2600,7 +2600,7 @@ function coverSheet(cfg) {
     '</div>' +
     '<div class="plabel">' + esc(cfg.paperLabel) + '</div>' +
     '<div class="abox"><div class="inforow">' +
-    '<div><span class="hd">تنبيه:</span><div style="margin-top:6px"><b>المادة:</b> <span class="ltr">English Language ‘Core’</span></div></div>' +
+    '<div><span class="hd">تنبيه:</span><div style="margin-top:6px"><b>المادة:</b> <span class="ltr">English Language ‘' + esc((/English '([^']+)'/.exec(SESSION_HDR) || [0, 'Core'])[1]) + '’</span></div></div>' +
     '<div><div>• زمن الإجابة: ' + esc(DURATION_AR) + '.</div><div>• الأسئلة في ( ' + arNum(cfg.printedPages || 14) + ' ) صفحة.</div><div>• الإجابة في الورقة نفسها.</div></div>' +
     '</div></div>' +
     '<div class="abox"><div class="hd" style="text-align:center">تعليمات مهمة:</div><ul style="margin-top:8px">' +
@@ -2779,7 +2779,7 @@ function buildSheets(cfg, selected, questions) {
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
     }
   }
-  if (full) sheets.unshift({ title: 'Cover', label: 'الغلاف', html: coverSheet({ ...cfg, printedPages: pageNo }), cover: true });
+  if (full) sheets.unshift({ title: 'Cover', label: 'الغلاف', html: coverSheet({ ...cfg, printedPages: pageNo + 1 }), cover: true });
   return { sheets, pageCount: pageNo };
 }
 
