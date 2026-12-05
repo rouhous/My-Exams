@@ -12,6 +12,7 @@
   var t=q.get('track');var dir=g===10?'grade10/units/':((g===11||g===12)&&(t==='core'||t==='elective'))?'grade'+g+'/'+t+'/units/':'';
   var f=Number(q.get('final'))||0;
   if(dir&&(f===2||f===3)){var sc=g<11?String(g):g+'-'+t;try{var x=new XMLHttpRequest();x.open('HEAD','./'+sc+'-final'+f+'.json',false);x.send();if(x.status===200)dir='';}catch(e){}}
+  if(dir&&!rnd&&(f===2||f===3)){try{var x2=new XMLHttpRequest();x2.open('HEAD','../'+dir+'final-'+f+'-preview.html',false);x2.send();if(x2.status===200){location.replace('../'+dir+'final-'+f+'-preview.html?mode=full&open=1');dir='';}}catch(e){}}
   if(dir){var seed=q.get('seed');location.replace('../'+dir+(rnd?'random-comprehensive.html?mode=full&open=1'+(seed?'&seed='+encodeURIComponent(seed):''):'comprehensive-1-preview.html?mode=full&open=1'));}
   })();
   </script>

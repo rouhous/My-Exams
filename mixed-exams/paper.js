@@ -6,17 +6,17 @@
   const params = new URLSearchParams(location.search);
   const grade = Number(params.get('grade'));
   const track = params.get('track');
-  /* Final exams 2 and 3 (grades 5-9): full papers with their own all-new banks (<scope>-final2.json, -final3.json). The old random link opens one of them when it exists. */
-  const hasBank = n => { try { const x = new XMLHttpRequest(); x.open('HEAD', './' + String(grade) + '-final' + n + '.json', false); x.send(); return x.status === 200; } catch (e) { return false; } };
+  const scope = grade < 11 ? String(grade) : grade + '-' + track;
+  /* Final exams 2 and 3 (grades 5-12): full papers with their own all-new banks (<scope>-final2.json, -final3.json). The old random link opens one of them when it exists. */
+  const hasBank = n => { try { const x = new XMLHttpRequest(); x.open('HEAD', './' + scope + '-final' + n + '.json', false); x.send(); return x.status === 200; } catch (e) { return false; } };
   let finalNo = 0;
-  if (grade >= 5 && grade <= 9 && !/^\d$/.test(params.get('unit') || '')) {
+  if (grade >= 5 && grade <= 12 && !/^\d$/.test(params.get('unit') || '')) {
     const asked = Number(params.get('final')) || 0;
     if ((asked === 2 || asked === 3) && hasBank(asked)) finalNo = asked;
     else if (params.get('mode') === 'random') { const pick = 2 + (crypto.getRandomValues(new Uint32Array(1))[0] % 2); if (hasBank(pick)) finalNo = pick; else if (hasBank(2)) finalNo = 2; }
   }
   const finalSuffix = finalNo ? '-final' + finalNo : '-final';
   const randomExam = params.get('mode') === 'random' && !finalNo;
-  const scope = grade < 11 ? String(grade) : grade + '-' + track;
   const newSeed = () => crypto.getRandomValues(new Uint32Array(1))[0];
   const validSeed = /^\d{1,10}$/.test(params.get('seed') || '') && Number(params.get('seed')) <= 0xffffffff;
   const seed = randomExam ? (validSeed ? Number(params.get('seed')) : newSeed()) : 20261120 + (grade <= 9 && /^\d$/.test(params.get('unit') || '') ? Number(params.get('unit')) : 0);
@@ -440,7 +440,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=24', '../shared/journey-results.js', './assemble.js?v=7',
+      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=25', '../shared/journey-results.js', './assemble.js?v=7',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
