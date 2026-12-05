@@ -1,1 +1,414 @@
-{"grade":6,"minutes":90,"marks":40,"units":[{"unit":1,"sections":[{"key":"listening1","marks":5,"grid":"images","options":["grades5-6/images/bicycle.webp","grades5-6/images/diary.webp","grades5-6/images/laptop.webp","grades5-6/images/pool.webp","grades5-6/images/factory.webp","grades5-6/images/harbour.webp"],"audio":"grades5-6/audio-natural/g6-final2-listening1.mp3","script":"","timing":{"intro":[0,8.832],"repeat":[55.856,57.752],"items":[[11.832,16.872],[19.872,25.56],[28.56,34.44],[37.44,43.632],[46.632,50.856]]},"questions":[{"stem":"Text 1","answer":0,"kind":"short","target":"grades5-6/images/bicycle.webp","script":"I go cycling in the park near my house after school."},{"stem":"Text 2","answer":1,"kind":"short","target":"grades5-6/images/diary.webp","script":"She writes about her day in her diary before bed."},{"stem":"Text 3","answer":2,"kind":"short","target":"grades5-6/images/laptop.webp","script":"He searches the internet on his laptop for the science project."},{"stem":"Text 4","answer":3,"kind":"short","target":"grades5-6/images/pool.webp","script":"The children swim in the new swimming pool at the sports centre."},{"stem":"Text 5","answer":4,"kind":"short","target":"grades5-6/images/factory.webp","script":"They make chocolate in that big factory."}]},{"key":"listening2","marks":5,"audio":"grades5-6/audio-natural/g6-final2-listening2.mp3","script":"Interviewer: What is your favourite device, Khalid? Khalid: My tablet. I take it everywhere. Interviewer: What do you do on it? Khalid: I read books on my e-reader app and watch videos. Interviewer: Do you use headphones? Khalid: Yes, when I watch videos on the bus. Interviewer: How long do you use it every day? Khalid: About an hour, after I finish my homework.","questions":[{"stem":"What is Khalid’s favourite device?","options":["His laptop","His tablet","His smartphone"],"answer":1,"kind":"mc"},{"stem":"What does he read on it?","options":["Books","Letters","Web pages"],"answer":0,"kind":"mc"},{"stem":"When does he use headphones?","options":["In class","On the bus","At the sports centre"],"answer":1,"kind":"mc"},{"stem":"How long does he use it every day?","options":["Three hours","About an hour","All day"],"answer":1,"kind":"mc"},{"stem":"When does he use it?","options":["Before school","During lessons","After homework"],"answer":2,"kind":"mc"}]},{"key":"vocabulary","marks":5,"questions":[{"stem":"Write the word.","answer":"website","kind":"short","picture":"grades5-6/images/website.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «website»؛ صفحات على الإنترنت نتصفحها. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"موقع إلكتروني"},{"stem":"Write the word.","answer":"e-reader","kind":"short","picture":"grades5-6/images/ereader.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «e-reader»؛ جهاز لوحي لقراءة الكتب الإلكترونية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"قارئ إلكتروني"},{"stem":"Write the word.","answer":"wall","kind":"short","picture":"grades5-6/images/wall.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «wall»؛ بناء عمودي من الطوب يفصل أو يحيط بالأماكن. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"جدار"},{"stem":"Write the word.","answer":"smartphone","kind":"short","picture":"grades5-6/images/smartphone.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «smartphone»؛ هاتف ذكي بشاشة لمس. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"هاتف ذكي"},{"stem":"Write the word.","answer":"castle","kind":"short","picture":"grades5-6/images/castle.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «castle»؛ مبنى قديم كبير له أسوار وأبراج عالية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"قلعة"}]},{"key":"grammar","marks":5,"questions":[{"stem":"Listen! The birds ____ in the tree.","options":["sing","are singing"],"answer":1,"kind":"mc","point":"present-continuous","topicType":"grammar","explanationAr":"Listen! تدل على حدث يحدث الآن: are singing.","ruleAr":"Listen! تدل على حدث يحدث الآن: are singing."},{"stem":"My father ____ to work at seven every morning.","options":["goes","is going"],"answer":0,"kind":"mc","point":"present-simple","topicType":"grammar","explanationAr":"عادة يومية (every morning): المضارع البسيط goes.","ruleAr":"عادة يومية (every morning): المضارع البسيط goes."},{"stem":"We ____ a great film at the cinema yesterday.","options":["watch","watched"],"answer":1,"kind":"mc","point":"past-simple","topicType":"grammar","explanationAr":"yesterday تدل على الماضي: watched.","ruleAr":"yesterday تدل على الماضي: watched."},{"stem":"This book is ____ than that one.","options":["more interesting","interestinger"],"answer":0,"kind":"mc","point":"comparative","topicType":"grammar","explanationAr":"interesting صفة طويلة؛ المقارنة بـ more: more interesting.","ruleAr":"interesting صفة طويلة؛ المقارنة بـ more: more interesting."},{"stem":"The robot ____ we built won a prize.","options":["who","which"],"answer":1,"kind":"mc","point":"relative-clause","topicType":"grammar","explanationAr":"which للأشياء (the robot)، وwho للأشخاص.","ruleAr":"which للأشياء (the robot)، وwho للأشخاص."}]},{"key":"reading1","marks":5,"questions":[{"stem":"Which text mentions a photo in front of a gate?","answer":2,"kind":"match","options":["Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.","Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.","On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."]},{"stem":"Which text describes a picture in a school magazine?","answer":0,"kind":"match","options":["Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.","Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.","On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."]},{"stem":"Which text talks about measuring rain?","answer":1,"kind":"match","options":["Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.","Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.","On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."]},{"stem":"Which text says someone draws in a garden?","answer":0,"kind":"match","options":["Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.","Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.","On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."]},{"stem":"Which text mentions buying a fish?","answer":2,"kind":"match","options":["Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.","Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.","On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."]}]},{"key":"reading2","marks":5,"passage":"From: salim@school.example\nTo: khalid@school.example\nSubject: Our science trip\nDear Khalid,\nYesterday our class went on a science trip to the water museum in Muscat. We travelled by bus and arrived at nine thirty. A friendly guide showed us how people in Oman carried water long ago. I touched a real falaj model and turned a small wooden wheel to move the water! After that, we watched a short film about rain in the mountains. At noon we ate our sandwiches in the garden under the palm trees. I bought a small poster from the museum shop for my room. The trip was better than a normal school day because everything was hands-on. My teacher said I asked the best questions. Next month our class will visit the planetarium, and I cannot wait. Write back and tell me about your weekend.\nSalim","questions":[{"stem":"The class travelled to the museum by bus.","answer":0,"options":["True","False"],"kind":"tf"},{"stem":"They arrived at nine o'clock.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"Salim turned a wooden wheel.","answer":0,"options":["True","False"],"kind":"tf"},{"stem":"The film was about the sea.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"Salim bought a book from the shop.","answer":1,"options":["True","False"],"kind":"tf"}]},{"key":"writing1","marks":5,"prompt":"Look at the three pictures. Write a story of at least 50 words about a girl who goes to the market by bus with her mother and buys a gift for her friend. Explain what happened first, next and finally. Use past-time expressions.","minWords":50,"images":["grades5-6/images/bus.webp","grades5-6/images/market.webp","grades5-6/images/gift.webp"],"wordBox":["market","bus","gift","chose","finally"]},{"key":"writing2","marks":5,"prompt":"Write a short review of an app you use. Say what the app is for, what you like about it, and one thing that could be better. Write at least 50 words.","minWords":50,"images":[]}]}]}
+{
+ "grade": 6,
+ "minutes": 90,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 1,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/bicycle.webp",
+      "grades5-6/images/diary.webp",
+      "grades5-6/images/laptop.webp",
+      "grades5-6/images/pool.webp",
+      "grades5-6/images/factory.webp",
+      "grades5-6/images/harbour.webp"
+     ],
+     "audio": "grades5-6/audio-natural/g6-final2-listening1.mp3",
+     "script": "",
+     "timing": {
+      "intro": [
+       0,
+       8.832
+      ],
+      "repeat": [
+       55.856,
+       57.752
+      ],
+      "items": [
+       [
+        11.832,
+        16.872
+       ],
+       [
+        19.872,
+        25.56
+       ],
+       [
+        28.56,
+        34.44
+       ],
+       [
+        37.44,
+        43.632
+       ],
+       [
+        46.632,
+        50.856
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "stem": "Text 1",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/bicycle.webp",
+       "script": "I go cycling in the park near my house after school."
+      },
+      {
+       "stem": "Text 2",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/diary.webp",
+       "script": "She writes about her day in her diary before bed."
+      },
+      {
+       "stem": "Text 3",
+       "answer": 2,
+       "kind": "short",
+       "target": "grades5-6/images/laptop.webp",
+       "script": "He searches the internet on his laptop for the science project."
+      },
+      {
+       "stem": "Text 4",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/pool.webp",
+       "script": "The children swim in the new swimming pool at the sports centre."
+      },
+      {
+       "stem": "Text 5",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/factory.webp",
+       "script": "They make chocolate in that big factory."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "grades5-6/audio-natural/g6-final2-listening2.mp3",
+     "script": "Interviewer: What is your favourite device, Khalid? Khalid: My tablet. I take it everywhere. Interviewer: What do you do on it? Khalid: I read books on my e-reader app and watch videos. Interviewer: Do you use headphones? Khalid: Yes, when I watch videos on the bus. Interviewer: How long do you use it every day? Khalid: About an hour, after I finish my homework.",
+     "questions": [
+      {
+       "stem": "What is Khalid’s favourite device?",
+       "options": [
+        "His laptop",
+        "His tablet",
+        "His smartphone"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "What does he read on it?",
+       "options": [
+        "Books",
+        "Letters",
+        "Web pages"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "When does he use headphones?",
+       "options": [
+        "In class",
+        "On the bus",
+        "At the sports centre"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "How long does he use it every day?",
+       "options": [
+        "Three hours",
+        "About an hour",
+        "All day"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "When does he use it?",
+       "options": [
+        "Before school",
+        "During lessons",
+        "After homework"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Write the word.",
+       "answer": "website",
+       "kind": "short",
+       "picture": "grades5-6/images/website.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «website»؛ صفحات على الإنترنت نتصفحها. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "موقع إلكتروني"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "e-reader",
+       "kind": "short",
+       "picture": "grades5-6/images/ereader.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «e-reader»؛ جهاز لوحي لقراءة الكتب الإلكترونية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "قارئ إلكتروني"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "wall",
+       "kind": "short",
+       "picture": "grades5-6/images/wall.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «wall»؛ بناء عمودي من الطوب يفصل أو يحيط بالأماكن. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "جدار"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "smartphone",
+       "kind": "short",
+       "picture": "grades5-6/images/smartphone.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «smartphone»؛ هاتف ذكي بشاشة لمس. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "هاتف ذكي"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "castle",
+       "kind": "short",
+       "picture": "grades5-6/images/castle.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «castle»؛ مبنى قديم كبير له أسوار وأبراج عالية. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "قلعة"
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Listen! The birds ____ in the tree.",
+       "options": [
+        "sing",
+        "are singing"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "present-continuous",
+       "topicType": "grammar",
+       "explanationAr": "Listen! تدل على حدث يحدث الآن: are singing.",
+       "ruleAr": "Listen! تدل على حدث يحدث الآن: are singing."
+      },
+      {
+       "stem": "My father ____ to work at seven every morning.",
+       "options": [
+        "goes",
+        "is going"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "present-simple",
+       "topicType": "grammar",
+       "explanationAr": "عادة يومية (every morning): المضارع البسيط goes.",
+       "ruleAr": "عادة يومية (every morning): المضارع البسيط goes."
+      },
+      {
+       "stem": "We ____ a great film at the cinema yesterday.",
+       "options": [
+        "watch",
+        "watched"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "past-simple",
+       "topicType": "grammar",
+       "explanationAr": "yesterday تدل على الماضي: watched.",
+       "ruleAr": "yesterday تدل على الماضي: watched."
+      },
+      {
+       "stem": "This book is ____ than that one.",
+       "options": [
+        "more interesting",
+        "interestinger"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "comparative",
+       "topicType": "grammar",
+       "explanationAr": "interesting صفة طويلة؛ المقارنة بـ more: more interesting.",
+       "ruleAr": "interesting صفة طويلة؛ المقارنة بـ more: more interesting."
+      },
+      {
+       "stem": "The game ____ we made won a prize.",
+       "options": [
+        "who",
+        "which"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "relative-clause",
+       "topicType": "grammar",
+       "explanationAr": "which للأشياء (the game)، وwho للأشخاص.",
+       "ruleAr": "which للأشياء (the game)، وwho للأشخاص."
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Which text mentions a photo in front of a gate?",
+       "answer": 2,
+       "kind": "match",
+       "options": [
+        "Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.",
+        "Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.",
+        "On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."
+       ]
+      },
+      {
+       "stem": "Which text describes a picture in a school magazine?",
+       "answer": 0,
+       "kind": "match",
+       "options": [
+        "Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.",
+        "Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.",
+        "On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."
+       ]
+      },
+      {
+       "stem": "Which text talks about measuring rain?",
+       "answer": 1,
+       "kind": "match",
+       "options": [
+        "Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.",
+        "Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.",
+        "On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."
+       ]
+      },
+      {
+       "stem": "Which text says someone draws in a garden?",
+       "answer": 0,
+       "kind": "match",
+       "options": [
+        "Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.",
+        "Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.",
+        "On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."
+       ]
+      },
+      {
+       "stem": "Which text mentions buying a fish?",
+       "answer": 2,
+       "kind": "match",
+       "options": [
+        "Salma loves drawing more than any other hobby. Every Friday afternoon, she sits in the garden with her pencils and draws the mountains behind her house. Last week, her teacher chose her picture of the old fort for the school magazine, and Salma gave a copy to her happy grandmother.",
+        "Omar's class has a new weather station on the school roof. Every morning, two pupils read the temperature and write it on the science board. When it rained last Tuesday, everyone ran to the window to watch the little rain gauge fill up with water.",
+        "On Thursday, Aisha and her father visited the fish market in Muttrah. They bought a big kingfish for the family dinner. Aisha liked watching the fishermen carry their small boats, and her father took a photo of her in front of the market's blue gate."
+       ]
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 5,
+     "passage": "From: salim@school.example\nTo: khalid@school.example\nSubject: Our science trip\nDear Khalid,\nYesterday our class went on a science trip to the water exhibition in Muscat. We travelled by bus and arrived at nine thirty. A friendly guide showed us how people in Oman carried water long ago. I touched a real falaj model and turned a small wooden wheel to move the water! After that, we watched a short film about rain in the mountains. At noon we ate our sandwiches in the garden under the palm trees. I bought a small poster from the exhibition shop for my room. The trip was better than a normal school day because everything was hands-on. My teacher said I asked the best questions. Next month our class will visit the planetarium, and I cannot wait. Write back and tell me about your weekend.\nSalim",
+     "questions": [
+      {
+       "stem": "The class travelled to the exhibition by bus.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "They arrived at nine o'clock.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Salim turned a wooden wheel.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The film was about the sea.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Salim bought a book from the shop.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "Look at the three pictures. Write a story of at least 50 words about a girl who goes to the market by bus with her mother and buys a gift for her friend. Explain what happened first, next and finally. Use past-time expressions.",
+     "minWords": 50,
+     "images": [
+      "grades5-6/images/bus.webp",
+      "grades5-6/images/market.webp",
+      "grades5-6/images/gift.webp"
+     ],
+     "wordBox": [
+      "market",
+      "bus",
+      "gift",
+      "chose",
+      "finally"
+     ]
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "prompt": "Write a short review of an app you use. Say what the app is for, what you like about it, and one thing that could be better. Write at least 50 words.",
+     "minWords": 50,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

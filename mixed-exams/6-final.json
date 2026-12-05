@@ -1,1 +1,414 @@
-{"grade":6,"minutes":90,"marks":40,"units":[{"unit":1,"sections":[{"key":"listening1","marks":5,"grid":"images","options":["grades5-6/images/swimming.webp","grades5-6/images/badminton.webp","grades5-6/images/screen.webp","grades5-6/images/stairs.webp","grades5-6/images/tower.webp","grades5-6/images/website.webp"],"audio":"grades5-6/audio-natural/g6-final-listening1-v2.mp3","script":"","timing":{"intro":[0,8.832],"repeat":[57.2,59.096],"items":[[11.832,16.464],[19.464,26.952],[29.952,35.088],[38.088,44.352],[47.352,52.2]]},"questions":[{"stem":"Text 1","answer":0,"kind":"short","target":"grades5-6/images/swimming.webp","script":"I go swimming with my brother every weekend."},{"stem":"Text 2","answer":1,"kind":"short","target":"grades5-6/images/badminton.webp","script":"We play badminton in the school yard. I hit the shuttlecock hard."},{"stem":"Text 3","answer":2,"kind":"short","target":"grades5-6/images/screen.webp","script":"Turn off the screen and rest your eyes, said Mum."},{"stem":"Text 4","answer":3,"kind":"short","target":"grades5-6/images/stairs.webp","script":"Their flat is on the third floor, so we climb the stairs."},{"stem":"Text 5","answer":4,"kind":"short","target":"grades5-6/images/tower.webp","script":"You can see the whole city from the tall tower."}]},{"key":"listening2","marks":5,"audio":"grades5-6/audio-natural/g6-final-listening2-v2.mp3","script":"Interviewer: What do you do in your free time, Maryam? Maryam: I make videos with my cousin. Interviewer: What do you use to make them? Maryam: We use a smartphone and an app. Interviewer: Where do you upload the videos? Maryam: We upload them to our class website. Interviewer: Do you play video games too? Maryam: Sometimes, but I like making videos more.","questions":[{"stem":"What does Maryam do in her free time?","options":["Plays volleyball","Makes videos","Writes a diary"],"answer":1,"kind":"mc"},{"stem":"Who does she make videos with?","options":["Her cousin","Her sister","Her teacher"],"answer":0,"kind":"mc"},{"stem":"What do they use?","options":["A smartphone and an app","A printer","A camera and a laptop"],"answer":0,"kind":"mc"},{"stem":"Where do they upload the videos?","options":["To an e-reader","To their class website","To a speaker"],"answer":1,"kind":"mc"},{"stem":"What does Maryam like more?","options":["Video games","Cartoons","Making videos"],"answer":2,"kind":"mc"}]},{"key":"vocabulary","marks":5,"questions":[{"stem":"Write the word.","answer":"badminton","kind":"short","picture":"grades5-6/images/badminton.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «badminton»؛ لعبة تُضرب فيها الريشة بالمضرب فوق شبكة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"كرة الريشة"},{"stem":"Write the word.","answer":"screen","kind":"short","picture":"grades5-6/images/screen.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «screen»؛ سطح عرض في الحاسوب أو التلفاز. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"شاشة"},{"stem":"Write the word.","answer":"stairs","kind":"short","picture":"grades5-6/images/stairs.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «stairs»؛ خطوات نصعد عليها بين الطوابق. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"درج"},{"stem":"Write the word.","answer":"swimming","kind":"short","picture":"grades5-6/images/swimming.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «swimming»؛ رياضة التحرك في الماء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"سباحة"},{"stem":"Write the word.","answer":"tower","kind":"short","picture":"grades5-6/images/tower.webp","maxWords":1,"topicType":"vocabulary","explanationAr":"الصورة تمثّل «tower»؛ مبنى عالٍ وضيّق. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"برج"}]},{"key":"grammar","marks":5,"questions":[{"stem":"My cousin usually ____ his homework before dinner.","options":["does","is doing"],"answer":0,"kind":"mc","point":"present-simple","topicType":"grammar","explanationAr":"usually تدل على عادة متكررة؛ مع My cousin المفرد نستخدم does.","ruleAr":"usually تدل على عادة متكررة؛ مع My cousin المفرد نستخدم does."},{"stem":"Be quiet! The teacher ____ to the pupils about the trip.","options":["is talking","talks"],"answer":0,"kind":"mc","point":"present-continuous","topicType":"grammar","explanationAr":"Be quiet! تدل على فعل يحدث الآن؛ مع The teacher المفرد نستخدم is + verb-ing: is talking.","ruleAr":"Be quiet! تدل على فعل يحدث الآن؛ مع The teacher المفرد نستخدم is + verb-ing: is talking."},{"stem":"We ____ the new museum last Friday.","options":["visit","visited"],"answer":1,"kind":"mc","point":"past-simple","topicType":"grammar","explanationAr":"last Friday تدل على زمن ماضٍ منتهٍ؛ لذلك نستخدم الماضي البسيط visited.","ruleAr":"last Friday تدل على زمن ماضٍ منتهٍ؛ لذلك نستخدم الماضي البسيط visited."},{"stem":"This tablet is ____ than my old one.","options":["more fast","faster"],"answer":1,"kind":"mc","point":"comparative","topicType":"grammar","explanationAr":"fast كلمة قصيرة؛ للمقارنة نضيف er فتصبح faster ولا نستخدم more.","ruleAr":"fast كلمة قصيرة؛ للمقارنة نضيف er فتصبح faster ولا نستخدم more."},{"stem":"The man ____ built the robot is my neighbour.","options":["who","which"],"answer":0,"kind":"mc","point":"relative-clause","topicType":"grammar","explanationAr":"نستخدم who للإشارة إلى شخص (The man)؛ ونستخدم which للأشياء.","ruleAr":"نستخدم who للإشارة إلى شخص (The man)؛ ونستخدم which للأشياء."}]},{"key":"reading1","marks":5,"questions":[{"stem":"Which text describes winning a trophy?","answer":0,"kind":"match","options":["Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.","Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.","On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."]},{"stem":"Which text mentions a problem at night?","answer":1,"kind":"match","options":["Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.","Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.","On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."]},{"stem":"Which text talks about photographs of towers?","answer":2,"kind":"match","options":["Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.","Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.","On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."]},{"stem":"Which text mentions testing something on a roof?","answer":1,"kind":"match","options":["Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.","Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.","On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."]},{"stem":"Which text says someone writes in a notebook?","answer":0,"kind":"match","options":["Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.","Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.","On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."]}]},{"key":"reading2","marks":5,"passage":"From: noor@school.example\nTo: huda@school.example\nSubject: Our coding club visit\nDear Huda,\nLast Wednesday our school coding club visited the university computer lab. We left school at eight o'clock by bus. A student showed us how to program a small robot to move around a table. I made mine turn left twice, but it knocked over a cup! Everyone laughed. After that we ate sandwiches in the garden. The visit was better than our usual lesson because we could try everything ourselves. Next month the club will build a simple game. Please tell me by Sunday if you want to join.\nBest wishes,\nNoor","questions":[{"stem":"The club travelled by bus.","answer":0,"options":["True","False"],"kind":"tf"},{"stem":"The robot knocked over a book.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"They ate sandwiches inside the lab.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"The visit was better than the usual lesson.","answer":0,"options":["True","False"],"kind":"tf"},{"stem":"Huda must reply before Monday.","answer":1,"options":["True","False"],"kind":"tf"}]},{"key":"writing1","marks":5,"prompt":"Look at the three pictures. Write a story of at least 50 words about a school trip to a museum. Explain what happened first, next and finally. Use past-time expressions.","minWords":50,"images":["grades5-6/images/bus.webp","grades5-6/images/museum.webp","grades5-6/images/camera.webp"],"wordBox":["trip","guide","photograph","exhibit","finally"]},{"key":"writing2","marks":5,"prompt":"Write a short review of a game you play. Describe the game, what you enjoy about it, and who you would recommend it to. Write at least 50 words.","minWords":50,"images":[]}]}]}
+{
+ "grade": 6,
+ "minutes": 90,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 1,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/swimming.webp",
+      "grades5-6/images/badminton.webp",
+      "grades5-6/images/screen.webp",
+      "grades5-6/images/stairs.webp",
+      "grades5-6/images/tower.webp",
+      "grades5-6/images/website.webp"
+     ],
+     "audio": "grades5-6/audio-natural/g6-final-listening1-v2.mp3",
+     "script": "",
+     "timing": {
+      "intro": [
+       0,
+       8.832
+      ],
+      "repeat": [
+       57.2,
+       59.096
+      ],
+      "items": [
+       [
+        11.832,
+        16.464
+       ],
+       [
+        19.464,
+        26.952
+       ],
+       [
+        29.952,
+        35.088
+       ],
+       [
+        38.088,
+        44.352
+       ],
+       [
+        47.352,
+        52.2
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "stem": "Text 1",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/swimming.webp",
+       "script": "I go swimming with my brother every weekend."
+      },
+      {
+       "stem": "Text 2",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/badminton.webp",
+       "script": "We play badminton in the school yard. I hit the shuttlecock hard."
+      },
+      {
+       "stem": "Text 3",
+       "answer": 2,
+       "kind": "short",
+       "target": "grades5-6/images/screen.webp",
+       "script": "Turn off the screen and rest your eyes, said Mum."
+      },
+      {
+       "stem": "Text 4",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/stairs.webp",
+       "script": "Their flat is on the third floor, so we climb the stairs."
+      },
+      {
+       "stem": "Text 5",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/tower.webp",
+       "script": "You can see the whole city from the tall tower."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "grades5-6/audio-natural/g6-final-listening2-v2.mp3",
+     "script": "Interviewer: What do you do in your free time, Maryam? Maryam: I make videos with my cousin. Interviewer: What do you use to make them? Maryam: We use a smartphone and an app. Interviewer: Where do you upload the videos? Maryam: We upload them to our class website. Interviewer: Do you play video games too? Maryam: Sometimes, but I like making videos more.",
+     "questions": [
+      {
+       "stem": "What does Maryam do in her free time?",
+       "options": [
+        "Plays volleyball",
+        "Makes videos",
+        "Writes a diary"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "Who does she make videos with?",
+       "options": [
+        "Her cousin",
+        "Her sister",
+        "Her teacher"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "What do they use?",
+       "options": [
+        "A smartphone and an app",
+        "A printer",
+        "A camera and a laptop"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "Where do they upload the videos?",
+       "options": [
+        "To an e-reader",
+        "To their class website",
+        "To a speaker"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "What does Maryam like more?",
+       "options": [
+        "Video games",
+        "Cartoons",
+        "Making videos"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Write the word.",
+       "answer": "badminton",
+       "kind": "short",
+       "picture": "grades5-6/images/badminton.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «badminton»؛ لعبة تُضرب فيها الريشة بالمضرب فوق شبكة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "كرة الريشة"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "screen",
+       "kind": "short",
+       "picture": "grades5-6/images/screen.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «screen»؛ سطح عرض في الحاسوب أو التلفاز. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "شاشة"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "stairs",
+       "kind": "short",
+       "picture": "grades5-6/images/stairs.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «stairs»؛ خطوات نصعد عليها بين الطوابق. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "درج"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "swimming",
+       "kind": "short",
+       "picture": "grades5-6/images/swimming.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «swimming»؛ رياضة التحرك في الماء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "سباحة"
+      },
+      {
+       "stem": "Write the word.",
+       "answer": "tower",
+       "kind": "short",
+       "picture": "grades5-6/images/tower.webp",
+       "maxWords": 1,
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «tower»؛ مبنى عالٍ وضيّق. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "برج"
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "My cousin usually ____ his homework before dinner.",
+       "options": [
+        "does",
+        "is doing"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "present-simple",
+       "topicType": "grammar",
+       "explanationAr": "usually تدل على عادة متكررة؛ مع My cousin المفرد نستخدم does.",
+       "ruleAr": "usually تدل على عادة متكررة؛ مع My cousin المفرد نستخدم does."
+      },
+      {
+       "stem": "Be quiet! The teacher ____ to the pupils about the trip.",
+       "options": [
+        "is talking",
+        "talks"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "present-continuous",
+       "topicType": "grammar",
+       "explanationAr": "Be quiet! تدل على فعل يحدث الآن؛ مع The teacher المفرد نستخدم is + verb-ing: is talking.",
+       "ruleAr": "Be quiet! تدل على فعل يحدث الآن؛ مع The teacher المفرد نستخدم is + verb-ing: is talking."
+      },
+      {
+       "stem": "We ____ the new stadium last Friday.",
+       "options": [
+        "visit",
+        "visited"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "past-simple",
+       "topicType": "grammar",
+       "explanationAr": "last Friday تدل على زمن ماضٍ منتهٍ؛ لذلك نستخدم الماضي البسيط visited.",
+       "ruleAr": "last Friday تدل على زمن ماضٍ منتهٍ؛ لذلك نستخدم الماضي البسيط visited."
+      },
+      {
+       "stem": "This tablet is ____ than my old one.",
+       "options": [
+        "more fast",
+        "faster"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "comparative",
+       "topicType": "grammar",
+       "explanationAr": "fast كلمة قصيرة؛ للمقارنة نضيف er فتصبح faster ولا نستخدم more.",
+       "ruleAr": "fast كلمة قصيرة؛ للمقارنة نضيف er فتصبح faster ولا نستخدم more."
+      },
+      {
+       "stem": "The man ____ fixed my laptop is my neighbour.",
+       "options": [
+        "who",
+        "which"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "relative-clause",
+       "topicType": "grammar",
+       "explanationAr": "نستخدم who للإشارة إلى شخص (The man)؛ ونستخدم which للأشياء.",
+       "ruleAr": "نستخدم who للإشارة إلى شخص (The man)؛ ونستخدم which للأشياء."
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Which text describes winning a trophy?",
+       "answer": 0,
+       "kind": "match",
+       "options": [
+        "Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.",
+        "Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.",
+        "On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."
+       ]
+      },
+      {
+       "stem": "Which text mentions a problem at night?",
+       "answer": 1,
+       "kind": "match",
+       "options": [
+        "Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.",
+        "Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.",
+        "On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."
+       ]
+      },
+      {
+       "stem": "Which text talks about photographs of towers?",
+       "answer": 2,
+       "kind": "match",
+       "options": [
+        "Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.",
+        "Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.",
+        "On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."
+       ]
+      },
+      {
+       "stem": "Which text mentions testing something on a roof?",
+       "answer": 1,
+       "kind": "match",
+       "options": [
+        "Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.",
+        "Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.",
+        "On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."
+       ]
+      },
+      {
+       "stem": "Which text says someone writes in a notebook?",
+       "answer": 0,
+       "kind": "match",
+       "options": [
+        "Hamad joins the chess club every Tuesday after school. He plays against older students and writes his best moves in a notebook. Last month he won a small trophy, and his teacher asked him to help the new members.",
+        "Laila's class built a solar lamp for the science fair. They fixed a small panel to a light and tested it on the roof. The lamp worked well in the afternoon, but it was too weak at night, so they plan to add a bigger battery.",
+        "On Friday Yusuf's family drove to Nizwa. They walked around the old fort and bought a small coffee pot from a stall. His father took many photographs of the towers, and they ate lunch beside a quiet garden."
+       ]
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 5,
+     "passage": "From: noor@school.example\nTo: huda@school.example\nSubject: Our games club visit\nDear Huda,\nLast Wednesday our school games club visited the university computer lab. We left school at eight o'clock by bus. A student showed us how to make a small game on the computer. I made my player jump twice, but it fell into the water! Everyone laughed. After that we ate sandwiches in the garden. The visit was better than our usual lesson because we could try everything ourselves. Next month the club will design a new game. Please tell me by Sunday if you want to join.\nBest wishes,\nNoor",
+     "questions": [
+      {
+       "stem": "The club travelled by bus.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Noor's player knocked over a book.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "They ate sandwiches inside the lab.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The visit was better than the usual lesson.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Huda must reply before Monday.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "Look at the three pictures. Write a story of at least 50 words about learning a new game with a friend. Explain what happened first, next and finally. Use past-time expressions.",
+     "minWords": 50,
+     "images": [
+      "grades5-6/images/gamepad.webp",
+      "grades5-6/images/screen.webp",
+      "grades5-6/images/puzzle.webp"
+     ],
+     "wordBox": [
+      "game",
+      "screen",
+      "turn",
+      "win",
+      "finally"
+     ]
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "prompt": "Write a short review of a game you play. Describe the game, what you enjoy about it, and who you would recommend it to. Write at least 50 words.",
+     "minWords": 50,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

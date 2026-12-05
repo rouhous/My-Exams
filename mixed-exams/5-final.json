@@ -93,25 +93,25 @@
     {
      "key": "listening2",
      "marks": 5,
-     "audio": "grades5-6/audio-natural/g5-final-listening2.mp3",
-     "script": "Interviewer: Welcome to Weekend Club. Where will you go on Friday, Khalid? Khalid: To the science museum. Interviewer: How will you get there? Khalid: By bus with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will you meet there? Khalid: A guide who explains old machines. Interviewer: When will you come back? Khalid: Before five o'clock.",
+     "audio": "grades5-6/audio-natural/g5-final-listening2-v2.mp3",
+     "script": "Interviewer: Welcome to Weekend Club. What will you watch on Friday, Khalid? Khalid: The rocket launch. Interviewer: Where will you watch it? Khalid: On the big screen at school with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will explain the planets? Khalid: A teacher from the space club. Interviewer: When will it finish? Khalid: Before five o'clock.",
      "questions": [
       {
-       "stem": "Where will Khalid go?",
+       "stem": "What will Khalid watch?",
        "options": [
-        "To the beach",
-        "To the park",
-        "To the science museum"
+        "A football match",
+        "A cartoon",
+        "The rocket launch"
        ],
        "answer": 2,
        "kind": "mc"
       },
       {
-       "stem": "How will he get there?",
+       "stem": "Where will he watch it?",
        "options": [
-        "By bus",
-        "By car",
-        "By boat"
+        "On the big screen at school",
+        "At the beach",
+        "At home"
        ],
        "answer": 0,
        "kind": "mc"
@@ -127,17 +127,17 @@
        "kind": "mc"
       },
       {
-       "stem": "Who will he meet?",
+       "stem": "Who will explain the planets?",
        "options": [
         "A doctor",
         "A farmer",
-        "A guide"
+        "A teacher"
        ],
        "answer": 2,
        "kind": "mc"
       },
       {
-       "stem": "When will he come back?",
+       "stem": "When will it finish?",
        "options": [
         "At noon",
         "Before five o'clock",
@@ -153,7 +153,7 @@
      "marks": 5,
      "grid": "words",
      "options": [
-      "robot",
+      "rocket",
       "moon",
       "cake",
       "letter",
@@ -165,11 +165,11 @@
        "stem": "Picture 1",
        "answer": 0,
        "kind": "short",
-       "picture": "grades5-6/images/robot.webp",
-       "target": "robot",
+       "picture": "grades5-6/images/rocket.webp",
+       "target": "rocket",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «robot»؛ آلة تقوم ببعض الأعمال بدلاً من الإنسان. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "روبوت"
+       "explanationAr": "الصورة تمثّل «rocket»؛ مركبة تطير إلى الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "صاروخ"
       },
       {
        "stem": "Picture 2",
@@ -294,7 +294,7 @@
      "marks": 5,
      "grid": "images",
      "options": [
-      "grades5-6/images/robot.webp",
+      "grades5-6/images/satellite.webp",
       "grades5-6/images/cake.webp",
       "grades5-6/images/envelope.webp",
       "grades5-6/images/telescope.webp",
@@ -302,10 +302,10 @@
      ],
      "questions": [
       {
-       "stem": "The robot helps children in the science club.",
+       "stem": "The satellite flies around the Earth.",
        "answer": 0,
        "kind": "short",
-       "target": "grades5-6/images/robot.webp"
+       "target": "grades5-6/images/satellite.webp"
       },
       {
        "stem": "Mum baked a cake for my brother’s birthday.",
@@ -336,10 +336,10 @@
     {
      "key": "reading2",
      "marks": 5,
-     "passage": "Last Friday, our class visited the science museum in Muscat. We went by bus and arrived at nine o'clock. First, a guide showed us an old clock that was made two hundred years ago. Then we watched a short film about space. Layla asked the guide a question about the Moon, and he answered it with a model. At noon we had lunch in the garden outside. I took photographs with my father's camera, but I forgot to bring a notebook. In the end, everyone wanted to come back next year.",
+     "passage": "Last Friday, our class visited the space exhibition in Muscat. We went by bus and arrived at nine o'clock. First, a guide showed us an old clock that was made two hundred years ago. Then we watched a short film about space. Layla asked the guide a question about the Moon, and he answered it with a model. At noon we had lunch in the garden outside. I took photographs with my father's camera, but I forgot to bring a notebook. In the end, everyone wanted to come back next year.",
      "questions": [
       {
-       "stem": "The class went to the museum by bus.",
+       "stem": "The class went to the exhibition by bus.",
        "answer": 0,
        "options": [
         "True",

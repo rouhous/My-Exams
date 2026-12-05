@@ -93,8 +93,8 @@
     {
      "key": "listening2",
      "marks": 5,
-     "audio": "grades5-6/audio-natural/g5-final-listening2.mp3",
-     "script": "Interviewer: Welcome to Weekend Club. Where will you go on Friday, Khalid? Khalid: To the science museum. Interviewer: How will you get there? Khalid: By bus with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will you meet there? Khalid: A guide who explains old machines. Interviewer: When will you come back? Khalid: Before five o'clock.",
+     "audio": "grades5-6/audio-natural/g5-final-listening2-v2.mp3",
+     "script": "Interviewer: Welcome to Weekend Club. What will you watch on Friday, Khalid? Khalid: The rocket launch. Interviewer: Where will you watch it? Khalid: On the big screen at school with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will explain the planets? Khalid: A teacher from the space club. Interviewer: When will it finish? Khalid: Before five o'clock.",
      "questions": [
       {
        "stem": "What is the programme called?",
@@ -107,7 +107,7 @@
        "kind": "mc"
       },
       {
-       "stem": "When will Khalid go to the museum?",
+       "stem": "When will Khalid watch the launch?",
        "options": [
         "On Sunday",
         "On Friday",
@@ -117,7 +117,7 @@
        "kind": "mc"
       },
       {
-       "stem": "Who will Khalid go with?",
+       "stem": "Who will Khalid watch with?",
        "options": [
         "His class",
         "His family",
@@ -127,13 +127,13 @@
        "kind": "mc"
       },
       {
-       "stem": "What does the guide explain?",
+       "stem": "What does the teacher explain?",
        "options": [
         "Wild animals",
-        "Space travel",
+        "The planets",
         "Old machines"
        ],
-       "answer": 2,
+       "answer": 1,
        "kind": "mc"
       },
       {
