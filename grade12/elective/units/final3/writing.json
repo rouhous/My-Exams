@@ -11,7 +11,7 @@
   "id": "wrt2",
   "title": "Writing 2",
   "minWords": 150,
-  "prompt": "The chart shows the number of photographs submitted to the school exhibition in four categories in 2024 and 2025. Summarise the main features and make relevant comparisons. Include accurate numbers. Write at least 150 words.",
+  "prompt": "The chart shows the number of photographs submitted to the school exhibition in four categories in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.",
   "chart": {
    "chartType": "grouped_column",
    "title": "Photographs submitted to the school exhibition (2024–2025)",
@@ -42,6 +42,35 @@
      ]
     }
    ]
-  }
+  },
+  "chartGuide": {
+   "title": "Useful expressions",
+   "structure": [
+    "Paragraph 1: Describe the chart and the overall information it shows.",
+    "Paragraph 2: Describe the specific details of the information shown.",
+    "Paragraph 3: Describe the relationship between the figures: what is similar? What is different? Reach a conclusion."
+   ],
+   "expressions": [
+    "The graph / chart depicts … / shows … / represents …",
+    "As is shown by the graph, … / It is clear from the chart that …",
+    "There is / was a rise / fall in the number of …",
+    "A slow / steady / sharp / dramatic rise / increase / fall in … / between …",
+    "… will rise / increase / drop / fall / remain stable",
+    "This is higher / lower than …"
+   ],
+   "numbers": [
+    "almost · nearly · around · more or less · as many as · up to",
+    "rise / fall (by a half / a third / 2%) · double / treble · about / approximately 3% · just under / just over 2%",
+    "Adding information: and · with · also · too · furthermore · in addition"
+   ],
+   "checklist": [
+    "I described the data and the overall information.",
+    "I used words to add extra information.",
+    "I described figures and amounts.",
+    "I used the Useful expressions."
+   ],
+   "source": "Insights 3, Student's Book, Unit 3 Writing, pages 40, 49-50 and 124"
+  },
+  "grading": "teacher review; criteria from the textbook checklist: data described in paragraphs (overall, details, comparison and conclusion), words used to add extra information, figures and amounts described, Useful expressions used"
  }
 }
