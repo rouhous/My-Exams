@@ -159,3 +159,4 @@ body.mm .tf-bub{display:inline-block;width:18px;height:9px;border:1.6px solid #0
 body.mm .tf-reading .passage{margin-bottom:6px}
 /* G6 Writing 2: large lined writing box that fills the page, as in the ministry paper */
 body.mm.g6 #writing2 textarea{min-height:640px;height:640px;font-size:16px}
+
