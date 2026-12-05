@@ -17,20 +17,13 @@
 <body>
 <header><h1>My Exams — زيارات الموقع</h1></header>
 <main>
-  <p>عدد زيارات الموقع منذ 5 ديسمبر 2025</p>
-  <div class="num" id="count">…</div>
+  <p>عدد زيارات الموقع منذ 5 ديسمبر 2026</p>
+  <p><img id="badge" src="https://visitor-badge.laobi.icu/badge?page_id=myexams.rouhous&read_only=true" alt="عدد الزيارات" style="height:28px" onerror="this.alt='غير متوفر'"></p>
   <p class="muted">يُحسب كل جهاز مرة واحدة في اليوم، ولا يُحسب جهاز الأستاذ. لا تُجمع أي بيانات شخصية.</p>
   <a class="back" href="./index.html">العودة إلى الصفحة الرئيسية</a>
 </main>
 <script>
-fetch('https://visitor-badge.laobi.icu/badge?page_id=myexams.rouhous&read_only=true')
-  .then(r => r.text())
-  .then(svg => {
-    var nums = Array.from(svg.matchAll(/<text[^>]*>([^<]*)<\/text>/g)).map(m => m[1]).filter(t => /^\d+$/.test(t));
-    if (nums.length) document.getElementById('count').textContent = nums[nums.length - 1];
-    else document.getElementById('count').textContent = 'غير متوفر';
-  })
-  .catch(() => { document.getElementById('count').textContent = 'غير متوفر'; });
+// The badge image above shows the live total (read-only: viewing this page never adds a visit).
 </script>
 </body>
 </html>
