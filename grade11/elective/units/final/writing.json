@@ -33,6 +33,16 @@
   "prompt": "Write a formal email of at least 100 words to the director of a local museum. Ask permission for your class to visit the museum, explain what your class is studying about the past, and ask if a guide can speak to the students.",
   "minWords": 100,
   "id": "wrt2",
-  "title": "Writing 2"
+  "title": "Writing 2",
+  "tasks": [
+   {
+    "type": "Formal email",
+    "prompt": "Write a formal email of at least 100 words to the director of a local museum. Ask permission for your class to visit the museum, explain what your class is studying about the past, and ask if a guide can speak to the students."
+   },
+   {
+    "type": "Informal email",
+    "prompt": "Your friend is also interested in history and wants to visit the museum with you. Write an email of at least 100 words to your friend. Say when the class is going, what the class is studying about the past and why the visit will be interesting."
+   }
+  ]
  }
 }
