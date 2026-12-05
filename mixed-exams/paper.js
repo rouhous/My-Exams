@@ -167,6 +167,17 @@
 
   function renderReading(s) {
     let index = 0;
+    if (mm && grade === 6 && s.groups && s.groups.length === 1 && s.groups[0].questions.every(q => q.options && q.options.length === 2 && /^true$/i.test(q.options[0]) && /^false$/i.test(q.options[1]))) {
+      const g = s.groups[0];
+      const rows = g.questions.map((q, i) => {
+        const id = s.key + '-' + (i + 1);
+        assessed.push({ id, q, skill: s.key });
+        return '<div class="question tf-row" id="' + id + '-item" data-unit="' + q.source.unit + '"><div class="tf-sentence">' + (i + 1) + '. ' + escape(q.stem) + '</div>' +
+          '<label class="tf-cell">' + radio(id, 0, 'True') + '</label><label class="tf-cell">' + radio(id, 1, 'False') + '</label></div>';
+      }).join('');
+      return '<div class="tf-reading"><div class="passage">' + escape(g.source.passage) + '</div>' +
+        '<div class="tf-grid"><div class="tf-head"><span></span><b>True</b><b>False</b></div>' + rows + '</div></div>';
+    }
     if (s.groups) {
       const text = s.groups.map(({ source }, i) =>
         '<section><h3>Text '+letters[i]+'</h3><div class="passage">'+escape(source.passage)+'</div></section>').join('');
@@ -214,6 +225,7 @@
   const ministryPaper = grade >= 5 && grade <= 9;
   const mm = ministryPaper && params.get('layout') !== 'online';
   if (mm) document.body.classList.add('mm');
+  if (mm && grade === 6) document.body.classList.add('g6');
   function paperStrip() {
     return ministryPaper ? '<div class="paper-strip"><span>ENGLISH, GRADE ' + grade + ', SEMESTER ONE, 1st SESSION</span><span>2026/2027</span></div>' : '';
   }
@@ -440,7 +452,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=25', '../shared/journey-results.js', './assemble.js?v=7',
+      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=8', './paper.js?v=27', '../shared/journey-results.js', './assemble.js?v=7',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];

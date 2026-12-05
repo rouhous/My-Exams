@@ -137,3 +137,18 @@ body.mm .fact-box{border:1.5px solid #000;padding:8px 16px;margin:8px 0 10px;max
 body.mm .fact-box .fact-title{display:block;text-align:center;margin-bottom:4px}
 body.mm .fact-box ul{margin:0;padding-left:18px}
 body.mm .starter{font-style:normal;margin:8px 0 4px}
+
+/* Grade 6 Reading 2: short text and its true/false items stay together on one page (ministry layout) */
+@media print{
+ body.mm.g6 #reading2 .exam-dual-grid>.exam-dual-panel:nth-child(2){break-before:auto;page-break-before:auto}
+ body.mm.g6 #reading2 .exam-dual-panel{break-inside:avoid;page-break-inside:avoid}
+}
+
+/* G6 Reading 2: text, then borderless aligned True / False columns (same page) */
+body.mm .tf-reading{break-inside:avoid;page-break-inside:avoid}
+body.mm .tf-grid{margin-top:14px}
+body.mm .tf-head,body.mm .tf-row{display:grid;grid-template-columns:1fr 90px 90px;align-items:center;column-gap:8px;border:0;background:none;padding:0}
+body.mm .tf-head b{text-align:center;font-size:15px}
+body.mm .tf-row{margin:0;padding:9px 0}
+body.mm .tf-sentence{font-size:15px}
+body.mm .tf-cell{display:flex;justify-content:center}
