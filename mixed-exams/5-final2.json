@@ -1,1 +1,416 @@
-{"grade": 5, "minutes": 90, "marks": 40, "units": [{"unit": 1, "sections": [{"key": "listening1", "marks": 5, "grid": "images", "options": ["grades5-6/images/boat.webp", "grades5-6/images/apple.webp", "grades5-6/images/cup.webp", "grades5-6/images/moon.webp", "grades5-6/images/piano.webp", "grades5-6/images/camera.webp"], "audio": "grades5-6/audio-natural/g5-final-listening1.mp3", "script": "", "timing": {"intro": [0, 12.6], "repeat": [72.168, 74.04], "items": [[15.168, 25.032], [27.6, 38.112], [40.68, 47.904], [50.472, 57.984], [60.552, 69.6]]}, "questions": [{"stem": "Text 1", "answer": 3, "kind": "short", "target": "grades5-6/images/moon.webp", "script": "Look at the sky tonight. The moon is big and bright, and I can see it from my window."}, {"stem": "Text 2", "answer": 5, "kind": "short", "target": "grades5-6/images/camera.webp", "script": "My grandfather has an old camera. He took photographs of our village when he was young."}, {"stem": "Text 3", "answer": 1, "kind": "short", "target": "grades5-6/images/apple.webp", "script": "I bought a red apple and some bread from the shop near my house."}, {"stem": "Text 4", "answer": 4, "kind": "short", "target": "grades5-6/images/piano.webp", "script": "My friend Salma plays the piano at the school concert tomorrow."}, {"stem": "Text 5", "answer": 0, "kind": "short", "target": "grades5-6/images/boat.webp", "script": "My uncle has a small boat. We go fishing on it every summer."}]}, {"key": "listening2", "marks": 5, "audio": "grades5-6/audio-natural/g5-final-listening2.mp3", "script": "Interviewer: Welcome to Weekend Club. Where will you go on Friday, Khalid? Khalid: To the science museum. Interviewer: How will you get there? Khalid: By bus with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will you meet there? Khalid: A guide who explains old machines. Interviewer: When will you come back? Khalid: Before five o'clock.", "questions": [{"stem": "What is the programme called?", "options": ["Weekend Club", "Science Time", "Morning News"], "answer": 0, "kind": "mc"}, {"stem": "When will Khalid go to the museum?", "options": ["On Sunday", "On Friday", "On Monday"], "answer": 1, "kind": "mc"}, {"stem": "Who will Khalid go with?", "options": ["His class", "His family", "His neighbours"], "answer": 0, "kind": "mc"}, {"stem": "What does the guide explain?", "options": ["Wild animals", "Space travel", "Old machines"], "answer": 2, "kind": "mc"}, {"stem": "What will Khalid take with him?", "options": ["A football and juice", "A camera and a map", "A notebook and water"], "answer": 2, "kind": "mc"}]}, {"key": "vocabulary", "marks": 5, "grid": "words", "options": ["football", "gift", "clock", "book", "beach", "drum"], "questions": [{"stem": "Picture 1", "answer": 0, "kind": "short", "picture": "grades5-6/images/football.webp", "target": "football", "topicType": "vocabulary", "explanationAr": "الصورة تمثّل «football»؛ كرة يلعب بها الأولاد في الملعب. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.", "meaningAr": "كرة قدم"}, {"stem": "Picture 2", "answer": 1, "kind": "short", "picture": "grades5-6/images/gift.webp", "target": "gift", "topicType": "vocabulary", "explanationAr": "الصورة تمثّل «gift»؛ شيء نقدّمه لشخص في مناسبة سعيدة. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.", "meaningAr": "هدية"}, {"stem": "Picture 3", "answer": 2, "kind": "short", "picture": "grades5-6/images/clock.webp", "target": "clock", "topicType": "vocabulary", "explanationAr": "الصورة تمثّل «clock»؛ نعرف بها الوقت. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.", "meaningAr": "ساعة"}, {"stem": "Picture 4", "answer": 3, "kind": "short", "picture": "grades5-6/images/book.webp", "target": "book", "topicType": "vocabulary", "explanationAr": "الصورة تمثّل «book»؛ نقرأ فيها القصص والدروس. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.", "meaningAr": "كتاب"}, {"stem": "Picture 5", "answer": 4, "kind": "short", "picture": "grades5-6/images/beach.webp", "target": "beach", "topicType": "vocabulary", "explanationAr": "الصورة تمثّل «beach»؛ مكان على البحر نلعب ونسبح فيه. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.", "meaningAr": "شاطئ"}]}, {"key": "grammar", "marks": 5, "questions": [{"stem": "She ____ to school every day.", "options": ["go", "goes", "going"], "answer": 1, "kind": "mc", "point": "present-simple-third", "topicType": "grammar", "explanationAr": "المضارع البسيط مع she يأخذ s: goes.", "ruleAr": "المضارع البسيط مع she يأخذ s: goes."}, {"stem": "These ____ are new.", "options": ["box", "boxs", "boxes"], "answer": 2, "kind": "mc", "point": "plural-nouns", "topicType": "grammar", "explanationAr": "جمع box هو boxes؛ نضيف es للكلمات المنتهية بـ x.", "ruleAr": "جمع box هو boxes؛ نضيف es للكلمات المنتهية بـ x."}, {"stem": "We ____ TV now.", "options": ["watch", "watched", "are watching"], "answer": 2, "kind": "mc", "point": "present-continuous", "topicType": "grammar", "explanationAr": "now تدل على المضارع المستمر: are watching.", "ruleAr": "now تدل على المضارع المستمر: are watching."}, {"stem": "My house is ____ to the school.", "options": ["next", "under", "between"], "answer": 0, "kind": "mc", "point": "preposition-place", "topicType": "grammar", "explanationAr": "next to تعني بجانب.", "ruleAr": "next to تعني بجانب."}, {"stem": "I ____ my homework yesterday evening.", "options": ["do", "done", "did"], "answer": 2, "kind": "mc", "point": "past-simple", "topicType": "grammar", "explanationAr": "yesterday تدل على الماضي؛ والماضي من do هو did.", "ruleAr": "yesterday تدل على الماضي؛ والماضي من do هو did."}]}, {"key": "reading1", "marks": 5, "grid": "images", "options": ["grades5-6/images/market.webp", "grades5-6/images/boat.webp", "grades5-6/images/bus.webp", "grades5-6/images/telescope.webp", "grades5-6/images/cake.webp"], "questions": [{"stem": "The big red bus takes us to school every morning.", "answer": 2, "kind": "short", "target": "grades5-6/images/bus.webp"}, {"stem": "Grandma made a sweet cake for the Eid party.", "answer": 4, "kind": "short", "target": "grades5-6/images/cake.webp"}, {"stem": "I saw a small boat with two fishermen near the beach.", "answer": 1, "kind": "short", "target": "grades5-6/images/boat.webp"}, {"stem": "We buy fresh vegetables at the market on Friday.", "answer": 0, "kind": "short", "target": "grades5-6/images/market.webp"}, {"stem": "With a telescope, you can see the moon closely.", "answer": 3, "kind": "short", "target": "grades5-6/images/telescope.webp"}]}, {"key": "reading2", "marks": 5, "passage": "Last weekend, Hamed's family went to the beach in Seeb. They left home at eight o'clock in the morning. Hamed's father drove the car, and his mother packed a bag with sandwiches and juice. At the beach, Hamed and his sister played with a ball near the water. His little brother found a small red crab under a rock. Everyone watched it walk back to the sea. At twelve o'clock, the family ate lunch under a big tree. Before they went home, Hamed's mother took many photographs. Hamed was tired but happy, and he asked his father, 'Can we come again next Friday?'", "questions": [{"stem": "The family went to the beach in Seeb.", "answer": 0, "options": ["True", "False"], "kind": "tf"}, {"stem": "They left home at seven o'clock.", "answer": 1, "options": ["True", "False"], "kind": "tf"}, {"stem": "Hamed's sister found a red crab.", "answer": 1, "options": ["True", "False"], "kind": "tf"}, {"stem": "The family ate lunch in a restaurant.", "answer": 1, "options": ["True", "False"], "kind": "tf"}, {"stem": "Hamed wants to visit the beach again.", "answer": 0, "options": ["True", "False"], "kind": "tf"}]}, {"key": "writing1", "marks": 5, "prompt": "Look at the three pictures. Write a story of at least 40 words about a boy who spends a day at the beach with his family. Say what happened first, next and finally.", "minWords": 40, "images": ["grades5-6/images/beach.webp", "grades5-6/images/boat.webp", "grades5-6/images/camera.webp"], "wordBox": ["beach", "boat", "swim", "photo", "happy"]}, {"key": "writing2", "marks": 5, "prompt": "Write an email to a friend about a place you visited with your family. Say where you went, how you went there, what you saw and what you liked best. Write at least 40 words.", "minWords": 40, "images": []}]}]}
+{
+ "grade": 5,
+ "minutes": 90,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 1,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/boat.webp",
+      "grades5-6/images/apple.webp",
+      "grades5-6/images/cup.webp",
+      "grades5-6/images/moon.webp",
+      "grades5-6/images/piano.webp",
+      "grades5-6/images/camera.webp"
+     ],
+     "audio": "grades5-6/audio-natural/g5-final-listening1.mp3",
+     "script": "",
+     "timing": {
+      "intro": [
+       0,
+       12.6
+      ],
+      "repeat": [
+       72.168,
+       74.04
+      ],
+      "items": [
+       [
+        15.168,
+        25.032
+       ],
+       [
+        27.6,
+        38.112
+       ],
+       [
+        40.68,
+        47.904
+       ],
+       [
+        50.472,
+        57.984
+       ],
+       [
+        60.552,
+        69.6
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "stem": "Text 1",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/moon.webp",
+       "script": "Look at the sky tonight. The moon is big and bright, and I can see it from my window."
+      },
+      {
+       "stem": "Text 2",
+       "answer": 5,
+       "kind": "short",
+       "target": "grades5-6/images/camera.webp",
+       "script": "My grandfather has an old camera. He took photographs of our village when he was young."
+      },
+      {
+       "stem": "Text 3",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/apple.webp",
+       "script": "I bought a red apple and some bread from the shop near my house."
+      },
+      {
+       "stem": "Text 4",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/piano.webp",
+       "script": "My friend Salma plays the piano at the school concert tomorrow."
+      },
+      {
+       "stem": "Text 5",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/boat.webp",
+       "script": "My uncle has a small boat. We go fishing on it every summer."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "grades5-6/audio-natural/g5-final-listening2.mp3",
+     "script": "Interviewer: Welcome to Weekend Club. Where will you go on Friday, Khalid? Khalid: To the science museum. Interviewer: How will you get there? Khalid: By bus with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will you meet there? Khalid: A guide who explains old machines. Interviewer: When will you come back? Khalid: Before five o'clock.",
+     "questions": [
+      {
+       "stem": "What is the programme called?",
+       "options": [
+        "Weekend Club",
+        "Science Time",
+        "Morning News"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "When will Khalid go to the museum?",
+       "options": [
+        "On Sunday",
+        "On Friday",
+        "On Monday"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "Who will Khalid go with?",
+       "options": [
+        "His class",
+        "His family",
+        "His neighbours"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "What does the guide explain?",
+       "options": [
+        "Wild animals",
+        "Space travel",
+        "Old machines"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      },
+      {
+       "stem": "What will Khalid take with him?",
+       "options": [
+        "A football and juice",
+        "A camera and a map",
+        "A notebook and water"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "grid": "words",
+     "options": [
+      "rocket",
+      "tablet",
+      "pizza",
+      "purse",
+      "star",
+      "wallet"
+     ],
+     "questions": [
+      {
+       "stem": "Picture 1",
+       "answer": 3,
+       "kind": "short",
+       "picture": "grades5-6/images/purse.webp",
+       "target": "purse",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «purse»؛ محفظة صغيرة نضع فيها النقود. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "محفظة صغيرة"
+      },
+      {
+       "stem": "Picture 2",
+       "answer": 0,
+       "kind": "short",
+       "picture": "grades5-6/images/rocket.webp",
+       "target": "rocket",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «rocket»؛ صاروخ ينطلق إلى الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "صاروخ"
+      },
+      {
+       "stem": "Picture 3",
+       "answer": 1,
+       "kind": "short",
+       "picture": "grades5-6/images/tablet.webp",
+       "target": "tablet",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «tablet»؛ جهاز لوحي بشاشة لمس. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "جهاز لوحي"
+      },
+      {
+       "stem": "Picture 4",
+       "answer": 2,
+       "kind": "short",
+       "picture": "grades5-6/images/pizza.webp",
+       "target": "pizza",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «pizza»؛ أكلة دائرية مشهورة بالجبن. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "بيتزا"
+      },
+      {
+       "stem": "Picture 5",
+       "answer": 4,
+       "kind": "short",
+       "picture": "grades5-6/images/star.webp",
+       "target": "star",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «star»؛ نجمة مضيئة في سماء الليل. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "نجمة"
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "She ____ to school every day.",
+       "options": [
+        "go",
+        "goes",
+        "going"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "present-simple-third",
+       "topicType": "grammar",
+       "explanationAr": "المضارع البسيط مع she يأخذ s: goes.",
+       "ruleAr": "المضارع البسيط مع she يأخذ s: goes."
+      },
+      {
+       "stem": "These ____ are new.",
+       "options": [
+        "box",
+        "boxs",
+        "boxes"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "point": "plural-nouns",
+       "topicType": "grammar",
+       "explanationAr": "جمع box هو boxes؛ نضيف es للكلمات المنتهية بـ x.",
+       "ruleAr": "جمع box هو boxes؛ نضيف es للكلمات المنتهية بـ x."
+      },
+      {
+       "stem": "We ____ TV now.",
+       "options": [
+        "watch",
+        "watched",
+        "are watching"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "point": "present-continuous",
+       "topicType": "grammar",
+       "explanationAr": "now تدل على المضارع المستمر: are watching.",
+       "ruleAr": "now تدل على المضارع المستمر: are watching."
+      },
+      {
+       "stem": "My house is ____ to the school.",
+       "options": [
+        "next",
+        "under",
+        "between"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "preposition-place",
+       "topicType": "grammar",
+       "explanationAr": "next to تعني بجانب.",
+       "ruleAr": "next to تعني بجانب."
+      },
+      {
+       "stem": "I ____ my homework yesterday evening.",
+       "options": [
+        "do",
+        "done",
+        "did"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "point": "past-simple",
+       "topicType": "grammar",
+       "explanationAr": "yesterday تدل على الماضي؛ والماضي من do هو did.",
+       "ruleAr": "yesterday تدل على الماضي؛ والماضي من do هو did."
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/cake.webp",
+      "grades5-6/images/smartphone.webp",
+      "grades5-6/images/comet.webp",
+      "grades5-6/images/flask.webp",
+      "grades5-6/images/wallet.webp"
+     ],
+     "questions": [
+      {
+       "stem": "Grandma made a sweet cake for the Eid party.",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/cake.webp"
+      },
+      {
+       "stem": "The boy calls his grandmother on his mobile phone.",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/smartphone.webp"
+      },
+      {
+       "stem": "We saw a comet in the night sky.",
+       "answer": 2,
+       "kind": "short",
+       "target": "grades5-6/images/comet.webp"
+      },
+      {
+       "stem": "The children do experiments with water and salt.",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/flask.webp"
+      },
+      {
+       "stem": "Father keeps his money in a brown wallet.",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/wallet.webp"
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 5,
+     "passage": "Last weekend, Hamed's family went to the beach in Seeb. They left home at eight o'clock in the morning. Hamed's father drove the car, and his mother packed a bag with sandwiches and juice. At the beach, Hamed and his sister played with a ball near the water. His little brother found a small red crab under a rock. Everyone watched it walk back to the sea. At twelve o'clock, the family ate lunch under a big tree. Before they went home, Hamed's mother took many photographs. Hamed was tired but happy, and he asked his father, 'Can we come again next Friday?'",
+     "questions": [
+      {
+       "stem": "The family went to the beach in Seeb.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "They left home at seven o'clock.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Hamed's sister found a red crab.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The family ate lunch in a restaurant.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Hamed wants to visit the beach again.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "Look at the three pictures. Write a story of at least 40 words about a boy who spends a day at the beach with his family. Say what happened first, next and finally.",
+     "minWords": 40,
+     "images": [
+      "grades5-6/images/beach.webp",
+      "grades5-6/images/boat.webp",
+      "grades5-6/images/camera.webp"
+     ],
+     "wordBox": [
+      "beach",
+      "boat",
+      "swim",
+      "photo",
+      "happy"
+     ]
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "prompt": "Write an email to a friend about a place you visited with your family. Say where you went, how you went there, what you saw and what you liked best. Write at least 40 words.",
+     "minWords": 40,
+     "images": []
+    }
+   ]
+  }
+ ]
+}

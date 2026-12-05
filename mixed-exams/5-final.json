@@ -153,17 +153,17 @@
      "marks": 5,
      "grid": "words",
      "options": [
-      "moon",
-      "bridge",
-      "apple",
-      "library",
       "robot",
-      "cup"
+      "moon",
+      "cake",
+      "letter",
+      "pharmacy",
+      "star"
      ],
      "questions": [
       {
        "stem": "Picture 1",
-       "answer": 4,
+       "answer": 0,
        "kind": "short",
        "picture": "grades5-6/images/robot.webp",
        "target": "robot",
@@ -173,43 +173,43 @@
       },
       {
        "stem": "Picture 2",
-       "answer": 1,
+       "answer": 2,
        "kind": "short",
-       "picture": "grades5-6/images/bridge.webp",
-       "target": "bridge",
+       "picture": "grades5-6/images/cake.webp",
+       "target": "cake",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «bridge»؛ نعبر به فوق النهر أو الطريق. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "جسر"
+       "explanationAr": "الصورة تمثّل «cake»؛ كعكة لذيذة نخبزها في الفرن. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "كعكة"
       },
       {
        "stem": "Picture 3",
-       "answer": 2,
+       "answer": 3,
        "kind": "short",
-       "picture": "grades5-6/images/apple.webp",
-       "target": "apple",
+       "picture": "grades5-6/images/envelope.webp",
+       "target": "letter",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «apple»؛ فاكهة نأكلها وتكون غالباً حمراء أو خضراء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "تفاحة"
+       "explanationAr": "الصورة تمثّل «letter»؛ رسالة نكتبها ونرسلها بالبريد. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "رسالة"
       },
       {
        "stem": "Picture 4",
-       "answer": 0,
+       "answer": 1,
        "kind": "short",
        "picture": "grades5-6/images/moon.webp",
        "target": "moon",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «moon»؛ يظهر في السماء ليلاً. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "قمر"
+       "explanationAr": "الصورة تمثّل «moon»؛ القمر يضيء في سماء الليل. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "القمر"
       },
       {
        "stem": "Picture 5",
-       "answer": 3,
+       "answer": 4,
        "kind": "short",
-       "picture": "grades5-6/images/library.webp",
-       "target": "library",
+       "picture": "grades5-6/images/pharmacy.webp",
+       "target": "pharmacy",
        "topicType": "vocabulary",
-       "explanationAr": "الصورة تمثّل «library»؛ مكان نستعير منه الكتب ونقرأ فيه. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
-       "meaningAr": "مكتبة"
+       "explanationAr": "الصورة تمثّل «pharmacy»؛ صيدلية نشتري منها الدواء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "صيدلية"
       }
      ]
     },
@@ -294,24 +294,30 @@
      "marks": 5,
      "grid": "images",
      "options": [
-      "grades5-6/images/market.webp",
-      "grades5-6/images/boat.webp",
-      "grades5-6/images/bus.webp",
+      "grades5-6/images/robot.webp",
+      "grades5-6/images/cake.webp",
+      "grades5-6/images/envelope.webp",
       "grades5-6/images/telescope.webp",
-      "grades5-6/images/cake.webp"
+      "grades5-6/images/spacesuit.webp"
      ],
      "questions": [
       {
-       "stem": "The children went to the town by bus.",
-       "answer": 2,
+       "stem": "The robot helps children in the science club.",
+       "answer": 0,
        "kind": "short",
-       "target": "grades5-6/images/bus.webp"
+       "target": "grades5-6/images/robot.webp"
       },
       {
-       "stem": "Mum baked a cake for my brother's birthday.",
-       "answer": 4,
+       "stem": "Mum baked a cake for my brother’s birthday.",
+       "answer": 1,
        "kind": "short",
        "target": "grades5-6/images/cake.webp"
+      },
+      {
+       "stem": "My sister wrote a letter to her pen friend.",
+       "answer": 2,
+       "kind": "short",
+       "target": "grades5-6/images/envelope.webp"
       },
       {
        "stem": "We looked at the stars through a telescope.",
@@ -320,16 +326,10 @@
        "target": "grades5-6/images/telescope.webp"
       },
       {
-       "stem": "Grandfather buys fresh fish from the market.",
-       "answer": 0,
+       "stem": "The astronaut wears a white spacesuit.",
+       "answer": 4,
        "kind": "short",
-       "target": "grades5-6/images/market.webp"
-      },
-      {
-       "stem": "The fishermen sailed out in a small boat.",
-       "answer": 1,
-       "kind": "short",
-       "target": "grades5-6/images/boat.webp"
+       "target": "grades5-6/images/spacesuit.webp"
       }
      ]
     },
