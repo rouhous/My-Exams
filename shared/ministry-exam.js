@@ -130,14 +130,14 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
   } else {
     const wnum = key === 'wrt1' ? 1 : 2;
     let a = secHeader('Writing ' + wnum, sec.marks);
-    a += '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
-    a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+    a += (key === 'wrt2' && sec.tasks) ? twoMinstr(sec) : '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+    a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
     if (sec.chart && window.MyExamsCharts) a += '<div class="mchart">' + window.MyExamsCharts.render(sec.chart) + '</div>';
     a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
-    a += ruledArea('write-' + key, 10);
+    a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 9 : 10);
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('Writing ' + wnum, 0, true);
-    b += ruledArea('write-' + key + '-cont', 12);
+    b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 11 : 12);
     if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
   }
@@ -226,14 +226,14 @@ function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
       a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
       if (sec.chart && window.MyExamsCharts) a += '<div class="mchart">' + window.MyExamsCharts.render(sec.chart) + '</div>';
     } else {
-      a += '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
-      a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+      a += (key === 'wrt2' && sec.tasks) ? twoMinstr(sec) : '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+      a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
     }
     a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
-    a += ruledArea('write-' + key, 9);
+    a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 8 : 9);
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('WRITING ' + wnum, 0, true);
-    b += ruledArea('write-' + key + '-cont', 11);
+    b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 10 : 11);
     b += g10Markers();
     if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
@@ -2649,6 +2649,13 @@ function vocabHTML(sec, startNum, questions) {
   return out;
 }
 
+function twoPrompt(sec, i) {
+  const t = sec.tasks[i];
+  return '<div class="wprompt" data-pair style="white-space:pre-line"><b>Writing 2 ' + 'AB'[i] + '</b> (' + esc(t.type) + ')\n' + esc(t.prompt) + '</div>';
+}
+function twoMinstr(sec) {
+  return '<div class="minstr">Complete <b>both</b> tasks. Write at least <b>' + sec.minWords + ' words</b> for each task.</div>';
+}
 function ruledArea(id, rows) {
   const n = rows || 11;
   return '<div class="wbox" style="--rows:' + n + '"><div class="wl" aria-hidden="true">' + '<i></i>'.repeat(n) + '</div>' +
@@ -2760,14 +2767,14 @@ function buildSheets(cfg, selected, questions) {
         a += '<div class="minstr">Write at least <b>' + sec.minWords + ' words</b> on the following topic:</div>';
         a += '<div class="wtopic">' + esc(sec.prompt) + '</div>';
       } else {
-        a += '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
-        a += '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+        a += (key === 'wrt2' && sec.tasks) ? twoMinstr(sec) : '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
+        a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
       }
       a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
-      a += ruledArea('write-' + key, 10);
+      a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 9 : 10);
       sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
       let b = secHeader('Writing ' + wnum, 0, true);
-      b += ruledArea('write-' + key + '-cont', 12);
+      b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 11 : 12);
       if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
     }
@@ -2926,6 +2933,12 @@ function start(cfg) {
 
   mount.querySelectorAll('textarea.ruled').forEach(ta => {
     ta.addEventListener('input', () => {
+      if (ta.id === 'write-wrt2' || ta.id === 'write-wrt2-cont') {
+        if (mount.querySelector('[data-pair]')) {
+          mount.querySelectorAll('[data-words-for="' + ta.id + '"]').forEach(c => { c.textContent = 'Words: ' + wordCount(ta.value); });
+          return;
+        }
+      }
       const baseId = ta.id.endsWith('-cont') ? ta.id.slice(0, -5) : ta.id;
       const combined = wordCount((mount.querySelector('#' + baseId) || {}).value) +
         wordCount((mount.querySelector('#' + baseId + '-cont') || {}).value);
@@ -3001,6 +3014,7 @@ function start(cfg) {
     const writings = selected.filter(k => k.startsWith('wrt')).map(k => {
       const v1 = (mount.querySelector('#write-' + k) || {}).value || '';
       const v2 = (mount.querySelector('#write-' + k + '-cont') || {}).value || '';
+      if (k === 'wrt2' && mount.querySelector('[data-pair]')) return NAMES[k] + ': A ' + wordCount(v1) + ' / B ' + wordCount(v2) + ' words (minimum ' + cfg.sections[k].minWords + ' each)';
       return NAMES[k] + ': ' + wordCount(v1 + ' ' + v2) + ' words (minimum ' + cfg.sections[k].minWords + ')';
     });
 
