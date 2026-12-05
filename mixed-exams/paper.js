@@ -286,7 +286,7 @@
       : s.key.startsWith('reading') ? renderReading(s)
       : s.groups ? s.groups.map(({ source, questions }, n) => '<div class="source-group"><h3>' +
           (source.audio ? 'Recording ' : 'Text ') + letters[n] + '</h3>' +
-          (source.audio ? '<audio controls preload="none" src="' + file(source.audio) + '"></audio>'
+          (source.audio ? '<audio controls preload="none" class="twice" src="' + file(source.audio) + '"></audio>'
             : '<div class="passage">' + escape(source.passage) + '</div>') +
           questions.map(q => renderQuestion(q, i++, s)).join('') + '</div>').join('')
       : s.questions.map(q => renderQuestion(q, i++, s)).join('');
@@ -440,7 +440,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=23', '../shared/journey-results.js', './assemble.js?v=7',
+      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=24', '../shared/journey-results.js', './assemble.js?v=7',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
@@ -504,6 +504,20 @@
       for (const audio of $('paper').querySelectorAll('audio')) {
         if (audio !== event.target && !audio.paused) audio.pause();
       }
+    }, true);
+    /* Ministry format: every recording is heard twice with a short gap. The prepared
+       Listening 1 track already contains its repeat; group players (Listening 2, and
+       upper-grade recordings) replay automatically once after the first play ends. */
+    $('paper').addEventListener('ended', event => {
+      const audio = event.target;
+      if (!audio.matches || !audio.matches('audio.twice') || audio.dataset.replayed) return;
+      audio.dataset.replayed = '1';
+      audio.currentTime = 0;
+      const note = document.createElement('p');
+      note.className = 'replay-note';
+      note.textContent = 'Listen again.';
+      audio.insertAdjacentElement('afterend', note);
+      setTimeout(() => { note.remove(); audio.play().catch(() => {}); }, 3000);
     }, true);
     $('paper').addEventListener('input', event => {
       if (state.finished || !event.target.name) return;
