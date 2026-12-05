@@ -314,3 +314,13 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
   select.mmatch { -webkit-appearance: none; appearance: none; border: 0; border-bottom: 1.5px solid #000; border-radius: 0; background: none; color: transparent; width: 180px; min-height: 20px; }
   .mex-ai-panel, [class*="ai-panel"], .mwc, [id$="-words"] { display: none !important; }
 }
+
+/* v119: tighter vertical rhythm so printed pages need little or no shrinking (readable size) */
+.mvtext { line-height: 1.8; padding: 11px 16px; margin: 4px 0 12px; }
+.mdlg { line-height: 1.85; padding: 11px 16px; }
+.q.mq { margin-bottom: 16px; }
+.mopts { margin-top: 6px; }
+.mtf { margin-bottom: 12px; }
+.mtfrow { margin-top: 4px; }
+.minstr { margin: 3px 0 9px; }
+.mpass { line-height: 1.42; margin-bottom: 8px; }

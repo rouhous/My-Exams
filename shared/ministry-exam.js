@@ -134,7 +134,7 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
     if (sec.chart && window.MyExamsCharts) a += '<div class="mchart">' + window.MyExamsCharts.render(sec.chart) + '</div>';
     a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
-    a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 9 : 10);
+    a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 6 : 6);
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('Writing ' + wnum, 0, true);
     b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 11 : 12);
@@ -230,7 +230,7 @@ function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
       a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
     }
     a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
-    a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 8 : 9);
+    a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 8 : 8);
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('WRITING ' + wnum, 0, true);
     b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 10 : 11);
@@ -2771,7 +2771,7 @@ function buildSheets(cfg, selected, questions) {
         a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
       }
       a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
-      a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 9 : 10);
+      a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 6 : 6);
       sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
       let b = secHeader('Writing ' + wnum, 0, true);
       b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 11 : 12);
@@ -2820,23 +2820,24 @@ function measureFit(mount) {
       const doc = f.contentDocument, outs = [...doc.querySelectorAll('.msheet')];
       const furniture = el => /\b(mwm|mhdr|mstrip|mbot|mpageno)\b/.test(el.className);
       outs.forEach((s, i) => {
-        const limit = Math.min(s.clientHeight, 960) - (/grade=10/.test(location.search) ? 125 : 190) - (s.querySelector('.mqr') ? 115 : 0); /* sized for Letter, the shorter page */
+        const limit = Math.min(s.clientHeight, 960) - (/grade=10/.test(location.search) ? 70 : 100) - (s.querySelector('.mqr') ? 115 : 0); /* sized for Letter, the shorter page */
         const pt = parseFloat(doc.defaultView.getComputedStyle(s).paddingTop) || 0;
         const bottom = () => { let b = 0; const top = s.getBoundingClientRect().top;
           [...s.children].filter(c => !furniture(c)).forEach(c => { const r = c.getBoundingClientRect();
             b = Math.max(b, r.bottom - top + (parseFloat(doc.defaultView.getComputedStyle(c).marginBottom) || 0) * (parseFloat(getComputedStyle(c).zoom) || 1)); });
           return b; };
+        if (sheets[i]) { sheets[i].dataset.nat = Math.round(bottom()); sheets[i].dataset.lim = Math.round(limit); }
         let k = 1;
-        for (let n = 0; n < 8 && bottom() > limit && k > 0.55; n++) {
+        for (let n = 0; n < 8 && bottom() > limit && k > 0.7; n++) {
           const b = bottom();
-          k = Math.max(0.55, Math.floor(k * (limit - pt) / (b - pt) * 100) / 100 - 0.005);
+          k = Math.max(0.7, Math.floor(k * (limit - pt) / (b - pt) * 100) / 100 - 0.005);
           s.style.setProperty('--fit', String(k));
         }
         /* readability: a short sheet is enlarged to fill the page (zoom keeps wrapping, so height grows in proportion) */
         if (k === 1 && !/\bmcover\b/.test(s.className)) {
           const b0 = bottom();
           if (b0 > pt && b0 < limit) {
-            let g = Math.min(1.4, Math.floor((limit - pt) / (b0 - pt) * 0.78 * 100) / 100);
+            let g = Math.min(1.1, Math.floor((limit - pt) / (b0 - pt) * 0.78 * 100) / 100);
             if (g > 1.02) {
               s.style.setProperty('--fit', String(g));
               for (let n = 0; n < 6 && bottom() > limit && g > 1; n++) { g = Math.max(1, Math.round((g - 0.04) * 100) / 100); s.style.setProperty('--fit', String(g)); }
@@ -2844,7 +2845,7 @@ function measureFit(mount) {
             }
           }
         }
-        if (k < 1) k = Math.max(0.5, Math.floor(k * 0.86 * 100) / 100); /* the printed page runs a little taller than this hidden frame */
+        if (k < 1) k = Math.max(0.65, Math.floor(k * 0.97 * 100) / 100); /* the printed page runs a little taller than this hidden frame */
         if (k !== 1 && sheets[i]) sheets[i].style.setProperty('--fit', String(k));
       });
     } catch (e) { /* printing still works without the fit */ }
