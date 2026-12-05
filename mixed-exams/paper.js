@@ -40,8 +40,9 @@
   }
 
   function shortInput(id, q) {
-    const label = q.maxWords ? 'Short answer · up to ' + q.maxWords + ' words' : 'Short answer';
-    return '<input type="text" name="' + id + '" aria-label="' + label + '" placeholder="' + label + '" maxlength="250">';
+    /* Official ministry papers show a plain answer line with no caption (the limit is in the instruction). */
+    const label = q.maxWords ? 'Answer, up to ' + q.maxWords + (q.maxWords === 1 ? ' word' : ' words') : 'Answer';
+    return '<input type="text" name="' + id + '" aria-label="' + label + '" maxlength="250">';
   }
 
   function radio(id, i, label) {
@@ -427,7 +428,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + (finalBank ? '-final' : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=20', '../shared/journey-results.js', './assemble.js?v=6',
+      const assets = [location.href, './' + scope + (finalBank ? '-final' : '') + '.json', './paper.css?v=10', './ministry59.css?v=3', './paper.js?v=21', '../shared/journey-results.js', './assemble.js?v=6',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];
