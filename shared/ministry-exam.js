@@ -137,7 +137,7 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 6 : 6);
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('Writing ' + wnum, 0, true);
-    b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 11 : 12);
+    b += (sec.chartGuide ? chartGuideHTML(sec) : '') + ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', ((key === 'wrt2' && sec.tasks) ? 11 : 12) + (sec.chartGuide ? 2 : 0));
     if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
   }
@@ -233,7 +233,7 @@ function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 8 : 8);
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('WRITING ' + wnum, 0, true);
-    b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 10 : 11);
+    b += (sec.chartGuide ? chartGuideHTML(sec) : '') + ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', ((key === 'wrt2' && sec.tasks) ? 10 : 11) + (sec.chartGuide ? 2 : 0));
     b += g10Markers();
     if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
@@ -2649,6 +2649,14 @@ function vocabHTML(sec, startNum, questions) {
   return out;
 }
 
+function chartGuideHTML(sec) {
+  const g = sec && sec.chartGuide; if (!g) return '';
+  const li = a => (a || []).map(x => '<li>' + esc(x) + '</li>').join('');
+  return '<div class="cguide"><div class="cg-title">' + esc(g.title || 'Useful expressions') + '</div>' +
+    '<div class="cg-cols"><div><div class="cg-h">Organise your writing</div><ul>' + li(g.structure) + '</ul></div>' +
+    '<div><div class="cg-h">Useful expressions</div><ul>' + li(g.expressions) + '</ul><div class="cg-h">Figures and amounts</div><ul>' + li(g.numbers) + '</ul></div></div>' +
+    '<div class="cg-h">Check your writing</div><ul class="cg-check">' + (g.checklist || []).map(x => '<li><span class="cg-box"></span>' + esc(x) + '</li>').join('') + '</ul></div>';
+}
 function twoPrompt(sec, i) {
   const t = sec.tasks[i];
   return '<div class="wprompt" data-pair style="white-space:pre-line"><b>Writing 2 ' + 'AB'[i] + '</b> (' + esc(t.type) + ')\n' + esc(t.prompt) + '</div>';
@@ -2774,7 +2782,7 @@ function buildSheets(cfg, selected, questions) {
       a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 6 : 6);
       sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
       let b = secHeader('Writing ' + wnum, 0, true);
-      b += ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', (key === 'wrt2' && sec.tasks) ? 11 : 12);
+      b += (sec.chartGuide ? chartGuideHTML(sec) : '') + ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', ((key === 'wrt2' && sec.tasks) ? 11 : 12) + (sec.chartGuide ? 2 : 0));
       if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
     }
