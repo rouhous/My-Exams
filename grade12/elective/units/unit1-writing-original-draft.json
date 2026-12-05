@@ -23,7 +23,7 @@
     "type": "informative graph description",
     "marks": 10,
     "minWords": 150,
-    "prompt": "The chart shows the number of visitors to four activities at a fictional school arts festival in 2024 and 2025. Summarise the main features and make relevant comparisons. Include accurate numbers. Write at least 150 words.",
+    "prompt": "The chart shows the number of visitors to four activities at a fictional school arts festival in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.",
     "chart": {
       "chartType": "grouped_column",
       "title": "Visitors to school arts festival activities (2024–2025)",
@@ -62,7 +62,35 @@
       "Painting increased by 50 visitors, photography by 50, dance by 30, sculpture by 40.",
       "Totals are 310 in 2024 and 480 in 2025."
     ],
-    "grading": "five-level Ministry rating scale required; no verified AI marking endpoint in this page"
+    "grading": "teacher review; criteria from the textbook checklist: data described in paragraphs (overall, details, comparison and conclusion), words used to add extra information, figures and amounts described, Useful expressions used",
+    "chartGuide": {
+      "title": "Useful expressions",
+      "structure": [
+        "Paragraph 1: Describe the chart and the overall information it shows.",
+        "Paragraph 2: Describe the specific details of the information shown.",
+        "Paragraph 3: Describe the relationship between the figures: what is similar? What is different? Reach a conclusion."
+      ],
+      "expressions": [
+        "The graph / chart depicts … / shows … / represents …",
+        "As is shown by the graph, … / It is clear from the chart that …",
+        "There is / was a rise / fall in the number of …",
+        "A slow / steady / sharp / dramatic rise / increase / fall in … / between …",
+        "… will rise / increase / drop / fall / remain stable",
+        "This is higher / lower than …"
+      ],
+      "numbers": [
+        "almost · nearly · around · more or less · as many as · up to",
+        "rise / fall (by a half / a third / 2%) · double / treble · about / approximately 3% · just under / just over 2%",
+        "Adding information: and · with · also · too · furthermore · in addition"
+      ],
+      "checklist": [
+        "I described the data and the overall information.",
+        "I used words to add extra information.",
+        "I described figures and amounts.",
+        "I used the Useful expressions."
+      ],
+      "source": "Insights 3, Student's Book, Unit 3 Writing, pages 40, 49-50 and 124"
+    }
   },
   "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / wrt1,wrt2",
   "notes": "Fictional numerical dataset; not claimed to be actual survey results. Preserve exact numbers in chart and teacher key."
