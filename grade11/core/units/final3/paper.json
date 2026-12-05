@@ -411,7 +411,17 @@
    "prompt": "Your friend emails you: 'Our class wants to organise a visit to the old souq. How did your heritage club do it?' Write an email of at least 100 words to your friend. Explain how to plan the visit, what to take, and how to make it useful for everyone.",
    "minWords": 100,
    "title": "Writing 2",
-   "grading": "teacher review"
+   "grading": "teacher review",
+   "tasks": [
+    {
+     "type": "Formal email",
+     "prompt": "Your heritage club wants to visit the old souq with another class. Write a formal email of at least 100 words to the souq's visitor office manager, Mr Khalid. Ask for permission to visit, explain what the group will do and how many students will come, and ask about the best time and any rules for visitors."
+    },
+    {
+     "type": "Informal email",
+     "prompt": "Your friend emails you: 'Our class wants to organise a visit to the old souq. How did your heritage club do it?' Write an email of at least 100 words to your friend. Explain how to plan the visit, what to take, and how to make it useful for everyone."
+    }
+   ]
   }
  }
 }
