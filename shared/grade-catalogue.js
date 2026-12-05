@@ -101,10 +101,18 @@
     $('unit').add(new Option(title + ' · ' + topic, index));
   });
   const mixed = card(mixedLink(false), 'اختبار شامل', 'مراجعة من عدة وحدات');
-  const random = card(mixedLink(true), 'اختبار عشوائي', 'أسئلة تتغير عند بدء اختبار جديد');
   mixed.classList.add('om-card-comprehensive');
-  random.classList.add('om-card-comprehensive');
-  $('units').append(mixed, random);
+  if (grade <= 9) {
+    const final2 = card(mixedLink(false) + '&final=2', 'الامتحان النهائي 2', 'نموذج نهائي كامل بمحتوى جديد');
+    const final3 = card(mixedLink(false) + '&final=3', 'الامتحان النهائي 3', 'نموذج نهائي كامل بمحتوى جديد');
+    final2.classList.add('om-card-comprehensive');
+    final3.classList.add('om-card-comprehensive');
+    $('units').append(mixed, final2, final3);
+  } else {
+    const random = card(mixedLink(true), 'اختبار عشوائي', 'أسئلة تتغير عند بدء اختبار جديد');
+    random.classList.add('om-card-comprehensive');
+    $('units').append(mixed, random);
+  }
 
   const requestedUnit = Number(params.get('unit')) || 'ABCD'.indexOf(params.get('model') || '-') + 1;
   if (requestedUnit >= 1 && requestedUnit <= topics.length) $('unit').value = requestedUnit - 1;
