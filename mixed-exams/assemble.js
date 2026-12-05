@@ -140,7 +140,11 @@
         });
         return { key, marks: template.marks, questions, cloze: unit.cloze.text };
       }
-      const selected = select(sources, rng);
+      /* Spec: Listening 2 is ONE dialogue and Reading 2 is ONE text, so take all of its questions from a single unit. */
+      const single = (key === 'reading2' || key === 'listening2') && sources.length > 1 && sources.every(s => s.passage || s.script)
+        ? (() => { const unit = shuffle(sources, rng)[0]; return unit.questions.map((q, i) => ({ ...q, source: unit, sourceIndex: i })); })()
+        : null;
+      const selected = single || select(sources, rng);
       const grid = template.grid ? gridFor(sources, selected, rng) : null;
       for (const q of selected) {
         if (grid) {
