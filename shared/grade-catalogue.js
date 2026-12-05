@@ -115,9 +115,13 @@
     final3.classList.add('om-card-comprehensive');
     $('units').append(mixed, final2, final3);
   } else {
+    const final2 = card('./grade' + grade + '/' + track + '/units/final-2-preview.html?mode=full&open=1', 'الامتحان النهائي 2', 'نموذج نهائي كامل بمحتوى جديد');
+    const final3 = card('./grade' + grade + '/' + track + '/units/final-3-preview.html?mode=full&open=1', 'الامتحان النهائي 3', 'نموذج نهائي كامل بمحتوى جديد');
+    final2.classList.add('om-card-comprehensive');
+    final3.classList.add('om-card-comprehensive');
     const random = card(mixedLink(true), 'اختبار عشوائي', 'أسئلة تتغير عند بدء اختبار جديد');
     random.classList.add('om-card-comprehensive');
-    $('units').append(mixed, random);
+    $('units').append(mixed, final2, final3, random);
   }
 
   const requestedUnit = Number(params.get('unit')) || 'ABCD'.indexOf(params.get('model') || '-') + 1;
