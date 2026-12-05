@@ -19,7 +19,7 @@
     img.onload = img.onerror = function () {
       try { localStorage.setItem('me-counted', today); } catch (e) {}
     };
-    img.src = 'https://visitor-badge.laobi.icu/badge?page_id=myexams.rouhous';
+    img.src = 'https://visitor-badge.laobi.icu/badge?page_id=myexams.rouhous2026';
     img.style.display = 'none';
     img.alt = '';
     (document.body || document.documentElement).appendChild(img);
