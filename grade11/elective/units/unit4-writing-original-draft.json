@@ -14,9 +14,9 @@
     "id": "wrt1",
     "title": "Writing 1 · Careers workshop participation data",
     "marks": 10,
-    "minWords": 100,
+    "minWords": 150,
     "type": "graph/data description",
-    "prompt": "The chart shows the number of students attending careers guidance workshops during four months: September 25, October 37, November 49 and December 64. Write at least 100 words describing the changes, comparing months and summarising the overall trend.",
+    "prompt": "The chart shows the number of students attending careers guidance workshops during four months: September 25, October 37, November 49 and December 64.\nDescribe the findings from the chart in 150 to 200 words.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses.",
     "chart": {
       "title": "Students attending careers guidance workshops",
       "unit": "students",
@@ -45,7 +45,33 @@
       "Total increase is 39 students.",
       "Largest monthly increase is 15 between November and December."
     ],
-    "grading": "human five-level writing rubric required"
+    "grading": "teacher review; criteria from the textbook checklist: ideas organised logically in paragraphs, description supported with data, reference words and relative clauses, Useful expressions used",
+    "chartGuide": {
+      "title": "Useful expressions",
+      "structure": [
+        "Paragraph 1: Introduce the chart.",
+        "Paragraph 2: Summarise the findings on the chart.",
+        "Paragraph 3: Use data/details to highlight a key feature of the chart.",
+        "Paragraph 4: Use data/details to contrast a key feature of the chart."
+      ],
+      "expressions": [
+        "The chart shows …",
+        "The chart illustrates …",
+        "Overall, …",
+        "It is clearly seen …",
+        "Finally, …"
+      ],
+      "numbers": [
+        "a half (50%) · a third (33%) · a quarter (25%)",
+        "almost one third · nearly one quarter · just over a half · approximately a fifth · exactly four-fifths"
+      ],
+      "checklist": [
+        "I organised my ideas logically.",
+        "I supported my description with data.",
+        "I used reference words and relative clauses."
+      ],
+      "source": "Insights 2, Student's Book, Unit 2 Writing, pages 27-28"
+    }
   },
   "writing2": {
     "id": "wrt2",
