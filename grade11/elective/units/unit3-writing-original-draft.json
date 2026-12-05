@@ -54,6 +54,16 @@
     "minWords": 100,
     "type": "formal interactive email",
     "prompt": "Your school is planning an exhibition called Everyday History. Write a formal email of at least 100 words to the local museum coordinator. Explain the purpose of the exhibition, ask whether the museum could lend safe replicas or provide advice, describe how students will check historical sources, and politely request a reply.",
-    "grading": "teacher rubric required; no automatic writing grade"
+    "grading": "teacher rubric required; no automatic writing grade",
+    "tasks": [
+      {
+        "type": "Formal email",
+        "prompt": "Your school is planning an exhibition called Everyday History. Write a formal email of at least 100 words to the local museum coordinator. Explain the purpose of the exhibition, ask whether the museum could lend safe replicas or provide advice, describe how students will check historical sources, and politely request a reply."
+      },
+      {
+        "type": "Informal email",
+        "prompt": "Your friend could not come to your school's Everyday History exhibition. Write an email of at least 100 words to your friend. Describe what was in the exhibition, how students checked historical sources and which part you enjoyed most."
+      }
+    ]
   }
 }

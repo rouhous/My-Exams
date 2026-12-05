@@ -54,6 +54,16 @@
     "minWords": 100,
     "type": "formal interactive email",
     "prompt": "Write a formal email of at least 100 words to a local company asking for permission for a small group of Grade Eleven students to visit. Explain the purpose of the careers visit, suggest a suitable date, ask about safety rules and explain what pupils hope to learn. Use a polite greeting and closing.",
-    "grading": "human five-level writing rubric required"
+    "grading": "human five-level writing rubric required",
+    "tasks": [
+      {
+        "type": "Formal email",
+        "prompt": "Write a formal email of at least 100 words to a local company asking for permission for a small group of Grade Eleven students to visit. Explain the purpose of the careers visit, suggest a suitable date, ask about safety rules and explain what pupils hope to learn. Use a polite greeting and closing."
+      },
+      {
+        "type": "Informal email",
+        "prompt": "Your friend wants to know what you learned on the careers visit to a local company. Write an email of at least 100 words to your friend. Explain the purpose of the visit, what you learned about the safety rules and the jobs, and what you hope to do in the future."
+      }
+    ]
   }
 }

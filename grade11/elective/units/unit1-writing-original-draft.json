@@ -54,6 +54,16 @@
     "minWords": 100,
     "type": "formal interactive email",
     "prompt": "Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Write at least 100 words.",
-    "grading": "five-level teacher rubric, no automatic writing grade"
+    "grading": "five-level teacher rubric, no automatic writing grade",
+    "tasks": [
+      {
+        "type": "Formal email",
+        "prompt": "Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Write at least 100 words."
+      },
+      {
+        "type": "Informal email",
+        "prompt": "Your friend follows many influencers online and believes everything they say. Write an email of at least 100 words to your friend. Explain how to check claims made by influencers and why it is important."
+      }
+    ]
   }
 }
