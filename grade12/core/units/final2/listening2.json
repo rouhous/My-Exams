@@ -1,0 +1,97 @@
+{
+ "id": "final-12-core-final2-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nMy name is Balqis. Last term, our geography teacher asked our class to organise a real field trip, and we chose the turtle reserve at Ras Al Jinz. Planning it taught us more than any textbook chapter.\nFirst, we needed money. The bus and the night at the reserve cost one hundred and eighty rials for the class, so we formed three teams. The food team sold sandwiches at break time, the ticket team organised a quiz evening for parents, and the poster team designed advertisements. In three weeks, we collected two hundred and ten rials.\nPart Two\nThen came the letters. Every student needed a signed permission letter from a parent, and chasing those letters was the hardest part of the whole project. Two students brought theirs on the morning of the trip.\nThe trip itself was unforgettable. At midnight, we watched a giant green turtle lay her eggs in the sand, and our guide asked us to stay completely silent. On the way home, our teacher smiled and said the turtles were not the real lesson. The real lesson was that thirty teenagers can organise anything when each person owns one small job.",
+ "passage": "Part One\nMy name is Balqis. Last term, our geography teacher asked our class to organise a real field trip, and we chose the turtle reserve at Ras Al Jinz. Planning it taught us more than any textbook chapter.\nFirst, we needed money. The bus and the night at the reserve cost one hundred and eighty rials for the class, so we formed three teams. The food team sold sandwiches at break time, the ticket team organised a quiz evening for parents, and the poster team designed advertisements. In three weeks, we collected two hundred and ten rials.\nPart Two\nThen came the letters. Every student needed a signed permission letter from a parent, and chasing those letters was the hardest part of the whole project. Two students brought theirs on the morning of the trip.\nThe trip itself was unforgettable. At midnight, we watched a giant green turtle lay her eggs in the sand, and our guide asked us to stay completely silent. On the way home, our teacher smiled and said the turtles were not the real lesson. The real lesson was that thirty teenagers can organise anything when each person owns one small job.",
+ "questions": [
+  {
+   "stem": "Where did the class go for their field trip?",
+   "answer": "Ras Al Jinz",
+   "maxWords": 3,
+   "answers": [
+    "Ras Al Jinz",
+    "the turtle reserve",
+    "the turtle reserve at Ras Al Jinz"
+   ],
+   "evidence": "we chose the turtle reserve at Ras Al Jinz",
+   "type": "short"
+  },
+  {
+   "stem": "How much money did the class collect?",
+   "answer": "two hundred and ten rials",
+   "maxWords": 5,
+   "answers": [
+    "two hundred and ten rials",
+    "210 rials",
+    "two hundred ten rials"
+   ],
+   "evidence": "we collected two hundred and ten rials",
+   "type": "short"
+  },
+  {
+   "stem": "Who was the quiz evening for?",
+   "answer": "parents",
+   "maxWords": 2,
+   "answers": [
+    "parents",
+    "the parents"
+   ],
+   "evidence": "the ticket team organised a quiz evening for parents",
+   "type": "short"
+  },
+  {
+   "stem": "What did the guide ask the students to do?",
+   "answer": "stay completely silent",
+   "maxWords": 4,
+   "answers": [
+    "stay completely silent",
+    "stay silent",
+    "to stay completely silent"
+   ],
+   "evidence": "our guide asked us to stay completely silent",
+   "type": "short"
+  },
+  {
+   "stem": "The bus and the night cost two hundred and ten rials.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "cost one hundred and eighty rials for the class",
+   "type": "mc"
+  },
+  {
+   "stem": "The class had three teams.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "we formed three teams",
+   "type": "mc"
+  },
+  {
+   "stem": "All the permission letters arrived early.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Two students brought theirs on the morning of the trip",
+   "type": "mc"
+  },
+  {
+   "stem": "The students watched the turtle at midnight.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "At midnight, we watched a giant green turtle lay her eggs",
+   "type": "mc"
+  }
+ ]
+}

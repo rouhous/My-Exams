@@ -1,0 +1,87 @@
+{
+ "id": "final-12-core-final2-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Presenter: This week I am talking to Rashid, who has just finished his first semester at Sultan Qaboos University. Rashid, what was your first day like?\nRashid: Honestly, confusing. The campus has forty buildings, and my first lecture was in building twelve. I arrived twenty minutes late because I walked to the wrong block.\nPresenter: Did things get easier?\nRashid: Much easier. The university gives every new student a mentor, an older student who answers your questions. My mentor, Salma, showed me the library, the quiet study rooms and the cheapest cafe.\nPresenter: What surprised you most about lectures?\nRashid: The speed. At school, the teacher repeats everything. At university, the lecturer speaks for fifty minutes, and you must take your own notes. I recorded nothing in the first week and understood little.\nPresenter: How did you solve that?\nRashid: I learned to read the chapter before the lecture. Then the lecture feels like a review, not a surprise. My marks improved immediately.\nPresenter: And life outside lectures?\nRashid: I joined the hiking club. We walk in the mountains every second Friday. I have made better friends there than in my classes.\nPresenter: What is your advice for Grade Twelve students?\nRashid: Ask questions from day one. Everybody is new and shy, so the student who asks first makes friends first.",
+ "passage": "Presenter: This week I am talking to Rashid, who has just finished his first semester at Sultan Qaboos University. Rashid, what was your first day like?\nRashid: Honestly, confusing. The campus has forty buildings, and my first lecture was in building twelve. I arrived twenty minutes late because I walked to the wrong block.\nPresenter: Did things get easier?\nRashid: Much easier. The university gives every new student a mentor, an older student who answers your questions. My mentor, Salma, showed me the library, the quiet study rooms and the cheapest cafe.\nPresenter: What surprised you most about lectures?\nRashid: The speed. At school, the teacher repeats everything. At university, the lecturer speaks for fifty minutes, and you must take your own notes. I recorded nothing in the first week and understood little.\nPresenter: How did you solve that?\nRashid: I learned to read the chapter before the lecture. Then the lecture feels like a review, not a surprise. My marks improved immediately.\nPresenter: And life outside lectures?\nRashid: I joined the hiking club. We walk in the mountains every second Friday. I have made better friends there than in my classes.\nPresenter: What is your advice for Grade Twelve students?\nRashid: Ask questions from day one. Everybody is new and shy, so the student who asks first makes friends first.",
+ "questions": [
+  {
+   "stem": "Rashid arrived late on his first day because he ____________.",
+   "options": [
+    "missed the bus",
+    "walked to the wrong block",
+    "woke up late"
+   ],
+   "answer": 1,
+   "evidence": "I arrived twenty minutes late because I walked to the wrong block",
+   "type": "mc"
+  },
+  {
+   "stem": "A mentor at the university is ____________.",
+   "options": [
+    "an older student",
+    "a lecturer",
+    "a librarian"
+   ],
+   "answer": 0,
+   "evidence": "an older student who answers your questions",
+   "type": "mc"
+  },
+  {
+   "stem": "Rashid's mentor showed him the cheapest ____________.",
+   "options": [
+    "bookshop",
+    "bus stop",
+    "cafe"
+   ],
+   "answer": 2,
+   "evidence": "the quiet study rooms and the cheapest cafe",
+   "type": "mc"
+  },
+  {
+   "stem": "What surprised Rashid about lectures was the ____________.",
+   "options": [
+    "speed",
+    "noise",
+    "homework"
+   ],
+   "answer": 0,
+   "evidence": "The speed.",
+   "type": "mc"
+  },
+  {
+   "stem": "In the first week, Rashid ____________.",
+   "options": [
+    "recorded every lecture",
+    "recorded nothing",
+    "read every chapter"
+   ],
+   "answer": 1,
+   "evidence": "I recorded nothing in the first week and understood little",
+   "type": "mc"
+  },
+  {
+   "stem": "Rashid's marks improved when he ____________ before lectures.",
+   "options": [
+    "read the chapter",
+    "took notes",
+    "drank coffee"
+   ],
+   "answer": 0,
+   "evidence": "I learned to read the chapter before the lecture",
+   "type": "mc"
+  },
+  {
+   "stem": "Rashid made his best friends in the ____________.",
+   "options": [
+    "lecture hall",
+    "library",
+    "hiking club"
+   ],
+   "answer": 2,
+   "evidence": "I have made better friends there than in my classes",
+   "type": "mc"
+  }
+ ]
+}
