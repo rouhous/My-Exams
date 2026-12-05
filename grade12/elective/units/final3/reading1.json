@@ -1,0 +1,121 @@
+{
+ "skill": "Reading 1",
+ "marks": 12,
+ "passage": "Email 1 — From Yusuf to Ms Dalal, exhibition organiser\n\nDear Ms Dalal,\nI am in Grade 12 at Al Khuwair Secondary School, and our photography club would like to enter the Everyday Oman exhibition this year. Before we choose our photographs, could you please answer a few questions?\nFirst, how many photographs may each student submit? Last year the rule was two, but we heard it has changed. Second, what size should the prints be? And finally, when is the last day for submissions?\nOur club meets every Tuesday, so a quick reply would help us a lot.\nThank you,\nYusuf\n\nEmail 2 — From Ms Dalal to Yusuf\n\nDear Yusuf,\nThank you for your email, and we are delighted your club is entering again. Here are your answers.\nEach student may submit three photographs this year, one more than last year. Prints must be A4 size, and we cannot accept larger prints because of the wall space. The submission deadline is the 20th of this month, and late entries cannot be shown, so please post early.\nOne more thing: every photograph needs a title and one sentence about the moment it shows. Visitors told us last year that these small stories were their favourite part of the exhibition.\nGood luck to the club,\nDalal",
+ "questions": [
+  {
+   "stem": "Which club does Yusuf belong to?",
+   "answer": "the photography club",
+   "maxWords": 4,
+   "answers": [
+    "the photography club",
+    "photography club"
+   ],
+   "evidence": "our photography club would like to enter",
+   "type": "short"
+  },
+  {
+   "stem": "How many photos could a student submit last year?",
+   "answer": "two",
+   "maxWords": 2,
+   "answers": [
+    "two",
+    "2"
+   ],
+   "evidence": "Last year the rule was two",
+   "type": "short"
+  },
+  {
+   "stem": "On which day does the club meet?",
+   "answer": "Tuesday",
+   "maxWords": 2,
+   "answers": [
+    "Tuesday",
+    "every Tuesday"
+   ],
+   "evidence": "Our club meets every Tuesday",
+   "type": "short"
+  },
+  {
+   "stem": "How many photos can a student submit this year?",
+   "answer": "three",
+   "maxWords": 2,
+   "answers": [
+    "three",
+    "3"
+   ],
+   "evidence": "Each student may submit three photographs this year",
+   "type": "short"
+  },
+  {
+   "stem": "What size must the prints be?",
+   "answer": "A4",
+   "maxWords": 2,
+   "answers": [
+    "A4",
+    "A4 size"
+   ],
+   "evidence": "Prints must be A4 size",
+   "type": "short"
+  },
+  {
+   "stem": "Why can't larger prints be accepted?",
+   "answer": "the wall space",
+   "maxWords": 4,
+   "answers": [
+    "the wall space",
+    "because of the wall space",
+    "wall space"
+   ],
+   "evidence": "we cannot accept larger prints because of the wall space",
+   "type": "short"
+  },
+  {
+   "stem": "What did visitors like most last year?",
+   "answer": "the small stories",
+   "maxWords": 4,
+   "answers": [
+    "the small stories",
+    "these small stories",
+    "the titles and sentences"
+   ],
+   "evidence": "these small stories were their favourite part of the exhibition",
+   "type": "short"
+  },
+  {
+   "stem": "Yusuf is in Grade _____ at Al Khuwair Secondary School.",
+   "answer": "12",
+   "maxWords": 2,
+   "evidence": "I am in Grade 12 at Al Khuwair Secondary School",
+   "type": "gap"
+  },
+  {
+   "stem": "This year each student may submit _____ photographs.",
+   "answer": "three",
+   "maxWords": 2,
+   "evidence": "Each student may submit three photographs this year",
+   "type": "gap"
+  },
+  {
+   "stem": "The submission deadline is the _____ of this month.",
+   "answer": "20th",
+   "maxWords": 2,
+   "evidence": "The submission deadline is the 20th of this month",
+   "type": "gap"
+  },
+  {
+   "stem": "Every photograph needs a title and one _____.",
+   "answer": "sentence",
+   "maxWords": 2,
+   "evidence": "every photograph needs a title and one sentence",
+   "type": "gap"
+  },
+  {
+   "stem": "Visitors said the small stories were their _____ part.",
+   "answer": "favourite",
+   "maxWords": 2,
+   "evidence": "these small stories were their favourite part",
+   "type": "gap"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "writing1": {
+  "marks": 15,
+  "id": "wrt1",
+  "title": "Writing 1",
+  "minWords": 150,
+  "prompt": "Some people think young people should choose practical courses that lead directly to a job. Others think they should study the subject they love, whatever it is. Discuss both views and give your own opinion. Write at least 150 words."
+ },
+ "writing2": {
+  "marks": 10,
+  "id": "wrt2",
+  "title": "Writing 2",
+  "minWords": 150,
+  "prompt": "The chart shows the number of photographs submitted to the school exhibition in four categories in 2024 and 2025. Summarise the main features and make relevant comparisons. Include accurate numbers. Write at least 150 words.",
+  "chart": {
+   "chartType": "grouped_column",
+   "title": "Photographs submitted to the school exhibition (2024–2025)",
+   "unit": "photographs",
+   "categories": [
+    "Portrait",
+    "Landscape",
+    "Street",
+    "Nature"
+   ],
+   "series": [
+    {
+     "year": "2024",
+     "values": [
+      25,
+      40,
+      15,
+      30
+     ]
+    },
+    {
+     "year": "2025",
+     "values": [
+      35,
+      55,
+      30,
+      45
+     ]
+    }
+   ]
+  }
+ }
+}

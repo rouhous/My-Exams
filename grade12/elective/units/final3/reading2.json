@@ -1,0 +1,160 @@
+{
+ "skill": "Reading 2",
+ "marks": 13,
+ "passage": "Paragraph A\nThere are more photographs taken every day now than in the whole of the twentieth century. The reason is simple: almost every pocket holds a camera. Grandparents photograph their lunch, toddlers photograph their shoes, and no moment is too small to save.\n\nParagraph B\nYet professional photographers say the ocean of images has not made us better photographers. A phone does the focusing, the lighting and the colours by itself, so the owner never learns why one picture sings and another is silent. Pressing a button, they argue, is not the same as seeing.\n\nParagraph C\nSeeing, the professionals say, can be learned. Photography courses teach students to wait for light, to move two steps left, to notice the line of a shadow before pressing anything. A student who learns these habits takes fifty thoughtful pictures instead of five hundred careless ones.\n\nParagraph D\nThere is also a darker side to the perfect picture. Apps can now whiten teeth, move the moon and empty a busy beach. When every image can be improved, viewers stop trusting any image, and a photograph, which once proved something happened, proves nothing at all.\n\nParagraph E\nFor some young Omanis, however, the camera has become a career. Hotels, airlines and the tourism ministry all need photographers who can show the country to the world, and wedding photography alone employs hundreds. A good eye, in the right market, pays the bills.\n\nParagraph F\nPerhaps the healthiest way to think about our cameras is the oldest one: a photograph is a memory made visible. Whether it comes from a phone or a heavy camera matters less than whether it is honest. The best photograph, as the old professionals say, is the one that tells the truth kindly.",
+ "questions": [
+  {
+   "stem": "More photos are now taken every ____________ than in the whole twentieth century.",
+   "options": [
+    "hour",
+    "day",
+    "year"
+   ],
+   "answer": 1,
+   "evidence": "more photographs taken every day now than in the whole of the twentieth century",
+   "type": "mc"
+  },
+  {
+   "stem": "Professionals say the ocean of images has ____________ made us better photographers.",
+   "options": [
+    "not",
+    "already",
+    "slowly"
+   ],
+   "answer": 0,
+   "evidence": "has not made us better photographers",
+   "type": "mc"
+  },
+  {
+   "stem": "A phone does the focusing, lighting and ____________ by itself.",
+   "options": [
+    "framing",
+    "printing",
+    "colours"
+   ],
+   "answer": 2,
+   "evidence": "the focusing, the lighting and the colours by itself",
+   "type": "mc"
+  },
+  {
+   "stem": "Courses teach students to wait for ____________.",
+   "options": [
+    "the model",
+    "light",
+    "permission"
+   ],
+   "answer": 1,
+   "evidence": "to wait for light",
+   "type": "mc"
+  },
+  {
+   "stem": "A trained student takes ____________ thoughtful pictures.",
+   "options": [
+    "fifty",
+    "five hundred",
+    "five"
+   ],
+   "answer": 0,
+   "evidence": "fifty thoughtful pictures instead of five hundred careless ones",
+   "type": "mc"
+  },
+  {
+   "stem": "Apps can empty a busy ____________.",
+   "options": [
+    "street",
+    "beach",
+    "shop"
+   ],
+   "answer": 1,
+   "evidence": "move the moon and empty a busy beach",
+   "type": "mc"
+  },
+  {
+   "stem": "Wedding photography alone employs ____________.",
+   "options": [
+    "thousands",
+    "fifty people",
+    "hundreds"
+   ],
+   "answer": 2,
+   "evidence": "wedding photography alone employs hundreds",
+   "type": "mc"
+  },
+  {
+   "stem": "The old professionals say the best photograph tells the truth ____________.",
+   "options": [
+    "loudly",
+    "kindly",
+    "quickly"
+   ],
+   "answer": 1,
+   "evidence": "tells the truth kindly",
+   "type": "mc"
+  },
+  {
+   "stem": "Choose the best heading for paragraph A.",
+   "options": [
+    "A camera in every pocket",
+    "Why the phone is not enough",
+    "Learning to see",
+    "Photography as a job",
+    "The cost of the perfect picture",
+    "Keeping memories honest"
+   ],
+   "answer": 0,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph B.",
+   "options": [
+    "A camera in every pocket",
+    "Why the phone is not enough",
+    "Learning to see",
+    "Photography as a job",
+    "The cost of the perfect picture",
+    "Keeping memories honest"
+   ],
+   "answer": 1,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph C.",
+   "options": [
+    "A camera in every pocket",
+    "Why the phone is not enough",
+    "Learning to see",
+    "Photography as a job",
+    "The cost of the perfect picture",
+    "Keeping memories honest"
+   ],
+   "answer": 2,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph D.",
+   "options": [
+    "A camera in every pocket",
+    "Why the phone is not enough",
+    "Learning to see",
+    "Photography as a job",
+    "The cost of the perfect picture",
+    "Keeping memories honest"
+   ],
+   "answer": 4,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph F.",
+   "options": [
+    "A camera in every pocket",
+    "Why the phone is not enough",
+    "Learning to see",
+    "Photography as a job",
+    "The cost of the perfect picture",
+    "Keeping memories honest"
+   ],
+   "answer": 5,
+   "type": "match"
+  }
+ ]
+}

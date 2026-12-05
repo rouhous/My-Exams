@@ -1,0 +1,116 @@
+{
+ "id": "final-12-elective-f3-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 10,
+ "script": "Salim: Ms Badria, can I ask your advice? Everyone is asking me what I will study, and I still do not know.\nBadria: Of course, Salim. Let us start with what you enjoy, not what others expect.\nSalim: That is easy. I spend my weekends fixing radios and old phones in my father's shop. When a dead screen lights up again, it is the best feeling.\nBadria: So electronics. Have you thought about the vocational college? They have a two-year electronics programme with real workshops, and students spend one day a week inside a company.\nSalim: I visited it last month. The workshops were excellent. But my father wants me to try for university engineering, because nobody in our family has a degree.\nBadria: A fair wish. Here is what I tell every student: the two roads are not enemies. Many students finish the diploma, work for two years, and then join university with experience that the other students do not have.\nSalim: So choosing the college does not close the university door?\nBadria: It can open it wider. Write down what you want your normal Tuesday to look like in five years: a desk with drawings, or a workshop with tools. That answer is your course.",
+ "passage": "Salim: Ms Badria, can I ask your advice? Everyone is asking me what I will study, and I still do not know.\nBadria: Of course, Salim. Let us start with what you enjoy, not what others expect.\nSalim: That is easy. I spend my weekends fixing radios and old phones in my father's shop. When a dead screen lights up again, it is the best feeling.\nBadria: So electronics. Have you thought about the vocational college? They have a two-year electronics programme with real workshops, and students spend one day a week inside a company.\nSalim: I visited it last month. The workshops were excellent. But my father wants me to try for university engineering, because nobody in our family has a degree.\nBadria: A fair wish. Here is what I tell every student: the two roads are not enemies. Many students finish the diploma, work for two years, and then join university with experience that the other students do not have.\nSalim: So choosing the college does not close the university door?\nBadria: It can open it wider. Write down what you want your normal Tuesday to look like in five years: a desk with drawings, or a workshop with tools. That answer is your course.",
+ "questions": [
+  {
+   "stem": "Salim spends his weekends fixing ____________.",
+   "options": [
+    "cars",
+    "radios and old phones",
+    "computers"
+   ],
+   "answer": 1,
+   "evidence": "I spend my weekends fixing radios and old phones",
+   "type": "mc"
+  },
+  {
+   "stem": "The vocational college programme lasts ____________ years.",
+   "options": [
+    "two",
+    "three",
+    "four"
+   ],
+   "answer": 0,
+   "evidence": "a two-year electronics programme with real workshops",
+   "type": "mc"
+  },
+  {
+   "stem": "College students spend one day a week ____________.",
+   "options": [
+    "at university",
+    "in the library",
+    "inside a company"
+   ],
+   "answer": 2,
+   "evidence": "students spend one day a week inside a company",
+   "type": "mc"
+  },
+  {
+   "stem": "Salim's father wants him to study ____________.",
+   "options": [
+    "engineering at university",
+    "electronics at college",
+    "business"
+   ],
+   "answer": 0,
+   "evidence": "my father wants me to try for university engineering",
+   "type": "mc"
+  },
+  {
+   "stem": "Ms Badria says the college diploma can ____________ the university door.",
+   "options": [
+    "close",
+    "open wider",
+    "lock"
+   ],
+   "answer": 1,
+   "evidence": "It can open it wider",
+   "type": "mc"
+  },
+  {
+   "stem": "Salim should imagine his normal ____________ in five years.",
+   "options": [
+    "Tuesday",
+    "weekend",
+    "holiday"
+   ],
+   "answer": 0,
+   "evidence": "what you want your normal Tuesday to look like in five years",
+   "type": "mc"
+  },
+  {
+   "stem": "Salim has already chosen his course.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "I still do not know",
+   "type": "tf"
+  },
+  {
+   "stem": "Salim visited the vocational college last month.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "I visited it last month",
+   "type": "tf"
+  },
+  {
+   "stem": "Someone in Salim's family has a university degree.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "nobody in our family has a degree",
+   "type": "tf"
+  },
+  {
+   "stem": "Ms Badria says the two roads are enemies.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "the two roads are not enemies",
+   "type": "tf"
+  }
+ ]
+}
