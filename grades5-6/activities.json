@@ -1921,28 +1921,28 @@
    "title": "Listening 2 · Dialogue / interview",
    "marks": 5,
    "format": "mc",
-   "passage": "Interviewer: What did you build for the technology exhibition, Fatma? Fatma: A robot that waters plants. Interviewer: How does it check dry soil? Fatma: With a sensor connected to a computer program. Interviewer: Who helped you with the wires? Fatma: My older sister. Interviewer: Where did you demonstrate it? Fatma: At our school science exhibition. Interviewer: What will you add next? Fatma: A warning light for an empty water tank.",
+   "passage": "Interviewer: What did you make for the technology exhibition, Fatma? Fatma: A website for our school sports day. Interviewer: How did you make it? Fatma: I used my laptop and I uploaded photos with my smartphone. Interviewer: Who helped you with the photos? Fatma: My older sister. Interviewer: Where can people see it? Fatma: They can go online at school or at home. Interviewer: What will you add next? Fatma: A page with videos of the races.",
    "questions": [
     {
-     "stem": "What does Fatma's robot do?",
+     "stem": "What did Fatma make?",
      "options": [
-      "Washes clothes",
-      "Waters plants",
-      "Carries bags"
+      "A poster",
+      "A website",
+      "A game"
      ],
      "answer": 1
     },
     {
-     "stem": "How does it check the soil?",
+     "stem": "What did she use to make it?",
      "options": [
-      "With a sensor",
-      "With a camera",
-      "With a clock"
+      "Her laptop",
+      "A speaker",
+      "A television"
      ],
      "answer": 0
     },
     {
-     "stem": "Who helped Fatma?",
+     "stem": "Who helped Fatma with the photos?",
      "options": [
       "Her teacher",
       "Her cousin",
@@ -1951,26 +1951,27 @@
      "answer": 2
     },
     {
-     "stem": "Where did she show the robot?",
+     "stem": "Where can people see the website?",
      "options": [
+      "Online",
       "At a market",
-      "At school",
-      "At a clinic"
+      "At a shop"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "stem": "What will she add?",
+     "stem": "What will she add next?",
      "options": [
+      "Videos of the races",
       "A warning light",
-      "A bigger wheel",
-      "A keyboard"
+      "A bigger screen"
      ],
      "answer": 0
     }
    ],
-   "audio": "audio/g6-b-listening-2.mp3",
-   "unitTheme": "Technology"
+   "audio": "audio-natural/g6-b-listening-2-v2.mp3",
+   "unitTheme": "Technology",
+   "mediaId": "g6-b-listening-2-v2"
   },
   {
    "id": "g6-b-vocabulary",
@@ -2120,30 +2121,30 @@
    "format": "text-match",
    "passages": [
     {
-     "stem": "Our science club designed a robot to water plants when the soil became dry. The students connected a sensor to a simple program. They tested the model several times before showing it at the school exhibition."
+     "stem": "Our class made a website for the school sports day. The students uploaded photos from a smartphone and wrote about every race. They checked the website on a laptop before showing it to the school."
     },
     {
-     "stem": "The digital photography group used a camera to record an experiment. The students took pictures before and after adding water. They compared the results on a computer and explained their findings to the class."
+     "stem": "The computer club learned to print posters. The students typed the text on a keyboard, chose a picture on the screen and pressed the print button. They compared the printed posters and explained their favourites to the class."
     },
     {
-     "stem": "Mariam wrote an online safety guide for younger pupils. She advised students not to share passwords and to ask an adult before downloading unknown files. Her teacher checked the guide before it appeared on the class website."
+     "stem": "Mariam wrote an online safety guide for younger pupils. She advised students not to share passwords and to ask an adult before downloading unknown apps. Her teacher checked the guide before it appeared on the class website."
     }
    ],
    "questions": [
     {
-     "stem": "Which text describes a robot that waters plants?",
+     "stem": "Which text describes a class website?",
      "answer": 0
     },
     {
-     "stem": "Which text mentions a sensor?",
+     "stem": "Which text mentions uploading photos?",
      "answer": 0
     },
     {
-     "stem": "Which text uses photographs to compare results?",
+     "stem": "Which text is about printing posters?",
      "answer": 1
     },
     {
-     "stem": "Which text explains using a computer to study an experiment?",
+     "stem": "Which text explains using a button to print?",
      "answer": 1
     },
     {
@@ -2162,42 +2163,37 @@
    "title": "Reading 2 · True or False",
    "marks": 5,
    "format": "tf",
-   "passage": "From: fatma@school.example\nTo: salma@school.example\nSubject: Our technology project\nDear Salma,\nYesterday we presented our new robot at the school science exhibition. It can water a small plant when a sensor detects dry soil. My sister helped me check the wires safely, and I wrote a simple program on the computer. At first the sensor gave the wrong reading. We moved it and tested the robot again. The model worked during the exhibition, and our teacher was pleased. Next month we hope to add a light to show when the water tank is empty. Please visit our technology club on Tuesday if you would like to see it.\nBest wishes,\nFatma",
+   "passage": "From: fatma@school.example\nTo: salma@school.example\nSubject: Our technology project\nDear Salma,\nYesterday we showed our new class website at the school technology exhibition. It has photos and race results from our sports day. My sister helped me upload the photos with her smartphone, and I typed the text on my laptop. At first the photos were too big. We made them smaller and uploaded them again. The website worked well during the exhibition, and our teacher was pleased. Next month we hope to add short videos of the races. Please visit our computer club on Tuesday if you would like to see it.\nBest wishes,\nFatma",
    "questions": [
     {
-     "stem": "Fatma's robot waters plants.",
+     "stem": "Fatma's website is about the sports day.",
      "answer": "True",
-     "evidence": "It can water a small plant when a sensor detects dry soil.",
-     "explanation": "The statement agrees with this information in the reading text.",
-     "explanationAr": "العبارة صحيحة؛ لأن النص يذكر هذه المعلومة صراحةً في الدليل أدناه."
+     "evidence": "It has photos and race results from our sports day.",
+     "explanation": "The statement agrees with this information in the reading text."
     },
     {
-     "stem": "Her cousin checked the wires.",
+     "stem": "Her cousin helped with the photos.",
      "answer": "False",
-     "evidence": "My sister helped me check the wires safely, and I wrote a simple program on the computer.",
-     "explanation": "The statement is different from what the text says. Compare it with this sentence.",
-     "explanationAr": "العبارة خاطئة؛ لأن النص يذكر معلومة مختلفة في الدليل أدناه."
+     "evidence": "My sister helped me upload the photos with her smartphone, and I typed the text on my laptop.",
+     "explanation": "The statement is different from what the text says. Compare it with this sentence."
     },
     {
-     "stem": "The sensor worked perfectly from the beginning.",
+     "stem": "The photos uploaded perfectly from the beginning.",
      "answer": "False",
-     "evidence": "At first the sensor gave the wrong reading.",
-     "explanation": "The statement is different from what the text says. Compare it with this sentence.",
-     "explanationAr": "العبارة خاطئة؛ لأن النص يذكر معلومة مختلفة في الدليل أدناه."
+     "evidence": "At first the photos were too big.",
+     "explanation": "The statement is different from what the text says. Compare it with this sentence."
     },
     {
-     "stem": "They tested the robot again after changing the sensor position.",
+     "stem": "They uploaded the photos again after making them smaller.",
      "answer": "True",
-     "evidence": "We moved it and tested the robot again.",
-     "explanation": "The statement agrees with this information in the reading text.",
-     "explanationAr": "العبارة صحيحة؛ لأن النص يذكر هذه المعلومة صراحةً في الدليل أدناه."
+     "evidence": "We made them smaller and uploaded them again.",
+     "explanation": "The statement agrees with this information in the reading text."
     },
     {
-     "stem": "They hope to add a warning light.",
+     "stem": "They hope to add videos.",
      "answer": "True",
-     "evidence": "Next month we hope to add a light to show when the water tank is empty.",
-     "explanation": "The statement agrees with this information in the reading text.",
-     "explanationAr": "العبارة صحيحة؛ لأن النص يذكر هذه المعلومة صراحةً في الدليل أدناه."
+     "evidence": "Next month we hope to add short videos of the races.",
+     "explanation": "The statement agrees with this information in the reading text."
     }
    ],
    "unitTheme": "Technology"
@@ -2300,22 +2296,22 @@
    "title": "Listening 2 · Dialogue / interview",
    "marks": 5,
    "format": "mc",
-   "passage": "Interviewer: What is your favourite place in town, Dana? Dana: The public library. Interviewer: Where can we find it? Dana: Opposite the main park, beside the post office. Interviewer: When does it open on weekdays? Dana: At nine in the morning. Interviewer: What can children do there? Dana: Read and join story club. Interviewer: What happens every Wednesday? Dana: A librarian runs a reading activity. Interviewer: How do you get there? Dana: I walk with my father.",
+   "passage": "Interviewer: What is your favourite place in town, Dana? Dana: The old castle. Interviewer: Where can we find it? Dana: Opposite the harbour, beside the tall tower. Interviewer: When does it open on weekdays? Dana: At nine in the morning. Interviewer: What can children do there? Dana: Climb the stairs and see the town from the walls. Interviewer: What happens every Wednesday? Dana: A guide tells stories about the castle. Interviewer: How do you get there? Dana: I walk with my father.",
    "questions": [
     {
      "stem": "What is Dana's favourite place?",
      "options": [
-      "Library",
-      "Museum",
-      "Beach"
+      "The castle",
+      "The park",
+      "The beach"
      ],
      "answer": 0
     },
     {
      "stem": "Where is it?",
      "options": [
-      "Near the clinic",
-      "Opposite the main park",
+      "Near the school",
+      "Opposite the harbour",
       "Inside the school"
      ],
      "answer": 1
@@ -2332,7 +2328,7 @@
     {
      "stem": "What happens on Wednesday?",
      "options": [
-      "A reading activity",
+      "A guide tells stories",
       "A football match",
       "A science test"
      ],
@@ -2348,8 +2344,9 @@
      "answer": 1
     }
    ],
-   "audio": "audio/g6-c-listening-2.mp3",
-   "unitTheme": "Places"
+   "audio": "audio-natural/g6-c-listening-2-v2.mp3",
+   "unitTheme": "Places",
+   "mediaId": "g6-c-listening-2-v2"
   },
   {
    "id": "g6-c-vocabulary",
@@ -2499,34 +2496,34 @@
    "format": "text-match",
    "passages": [
     {
-     "stem": "The public library is opposite the main park, beside the post office. It opens at nine on weekdays and has a quiet study room. Children can borrow books and join a story club every Wednesday."
+     "stem": "The old castle is opposite the harbour, beside the tall tower. It opens at nine on weekdays and has high walls and many stairs. Children can climb the tower and see the whole town."
     },
     {
-     "stem": "The town museum displays old boats and photographs of the harbour. Visitors can learn about journeys along the coast. Our class listened to a guide explain how people traded goods in the past."
+     "stem": "The new stadium is next to the sports centre. It has seats for thousands of people. Our class watched a football match there last Friday."
     },
     {
-     "stem": "The community clinic is next to the market. A nurse helps families who need medical advice. The clinic opens in the morning and afternoon, but people should telephone before visiting on holidays."
+     "stem": "The city hospital is near the harbour. It has six floors and a lift. A nurse helps families on every floor, and visitors should use the stairs when the lift is busy."
     }
    ],
    "questions": [
     {
-     "stem": "Which text mentions a study room?",
+     "stem": "Which text mentions high walls?",
      "answer": 0
     },
     {
-     "stem": "Which text describes old boats and a harbour?",
+     "stem": "Which text describes a football match place?",
      "answer": 1
     },
     {
-     "stem": "Which text is about a health service?",
+     "stem": "Which text is about a place with six floors?",
      "answer": 2
     },
     {
-     "stem": "Which text mentions borrowing books?",
+     "stem": "Which text mentions climbing a tower?",
      "answer": 0
     },
     {
-     "stem": "Which text advises calling before visiting on holidays?",
+     "stem": "Which text advises using the stairs?",
      "answer": 2
     }
    ],
@@ -2541,42 +2538,37 @@
    "title": "Reading 2 · True or False",
    "marks": 5,
    "format": "tf",
-   "passage": "From: dana@school.example\nTo: reem@school.example\nSubject: A place I recommend\nDear Reem,\nI visited our town library with my father last Wednesday. It is opposite the main park, next to the post office. We arrived at ten in the morning. A librarian showed us the children's reading area and helped me choose a book about Oman. At eleven, we joined a storytelling activity with other pupils. My father borrowed a history book, and we walked home before lunch. I want to visit the museum next weekend because it has photographs of old boats. If you are free on Wednesday, we can go to the library together.\nBest wishes,\nDana",
+   "passage": "From: dana@school.example\nTo: reem@school.example\nSubject: A place I recommend\nDear Reem,\nI visited the old castle with my father last Wednesday. It is opposite the harbour, next to the tall tower. We arrived at ten in the morning. A guide showed us the walls and told us the castle is four hundred years old. At eleven, we climbed the stairs to the top with other visitors. My father took photographs of the harbour, and we walked home before lunch. I want to visit the palace next weekend because its roof is golden. If you are free on Wednesday, we can go to the castle together.\nBest wishes,\nDana",
    "questions": [
     {
-     "stem": "Dana visited the library on Wednesday.",
+     "stem": "Dana visited the castle on Wednesday.",
      "answer": "True",
-     "evidence": "I visited our town library with my father last Wednesday.",
-     "explanation": "The statement agrees with this information in the reading text.",
-     "explanationAr": "العبارة صحيحة؛ لأن النص يذكر هذه المعلومة صراحةً في الدليل أدناه."
+     "evidence": "I visited the old castle with my father last Wednesday.",
+     "explanation": "The statement agrees with this information in the reading text."
     },
     {
-     "stem": "The library is beside the airport.",
+     "stem": "The castle is beside the airport.",
      "answer": "False",
-     "evidence": "It is opposite the main park, next to the post office.",
-     "explanation": "The statement is different from what the text says. Compare it with this sentence.",
-     "explanationAr": "العبارة خاطئة؛ لأن النص يذكر معلومة مختلفة في الدليل أدناه."
+     "evidence": "It is opposite the harbour, next to the tall tower.",
+     "explanation": "The statement is different from what the text says. Compare it with this sentence."
     },
     {
-     "stem": "A librarian helped Dana find a book.",
+     "stem": "A guide told them about the castle's age.",
      "answer": "True",
-     "evidence": "A librarian showed us the children's reading area and helped me choose a book about Oman.",
-     "explanation": "The statement agrees with this information in the reading text.",
-     "explanationAr": "العبارة صحيحة؛ لأن النص يذكر هذه المعلومة صراحةً في الدليل أدناه."
+     "evidence": "A guide showed us the walls and told us the castle is four hundred years old.",
+     "explanation": "The statement agrees with this information in the reading text."
     },
     {
-     "stem": "Dana's father borrowed a history book.",
+     "stem": "Dana's father took photographs.",
      "answer": "True",
-     "evidence": "My father borrowed a history book, and we walked home before lunch.",
-     "explanation": "The statement agrees with this information in the reading text.",
-     "explanationAr": "العبارة صحيحة؛ لأن النص يذكر هذه المعلومة صراحةً في الدليل أدناه."
+     "evidence": "My father took photographs of the harbour, and we walked home before lunch.",
+     "explanation": "The statement agrees with this information in the reading text."
     },
     {
-     "stem": "Dana has already visited the museum this weekend.",
+     "stem": "Dana has already visited the palace.",
      "answer": "False",
-     "evidence": "I want to visit the museum next weekend because it has photographs of old boats.",
-     "explanation": "The statement is different from what the text says. Compare it with this sentence.",
-     "explanationAr": "العبارة خاطئة؛ لأن النص يذكر معلومة مختلفة في الدليل أدناه."
+     "evidence": "I want to visit the palace next weekend because its roof is golden.",
+     "explanation": "The statement is different from what the text says. Compare it with this sentence."
     }
    ],
    "unitTheme": "Places"
