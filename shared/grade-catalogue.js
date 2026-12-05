@@ -108,6 +108,12 @@
     final2.classList.add('om-card-comprehensive');
     final3.classList.add('om-card-comprehensive');
     $('units').append(mixed, final2, final3);
+  } else if (grade === 10) {
+    const final2 = card('./grade10/units/final-2-preview.html?mode=full&open=1', 'الامتحان النهائي 2', 'نموذج نهائي كامل بمحتوى جديد');
+    const final3 = card('./grade10/units/final-3-preview.html?mode=full&open=1', 'الامتحان النهائي 3', 'نموذج نهائي كامل بمحتوى جديد');
+    final2.classList.add('om-card-comprehensive');
+    final3.classList.add('om-card-comprehensive');
+    $('units').append(mixed, final2, final3);
   } else {
     const random = card(mixedLink(true), 'اختبار عشوائي', 'أسئلة تتغير عند بدء اختبار جديد');
     random.classList.add('om-card-comprehensive');
