@@ -109,6 +109,7 @@ svg.ch{width:100%;height:auto;direction:ltr;font-family:Arial,sans-serif}
 .rb{padding:4px 12px 12px}
 .row2 .row2{box-shadow:none;border:2px solid #dbe5f5;border-right:5px solid var(--c);margin:8px 0}
 .row2 .row2>summary{font-size:15px;padding:9px 10px}
+.rdet>summary{font-size:14px!important}.rdet .rule{margin:0;padding:0;box-shadow:none;background:none;border:0}
 .row2 .row2>summary .ic{width:28px;height:28px;font-size:15px}
 .sec h2{display:none}
 .rule .rl{line-height:1.8}
