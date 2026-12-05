@@ -176,7 +176,7 @@
           '<label class="tf-cell">' + radio(id, 0, 'True') + '</label><label class="tf-cell">' + radio(id, 1, 'False') + '</label></div>';
       }).join('');
       return '<div class="tf-reading"><div class="passage">' + escape(g.source.passage) + '</div>' +
-        '<div class="tf-grid"><div class="tf-head"><span></span><b>True</b><b>False</b></div>' + rows + '</div></div>';
+        '<div class="tf-grid"><div class="tf-head"><strong>Statements</strong><b>True</b><b>False</b></div>' + rows + '</div></div>';
     }
     if (s.groups) {
       const text = s.groups.map(({ source }, i) =>
@@ -255,6 +255,7 @@
     else if (s.grid) text = s.key.startsWith('listening') ? 'Listen to the recording twice. Match each text with the correct option by shading in the bubble under it.' : 'Look at the pictures and words. For each item, shade in the bubble under the correct option.';
     else if (s.cloze) text = 'Read the text. For each gap, ' + B + ' next to the correct option.';
     else if (s.key.startsWith('listening')) text = 'You are going to hear some recordings. Listen, then for each item ' + B + ' next to the correct option. You will hear each recording <b>twice</b>.';
+    else if (grade === 6 && s.groups && s.groups.length === 1 && s.groups[0].questions.every(q => q.options && q.options.length === 2 && /^true$/i.test(q.options[0]) && /^false$/i.test(q.options[1]))) text = 'Read the text. Are the statements <b><u>True</u></b> or <b><u>False</u></b>?<br>For each item, shade in the bubble <span class="tf-bub"></span> under the correct option.';
     else if (s.key.startsWith('reading')) text = noOpts ? 'Read the text. For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).' : 'Read the text. Then, for each item, ' + B + ' next to the correct option.';
     else text = noOpts ? 'For each item, write your answer in the space provided.' : 'For each item, ' + B + ' next to the correct option.';
     return '<div class="minstr">' + text + '</div>';
@@ -452,7 +453,7 @@
     button.disabled = true;
     try {
       const cache = await caches.open(cachedPaper);
-      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=8', './paper.js?v=27', '../shared/journey-results.js', './assemble.js?v=7',
+      const assets = [location.href, './' + scope + (finalBank ? finalSuffix : '') + '.json', './paper.css?v=10', './ministry59.css?v=9', './paper.js?v=28', '../shared/journey-results.js', './assemble.js?v=7',
         '../shared/reading-split.js?v=3', '../shared/reading-split.css?v=5', '../shared/exam-pages.js?v=1', '../shared/exam-pages.css?v=3',
         '../shared/oman-theme.css?v=29', '../shared/short-answer-marking.js',
         '../shared/data-charts.js', '../shared/learning-feedback.js?v=1', ...media];

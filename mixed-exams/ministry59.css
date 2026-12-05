@@ -152,3 +152,8 @@ body.mm .tf-head b{text-align:center;font-size:15px}
 body.mm .tf-row{margin:0;padding:9px 0}
 body.mm .tf-sentence{font-size:15px}
 body.mm .tf-cell{display:flex;justify-content:center}
+body.mm .tf-head strong{font-size:14px;padding-left:26px}
+body.mm .tf-head b{border:1px solid #000;padding:2px 0;font-size:14px}
+body.mm .tf-sentence{font-style:italic;font-family:'Times New Roman',serif;font-size:15px;padding-left:0}
+body.mm .tf-bub{display:inline-block;width:18px;height:9px;border:1.6px solid #000;border-radius:6px;vertical-align:middle}
+body.mm .tf-reading .passage{margin-bottom:6px}
