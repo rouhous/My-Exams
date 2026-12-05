@@ -1839,7 +1839,7 @@
       "marks": 5,
       "format": "writing",
       "minWords": 50,
-      "prompt": "Write a short review of a sports club you visited. Describe the activities, facilities, people and one improvement you would suggest. Write at least 50 words."
+      "prompt": "Write a short review of a sport you play or watch. Say what the sport is, what you like about it, and one thing that could be better. Write at least 50 words."
     },
     {
       "id": "g6-b-listening-1",
@@ -2210,7 +2210,7 @@
       "marks": 5,
       "format": "writing",
       "minWords": 50,
-      "prompt": "Write a review of a school technology demonstration. Explain what the invention does, why it is useful, and how it could improve. Write at least 50 words."
+      "prompt": "Write a short review of a game or an app you enjoy. Say what it is, why you like it, and one thing you would change. Write at least 50 words."
     },
     {
       "id": "g6-c-listening-1",
@@ -2580,7 +2580,7 @@
       "marks": 5,
       "format": "writing",
       "minWords": 50,
-      "prompt": "Write a review of a place you visited, such as a museum, fort or town. Explain how you travelled, what you saw, and whether you recommend it. Write at least 50 words."
+      "prompt": "Write a short review of a place you visited, such as a museum, a fort, or a town. Say what you saw there, what you liked about it, and who you would recommend it to. Write at least 50 words."
     },
     {
       "id": "g6-d-listening-1",
@@ -2958,7 +2958,7 @@
       "marks": 5,
       "format": "writing",
       "minWords": 50,
-      "prompt": "Write a short review of a sports club you visited. Describe the activities, facilities, people and one improvement you would suggest. Write at least 50 words.",
+      "prompt": "Write a short review of a game, an app, or a sport you enjoy. Say what it is, why you like it, and one thing you would change. Write at least 50 words.",
       "sourceModel": "A",
       "sourceActivityId": "g6-a-writing-2",
       "mediaId": "g6-a-writing-2"
