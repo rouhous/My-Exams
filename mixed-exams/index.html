@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#073b2d">
@@ -9,6 +10,8 @@
   (function(){var q=new URLSearchParams(location.search);if(q.get('layout')==='online')return;
   var g=Number(q.get('grade'));var rnd=q.get('mode')==='random';
   var t=q.get('track');var dir=g===10?'grade10/units/':((g===11||g===12)&&(t==='core'||t==='elective'))?'grade'+g+'/'+t+'/units/':'';
+  var f=Number(q.get('final'))||0;
+  if(dir&&(f===2||f===3)){var sc=g<11?String(g):g+'-'+t;try{var x=new XMLHttpRequest();x.open('HEAD','./'+sc+'-final'+f+'.json',false);x.send();if(x.status===200)dir='';}catch(e){}}
   if(dir){var seed=q.get('seed');location.replace('../'+dir+(rnd?'random-comprehensive.html?mode=full&open=1'+(seed?'&seed='+encodeURIComponent(seed):''):'comprehensive-1-preview.html?mode=full&open=1'));}
   })();
   </script>
@@ -19,7 +22,7 @@
   <script defer src="../shared/learning-feedback.js?v=1"></script>
   <script defer src="assemble.js?v=7"></script>
 
-<link rel="stylesheet" href="../shared/reading-split.css?v=5"><link rel="stylesheet" href="../shared/exam-pages.css?v=3"><script defer src="../shared/reading-split.js?v=3"></script><script defer src="../shared/exam-pages.js?v=1" data-host="paper" data-group="session"></script><script defer src="../shared/journey-results.js"></script><script defer src="../shared/ministry-exam.js?v=4"></script><script defer src="paper.js?v=24"></script></head>
+<link rel="stylesheet" href="../shared/reading-split.css?v=5"><link rel="stylesheet" href="../shared/exam-pages.css?v=3"><script defer src="../shared/reading-split.js?v=3"></script><script defer src="../shared/exam-pages.js?v=1" data-host="paper" data-group="session"></script><script defer src="../shared/journey-results.js"></script><script defer src="../shared/ministry-exam.js?v=4"></script><script defer src="paper.js?v=25"></script></head>
 <body class="om-shell">
   <header class="om-top">
     <a class="om-brand" href="../exams.html">My Exams</a>
