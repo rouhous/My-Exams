@@ -1,0 +1,97 @@
+{
+ "id": "final-11-core-f3-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nMy name is Mona. Last year, our school started a heritage club, and I was one of the first five members. Our teacher, Mr Salim, asked us a question: what do we really know about the old part of our town? We were embarrassed, because the honest answer was: almost nothing.\nSo the club began with walks. Every second Thursday, we visited one street of the old town with a notebook and a camera. We drew the carved doors, counted the old wells, and wrote down the names of the shops that were still open.\nPart Two\nIn the second term, we started interviews. Meeting the craftspeople was the best part. An old weaver showed us how he makes baskets from palm leaves, and a woman who sells spices told us how the souq looked forty years ago. We recorded everything with our phones.\nAt the end of the year, the club made a small exhibition in the school library with our photographs, maps and recordings. More than three hundred students visited it in one week, and thirty new members joined the club.\nI learned that heritage is not in museums only. It is in the streets around us, but somebody has to stop and look.",
+ "passage": "Part One\nMy name is Mona. Last year, our school started a heritage club, and I was one of the first five members. Our teacher, Mr Salim, asked us a question: what do we really know about the old part of our town? We were embarrassed, because the honest answer was: almost nothing.\nSo the club began with walks. Every second Thursday, we visited one street of the old town with a notebook and a camera. We drew the carved doors, counted the old wells, and wrote down the names of the shops that were still open.\nPart Two\nIn the second term, we started interviews. Meeting the craftspeople was the best part. An old weaver showed us how he makes baskets from palm leaves, and a woman who sells spices told us how the souq looked forty years ago. We recorded everything with our phones.\nAt the end of the year, the club made a small exhibition in the school library with our photographs, maps and recordings. More than three hundred students visited it in one week, and thirty new members joined the club.\nI learned that heritage is not in museums only. It is in the streets around us, but somebody has to stop and look.",
+ "questions": [
+  {
+   "stem": "How many members were there at the start?",
+   "answer": "five",
+   "maxWords": 2,
+   "answers": [
+    "five",
+    "5",
+    "five members"
+   ],
+   "evidence": "I was one of the first five members",
+   "type": "short"
+  },
+  {
+   "stem": "Who is the club's teacher?",
+   "answer": "Mr Salim",
+   "maxWords": 2,
+   "answers": [
+    "Mr Salim",
+    "Mr. Salim"
+   ],
+   "evidence": "Our teacher, Mr Salim",
+   "type": "short"
+  },
+  {
+   "stem": "How often did the club visit the old town?",
+   "answer": "every second Thursday",
+   "maxWords": 4,
+   "answers": [
+    "every second Thursday",
+    "every two weeks",
+    "every second week"
+   ],
+   "evidence": "Every second Thursday, we visited one street of the old town",
+   "type": "short"
+  },
+  {
+   "stem": "Where was the exhibition held?",
+   "answer": "in the school library",
+   "maxWords": 4,
+   "answers": [
+    "in the school library",
+    "the school library",
+    "school library"
+   ],
+   "evidence": "a small exhibition in the school library",
+   "type": "short"
+  },
+  {
+   "stem": "The club members knew a lot about the old town at first.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "the honest answer was: almost nothing",
+   "type": "mc"
+  },
+  {
+   "stem": "The weaver makes baskets from palm leaves.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "An old weaver showed us how he makes baskets from palm leaves",
+   "type": "mc"
+  },
+  {
+   "stem": "Thirty new members joined after the exhibition.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "thirty new members joined the club",
+   "type": "mc"
+  },
+  {
+   "stem": "Mona thinks heritage is found only in museums.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "heritage is not in museums only",
+   "type": "mc"
+  }
+ ]
+}

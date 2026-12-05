@@ -1,0 +1,91 @@
+{
+ "id": "final-11-core-f3-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Presenter: I am at the school science fair, standing next to a yellow box on a stand. Beside me is Yousuf, a Grade Eleven student. Yousuf, what is this box?\nYousuf: It is a solar charging station. Students can leave their phones inside, and the sun charges them during break time.\nPresenter: Why does a school need that?\nYousuf: Because students use their phones for schoolwork all day, and by noon many batteries are empty. There are never enough sockets in the classrooms.\nPresenter: How did you build it?\nYousuf: My partner Asma designed the box, and I connected the solar panel and the batteries. A teacher checked the electricity side for safety.\nPresenter: How long did it take?\nYousuf: Six weeks. The first panel was too weak, so we bought a larger one with the prize money from last year's fair.\nPresenter: What happens on a cloudy day?\nYousuf: The batteries store enough power for three days, so cloudy days are not a problem.\nPresenter: And what is next?\nYousuf: The school wants one station in every building. We are writing a small guide so other schools can copy the design.",
+ "passage": "Presenter: I am at the school science fair, standing next to a yellow box on a stand. Beside me is Yousuf, a Grade Eleven student. Yousuf, what is this box?\nYousuf: It is a solar charging station. Students can leave their phones inside, and the sun charges them during break time.\nPresenter: Why does a school need that?\nYousuf: Because students use their phones for schoolwork all day, and by noon many batteries are empty. There are never enough sockets in the classrooms.\nPresenter: How did you build it?\nYousuf: My partner Asma designed the box, and I connected the solar panel and the batteries. A teacher checked the electricity side for safety.\nPresenter: How long did it take?\nYousuf: Six weeks. The first panel was too weak, so we bought a larger one with the prize money from last year's fair.\nPresenter: What happens on a cloudy day?\nYousuf: The batteries store enough power for three days, so cloudy days are not a problem.\nPresenter: And what is next?\nYousuf: The school wants one station in every building. We are writing a small guide so other schools can copy the design.",
+ "speakerGenders": {
+  "Yousuf": "male",
+  "Asma": "female"
+ },
+ "questions": [
+  {
+   "stem": "The box on the stand is a ____________.",
+   "options": [
+    "solar charging station",
+    "new telephone",
+    "science book"
+   ],
+   "answer": 0,
+   "evidence": "It is a solar charging station.",
+   "type": "mc"
+  },
+  {
+   "stem": "Students' phone batteries are often empty by ____________.",
+   "options": [
+    "morning",
+    "noon",
+    "evening"
+   ],
+   "answer": 1,
+   "evidence": "by noon many batteries are empty",
+   "type": "mc"
+  },
+  {
+   "stem": "Asma's job was to ____________.",
+   "options": [
+    "connect the solar panel",
+    "design the box",
+    "check the electricity"
+   ],
+   "answer": 1,
+   "evidence": "My partner Asma designed the box",
+   "type": "mc"
+  },
+  {
+   "stem": "The whole project took ____________.",
+   "options": [
+    "two weeks",
+    "six weeks",
+    "six months"
+   ],
+   "answer": 1,
+   "evidence": "Six weeks.",
+   "type": "mc"
+  },
+  {
+   "stem": "They bought the larger panel with ____________.",
+   "options": [
+    "prize money",
+    "pocket money",
+    "the school's money"
+   ],
+   "answer": 0,
+   "evidence": "we bought a larger one with the prize money from last year's fair",
+   "type": "mc"
+  },
+  {
+   "stem": "The batteries store power for ____________ days.",
+   "options": [
+    "one",
+    "two",
+    "three"
+   ],
+   "answer": 2,
+   "evidence": "The batteries store enough power for three days",
+   "type": "mc"
+  },
+  {
+   "stem": "Next, the team is writing ____________.",
+   "options": [
+    "a guide for other schools",
+    "a letter to the ministry",
+    "a book about the sun"
+   ],
+   "answer": 0,
+   "evidence": "We are writing a small guide so other schools can copy the design.",
+   "type": "mc"
+  }
+ ]
+}
