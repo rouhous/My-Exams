@@ -1,0 +1,125 @@
+{
+ "skill": "Reading 2",
+ "marks": 10,
+ "passage": "Paragraph A\nFifty years ago, fame had a gate. To be known, you needed a television station, a newspaper or a record company to choose you. The number of famous people was small, they stayed famous for decades, and ordinary people watched them from a distance that nobody could cross.\n\nParagraph B\nThe internet removed the gate. Today, a teenager with a phone can reach a million people from a bedroom. Famous people now appear overnight, and many disappear just as fast. Researchers call this \"micro-fame\": being very well known inside one small community, whether that is gaming, cooking or fashion, while the wider world has never heard your name.\n\nParagraph C\nThis new fame has a price. Every post is judged publicly, and a single mistake can follow a young person for years. Psychologists also warn about the comparison trap: people compare their own ordinary Tuesday with someone else's best moment, edited and filtered, and feel worse as a result.\n\nParagraph D\nThe healthiest young creators treat fame as a job with rules. They keep some parts of life private, count their real friends instead of their followers, and plan for the day the attention moves on, because it always does. Fame, they say, is a tool. The danger begins when the tool starts using you.",
+ "questions": [
+  {
+   "stem": "Fifty years ago, fame had ____________.",
+   "options": [
+    "no rules",
+    "a gate",
+    "many doors"
+   ],
+   "answer": 1,
+   "evidence": "Fifty years ago, fame had a gate",
+   "type": "mc"
+  },
+  {
+   "stem": "In the past, famous people stayed famous for ____________.",
+   "options": [
+    "weeks",
+    "months",
+    "decades"
+   ],
+   "answer": 2,
+   "evidence": "they stayed famous for decades",
+   "type": "mc"
+  },
+  {
+   "stem": "Today, a teenager can reach a million people from ____________.",
+   "options": [
+    "a television studio",
+    "a bedroom",
+    "a newspaper office"
+   ],
+   "answer": 1,
+   "evidence": "a teenager with a phone can reach a million people from a bedroom",
+   "type": "mc"
+  },
+  {
+   "stem": "Micro-fame means being well known inside ____________.",
+   "options": [
+    "one small community",
+    "every country",
+    "the whole world"
+   ],
+   "answer": 0,
+   "evidence": "being very well known inside one small community",
+   "type": "mc"
+  },
+  {
+   "stem": "The comparison trap makes people feel ____________.",
+   "options": [
+    "famous",
+    "worse",
+    "luckier"
+   ],
+   "answer": 1,
+   "evidence": "feel worse as a result",
+   "type": "mc"
+  },
+  {
+   "stem": "Healthy creators plan for the day ____________.",
+   "options": [
+    "they become famous",
+    "the attention moves on",
+    "they stop working"
+   ],
+   "answer": 1,
+   "evidence": "plan for the day the attention moves on",
+   "type": "mc"
+  },
+  {
+   "stem": "Choose the best heading for paragraph A.",
+   "options": [
+    "The old gate of fame",
+    "Fame without a gate",
+    "The price of new fame",
+    "Fame as a job with rules",
+    "The history of television",
+    "The comparison trap"
+   ],
+   "answer": 0,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph B.",
+   "options": [
+    "The old gate of fame",
+    "Fame without a gate",
+    "The price of new fame",
+    "Fame as a job with rules",
+    "The history of television",
+    "The comparison trap"
+   ],
+   "answer": 1,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph C.",
+   "options": [
+    "The old gate of fame",
+    "Fame without a gate",
+    "The price of new fame",
+    "Fame as a job with rules",
+    "The history of television",
+    "The comparison trap"
+   ],
+   "answer": 2,
+   "type": "match"
+  },
+  {
+   "stem": "Choose the best heading for paragraph D.",
+   "options": [
+    "The old gate of fame",
+    "Fame without a gate",
+    "The price of new fame",
+    "Fame as a job with rules",
+    "The history of television",
+    "The comparison trap"
+   ],
+   "answer": 3,
+   "type": "match"
+  }
+ ]
+}

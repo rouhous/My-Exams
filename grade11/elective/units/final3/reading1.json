@@ -1,0 +1,117 @@
+{
+ "skill": "Reading 1",
+ "marks": 10,
+ "passage": "Ask any employer what they notice first in a young worker, and the answer is rarely a certificate. It is the small things: arriving on time, looking customers in the eye, and finishing a task without being asked twice.\nMohammed, who manages a busy bookshop in Seeb, has employed more than twenty students on part-time contracts. \"The certificate tells me what they studied,\" he says. \"The first week tells me who they are.\" He remembers one student who came ten minutes early every day and learned the shop's computer system without being asked. She now manages his second branch at the age of twenty-two.\nNot every story goes so well. Mohammed says the most common problem is the phone. \"Some young workers check their phones every five minutes. I do not mind a quick message, but a customer is always more important than a screen.\" His second complaint is silence: workers who make a mistake and hide it instead of reporting it. \"A hidden mistake grows,\" he says. \"A reported mistake is a lesson.\"\nCareer teachers agree with him, and many schools now teach \"first job skills\" alongside exam subjects. Students practise writing short work emails, answering a business phone, and explaining a delay politely.\nThe message for students is simple. Your first job will probably not be your dream job, and that is fine. Every workplace is watching the same three things: your timekeeping, your honesty, and your attitude. Master those, and the dream job comes looking for you.",
+ "questions": [
+  {
+   "stem": "What does Mohammed manage?",
+   "answer": "a busy bookshop",
+   "maxWords": 4,
+   "answers": [
+    "a busy bookshop",
+    "a bookshop",
+    "a busy bookshop in Seeb"
+   ],
+   "evidence": "Mohammed, who manages a busy bookshop in Seeb",
+   "type": "short"
+  },
+  {
+   "stem": "How many students has he employed?",
+   "answer": "more than twenty",
+   "maxWords": 4,
+   "answers": [
+    "more than twenty",
+    "over twenty",
+    "more than 20"
+   ],
+   "evidence": "has employed more than twenty students on part-time contracts",
+   "type": "short"
+  },
+  {
+   "stem": "How early did the good student arrive?",
+   "answer": "ten minutes",
+   "maxWords": 3,
+   "answers": [
+    "ten minutes",
+    "ten minutes early",
+    "10 minutes"
+   ],
+   "evidence": "one student who came ten minutes early every day",
+   "type": "short"
+  },
+  {
+   "stem": "At what age does she manage the second branch?",
+   "answer": "twenty-two",
+   "maxWords": 2,
+   "answers": [
+    "twenty-two",
+    "22"
+   ],
+   "evidence": "manages his second branch at the age of twenty-two",
+   "type": "short"
+  },
+  {
+   "stem": "What is the most common problem with young workers?",
+   "answer": "the phone",
+   "maxWords": 3,
+   "answers": [
+    "the phone",
+    "phones",
+    "their phones"
+   ],
+   "evidence": "the most common problem is the phone",
+   "type": "short"
+  },
+  {
+   "stem": "What do many schools now teach alongside exam subjects?",
+   "answer": "first job skills",
+   "maxWords": 4,
+   "answers": [
+    "first job skills",
+    "first-job skills"
+   ],
+   "evidence": "many schools now teach first job skills alongside exam subjects",
+   "type": "short"
+  },
+  {
+   "stem": "Employers mainly look at certificates first.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "the answer is rarely a certificate",
+   "type": "tf"
+  },
+  {
+   "stem": "Mohammed's bookshop is in Seeb.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "a busy bookshop in Seeb",
+   "type": "tf"
+  },
+  {
+   "stem": "Mohammed thinks a hidden mistake is a lesson.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "A hidden mistake grows. A reported mistake is a lesson",
+   "type": "tf"
+  },
+  {
+   "stem": "The three things workplaces watch are timekeeping, honesty and attitude.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "your timekeeping, your honesty, and your attitude",
+   "type": "tf"
+  }
+ ]
+}

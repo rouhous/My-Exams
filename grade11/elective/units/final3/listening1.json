@@ -1,0 +1,116 @@
+{
+ "id": "final-11-elective-f3-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 10,
+ "script": "Interviewer: This evening we welcome Salim Al Rashdi, a Grade Twelve student whose face many of you know from the TV programme Young Inventors. Salim, welcome.\nSalim: Thank you. It still feels strange to hear that introduction.\nInterviewer: You won the national round last month. What was your invention?\nSalim: A smart stick for blind people. It vibrates when it senses a hole or a step in front of the user. My grandfather is blind, so I built it for him first.\nInterviewer: How did television change your life?\nSalim: Suddenly everyone knew my name. For two weeks I could not walk to the shops without people stopping me for photographs. It was exciting, but also tiring.\nInterviewer: Did the fame change your marks?\nSalim: At first, yes, in the wrong direction. I missed ten days of school for filming, and my chemistry mark fell badly. My teachers helped me catch up with a special timetable.\nInterviewer: What happened to the smart stick?\nSalim: A company in Muscat is testing it now. If the tests go well, they will produce five hundred sticks and give thirty of them to the association for the blind for free.\nInterviewer: And your message to young inventors?\nSalim: Start with a person you love and a problem they have. Fame comes and goes, but a solved problem stays solved.",
+ "passage": "Interviewer: This evening we welcome Salim Al Rashdi, a Grade Twelve student whose face many of you know from the TV programme Young Inventors. Salim, welcome.\nSalim: Thank you. It still feels strange to hear that introduction.\nInterviewer: You won the national round last month. What was your invention?\nSalim: A smart stick for blind people. It vibrates when it senses a hole or a step in front of the user. My grandfather is blind, so I built it for him first.\nInterviewer: How did television change your life?\nSalim: Suddenly everyone knew my name. For two weeks I could not walk to the shops without people stopping me for photographs. It was exciting, but also tiring.\nInterviewer: Did the fame change your marks?\nSalim: At first, yes, in the wrong direction. I missed ten days of school for filming, and my chemistry mark fell badly. My teachers helped me catch up with a special timetable.\nInterviewer: What happened to the smart stick?\nSalim: A company in Muscat is testing it now. If the tests go well, they will produce five hundred sticks and give thirty of them to the association for the blind for free.\nInterviewer: And your message to young inventors?\nSalim: Start with a person you love and a problem they have. Fame comes and goes, but a solved problem stays solved.",
+ "questions": [
+  {
+   "stem": "Salim won the ____________ round of the programme.",
+   "options": [
+    "school",
+    "national",
+    "regional"
+   ],
+   "answer": 1,
+   "evidence": "You won the national round last month",
+   "type": "mc"
+  },
+  {
+   "stem": "His invention helps people who are ____________.",
+   "options": [
+    "blind",
+    "deaf",
+    "elderly"
+   ],
+   "answer": 0,
+   "evidence": "A smart stick for blind people",
+   "type": "mc"
+  },
+  {
+   "stem": "He built the stick first for his ____________.",
+   "options": [
+    "teacher",
+    "father",
+    "grandfather"
+   ],
+   "answer": 2,
+   "evidence": "My grandfather is blind, so I built it for him first",
+   "type": "mc"
+  },
+  {
+   "stem": "After filming, his ____________ mark fell badly.",
+   "options": [
+    "English",
+    "chemistry",
+    "maths"
+   ],
+   "answer": 1,
+   "evidence": "my chemistry mark fell badly",
+   "type": "mc"
+  },
+  {
+   "stem": "The company will produce ____________ sticks if tests go well.",
+   "options": [
+    "one hundred",
+    "five hundred",
+    "five thousand"
+   ],
+   "answer": 1,
+   "evidence": "they will produce five hundred sticks",
+   "type": "mc"
+  },
+  {
+   "stem": "Salim says to start with a person you love and ____________.",
+   "options": [
+    "a problem they have",
+    "a famous name",
+    "a big idea"
+   ],
+   "answer": 0,
+   "evidence": "Start with a person you love and a problem they have",
+   "type": "mc"
+  },
+  {
+   "stem": "Salim enjoyed every part of being famous.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "It was exciting, but also tiring",
+   "type": "tf"
+  },
+  {
+   "stem": "His teachers helped him catch up.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "My teachers helped me catch up with a special timetable",
+   "type": "tf"
+  },
+  {
+   "stem": "The company will charge the association for all the sticks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "give thirty of them to the association for the blind for free",
+   "type": "tf"
+  },
+  {
+   "stem": "Salim believes fame stays forever.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Fame comes and goes",
+   "type": "tf"
+  }
+ ]
+}

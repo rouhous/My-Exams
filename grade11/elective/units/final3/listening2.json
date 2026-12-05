@@ -1,0 +1,106 @@
+{
+ "id": "final-11-elective-f3-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 10,
+ "script": "Part One\nMy grandmother's kitchen was my first school. Every Thursday, she made shuwa, the slow-cooked meat my family eats on special days, and I was her helper from the age of nine. My jobs were small: washing the rice, counting the cardamom pods, and watching the fire.\nWhen I turned fifteen, my grandmother said something that frightened me: \"Write it down. My hands will not always remember.\" So I bought a blue notebook and started recording everything, not only the ingredients but also her stories about each dish.\nPart Two\nThe notebook grew into a club. Six friends from school joined me, and every month we cook one old dish and record its history. We learned that shuwa was once cooked underground for two whole days, and that our grandmothers measured rice with a small tin cup, never with scales.\nLast month, our club cooked a heritage dinner for forty guests at school. My grandmother sat at the front table, and every dish card carried her name.\nWriting the notebook taught me that recipes are not instructions. They are letters from the past, and somebody in every family must promise to keep reading them.",
+ "passage": "Part One\nMy grandmother's kitchen was my first school. Every Thursday, she made shuwa, the slow-cooked meat my family eats on special days, and I was her helper from the age of nine. My jobs were small: washing the rice, counting the cardamom pods, and watching the fire.\nWhen I turned fifteen, my grandmother said something that frightened me: \"Write it down. My hands will not always remember.\" So I bought a blue notebook and started recording everything, not only the ingredients but also her stories about each dish.\nPart Two\nThe notebook grew into a club. Six friends from school joined me, and every month we cook one old dish and record its history. We learned that shuwa was once cooked underground for two whole days, and that our grandmothers measured rice with a small tin cup, never with scales.\nLast month, our club cooked a heritage dinner for forty guests at school. My grandmother sat at the front table, and every dish card carried her name.\nWriting the notebook taught me that recipes are not instructions. They are letters from the past, and somebody in every family must promise to keep reading them.",
+ "questions": [
+  {
+   "stem": "On which day did the grandmother make shuwa?",
+   "answer": "every Thursday",
+   "maxWords": 3,
+   "answers": [
+    "every Thursday",
+    "on Thursday",
+    "Thursday"
+   ],
+   "evidence": "Every Thursday, she made shuwa",
+   "type": "short"
+  },
+  {
+   "stem": "At what age did the speaker become her helper?",
+   "answer": "nine",
+   "maxWords": 2,
+   "answers": [
+    "nine",
+    "9",
+    "the age of nine"
+   ],
+   "evidence": "I was her helper from the age of nine",
+   "type": "short"
+  },
+  {
+   "stem": "What colour was the notebook?",
+   "answer": "blue",
+   "maxWords": 1,
+   "answers": [
+    "blue"
+   ],
+   "evidence": "I bought a blue notebook",
+   "type": "short"
+  },
+  {
+   "stem": "How many friends joined the club?",
+   "answer": "six",
+   "maxWords": 2,
+   "answers": [
+    "six",
+    "6"
+   ],
+   "evidence": "Six friends from school joined me",
+   "type": "short"
+  },
+  {
+   "stem": "How long was shuwa once cooked underground?",
+   "answer": "two days",
+   "maxWords": 3,
+   "answers": [
+    "two days",
+    "two whole days",
+    "for two whole days"
+   ],
+   "evidence": "shuwa was once cooked underground for two whole days",
+   "type": "short"
+  },
+  {
+   "stem": "How many guests came to the heritage dinner?",
+   "answer": "forty",
+   "maxWords": 2,
+   "answers": [
+    "forty",
+    "40"
+   ],
+   "evidence": "a heritage dinner for forty guests at school",
+   "type": "short"
+  },
+  {
+   "stem": "Complete: The grandmother measured rice with a small tin _____.",
+   "answer": "cup",
+   "maxWords": 1,
+   "evidence": "measured rice with a small tin cup",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: Every dish card at the dinner carried the grandmother's _____.",
+   "answer": "name",
+   "maxWords": 1,
+   "evidence": "every dish card carried her name",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: The speaker counted the cardamom _____.",
+   "answer": "pods",
+   "maxWords": 1,
+   "evidence": "counting the cardamom pods",
+   "type": "gap"
+  },
+  {
+   "stem": "Complete: Recipes are letters from the _____.",
+   "answer": "past",
+   "maxWords": 1,
+   "evidence": "They are letters from the past",
+   "type": "gap"
+  }
+ ]
+}

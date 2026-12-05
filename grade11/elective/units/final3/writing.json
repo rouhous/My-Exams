@@ -1,0 +1,38 @@
+{
+ "writing1": {
+  "marks": 10,
+  "prompt": "The chart shows the number of books read each month by a Grade 11 class during one term. Describe the trend, compare the numbers across the months and suggest a reason for the change. Write at least 100 words.",
+  "minWords": 100,
+  "chart": {
+   "title": "Books read by a Grade 11 class (one term)",
+   "unit": "books",
+   "categories": [
+    "September",
+    "October",
+    "November",
+    "December"
+   ],
+   "series": [
+    {
+     "label": "Books read",
+     "values": [
+      25,
+      32,
+      30,
+      45
+     ]
+    }
+   ],
+   "chartType": "column"
+  },
+  "id": "wrt1",
+  "title": "Writing 1"
+ },
+ "writing2": {
+  "marks": 10,
+  "prompt": "Write a formal email of at least 100 words to a famous chef. Invite him or her to judge your school's cooking competition, explain what the competition is about, and suggest two possible dates.",
+  "minWords": 100,
+  "id": "wrt2",
+  "title": "Writing 2"
+ }
+}
