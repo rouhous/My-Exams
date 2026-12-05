@@ -369,7 +369,17 @@
       "marks": 10,
       "minWords": 100,
       "prompt": "Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct.",
-      "grading": "teacher review"
+      "grading": "teacher review",
+      "tasks": [
+        {
+          "type": "Formal email",
+          "prompt": "Your class would like to publish a news bulletin. Write a formal email of at least 100 words to your school principal asking for permission. Explain what the bulletin will include, how often it will be published and how students will check that the information is correct."
+        },
+        {
+          "type": "Informal email",
+          "prompt": "Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct."
+        }
+      ]
     }
   }
 }

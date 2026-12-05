@@ -369,7 +369,17 @@
       "marks": 10,
       "minWords": 100,
       "prompt": "You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it.",
-      "grading": "teacher review"
+      "grading": "teacher review",
+      "tasks": [
+        {
+          "type": "Formal email",
+          "prompt": "Your school is holding an Innovation Day exhibition. Write a formal email of at least 100 words to your principal asking for space and equipment for your project. Describe the project, explain a problem you had and how you solved it, and say what you need for the day."
+        },
+        {
+          "type": "Informal email",
+          "prompt": "You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it."
+        }
+      ]
     }
   }
 }
