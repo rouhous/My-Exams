@@ -1,588 +1,596 @@
 {
- "grade": 11,
- "minutes": 150,
- "marks": 60,
- "units": [
-  {
-   "unit": 5,
-   "sections": [
+  "grade": 11,
+  "minutes": 150,
+  "marks": 60,
+  "units": [
     {
-     "key": "listening1",
-     "marks": 7,
-     "audio": "mixed-exams/audio/final-11-core-listening1.mp3",
-     "speakerGenders": {
-      "Noor": "female",
-      "Talal": "male"
-     },
-     "script": "Presenter: I am at the school innovation fair, standing next to a phone on a table. Beside it is Noor, a Grade Eleven student. Noor, what does your app do?\nNoor: It is called Path Finder. It shows tourists the small historical places in our town, not just the famous ones.\nPresenter: Small places like what?\nNoor: Old doors, traditional wells, tiny mosques. People walk past them every day and never notice them.\nPresenter: Where did the idea come from?\nNoor: From my uncle. He is a tour guide, and visitors always ask him the same question: what else is there to see?\nPresenter: So you built an app to answer it.\nNoor: With my friend Talal. He wrote the code, and I collected the information and the photographs.\nPresenter: How long did that take?\nNoor: Four months. The coding was fast, but checking the history took weeks. We asked the museum to read everything.\nPresenter: That was wise. What happens when a tourist opens the app near one of these places?\nNoor: The phone plays a one-minute recording. It tells the story of the place in English or Arabic.\nPresenter: Who recorded the voices?\nNoor: Students from our school drama club. Twelve of them. They loved doing it.\nPresenter: How many places are in the app now?\nNoor: Twenty-five. We want to reach forty by the end of the year.\nPresenter: And is the app free?\nNoor: Completely free. We won a small prize from the wilayat, and that paid for the internet costs.\nPresenter: What was the hardest part of the project?\nNoor: Believing that people would care. But three hundred people downloaded it in the first week.\nPresenter: What is next for Path Finder?\nNoor: Walking routes for families, with questions for children to answer along the way.\nPresenter: Noor, thank you. Good luck at the national competition in Muscat.\nNoor: Thank you. That is next month, and we are nervous already!",
-     "questions": [
-      {
-       "stem": "Noor's app shows tourists ____________.",
-       "options": [
-        "famous restaurants",
-        "small historical places",
-        "hotel prices"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "It shows tourists the small historical places in our town, not just the famous ones."
-      },
-      {
-       "stem": "The idea for the app came from Noor's ____________.",
-       "options": [
-        "teacher",
-        "uncle",
-        "friend"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "From my uncle. He is a tour guide"
-      },
-      {
-       "stem": "Talal's job in the project was ____________.",
-       "options": [
-        "writing the code",
-        "taking photographs",
-        "collecting information"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "He wrote the code, and I collected the information and the photographs."
-      },
-      {
-       "stem": "The whole project took ____________.",
-       "options": [
-        "one month",
-        "four months",
-        "a year"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "Four months. The coding was fast, but checking the history took weeks."
-      },
-      {
-       "stem": "Near a historical place, the phone plays ____________.",
-       "options": [
-        "a song",
-        "a one-minute recording",
-        "an advertisement"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "The phone plays a one-minute recording. It tells the story of the place in English or Arabic."
-      },
-      {
-       "stem": "The voices in the app belong to ____________.",
-       "options": [
-        "students from the drama club",
-        "tour guides",
-        "museum workers"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "Students from our school drama club. Twelve of them."
-      },
-      {
-       "stem": "The app has ____________ places now.",
-       "options": [
-        "twelve",
-        "twenty-five",
-        "forty"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "Twenty-five. We want to reach forty by the end of the year."
-      }
-     ]
-    },
-    {
-     "key": "listening2",
-     "marks": 8,
-     "audio": "mixed-exams/audio/final-11-core-listening2-p2.mp3",
-     "script": "Part One\nMy name is Huda. Last month, our English teacher asked our class a simple question: should students use phones in class? Instead of giving us her answer, she asked us to organise a formal debate, and that is when the real learning started.\nFirst, we chose two teams of four speakers. I was the leader of the team against phones in class, although honestly, I love my phone. My friend Salim led the other team. We agreed on the rules together: each speaker had two minutes, nobody could interrupt, and every fact needed a source.\nPreparing was harder than the debate itself. Our team read studies about attention and sleep. We learned that students check their phones about eighty times a day, and that after checking a message, the brain needs several minutes to return to deep work. Salim's team found good arguments too: phones can translate words, film experiments, and connect us with students in other countries.\nPart Two\nOn the day of the debate, the whole class listened quietly, which surprised us. Then everyone voted. Salim's team won by two votes, and my team applauded them, because their final speaker was excellent.\nBut here is the interesting part. After the debate, our class wrote its own phone rules together. We keep phones in our bags during lessons, but we may use them in the last ten minutes for classwork, if the teacher agrees. Nobody is angry, because the rules were not given to us. We made them ourselves. Our teacher says this is what communication really means: not winning, but listening, and then deciding together.",
-     "questions": [
-      {
-       "stem": "What question did the teacher ask the class?",
-       "answer": "should students use phones in class",
-       "maxWords": 6,
-       "kind": "short",
-       "answers": [
-        "should students use phones in class",
-        "should students use phones in class?"
-       ],
-       "evidence": "should students use phones in class?"
-      },
-      {
-       "stem": "Which side did Huda lead?",
-       "answer": "against phones",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "against phones",
-        "the team against phones",
-        "against phones in class"
-       ],
-       "evidence": "I was the leader of the team against phones in class"
-      },
-      {
-       "stem": "How many times a day do students check their phones?",
-       "answer": "about 80 times",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "about 80 times",
-        "about eighty times",
-        "80",
-        "eighty times"
-       ],
-       "evidence": "students check their phones about eighty times a day"
-      },
-      {
-       "stem": "Who won the debate?",
-       "answer": "Salim's team",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "Salim's team",
-        "Salim's team won"
-       ],
-       "evidence": "Salim's team won by two votes"
-      },
-      {
-       "stem": "The teacher gave the class their answer about phones.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "Instead of giving us her answer, she asked us to organise a formal debate"
-      },
-      {
-       "stem": "Each speaker in the debate had two minutes.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "each speaker had two minutes, nobody could interrupt"
-      },
-      {
-       "stem": "Huda's team won the vote.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "Salim's team won by two votes"
-      },
-      {
-       "stem": "Students may use phones in the last ten minutes if the teacher agrees.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "we may use them in the last ten minutes for classwork, if the teacher agrees"
-      }
-     ]
-    },
-    {
-     "key": "grammar",
-     "marks": 5,
-     "questions": [
-      {
-       "stem": "Amina: I _____ an email when the lights went out.",
-       "options": [
-        "was writing",
-        "wrote"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "ruleAr": "نستخدم الماضي المستمر (was writing) لفعل طويل قطعه فعل قصير (went out).",
-       "category": "grammar"
-      },
-      {
-       "stem": "Bilal: _____ you ever visited the Science Centre?",
-       "options": [
-        "Have",
-        "Did"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "ruleAr": "مع ever نستخدم المضارع التام: Have you ever visited.",
-       "category": "grammar"
-      },
-      {
-       "stem": "The competition _____ announced yesterday.",
-       "options": [
-        "was",
-        "is"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "ruleAr": "نستخدم المبني للمجهول في الماضي: was announced، و yesterday تدل على الماضي.",
-       "category": "grammar"
-      },
-      {
-       "stem": "You _____ speak loudly in the library.",
-       "options": [
-        "must not",
-        "do not"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "ruleAr": "must not تعني ممنوع: You must not speak loudly.",
-       "category": "grammar"
-      },
-      {
-       "stem": "If it rains tomorrow, we _____ inside.",
-       "options": [
-        "will stay",
-        "would stay"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "ruleAr": "في الشرطية الأولى: If + مضارع بسيط، وفي الجملة الثانية will + المصدر: will stay.",
-       "category": "grammar"
-      }
-     ]
-    },
-    {
-     "key": "vocabulary",
-     "marks": 5,
-     "questions": [
-      {
-       "stem": "The head teacher will _____ the winner's name at the morning assembly.",
-       "options": [
-        "announce",
-        "hide",
-        "repeat"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "meaningAr": "يعلن",
-       "explanationAr": "announce تعني يعلن رسمياً: announce the winner's name.",
-       "category": "vocabulary"
-      },
-      {
-       "stem": "Reading before sleep is a healthy _____ for teenagers.",
-       "options": [
-        "habit",
-        "accident",
-        "mistake"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "meaningAr": "عادة",
-       "explanationAr": "habit تعني عادة يومية: a healthy habit.",
-       "category": "vocabulary"
-      },
-      {
-       "stem": "The tour includes all the famous _____ in the old city.",
-       "options": [
-        "prices",
-        "sights",
-        "mistakes"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "meaningAr": "المعالم",
-       "explanationAr": "sights تعني المعالم السياحية: the famous sights.",
-       "category": "vocabulary"
-      },
-      {
-       "stem": "A solar _____ on the roof charges the school's tablets.",
-       "options": [
-        "device",
-        "novel",
-        "letter"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "meaningAr": "جهاز",
-       "explanationAr": "device تعني جهاز: a solar device.",
-       "category": "vocabulary"
-      },
-      {
-       "stem": "My adviser gave me useful _____ about choosing my courses.",
-       "options": [
-        "advice",
-        "advise",
-        "adviser"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "meaningAr": "نصيحة",
-       "explanationAr": "advice اسم غير معدود يعني نصيحة، أما advise فهي فعل.",
-       "category": "vocabulary"
-      }
-     ]
-    },
-    {
-     "key": "reading1",
-     "marks": 5,
-     "questions": [
-      {
-       "stem": "The photography course is for beginners.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "kind": "tf",
-       "evidence": "a four-week course for beginners",
-       "passage": "Notice: The school photography club starts a four-week course for beginners on Monday. Bring any camera or phone with a camera. We meet in Room 14 at 2 o'clock. No experience needed."
-      },
-      {
-       "stem": "Khalid will arrive before six.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "I will not be home before six",
-       "passage": "Hi Khalid, the bus was late again, so I will not be home before six. Please start your homework without me, and leave your maths book on the table. Mum"
-      },
-      {
-       "stem": "Students must return the questionnaires on Friday.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "Please return the questionnaire by Thursday morning.",
-       "passage": "Class reminder: Our class is doing a survey about sleep habits. Answer the ten questions honestly. You do not need to write your name. Please return the questionnaire by Thursday morning."
-      },
-      {
-       "stem": "The museum trip costs fifteen rials.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "The trip is free",
-       "passage": "Dear parents, our Grade 11 trip to the National Museum is on Tuesday, 14 May. The bus leaves school at 8.00 and returns at 2.30. The trip is free, but students should bring five rials for lunch and a bottle of water."
-      },
-      {
-       "stem": "The invention club wants old phones.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "kind": "tf",
-       "evidence": "Do you have an old phone that does not work?",
-       "passage": "Message from the invention club: Do you have an old phone that does not work? Bring it to our workshop on Wednesday. We will open the phones safely and use the parts for our engineering projects."
-      }
-     ]
-    },
-    {
-     "key": "reading2",
-     "marks": 7,
-     "passage": "Should schools teach students how to be good tourists?\n\nEvery year, millions of people travel, and many of them are young. Supporters of tourism education say that schools should prepare students for this. A good tourist, they argue, is not born but made. Students who learn to respect local customs, to dress appropriately and to ask before taking photographs will be welcome wherever they go. In Oman, where tourism is growing fast, these students may also become the guides and hotel managers of the future. Teaching tourism, supporters say, is teaching both manners and a career.\n\nOthers disagree. Schools already ask a great deal from teenagers, they say, and the timetable is full of important subjects. Tourism is something families can teach on real trips, not something that belongs in a classroom. A lesson about a beach in Salalah is no replacement for standing on that beach. These critics also worry that learning about tourism will simply encourage students to travel more, and travel has environmental costs.\n\nThere is a third view. Some teachers suggest that tourism should not be a subject but a thread running through other subjects. Geography lessons can study how visitors change a coastline. English lessons can practise the language of hotels and airports. History lessons can ask what tourists should learn about a country's past.\n\nThe debate continues, but one thing is certain: the students sitting in today's classrooms are the travellers of tomorrow. How they travel will shape the places they visit, for better or for worse.",
-     "questions": [
-      {
-       "stem": "Supporters of tourism education say a good tourist ____________.",
-       "options": [
-        "is born that way",
-        "can be made through learning",
-        "travels more than others"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "A good tourist, they argue, is not born but made."
-      },
-      {
-       "stem": "In Oman, students who learn about tourism may become ____________.",
-       "options": [
-        "guides and hotel managers",
-        "pilots",
-        "English teachers"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "these students may also become the guides and hotel managers of the future."
-      },
-      {
-       "stem": "Critics say tourism can be taught by ____________.",
-       "options": [
-        "geography teachers",
-        "families on real trips",
-        "hotel managers"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "Tourism is something families can teach on real trips"
-      },
-      {
-       "stem": "Critics worry that tourism lessons will make students ____________.",
-       "options": [
-        "travel more",
-        "study less",
-        "spend less"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "learning about tourism will simply encourage students to travel more"
-      },
-      {
-       "stem": "The third view suggests tourism should be ____________.",
-       "options": [
-        "a separate subject",
-        "removed from schools",
-        "part of other subjects"
-       ],
-       "answer": 2,
-       "kind": "mc",
-       "evidence": "tourism should not be a subject but a thread running through other subjects"
-      },
-      {
-       "stem": "In the third view, geography lessons can study how visitors change ____________.",
-       "options": [
-        "a coastline",
-        "a language",
-        "a hotel"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "Geography lessons can study how visitors change a coastline."
-      },
-      {
-       "stem": "The writer says today's students are the ____________ of tomorrow.",
-       "options": [
-        "teachers",
-        "travellers",
-        "managers"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "the students sitting in today's classrooms are the travellers of tomorrow."
-      }
-     ]
-    },
-    {
-     "key": "reading3",
-     "marks": 8,
-     "passage": "Faris had a problem that nobody else seemed to notice. The school garden had two large water tanks, and every few weeks one of them overflowed. Water ran across the playground for hours before anyone saw it. \"We are wasting water and nobody knows,\" he told his friend Salim. \"There must be a way to know earlier.\"\n\nFaris was not an engineer, but he was curious. In the school workshop, he found a float from an old aquarium, a small bell, and some wire. His plan was simple: when the water reached the top of the tank, the float would rise, close a circuit, and ring the bell in the caretaker's room.\n\nThe first test was a failure. The bell rang all night because the float was too sensitive, and the caretaker was not amused. The second design failed too: this time the float never moved at all. Faris's teacher, Mrs Huda, watched him quietly for a week and then said only one sentence: \"Every inventor keeps a notebook of failures.\"\n\nSo Faris started a notebook. Test three: float too heavy. Test four: wire too short. On test seven, the bell rang exactly once, at exactly the right moment, and the caretaker smiled for the first time. The school asked Faris to build a second alarm for the other tank, and a local engineer visited to see his design.\n\nAt the end of the year, Faris showed his notebook at the science fair. It had forty-three pages of failures and one page of success. A younger student asked him if he had ever wanted to stop. \"Only every day,\" Faris laughed. \"But the problem was real, and real problems do not solve themselves.\" The school garden has not flooded since.",
-     "questions": [
-      {
-       "stem": "What happened every few weeks in the school garden?",
-       "answer": "a water tank overflowed",
-       "maxWords": 5,
-       "kind": "short",
-       "answers": [
-        "a water tank overflowed",
-        "one of the tanks overflowed",
-        "a tank overflowed"
-       ],
-       "evidence": "every few weeks one of them overflowed"
-      },
-      {
-       "stem": "Where did Faris find the float?",
-       "answer": "in the school workshop",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "in the school workshop",
-        "the school workshop"
-       ],
-       "evidence": "In the school workshop, he found a float from an old aquarium"
-      },
-      {
-       "stem": "What rang in the caretaker's room?",
-       "answer": "a bell",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "a bell",
-        "a small bell"
-       ],
-       "evidence": "close a circuit, and ring the bell in the caretaker's room."
-      },
-      {
-       "stem": "Which test finally worked?",
-       "answer": "test seven",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "test seven",
-        "the seventh test",
-        "seven"
-       ],
-       "evidence": "On test seven, the bell rang exactly once"
-      },
-      {
-       "stem": "The first design failed because the float was too sensitive.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 0,
-       "kind": "mc",
-       "evidence": "The bell rang all night because the float was too sensitive"
-      },
-      {
-       "stem": "Mrs Huda told Faris that inventors should forget their failures.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "Every inventor keeps a notebook of failures."
-      },
-      {
-       "stem": "The notebook had forty-three pages of success.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "It had forty-three pages of failures and one page of success."
-      },
-      {
-       "stem": "The garden has flooded many times since the alarm was built.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "mc",
-       "evidence": "The school garden has not flooded since."
-      }
-     ]
-    },
-    {
-     "key": "writing1",
-     "marks": 5,
-     "prompt": "Write an informative text of at least 85 words about how tourists can respect the places they visit. Give two clear examples and finish with a conclusion.",
-     "minWords": 85
-    },
-    {
-     "key": "writing2",
-     "marks": 10,
-     "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works.",
-     "minWords": 100,
-     "tasks": [
-      {
-       "type": "Formal email",
-       "prompt": "Your class wants to ask the school council to give students more say in school decisions. Write a formal email of at least 100 words to the head of the school council, Mrs Salma. Explain how your class discusses problems and agrees on rules, suggest how students could take part in decisions and say why this would help the school."
-      },
-      {
-       "type": "Informal email",
-       "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works."
-      }
-     ]
+      "unit": 5,
+      "sections": [
+        {
+          "key": "listening1",
+          "marks": 7,
+          "audio": "mixed-exams/audio/final-11-core-listening1.mp3",
+          "speakerGenders": {
+            "Noor": "female",
+            "Talal": "male"
+          },
+          "script": "Presenter: I am at the school innovation fair, standing next to a phone on a table. Beside it is Noor, a Grade Eleven student. Noor, what does your app do?\nNoor: It is called Path Finder. It shows tourists the small historical places in our town, not just the famous ones.\nPresenter: Small places like what?\nNoor: Old doors, traditional wells, tiny mosques. People walk past them every day and never notice them.\nPresenter: Where did the idea come from?\nNoor: From my uncle. He is a tour guide, and visitors always ask him the same question: what else is there to see?\nPresenter: So you built an app to answer it.\nNoor: With my friend Talal. He wrote the code, and I collected the information and the photographs.\nPresenter: How long did that take?\nNoor: Four months. The coding was fast, but checking the history took weeks. We asked the museum to read everything.\nPresenter: That was wise. What happens when a tourist opens the app near one of these places?\nNoor: The phone plays a one-minute recording. It tells the story of the place in English or Arabic.\nPresenter: Who recorded the voices?\nNoor: Students from our school drama club. Twelve of them. They loved doing it.\nPresenter: How many places are in the app now?\nNoor: Twenty-five. We want to reach forty by the end of the year.\nPresenter: And is the app free?\nNoor: Completely free. We won a small prize from the wilayat, and that paid for the internet costs.\nPresenter: What was the hardest part of the project?\nNoor: Believing that people would care. But three hundred people downloaded it in the first week.\nPresenter: What is next for Path Finder?\nNoor: Walking routes for families, with questions for children to answer along the way.\nPresenter: Noor, thank you. Good luck at the national competition in Muscat.\nNoor: Thank you. That is next month, and we are nervous already!",
+          "questions": [
+            {
+              "stem": "Noor's app shows tourists ____________.",
+              "options": [
+                "famous restaurants",
+                "small historical places",
+                "hotel prices"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "It shows tourists the small historical places in our town, not just the famous ones."
+            },
+            {
+              "stem": "The idea for the app came from Noor's ____________.",
+              "options": [
+                "teacher",
+                "uncle",
+                "friend"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "From my uncle. He is a tour guide"
+            },
+            {
+              "stem": "Talal's job in the project was ____________.",
+              "options": [
+                "writing the code",
+                "taking photographs",
+                "collecting information"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "He wrote the code, and I collected the information and the photographs."
+            },
+            {
+              "stem": "The whole project took ____________.",
+              "options": [
+                "one month",
+                "four months",
+                "a year"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "Four months. The coding was fast, but checking the history took weeks."
+            },
+            {
+              "stem": "Near a historical place, the phone plays ____________.",
+              "options": [
+                "a song",
+                "a one-minute recording",
+                "an advertisement"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "The phone plays a one-minute recording. It tells the story of the place in English or Arabic."
+            },
+            {
+              "stem": "The voices in the app belong to ____________.",
+              "options": [
+                "students from the drama club",
+                "tour guides",
+                "museum workers"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "Students from our school drama club. Twelve of them."
+            },
+            {
+              "stem": "The app has ____________ places now.",
+              "options": [
+                "twelve",
+                "twenty-five",
+                "forty"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "Twenty-five. We want to reach forty by the end of the year."
+            }
+          ]
+        },
+        {
+          "key": "listening2",
+          "marks": 8,
+          "audio": "mixed-exams/audio/final-11-core-listening2-p2.mp3",
+          "script": "Part One\nMy name is Huda. Last month, our English teacher asked our class a simple question: should students use phones in class? Instead of giving us her answer, she asked us to organise a formal debate, and that is when the real learning started.\nFirst, we chose two teams of four speakers. I was the leader of the team against phones in class, although honestly, I love my phone. My friend Salim led the other team. We agreed on the rules together: each speaker had two minutes, nobody could interrupt, and every fact needed a source.\nPreparing was harder than the debate itself. Our team read studies about attention and sleep. We learned that students check their phones about eighty times a day, and that after checking a message, the brain needs several minutes to return to deep work. Salim's team found good arguments too: phones can translate words, film experiments, and connect us with students in other countries.\nPart Two\nOn the day of the debate, the whole class listened quietly, which surprised us. Then everyone voted. Salim's team won by two votes, and my team applauded them, because their final speaker was excellent.\nBut here is the interesting part. After the debate, our class wrote its own phone rules together. We keep phones in our bags during lessons, but we may use them in the last ten minutes for classwork, if the teacher agrees. Nobody is angry, because the rules were not given to us. We made them ourselves. Our teacher says this is what communication really means: not winning, but listening, and then deciding together.",
+          "questions": [
+            {
+              "stem": "What question did the teacher ask the class?",
+              "answer": "should students use phones in class",
+              "maxWords": 6,
+              "kind": "short",
+              "answers": [
+                "should students use phones in class",
+                "should students use phones in class?"
+              ],
+              "evidence": "should students use phones in class?"
+            },
+            {
+              "stem": "What did the teacher do about the question on phones?",
+              "options": [
+                "She gave the class her answer",
+                "She asked them to organise a formal debate",
+                "She asked the head teacher"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "Instead of giving us her answer, she asked us to organise a formal debate"
+            },
+            {
+              "stem": "Which side did Huda lead?",
+              "answer": "against phones",
+              "maxWords": 4,
+              "kind": "short",
+              "answers": [
+                "against phones",
+                "the team against phones",
+                "against phones in class"
+              ],
+              "evidence": "I was the leader of the team against phones in class"
+            },
+            {
+              "stem": "How long did each speaker have in the debate?",
+              "options": [
+                "One minute",
+                "Two minutes",
+                "Five minutes"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "each speaker had two minutes, nobody could interrupt"
+            },
+            {
+              "stem": "How many times a day do students check their phones?",
+              "answer": "about 80 times",
+              "maxWords": 4,
+              "kind": "short",
+              "answers": [
+                "about 80 times",
+                "about eighty times",
+                "80",
+                "eighty times"
+              ],
+              "evidence": "students check their phones about eighty times a day"
+            },
+            {
+              "stem": "Who won the debate?",
+              "answer": "Salim's team",
+              "maxWords": 4,
+              "kind": "short",
+              "answers": [
+                "Salim's team",
+                "Salim's team won"
+              ],
+              "evidence": "Salim's team won by two votes"
+            },
+            {
+              "stem": "Which team won the vote?",
+              "options": [
+                "Huda's team",
+                "Nobody's team, it was a draw",
+                "Salim's team"
+              ],
+              "answer": 2,
+              "kind": "mc",
+              "evidence": "Salim's team won by two votes"
+            },
+            {
+              "stem": "When may students use phones now?",
+              "options": [
+                "In the last ten minutes, if the teacher agrees",
+                "During breaks only",
+                "Never in class"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "we may use them in the last ten minutes for classwork, if the teacher agrees"
+            }
+          ]
+        },
+        {
+          "key": "grammar",
+          "marks": 5,
+          "questions": [
+            {
+              "stem": "Amina: I _____ an email when the lights went out.",
+              "options": [
+                "was writing",
+                "wrote"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "ruleAr": "نستخدم الماضي المستمر (was writing) لفعل طويل قطعه فعل قصير (went out).",
+              "category": "grammar"
+            },
+            {
+              "stem": "Bilal: _____ you ever visited the Science Centre?",
+              "options": [
+                "Have",
+                "Did"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "ruleAr": "مع ever نستخدم المضارع التام: Have you ever visited.",
+              "category": "grammar"
+            },
+            {
+              "stem": "The competition _____ announced yesterday.",
+              "options": [
+                "was",
+                "is"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "ruleAr": "نستخدم المبني للمجهول في الماضي: was announced، و yesterday تدل على الماضي.",
+              "category": "grammar"
+            },
+            {
+              "stem": "You _____ speak loudly in the library.",
+              "options": [
+                "must not",
+                "do not"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "ruleAr": "must not تعني ممنوع: You must not speak loudly.",
+              "category": "grammar"
+            },
+            {
+              "stem": "If it rains tomorrow, we _____ inside.",
+              "options": [
+                "will stay",
+                "would stay"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "ruleAr": "في الشرطية الأولى: If + مضارع بسيط، وفي الجملة الثانية will + المصدر: will stay.",
+              "category": "grammar"
+            }
+          ]
+        },
+        {
+          "key": "vocabulary",
+          "marks": 5,
+          "questions": [
+            {
+              "stem": "The head teacher will _____ the winner's name at the morning assembly.",
+              "options": [
+                "announce",
+                "hide",
+                "repeat"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "meaningAr": "يعلن",
+              "explanationAr": "announce تعني يعلن رسمياً: announce the winner's name.",
+              "category": "vocabulary"
+            },
+            {
+              "stem": "Reading before sleep is a healthy _____ for teenagers.",
+              "options": [
+                "habit",
+                "accident",
+                "mistake"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "meaningAr": "عادة",
+              "explanationAr": "habit تعني عادة يومية: a healthy habit.",
+              "category": "vocabulary"
+            },
+            {
+              "stem": "The tour includes all the famous _____ in the old city.",
+              "options": [
+                "prices",
+                "sights",
+                "mistakes"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "meaningAr": "المعالم",
+              "explanationAr": "sights تعني المعالم السياحية: the famous sights.",
+              "category": "vocabulary"
+            },
+            {
+              "stem": "A solar _____ on the roof charges the school's tablets.",
+              "options": [
+                "device",
+                "novel",
+                "letter"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "meaningAr": "جهاز",
+              "explanationAr": "device تعني جهاز: a solar device.",
+              "category": "vocabulary"
+            },
+            {
+              "stem": "My adviser gave me useful _____ about choosing my courses.",
+              "options": [
+                "advice",
+                "advise",
+                "adviser"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "meaningAr": "نصيحة",
+              "explanationAr": "advice اسم غير معدود يعني نصيحة، أما advise فهي فعل.",
+              "category": "vocabulary"
+            }
+          ]
+        },
+        {
+          "key": "reading1",
+          "marks": 5,
+          "questions": [
+            {
+              "stem": "The photography course is for beginners.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "kind": "tf",
+              "evidence": "a four-week course for beginners",
+              "passage": "Notice: The school photography club starts a four-week course for beginners on Monday. Bring any camera or phone with a camera. We meet in Room 14 at 2 o'clock. No experience needed."
+            },
+            {
+              "stem": "Khalid will arrive before six.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "kind": "tf",
+              "evidence": "I will not be home before six",
+              "passage": "Hi Khalid, the bus was late again, so I will not be home before six. Please start your homework without me, and leave your maths book on the table. Mum"
+            },
+            {
+              "stem": "Students must return the questionnaires on Friday.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "kind": "tf",
+              "evidence": "Please return the questionnaire by Thursday morning.",
+              "passage": "Class reminder: Our class is doing a survey about sleep habits. Answer the ten questions honestly. You do not need to write your name. Please return the questionnaire by Thursday morning."
+            },
+            {
+              "stem": "The museum trip costs fifteen rials.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "kind": "tf",
+              "evidence": "The trip is free",
+              "passage": "Dear parents, our Grade 11 trip to the National Museum is on Tuesday, 14 May. The bus leaves school at 8.00 and returns at 2.30. The trip is free, but students should bring five rials for lunch and a bottle of water."
+            },
+            {
+              "stem": "The invention club wants old phones.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "kind": "tf",
+              "evidence": "Do you have an old phone that does not work?",
+              "passage": "Message from the invention club: Do you have an old phone that does not work? Bring it to our workshop on Wednesday. We will open the phones safely and use the parts for our engineering projects."
+            }
+          ]
+        },
+        {
+          "key": "reading2",
+          "marks": 7,
+          "passage": "Should schools teach students how to be good tourists?\n\nEvery year, millions of people travel, and many of them are young. Supporters of tourism education say that schools should prepare students for this. A good tourist, they argue, is not born but made. Students who learn to respect local customs, to dress appropriately and to ask before taking photographs will be welcome wherever they go. In Oman, where tourism is growing fast, these students may also become the guides and hotel managers of the future. Teaching tourism, supporters say, is teaching both manners and a career.\n\nOthers disagree. Schools already ask a great deal from teenagers, they say, and the timetable is full of important subjects. Tourism is something families can teach on real trips, not something that belongs in a classroom. A lesson about a beach in Salalah is no replacement for standing on that beach. These critics also worry that learning about tourism will simply encourage students to travel more, and travel has environmental costs.\n\nThere is a third view. Some teachers suggest that tourism should not be a subject but a thread running through other subjects. Geography lessons can study how visitors change a coastline. English lessons can practise the language of hotels and airports. History lessons can ask what tourists should learn about a country's past.\n\nThe debate continues, but one thing is certain: the students sitting in today's classrooms are the travellers of tomorrow. How they travel will shape the places they visit, for better or for worse.",
+          "questions": [
+            {
+              "stem": "Supporters of tourism education say a good tourist ____________.",
+              "options": [
+                "is born that way",
+                "can be made through learning",
+                "travels more than others"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "A good tourist, they argue, is not born but made."
+            },
+            {
+              "stem": "In Oman, students who learn about tourism may become ____________.",
+              "options": [
+                "guides and hotel managers",
+                "pilots",
+                "English teachers"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "these students may also become the guides and hotel managers of the future."
+            },
+            {
+              "stem": "Critics say tourism can be taught by ____________.",
+              "options": [
+                "geography teachers",
+                "families on real trips",
+                "hotel managers"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "Tourism is something families can teach on real trips"
+            },
+            {
+              "stem": "Critics worry that tourism lessons will make students ____________.",
+              "options": [
+                "travel more",
+                "study less",
+                "spend less"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "learning about tourism will simply encourage students to travel more"
+            },
+            {
+              "stem": "The third view suggests tourism should be ____________.",
+              "options": [
+                "a separate subject",
+                "removed from schools",
+                "part of other subjects"
+              ],
+              "answer": 2,
+              "kind": "mc",
+              "evidence": "tourism should not be a subject but a thread running through other subjects"
+            },
+            {
+              "stem": "In the third view, geography lessons can study how visitors change ____________.",
+              "options": [
+                "a coastline",
+                "a language",
+                "a hotel"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "Geography lessons can study how visitors change a coastline."
+            },
+            {
+              "stem": "The writer says today's students are the ____________ of tomorrow.",
+              "options": [
+                "teachers",
+                "travellers",
+                "managers"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "the students sitting in today's classrooms are the travellers of tomorrow."
+            }
+          ]
+        },
+        {
+          "key": "reading3",
+          "marks": 8,
+          "passage": "Faris had a problem that nobody else seemed to notice. The school garden had two large water tanks, and every few weeks one of them overflowed. Water ran across the playground for hours before anyone saw it. \"We are wasting water and nobody knows,\" he told his friend Salim. \"There must be a way to know earlier.\"\n\nFaris was not an engineer, but he was curious. In the school workshop, he found a float from an old aquarium, a small bell, and some wire. His plan was simple: when the water reached the top of the tank, the float would rise, close a circuit, and ring the bell in the caretaker's room.\n\nThe first test was a failure. The bell rang all night because the float was too sensitive, and the caretaker was not amused. The second design failed too: this time the float never moved at all. Faris's teacher, Mrs Huda, watched him quietly for a week and then said only one sentence: \"Every inventor keeps a notebook of failures.\"\n\nSo Faris started a notebook. Test three: float too heavy. Test four: wire too short. On test seven, the bell rang exactly once, at exactly the right moment, and the caretaker smiled for the first time. The school asked Faris to build a second alarm for the other tank, and a local engineer visited to see his design.\n\nAt the end of the year, Faris showed his notebook at the science fair. It had forty-three pages of failures and one page of success. A younger student asked him if he had ever wanted to stop. \"Only every day,\" Faris laughed. \"But the problem was real, and real problems do not solve themselves.\" The school garden has not flooded since.",
+          "questions": [
+            {
+              "stem": "What happened every few weeks in the school garden?",
+              "answer": "a water tank overflowed",
+              "maxWords": 5,
+              "kind": "short",
+              "answers": [
+                "a water tank overflowed",
+                "one of the tanks overflowed",
+                "a tank overflowed"
+              ],
+              "evidence": "every few weeks one of them overflowed"
+            },
+            {
+              "stem": "Where did Faris find the float?",
+              "answer": "in the school workshop",
+              "maxWords": 4,
+              "kind": "short",
+              "answers": [
+                "in the school workshop",
+                "the school workshop"
+              ],
+              "evidence": "In the school workshop, he found a float from an old aquarium"
+            },
+            {
+              "stem": "What rang in the caretaker's room?",
+              "answer": "a bell",
+              "maxWords": 4,
+              "kind": "short",
+              "answers": [
+                "a bell",
+                "a small bell"
+              ],
+              "evidence": "close a circuit, and ring the bell in the caretaker's room."
+            },
+            {
+              "stem": "Which test finally worked?",
+              "answer": "test seven",
+              "maxWords": 4,
+              "kind": "short",
+              "answers": [
+                "test seven",
+                "the seventh test",
+                "seven"
+              ],
+              "evidence": "On test seven, the bell rang exactly once"
+            },
+            {
+              "stem": "Why did the first design fail?",
+              "options": [
+                "The float was too sensitive",
+                "The battery was empty",
+                "The pipe was blocked"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "The bell rang all night because the float was too sensitive"
+            },
+            {
+              "stem": "What did Mrs Huda say every inventor keeps?",
+              "options": [
+                "A list of friends",
+                "A notebook of failures",
+                "A photo of the first prize"
+              ],
+              "answer": 1,
+              "kind": "mc",
+              "evidence": "Every inventor keeps a notebook of failures."
+            },
+            {
+              "stem": "What did the notebook have?",
+              "options": [
+                "Forty-three pages of success",
+                "Forty-three pages of drawings",
+                "Forty-three pages of failures and one page of success"
+              ],
+              "answer": 2,
+              "kind": "mc",
+              "evidence": "It had forty-three pages of failures and one page of success."
+            },
+            {
+              "stem": "What has happened to the school garden since the alarm was built?",
+              "options": [
+                "It has not flooded",
+                "It has flooded many times",
+                "It has flooded once"
+              ],
+              "answer": 0,
+              "kind": "mc",
+              "evidence": "The school garden has not flooded since."
+            }
+          ]
+        },
+        {
+          "key": "writing1",
+          "marks": 5,
+          "prompt": "Write an informative text of at least 85 words about how tourists can respect the places they visit. Give two clear examples and finish with a conclusion.",
+          "minWords": 85
+        },
+        {
+          "key": "writing2",
+          "marks": 10,
+          "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works.",
+          "minWords": 100,
+          "tasks": [
+            {
+              "type": "Formal email",
+              "prompt": "Your class wants to ask the school council to give students more say in school decisions. Write a formal email of at least 100 words to the head of the school council, Mrs Salma. Explain how your class discusses problems and agrees on rules, suggest how students could take part in decisions and say why this would help the school."
+            },
+            {
+              "type": "Informal email",
+              "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
