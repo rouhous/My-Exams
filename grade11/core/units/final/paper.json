@@ -1,427 +1,431 @@
 {
- "id": "final-11-core-comprehensive",
- "grade": 11,
- "durationMinutes": 150,
- "marks": 60,
- "status": "final_all_new",
- "sections": {
-  "vcb": {
-   "title": "Vocabulary cloze",
-   "marks": 5,
-   "passage": "Our school is holding a reading competition. The head teacher will (1) _____ the winner's name at the morning assembly. Reading before sleep is a healthy (2) _____ for teenagers, so the club meets every evening. Last week the club went on a tour that included all the famous (3) _____ in the old city. A solar (4) _____ on the roof charges the library's tablets. Before I chose my books, my adviser gave me useful (5) _____ about what to read.",
-   "questions": [
-    {
-     "stem": "Gap 1",
-     "options": [
-      "announce",
-      "hide",
-      "repeat"
-     ],
-     "answer": 0,
-     "meaningAr": "يعلن",
-     "explanationAr": "announce تعني يعلن رسمياً: announce the winner's name.",
-     "category": "vocabulary",
-     "type": "mc"
+  "id": "final-11-core-comprehensive",
+  "grade": 11,
+  "durationMinutes": 150,
+  "marks": 60,
+  "status": "final_all_new",
+  "sections": {
+    "vcb": {
+      "title": "Vocabulary cloze",
+      "marks": 5,
+      "passage": "Our school is holding a reading competition. The head teacher will (1) _____ the winner's name at the morning assembly. Reading before sleep is a healthy (2) _____ for teenagers, so the club meets every evening. Last week the club went on a tour that included all the famous (3) _____ in the old city. A solar (4) _____ on the roof charges the library's tablets. Before I chose my books, my adviser gave me useful (5) _____ about what to read.",
+      "questions": [
+        {
+          "stem": "Gap 1",
+          "options": [
+            "announce",
+            "hide",
+            "repeat"
+          ],
+          "answer": 0,
+          "meaningAr": "يعلن",
+          "explanationAr": "announce تعني يعلن رسمياً: announce the winner's name.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 2",
+          "options": [
+            "habit",
+            "accident",
+            "mistake"
+          ],
+          "answer": 0,
+          "meaningAr": "عادة",
+          "explanationAr": "habit تعني عادة يومية: a healthy habit.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 3",
+          "options": [
+            "prices",
+            "sights",
+            "mistakes"
+          ],
+          "answer": 1,
+          "meaningAr": "المعالم",
+          "explanationAr": "sights تعني المعالم السياحية: the famous sights.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 4",
+          "options": [
+            "device",
+            "novel",
+            "letter"
+          ],
+          "answer": 0,
+          "meaningAr": "جهاز",
+          "explanationAr": "device تعني جهاز: a solar device.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 5",
+          "options": [
+            "advice",
+            "advise",
+            "adviser"
+          ],
+          "answer": 0,
+          "meaningAr": "نصيحة",
+          "explanationAr": "advice اسم غير معدود يعني نصيحة، أما advise فهي فعل.",
+          "category": "vocabulary",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 2",
-     "options": [
-      "habit",
-      "accident",
-      "mistake"
-     ],
-     "answer": 0,
-     "meaningAr": "عادة",
-     "explanationAr": "habit تعني عادة يومية: a healthy habit.",
-     "category": "vocabulary",
-     "type": "mc"
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Amina: I (1) _____ an email when the lights went out.\nBilal: (2) _____ you ever visited the Science Centre? It has its own generator.\nAmina: No, not yet. I heard that the competition (3) _____ announced yesterday.\nBilal: Yes. Remember, you (4) _____ speak loudly in the library when you prepare.\nAmina: I know. If it rains tomorrow, we (5) _____ inside and work on the project.",
+      "questions": [
+        {
+          "stem": "Gap 1",
+          "options": [
+            "was writing",
+            "wrote"
+          ],
+          "answer": 0,
+          "ruleAr": "نستخدم الماضي المستمر (was writing) لفعل طويل قطعه فعل قصير (went out).",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 2",
+          "options": [
+            "Have",
+            "Did"
+          ],
+          "answer": 0,
+          "ruleAr": "مع ever نستخدم المضارع التام: Have you ever visited.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 3",
+          "options": [
+            "was",
+            "is"
+          ],
+          "answer": 0,
+          "ruleAr": "نستخدم المبني للمجهول في الماضي: was announced، و yesterday تدل على الماضي.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 4",
+          "options": [
+            "must not",
+            "do not"
+          ],
+          "answer": 0,
+          "ruleAr": "must not تعني ممنوع: You must not speak loudly.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 5",
+          "options": [
+            "will stay",
+            "would stay"
+          ],
+          "answer": 0,
+          "ruleAr": "في الشرطية الأولى: If + مضارع بسيط، وفي الجملة الثانية will + المصدر: will stay.",
+          "category": "grammar",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 3",
-     "options": [
-      "prices",
-      "sights",
-      "mistakes"
-     ],
-     "answer": 1,
-     "meaningAr": "المعالم",
-     "explanationAr": "sights تعني المعالم السياحية: the famous sights.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg1": {
+      "title": "Reading 1: Short texts",
+      "marks": 5,
+      "texts": [
+        {
+          "passage": "Notice: The school photography club starts a four-week course for beginners on Monday. Bring any camera or phone with a camera. We meet in Room 14 at 2 o'clock. No experience needed.",
+          "statement": "The photography course is for beginners.",
+          "answer": 0
+        },
+        {
+          "passage": "Hi Khalid, the bus was late again, so I will not be home before six. Please start your homework without me, and leave your maths book on the table. Mum",
+          "statement": "Khalid will arrive before six.",
+          "answer": 1
+        },
+        {
+          "passage": "Class reminder: Our class is doing a survey about sleep habits. Answer the ten questions honestly. You do not need to write your name. Please return the questionnaire by Thursday morning.",
+          "statement": "Students must return the questionnaires on Friday.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear parents, our Grade 11 trip to the National Museum is on Tuesday, 14 May. The bus leaves school at 8.00 and returns at 2.30. The trip is free, but students should bring five rials for lunch and a bottle of water.",
+          "statement": "The museum trip costs fifteen rials.",
+          "answer": 1
+        },
+        {
+          "passage": "Message from the invention club: Do you have an old phone that does not work? Bring it to our workshop on Wednesday. We will open the phones safely and use the parts for our engineering projects.",
+          "statement": "The invention club wants old phones.",
+          "answer": 0
+        }
+      ],
+      "questions": [
+        {
+          "stem": "The photography course is for beginners.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "evidence": "a four-week course for beginners",
+          "type": "tf"
+        },
+        {
+          "stem": "Khalid will arrive before six.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "I will not be home before six",
+          "type": "tf"
+        },
+        {
+          "stem": "Students must return the questionnaires on Friday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "Please return the questionnaire by Thursday morning.",
+          "type": "tf"
+        },
+        {
+          "stem": "The museum trip costs fifteen rials.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "The trip is free",
+          "type": "tf"
+        },
+        {
+          "stem": "The invention club wants old phones.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "evidence": "Do you have an old phone that does not work?",
+          "type": "tf"
+        }
+      ]
     },
-    {
-     "stem": "Gap 4",
-     "options": [
-      "device",
-      "novel",
-      "letter"
-     ],
-     "answer": 0,
-     "meaningAr": "جهاز",
-     "explanationAr": "device تعني جهاز: a solar device.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg2": {
+      "title": "Reading 2",
+      "marks": 7,
+      "passage": "Should schools teach students how to be good tourists?\n\nEvery year, millions of people travel, and many of them are young. Supporters of tourism education say that schools should prepare students for this. A good tourist, they argue, is not born but made. Students who learn to respect local customs, to dress appropriately and to ask before taking photographs will be welcome wherever they go. In Oman, where tourism is growing fast, these students may also become the guides and hotel managers of the future. Teaching tourism, supporters say, is teaching both manners and a career.\n\nOthers disagree. Schools already ask a great deal from teenagers, they say, and the timetable is full of important subjects. Tourism is something families can teach on real trips, not something that belongs in a classroom. A lesson about a beach in Salalah is no replacement for standing on that beach. These critics also worry that learning about tourism will simply encourage students to travel more, and travel has environmental costs.\n\nThere is a third view. Some teachers suggest that tourism should not be a subject but a thread running through other subjects. Geography lessons can study how visitors change a coastline. English lessons can practise the language of hotels and airports. History lessons can ask what tourists should learn about a country's past.\n\nThe debate continues, but one thing is certain: the students sitting in today's classrooms are the travellers of tomorrow. How they travel will shape the places they visit, for better or for worse.",
+      "questions": [
+        {
+          "stem": "Supporters of tourism education say a good tourist ____________.",
+          "options": [
+            "is born that way",
+            "can be made through learning",
+            "travels more than others"
+          ],
+          "answer": 1,
+          "evidence": "A good tourist, they argue, is not born but made.",
+          "type": "mc"
+        },
+        {
+          "stem": "In Oman, students who learn about tourism may become ____________.",
+          "options": [
+            "guides and hotel managers",
+            "pilots",
+            "English teachers"
+          ],
+          "answer": 0,
+          "evidence": "these students may also become the guides and hotel managers of the future.",
+          "type": "mc"
+        },
+        {
+          "stem": "Critics say tourism can be taught by ____________.",
+          "options": [
+            "geography teachers",
+            "families on real trips",
+            "hotel managers"
+          ],
+          "answer": 1,
+          "evidence": "Tourism is something families can teach on real trips",
+          "type": "mc"
+        },
+        {
+          "stem": "Critics worry that tourism lessons will make students ____________.",
+          "options": [
+            "travel more",
+            "study less",
+            "spend less"
+          ],
+          "answer": 0,
+          "evidence": "learning about tourism will simply encourage students to travel more",
+          "type": "mc"
+        },
+        {
+          "stem": "The third view suggests tourism should be ____________.",
+          "options": [
+            "a separate subject",
+            "removed from schools",
+            "part of other subjects"
+          ],
+          "answer": 2,
+          "evidence": "tourism should not be a subject but a thread running through other subjects",
+          "type": "mc"
+        },
+        {
+          "stem": "In the third view, geography lessons can study how visitors change ____________.",
+          "options": [
+            "a coastline",
+            "a language",
+            "a hotel"
+          ],
+          "answer": 0,
+          "evidence": "Geography lessons can study how visitors change a coastline.",
+          "type": "mc"
+        },
+        {
+          "stem": "The writer says today's students are the ____________ of tomorrow.",
+          "options": [
+            "teachers",
+            "travellers",
+            "managers"
+          ],
+          "answer": 1,
+          "evidence": "the students sitting in today's classrooms are the travellers of tomorrow.",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 5",
-     "options": [
-      "advice",
-      "advise",
-      "adviser"
-     ],
-     "answer": 0,
-     "meaningAr": "نصيحة",
-     "explanationAr": "advice اسم غير معدود يعني نصيحة، أما advise فهي فعل.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg3": {
+      "title": "Reading 3",
+      "marks": 8,
+      "passage": "Faris had a problem that nobody else seemed to notice. The school garden had two large water tanks, and every few weeks one of them overflowed. Water ran across the playground for hours before anyone saw it. \"We are wasting water and nobody knows,\" he told his friend Salim. \"There must be a way to know earlier.\"\n\nFaris was not an engineer, but he was curious. In the school workshop, he found a float from an old aquarium, a small bell, and some wire. His plan was simple: when the water reached the top of the tank, the float would rise, close a circuit, and ring the bell in the caretaker's room.\n\nThe first test was a failure. The bell rang all night because the float was too sensitive, and the caretaker was not amused. The second design failed too: this time the float never moved at all. Faris's teacher, Mrs Huda, watched him quietly for a week and then said only one sentence: \"Every inventor keeps a notebook of failures.\"\n\nSo Faris started a notebook. Test three: float too heavy. Test four: wire too short. On test seven, the bell rang exactly once, at exactly the right moment, and the caretaker smiled for the first time. The school asked Faris to build a second alarm for the other tank, and a local engineer visited to see his design.\n\nAt the end of the year, Faris showed his notebook at the science fair. It had forty-three pages of failures and one page of success. A younger student asked him if he had ever wanted to stop. \"Only every day,\" Faris laughed. \"But the problem was real, and real problems do not solve themselves.\" The school garden has not flooded since.",
+      "questions": [
+        {
+          "stem": "What happened every few weeks in the school garden?",
+          "answer": "a water tank overflowed",
+          "maxWords": 5,
+          "answers": [
+            "a water tank overflowed",
+            "one of the tanks overflowed",
+            "a tank overflowed"
+          ],
+          "evidence": "every few weeks one of them overflowed",
+          "type": "short"
+        },
+        {
+          "stem": "Where did Faris find the float?",
+          "answer": "in the school workshop",
+          "maxWords": 4,
+          "answers": [
+            "in the school workshop",
+            "the school workshop"
+          ],
+          "evidence": "In the school workshop, he found a float from an old aquarium",
+          "type": "short"
+        },
+        {
+          "stem": "What rang in the caretaker's room?",
+          "answer": "a bell",
+          "maxWords": 4,
+          "answers": [
+            "a bell",
+            "a small bell"
+          ],
+          "evidence": "close a circuit, and ring the bell in the caretaker's room.",
+          "type": "short"
+        },
+        {
+          "stem": "Which test finally worked?",
+          "answer": "test seven",
+          "maxWords": 4,
+          "answers": [
+            "test seven",
+            "the seventh test",
+            "seven"
+          ],
+          "evidence": "On test seven, the bell rang exactly once",
+          "type": "short"
+        },
+        {
+          "stem": "Why did the first design fail?",
+          "options": [
+            "The float was too sensitive",
+            "The battery was empty",
+            "The pipe was blocked"
+          ],
+          "answer": 0,
+          "evidence": "The bell rang all night because the float was too sensitive",
+          "type": "mc"
+        },
+        {
+          "stem": "What did Mrs Huda say every inventor keeps?",
+          "options": [
+            "A list of friends",
+            "A notebook of failures",
+            "A photo of the first prize"
+          ],
+          "answer": 1,
+          "evidence": "Every inventor keeps a notebook of failures.",
+          "type": "mc"
+        },
+        {
+          "stem": "What did the notebook have?",
+          "options": [
+            "Forty-three pages of success",
+            "Forty-three pages of drawings",
+            "Forty-three pages of failures and one page of success"
+          ],
+          "answer": 2,
+          "evidence": "It had forty-three pages of failures and one page of success.",
+          "type": "mc"
+        },
+        {
+          "stem": "What has happened to the school garden since the alarm was built?",
+          "options": [
+            "It has not flooded",
+            "It has flooded many times",
+            "It has flooded once"
+          ],
+          "answer": 0,
+          "evidence": "The school garden has not flooded since.",
+          "type": "mc"
+        }
+      ]
+    },
+    "wrt1": {
+      "marks": 5,
+      "prompt": "Write an informative text of at least 85 words about how tourists can respect the places they visit. Give two clear examples and finish with a conclusion.",
+      "minWords": 85,
+      "title": "Writing 1",
+      "grading": "teacher review"
+    },
+    "wrt2": {
+      "marks": 10,
+      "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works.",
+      "minWords": 100,
+      "title": "Writing 2",
+      "grading": "teacher review",
+      "tasks": [
+        {
+          "type": "Formal email",
+          "prompt": "Your class wants to ask the school council to give students more say in school decisions. Write a formal email of at least 100 words to the head of the school council, Mrs Salma. Explain how your class discusses problems and agrees on rules, suggest how students could take part in decisions and say why this would help the school."
+        },
+        {
+          "type": "Informal email",
+          "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works."
+        }
+      ]
     }
-   ]
-  },
-  "grm": {
-   "title": "Grammar: Dialogue cloze",
-   "marks": 5,
-   "passage": "Amina: I (1) _____ an email when the lights went out.\nBilal: (2) _____ you ever visited the Science Centre? It has its own generator.\nAmina: No, not yet. I heard that the competition (3) _____ announced yesterday.\nBilal: Yes. Remember, you (4) _____ speak loudly in the library when you prepare.\nAmina: I know. If it rains tomorrow, we (5) _____ inside and work on the project.",
-   "questions": [
-    {
-     "stem": "Gap 1",
-     "options": [
-      "was writing",
-      "wrote"
-     ],
-     "answer": 0,
-     "ruleAr": "نستخدم الماضي المستمر (was writing) لفعل طويل قطعه فعل قصير (went out).",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 2",
-     "options": [
-      "Have",
-      "Did"
-     ],
-     "answer": 0,
-     "ruleAr": "مع ever نستخدم المضارع التام: Have you ever visited.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 3",
-     "options": [
-      "was",
-      "is"
-     ],
-     "answer": 0,
-     "ruleAr": "نستخدم المبني للمجهول في الماضي: was announced، و yesterday تدل على الماضي.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 4",
-     "options": [
-      "must not",
-      "do not"
-     ],
-     "answer": 0,
-     "ruleAr": "must not تعني ممنوع: You must not speak loudly.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 5",
-     "options": [
-      "will stay",
-      "would stay"
-     ],
-     "answer": 0,
-     "ruleAr": "في الشرطية الأولى: If + مضارع بسيط، وفي الجملة الثانية will + المصدر: will stay.",
-     "category": "grammar",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg1": {
-   "title": "Reading 1: Short texts",
-   "marks": 5,
-   "texts": [
-    {
-     "passage": "Notice: The school photography club starts a four-week course for beginners on Monday. Bring any camera or phone with a camera. We meet in Room 14 at 2 o'clock. No experience needed.",
-     "statement": "The photography course is for beginners.",
-     "answer": 0
-    },
-    {
-     "passage": "Hi Khalid, the bus was late again, so I will not be home before six. Please start your homework without me, and leave your maths book on the table. Mum",
-     "statement": "Khalid will arrive before six.",
-     "answer": 1
-    },
-    {
-     "passage": "Class reminder: Our class is doing a survey about sleep habits. Answer the ten questions honestly. You do not need to write your name. Please return the questionnaire by Thursday morning.",
-     "statement": "Students must return the questionnaires on Friday.",
-     "answer": 1
-    },
-    {
-     "passage": "Dear parents, our Grade 11 trip to the National Museum is on Tuesday, 14 May. The bus leaves school at 8.00 and returns at 2.30. The trip is free, but students should bring five rials for lunch and a bottle of water.",
-     "statement": "The museum trip costs fifteen rials.",
-     "answer": 1
-    },
-    {
-     "passage": "Message from the invention club: Do you have an old phone that does not work? Bring it to our workshop on Wednesday. We will open the phones safely and use the parts for our engineering projects.",
-     "statement": "The invention club wants old phones.",
-     "answer": 0
-    }
-   ],
-   "questions": [
-    {
-     "stem": "The photography course is for beginners.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "a four-week course for beginners",
-     "type": "tf"
-    },
-    {
-     "stem": "Khalid will arrive before six.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "I will not be home before six",
-     "type": "tf"
-    },
-    {
-     "stem": "Students must return the questionnaires on Friday.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Please return the questionnaire by Thursday morning.",
-     "type": "tf"
-    },
-    {
-     "stem": "The museum trip costs fifteen rials.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "The trip is free",
-     "type": "tf"
-    },
-    {
-     "stem": "The invention club wants old phones.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "Do you have an old phone that does not work?",
-     "type": "tf"
-    }
-   ]
-  },
-  "rdg2": {
-   "title": "Reading 2",
-   "marks": 7,
-   "passage": "Should schools teach students how to be good tourists?\n\nEvery year, millions of people travel, and many of them are young. Supporters of tourism education say that schools should prepare students for this. A good tourist, they argue, is not born but made. Students who learn to respect local customs, to dress appropriately and to ask before taking photographs will be welcome wherever they go. In Oman, where tourism is growing fast, these students may also become the guides and hotel managers of the future. Teaching tourism, supporters say, is teaching both manners and a career.\n\nOthers disagree. Schools already ask a great deal from teenagers, they say, and the timetable is full of important subjects. Tourism is something families can teach on real trips, not something that belongs in a classroom. A lesson about a beach in Salalah is no replacement for standing on that beach. These critics also worry that learning about tourism will simply encourage students to travel more, and travel has environmental costs.\n\nThere is a third view. Some teachers suggest that tourism should not be a subject but a thread running through other subjects. Geography lessons can study how visitors change a coastline. English lessons can practise the language of hotels and airports. History lessons can ask what tourists should learn about a country's past.\n\nThe debate continues, but one thing is certain: the students sitting in today's classrooms are the travellers of tomorrow. How they travel will shape the places they visit, for better or for worse.",
-   "questions": [
-    {
-     "stem": "Supporters of tourism education say a good tourist ____________.",
-     "options": [
-      "is born that way",
-      "can be made through learning",
-      "travels more than others"
-     ],
-     "answer": 1,
-     "evidence": "A good tourist, they argue, is not born but made.",
-     "type": "mc"
-    },
-    {
-     "stem": "In Oman, students who learn about tourism may become ____________.",
-     "options": [
-      "guides and hotel managers",
-      "pilots",
-      "English teachers"
-     ],
-     "answer": 0,
-     "evidence": "these students may also become the guides and hotel managers of the future.",
-     "type": "mc"
-    },
-    {
-     "stem": "Critics say tourism can be taught by ____________.",
-     "options": [
-      "geography teachers",
-      "families on real trips",
-      "hotel managers"
-     ],
-     "answer": 1,
-     "evidence": "Tourism is something families can teach on real trips",
-     "type": "mc"
-    },
-    {
-     "stem": "Critics worry that tourism lessons will make students ____________.",
-     "options": [
-      "travel more",
-      "study less",
-      "spend less"
-     ],
-     "answer": 0,
-     "evidence": "learning about tourism will simply encourage students to travel more",
-     "type": "mc"
-    },
-    {
-     "stem": "The third view suggests tourism should be ____________.",
-     "options": [
-      "a separate subject",
-      "removed from schools",
-      "part of other subjects"
-     ],
-     "answer": 2,
-     "evidence": "tourism should not be a subject but a thread running through other subjects",
-     "type": "mc"
-    },
-    {
-     "stem": "In the third view, geography lessons can study how visitors change ____________.",
-     "options": [
-      "a coastline",
-      "a language",
-      "a hotel"
-     ],
-     "answer": 0,
-     "evidence": "Geography lessons can study how visitors change a coastline.",
-     "type": "mc"
-    },
-    {
-     "stem": "The writer says today's students are the ____________ of tomorrow.",
-     "options": [
-      "teachers",
-      "travellers",
-      "managers"
-     ],
-     "answer": 1,
-     "evidence": "the students sitting in today's classrooms are the travellers of tomorrow.",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg3": {
-   "title": "Reading 3",
-   "marks": 8,
-   "passage": "Faris had a problem that nobody else seemed to notice. The school garden had two large water tanks, and every few weeks one of them overflowed. Water ran across the playground for hours before anyone saw it. \"We are wasting water and nobody knows,\" he told his friend Salim. \"There must be a way to know earlier.\"\n\nFaris was not an engineer, but he was curious. In the school workshop, he found a float from an old aquarium, a small bell, and some wire. His plan was simple: when the water reached the top of the tank, the float would rise, close a circuit, and ring the bell in the caretaker's room.\n\nThe first test was a failure. The bell rang all night because the float was too sensitive, and the caretaker was not amused. The second design failed too: this time the float never moved at all. Faris's teacher, Mrs Huda, watched him quietly for a week and then said only one sentence: \"Every inventor keeps a notebook of failures.\"\n\nSo Faris started a notebook. Test three: float too heavy. Test four: wire too short. On test seven, the bell rang exactly once, at exactly the right moment, and the caretaker smiled for the first time. The school asked Faris to build a second alarm for the other tank, and a local engineer visited to see his design.\n\nAt the end of the year, Faris showed his notebook at the science fair. It had forty-three pages of failures and one page of success. A younger student asked him if he had ever wanted to stop. \"Only every day,\" Faris laughed. \"But the problem was real, and real problems do not solve themselves.\" The school garden has not flooded since.",
-   "questions": [
-    {
-     "stem": "What happened every few weeks in the school garden?",
-     "answer": "a water tank overflowed",
-     "maxWords": 5,
-     "answers": [
-      "a water tank overflowed",
-      "one of the tanks overflowed",
-      "a tank overflowed"
-     ],
-     "evidence": "every few weeks one of them overflowed",
-     "type": "short"
-    },
-    {
-     "stem": "Where did Faris find the float?",
-     "answer": "in the school workshop",
-     "maxWords": 4,
-     "answers": [
-      "in the school workshop",
-      "the school workshop"
-     ],
-     "evidence": "In the school workshop, he found a float from an old aquarium",
-     "type": "short"
-    },
-    {
-     "stem": "What rang in the caretaker's room?",
-     "answer": "a bell",
-     "maxWords": 4,
-     "answers": [
-      "a bell",
-      "a small bell"
-     ],
-     "evidence": "close a circuit, and ring the bell in the caretaker's room.",
-     "type": "short"
-    },
-    {
-     "stem": "Which test finally worked?",
-     "answer": "test seven",
-     "maxWords": 4,
-     "answers": [
-      "test seven",
-      "the seventh test",
-      "seven"
-     ],
-     "evidence": "On test seven, the bell rang exactly once",
-     "type": "short"
-    },
-    {
-     "stem": "The first design failed because the float was too sensitive.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "The bell rang all night because the float was too sensitive",
-     "type": "mc"
-    },
-    {
-     "stem": "Mrs Huda told Faris that inventors should forget their failures.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Every inventor keeps a notebook of failures.",
-     "type": "mc"
-    },
-    {
-     "stem": "The notebook had forty-three pages of success.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "It had forty-three pages of failures and one page of success.",
-     "type": "mc"
-    },
-    {
-     "stem": "The garden has flooded many times since the alarm was built.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "The school garden has not flooded since.",
-     "type": "mc"
-    }
-   ]
-  },
-  "wrt1": {
-   "marks": 5,
-   "prompt": "Write an informative text of at least 85 words about how tourists can respect the places they visit. Give two clear examples and finish with a conclusion.",
-   "minWords": 85,
-   "title": "Writing 1",
-   "grading": "teacher review"
-  },
-  "wrt2": {
-   "marks": 10,
-   "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works.",
-   "minWords": 100,
-   "title": "Writing 2",
-   "grading": "teacher review",
-   "tasks": [
-    {
-     "type": "Formal email",
-     "prompt": "Your class wants to ask the school council to give students more say in school decisions. Write a formal email of at least 100 words to the head of the school council, Mrs Salma. Explain how your class discusses problems and agrees on rules, suggest how students could take part in decisions and say why this would help the school."
-    },
-    {
-     "type": "Informal email",
-     "prompt": "Your friend emails you: 'Our class argues all the time. How does your class make decisions together?' Write an email of at least 100 words to your friend. Explain how your class discusses problems and agrees on rules, and say why this way works."
-    }
-   ]
   }
- }
 }

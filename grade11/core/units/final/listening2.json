@@ -1,97 +1,101 @@
 {
- "id": "final-11-core-lst2",
- "skill": "Listening 2",
- "title": "Listening 2",
- "marks": 8,
- "script": "Part One\nMy name is Huda. Last month, our English teacher asked our class a simple question: should students use phones in class? Instead of giving us her answer, she asked us to organise a formal debate, and that is when the real learning started.\nFirst, we chose two teams of four speakers. I was the leader of the team against phones in class, although honestly, I love my phone. My friend Salim led the other team. We agreed on the rules together: each speaker had two minutes, nobody could interrupt, and every fact needed a source.\nPreparing was harder than the debate itself. Our team read studies about attention and sleep. We learned that students check their phones about eighty times a day, and that after checking a message, the brain needs several minutes to return to deep work. Salim's team found good arguments too: phones can translate words, film experiments, and connect us with students in other countries.\nPart Two\nOn the day of the debate, the whole class listened quietly, which surprised us. Then everyone voted. Salim's team won by two votes, and my team applauded them, because their final speaker was excellent.\nBut here is the interesting part. After the debate, our class wrote its own phone rules together. We keep phones in our bags during lessons, but we may use them in the last ten minutes for classwork, if the teacher agrees. Nobody is angry, because the rules were not given to us. We made them ourselves. Our teacher says this is what communication really means: not winning, but listening, and then deciding together.",
- "passage": "Part One\nMy name is Huda. Last month, our English teacher asked our class a simple question: should students use phones in class? Instead of giving us her answer, she asked us to organise a formal debate, and that is when the real learning started.\nFirst, we chose two teams of four speakers. I was the leader of the team against phones in class, although honestly, I love my phone. My friend Salim led the other team. We agreed on the rules together: each speaker had two minutes, nobody could interrupt, and every fact needed a source.\nPreparing was harder than the debate itself. Our team read studies about attention and sleep. We learned that students check their phones about eighty times a day, and that after checking a message, the brain needs several minutes to return to deep work. Salim's team found good arguments too: phones can translate words, film experiments, and connect us with students in other countries.\nPart Two\nOn the day of the debate, the whole class listened quietly, which surprised us. Then everyone voted. Salim's team won by two votes, and my team applauded them, because their final speaker was excellent.\nBut here is the interesting part. After the debate, our class wrote its own phone rules together. We keep phones in our bags during lessons, but we may use them in the last ten minutes for classwork, if the teacher agrees. Nobody is angry, because the rules were not given to us. We made them ourselves. Our teacher says this is what communication really means: not winning, but listening, and then deciding together.",
- "questions": [
-  {
-   "stem": "What question did the teacher ask the class?",
-   "answer": "should students use phones in class",
-   "maxWords": 6,
-   "answers": [
-    "should students use phones in class",
-    "should students use phones in class?"
-   ],
-   "evidence": "should students use phones in class?",
-   "type": "short"
-  },
-  {
-   "stem": "Which side did Huda lead?",
-   "answer": "against phones",
-   "maxWords": 4,
-   "answers": [
-    "against phones",
-    "the team against phones",
-    "against phones in class"
-   ],
-   "evidence": "I was the leader of the team against phones in class",
-   "type": "short"
-  },
-  {
-   "stem": "How many times a day do students check their phones?",
-   "answer": "about 80 times",
-   "maxWords": 4,
-   "answers": [
-    "about 80 times",
-    "about eighty times",
-    "80",
-    "eighty times"
-   ],
-   "evidence": "students check their phones about eighty times a day",
-   "type": "short"
-  },
-  {
-   "stem": "Who won the debate?",
-   "answer": "Salim's team",
-   "maxWords": 4,
-   "answers": [
-    "Salim's team",
-    "Salim's team won"
-   ],
-   "evidence": "Salim's team won by two votes",
-   "type": "short"
-  },
-  {
-   "stem": "The teacher gave the class their answer about phones.",
-   "options": [
-    "True",
-    "False"
-   ],
-   "answer": 1,
-   "evidence": "Instead of giving us her answer, she asked us to organise a formal debate",
-   "type": "mc"
-  },
-  {
-   "stem": "Each speaker in the debate had two minutes.",
-   "options": [
-    "True",
-    "False"
-   ],
-   "answer": 0,
-   "evidence": "each speaker had two minutes, nobody could interrupt",
-   "type": "mc"
-  },
-  {
-   "stem": "Huda's team won the vote.",
-   "options": [
-    "True",
-    "False"
-   ],
-   "answer": 1,
-   "evidence": "Salim's team won by two votes",
-   "type": "mc"
-  },
-  {
-   "stem": "Students may use phones in the last ten minutes if the teacher agrees.",
-   "options": [
-    "True",
-    "False"
-   ],
-   "answer": 0,
-   "evidence": "we may use them in the last ten minutes for classwork, if the teacher agrees",
-   "type": "mc"
-  }
- ]
+  "id": "final-11-core-lst2",
+  "skill": "Listening 2",
+  "title": "Listening 2",
+  "marks": 8,
+  "script": "Part One\nMy name is Huda. Last month, our English teacher asked our class a simple question: should students use phones in class? Instead of giving us her answer, she asked us to organise a formal debate, and that is when the real learning started.\nFirst, we chose two teams of four speakers. I was the leader of the team against phones in class, although honestly, I love my phone. My friend Salim led the other team. We agreed on the rules together: each speaker had two minutes, nobody could interrupt, and every fact needed a source.\nPreparing was harder than the debate itself. Our team read studies about attention and sleep. We learned that students check their phones about eighty times a day, and that after checking a message, the brain needs several minutes to return to deep work. Salim's team found good arguments too: phones can translate words, film experiments, and connect us with students in other countries.\nPart Two\nOn the day of the debate, the whole class listened quietly, which surprised us. Then everyone voted. Salim's team won by two votes, and my team applauded them, because their final speaker was excellent.\nBut here is the interesting part. After the debate, our class wrote its own phone rules together. We keep phones in our bags during lessons, but we may use them in the last ten minutes for classwork, if the teacher agrees. Nobody is angry, because the rules were not given to us. We made them ourselves. Our teacher says this is what communication really means: not winning, but listening, and then deciding together.",
+  "passage": "Part One\nMy name is Huda. Last month, our English teacher asked our class a simple question: should students use phones in class? Instead of giving us her answer, she asked us to organise a formal debate, and that is when the real learning started.\nFirst, we chose two teams of four speakers. I was the leader of the team against phones in class, although honestly, I love my phone. My friend Salim led the other team. We agreed on the rules together: each speaker had two minutes, nobody could interrupt, and every fact needed a source.\nPreparing was harder than the debate itself. Our team read studies about attention and sleep. We learned that students check their phones about eighty times a day, and that after checking a message, the brain needs several minutes to return to deep work. Salim's team found good arguments too: phones can translate words, film experiments, and connect us with students in other countries.\nPart Two\nOn the day of the debate, the whole class listened quietly, which surprised us. Then everyone voted. Salim's team won by two votes, and my team applauded them, because their final speaker was excellent.\nBut here is the interesting part. After the debate, our class wrote its own phone rules together. We keep phones in our bags during lessons, but we may use them in the last ten minutes for classwork, if the teacher agrees. Nobody is angry, because the rules were not given to us. We made them ourselves. Our teacher says this is what communication really means: not winning, but listening, and then deciding together.",
+  "questions": [
+    {
+      "stem": "What question did the teacher ask the class?",
+      "answer": "should students use phones in class",
+      "maxWords": 6,
+      "answers": [
+        "should students use phones in class",
+        "should students use phones in class?"
+      ],
+      "evidence": "should students use phones in class?",
+      "type": "short"
+    },
+    {
+      "stem": "Which side did Huda lead?",
+      "answer": "against phones",
+      "maxWords": 4,
+      "answers": [
+        "against phones",
+        "the team against phones",
+        "against phones in class"
+      ],
+      "evidence": "I was the leader of the team against phones in class",
+      "type": "short"
+    },
+    {
+      "stem": "How many times a day do students check their phones?",
+      "answer": "about 80 times",
+      "maxWords": 4,
+      "answers": [
+        "about 80 times",
+        "about eighty times",
+        "80",
+        "eighty times"
+      ],
+      "evidence": "students check their phones about eighty times a day",
+      "type": "short"
+    },
+    {
+      "stem": "Who won the debate?",
+      "answer": "Salim's team",
+      "maxWords": 4,
+      "answers": [
+        "Salim's team",
+        "Salim's team won"
+      ],
+      "evidence": "Salim's team won by two votes",
+      "type": "short"
+    },
+    {
+      "stem": "What did the teacher do about the question on phones?",
+      "options": [
+        "She gave the class her answer",
+        "She asked them to organise a formal debate",
+        "She asked the head teacher"
+      ],
+      "answer": 1,
+      "evidence": "Instead of giving us her answer, she asked us to organise a formal debate",
+      "type": "mc"
+    },
+    {
+      "stem": "How long did each speaker have in the debate?",
+      "options": [
+        "One minute",
+        "Two minutes",
+        "Five minutes"
+      ],
+      "answer": 1,
+      "evidence": "each speaker had two minutes, nobody could interrupt",
+      "type": "mc"
+    },
+    {
+      "stem": "Which team won the vote?",
+      "options": [
+        "Huda's team",
+        "Nobody's team, it was a draw",
+        "Salim's team"
+      ],
+      "answer": 2,
+      "evidence": "Salim's team won by two votes",
+      "type": "mc"
+    },
+    {
+      "stem": "When may students use phones now?",
+      "options": [
+        "In the last ten minutes, if the teacher agrees",
+        "During breaks only",
+        "Never in class"
+      ],
+      "answer": 0,
+      "evidence": "we may use them in the last ten minutes for classwork, if the teacher agrees",
+      "type": "mc"
+    }
+  ]
 }
