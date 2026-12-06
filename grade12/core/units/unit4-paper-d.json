@@ -375,14 +375,17 @@
           "maxWords": 3
         },
         {
-          "type": "mc",
           "stem": "How long was the first announced delay?",
-          "options": [
-            "One hour",
-            "Two hours",
-            "Four hours"
+          "answer": "one hour",
+          "maxWords": 3,
+          "answers": [
+            "one hour",
+            "1 hour",
+            "an hour"
           ],
-          "answer": 0
+          "evidence": "the coach was delayed by one hour",
+          "kind": "short",
+          "type": "short"
         },
         {
           "type": "mc",
