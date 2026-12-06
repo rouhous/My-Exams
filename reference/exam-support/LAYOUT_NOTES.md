@@ -1,0 +1,616 @@
+# Ministry exam-support templates (2025/26): layout notes
+
+Source: Houssem's archives 'Exam support 10-11 sem 1&2 2025-2026' (G10-11) and 'Exam Support (5-9) Sem1+2-2026' (G5-9). Files: QSP = question paper template, MGD = model answer / marking guide template, SScript = listening script template. Blank templates (xxxx placeholders). Full text in ALL_TEXT.txt.
+
+
+## g1011_sem1_tmplQSP_2025gr10sm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE TEN
+- Semester One _ First Session
+- Write your answers on the Test Paper Total Marks: 60
+- Time: 2� hours Pages: 13
+- LISTENING
+- VOCABULARY
+- GRAMMAR
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-7) (7 marks)
+- You are going to hear a xxxxxxxxxx between xxxxxxxxx and xxxxxxxxx.
+- Listen, and shade in the bubble next to the correct option.
+- LISTENING 2 (Items 8-15) (8 marks)
+- You are going to hear xxxx xxxxxxx about xxxxxxx.
+- Task One: Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).
+- Task Two: Listen For each item, shade in the bubble next to the correct option.
+- LISTENING
+- VOCABULARY (Items 1-5) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- VOCABULARY
+- GRAMMAR (Items 1-5) (5 marks)
+- For each item, shade in the bubble under the correct option.
+- GRAMMAR
+- READING 1 (Items 1-10) (10 marks)
+- Read the text. Then, complete the tasks.
+- READING 1 (continued)
+- Task One: for each item, shade in the bubble next to the correct option.
+- Task Two: For each item, completer the missing words (not more than two words).
+- READING 2 (Items 11-20) (10 marks)
+- Read the text. Then, complete the tasks.
+- READING 2 (continued)
+- Task One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER).
+- Task Two: For each item, shade in the bubble to indicate whether the statement is True/False.
+- READING
+- WRITING 1 (5 marks)
+- Write a text including all the information in the graph/figure below. Write at least 80 words.
+- WRITING 1 (continued)
+- WRITING 2 (10 marks)
+- Complete the following task. Write at least 100 words.
+- Task: Write a letter/ an email xxxxx xxx xxxx Xxxxxx xxxxxxx xxxxxxxxxxxxxxxx.
+- WRITING 2 (continued)
+
+## g1011_sem1_tmplQSP_2025gr11CCsm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE ELEVEN 'CORE'
+- Semester One _ First Session
+- Write your answers on the Test Paper Total Marks: 60
+- Time: 2� hours Pages: 16
+- LISTENING
+- VOCABULARY/ GRAMMAR
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-7) (7 marks)
+- You are going to hear a conversation between xxxxxxxxx.
+- Listen, and shade in the bubble next to the correct option.
+- LISTENING 2 (Items 8-15) (8 marks)
+- You are going to hear xxxx xxxxxxxxx about xxxxxxx.
+- LISTENING
+- VOCABULARY (Items 1-5) (2� marks)
+- For each item, read the definition and the example.
+- You are given the first letter(s) of the word. Make sure your spelling is correct.
+- GRAMMAR (Items 6-10) (2� marks)
+- Complete each sentence with ONE word only.
+- GRAMMAR/VOCABULARY (Items 11-20) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Read the texts. Are the statements which follow each text True or False?
+- For each item, shade in the bubble under the correct option.
+- READING 1 (continued)
+- READING 2 (Items 6-12) (7 marks)
+- Read the text xxxxx xxx xxx. Then, for each item, shade in the bubble next to the correct option.
+- READING 2 (continued)
+- READING 3 (Items 13-20) (8 marks)
+- Read the text. Then complete the tasks.
+- READING 3 (continued)
+- Task One: For each item, write a short answer (not more than FOUR WORDS).
+- Task Two: For each item, shade in the bubble next to the correct option.
+- READING
+- WRITING 1 (5 marks)
+- Write an informative text of at least 85 words on the following topic:
+- WRITING1 (continued)
+- WRITING 2 (10 marks)
+- Complete the following task. Write at least 100 words.
+- Task: Write a letter/ an email xxxxx xxx xxxx Xxxxxx xxxxxxx xxxxxxxxxxxxxxxx.
+- WRITING 2 (continued)
+- WRITING
+
+## g1011_sem1_tmplQSP_2025gr11VVsm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE ELEVEN 'ELECTIVE'
+- Semester Two _ First Session
+- Write your answers on the Test Paper
+- Time: 2� hours Pages: 12
+- LISTENING
+- READING
+- WRITING 1
+- WRITING 2
+- TOTAL
+- LISTENING 1 (Items 1-10) (10 marks)
+- You are going to hear a conversation between xxxxxxxxx.
+- Task One: Listen, and shade in the bubble next to the correct option.
+- Task Two: For each item, shade in the bubble to indicate whether the statement is True/False.
+- LISTENING 2 (Items11-20) (10 marks)
+- You are going to hear xxxx xxxxxxxxx about xxxxxxx.
+- LISTENING
+- READING 1 (Items 1-10) (10 marks)
+- Read the following Text. Then complete the tasks.
+- READING 1 (continued)
+- Task One: For each item, write a short answer (not more than FOUR WORDS).
+- Task Two: For each item, shade in the bubble to indicate whether the statement is True/False.
+- READING 2 (Items 11-20) (10 marks)
+- Read the text. Then complete the tasks.
+- READING 2 (continued)
+- Task One: shade in the bubble next to the correct option.
+- Task Two: Match the four xxxxxxxx on the left with the xxxxxx in the box. (There are three extra texts in the box.)
+- WRITING 1 (10 marks) Write an informative text of at least 100 words. Use ALL the information in the graph/figure.
+- WRITING 1 (continued)
+- WRITING 2 (10 marks)
+- Complete the following task. Write at least 100 words.
+- Task: Write a formal letter/ an email xxxxx xxx xxxx Xxxxxx xxxxxxx xxxxxxxxxxxxxxxx.
+- WRITING 2 (continued)
+- WRITING
+
+## g1011_sem2_tmplQSP_2026gr10sm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE TEN
+- Semester Two _ First Session
+- Write your answers on the Test Paper Total Marks: 60
+- Time: 2� hours Pages: 14
+- LISTENING
+- VOCABULARY
+- GRAMMAR
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-7) (7 marks)
+- You are going to hear an interview between xxxxxxxxx.
+- Listen, and shade in the bubble next to the correct option.
+- LISTENING 2 (Items 8-15) (8 marks)
+- You are going to hear xxxx xxxxxxx about xxxxxxx.
+- Task one: Listen and for each item, write a short answer (not more than FOUR WORDS).
+- Task Two: Listen For each item, shade in the bubble to indicate whether the statement is True/False.
+- LISTENING
+- VOCABULARY (Items 1-5) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- VOCABULARY
+- GRAMMAR (Items 1-5) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRAMMAR
+- READING 1 (Items 1-10) (10 marks)
+- Read the text. Then, complete the tasks.
+- READING 1 (continued)
+- Task One: for each item, shade in the bubble next to the correct option.
+- READING 1 (continued)
+- Task Two: For each item, complete the missing words (not more than TWO WORDS).
+- READING 2 (Items 11-20) (10 marks)
+- Read the text. Then, complete the tasks.
+- READING 2 (continued)
+- Task One: For each item, write a short answer (not more than FOUR WORDS).
+- READING 2 (continued)
+- Task Two: For each item, shade in the bubble to indicate whether the statement is True/False.
+- READING
+- WRITING 1 (5 marks)
+- Write at least 80 words on the following topic:
+- WRITING 1 (continued)
+- WRITING 2 (10 marks)
+- Complete the following narrative writing task. Write at least 100 words.
+- WRITING 2 (continued)
+- WRITING
+
+## g1011_sem2_tmplQSP_2026gr11CCsm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE ELEVEN 'CORE'
+- Semester Two _ First Session
+- Write your answers on the Test Paper Total Marks: 60
+- Time: 2� hours Pages: 15
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-7) (7 marks)
+- You are going to hear a conversation between xxxxxxx and xxxxxx.
+- Listen, and shade in the bubble next to the correct option.
+- LISTENING 2 (Items 8-15) (8 marks)
+- You are going to hear xxxx xxxxxxxxx about xxxxxxx.
+- LISTENING
+- VOCABULARY (Items 1-5) (2�marks)
+- For each item, shade in the bubble under the correct option.
+- GRAMMAR (Items 6-10) (2� marks)
+- Complete each sentence with ONE word only.
+- GRAMMAR/VOCABULARY (Items 11-20) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Read the texts. Are the statements which follow each text True or False?
+- For each item, shade in the bubble under the correct option.
+- READING 1 (continued)
+- READING 2 (Items 6-12) (7 marks)
+- Read the text about xxxxx . Then, for each item, shade in the bubble next to the correct option.
+- READING 2 (continued)
+- READING 3 (Items 13-20) (8 marks)
+- Read the text about xxxxx. Then complete the tasks.
+- READING 3 (continued)
+- Task 1: For each item, write a short answer (not more than FOUR WORDS).
+- Task 2: For each item, shade in the bubble next to the correct option.
+- READING
+- WRITING 1 (5 marks)
+- Write at least 85 words on the following topic:
+- WRITING1 (continued)
+- WRITING 2 (10 marks)
+- Complete the following task. Write at least 100 words.
+- WRITING 2 (continued)
+- WRITING
+
+## g1011_sem2_tmplQSP_2026gr11VVsm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE ELEVEN 'ELECTIVE'
+- Semester Two _ First Session
+- Write your answers on the Test Paper Total Marks: 60
+- Time: 2� hours Pages: 15
+- LISTENING
+- READING
+- WRITING 1
+- WRITING 2
+- TOTAL
+- LISTENING 1 (Items 1-10) (10 marks)
+- You are going to hear an interview between xxxxxxxxx.
+- LISTENING 2 (Items 11-20) (10 marks)
+- You are going to hear a talk about xxxxxxx.
+- LISTENING
+- READING 1 (Items 1-10) (10 marks)
+- Read the following text about xxxx xxxxxx. Then complete the tasks.
+- READING 1 (continued)
+- Task One: For each item, write a short answer (not more than FOUR WORDS).
+- READING 1 (continued)
+- Task Two: For each item, complete the missing words (not more than TWO WORDS).
+- READING 2 (Items 11-20) (10 marks)
+- Read the text. Then complete the tasks.
+- READING 2 (continued)
+- READING 2 (continued)
+- Task One: For each item, shade in the bubble next to the correct option.
+- READING 2 (continued)
+- Task Two: Match the four paragraphs on the left with the sub-headings in the box. (There are THREE extra sub-headings in the box)
+- READING
+- WRITING 1 (10 marks)
+- Complete the following task. Write at least 100 words.
+- WRITING 1 (continued)
+- WRITING 2 (10 marks)
+- Write at least 100 words on the following topic:
+- WRITING 2 (continued)
+- WRITING
+
+## g59_Sem1_tmplQSP_2025gr05sm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE FIVE
+- Semester One-First Session
+- Write your answers on the Test Paper
+- Time: 1� hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five short dialogues about xxxxxxxx. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear a dialogue between xxxxxxxxx and xxxxxxxxx.
+- Listen, and shade in the bubble next to the correct option.
+- LISTENING
+- VOCABULARY (Items 1-5) (5 marks)
+- Match the pictures with the words. For each picture, shade in the bubble under the correct option.
+- GRAMMAR (Items 6-10) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the texts with the pictures. For each text, shade in the bubble under the correct option.
+- READING 2 (Items 6-10) (5 marks)
+- Read the text. Are the statements True or False?
+- For each item, shade in the bubble under the correct option.
+- READING
+- WRITING 1 (5 marks)
+- Write a descriptive text of at least 40 words on the following topic:
+- WRITING 2 (5 marks)
+- Complete the following task. Write at least 40 words.
+- WRITING
+
+## g59_Sem1_tmplQSP_2025gr06sm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE SIX
+- Semester One -First Session
+- Write your answers on the Test Paper
+- Time: 1� hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five short dialogues about xxxxxxxx. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear an interview between xxxxxxxxx and xxxxxxxxx.
+- Listen, and shade in the bubble next to the correct option.
+- LISTENING
+- VOCABULARY (Items 1-5) (5 marks)
+- GRAMMAR (Items 6-10) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the statements with the texts.
+- For each statement, shade in the bubble under the correct option.
+- READING 2 (Items 6-10) (5 marks)
+- Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option.
+- READING
+- WRITING 1 (5 marks)
+- Write a story of at least 50 words based on the following pictures. You can use the words in the box to help you. You can also put in more details to make your story lively and interesting.
+- WRITING 2 (5 marks)
+- Write a review about xxxxxxx . Write at least 50 words.
+- WRITING
+
+## g59_Sem1_tmplQSP_2025gr07sm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE SEVEN
+- Semester One -First Session
+- Write your answers on the Test Paper
+- Time: 2 hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five people speaking XXXXXX. Listen, and for each question, shade in the bubble next to the correct answer.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear a dialogue between xxxxxxxxx and xxxxxxxxx. Listen, and
+- For each item, shade in the bubble to indicate whether the statement is True/False.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the five texts on the left with the texts in the box. (There is One extra text in the box.)
+- READING 2 (Items 6-10) (5 marks)
+- Read the text. Then complete the task.
+- READING 2 (continued)
+- For each question, write a short answer (not more than FOUR WORDS or a NUMBER)
+- READING
+- WRITING 1 (5 marks)
+- Write a paragraph about a xxxxxxx called Xxxxxx Xxxxxx. Use ALL the information in the box. Your writing should be correct and well-organized.
+- WRITING 2 (5 marks)
+- Complete the following task. Write at least 80 words.
+- WRITING
+
+## g59_Sem1_tmplQSP_2025gr08sm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE EIGHT
+- Semester One -First Session
+- Write your answers on the Test Paper
+- Time: 2 hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five people speaking XXXXXX. Listen, and for each question, shade in the bubble next to the correct answer.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear a dialogue between xxxxxxxxx and xxxxxxxxx. Listen, and
+- For each item, shade in the bubble to indicate whether the statement is True/False.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the five texts on the left with the texts in the box. (There is One extra text in the box.)
+- READING 2 (Items 5-10) (5 marks)
+- Read the text. Then complete the task.
+- READING 2 (continued)
+- For each question, write a short answer (not more than FOUR WORDS or a NUMBER)
+- READING
+- WRITING 1 (5 marks)
+- Write a text including all the information in the graph/figure below. Write at least 80 words.
+- WRITING 2 (5 marks)
+- Complete the following task. Write at least 80 words.
+- WRITING
+
+## g59_Sem1_tmplQSP_2025gr09sm1.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE NINE
+- Semester One -First Session
+- Write your answers on the Test Paper
+- Time: 2 hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five people speaking. Xxxx are they (xxxxxxx)(xx)?
+- Listen and for each item, shade in the bubble under the correct option.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear xxxx xxxxxxxx about xxxxxxx. Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-4) (4 marks)
+- Match the texts with the pictures.
+- For each text, shade in the bubble under the correct option.
+- READING 2 (Items 5-10) (6 marks)
+- Read the text. Then complete the task.
+- READING 2 (continued)
+- For each item, shade in the bubble next to the correct option.
+- READING
+- WRITING 1 (5 marks)
+- Write a paragraph about a xxxxxxx called Xxxxxx Xxxxxx. Use ALL the information in the box. Your writing should be correct and well-organized.
+- WRITING 2 (5 marks)
+- Complete the following task. Write at least 80 words.
+- WRITING
+
+## g59_Sem1_tmplQSP_2026gr05sm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE FIVE
+- Semester Two _ First Session
+- Write your answers on the Test Paper
+- Time: 1� hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five short texts about xxxxxxxxx.
+- For each text, there is one statement. Is each statement True or False?
+- Listen, and shade in the bubble under the correct option.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear xxxx xxxxxxx about xxxxxxx.
+- Listen and for each item, shade in the bubble next to the correct option.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the four texts on the left with the texts in the box. There is ONE extra text in the box.)
+- READING 2 (Items 6-10) (5 marks)
+- Read the email. For each question, write a short answer (not more than FOUR WORDS or a NUMBER).
+- READING
+- WRITING 1 (5 marks)
+- Write a story of at least 40 words based on the following pictures. You can use the words in the box to help you. You can also put in more details to make your story lively and interesting.
+- WRITING 1 (continued)
+- WRITING 2 (5 marks)
+- Write a descriptive text of at least 40 words on the following topic:
+- WRITING
+
+## g59_Sem1_tmplQSP_2026gr06sm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE SIX
+- Semester Two -First Session
+- Write your answers on the Test Paper
+- Time: 1� hours Pages: 8
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- Listen, and shade in the bubble under the correct option.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear xxxx xxxxxxx about xxxxxxx.
+- Listen and for each item, shade in the bubble next to the correct option.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (5 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- READING 2 (Items 6-10) (5 marks)
+- Read the text. For each question, write a short answer (not more than FOUR WORDS).
+- READING
+- WRITING 1 (5 marks]
+- Complete the following task. Write at least 50 words.
+- Task: Write a letter/ an email xxxxx xxx xxxx Xxxxxx xxxxxxx xxxxxxxxxxxxxxxx.
+- WRITING 2 [5 marks]
+- Write at least 50 words on the following topic:
+- WRITING
+
+## g59_Sem1_tmplQSP_2026gr07sm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE SEVEN
+- Semester Two _ First Session
+- Write your answers on the Test Paper
+- Time: 2 hours Pages: 10
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to listen to five different texts. Listen, and for each question, shade in the bubble next to the correct answer.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear xxxx xxxxxxxx about xxxxxxx. Listen, andFor each item, shade in the bubble to indicate whether the statement is True/False.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the texts with the pictures. For each text, shade in the bubble under the correct option. ( There is one extra picture.)
+- READING 2 (Items 6-10) (5 marks)
+- Read the text. Then complete the task.
+- READING 2 (continued)
+- For each question, write a short answer (not more than FOUR WORDS or a NUMBER).
+- READING
+- WRITING 1 (5 marks)
+- Write at least 80 words on the following topic:
+- WRITING 2 (5 marks)
+- Write a story of at least 80 words based on the following pictures. You can use the words in the box to help you.You can also put in more details to make your story lively and interesting.
+- WRITING 2 (continued)
+- WRITING
+- WRITING 2 (5 marks)
+- WRITING
+
+## g59_Sem1_tmplQSP_2026gr08sm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE EIGHT
+- Semester Two _ First Session
+- Write your answers on the Test Paper
+- Time: 2 hours Pages: 10
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to listen to five different texts. Listen, and for each question, shade in the bubble next to the correct answer.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear xxxx xxxxxxxx about xxxxxxx. Listen, andFor each item, shade in the bubble to indicate whether the statement is True/False.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-5) (5 marks)
+- Match the texts with the pictures. For each text, shade in the bubble under the correct option. ( There is one extra picture.)
+- READING 2 (Items 6-10) (5 marks)
+- Read the text. Then complete the task.
+- READING 2 (continued)
+- For each question, write a short answer (not more than FOUR WORDS or a NUMBER).
+- READING
+- WRITING 1 (5 marks)
+- Write at least 80 words on the following topic:
+- WRITING 2 (5 marks)
+- Write a story of at least 80 words based on the following pictures. You can use the words in the box to help you.You can also put in more details to make your story lively and interesting.
+- WRITING 2 (continued)
+- WRITING
+- WRITING 2 (5 marks)
+- WRITING
+
+## g59_Sem1_tmplQSP_2026gr09sm2.txt
+
+- ENGLISH LANGUAGE TEST
+- GRADE NINE
+- Semester Two _ First Session
+- Write your answers on the Test Paper
+- Time: 2 hours Pages: 10
+- LISTENING
+- GRM/VCB
+- READING
+- WRITING
+- TOTAL
+- LISTENING 1 (Items 1-5) (5 marks)
+- You are going to hear five short texts about xxxxxxxx. Match the pictures with the texts. For each text, shade in the bubble under the correct option.
+- LISTENING 2 (Items 6-10) (5 marks)
+- You are going to hear xxxx xxxxx about xxxxxxx.
+- For each item, shade in the bubble next to the correct option.
+- LISTENING
+- GRAMMAR/VOCABULARY (Items 1-10) (10 marks)
+- For each item, shade in the bubble next to the correct option.
+- GRM/VCB
+- READING 1 (Items 1-4) (4 marks)
+- Match the four texts on the left with the texts in the box. There are TWO extra texts in the box.)
+- READING 2 (Items 5-10) (6 marks)
+- Read the text. Then complete the task.
+- READING 2 (continued)
+- For each question, write a short answer (not more than FOUR WORDS or a NUMBER).
+- READING
+- WRITING 1 (5 marks)
+- Write at least 80 words on the following topic:
+- WRITING 2 (5 marks)
+- Write a story of at least 80 words based on the following pictures. You can use the words in the box to help you.You can also put in more details to make your story lively and interesting.
+- WRITING 2 (continued)
+- WRITING
+- WRITING 2 (5 marks)
+- WRITING
