@@ -2666,7 +2666,7 @@ function twoMinstr(sec) {
 }
 function ruledArea(id, rows) {
   const n = rows || 11;
-  return '<div class="wbox" style="--rows:' + n + '"><div class="wl" aria-hidden="true">' + '<i></i>'.repeat(n) + '</div>' +
+  return '<div class="wbox" style="--rows:' + n + '"><div class="wl" aria-hidden="true">' + '<i></i>'.repeat(Math.max(n, 30)) + '</div>' +
     '<textarea class="ruled" id="' + id + '" rows="' + n + '" aria-label="Writing answer"></textarea></div>' +
     '<div class="wwords" data-words-for="' + id + '">Words: 0</div>';
 }
@@ -2836,16 +2836,16 @@ function measureFit(mount) {
           return b; };
         if (sheets[i]) { sheets[i].dataset.nat = Math.round(bottom()); sheets[i].dataset.lim = Math.round(limit); }
         let k = 1;
-        for (let n = 0; n < 8 && bottom() > limit && k > 0.7; n++) {
+        for (let n = 0; n < 8 && bottom() > limit && k > 0.7 && !s.querySelector('.wbox'); n++) {
           const b = bottom();
           k = Math.max(0.7, Math.floor(k * (limit - pt) / (b - pt) * 100) / 100 - 0.005);
           s.style.setProperty('--fit', String(k));
         }
         /* readability: a short sheet is enlarged to fill the page (zoom keeps wrapping, so height grows in proportion) */
-        if (k === 1 && !/\bmcover\b/.test(s.className)) {
+        if (k === 1 && !/\bmcover\b/.test(s.className) && !s.querySelector('.wbox')) {
           const b0 = bottom();
           if (b0 > pt && b0 < limit) {
-            let g = Math.min(1.1, Math.floor((limit - pt) / (b0 - pt) * 0.78 * 100) / 100);
+            let g = Math.min(1.25, Math.floor((limit - pt) / (b0 - pt) * 0.86 * 100) / 100);
             if (g > 1.02) {
               s.style.setProperty('--fit', String(g));
               for (let n = 0; n < 6 && bottom() > limit && g > 1; n++) { g = Math.max(1, Math.round((g - 0.04) * 100) / 100); s.style.setProperty('--fit', String(g)); }

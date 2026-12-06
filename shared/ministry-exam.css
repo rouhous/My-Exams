@@ -343,3 +343,17 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
 .mai-body h4 { text-align: right; color: #0d573e; font-size: 15px; }
 .mai-body li { margin: 8px 0; }
 .mai-body p { margin: 4px 0; }
+
+/* Print: writing pages fill the whole page with large, evenly spaced ruled lines (official-model look) */
+@media print {
+  .msheet:has(.wbox) { height: 258mm !important; min-height: 258mm !important; overflow: hidden !important; }
+  .msheet:has(.wbox) > .mbody { display: flex; flex-direction: column; height: calc(258mm - 112px); min-height: 0; }
+  .msheet:has(.wbox) .mbody > * { flex: none; }
+  .msheet:has(.wbox) .mbody > .wbox { flex: 1 1 auto; height: auto !important; min-height: 0; margin: 8px 0 4px; }
+  .msheet:has(.wbox) .wbox .wl i { height: 44px; border-bottom: 1px solid #333; }
+  .msheet:has(.wbox) .wbox textarea.ruled { line-height: 44px; font-size: 16px; }
+  .msheet:has(.wbox) .wtopic, .msheet:has(.wbox) .wprompt { font-size: 1.12em; line-height: 1.6; }
+  .msheet:has(.wbox) .minstr, .msheet:has(.wbox) .wguid { font-size: 1.08em; }
+}
+
+.wbox .wl { overflow: hidden; }
