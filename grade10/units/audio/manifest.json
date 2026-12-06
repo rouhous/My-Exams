@@ -15,7 +15,7 @@
   "unit1-listening2-original-draft.json": {
     "sourceFile": "grade10/units/unit1-listening2-original-draft.json",
     "scriptSha256": "fa7022488b82a2f5a02fc8edf2231aa0e56d0ddc1c7969d4f5454ecf19827e89",
-    "mp3": "unit1-listening2.mp3",
+    "mp3": "unit1-listening2-p2.mp3",
     "status": "pending_generation",
     "durationSeconds": 273.48,
     "bytes": 3282069,
@@ -27,7 +27,7 @@
   "unit4-listening2-original-draft.json": {
     "sourceFile": "grade10/units/unit4-listening2-original-draft.json",
     "scriptSha256": "e3f098012d40e8860b713ee855622ca9a6296aaaf4953f19a80f7d650c40eadc",
-    "mp3": "unit4-listening2.mp3",
+    "mp3": "unit4-listening2-p2.mp3",
     "durationSeconds": 274.16,
     "bytes": 3290219,
     "voices": [
@@ -39,7 +39,7 @@
   "unit3-listening2-original-draft.json": {
     "sourceFile": "grade10/units/unit3-listening2-original-draft.json",
     "scriptSha256": "f88e8c5cdb32a7410090772e069a8aeb8622b5f998fff42e7c0f74d54bc7c188",
-    "mp3": "unit3-listening2.mp3",
+    "mp3": "unit3-listening2-p2.mp3",
     "durationSeconds": 279.43,
     "bytes": 3353540,
     "voices": [
@@ -64,7 +64,7 @@
   "unit2-listening2-original-draft.json": {
     "sourceFile": "grade10/units/unit2-listening2-original-draft.json",
     "scriptSha256": "4f098fdd3e2354d4986b47805c7d74c4a9b22f1ae0a71e8d8ca62a63caf67a06",
-    "mp3": "unit2-listening2.mp3",
+    "mp3": "unit2-listening2-p2.mp3",
     "durationSeconds": 313.7,
     "bytes": 3764812,
     "voices": [
