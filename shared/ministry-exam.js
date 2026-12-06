@@ -88,7 +88,7 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     let b = secHeader('Listening 2  (Items ' + st + ' – ' + end + ')', sec.marks);
     b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Part One</u></b>: <i>' +
       (isNote ? 'Complete the notes. Write <b>NO MORE THAN TWO WORDS</b> for each answer.' : SA) + '</i></div>';
-    b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
+    b += listenBox(cfg.audio.lst2, sec.verifiedAudio, /Part One/.test(sec.script||sec.passage||''));
     if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
     let parted = false;
     qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'short';
@@ -172,7 +172,7 @@ function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
   } else if (key === 'lst2') {
     let b = secHeader('LISTENING 2  (Items ' + st + '-' + end + ')', sec.marks);
     b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Task One</u></b>: <i>' + SA + '</i></div>';
-    b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
+    b += listenBox(cfg.audio.lst2, sec.verifiedAudio, /Part One/.test(sec.script||sec.passage||''));
     if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
     let parted = false;
     qs.forEach((q, i) => { const id = key + '-' + i; pushQ(id, q); const ty = q.type || 'short';
@@ -2526,12 +2526,12 @@ function qrSvg(url) {
   catch (e) { return ''; }
 }
 
-function listenBox(url, verified) {
+function listenBox(url, verified, parts) {
   if (url) {
     const abs = (() => { try { return new URL(url, location.href).href; } catch (e) { return url; } })();
     return '<div class="mlisten"><span class="lab">&#9654; Listen</span><audio controls preload="metadata" src="' + esc(url) + '"></audio></div>' +
-      '<div class="mnote">' + (verified ? 'Source-matched recording, read twice.' : 'Recording is played twice.') + '</div>' +
-      '<div class="mqr"><div class="qrimg">' + qrSvg(abs) + '</div><div class="qrtxt"><b>Scan to listen</b><br>The recording is played twice.<br><span>' + esc(abs.replace(/^https?:\/\//, '')) + '</span></div></div>';
+      '<div class="mnote">' + (parts ? 'Each part is played twice.' : (verified ? 'Source-matched recording, read twice.' : 'Recording is played twice.')) + '</div>' +
+      '<div class="mqr"><div class="qrimg">' + qrSvg(abs) + '</div><div class="qrtxt"><b>Scan to listen</b><br>' + (parts ? 'Each part is played twice.' : 'The recording is played twice.') + '<br><span>' + esc(abs.replace(/^https?:\/\//, '')) + '</span></div></div>';
   }
   return '<div class="mnote">No verified recording online: the teacher reads the script twice.</div>';
 }
@@ -2710,7 +2710,7 @@ function buildSheets(cfg, selected, questions) {
     } else if (key === 'lst2') {
       let b = secHeader('Listening 2  (Items ' + st + ' – ' + (st + sec.questions.length - 1) + ')', sec.marks);
       b += '<div class="minstr">You are going to hear a talk.<br><b style="font-style:italic"><u>Part One</u></b>: <i>For each item, write a <u>short</u> answer (<b>not more than FOUR WORDS or a NUMBER</b>).</i></div>';
-      b += listenBox(cfg.audio.lst2, sec.verifiedAudio);
+      b += listenBox(cfg.audio.lst2, sec.verifiedAudio, /Part One/.test(sec.script||sec.passage||''));
       if (cfg.mode === 'skill' && sec.script) b += '<details><summary>Teacher script (supervised practice only)</summary><div class="mscript">' + esc(sec.script) + '</div></details>';
       sec.questions.forEach((q, i) => {
         const id = key + '-' + i;
