@@ -1,427 +1,431 @@
 {
- "id": "final-11-core-final3",
- "grade": 11,
- "durationMinutes": 150,
- "marks": 60,
- "status": "final_all_new",
- "sections": {
-  "vcb": {
-   "title": "Vocabulary cloze",
-   "marks": 5,
-   "passage": "Our class won the first (1) _____ at the science fair for a solar charging station. Before the fair, we had an (2) _____ with the school radio about our project. In the heritage club, we learned that every old (3) _____ in the souq has a story. Our teacher checks the club's (4) _____ every week so visits do not clash with exams. At the exhibition, the weaver showed us how a palm-leaf (5) _____ is made.",
-   "questions": [
-    {
-     "stem": "Gap 1",
-     "options": [
-      "prize",
-      "price",
-      "priest"
-     ],
-     "answer": 0,
-     "meaningAr": "جائزة",
-     "explanationAr": "prize تعني جائزة: won the first prize.",
-     "category": "vocabulary",
-     "type": "mc"
+  "id": "final-11-core-final3",
+  "grade": 11,
+  "durationMinutes": 150,
+  "marks": 60,
+  "status": "final_all_new",
+  "sections": {
+    "vcb": {
+      "title": "Vocabulary cloze",
+      "marks": 5,
+      "passage": "Our class won the first (1) _____ at the science fair for a solar charging station. Before the fair, we had an (2) _____ with the school radio about our project. In the heritage club, we learned that every old (3) _____ in the souq has a story. Our teacher checks the club's (4) _____ every week so visits do not clash with exams. At the exhibition, the weaver showed us how a palm-leaf (5) _____ is made.",
+      "questions": [
+        {
+          "stem": "Gap 1",
+          "options": [
+            "prize",
+            "price",
+            "priest"
+          ],
+          "answer": 0,
+          "meaningAr": "جائزة",
+          "explanationAr": "prize تعني جائزة: won the first prize.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 2",
+          "options": [
+            "interview",
+            "accident",
+            "exercise"
+          ],
+          "answer": 0,
+          "meaningAr": "مقابلة",
+          "explanationAr": "interview تعني مقابلة: an interview with the school radio.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 3",
+          "options": [
+            "custom",
+            "storm",
+            "machine"
+          ],
+          "answer": 0,
+          "meaningAr": "عادة أو تقليد",
+          "explanationAr": "custom تعني عادة أو تقليد: every old custom has a story.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 4",
+          "options": [
+            "timetable",
+            "temperature",
+            "umbrella"
+          ],
+          "answer": 0,
+          "meaningAr": "الجدول",
+          "explanationAr": "timetable تعني الجدول الزمني: the club's timetable.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 5",
+          "options": [
+            "basket",
+            "button",
+            "battery"
+          ],
+          "answer": 0,
+          "meaningAr": "سلة",
+          "explanationAr": "basket تعني سلة: a palm-leaf basket.",
+          "category": "vocabulary",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 2",
-     "options": [
-      "interview",
-      "accident",
-      "exercise"
-     ],
-     "answer": 0,
-     "meaningAr": "مقابلة",
-     "explanationAr": "interview تعني مقابلة: an interview with the school radio.",
-     "category": "vocabulary",
-     "type": "mc"
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Asma: I (1) _____ my poster when the teacher called me.\nYousuf: (2) _____ you finished the report for the fair yet?\nAsma: Not yet. I heard that the winners (3) _____ announced next Monday.\nYousuf: Yes. You (4) _____ forget to charge the batteries tonight.\nAsma: I will not. If the weather (5) _____ cloudy tomorrow, the station will still work.",
+      "questions": [
+        {
+          "stem": "Gap 1",
+          "options": [
+            "was making",
+            "made"
+          ],
+          "answer": 0,
+          "ruleAr": "نستخدم الماضي المستمر (was making) لفعل طويل قطعه فعل قصير (called).",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 2",
+          "options": [
+            "Have",
+            "Did"
+          ],
+          "answer": 0,
+          "ruleAr": "مع yet نستخدم المضارع التام: Have you finished.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 3",
+          "options": [
+            "will be",
+            "are"
+          ],
+          "answer": 0,
+          "ruleAr": "نستخدم المبني للمجهول في المستقبل: will be announced، و next Monday تدل على المستقبل.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 4",
+          "options": [
+            "must not",
+            "do not"
+          ],
+          "answer": 0,
+          "ruleAr": "must not تعني ممنوع أو لا يجب: You must not forget.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 5",
+          "options": [
+            "is",
+            "will be"
+          ],
+          "answer": 0,
+          "ruleAr": "في الشرطية الأولى: If + مضارع بسيط: If the weather is cloudy، وفي الجملة الثانية will.",
+          "category": "grammar",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 3",
-     "options": [
-      "custom",
-      "storm",
-      "machine"
-     ],
-     "answer": 0,
-     "meaningAr": "عادة أو تقليد",
-     "explanationAr": "custom تعني عادة أو تقليد: every old custom has a story.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg1": {
+      "title": "Reading 1: Short texts",
+      "marks": 5,
+      "texts": [
+        {
+          "passage": "Notice: The heritage club visit to the old souq is this Thursday, not Friday. The bus leaves at 8.30 sharp. Wear your school uniform and bring a hat.",
+          "statement": "The souq visit is on Friday.",
+          "answer": 1
+        },
+        {
+          "passage": "Hi Yousuf, the solar panels are in my car. I will drop them at the workshop at seven tomorrow morning. Please open the back door for me. Uncle Khamis",
+          "statement": "Uncle Khamis will bring the panels in the evening.",
+          "answer": 1
+        },
+        {
+          "passage": "Class reminder: the first aid course starts on Monday in Room 3. There are only twenty places. Give your name to Mrs Huda before Sunday if you want to join.",
+          "statement": "Students can join the course without giving their names.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear parents, the science fair exhibition is open to families on Wednesday from 4 to 7 pm. Students must stay with their projects until 6.30. Refreshments are provided.",
+          "statement": "Families can visit the exhibition on Wednesday.",
+          "answer": 0
+        },
+        {
+          "passage": "Message from the radio team: we record the morning bulletin at 7.15 every day. If you have news for the bulletin, send it to us before 6 pm the day before.",
+          "statement": "The bulletin is recorded in the afternoon.",
+          "answer": 1
+        }
+      ],
+      "questions": [
+        {
+          "stem": "The souq visit is on Friday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "this Thursday, not Friday",
+          "type": "mc"
+        },
+        {
+          "stem": "Uncle Khamis will bring the panels in the evening.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "at seven tomorrow morning",
+          "type": "mc"
+        },
+        {
+          "stem": "Students can join the course without giving their names.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "Give your name to Mrs Huda before Sunday",
+          "type": "mc"
+        },
+        {
+          "stem": "Families can visit the exhibition on Wednesday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "evidence": "open to families on Wednesday from 4 to 7 pm",
+          "type": "mc"
+        },
+        {
+          "stem": "The bulletin is recorded in the afternoon.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "we record the morning bulletin at 7.15 every day",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 4",
-     "options": [
-      "timetable",
-      "temperature",
-      "umbrella"
-     ],
-     "answer": 0,
-     "meaningAr": "الجدول",
-     "explanationAr": "timetable تعني الجدول الزمني: the club's timetable.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg2": {
+      "title": "Reading 2",
+      "marks": 7,
+      "passage": "Should every student learn first aid?\n\nAccidents do not make appointments. They happen in playgrounds, kitchens and on the road, usually when no adult is near. Supporters of first aid education argue that a trained student can keep a small accident small: cooling a burn, stopping a nosebleed, or calling the right number with clear information can change everything in the first minutes.\n\nFirst aid lessons also build character, supporters say. A teenager who has practised staying calm with a mannequin is more likely to stay calm with a real person. The lessons teach responsibility too: students learn that helping is a skill, not just a kind wish.\n\nCritics worry about time and fear. The school day is already full, they say, and first aid belongs to clubs or weekend courses, not the exam timetable. Some parents also fear that practising emergencies will frighten younger students or make them feel responsible for things they cannot control.\n\nMany schools have found a compromise: two short courses a year, taught by a visiting nurse, with no exam at the end. Students learn the basics, keep a small card of emergency numbers, and practise once a term. Nobody becomes a doctor in two afternoons, but everybody leaves knowing the first three steps, and sometimes three steps are enough.",
+      "questions": [
+        {
+          "stem": "Supporters say a trained student can ____________.",
+          "options": [
+            "prevent every accident",
+            "keep a small accident small",
+            "work as a doctor"
+          ],
+          "answer": 1,
+          "evidence": "a trained student can keep a small accident small",
+          "type": "mc"
+        },
+        {
+          "stem": "In the first minutes, clear information helps when ____________.",
+          "options": [
+            "calling the right number",
+            "writing an essay",
+            "taking a photograph"
+          ],
+          "answer": 0,
+          "evidence": "calling the right number with clear information can change everything in the first minutes",
+          "type": "mc"
+        },
+        {
+          "stem": "Practising with a mannequin helps students stay ____________.",
+          "options": [
+            "quiet",
+            "calm",
+            "young"
+          ],
+          "answer": 1,
+          "evidence": "A teenager who has practised staying calm with a mannequin is more likely to stay calm",
+          "type": "mc"
+        },
+        {
+          "stem": "Supporters say helping is ____________.",
+          "options": [
+            "only a kind wish",
+            "a skill",
+            "impossible"
+          ],
+          "answer": 1,
+          "evidence": "students learn that helping is a skill, not just a kind wish",
+          "type": "mc"
+        },
+        {
+          "stem": "Critics say first aid belongs to ____________.",
+          "options": [
+            "the exam timetable",
+            "clubs or weekend courses",
+            "the morning assembly"
+          ],
+          "answer": 1,
+          "evidence": "first aid belongs to clubs or weekend courses, not the exam timetable",
+          "type": "mc"
+        },
+        {
+          "stem": "The compromise course ends with ____________.",
+          "options": [
+            "a difficult exam",
+            "a certificate for doctors",
+            "no exam"
+          ],
+          "answer": 2,
+          "evidence": "with no exam at the end",
+          "type": "mc"
+        },
+        {
+          "stem": "The writer says students leave knowing ____________.",
+          "options": [
+            "everything about medicine",
+            "the first three steps",
+            "how to build hospitals"
+          ],
+          "answer": 1,
+          "evidence": "everybody leaves knowing the first three steps",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 5",
-     "options": [
-      "basket",
-      "button",
-      "battery"
-     ],
-     "answer": 0,
-     "meaningAr": "سلة",
-     "explanationAr": "basket تعني سلة: a palm-leaf basket.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg3": {
+      "title": "Reading 3",
+      "marks": 8,
+      "passage": "When Talal joined the school radio team, the morning bulletin was three minutes of old news read in a bored voice. Most students talked through it, and some teachers used the time to mark homework. Talal loved radio, and the bored voice hurt him.\n\nHe asked the team a simple question: what would students actually stop and listen to? The answers became a plan. First, real school news: match results on the same afternoon, not a week later. Second, a sixty-second interview with a different student every day. Third, a birthday song for anyone whose birthday it was. The team of four divided the work, and Talal learned to edit sound on a free program at night.\n\nThe first new bulletin was a disaster. The microphone failed after twenty seconds, the interview guest forgot her words, and the birthday song played twice. Talal wanted to hide under the desk. But the next day, three students stopped him in the corridor to say the bulletin was fun, and one asked how to join the team.\n\nBy the end of term, the bulletin had its own jingle, two new members, and a waiting list of interview guests. The head teacher started listening on purpose. Talal still has the recording of the first terrible bulletin on his phone. He plays it when a new member feels embarrassed, and says: this is where we started. Beginning badly is still beginning.",
+      "questions": [
+        {
+          "stem": "How long was the old morning bulletin?",
+          "answer": "three minutes",
+          "maxWords": 3,
+          "answers": [
+            "three minutes",
+            "3 minutes"
+          ],
+          "evidence": "the morning bulletin was three minutes of old news",
+          "type": "short"
+        },
+        {
+          "stem": "How many students were in the team?",
+          "answer": "four",
+          "maxWords": 2,
+          "answers": [
+            "four",
+            "4"
+          ],
+          "evidence": "The team of four divided the work",
+          "type": "short"
+        },
+        {
+          "stem": "Where did Talal learn to edit sound?",
+          "answer": "on a free program",
+          "maxWords": 5,
+          "answers": [
+            "on a free program",
+            "on a free program at night",
+            "at night"
+          ],
+          "evidence": "Talal learned to edit sound on a free program at night",
+          "type": "short"
+        },
+        {
+          "stem": "What did the head teacher start doing on purpose?",
+          "answer": "listening",
+          "maxWords": 2,
+          "answers": [
+            "listening",
+            "listening to the bulletin",
+            "started listening"
+          ],
+          "evidence": "The head teacher started listening on purpose",
+          "type": "short"
+        },
+        {
+          "stem": "When did the old bulletin give the match results?",
+          "options": [
+            "On the same afternoon",
+            "A week later",
+            "The next morning"
+          ],
+          "answer": 0,
+          "evidence": "match results on the same afternoon, not a week later",
+          "type": "mc"
+        },
+        {
+          "stem": "How was the first new bulletin?",
+          "options": [
+            "A success",
+            "A small success",
+            "A disaster"
+          ],
+          "answer": 2,
+          "evidence": "The first new bulletin was a disaster",
+          "type": "mc"
+        },
+        {
+          "stem": "What happened after the first bulletin?",
+          "options": [
+            "Nobody was interested",
+            "One person asked how to join the team",
+            "The team stopped"
+          ],
+          "answer": 1,
+          "evidence": "one asked how to join the team",
+          "type": "mc"
+        },
+        {
+          "stem": "What did Talal do with the recording of the first bulletin?",
+          "options": [
+            "He deleted it",
+            "He sent it to the teacher",
+            "He still has it on his phone"
+          ],
+          "answer": 2,
+          "evidence": "Talal still has the recording of the first terrible bulletin on his phone",
+          "type": "mc"
+        }
+      ]
+    },
+    "wrt1": {
+      "marks": 5,
+      "prompt": "Write an informative text of at least 85 words about how students can present a science project clearly at a fair. Give two clear examples and finish with a conclusion.",
+      "minWords": 85,
+      "title": "Writing 1",
+      "grading": "teacher review"
+    },
+    "wrt2": {
+      "marks": 10,
+      "prompt": "Your friend emails you: 'Our class wants to organise a visit to the old souq. How did your heritage club do it?' Write an email of at least 100 words to your friend. Explain how to plan the visit, what to take, and how to make it useful for everyone.",
+      "minWords": 100,
+      "title": "Writing 2",
+      "grading": "teacher review",
+      "tasks": [
+        {
+          "type": "Formal email",
+          "prompt": "Your heritage club wants to visit the old souq with another class. Write a formal email of at least 100 words to the souq's visitor office manager, Mr Khalid. Ask for permission to visit, explain what the group will do and how many students will come, and ask about the best time and any rules for visitors."
+        },
+        {
+          "type": "Informal email",
+          "prompt": "Your friend emails you: 'Our class wants to organise a visit to the old souq. How did your heritage club do it?' Write an email of at least 100 words to your friend. Explain how to plan the visit, what to take, and how to make it useful for everyone."
+        }
+      ]
     }
-   ]
-  },
-  "grm": {
-   "title": "Grammar: Dialogue cloze",
-   "marks": 5,
-   "passage": "Asma: I (1) _____ my poster when the teacher called me.\nYousuf: (2) _____ you finished the report for the fair yet?\nAsma: Not yet. I heard that the winners (3) _____ announced next Monday.\nYousuf: Yes. You (4) _____ forget to charge the batteries tonight.\nAsma: I will not. If the weather (5) _____ cloudy tomorrow, the station will still work.",
-   "questions": [
-    {
-     "stem": "Gap 1",
-     "options": [
-      "was making",
-      "made"
-     ],
-     "answer": 0,
-     "ruleAr": "نستخدم الماضي المستمر (was making) لفعل طويل قطعه فعل قصير (called).",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 2",
-     "options": [
-      "Have",
-      "Did"
-     ],
-     "answer": 0,
-     "ruleAr": "مع yet نستخدم المضارع التام: Have you finished.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 3",
-     "options": [
-      "will be",
-      "are"
-     ],
-     "answer": 0,
-     "ruleAr": "نستخدم المبني للمجهول في المستقبل: will be announced، و next Monday تدل على المستقبل.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 4",
-     "options": [
-      "must not",
-      "do not"
-     ],
-     "answer": 0,
-     "ruleAr": "must not تعني ممنوع أو لا يجب: You must not forget.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 5",
-     "options": [
-      "is",
-      "will be"
-     ],
-     "answer": 0,
-     "ruleAr": "في الشرطية الأولى: If + مضارع بسيط: If the weather is cloudy، وفي الجملة الثانية will.",
-     "category": "grammar",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg1": {
-   "title": "Reading 1: Short texts",
-   "marks": 5,
-   "texts": [
-    {
-     "passage": "Notice: The heritage club visit to the old souq is this Thursday, not Friday. The bus leaves at 8.30 sharp. Wear your school uniform and bring a hat.",
-     "statement": "The souq visit is on Friday.",
-     "answer": 1
-    },
-    {
-     "passage": "Hi Yousuf, the solar panels are in my car. I will drop them at the workshop at seven tomorrow morning. Please open the back door for me. Uncle Khamis",
-     "statement": "Uncle Khamis will bring the panels in the evening.",
-     "answer": 1
-    },
-    {
-     "passage": "Class reminder: the first aid course starts on Monday in Room 3. There are only twenty places. Give your name to Mrs Huda before Sunday if you want to join.",
-     "statement": "Students can join the course without giving their names.",
-     "answer": 1
-    },
-    {
-     "passage": "Dear parents, the science fair exhibition is open to families on Wednesday from 4 to 7 pm. Students must stay with their projects until 6.30. Refreshments are provided.",
-     "statement": "Families can visit the exhibition on Wednesday.",
-     "answer": 0
-    },
-    {
-     "passage": "Message from the radio team: we record the morning bulletin at 7.15 every day. If you have news for the bulletin, send it to us before 6 pm the day before.",
-     "statement": "The bulletin is recorded in the afternoon.",
-     "answer": 1
-    }
-   ],
-   "questions": [
-    {
-     "stem": "The souq visit is on Friday.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "this Thursday, not Friday",
-     "type": "mc"
-    },
-    {
-     "stem": "Uncle Khamis will bring the panels in the evening.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "at seven tomorrow morning",
-     "type": "mc"
-    },
-    {
-     "stem": "Students can join the course without giving their names.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Give your name to Mrs Huda before Sunday",
-     "type": "mc"
-    },
-    {
-     "stem": "Families can visit the exhibition on Wednesday.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "open to families on Wednesday from 4 to 7 pm",
-     "type": "mc"
-    },
-    {
-     "stem": "The bulletin is recorded in the afternoon.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "we record the morning bulletin at 7.15 every day",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg2": {
-   "title": "Reading 2",
-   "marks": 7,
-   "passage": "Should every student learn first aid?\n\nAccidents do not make appointments. They happen in playgrounds, kitchens and on the road, usually when no adult is near. Supporters of first aid education argue that a trained student can keep a small accident small: cooling a burn, stopping a nosebleed, or calling the right number with clear information can change everything in the first minutes.\n\nFirst aid lessons also build character, supporters say. A teenager who has practised staying calm with a mannequin is more likely to stay calm with a real person. The lessons teach responsibility too: students learn that helping is a skill, not just a kind wish.\n\nCritics worry about time and fear. The school day is already full, they say, and first aid belongs to clubs or weekend courses, not the exam timetable. Some parents also fear that practising emergencies will frighten younger students or make them feel responsible for things they cannot control.\n\nMany schools have found a compromise: two short courses a year, taught by a visiting nurse, with no exam at the end. Students learn the basics, keep a small card of emergency numbers, and practise once a term. Nobody becomes a doctor in two afternoons, but everybody leaves knowing the first three steps, and sometimes three steps are enough.",
-   "questions": [
-    {
-     "stem": "Supporters say a trained student can ____________.",
-     "options": [
-      "prevent every accident",
-      "keep a small accident small",
-      "work as a doctor"
-     ],
-     "answer": 1,
-     "evidence": "a trained student can keep a small accident small",
-     "type": "mc"
-    },
-    {
-     "stem": "In the first minutes, clear information helps when ____________.",
-     "options": [
-      "calling the right number",
-      "writing an essay",
-      "taking a photograph"
-     ],
-     "answer": 0,
-     "evidence": "calling the right number with clear information can change everything in the first minutes",
-     "type": "mc"
-    },
-    {
-     "stem": "Practising with a mannequin helps students stay ____________.",
-     "options": [
-      "quiet",
-      "calm",
-      "young"
-     ],
-     "answer": 1,
-     "evidence": "A teenager who has practised staying calm with a mannequin is more likely to stay calm",
-     "type": "mc"
-    },
-    {
-     "stem": "Supporters say helping is ____________.",
-     "options": [
-      "only a kind wish",
-      "a skill",
-      "impossible"
-     ],
-     "answer": 1,
-     "evidence": "students learn that helping is a skill, not just a kind wish",
-     "type": "mc"
-    },
-    {
-     "stem": "Critics say first aid belongs to ____________.",
-     "options": [
-      "the exam timetable",
-      "clubs or weekend courses",
-      "the morning assembly"
-     ],
-     "answer": 1,
-     "evidence": "first aid belongs to clubs or weekend courses, not the exam timetable",
-     "type": "mc"
-    },
-    {
-     "stem": "The compromise course ends with ____________.",
-     "options": [
-      "a difficult exam",
-      "a certificate for doctors",
-      "no exam"
-     ],
-     "answer": 2,
-     "evidence": "with no exam at the end",
-     "type": "mc"
-    },
-    {
-     "stem": "The writer says students leave knowing ____________.",
-     "options": [
-      "everything about medicine",
-      "the first three steps",
-      "how to build hospitals"
-     ],
-     "answer": 1,
-     "evidence": "everybody leaves knowing the first three steps",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg3": {
-   "title": "Reading 3",
-   "marks": 8,
-   "passage": "When Talal joined the school radio team, the morning bulletin was three minutes of old news read in a bored voice. Most students talked through it, and some teachers used the time to mark homework. Talal loved radio, and the bored voice hurt him.\n\nHe asked the team a simple question: what would students actually stop and listen to? The answers became a plan. First, real school news: match results on the same afternoon, not a week later. Second, a sixty-second interview with a different student every day. Third, a birthday song for anyone whose birthday it was. The team of four divided the work, and Talal learned to edit sound on a free program at night.\n\nThe first new bulletin was a disaster. The microphone failed after twenty seconds, the interview guest forgot her words, and the birthday song played twice. Talal wanted to hide under the desk. But the next day, three students stopped him in the corridor to say the bulletin was fun, and one asked how to join the team.\n\nBy the end of term, the bulletin had its own jingle, two new members, and a waiting list of interview guests. The head teacher started listening on purpose. Talal still has the recording of the first terrible bulletin on his phone. He plays it when a new member feels embarrassed, and says: this is where we started. Beginning badly is still beginning.",
-   "questions": [
-    {
-     "stem": "How long was the old morning bulletin?",
-     "answer": "three minutes",
-     "maxWords": 3,
-     "answers": [
-      "three minutes",
-      "3 minutes"
-     ],
-     "evidence": "the morning bulletin was three minutes of old news",
-     "type": "short"
-    },
-    {
-     "stem": "How many students were in the team?",
-     "answer": "four",
-     "maxWords": 2,
-     "answers": [
-      "four",
-      "4"
-     ],
-     "evidence": "The team of four divided the work",
-     "type": "short"
-    },
-    {
-     "stem": "Where did Talal learn to edit sound?",
-     "answer": "on a free program",
-     "maxWords": 5,
-     "answers": [
-      "on a free program",
-      "on a free program at night",
-      "at night"
-     ],
-     "evidence": "Talal learned to edit sound on a free program at night",
-     "type": "short"
-    },
-    {
-     "stem": "What did the head teacher start doing on purpose?",
-     "answer": "listening",
-     "maxWords": 2,
-     "answers": [
-      "listening",
-      "listening to the bulletin",
-      "started listening"
-     ],
-     "evidence": "The head teacher started listening on purpose",
-     "type": "short"
-    },
-    {
-     "stem": "The old bulletin gave match results a week later.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "match results on the same afternoon, not a week later",
-     "type": "mc"
-    },
-    {
-     "stem": "The first new bulletin was a success.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "The first new bulletin was a disaster",
-     "type": "mc"
-    },
-    {
-     "stem": "Nobody asked to join the team after the first bulletin.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "one asked how to join the team",
-     "type": "mc"
-    },
-    {
-     "stem": "Talal deleted the recording of the first bulletin.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Talal still has the recording of the first terrible bulletin on his phone",
-     "type": "mc"
-    }
-   ]
-  },
-  "wrt1": {
-   "marks": 5,
-   "prompt": "Write an informative text of at least 85 words about how students can present a science project clearly at a fair. Give two clear examples and finish with a conclusion.",
-   "minWords": 85,
-   "title": "Writing 1",
-   "grading": "teacher review"
-  },
-  "wrt2": {
-   "marks": 10,
-   "prompt": "Your friend emails you: 'Our class wants to organise a visit to the old souq. How did your heritage club do it?' Write an email of at least 100 words to your friend. Explain how to plan the visit, what to take, and how to make it useful for everyone.",
-   "minWords": 100,
-   "title": "Writing 2",
-   "grading": "teacher review",
-   "tasks": [
-    {
-     "type": "Formal email",
-     "prompt": "Your heritage club wants to visit the old souq with another class. Write a formal email of at least 100 words to the souq's visitor office manager, Mr Khalid. Ask for permission to visit, explain what the group will do and how many students will come, and ask about the best time and any rules for visitors."
-    },
-    {
-     "type": "Informal email",
-     "prompt": "Your friend emails you: 'Our class wants to organise a visit to the old souq. How did your heritage club do it?' Write an email of at least 100 words to your friend. Explain how to plan the visit, what to take, and how to make it useful for everyone."
-    }
-   ]
   }
- }
 }
