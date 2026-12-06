@@ -1,482 +1,486 @@
 {
- "id": "final-12-core-final2",
- "grade": 12,
- "durationMinutes": 180,
- "marks": 70,
- "status": "final_all_new",
- "sections": {
-  "vcb": {
-   "title": "Vocabulary cloze",
-   "marks": 5,
-   "passage": "Our class kept a travel (1) _____ for the trip, with the bus times and the name of the reserve. At the visitor centre, a friendly (2) _____ gave us a map and a torch. The university sends every new student a (3) _____ letter with the date of the first lecture. My sister bought a handmade basket as a (4) _____ of our day at the souq. We asked the hotel for a late (5) _____ because our bus left after lunch.",
-   "questions": [
-    {
-     "stem": "Gap 1",
-     "options": [
-      "itinerary",
-      "accident",
-      "exam"
-     ],
-     "answer": 0,
-     "meaningAr": "برنامج الرحلة",
-     "explanationAr": "itinerary تعني برنامج الرحلة وتفاصيلها: a travel itinerary.",
-     "category": "vocabulary",
-     "type": "mc"
+  "id": "final-12-core-final2",
+  "grade": 12,
+  "durationMinutes": 180,
+  "marks": 70,
+  "status": "final_all_new",
+  "sections": {
+    "vcb": {
+      "title": "Vocabulary cloze",
+      "marks": 5,
+      "passage": "Our class kept a travel (1) _____ for the trip, with the bus times and the name of the reserve. At the visitor centre, a friendly (2) _____ gave us a map and a torch. The university sends every new student a (3) _____ letter with the date of the first lecture. My sister bought a handmade basket as a (4) _____ of our day at the souq. We asked the hotel for a late (5) _____ because our bus left after lunch.",
+      "questions": [
+        {
+          "stem": "Gap 1",
+          "options": [
+            "itinerary",
+            "accident",
+            "exam"
+          ],
+          "answer": 0,
+          "meaningAr": "برنامج الرحلة",
+          "explanationAr": "itinerary تعني برنامج الرحلة وتفاصيلها: a travel itinerary.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 2",
+          "options": [
+            "ranger",
+            "pilot",
+            "banker"
+          ],
+          "answer": 0,
+          "meaningAr": "الحارس / المرشد",
+          "explanationAr": "ranger تعني حارس المحمية أو المرشد: a friendly ranger.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 3",
+          "options": [
+            "registration",
+            "holiday",
+            "complaint"
+          ],
+          "answer": 0,
+          "meaningAr": "التسجيل",
+          "explanationAr": "registration تعني التسجيل: a registration letter.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 4",
+          "options": [
+            "souvenir",
+            "salary",
+            "subject"
+          ],
+          "answer": 0,
+          "meaningAr": "تذكار",
+          "explanationAr": "souvenir تعني تذكار: a souvenir of our day.",
+          "category": "vocabulary",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 5",
+          "options": [
+            "checkout",
+            "check-in",
+            "checkup"
+          ],
+          "answer": 0,
+          "meaningAr": "المغادرة",
+          "explanationAr": "checkout تعني مغادرة الفندق: a late checkout.",
+          "category": "vocabulary",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 2",
-     "options": [
-      "ranger",
-      "pilot",
-      "banker"
-     ],
-     "answer": 0,
-     "meaningAr": "الحارس / المرشد",
-     "explanationAr": "ranger تعني حارس المحمية أو المرشد: a friendly ranger.",
-     "category": "vocabulary",
-     "type": "mc"
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Rashid: I (1) _____ never seen a turtle before our trip.\nBalqis: Really? Our teacher said the reserve (2) _____ opened in 1996.\nRashid: I did not know that. Next year our teacher told us we (3) _____ visit a different place.\nBalqis: I hope so. If I (4) _____ the leader next time, I would choose the mountains.\nRashid: You (5) _____ better start saving money now, the mountain huts are not cheap.",
+      "questions": [
+        {
+          "stem": "Gap 1",
+          "options": [
+            "have",
+            "had"
+          ],
+          "answer": 0,
+          "ruleAr": "نستخدم المضارع التام (have never seen) لتجربة في الحياة حتى الآن.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 2",
+          "options": [
+            "was",
+            "is"
+          ],
+          "answer": 0,
+          "ruleAr": "نستخدم المبني للمجهول في الماضي: was opened، و 1996 تدل على الماضي.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 3",
+          "options": [
+            "would",
+            "will"
+          ],
+          "answer": 0,
+          "ruleAr": "في الكلام المنقول عن الماضي نستخدم would بدلاً من will.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 4",
+          "options": [
+            "were",
+            "am"
+          ],
+          "answer": 0,
+          "ruleAr": "في الشرطية الثانية للخيال: If + ماضٍ بسيط: If I were the leader.",
+          "category": "grammar",
+          "type": "mc"
+        },
+        {
+          "stem": "Gap 5",
+          "options": [
+            "had",
+            "have"
+          ],
+          "answer": 0,
+          "ruleAr": "had better تعني من الأفضل: You had better start saving.",
+          "category": "grammar",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 3",
-     "options": [
-      "registration",
-      "holiday",
-      "complaint"
-     ],
-     "answer": 0,
-     "meaningAr": "التسجيل",
-     "explanationAr": "registration تعني التسجيل: a registration letter.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg1": {
+      "title": "Reading 1: Short texts",
+      "marks": 7,
+      "texts": [
+        {
+          "passage": "Travel notice: The class bus to Ras Al Jinz leaves school at 7.00 sharp on Thursday. Bring your signed permission letter, a torch and warm clothes for the night. Students without letters cannot travel.",
+          "statement": "Students can travel without a permission letter.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear Rashid, your university registration is complete. Your student card is ready for collection from the admissions office, building 4, from Sunday to Thursday, 8.00 to 2.00. Please bring your national ID.",
+          "statement": "Rashid must bring his national ID to collect his card.",
+          "answer": 0
+        },
+        {
+          "passage": "Hotel reminder: breakfast is served in the main restaurant from 6.30 to 10.00. Guests leaving before 6.30 can order a breakfast box from reception the evening before.",
+          "statement": "Early leavers can get a breakfast box.",
+          "answer": 0
+        },
+        {
+          "passage": "Shop policy: you may exchange any item within fourteen days with the receipt. Sale items cannot be exchanged or refunded. Thank you for shopping with us.",
+          "statement": "Sale items can be refunded.",
+          "answer": 1
+        },
+        {
+          "passage": "From the hiking club: Friday's walk is moved to Wadi Shab because of road works at Wadi Bani Khalid. Same meeting time, 6.45 at the school gate. Swimming clothes are needed this week.",
+          "statement": "The walk is at Wadi Bani Khalid this Friday.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear parents, the school travel meeting is on Monday at 5 pm in the library. We will explain the trip plan, the cost and the safety rules. Tea and coffee will be served.",
+          "statement": "The meeting is about the school trip.",
+          "answer": 0
+        },
+        {
+          "passage": "University bus update: from 1 November, bus 12 leaves the main gate at 7.15, not 7.30. The evening bus times do not change. Plan your journey with the new timetable.",
+          "statement": "The evening bus times will change.",
+          "answer": 1
+        }
+      ],
+      "questions": [
+        {
+          "stem": "Students can travel without a permission letter.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "Students without letters cannot travel",
+          "type": "tf"
+        },
+        {
+          "stem": "Rashid must bring his national ID to collect his card.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "evidence": "Please bring your national ID",
+          "type": "tf"
+        },
+        {
+          "stem": "Early leavers can get a breakfast box.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "evidence": "can order a breakfast box from reception",
+          "type": "tf"
+        },
+        {
+          "stem": "Sale items can be refunded.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "Sale items cannot be exchanged or refunded",
+          "type": "tf"
+        },
+        {
+          "stem": "The walk is at Wadi Bani Khalid this Friday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "moved to Wadi Shab because of road works at Wadi Bani Khalid",
+          "type": "tf"
+        },
+        {
+          "stem": "The meeting is about the school trip.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "evidence": "We will explain the trip plan, the cost and the safety rules",
+          "type": "tf"
+        },
+        {
+          "stem": "The evening bus times will change.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "evidence": "The evening bus times do not change",
+          "type": "tf"
+        }
+      ]
     },
-    {
-     "stem": "Gap 4",
-     "options": [
-      "souvenir",
-      "salary",
-      "subject"
-     ],
-     "answer": 0,
-     "meaningAr": "تذكار",
-     "explanationAr": "souvenir تعني تذكار: a souvenir of our day.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg2": {
+      "title": "Reading 2",
+      "marks": 8,
+      "passage": "Is fast fashion a fair price for a cheap shirt?\n\nA shirt that costs two rials seems like good news. Shops sell millions of them every year, and young people can follow every new style without emptying their pockets. Supporters of cheap fashion say it gives everyone the chance to look modern, whatever their family earns. Twenty years ago, they remind us, new clothes were a luxury that many families bought only at Eid.\n\nCritics, however, ask us to look behind the price tag. A shirt that costs two rials at the till has hidden costs: rivers polluted by dye factories far away, and mountains of clothes thrown away after only a few washes. Studies suggest that the average fast-fashion shirt is worn fewer than ten times before it is binned.\n\nThe debate is not only about the environment. Cheap clothes often fall apart quickly, so families buy again and again. A grandmother's dishdasha, made by a local tailor, could last twenty years. Her granddaughter's bargain dress may not survive one summer.\n\nSome young Omanis are choosing a middle way. They buy fewer clothes, choose better quality, and swap outfits with friends instead of shopping. A two-rial shirt is not really cheap, they say, if you have to buy it ten times.",
+      "questions": [
+        {
+          "stem": "Supporters say cheap fashion lets everyone ____________.",
+          "options": [
+            "travel more",
+            "look modern",
+            "study design"
+          ],
+          "answer": 1,
+          "evidence": "it gives everyone the chance to look modern",
+          "type": "mc"
+        },
+        {
+          "stem": "Twenty years ago, many families bought new clothes only ____________.",
+          "options": [
+            "at Eid",
+            "in summer",
+            "on Fridays"
+          ],
+          "answer": 0,
+          "evidence": "new clothes were a luxury that many families bought only at Eid",
+          "type": "mc"
+        },
+        {
+          "stem": "Critics say the hidden costs include polluted ____________.",
+          "options": [
+            "air",
+            "food",
+            "rivers"
+          ],
+          "answer": 2,
+          "evidence": "rivers polluted by dye factories far away",
+          "type": "mc"
+        },
+        {
+          "stem": "The average fast-fashion shirt is worn fewer than ____________ times.",
+          "options": [
+            "five",
+            "ten",
+            "twenty"
+          ],
+          "answer": 1,
+          "evidence": "worn fewer than ten times before it is binned",
+          "type": "mc"
+        },
+        {
+          "stem": "The grandmother's dishdasha lasted ____________ years.",
+          "options": [
+            "two",
+            "ten",
+            "twenty"
+          ],
+          "answer": 2,
+          "evidence": "could last twenty years",
+          "type": "mc"
+        },
+        {
+          "stem": "The middle way includes swapping clothes with ____________.",
+          "options": [
+            "friends",
+            "shops",
+            "factories"
+          ],
+          "answer": 0,
+          "evidence": "swap outfits with friends instead of shopping",
+          "type": "mc"
+        },
+        {
+          "stem": "The writers of the middle way say a two-rial shirt is not cheap if ____________.",
+          "options": [
+            "it has long sleeves",
+            "you buy it ten times",
+            "it is made locally"
+          ],
+          "answer": 1,
+          "evidence": "not really cheap, they say, if you have to buy it ten times",
+          "type": "mc"
+        },
+        {
+          "stem": "The passage is mainly about ____________.",
+          "options": [
+            "the real cost of cheap clothes",
+            "how to sew a shirt",
+            "the history of Eid"
+          ],
+          "answer": 0,
+          "evidence": "the whole passage debates the hidden costs of cheap fashion",
+          "type": "mc"
+        }
+      ]
     },
-    {
-     "stem": "Gap 5",
-     "options": [
-      "checkout",
-      "check-in",
-      "checkup"
-     ],
-     "answer": 0,
-     "meaningAr": "المغادرة",
-     "explanationAr": "checkout تعني مغادرة الفندق: a late checkout.",
-     "category": "vocabulary",
-     "type": "mc"
+    "rdg3": {
+      "title": "Reading 3",
+      "marks": 10,
+      "passage": "Aisha had never slept away from home before her summer job at the mountain hotel on Jebel Akhdar. Her uncle, the head chef, had found her the job: four weeks helping in the hotel laundry and serving breakfast to the guests. On the first morning, her alarm rang at half past four, and she nearly rang her mother to say she was coming home.\n\nThe first week was harder than any exam. The laundry machines had names, not buttons, and Aisha mixed them up twice. On Wednesday, she served orange juice to a guest who had ordered coffee, and the guest complained to the manager. Aisha cried in the storeroom for ten minutes. Then Fatima, the oldest waitress, found her and said something she never forgot: every expert in this hotel has dropped a tray. The ones you respect are the ones who picked it up.\n\nAfter that, everything changed slowly. Aisha wrote the machine instructions on small cards and kept them in her pocket. She learned that guests forgive a mistake when you return quickly with a smile and a solution. By the third week, the manager asked her to train two new students.\n\nOn her last day, the guest who had complained left her a note at reception: Thank you for the best breakfasts of my holiday. Aisha keeps the note in her university folder now. The mountain taught her more than the summer, she says. It taught her that the first week of anything is the price you pay for the fourth.",
+      "questions": [
+        {
+          "stem": "Where was Aisha's summer job?",
+          "answer": "on Jebel Akhdar",
+          "maxWords": 4,
+          "answers": [
+            "on Jebel Akhdar",
+            "Jebel Akhdar",
+            "at the mountain hotel",
+            "the mountain hotel on Jebel Akhdar"
+          ],
+          "evidence": "her summer job at the mountain hotel on Jebel Akhdar",
+          "type": "short"
+        },
+        {
+          "stem": "Who found Aisha the job?",
+          "answer": "her uncle",
+          "maxWords": 3,
+          "answers": [
+            "her uncle",
+            "the head chef",
+            "her uncle the head chef"
+          ],
+          "evidence": "Her uncle, the head chef, had found her the job",
+          "type": "short"
+        },
+        {
+          "stem": "What time did her alarm ring on the first morning?",
+          "answer": "half past four",
+          "maxWords": 4,
+          "answers": [
+            "half past four",
+            "4.30",
+            "at half past four"
+          ],
+          "evidence": "her alarm rang at half past four",
+          "type": "short"
+        },
+        {
+          "stem": "What did the guest order instead of orange juice?",
+          "answer": "coffee",
+          "maxWords": 2,
+          "answers": [
+            "coffee"
+          ],
+          "evidence": "she served orange juice to a guest who had ordered coffee",
+          "type": "short"
+        },
+        {
+          "stem": "Who comforted Aisha in the storeroom?",
+          "answer": "Fatima",
+          "maxWords": 2,
+          "answers": [
+            "Fatima",
+            "the oldest waitress"
+          ],
+          "evidence": "Then Fatima, the oldest waitress, found her",
+          "type": "short"
+        },
+        {
+          "stem": "What did Aisha keep in her pocket?",
+          "answer": "small cards",
+          "maxWords": 3,
+          "answers": [
+            "small cards",
+            "the machine instructions",
+            "instructions on small cards"
+          ],
+          "evidence": "Aisha wrote the machine instructions on small cards and kept them in her pocket",
+          "type": "short"
+        },
+        {
+          "stem": "What was new for Aisha about her summer job?",
+          "options": [
+            "She had never slept away from home before",
+            "She had never worked in a hotel before",
+            "She had never met a guest before"
+          ],
+          "answer": 0,
+          "evidence": "Aisha had never slept away from home before her summer job",
+          "type": "mc"
+        },
+        {
+          "stem": "How many times did Aisha mix up the laundry machines?",
+          "options": [
+            "Once",
+            "Twice",
+            "Three times"
+          ],
+          "answer": 1,
+          "evidence": "Aisha mixed them up twice",
+          "type": "mc"
+        },
+        {
+          "stem": "What did the manager ask Aisha to do?",
+          "options": [
+            "Leave the job",
+            "Move to reception",
+            "Train two new students"
+          ],
+          "answer": 2,
+          "evidence": "the manager asked her to train two new students",
+          "type": "mc"
+        },
+        {
+          "stem": "What did the guest who had complained do later?",
+          "options": [
+            "Left her a thank-you note at reception",
+            "Asked to see the manager",
+            "Left the hotel early"
+          ],
+          "answer": 0,
+          "evidence": "the guest who had complained left her a note at reception: Thank you",
+          "type": "mc"
+        }
+      ]
+    },
+    "wrt1": {
+      "marks": 10,
+      "title": "Writing 1",
+      "minWords": 100,
+      "grading": "teacher review",
+      "prompt": "Many families in Oman now do most of their shopping in modern malls, while traditional souqs are becoming quieter. Evaluate the benefits and drawbacks of shopping in malls and souqs, and explain how Oman can keep its traditional souqs alive. Write at least 100 words."
+    },
+    "wrt2": {
+      "marks": 10,
+      "title": "Writing 2",
+      "minWords": 100,
+      "grading": "teacher review",
+      "prompt": "Write a story of at least 100 words beginning: 'When the bus stopped in the middle of the desert road, our teacher looked at me and said, \"You are the trip leader. What do we do now?\"' Describe what happened, how you solved the problem and what you learned."
     }
-   ]
-  },
-  "grm": {
-   "title": "Grammar: Dialogue cloze",
-   "marks": 5,
-   "passage": "Rashid: I (1) _____ never seen a turtle before our trip.\nBalqis: Really? Our teacher said the reserve (2) _____ opened in 1996.\nRashid: I did not know that. Next year our teacher told us we (3) _____ visit a different place.\nBalqis: I hope so. If I (4) _____ the leader next time, I would choose the mountains.\nRashid: You (5) _____ better start saving money now, the mountain huts are not cheap.",
-   "questions": [
-    {
-     "stem": "Gap 1",
-     "options": [
-      "have",
-      "had"
-     ],
-     "answer": 0,
-     "ruleAr": "نستخدم المضارع التام (have never seen) لتجربة في الحياة حتى الآن.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 2",
-     "options": [
-      "was",
-      "is"
-     ],
-     "answer": 0,
-     "ruleAr": "نستخدم المبني للمجهول في الماضي: was opened، و 1996 تدل على الماضي.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 3",
-     "options": [
-      "would",
-      "will"
-     ],
-     "answer": 0,
-     "ruleAr": "في الكلام المنقول عن الماضي نستخدم would بدلاً من will.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 4",
-     "options": [
-      "were",
-      "am"
-     ],
-     "answer": 0,
-     "ruleAr": "في الشرطية الثانية للخيال: If + ماضٍ بسيط: If I were the leader.",
-     "category": "grammar",
-     "type": "mc"
-    },
-    {
-     "stem": "Gap 5",
-     "options": [
-      "had",
-      "have"
-     ],
-     "answer": 0,
-     "ruleAr": "had better تعني من الأفضل: You had better start saving.",
-     "category": "grammar",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg1": {
-   "title": "Reading 1: Short texts",
-   "marks": 7,
-   "texts": [
-    {
-     "passage": "Travel notice: The class bus to Ras Al Jinz leaves school at 7.00 sharp on Thursday. Bring your signed permission letter, a torch and warm clothes for the night. Students without letters cannot travel.",
-     "statement": "Students can travel without a permission letter.",
-     "answer": 1
-    },
-    {
-     "passage": "Dear Rashid, your university registration is complete. Your student card is ready for collection from the admissions office, building 4, from Sunday to Thursday, 8.00 to 2.00. Please bring your national ID.",
-     "statement": "Rashid must bring his national ID to collect his card.",
-     "answer": 0
-    },
-    {
-     "passage": "Hotel reminder: breakfast is served in the main restaurant from 6.30 to 10.00. Guests leaving before 6.30 can order a breakfast box from reception the evening before.",
-     "statement": "Early leavers can get a breakfast box.",
-     "answer": 0
-    },
-    {
-     "passage": "Shop policy: you may exchange any item within fourteen days with the receipt. Sale items cannot be exchanged or refunded. Thank you for shopping with us.",
-     "statement": "Sale items can be refunded.",
-     "answer": 1
-    },
-    {
-     "passage": "From the hiking club: Friday's walk is moved to Wadi Shab because of road works at Wadi Bani Khalid. Same meeting time, 6.45 at the school gate. Swimming clothes are needed this week.",
-     "statement": "The walk is at Wadi Bani Khalid this Friday.",
-     "answer": 1
-    },
-    {
-     "passage": "Dear parents, the school travel meeting is on Monday at 5 pm in the library. We will explain the trip plan, the cost and the safety rules. Tea and coffee will be served.",
-     "statement": "The meeting is about the school trip.",
-     "answer": 0
-    },
-    {
-     "passage": "University bus update: from 1 November, bus 12 leaves the main gate at 7.15, not 7.30. The evening bus times do not change. Plan your journey with the new timetable.",
-     "statement": "The evening bus times will change.",
-     "answer": 1
-    }
-   ],
-   "questions": [
-    {
-     "stem": "Students can travel without a permission letter.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Students without letters cannot travel",
-     "type": "tf"
-    },
-    {
-     "stem": "Rashid must bring his national ID to collect his card.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "Please bring your national ID",
-     "type": "tf"
-    },
-    {
-     "stem": "Early leavers can get a breakfast box.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "can order a breakfast box from reception",
-     "type": "tf"
-    },
-    {
-     "stem": "Sale items can be refunded.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Sale items cannot be exchanged or refunded",
-     "type": "tf"
-    },
-    {
-     "stem": "The walk is at Wadi Bani Khalid this Friday.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "moved to Wadi Shab because of road works at Wadi Bani Khalid",
-     "type": "tf"
-    },
-    {
-     "stem": "The meeting is about the school trip.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "We will explain the trip plan, the cost and the safety rules",
-     "type": "tf"
-    },
-    {
-     "stem": "The evening bus times will change.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "The evening bus times do not change",
-     "type": "tf"
-    }
-   ]
-  },
-  "rdg2": {
-   "title": "Reading 2",
-   "marks": 8,
-   "passage": "Is fast fashion a fair price for a cheap shirt?\n\nA shirt that costs two rials seems like good news. Shops sell millions of them every year, and young people can follow every new style without emptying their pockets. Supporters of cheap fashion say it gives everyone the chance to look modern, whatever their family earns. Twenty years ago, they remind us, new clothes were a luxury that many families bought only at Eid.\n\nCritics, however, ask us to look behind the price tag. A shirt that costs two rials at the till has hidden costs: rivers polluted by dye factories far away, and mountains of clothes thrown away after only a few washes. Studies suggest that the average fast-fashion shirt is worn fewer than ten times before it is binned.\n\nThe debate is not only about the environment. Cheap clothes often fall apart quickly, so families buy again and again. A grandmother's dishdasha, made by a local tailor, could last twenty years. Her granddaughter's bargain dress may not survive one summer.\n\nSome young Omanis are choosing a middle way. They buy fewer clothes, choose better quality, and swap outfits with friends instead of shopping. A two-rial shirt is not really cheap, they say, if you have to buy it ten times.",
-   "questions": [
-    {
-     "stem": "Supporters say cheap fashion lets everyone ____________.",
-     "options": [
-      "travel more",
-      "look modern",
-      "study design"
-     ],
-     "answer": 1,
-     "evidence": "it gives everyone the chance to look modern",
-     "type": "mc"
-    },
-    {
-     "stem": "Twenty years ago, many families bought new clothes only ____________.",
-     "options": [
-      "at Eid",
-      "in summer",
-      "on Fridays"
-     ],
-     "answer": 0,
-     "evidence": "new clothes were a luxury that many families bought only at Eid",
-     "type": "mc"
-    },
-    {
-     "stem": "Critics say the hidden costs include polluted ____________.",
-     "options": [
-      "air",
-      "food",
-      "rivers"
-     ],
-     "answer": 2,
-     "evidence": "rivers polluted by dye factories far away",
-     "type": "mc"
-    },
-    {
-     "stem": "The average fast-fashion shirt is worn fewer than ____________ times.",
-     "options": [
-      "five",
-      "ten",
-      "twenty"
-     ],
-     "answer": 1,
-     "evidence": "worn fewer than ten times before it is binned",
-     "type": "mc"
-    },
-    {
-     "stem": "The grandmother's dishdasha lasted ____________ years.",
-     "options": [
-      "two",
-      "ten",
-      "twenty"
-     ],
-     "answer": 2,
-     "evidence": "could last twenty years",
-     "type": "mc"
-    },
-    {
-     "stem": "The middle way includes swapping clothes with ____________.",
-     "options": [
-      "friends",
-      "shops",
-      "factories"
-     ],
-     "answer": 0,
-     "evidence": "swap outfits with friends instead of shopping",
-     "type": "mc"
-    },
-    {
-     "stem": "The writers of the middle way say a two-rial shirt is not cheap if ____________.",
-     "options": [
-      "it has long sleeves",
-      "you buy it ten times",
-      "it is made locally"
-     ],
-     "answer": 1,
-     "evidence": "not really cheap, they say, if you have to buy it ten times",
-     "type": "mc"
-    },
-    {
-     "stem": "The passage is mainly about ____________.",
-     "options": [
-      "the real cost of cheap clothes",
-      "how to sew a shirt",
-      "the history of Eid"
-     ],
-     "answer": 0,
-     "evidence": "the whole passage debates the hidden costs of cheap fashion",
-     "type": "mc"
-    }
-   ]
-  },
-  "rdg3": {
-   "title": "Reading 3",
-   "marks": 10,
-   "passage": "Aisha had never slept away from home before her summer job at the mountain hotel on Jebel Akhdar. Her uncle, the head chef, had found her the job: four weeks helping in the hotel laundry and serving breakfast to the guests. On the first morning, her alarm rang at half past four, and she nearly rang her mother to say she was coming home.\n\nThe first week was harder than any exam. The laundry machines had names, not buttons, and Aisha mixed them up twice. On Wednesday, she served orange juice to a guest who had ordered coffee, and the guest complained to the manager. Aisha cried in the storeroom for ten minutes. Then Fatima, the oldest waitress, found her and said something she never forgot: every expert in this hotel has dropped a tray. The ones you respect are the ones who picked it up.\n\nAfter that, everything changed slowly. Aisha wrote the machine instructions on small cards and kept them in her pocket. She learned that guests forgive a mistake when you return quickly with a smile and a solution. By the third week, the manager asked her to train two new students.\n\nOn her last day, the guest who had complained left her a note at reception: Thank you for the best breakfasts of my holiday. Aisha keeps the note in her university folder now. The mountain taught her more than the summer, she says. It taught her that the first week of anything is the price you pay for the fourth.",
-   "questions": [
-    {
-     "stem": "Where was Aisha's summer job?",
-     "answer": "on Jebel Akhdar",
-     "maxWords": 4,
-     "answers": [
-      "on Jebel Akhdar",
-      "Jebel Akhdar",
-      "at the mountain hotel",
-      "the mountain hotel on Jebel Akhdar"
-     ],
-     "evidence": "her summer job at the mountain hotel on Jebel Akhdar",
-     "type": "short"
-    },
-    {
-     "stem": "Who found Aisha the job?",
-     "answer": "her uncle",
-     "maxWords": 3,
-     "answers": [
-      "her uncle",
-      "the head chef",
-      "her uncle the head chef"
-     ],
-     "evidence": "Her uncle, the head chef, had found her the job",
-     "type": "short"
-    },
-    {
-     "stem": "What time did her alarm ring on the first morning?",
-     "answer": "half past four",
-     "maxWords": 4,
-     "answers": [
-      "half past four",
-      "4.30",
-      "at half past four"
-     ],
-     "evidence": "her alarm rang at half past four",
-     "type": "short"
-    },
-    {
-     "stem": "What did the guest order instead of orange juice?",
-     "answer": "coffee",
-     "maxWords": 2,
-     "answers": [
-      "coffee"
-     ],
-     "evidence": "she served orange juice to a guest who had ordered coffee",
-     "type": "short"
-    },
-    {
-     "stem": "Who comforted Aisha in the storeroom?",
-     "answer": "Fatima",
-     "maxWords": 2,
-     "answers": [
-      "Fatima",
-      "the oldest waitress"
-     ],
-     "evidence": "Then Fatima, the oldest waitress, found her",
-     "type": "short"
-    },
-    {
-     "stem": "What did Aisha keep in her pocket?",
-     "answer": "small cards",
-     "maxWords": 3,
-     "answers": [
-      "small cards",
-      "the machine instructions",
-      "instructions on small cards"
-     ],
-     "evidence": "Aisha wrote the machine instructions on small cards and kept them in her pocket",
-     "type": "short"
-    },
-    {
-     "stem": "Aisha had slept away from home before this job.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "Aisha had never slept away from home before her summer job",
-     "type": "mc"
-    },
-    {
-     "stem": "Aisha mixed up the laundry machines twice.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "Aisha mixed them up twice",
-     "type": "mc"
-    },
-    {
-     "stem": "The manager asked Aisha to leave in the third week.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 1,
-     "evidence": "the manager asked her to train two new students",
-     "type": "mc"
-    },
-    {
-     "stem": "The complaining guest later thanked Aisha.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "answer": 0,
-     "evidence": "the guest who had complained left her a note at reception: Thank you",
-     "type": "mc"
-    }
-   ]
-  },
-  "wrt1": {
-   "marks": 10,
-   "title": "Writing 1",
-   "minWords": 100,
-   "grading": "teacher review",
-   "prompt": "Many families in Oman now do most of their shopping in modern malls, while traditional souqs are becoming quieter. Evaluate the benefits and drawbacks of shopping in malls and souqs, and explain how Oman can keep its traditional souqs alive. Write at least 100 words."
-  },
-  "wrt2": {
-   "marks": 10,
-   "title": "Writing 2",
-   "minWords": 100,
-   "grading": "teacher review",
-   "prompt": "Write a story of at least 100 words beginning: 'When the bus stopped in the middle of the desert road, our teacher looked at me and said, \"You are the trip leader. What do we do now?\"' Describe what happened, how you solved the problem and what you learned."
   }
- }
 }
