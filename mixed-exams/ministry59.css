@@ -160,3 +160,9 @@ body.mm .tf-reading .passage{margin-bottom:6px}
 /* G6 Writing 2: large lined writing box that fills the page, as in the ministry paper */
 body.mm.g6 #writing2 textarea{min-height:640px;height:640px;font-size:16px}
 
+
+/* Print: ruled writing lines as a repeated tile (the repeating gradient printed only some lines), larger spacing, taller box */
+@media print {
+  body.mm textarea { background: linear-gradient(to bottom, #fff 35px, #7a7a7a 35px, #7a7a7a 36px) 0 0 / 100% 36px repeat-y !important; line-height: 36px !important; min-height: 340px !important; font-size: 16px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media print { body.mm #writing2 textarea { min-height: 560px !important; } }
