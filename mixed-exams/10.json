@@ -255,7 +255,8 @@
        "options": [
         "verify",
         "invent",
-        "forget"
+        "forget",
+        "pretend"
        ],
        "answer": 0,
        "kind": "mc",
@@ -268,7 +269,8 @@
        "options": [
         "record",
         "respect",
-        "remove"
+        "remove",
+        "repair"
        ],
        "answer": 1,
        "kind": "mc",
@@ -281,7 +283,8 @@
        "options": [
         "print",
         "delete",
-        "upload"
+        "upload",
+        "wash"
        ],
        "answer": 2,
        "kind": "mc",
@@ -294,7 +297,8 @@
        "options": [
         "players",
         "subscribers",
-        "teachers"
+        "teachers",
+        "doctors"
        ],
        "answer": 1,
        "kind": "mc",
@@ -307,7 +311,8 @@
        "options": [
         "invite",
         "interrupt",
-        "interview"
+        "interview",
+        "promise"
        ],
        "answer": 2,
        "kind": "mc",
@@ -867,7 +872,8 @@
        "options": [
         "borrow",
         "reduce",
-        "decorate"
+        "decorate",
+        "fly"
        ],
        "answer": 1,
        "kind": "mc",
@@ -880,7 +886,8 @@
        "options": [
         "borrowed",
         "translated",
-        "produced"
+        "produced",
+        "cooked"
        ],
        "answer": 2,
        "kind": "mc",
@@ -893,7 +900,8 @@
        "options": [
         "amount",
         "colour",
-        "distance"
+        "distance",
+        "speed"
        ],
        "answer": 0,
        "kind": "mc",
@@ -906,7 +914,8 @@
        "options": [
         "neighbours",
         "opinions",
-        "temperatures"
+        "temperatures",
+        "teachers"
        ],
        "answer": 2,
        "kind": "mc",
@@ -919,7 +928,8 @@
        "options": [
         "take",
         "make",
-        "win"
+        "win",
+        "sing"
        ],
        "answer": 1,
        "kind": "mc",
@@ -1474,7 +1484,8 @@
        "options": [
         "delete",
         "spend",
-        "generate"
+        "generate",
+        "paint"
        ],
        "answer": 2,
        "kind": "mc",
@@ -1487,7 +1498,8 @@
        "options": [
         "convert",
         "decorate",
-        "protect"
+        "protect",
+        "cook"
        ],
        "answer": 0,
        "kind": "mc",
@@ -1500,7 +1512,8 @@
        "options": [
         "dangerous",
         "effective",
-        "silent"
+        "silent",
+        "careless"
        ],
        "answer": 1,
        "kind": "mc",
@@ -1513,7 +1526,8 @@
        "options": [
         "renewable",
         "expensive",
-        "polluting"
+        "polluting",
+        "useless"
        ],
        "answer": 0,
        "kind": "mc",
@@ -1526,7 +1540,8 @@
        "options": [
         "waste",
         "lose",
-        "save"
+        "save",
+        "climb"
        ],
        "answer": 2,
        "kind": "mc",
@@ -2082,7 +2097,8 @@
        "options": [
         "invite",
         "protect",
-        "punish"
+        "punish",
+        "carry"
        ],
        "answer": 1,
        "kind": "mc",
@@ -2095,7 +2111,8 @@
        "options": [
         "cancelled",
         "borrowed",
-        "discovered"
+        "discovered",
+        "painted"
        ],
        "answer": 2,
        "kind": "mc",
@@ -2108,7 +2125,8 @@
        "options": [
         "heat",
         "snow",
-        "rain"
+        "rain",
+        "winter"
        ],
        "answer": 0,
        "kind": "mc",
@@ -2121,7 +2139,8 @@
        "options": [
         "separated",
         "forgot",
-        "connected"
+        "connected",
+        "argued"
        ],
        "answer": 2,
        "kind": "mc",
@@ -2134,7 +2153,8 @@
        "options": [
         "popular",
         "protected",
-        "private"
+        "private",
+        "noisy"
        ],
        "answer": 1,
        "kind": "mc",
