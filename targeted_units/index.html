@@ -81,16 +81,21 @@ function phon(w){
  }
  return out;
 }
+function firstVowel(w){const m=String(w).match(/[aeiou]/)||String(w).match(/y/);return m?m[0]:"";}
 function soundsLike(t,u){
  if(t===u)return true;
- if(t.length<3||u.length<4||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
+ if(t.length<3||u.length<3||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
  const sq=x=>x.replace(/(.)\1+/g,"$1");
- if(sq(t)===sq(u))return true;
- if(t.length===u.length&&t.split("").sort().join("")===u.split("").sort().join("")){let d=0;for(let i=0;i<t.length;i++)if(t[i]!==u[i])d++;if(d<=2)return true;}
+ if(u.length>=4){
+  if(sq(t)===sq(u))return true;
+  if(t.length===u.length&&t.split("").sort().join("")===u.split("").sort().join("")){let d=0;for(let i=0;i<t.length;i++)if(t[i]!==u[i])d++;if(d<=2)return true;}
+ }
  const a=phon(t),b=phon(u);
  const ca=a.replace(/V/g,""),cb=b.replace(/V/g,"");
- if(ca.length<2||ca!==cb)return false;
+ if(!ca.length||ca!==cb)return false;
  const va=(a.match(/V/g)||[]).length,vb=(b.match(/V/g)||[]).length;
+ /* Short words and one-consonant words need the same number of vowel groups and the same first vowel letter. */
+ if(u.length<=3||ca.length<2)return va===vb&&firstVowel(t)===firstVowel(u);
  return Math.abs(va-vb)<=(ca.length<=3?0:1);
 }
 const DIG={0:"zero",1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight",9:"nine",10:"ten",11:"eleven",12:"twelve",13:"thirteen",14:"fourteen",15:"fifteen",16:"sixteen",17:"seventeen",18:"eighteen",19:"nineteen",20:"twenty",30:"thirty",40:"forty",50:"fifty",60:"sixty",70:"seventy",80:"eighty",90:"ninety",100:"hundred",1000:"thousand"};
@@ -102,8 +107,12 @@ function contextWords(q){
 function repair(typedRaw,targetRaw,ctx){
  const names=targetRaw.map(u=>/^\d+$/.test(u)&&DIG[Number(u)]?DIG[Number(u)]:u);
  return typedRaw.map(t=>{
-  if(names.includes(t)||targetRaw.includes(t)||ctx.has(t))return t;
-  for(const u of names)if(soundsLike(t,u))return u;
+  if(names.includes(t)||targetRaw.includes(t))return t;
+  for(const u of names){
+   /* A word that is in the item text counts as a different word, unless the expected word is in the text too (the text supports the answer). */
+   if(ctx.has(t)&&!ctx.has(u))continue;
+   if(soundsLike(t,u))return u;
+  }
   return t;
  });
 }
