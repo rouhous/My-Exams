@@ -1,1 +1,438 @@
-{"id": "g10-u2-climate-change-ministry", "grade": 10, "track": "general", "semester": 1, "unit": {"number": 2, "title": "Climate Change"}, "durationMinutes": 150, "marks": 60, "certifiedTextbookMatch": false, "readyForStudentExam": false, "status": "original_ministry_model_2526_teacher_review_draft", "reference": "UPPER_GRADES G10 ministry model pattern (same layout as Unit 1 paper)", "listeningSources": ["unit2-listening1-original-draft.json", "unit2-listening2-original-draft.json"], "sections": {"vcb": {"title": "Vocabulary cloze", "marks": 5, "passage": "Our eco-club wants to (1) _____ the amount of plastic used in our school canteen. First, we measured how much waste we (2) _____ in one week, and the results were shocking. Scientists explain that burning oil and gas increases the (3) _____ of carbon dioxide in the air, which makes the planet warmer. In Oman, long periods of extreme (4) _____ can damage crops and make outdoor work dangerous. We hope that small changes will (5) _____ a big difference if everyone joins us.", "questions": [{"stem": "Gap 1", "options": ["borrow", "reduce", "decorate"], "answer": 1, "category": "vocabulary", "meaningAr": "نقلّل", "explanationAr": "reduce the amount تعني نقلّل الكمية؛ وهذا هدف النادي البيئي."}, {"stem": "Gap 2", "options": ["borrowed", "translated", "produced"], "answer": 2, "category": "vocabulary", "meaningAr": "أنتجنا", "explanationAr": "we produced waste تعني أنتجنا نفايات؛ ولا يصح أن نقول translated waste."}, {"stem": "Gap 3", "options": ["amount", "colour", "distance"], "answer": 0, "category": "vocabulary", "meaningAr": "كمية", "explanationAr": "the amount of carbon dioxide تعني كمية ثاني أكسيد الكربون."}, {"stem": "Gap 4", "options": ["neighbours", "opinions", "temperatures"], "answer": 2, "category": "vocabulary", "meaningAr": "درجات الحرارة", "explanationAr": "extreme temperatures تعني درجات حرارة شديدة؛ وهي التي تضر بالمحاصيل."}, {"stem": "Gap 5", "options": ["take", "make", "win"], "answer": 1, "category": "vocabulary", "meaningAr": "تُحدث", "explanationAr": "make a difference تعبير ثابت يعني تُحدث فرقًا؛ ولا نقول win a difference."}]}, "grm": {"title": "Grammar: Dialogue cloze", "marks": 5, "passage": "Hamad: Did you read the article about rising sea levels?\nReem: Yes. (1) _____ the ice at the poles is melting, sea levels are rising.\nHamad: That is worrying. If we (2) _____ more trees, the air will become cleaner.\nReem: I agree. Our school (3) _____ a recycling project since September.\nHamad: Good. It is important (4) _____ electricity when we leave a classroom.\nReem: Yes. Yesterday the room was very hot, (5) _____ we opened the windows instead of using the air conditioner.", "questions": [{"stem": "___ the ice at the poles is melting", "options": ["Because of", "Because"], "answer": 1, "category": "grammar", "ruleAr": "بعد because تأتي جملة كاملة (فاعل + فعل): Because the ice is melting. أما because of فتأتي قبل اسم فقط."}, {"stem": "If we ___ more trees", "options": ["plant", "will plant"], "answer": 0, "category": "grammar", "ruleAr": "في الجملة الشرطية الأولى نستخدم المضارع البسيط بعد if: If we plant، ثم will في النتيجة."}, {"stem": "Our school ___ a recycling project since September", "options": ["had", "has had"], "answer": 1, "category": "grammar", "ruleAr": "مع since نستخدم المضارع التام: has had؛ لأن المشروع بدأ في الماضي ولا يزال مستمرًا."}, {"stem": "It is important ___ electricity", "options": ["to save", "saving"], "answer": 0, "category": "grammar", "ruleAr": "بعد It is important نستخدم to + الفعل: It is important to save."}, {"stem": "the room was very hot, ___ we opened the windows", "options": ["because", "so"], "answer": 1, "category": "grammar", "ruleAr": "نستخدم so للتعبير عن النتيجة: الغرفة حارة، لذلك فتحنا النوافذ. أما because فتعطي السبب لا النتيجة."}]}, "rdg1": {"title": "Reading 1: The village that moved its boats", "marks": 10, "passage": "Every morning before sunrise, the fishermen of Al Bahr village push their small wooden boats into the sea. Fishing has been the main job in the village for more than two hundred years. But in the last decade, the fishermen have noticed worrying changes, and many of them believe that the climate is the reason.\n\n\"When I was a boy, we caught sardines only a few hundred metres from the beach,\" says Said, who is sixty-one. \"Today the water near the shore is too warm for them. We have to travel nearly eight kilometres to find the same fish.\" The longer journeys use more fuel, and the fishermen's daily costs have almost doubled.\n\nAnother problem is the weather. Strong storms now arrive earlier in the season, and sometimes the fishermen cannot leave the harbour for several days. Last year the village lost eleven working days because of rough seas. A young fisherman called Yousuf lost his net in one storm. \"A new net costs a month of my income,\" he says.\n\nThe village school decided to help. Under the guidance of their science teacher, Mrs Salma, a group of students spent three months collecting information. They measured the temperature of the sea every week, interviewed twenty fishermen and compared the results with old records kept by the village council. Their report showed that the water near the beach was warmer than it had been fifteen years earlier.\n\nThe report led to some practical changes. The council built a stronger sea wall to protect the boats. The fishermen agreed to use bigger nets with larger holes, so that young fish can escape and the population can grow again. A local company also offered solar panels for the fish market, which saves energy and keeps the fish fresh.\n\nSaid is hopeful, but careful. \"We cannot stop the climate from changing alone,\" he says. \"But we can learn to change with it. The students showed us that facts are the best place to begin.\" Now, every Thursday afternoon, the students meet the fishermen at the harbour to update the records together.", "questions": [{"type": "mc", "stem": "The fishermen of Al Bahr have been fishing for more than ____________ years.", "options": ["fifty", "two hundred", "six hundred"], "answer": 1, "evidence": "Fishing has been the main job in the village for more than two hundred years."}, {"type": "mc", "stem": "Today the fishermen have to travel about ____________ to find sardines.", "options": ["a few hundred metres", "eighty kilometres", "eight kilometres"], "answer": 2, "evidence": "We have to travel nearly eight kilometres to find the same fish."}, {"type": "mc", "stem": "Last year the village lost eleven working days because of ____________.", "options": ["rough seas", "broken boats", "a holiday"], "answer": 0, "evidence": "Last year the village lost eleven working days because of rough seas."}, {"type": "mc", "stem": "The students collected information for ____________.", "options": ["two years", "one week", "three months"], "answer": 2, "evidence": "a group of students spent three months collecting information"}, {"type": "mc", "stem": "The new nets have larger holes so that ____________.", "options": ["young fish can escape", "the nets cost less", "fishermen use less fuel"], "answer": 0, "evidence": "so that young fish can escape and the population can grow again"}, {"type": "mc", "stem": "The solar panels were offered for the ____________.", "options": ["school", "fish market", "harbour office"], "answer": 1, "evidence": "A local company also offered solar panels for the fish market"}, {"type": "gap", "stem": "The fishermen's daily costs have almost ____________.", "answer": "doubled", "answers": ["doubled"], "maxWords": 2, "evidence": "the fishermen's daily costs have almost doubled"}, {"type": "gap", "stem": "The students interviewed ____________ fishermen.", "answer": "twenty", "answers": ["twenty"], "maxWords": 2, "evidence": "interviewed twenty fishermen"}, {"type": "gap", "stem": "The council built a stronger sea ____________.", "answer": "wall", "answers": ["wall"], "maxWords": 2, "evidence": "The council built a stronger sea wall"}, {"type": "gap", "stem": "The students and fishermen meet every ____________ afternoon.", "answer": "Thursday", "answers": ["Thursday"], "maxWords": 2, "evidence": "every Thursday afternoon"}]}, "rdg2": {"title": "Reading 2: Why is the Earth getting warmer?", "marks": 10, "passage": "The Earth is surrounded by a layer of gases called the atmosphere. Some of these gases, such as carbon dioxide and methane, work like the glass of a greenhouse. They let the Sun's light reach the ground, but they keep some of the heat from escaping into space. This natural process is called the greenhouse effect, and without it our planet would be about thirty-three degrees colder. Life as we know it could not exist.\n\nThe problem begins when humans add too much of these gases to the air. Since the nineteenth century, people have burned huge amounts of coal, oil and gas to make electricity, to run factories and to power cars. Each time fuel burns, it releases carbon dioxide. Forests normally absorb some of this gas, but every year large areas of forest are cut down for farms and cities. As a result, the amount of carbon dioxide in the atmosphere is now more than forty per cent higher than it was two hundred years ago.\n\nThe extra heat is already changing the world. Glaciers in many mountain regions are shrinking, and the sea is rising slowly because ice is melting and warm water takes up more space. In some countries, droughts are lasting longer. In others, heavy rain causes floods. Scientists warn that if the average temperature rises by more than two degrees, many animals and plants could lose their homes.\n\nHowever, the situation is not hopeless. Dr Layla Hamdan, an environmental scientist at a university in Muscat, explains: \"Every country can act. We can produce electricity from the sun and wind, we can plant trees, and we can make buildings that need less cooling.\" She adds that individuals matter as well. \"A person who walks to school, switches off unused lights or wastes less food is reducing emissions. One person's choice is small, but millions of choices together are powerful.\"\n\nMany governments have promised to reduce their emissions in the coming decades. Whether they keep these promises will decide how warm the planet becomes by the end of this century.", "questions": [{"type": "short", "stem": "What are gases such as carbon dioxide and methane compared to?", "answer": "the glass of a greenhouse", "answers": ["the glass of a greenhouse", "a greenhouse's glass", "glass of a greenhouse"], "maxWords": 6, "evidence": "work like the glass of a greenhouse"}, {"type": "short", "stem": "How much colder would the Earth be without the greenhouse effect?", "answer": "about thirty-three degrees", "answers": ["about thirty-three degrees", "thirty-three degrees", "33 degrees", "about 33 degrees"], "maxWords": 6, "evidence": "about thirty-three degrees colder"}, {"type": "short", "stem": "What do people burn to make electricity?", "answer": "coal, oil and gas", "answers": ["coal, oil and gas", "coal oil and gas", "coal, oil, and gas"], "maxWords": 6, "evidence": "burned huge amounts of coal, oil and gas to make electricity"}, {"type": "short", "stem": "Why is the sea rising?", "answer": "ice is melting and warm water takes up more space", "answers": ["ice is melting and warm water takes up more space", "melting ice and warm water"], "maxWords": 6, "evidence": "because ice is melting and warm water takes up more space"}, {"type": "short", "stem": "What is Dr Layla Hamdan's job?", "answer": "an environmental scientist", "answers": ["an environmental scientist", "environmental scientist", "a scientist"], "maxWords": 6, "evidence": "an environmental scientist at a university in Muscat"}, {"type": "short", "stem": "What should a person do with lights that are not in use?", "answer": "switch them off", "answers": ["switch them off", "turn them off", "switch off"], "maxWords": 6, "evidence": "switches off unused lights"}, {"type": "tf", "stem": "The greenhouse effect is completely unnatural.", "options": ["True", "False"], "answer": 1, "evidence": "This natural process is called the greenhouse effect"}, {"type": "tf", "stem": "Forests absorb some of the carbon dioxide in the air.", "options": ["True", "False"], "answer": 0, "evidence": "Forests normally absorb some of this gas"}, {"type": "tf", "stem": "Droughts have become shorter in some countries.", "options": ["True", "False"], "answer": 1, "evidence": "In some countries, droughts are lasting longer."}, {"type": "tf", "stem": "Dr Layla says that individual choices are not important.", "options": ["True", "False"], "answer": 1, "evidence": "individuals matter as well"}]}, "wrt1": {"title": "Writing 1: Chart description", "marks": 5, "minWords": 80, "prompt": "The two pie charts below compare the main way 100 Grade 10 students and 100 of their parents save energy at home. Describe the charts. Write at least 80 words. Compare the two groups, and mention the most and the least common ways.", "chart": {"chartType": "pie_pair", "title": "Main way of saving energy at home: students and parents (100 people in each group)", "unit": "%", "categories": ["Switch off lights", "Use less air conditioning", "Unplug chargers", "Wash clothes in cold water"], "series": [{"name": "Grade 10 students", "values": [40, 25, 20, 15]}, {"name": "Parents", "values": [30, 45, 10, 15]}]}, "grading": "teacher review"}, "wrt2": {"title": "Writing 2: Informal email", "marks": 10, "minWords": 100, "prompt": "Your English friend Leo wants to know how your family saves energy at home.\nWrite an email to Leo.\nIn your email, include the following:\n• two ways your family saves energy\n• which way is the easiest and why\n• one new idea you would like to try\nWrite at least 100 words.", "grading": "teacher review", "tasks": [{"type": "Formal email", "prompt": "You are a member of your school's eco-club. Your school is planning a 'Green Week' next month.\nWrite a formal email to your principal, Mrs Fatma, suggesting activities for this week.\nIn your email, include the following:\n• two activities students could do during the week\n• where and when these activities could happen\n• why this week is important for the school\nWrite at least 100 words."}, {"type": "Informal email", "prompt": "Your English friend Leo wants to know how your family saves energy at home.\nWrite an email to Leo.\nIn your email, include the following:\n• two ways your family saves energy\n• which way is the easiest and why\n• one new idea you would like to try\nWrite at least 100 words."}]}}}
+{
+ "id": "g10-u2-climate-change-ministry",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 2,
+  "title": "Climate Change"
+ },
+ "durationMinutes": 150,
+ "marks": 60,
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "status": "original_ministry_model_2526_teacher_review_draft",
+ "reference": "UPPER_GRADES G10 ministry model pattern (same layout as Unit 1 paper)",
+ "listeningSources": [
+  "unit2-listening1-original-draft.json",
+  "unit2-listening2-original-draft.json"
+ ],
+ "sections": {
+  "vcb": {
+   "title": "Vocabulary cloze",
+   "marks": 5,
+   "passage": "Our eco-club wants to (1) _____ the amount of plastic used in our school canteen. First, we measured how much waste we (2) _____ in one week, and the results were shocking. Scientists explain that burning oil and gas increases the (3) _____ of carbon dioxide in the air, which makes the planet warmer. In Oman, long periods of extreme (4) _____ can damage crops and make outdoor work dangerous. We hope that small changes will (5) _____ a big difference if everyone joins us.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "borrow",
+      "reduce",
+      "decorate",
+      "fly"
+     ],
+     "answer": 1,
+     "category": "vocabulary",
+     "meaningAr": "نقلّل",
+     "explanationAr": "reduce the amount تعني نقلّل الكمية؛ وهذا هدف النادي البيئي."
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "borrowed",
+      "translated",
+      "produced",
+      "cooked"
+     ],
+     "answer": 2,
+     "category": "vocabulary",
+     "meaningAr": "أنتجنا",
+     "explanationAr": "we produced waste تعني أنتجنا نفايات؛ ولا يصح أن نقول translated waste."
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "amount",
+      "colour",
+      "distance",
+      "speed"
+     ],
+     "answer": 0,
+     "category": "vocabulary",
+     "meaningAr": "كمية",
+     "explanationAr": "the amount of carbon dioxide تعني كمية ثاني أكسيد الكربون."
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "neighbours",
+      "opinions",
+      "temperatures",
+      "teachers"
+     ],
+     "answer": 2,
+     "category": "vocabulary",
+     "meaningAr": "درجات الحرارة",
+     "explanationAr": "extreme temperatures تعني درجات حرارة شديدة؛ وهي التي تضر بالمحاصيل."
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "take",
+      "make",
+      "win",
+      "sing"
+     ],
+     "answer": 1,
+     "category": "vocabulary",
+     "meaningAr": "تُحدث",
+     "explanationAr": "make a difference تعبير ثابت يعني تُحدث فرقًا؛ ولا نقول win a difference."
+    }
+   ]
+  },
+  "grm": {
+   "title": "Grammar: Dialogue cloze",
+   "marks": 5,
+   "passage": "Hamad: Did you read the article about rising sea levels?\nReem: Yes. (1) _____ the ice at the poles is melting, sea levels are rising.\nHamad: That is worrying. If we (2) _____ more trees, the air will become cleaner.\nReem: I agree. Our school (3) _____ a recycling project since September.\nHamad: Good. It is important (4) _____ electricity when we leave a classroom.\nReem: Yes. Yesterday the room was very hot, (5) _____ we opened the windows instead of using the air conditioner.",
+   "questions": [
+    {
+     "stem": "___ the ice at the poles is melting",
+     "options": [
+      "Because of",
+      "Because"
+     ],
+     "answer": 1,
+     "category": "grammar",
+     "ruleAr": "بعد because تأتي جملة كاملة (فاعل + فعل): Because the ice is melting. أما because of فتأتي قبل اسم فقط."
+    },
+    {
+     "stem": "If we ___ more trees",
+     "options": [
+      "plant",
+      "will plant"
+     ],
+     "answer": 0,
+     "category": "grammar",
+     "ruleAr": "في الجملة الشرطية الأولى نستخدم المضارع البسيط بعد if: If we plant، ثم will في النتيجة."
+    },
+    {
+     "stem": "Our school ___ a recycling project since September",
+     "options": [
+      "had",
+      "has had"
+     ],
+     "answer": 1,
+     "category": "grammar",
+     "ruleAr": "مع since نستخدم المضارع التام: has had؛ لأن المشروع بدأ في الماضي ولا يزال مستمرًا."
+    },
+    {
+     "stem": "It is important ___ electricity",
+     "options": [
+      "to save",
+      "saving"
+     ],
+     "answer": 0,
+     "category": "grammar",
+     "ruleAr": "بعد It is important نستخدم to + الفعل: It is important to save."
+    },
+    {
+     "stem": "the room was very hot, ___ we opened the windows",
+     "options": [
+      "because",
+      "so"
+     ],
+     "answer": 1,
+     "category": "grammar",
+     "ruleAr": "نستخدم so للتعبير عن النتيجة: الغرفة حارة، لذلك فتحنا النوافذ. أما because فتعطي السبب لا النتيجة."
+    }
+   ]
+  },
+  "rdg1": {
+   "title": "Reading 1: The village that moved its boats",
+   "marks": 10,
+   "passage": "Every morning before sunrise, the fishermen of Al Bahr village push their small wooden boats into the sea. Fishing has been the main job in the village for more than two hundred years. But in the last decade, the fishermen have noticed worrying changes, and many of them believe that the climate is the reason.\n\n\"When I was a boy, we caught sardines only a few hundred metres from the beach,\" says Said, who is sixty-one. \"Today the water near the shore is too warm for them. We have to travel nearly eight kilometres to find the same fish.\" The longer journeys use more fuel, and the fishermen's daily costs have almost doubled.\n\nAnother problem is the weather. Strong storms now arrive earlier in the season, and sometimes the fishermen cannot leave the harbour for several days. Last year the village lost eleven working days because of rough seas. A young fisherman called Yousuf lost his net in one storm. \"A new net costs a month of my income,\" he says.\n\nThe village school decided to help. Under the guidance of their science teacher, Mrs Salma, a group of students spent three months collecting information. They measured the temperature of the sea every week, interviewed twenty fishermen and compared the results with old records kept by the village council. Their report showed that the water near the beach was warmer than it had been fifteen years earlier.\n\nThe report led to some practical changes. The council built a stronger sea wall to protect the boats. The fishermen agreed to use bigger nets with larger holes, so that young fish can escape and the population can grow again. A local company also offered solar panels for the fish market, which saves energy and keeps the fish fresh.\n\nSaid is hopeful, but careful. \"We cannot stop the climate from changing alone,\" he says. \"But we can learn to change with it. The students showed us that facts are the best place to begin.\" Now, every Thursday afternoon, the students meet the fishermen at the harbour to update the records together.",
+   "questions": [
+    {
+     "type": "mc",
+     "stem": "The fishermen of Al Bahr have been fishing for more than ____________ years.",
+     "options": [
+      "fifty",
+      "two hundred",
+      "six hundred"
+     ],
+     "answer": 1,
+     "evidence": "Fishing has been the main job in the village for more than two hundred years."
+    },
+    {
+     "type": "mc",
+     "stem": "Today the fishermen have to travel about ____________ to find sardines.",
+     "options": [
+      "a few hundred metres",
+      "eighty kilometres",
+      "eight kilometres"
+     ],
+     "answer": 2,
+     "evidence": "We have to travel nearly eight kilometres to find the same fish."
+    },
+    {
+     "type": "mc",
+     "stem": "Last year the village lost eleven working days because of ____________.",
+     "options": [
+      "rough seas",
+      "broken boats",
+      "a holiday"
+     ],
+     "answer": 0,
+     "evidence": "Last year the village lost eleven working days because of rough seas."
+    },
+    {
+     "type": "mc",
+     "stem": "The students collected information for ____________.",
+     "options": [
+      "two years",
+      "one week",
+      "three months"
+     ],
+     "answer": 2,
+     "evidence": "a group of students spent three months collecting information"
+    },
+    {
+     "type": "mc",
+     "stem": "The new nets have larger holes so that ____________.",
+     "options": [
+      "young fish can escape",
+      "the nets cost less",
+      "fishermen use less fuel"
+     ],
+     "answer": 0,
+     "evidence": "so that young fish can escape and the population can grow again"
+    },
+    {
+     "type": "mc",
+     "stem": "The solar panels were offered for the ____________.",
+     "options": [
+      "school",
+      "fish market",
+      "harbour office"
+     ],
+     "answer": 1,
+     "evidence": "A local company also offered solar panels for the fish market"
+    },
+    {
+     "type": "gap",
+     "stem": "The fishermen's daily costs have almost ____________.",
+     "answer": "doubled",
+     "answers": [
+      "doubled"
+     ],
+     "maxWords": 2,
+     "evidence": "the fishermen's daily costs have almost doubled"
+    },
+    {
+     "type": "gap",
+     "stem": "The students interviewed ____________ fishermen.",
+     "answer": "twenty",
+     "answers": [
+      "twenty"
+     ],
+     "maxWords": 2,
+     "evidence": "interviewed twenty fishermen"
+    },
+    {
+     "type": "gap",
+     "stem": "The council built a stronger sea ____________.",
+     "answer": "wall",
+     "answers": [
+      "wall"
+     ],
+     "maxWords": 2,
+     "evidence": "The council built a stronger sea wall"
+    },
+    {
+     "type": "gap",
+     "stem": "The students and fishermen meet every ____________ afternoon.",
+     "answer": "Thursday",
+     "answers": [
+      "Thursday"
+     ],
+     "maxWords": 2,
+     "evidence": "every Thursday afternoon"
+    }
+   ]
+  },
+  "rdg2": {
+   "title": "Reading 2: Why is the Earth getting warmer?",
+   "marks": 10,
+   "passage": "The Earth is surrounded by a layer of gases called the atmosphere. Some of these gases, such as carbon dioxide and methane, work like the glass of a greenhouse. They let the Sun's light reach the ground, but they keep some of the heat from escaping into space. This natural process is called the greenhouse effect, and without it our planet would be about thirty-three degrees colder. Life as we know it could not exist.\n\nThe problem begins when humans add too much of these gases to the air. Since the nineteenth century, people have burned huge amounts of coal, oil and gas to make electricity, to run factories and to power cars. Each time fuel burns, it releases carbon dioxide. Forests normally absorb some of this gas, but every year large areas of forest are cut down for farms and cities. As a result, the amount of carbon dioxide in the atmosphere is now more than forty per cent higher than it was two hundred years ago.\n\nThe extra heat is already changing the world. Glaciers in many mountain regions are shrinking, and the sea is rising slowly because ice is melting and warm water takes up more space. In some countries, droughts are lasting longer. In others, heavy rain causes floods. Scientists warn that if the average temperature rises by more than two degrees, many animals and plants could lose their homes.\n\nHowever, the situation is not hopeless. Dr Layla Hamdan, an environmental scientist at a university in Muscat, explains: \"Every country can act. We can produce electricity from the sun and wind, we can plant trees, and we can make buildings that need less cooling.\" She adds that individuals matter as well. \"A person who walks to school, switches off unused lights or wastes less food is reducing emissions. One person's choice is small, but millions of choices together are powerful.\"\n\nMany governments have promised to reduce their emissions in the coming decades. Whether they keep these promises will decide how warm the planet becomes by the end of this century.",
+   "questions": [
+    {
+     "type": "short",
+     "stem": "What are gases such as carbon dioxide and methane compared to?",
+     "answer": "the glass of a greenhouse",
+     "answers": [
+      "the glass of a greenhouse",
+      "a greenhouse's glass",
+      "glass of a greenhouse"
+     ],
+     "maxWords": 6,
+     "evidence": "work like the glass of a greenhouse"
+    },
+    {
+     "type": "short",
+     "stem": "How much colder would the Earth be without the greenhouse effect?",
+     "answer": "about thirty-three degrees",
+     "answers": [
+      "about thirty-three degrees",
+      "thirty-three degrees",
+      "33 degrees",
+      "about 33 degrees"
+     ],
+     "maxWords": 6,
+     "evidence": "about thirty-three degrees colder"
+    },
+    {
+     "type": "short",
+     "stem": "What do people burn to make electricity?",
+     "answer": "coal, oil and gas",
+     "answers": [
+      "coal, oil and gas",
+      "coal oil and gas",
+      "coal, oil, and gas"
+     ],
+     "maxWords": 6,
+     "evidence": "burned huge amounts of coal, oil and gas to make electricity"
+    },
+    {
+     "type": "short",
+     "stem": "Why is the sea rising?",
+     "answer": "ice is melting and warm water takes up more space",
+     "answers": [
+      "ice is melting and warm water takes up more space",
+      "melting ice and warm water"
+     ],
+     "maxWords": 6,
+     "evidence": "because ice is melting and warm water takes up more space"
+    },
+    {
+     "type": "short",
+     "stem": "What is Dr Layla Hamdan's job?",
+     "answer": "an environmental scientist",
+     "answers": [
+      "an environmental scientist",
+      "environmental scientist",
+      "a scientist"
+     ],
+     "maxWords": 6,
+     "evidence": "an environmental scientist at a university in Muscat"
+    },
+    {
+     "type": "short",
+     "stem": "What should a person do with lights that are not in use?",
+     "answer": "switch them off",
+     "answers": [
+      "switch them off",
+      "turn them off",
+      "switch off"
+     ],
+     "maxWords": 6,
+     "evidence": "switches off unused lights"
+    },
+    {
+     "type": "tf",
+     "stem": "The greenhouse effect is completely unnatural.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "This natural process is called the greenhouse effect"
+    },
+    {
+     "type": "tf",
+     "stem": "Forests absorb some of the carbon dioxide in the air.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Forests normally absorb some of this gas"
+    },
+    {
+     "type": "tf",
+     "stem": "Droughts have become shorter in some countries.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "In some countries, droughts are lasting longer."
+    },
+    {
+     "type": "tf",
+     "stem": "Dr Layla says that individual choices are not important.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "individuals matter as well"
+    }
+   ]
+  },
+  "wrt1": {
+   "title": "Writing 1: Chart description",
+   "marks": 5,
+   "minWords": 100,
+   "prompt": "The two pie charts below compare the main way 100 Grade 10 students and 100 of their parents save energy at home. Describe the charts. Write at least 100 words. Compare the two groups, and mention the most and the least common ways.",
+   "chart": {
+    "chartType": "pie_pair",
+    "title": "Main way of saving energy at home: students and parents (100 people in each group)",
+    "unit": "%",
+    "categories": [
+     "Switch off lights",
+     "Use less air conditioning",
+     "Unplug chargers",
+     "Wash clothes in cold water"
+    ],
+    "series": [
+     {
+      "name": "Grade 10 students",
+      "values": [
+       40,
+       25,
+       20,
+       15
+      ]
+     },
+     {
+      "name": "Parents",
+      "values": [
+       30,
+       45,
+       10,
+       15
+      ]
+     }
+    ]
+   },
+   "grading": "teacher review"
+  },
+  "wrt2": {
+   "title": "Writing 2: Informal email",
+   "marks": 10,
+   "minWords": 100,
+   "prompt": "Your English friend Leo wants to know how your family saves energy at home.\nWrite an email to Leo.\nIn your email, include the following:\n• two ways your family saves energy\n• which way is the easiest and why\n• one new idea you would like to try\nWrite at least 100 words.",
+   "grading": "teacher review",
+   "tasks": [
+    {
+     "type": "Formal email",
+     "prompt": "You are a member of your school's eco-club. Your school is planning a 'Green Week' next month.\nWrite a formal email to your principal, Mrs Fatma, suggesting activities for this week.\nIn your email, include the following:\n• two activities students could do during the week\n• where and when these activities could happen\n• why this week is important for the school\nWrite at least 100 words."
+    },
+    {
+     "type": "Informal email",
+     "prompt": "Your English friend Leo wants to know how your family saves energy at home.\nWrite an email to Leo.\nIn your email, include the following:\n• two ways your family saves energy\n• which way is the easiest and why\n• one new idea you would like to try\nWrite at least 100 words."
+    }
+   ]
+  }
+ }
+}

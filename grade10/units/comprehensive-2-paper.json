@@ -1,1 +1,452 @@
-{"id": "g10-comprehensive-f-ministry", "grade": 10, "track": "general", "semester": 1, "unit": {"number": 0, "title": "Comprehensive (Units 1-4)"}, "durationMinutes": 150, "marks": 60, "certifiedTextbookMatch": false, "readyForStudentExam": false, "status": "ministry_model_comprehensive_teacher_review_draft", "reference": "Sections taken from the four unit papers (each different unit per section)", "listeningSources": ["unit4-listening1-original-draft.json", "unit2-listening2-original-draft.json"], "sectionUnits": {"n": 2, "l1": 4, "l2": 2, "vcb": 3, "grm": 1, "rdg1": 2, "rdg2": 1, "wrt1": 3, "wrt2": 4}, "sections": {"vcb": {"title": "Vocabulary cloze", "marks": 5, "passage": "Oman receives strong sunshine for most of the year, so it is an ideal place to (1) _____ electricity from the sun. A solar farm is a large area covered with panels that (2) _____ sunlight into power. Engineers say that wind turbines are also (3) _____ in the south of the country, where the wind blows steadily. Unlike oil, these sources are (4) _____, which means they will never run out. Many families now (5) _____ money on their bills because their homes use less energy from the grid.", "questions": [{"stem": "Gap 1", "options": ["delete", "spend", "generate"], "answer": 2, "category": "vocabulary", "meaningAr": "نولّد", "explanationAr": "generate electricity تعني نولّد الكهرباء من الشمس."}, {"stem": "Gap 2", "options": ["convert", "decorate", "protect"], "answer": 0, "category": "vocabulary", "meaningAr": "تحوّل", "explanationAr": "convert sunlight into power تعني تحوّل ضوء الشمس إلى طاقة."}, {"stem": "Gap 3", "options": ["dangerous", "effective", "silent"], "answer": 1, "category": "vocabulary", "meaningAr": "فعّالة", "explanationAr": "effective تعني فعّالة؛ فتوربينات الرياح فعّالة حيث تهب الرياح باستمرار."}, {"stem": "Gap 4", "options": ["renewable", "expensive", "polluting"], "answer": 0, "category": "vocabulary", "meaningAr": "متجددة", "explanationAr": "renewable تعني متجددة؛ أي لا تنفد أبدًا، كما تقول الجملة بعدها."}, {"stem": "Gap 5", "options": ["waste", "lose", "save"], "answer": 2, "category": "vocabulary", "meaningAr": "توفّر", "explanationAr": "save money تعني توفّر المال؛ لأن البيوت تستهلك طاقة أقل."}]}, "grm": {"title": "Grammar: Dialogue cloze", "marks": 5, "passage": "Salma: Have you (1) _____ the video about fake news that I sent you?\nKhalid: Yes, I watched it (2) _____ I was travelling home on the bus. The examples in it (3) _____ really surprising!\nSalma: I agree. I (4) _____ share it with our group before the presentation on Sunday.\nKhalid: Good idea. It is (5) _____ useful than the article we read last week.", "questions": [{"stem": "Have you ___ the video", "options": ["seen", "see"], "answer": 0, "category": "grammar", "ruleAr": "بعد Have you نستخدم التصريف الثالث للفعل (seen) لتكوين المضارع التام: Have you seen."}, {"stem": "I watched it ___ I was travelling", "options": ["while", "during"], "answer": 0, "category": "grammar", "ruleAr": "while تأتي قبل جملة كاملة (فاعل + فعل): while I was travelling. أما during فتأتي قبل اسم فقط مثل during the trip."}, {"stem": "The examples ___ really surprising", "options": ["was", "were"], "answer": 1, "category": "grammar", "ruleAr": "الفاعل The examples جمع، لذلك نستخدم were في زمن الماضي."}, {"stem": "I ___ share it with our group", "options": ["will", "would"], "answer": 0, "category": "grammar", "ruleAr": "نستخدم will للتعبير عن قرار أو خطة مستقبلية: I will share it. أما would فتُستخدم في الجمل الشرطية أو للتهذيب."}, {"stem": "It is ___ useful than the article", "options": ["more", "most"], "answer": 0, "category": "grammar", "ruleAr": "مع than نستخدم صيغة المقارنة: more useful than. أما most فللتفضيل الأعلى ولا تأتي مع than."}]}, "rdg1": {"title": "Reading 1: The village that moved its boats", "marks": 10, "passage": "Every morning before sunrise, the fishermen of Al Bahr village push their small wooden boats into the sea. Fishing has been the main job in the village for more than two hundred years. But in the last decade, the fishermen have noticed worrying changes, and many of them believe that the climate is the reason.\n\n\"When I was a boy, we caught sardines only a few hundred metres from the beach,\" says Said, who is sixty-one. \"Today the water near the shore is too warm for them. We have to travel nearly eight kilometres to find the same fish.\" The longer journeys use more fuel, and the fishermen's daily costs have almost doubled.\n\nAnother problem is the weather. Strong storms now arrive earlier in the season, and sometimes the fishermen cannot leave the harbour for several days. Last year the village lost eleven working days because of rough seas. A young fisherman called Yousuf lost his net in one storm. \"A new net costs a month of my income,\" he says.\n\nThe village school decided to help. Under the guidance of their science teacher, Mrs Salma, a group of students spent three months collecting information. They measured the temperature of the sea every week, interviewed twenty fishermen and compared the results with old records kept by the village council. Their report showed that the water near the beach was warmer than it had been fifteen years earlier.\n\nThe report led to some practical changes. The council built a stronger sea wall to protect the boats. The fishermen agreed to use bigger nets with larger holes, so that young fish can escape and the population can grow again. A local company also offered solar panels for the fish market, which saves energy and keeps the fish fresh.\n\nSaid is hopeful, but careful. \"We cannot stop the climate from changing alone,\" he says. \"But we can learn to change with it. The students showed us that facts are the best place to begin.\" Now, every Thursday afternoon, the students meet the fishermen at the harbour to update the records together.", "questions": [{"type": "mc", "stem": "The fishermen of Al Bahr have been fishing for more than ____________ years.", "options": ["fifty", "two hundred", "six hundred"], "answer": 1, "evidence": "Fishing has been the main job in the village for more than two hundred years."}, {"type": "mc", "stem": "Today the fishermen have to travel about ____________ to find sardines.", "options": ["a few hundred metres", "eighty kilometres", "eight kilometres"], "answer": 2, "evidence": "We have to travel nearly eight kilometres to find the same fish."}, {"type": "mc", "stem": "Last year the village lost eleven working days because of ____________.", "options": ["rough seas", "broken boats", "a holiday"], "answer": 0, "evidence": "Last year the village lost eleven working days because of rough seas."}, {"type": "mc", "stem": "The students collected information for ____________.", "options": ["two years", "one week", "three months"], "answer": 2, "evidence": "a group of students spent three months collecting information"}, {"type": "mc", "stem": "The new nets have larger holes so that ____________.", "options": ["young fish can escape", "the nets cost less", "fishermen use less fuel"], "answer": 0, "evidence": "so that young fish can escape and the population can grow again"}, {"type": "mc", "stem": "The solar panels were offered for the ____________.", "options": ["school", "fish market", "harbour office"], "answer": 1, "evidence": "A local company also offered solar panels for the fish market"}, {"type": "gap", "stem": "The fishermen's daily costs have almost ____________.", "answer": "doubled", "answers": ["doubled"], "maxWords": 2, "evidence": "the fishermen's daily costs have almost doubled"}, {"type": "gap", "stem": "The students interviewed ____________ fishermen.", "answer": "twenty", "answers": ["twenty"], "maxWords": 2, "evidence": "interviewed twenty fishermen"}, {"type": "gap", "stem": "The council built a stronger sea ____________.", "answer": "wall", "answers": ["wall"], "maxWords": 2, "evidence": "The council built a stronger sea wall"}, {"type": "gap", "stem": "The students and fishermen meet every ____________ afternoon.", "answer": "Thursday", "answers": ["Thursday"], "maxWords": 2, "evidence": "every Thursday afternoon"}]}, "rdg2": {"title": "Reading 2: Checking before sharing", "marks": 10, "passage": "How can you know whether a story on your phone is true? Media literacy experts say the answer is a set of simple habits that anyone can learn. In Oman, schools are now teaching these habits as part of English and technology lessons, and students are discovering that checking a story can be as interesting as reading it.\n\nThe first habit is to read beyond the headline. A headline is written to win your attention, and it often tells only half of the story. In one class experiment, students read the headline 'Local Team Wins Everything!' and believed their team had won a national prize. The article itself explained that the team had won one friendly match. The students learned a valuable lesson: a headline is a door, not the whole house.\n\nThe second habit is to check the source. Trusted news organisations name their writers and correct their mistakes. A story with no writer, no date and no named source should make you careful. Teachers advise students to ask three questions: Who wrote this? When was it written? Why was it written?\n\nThe third habit is to look for the same story in more than one place. If only one account reports surprising news, wait. Real news travels. When a video of 'snow in the Empty Quarter' spread last year, students checked weather reports from three different sources and discovered that the video was five years old and filmed in another country.\n\nPhotographs need checking too. A free reverse-image search can show where a photograph first appeared. One Grade Ten class tested a famous photograph of a 'giant desert snake' and found that it was first shared as a joke in 2018. The students were amazed that millions of people had believed it.\n\nExperts also warn about emotional stories. Stories that make you very angry or very excited are designed to be shared quickly. \"Emotion is the enemy of checking,\" says Dr Amal, a university researcher. \"If a story makes your heart beat faster, let your mind work slower.\"\n\nFinally, everyone agrees on the golden rule: if you are not sure, do not share. A lie can travel around the world while the truth is still putting on its shoes. By checking before sharing, Oman's students are proving that young people can be the best defenders of the truth.", "questions": [{"type": "short", "stem": "What often tells only half of the story?", "answer": "the headline", "answers": ["the headline", "a headline", "headline"], "maxWords": 4, "evidence": "A headline is written to win your attention, and it often tells only half of the story."}, {"type": "short", "stem": "How many questions do teachers advise students to ask about a source?", "answer": "three", "answers": ["three", "3"], "maxWords": 4, "evidence": "Teachers advise students to ask three questions"}, {"type": "short", "stem": "How old was the video of 'snow in the Empty Quarter'?", "answer": "five years old", "answers": ["five years old", "five years", "5 years old", "5 years"], "maxWords": 4, "evidence": "the video was five years old and filmed in another country"}, {"type": "short", "stem": "When was the 'giant desert snake' photograph first shared?", "answer": "in 2018", "answers": ["in 2018", "2018"], "maxWords": 4, "evidence": "it was first shared as a joke in 2018"}, {"type": "short", "stem": "What is Dr Amal's job?", "answer": "a university researcher", "answers": ["a university researcher", "university researcher", "researcher"], "maxWords": 4, "evidence": "says Dr Amal, a university researcher"}, {"type": "short", "stem": "What should you do if you are not sure a story is true?", "answer": "do not share", "answers": ["do not share", "don't share", "do not share it", "not share"], "maxWords": 4, "evidence": "if you are not sure, do not share"}, {"type": "tf", "stem": "The school team in the class experiment won a national prize.", "options": ["True", "False"], "answer": 1, "evidence": "the team had won one friendly match"}, {"type": "tf", "stem": "Trusted news organisations correct their mistakes.", "options": ["True", "False"], "answer": 0, "evidence": "Trusted news organisations name their writers and correct their mistakes."}, {"type": "tf", "stem": "Millions of people believed the 'giant snake' photograph.", "options": ["True", "False"], "answer": 0, "evidence": "The students were amazed that millions of people had believed it."}, {"type": "tf", "stem": "Dr Amal says emotion helps people check stories more carefully.", "options": ["True", "False"], "answer": 1, "evidence": "Emotion is the enemy of checking"}]}, "wrt1": {"title": "Writing 1: Chart description", "marks": 5, "minWords": 80, "prompt": "The chart below compares the reasons given for using solar energy by 100 Grade 10 students and 100 of their parents. Describe the chart. Write at least 80 words. Compare the two groups, and mention the most and the least popular reasons.", "chart": {"chartType": "column", "title": "Reasons for using solar energy: students and parents (100 people in each group)", "unit": "%", "categories": ["It saves money", "It is clean", "It is free", "It is quiet", "It looks modern"], "series": [{"name": "Students", "values": [60, 75, 50, 38, 30]}, {"name": "Parents", "values": [85, 58, 55, 20, 10]}]}, "grading": "teacher review"}, "wrt2": {"title": "Writing 2: Formal email", "marks": 10, "minWords": 100, "prompt": "You are a member of your school's history club. Your school is planning a 'Heritage Day' next term.\nWrite a formal email to your principal, Mr Ahmed, suggesting ideas for this day.\nIn your email, include the following:\n• two activities students could do on Heritage Day\n• where and when the day could take place\n• why it is important for students to learn about their heritage\nWrite at least 100 words.", "grading": "teacher review", "tasks": [{"type": "Formal email", "prompt": "You are a member of your school's history club. Your school is planning a 'Heritage Day' next term.\nWrite a formal email to your principal, Mr Ahmed, suggesting ideas for this day.\nIn your email, include the following:\n• two activities students could do on Heritage Day\n• where and when the day could take place\n• why it is important for students to learn about their heritage\nWrite at least 100 words."}, {"type": "Informal email", "prompt": "Your English friend Maya is visiting Oman next year and wants to know about heritage places.\nWrite an email to Maya.\nIn your email, include the following:\n• a heritage place you recommend\n• what she can see and do there\n• why you like it\nWrite at least 100 words."}]}}}
+{
+ "id": "g10-comprehensive-f-ministry",
+ "grade": 10,
+ "track": "general",
+ "semester": 1,
+ "unit": {
+  "number": 0,
+  "title": "Comprehensive (Units 1-4)"
+ },
+ "durationMinutes": 150,
+ "marks": 60,
+ "certifiedTextbookMatch": false,
+ "readyForStudentExam": false,
+ "status": "ministry_model_comprehensive_teacher_review_draft",
+ "reference": "Sections taken from the four unit papers (each different unit per section)",
+ "listeningSources": [
+  "unit4-listening1-original-draft.json",
+  "unit2-listening2-original-draft.json"
+ ],
+ "sectionUnits": {
+  "n": 2,
+  "l1": 4,
+  "l2": 2,
+  "vcb": 3,
+  "grm": 1,
+  "rdg1": 2,
+  "rdg2": 1,
+  "wrt1": 3,
+  "wrt2": 4
+ },
+ "sections": {
+  "vcb": {
+   "title": "Vocabulary cloze",
+   "marks": 5,
+   "passage": "Oman receives strong sunshine for most of the year, so it is an ideal place to (1) _____ electricity from the sun. A solar farm is a large area covered with panels that (2) _____ sunlight into power. Engineers say that wind turbines are also (3) _____ in the south of the country, where the wind blows steadily. Unlike oil, these sources are (4) _____, which means they will never run out. Many families now (5) _____ money on their bills because their homes use less energy from the grid.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "delete",
+      "spend",
+      "generate",
+      "paint"
+     ],
+     "answer": 2,
+     "category": "vocabulary",
+     "meaningAr": "نولّد",
+     "explanationAr": "generate electricity تعني نولّد الكهرباء من الشمس."
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "convert",
+      "decorate",
+      "protect",
+      "cook"
+     ],
+     "answer": 0,
+     "category": "vocabulary",
+     "meaningAr": "تحوّل",
+     "explanationAr": "convert sunlight into power تعني تحوّل ضوء الشمس إلى طاقة."
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "dangerous",
+      "effective",
+      "silent",
+      "careless"
+     ],
+     "answer": 1,
+     "category": "vocabulary",
+     "meaningAr": "فعّالة",
+     "explanationAr": "effective تعني فعّالة؛ فتوربينات الرياح فعّالة حيث تهب الرياح باستمرار."
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "renewable",
+      "expensive",
+      "polluting",
+      "useless"
+     ],
+     "answer": 0,
+     "category": "vocabulary",
+     "meaningAr": "متجددة",
+     "explanationAr": "renewable تعني متجددة؛ أي لا تنفد أبدًا، كما تقول الجملة بعدها."
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "waste",
+      "lose",
+      "save",
+      "climb"
+     ],
+     "answer": 2,
+     "category": "vocabulary",
+     "meaningAr": "توفّر",
+     "explanationAr": "save money تعني توفّر المال؛ لأن البيوت تستهلك طاقة أقل."
+    }
+   ]
+  },
+  "grm": {
+   "title": "Grammar: Dialogue cloze",
+   "marks": 5,
+   "passage": "Salma: Have you (1) _____ the video about fake news that I sent you?\nKhalid: Yes, I watched it (2) _____ I was travelling home on the bus. The examples in it (3) _____ really surprising!\nSalma: I agree. I (4) _____ share it with our group before the presentation on Sunday.\nKhalid: Good idea. It is (5) _____ useful than the article we read last week.\nSalma: Let's ask our teacher if we can show it to the class on Monday.\nKhalid: Great. I will bring my laptop.",
+   "questions": [
+    {
+     "stem": "Have you ___ the video",
+     "options": [
+      "seen",
+      "see"
+     ],
+     "answer": 0,
+     "category": "grammar",
+     "ruleAr": "بعد Have you نستخدم التصريف الثالث للفعل (seen) لتكوين المضارع التام: Have you seen."
+    },
+    {
+     "stem": "I watched it ___ I was travelling",
+     "options": [
+      "while",
+      "during"
+     ],
+     "answer": 0,
+     "category": "grammar",
+     "ruleAr": "while تأتي قبل جملة كاملة (فاعل + فعل): while I was travelling. أما during فتأتي قبل اسم فقط مثل during the trip."
+    },
+    {
+     "stem": "The examples ___ really surprising",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "category": "grammar",
+     "ruleAr": "الفاعل The examples جمع، لذلك نستخدم were في زمن الماضي."
+    },
+    {
+     "stem": "I ___ share it with our group",
+     "options": [
+      "will",
+      "would"
+     ],
+     "answer": 0,
+     "category": "grammar",
+     "ruleAr": "نستخدم will للتعبير عن قرار أو خطة مستقبلية: I will share it. أما would فتُستخدم في الجمل الشرطية أو للتهذيب."
+    },
+    {
+     "stem": "It is ___ useful than the article",
+     "options": [
+      "more",
+      "most"
+     ],
+     "answer": 0,
+     "category": "grammar",
+     "ruleAr": "مع than نستخدم صيغة المقارنة: more useful than. أما most فللتفضيل الأعلى ولا تأتي مع than."
+    }
+   ]
+  },
+  "rdg1": {
+   "title": "Reading 1: The village that moved its boats",
+   "marks": 10,
+   "passage": "Every morning before sunrise, the fishermen of Al Bahr village push their small wooden boats into the sea. Fishing has been the main job in the village for more than two hundred years. But in the last decade, the fishermen have noticed worrying changes, and many of them believe that the climate is the reason.\n\n\"When I was a boy, we caught sardines only a few hundred metres from the beach,\" says Said, who is sixty-one. \"Today the water near the shore is too warm for them. We have to travel nearly eight kilometres to find the same fish.\" The longer journeys use more fuel, and the fishermen's daily costs have almost doubled.\n\nAnother problem is the weather. Strong storms now arrive earlier in the season, and sometimes the fishermen cannot leave the harbour for several days. Last year the village lost eleven working days because of rough seas. A young fisherman called Yousuf lost his net in one storm. \"A new net costs a month of my income,\" he says.\n\nThe village school decided to help. Under the guidance of their science teacher, Mrs Salma, a group of students spent three months collecting information. They measured the temperature of the sea every week, interviewed twenty fishermen and compared the results with old records kept by the village council. Their report showed that the water near the beach was warmer than it had been fifteen years earlier.\n\nThe report led to some practical changes. The council built a stronger sea wall to protect the boats. The fishermen agreed to use bigger nets with larger holes, so that young fish can escape and the population can grow again. A local company also offered solar panels for the fish market, which saves energy and keeps the fish fresh.\n\nSaid is hopeful, but careful. \"We cannot stop the climate from changing alone,\" he says. \"But we can learn to change with it. The students showed us that facts are the best place to begin.\" Now, every Thursday afternoon, the students meet the fishermen at the harbour to update the records together.",
+   "questions": [
+    {
+     "type": "mc",
+     "stem": "The fishermen of Al Bahr have been fishing for more than ____________ years.",
+     "options": [
+      "fifty",
+      "two hundred",
+      "six hundred"
+     ],
+     "answer": 1,
+     "evidence": "Fishing has been the main job in the village for more than two hundred years."
+    },
+    {
+     "type": "mc",
+     "stem": "Today the fishermen have to travel about ____________ to find sardines.",
+     "options": [
+      "a few hundred metres",
+      "eighty kilometres",
+      "eight kilometres"
+     ],
+     "answer": 2,
+     "evidence": "We have to travel nearly eight kilometres to find the same fish."
+    },
+    {
+     "type": "mc",
+     "stem": "Last year the village lost eleven working days because of ____________.",
+     "options": [
+      "rough seas",
+      "broken boats",
+      "a holiday"
+     ],
+     "answer": 0,
+     "evidence": "Last year the village lost eleven working days because of rough seas."
+    },
+    {
+     "type": "mc",
+     "stem": "The students collected information for ____________.",
+     "options": [
+      "two years",
+      "one week",
+      "three months"
+     ],
+     "answer": 2,
+     "evidence": "a group of students spent three months collecting information"
+    },
+    {
+     "type": "mc",
+     "stem": "The new nets have larger holes so that ____________.",
+     "options": [
+      "young fish can escape",
+      "the nets cost less",
+      "fishermen use less fuel"
+     ],
+     "answer": 0,
+     "evidence": "so that young fish can escape and the population can grow again"
+    },
+    {
+     "type": "mc",
+     "stem": "The solar panels were offered for the ____________.",
+     "options": [
+      "school",
+      "fish market",
+      "harbour office"
+     ],
+     "answer": 1,
+     "evidence": "A local company also offered solar panels for the fish market"
+    },
+    {
+     "type": "gap",
+     "stem": "The fishermen's daily costs have almost ____________.",
+     "answer": "doubled",
+     "answers": [
+      "doubled"
+     ],
+     "maxWords": 2,
+     "evidence": "the fishermen's daily costs have almost doubled"
+    },
+    {
+     "type": "gap",
+     "stem": "The students interviewed ____________ fishermen.",
+     "answer": "twenty",
+     "answers": [
+      "twenty"
+     ],
+     "maxWords": 2,
+     "evidence": "interviewed twenty fishermen"
+    },
+    {
+     "type": "gap",
+     "stem": "The council built a stronger sea ____________.",
+     "answer": "wall",
+     "answers": [
+      "wall"
+     ],
+     "maxWords": 2,
+     "evidence": "The council built a stronger sea wall"
+    },
+    {
+     "type": "gap",
+     "stem": "The students and fishermen meet every ____________ afternoon.",
+     "answer": "Thursday",
+     "answers": [
+      "Thursday"
+     ],
+     "maxWords": 2,
+     "evidence": "every Thursday afternoon"
+    }
+   ]
+  },
+  "rdg2": {
+   "title": "Reading 2: Checking before sharing",
+   "marks": 10,
+   "passage": "How can you know whether a story on your phone is true? Media literacy experts say the answer is a set of simple habits that anyone can learn. In Oman, schools are now teaching these habits as part of English and technology lessons, and students are discovering that checking a story can be as interesting as reading it.\n\nThe first habit is to read beyond the headline. A headline is written to win your attention, and it often tells only half of the story. In one class experiment, students read the headline 'Local Team Wins Everything!' and believed their team had won a national prize. The article itself explained that the team had won one friendly match. The students learned a valuable lesson: a headline is a door, not the whole house.\n\nThe second habit is to check the source. Trusted news organisations name their writers and correct their mistakes. A story with no writer, no date and no named source should make you careful. Teachers advise students to ask three questions: Who wrote this? When was it written? Why was it written?\n\nThe third habit is to look for the same story in more than one place. If only one account reports surprising news, wait. Real news travels. When a video of 'snow in the Empty Quarter' spread last year, students checked weather reports from three different sources and discovered that the video was five years old and filmed in another country.\n\nPhotographs need checking too. A free reverse-image search can show where a photograph first appeared. One Grade Ten class tested a famous photograph of a 'giant desert snake' and found that it was first shared as a joke in 2018. The students were amazed that millions of people had believed it.\n\nExperts also warn about emotional stories. Stories that make you very angry or very excited are designed to be shared quickly. \"Emotion is the enemy of checking,\" says Dr Amal, a university researcher. \"If a story makes your heart beat faster, let your mind work slower.\"\n\nFinally, everyone agrees on the golden rule: if you are not sure, do not share. A lie can travel around the world while the truth is still putting on its shoes. By checking before sharing, Oman's students are proving that young people can be the best defenders of the truth.",
+   "questions": [
+    {
+     "type": "short",
+     "stem": "What often tells only half of the story?",
+     "answer": "the headline",
+     "answers": [
+      "the headline",
+      "a headline",
+      "headline"
+     ],
+     "maxWords": 4,
+     "evidence": "A headline is written to win your attention, and it often tells only half of the story."
+    },
+    {
+     "type": "short",
+     "stem": "How many questions do teachers advise students to ask about a source?",
+     "answer": "three",
+     "answers": [
+      "three",
+      "3"
+     ],
+     "maxWords": 4,
+     "evidence": "Teachers advise students to ask three questions"
+    },
+    {
+     "type": "short",
+     "stem": "How old was the video of 'snow in the Empty Quarter'?",
+     "answer": "five years old",
+     "answers": [
+      "five years old",
+      "five years",
+      "5 years old",
+      "5 years"
+     ],
+     "maxWords": 4,
+     "evidence": "the video was five years old and filmed in another country"
+    },
+    {
+     "type": "short",
+     "stem": "When was the 'giant desert snake' photograph first shared?",
+     "answer": "in 2018",
+     "answers": [
+      "in 2018",
+      "2018"
+     ],
+     "maxWords": 4,
+     "evidence": "it was first shared as a joke in 2018"
+    },
+    {
+     "type": "short",
+     "stem": "What is Dr Amal's job?",
+     "answer": "a university researcher",
+     "answers": [
+      "a university researcher",
+      "university researcher",
+      "researcher"
+     ],
+     "maxWords": 4,
+     "evidence": "says Dr Amal, a university researcher"
+    },
+    {
+     "type": "short",
+     "stem": "What should you do if you are not sure a story is true?",
+     "answer": "do not share",
+     "answers": [
+      "do not share",
+      "don't share",
+      "do not share it",
+      "not share"
+     ],
+     "maxWords": 4,
+     "evidence": "if you are not sure, do not share"
+    },
+    {
+     "type": "tf",
+     "stem": "The school team in the class experiment won a national prize.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "the team had won one friendly match"
+    },
+    {
+     "type": "tf",
+     "stem": "Trusted news organisations correct their mistakes.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "Trusted news organisations name their writers and correct their mistakes."
+    },
+    {
+     "type": "tf",
+     "stem": "Millions of people believed the 'giant snake' photograph.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "The students were amazed that millions of people had believed it."
+    },
+    {
+     "type": "tf",
+     "stem": "Dr Amal says emotion helps people check stories more carefully.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "Emotion is the enemy of checking"
+    }
+   ]
+  },
+  "wrt1": {
+   "title": "Writing 1: Chart description",
+   "marks": 5,
+   "minWords": 100,
+   "prompt": "The chart below compares the reasons given for using solar energy by 100 Grade 10 students and 100 of their parents. Describe the chart. Write at least 100 words. Compare the two groups, and mention the most and the least popular reasons.",
+   "chart": {
+    "chartType": "column",
+    "title": "Reasons for using solar energy: students and parents (100 people in each group)",
+    "unit": "%",
+    "categories": [
+     "It saves money",
+     "It is clean",
+     "It is free",
+     "It is quiet",
+     "It looks modern"
+    ],
+    "series": [
+     {
+      "name": "Students",
+      "values": [
+       60,
+       75,
+       50,
+       38,
+       30
+      ]
+     },
+     {
+      "name": "Parents",
+      "values": [
+       85,
+       58,
+       55,
+       20,
+       10
+      ]
+     }
+    ]
+   },
+   "grading": "teacher review"
+  },
+  "wrt2": {
+   "title": "Writing 2: Formal email",
+   "marks": 10,
+   "minWords": 100,
+   "prompt": "You are a member of your school's history club. Your school is planning a 'Heritage Day' next term.\nWrite a formal email to your principal, Mr Ahmed, suggesting ideas for this day.\nIn your email, include the following:\n• two activities students could do on Heritage Day\n• where and when the day could take place\n• why it is important for students to learn about their heritage\nWrite at least 100 words.",
+   "grading": "teacher review",
+   "tasks": [
+    {
+     "type": "Formal email",
+     "prompt": "You are a member of your school's history club. Your school is planning a 'Heritage Day' next term.\nWrite a formal email to your principal, Mr Ahmed, suggesting ideas for this day.\nIn your email, include the following:\n• two activities students could do on Heritage Day\n• where and when the day could take place\n• why it is important for students to learn about their heritage\nWrite at least 100 words."
+    },
+    {
+     "type": "Informal email",
+     "prompt": "Your English friend Maya is visiting Oman next year and wants to know about heritage places.\nWrite an email to Maya.\nIn your email, include the following:\n• a heritage place you recommend\n• what she can see and do there\n• why you like it\nWrite at least 100 words."
+    }
+   ]
+  }
+ }
+}
