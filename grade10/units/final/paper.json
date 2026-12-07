@@ -8,14 +8,15 @@
   "vcb": {
    "title": "Vocabulary cloze",
    "marks": 5,
-   "passage": "Last month our school started a podcast about life in our town. We record one (1) _____ every week, and students listen to it at home. In the first programme we explained how we (2) _____ paper and plastic so that we can use the materials again. In another, a guest told us that (3) _____ panels change sunlight into electricity. For the history programme we visited a museum that protects (4) _____ objects that are thousands of years old. We also learned that a new road will (5) _____ our village to the city, and the listeners were excited about it.",
+   "passage": "Last month our school started a podcast about life in our town. We record one (1) _____ every week, and students listen to it at home. In the first programme we explained how we (2) _____ paper and plastic so that we can use the materials again. In another, a guest told us that (3) _____ panels change sunlight into electricity. For the history programme we visited a museum that protects (4) _____ objects that are thousands of years old. We also learned that a new road will (5) _____ our village to the city.",
    "questions": [
     {
      "stem": "Gap 1",
      "options": [
       "episode",
       "shelf",
-      "engine"
+      "engine",
+      "holiday"
      ],
      "answer": 0,
      "meaningAr": "حلقة",
@@ -28,7 +29,8 @@
      "options": [
       "recycle",
       "destroy",
-      "forget"
+      "forget",
+      "sleep"
      ],
      "answer": 0,
      "meaningAr": "نعيد التدوير",
@@ -41,7 +43,8 @@
      "options": [
       "Solar",
       "Wooden",
-      "Plastic"
+      "Plastic",
+      "Frozen"
      ],
      "answer": 0,
      "meaningAr": "شمسية",
@@ -54,7 +57,8 @@
      "options": [
       "modern",
       "ancient",
-      "cheap"
+      "cheap",
+      "broken"
      ],
      "answer": 1,
      "meaningAr": "قديمة جداً",
@@ -67,7 +71,8 @@
      "options": [
       "connect",
       "close",
-      "hide"
+      "hide",
+      "paint"
      ],
      "answer": 0,
      "meaningAr": "يربط",
@@ -379,8 +384,8 @@
   },
   "wrt1": {
    "marks": 5,
-   "prompt": "The chart below compares the hours per week that 60 boys and 60 girls in Grade 10 spend on different media activities. Describe the chart. Write at least 80 words. Compare boys and girls, and mention the most and the least popular activities.",
-   "minWords": 80,
+   "prompt": "The chart below compares the hours per week that 60 boys and 60 girls in Grade 10 spend on different media activities. Describe the chart. Write at least 100 words. Compare boys and girls, and mention the most and the least popular activities.",
+   "minWords": 100,
    "chart": {
     "chartType": "column",
     "title": "Weekly hours spent on media activities by Grade 10 students (60 boys, 60 girls)",
