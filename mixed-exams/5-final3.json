@@ -1,1 +1,411 @@
-{"grade":5,"minutes":90,"marks":40,"units":[{"unit":1,"sections":[{"key":"listening1","marks":5,"grid":"images","options":["grades5-6/images/boat.webp","grades5-6/images/apple.webp","grades5-6/images/cup.webp","grades5-6/images/moon.webp","grades5-6/images/piano.webp","grades5-6/images/camera.webp"],"audio":"grades5-6/audio-natural/g5-final-listening1.mp3","script":"","timing":{"intro":[0,12.6],"repeat":[72.168,74.04],"items":[[15.168,25.032],[27.6,38.112],[40.68,47.904],[50.472,57.984],[60.552,69.6]]},"questions":[{"stem":"Text 1","answer":3,"kind":"short","target":"grades5-6/images/moon.webp","script":"Look at the sky tonight. The moon is big and bright, and I can see it from my window."},{"stem":"Text 2","answer":5,"kind":"short","target":"grades5-6/images/camera.webp","script":"My grandfather has an old camera. He took photographs of our village when he was young."},{"stem":"Text 3","answer":1,"kind":"short","target":"grades5-6/images/apple.webp","script":"I bought a red apple and some bread from the shop near my house."},{"stem":"Text 4","answer":4,"kind":"short","target":"grades5-6/images/piano.webp","script":"My friend Salma plays the piano at the school concert tomorrow."},{"stem":"Text 5","answer":0,"kind":"short","target":"grades5-6/images/boat.webp","script":"My uncle has a small boat. We go fishing on it every summer."}]},{"key":"listening2","marks":5,"audio":"grades5-6/audio-natural/g5-final-listening2-v2.mp3","script":"Interviewer: Welcome to Weekend Club. What will you watch on Friday, Khalid? Khalid: The rocket launch. Interviewer: Where will you watch it? Khalid: On the big screen at school with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will explain the planets? Khalid: A teacher from the space club. Interviewer: When will it finish? Khalid: Before five o'clock.","questions":[{"stem":"What day will Khalid watch the launch?","options":["Friday","Saturday","Thursday"],"answer":0,"kind":"mc"},{"stem":"How many things will Khalid take?","options":["One","Two","Three"],"answer":1,"kind":"mc"},{"stem":"Who explains the planets?","options":["A teacher","A farmer","A driver"],"answer":0,"kind":"mc"},{"stem":"Where will the class watch the launch?","options":["At home","On the big screen at school","At the beach"],"answer":1,"kind":"mc"},{"stem":"Will Khalid come back late?","options":["Yes, after seven","No, before five o'clock","Yes, at noon"],"answer":1,"kind":"mc"}]},{"key":"vocabulary","marks":5,"grid":"words","options":["rocket","computer","spacesuit","keyboard","toy shop","sun"],"questions":[{"stem":"Picture 1","answer":1,"kind":"short","picture":"grades5-6/images/computer.webp","target":"computer","topicType":"vocabulary","explanationAr":"الصورة تمثّل «computer»؛ جهاز إلكتروني نعمل ونتعلم عليه. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"حاسوب"},{"stem":"Picture 2","answer":2,"kind":"short","picture":"grades5-6/images/spacesuit.webp","target":"spacesuit","topicType":"vocabulary","explanationAr":"الصورة تمثّل «spacesuit»؛ بدلة فضاء يلبسها رائد الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"بدلة فضاء"},{"stem":"Picture 3","answer":0,"kind":"short","picture":"grades5-6/images/rocket.webp","target":"rocket","topicType":"vocabulary","explanationAr":"الصورة تمثّل «rocket»؛ صاروخ ينطلق إلى الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"صاروخ"},{"stem":"Picture 4","answer":3,"kind":"short","picture":"grades5-6/images/keyboard.webp","target":"keyboard","topicType":"vocabulary","explanationAr":"الصورة تمثّل «keyboard»؛ لوحة مفاتيح نكتب بها على الحاسوب. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"لوحة مفاتيح"},{"stem":"Picture 5","answer":4,"kind":"short","picture":"grades5-6/images/toyshop.webp","target":"toy shop","topicType":"vocabulary","explanationAr":"الصورة تمثّل «toy shop»؛ محل يبيع الألعاب. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.","meaningAr":"محل ألعاب"}]},{"key":"grammar","marks":5,"questions":[{"stem":"Ali is the ____ boy in the class.","options":["tall","taller","tallest"],"answer":2,"kind":"mc","point":"superlative","topicType":"grammar","explanationAr":"التفضيل الأعلى بين كل الأولاد: tallest مع the.","ruleAr":"التفضيل الأعلى بين كل الأولاد: tallest مع the."},{"stem":"They ____ football in the park last Friday.","options":["play","played","playing"],"answer":1,"kind":"mc","point":"past-simple","topicType":"grammar","explanationAr":"last Friday تدل على الماضي: played.","ruleAr":"last Friday تدل على الماضي: played."},{"stem":"Look at the clouds! It ____ to rain.","options":["goes","is going","went"],"answer":1,"kind":"mc","point":"be-going-to","topicType":"grammar","explanationAr":"نستعمل going to للتنبؤ بدليل نراه الآن (الغيوم).","ruleAr":"نستعمل going to للتنبؤ بدليل نراه الآن (الغيوم)."},{"stem":"This is the park ____ we play football.","options":["who","which","where"],"answer":2,"kind":"mc","point":"relative-where","topicType":"grammar","explanationAr":"where للإشارة إلى مكان (the park).","ruleAr":"where للإشارة إلى مكان (the park)."},{"stem":"There ____ some milk in the fridge.","options":["is","are","be"],"answer":0,"kind":"mc","point":"there-is-uncountable","topicType":"grammar","explanationAr":"milk غير معدود؛ لذلك نستعمل There is.","ruleAr":"milk غير معدود؛ لذلك نستعمل There is."}]},{"key":"reading1","marks":5,"grid":"images","options":["grades5-6/images/telescope.webp","grades5-6/images/pharmacy.webp","grades5-6/images/keyboard.webp","grades5-6/images/star.webp","grades5-6/images/spacesuit.webp"],"questions":[{"stem":"The scientist looks at the stars with a telescope.","answer":0,"kind":"short","target":"grades5-6/images/telescope.webp"},{"stem":"We buy medicine at the pharmacy near our house.","answer":1,"kind":"short","target":"grades5-6/images/pharmacy.webp"},{"stem":"The pupil types the story on a keyboard.","answer":2,"kind":"short","target":"grades5-6/images/keyboard.webp"},{"stem":"They saw a bright star next to the Moon.","answer":3,"kind":"short","target":"grades5-6/images/star.webp"},{"stem":"The astronaut’s spacesuit is white and heavy.","answer":4,"kind":"short","target":"grades5-6/images/spacesuit.webp"}]},{"key":"reading2","marks":5,"passage":"Yesterday, Noor's class visited a small farm near their town. They went there by bus with their teacher, Mr Salim. First, a farmer showed the children many date trees and gave everyone a sweet date. Then Noor and her friends helped to pick tomatoes and put them in green boxes. One boy saw a white goat and gave it some grass to eat. At half past eleven, the class sat under the trees and drank cold milk from the farm. Before they left, Mr Salim took a photograph of everyone with the farmer. Noor wrote about the visit in her notebook that evening because she wanted to remember the nice day.","questions":[{"stem":"The class visited a farm.","answer":0,"options":["True","False"],"kind":"tf"},{"stem":"They went there by car.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"The farmer gave everyone an apple.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"Noor gave some grass to a goat.","answer":1,"options":["True","False"],"kind":"tf"},{"stem":"Noor wrote about the visit in the evening.","answer":0,"options":["True","False"],"kind":"tf"}]},{"key":"writing1","marks":5,"minWords":40,"lead":"Write a descriptive text of at least 40 words on the following topic:","topic":"My school","plan":["Where is your school?","What does it look like?","Who do you see there?","What do you like doing there?"]},{"key":"writing2","marks":5,"minWords":40,"lead":"Complete the following task. Write at least 40 words.","situation":"Your friend wants some information about **your favourite day at school**. Write an **email** to your friend Ali/ Aisha telling him/her about your favourite day at school.","plan":["What day was it?","What lessons did you have?","What did you do at break time and why did you like it?"]}]}]}
+{
+ "grade": 5,
+ "minutes": 90,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 1,
+   "sections": [
+    {
+     "key": "listening1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/boat.webp",
+      "grades5-6/images/apple.webp",
+      "grades5-6/images/cup.webp",
+      "grades5-6/images/moon.webp",
+      "grades5-6/images/piano.webp",
+      "grades5-6/images/camera.webp"
+     ],
+     "audio": "grades5-6/audio-natural/g5-final-listening1.mp3",
+     "script": "",
+     "timing": {
+      "intro": [
+       0,
+       12.6
+      ],
+      "repeat": [
+       72.168,
+       74.04
+      ],
+      "items": [
+       [
+        15.168,
+        25.032
+       ],
+       [
+        27.6,
+        38.112
+       ],
+       [
+        40.68,
+        47.904
+       ],
+       [
+        50.472,
+        57.984
+       ],
+       [
+        60.552,
+        69.6
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "stem": "Text 1",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/moon.webp",
+       "script": "Look at the sky tonight. The moon is big and bright, and I can see it from my window."
+      },
+      {
+       "stem": "Text 2",
+       "answer": 5,
+       "kind": "short",
+       "target": "grades5-6/images/camera.webp",
+       "script": "My grandfather has an old camera. He took photographs of our village when he was young."
+      },
+      {
+       "stem": "Text 3",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/apple.webp",
+       "script": "I bought a red apple and some bread from the shop near my house."
+      },
+      {
+       "stem": "Text 4",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/piano.webp",
+       "script": "My friend Salma plays the piano at the school concert tomorrow."
+      },
+      {
+       "stem": "Text 5",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/boat.webp",
+       "script": "My uncle has a small boat. We go fishing on it every summer."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "grades5-6/audio-natural/g5-final-listening2-v2.mp3",
+     "script": "Interviewer: Welcome to Weekend Club. What will you watch on Friday, Khalid? Khalid: The rocket launch. Interviewer: Where will you watch it? Khalid: On the big screen at school with my class. Interviewer: What will you take? Khalid: A notebook and a bottle of water. Interviewer: Who will explain the planets? Khalid: A teacher from the space club. Interviewer: When will it finish? Khalid: Before five o'clock.",
+     "questions": [
+      {
+       "stem": "What day will Khalid watch the launch?",
+       "options": [
+        "Friday",
+        "Saturday",
+        "Thursday"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "How many things will Khalid take?",
+       "options": [
+        "One",
+        "Two",
+        "Three"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "Who explains the planets?",
+       "options": [
+        "A teacher",
+        "A farmer",
+        "A driver"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "Where will the class watch the launch?",
+       "options": [
+        "At home",
+        "On the big screen at school",
+        "At the beach"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "Will Khalid come back late?",
+       "options": [
+        "Yes, after seven",
+        "No, before five o'clock",
+        "Yes, at noon"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      }
+     ]
+    },
+    {
+     "key": "vocabulary",
+     "marks": 5,
+     "grid": "words",
+     "options": [
+      "rocket",
+      "computer",
+      "spacesuit",
+      "keyboard",
+      "toy shop",
+      "sun"
+     ],
+     "questions": [
+      {
+       "stem": "Picture 1",
+       "answer": 1,
+       "kind": "short",
+       "picture": "grades5-6/images/computer.webp",
+       "target": "computer",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «computer»؛ جهاز إلكتروني نعمل ونتعلم عليه. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "حاسوب"
+      },
+      {
+       "stem": "Picture 2",
+       "answer": 2,
+       "kind": "short",
+       "picture": "grades5-6/images/spacesuit.webp",
+       "target": "spacesuit",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «spacesuit»؛ بدلة فضاء يلبسها رائد الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "بدلة فضاء"
+      },
+      {
+       "stem": "Picture 3",
+       "answer": 0,
+       "kind": "short",
+       "picture": "grades5-6/images/rocket.webp",
+       "target": "rocket",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «rocket»؛ صاروخ ينطلق إلى الفضاء. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "صاروخ"
+      },
+      {
+       "stem": "Picture 4",
+       "answer": 3,
+       "kind": "short",
+       "picture": "grades5-6/images/keyboard.webp",
+       "target": "keyboard",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «keyboard»؛ لوحة مفاتيح نكتب بها على الحاسوب. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "لوحة مفاتيح"
+      },
+      {
+       "stem": "Picture 5",
+       "answer": 4,
+       "kind": "short",
+       "picture": "grades5-6/images/toyshop.webp",
+       "target": "toy shop",
+       "topicType": "vocabulary",
+       "explanationAr": "الصورة تمثّل «toy shop»؛ محل يبيع الألعاب. انتبه إلى كتابة الكلمة الإنجليزية ومطابقتها بالصورة.",
+       "meaningAr": "محل ألعاب"
+      }
+     ]
+    },
+    {
+     "key": "grammar",
+     "marks": 5,
+     "questions": [
+      {
+       "stem": "Ali is the ____ boy in the class.",
+       "options": [
+        "taller",
+        "tallest"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "superlative",
+       "topicType": "grammar",
+       "explanationAr": "التفضيل الأعلى بين كل الأولاد: tallest مع the.",
+       "ruleAr": "التفضيل الأعلى بين كل الأولاد: tallest مع the."
+      },
+      {
+       "stem": "They ____ football in the park last Friday.",
+       "options": [
+        "play",
+        "played"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "past-simple",
+       "topicType": "grammar",
+       "explanationAr": "last Friday تدل على الماضي: played.",
+       "ruleAr": "last Friday تدل على الماضي: played."
+      },
+      {
+       "stem": "Look at the clouds! It ____ to rain.",
+       "options": [
+        "goes",
+        "is going"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "be-going-to",
+       "topicType": "grammar",
+       "explanationAr": "نستعمل going to للتنبؤ بدليل نراه الآن (الغيوم).",
+       "ruleAr": "نستعمل going to للتنبؤ بدليل نراه الآن (الغيوم)."
+      },
+      {
+       "stem": "This is the park ____ we play football.",
+       "options": [
+        "which",
+        "where"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "relative-where",
+       "topicType": "grammar",
+       "explanationAr": "where للإشارة إلى مكان (the park).",
+       "ruleAr": "where للإشارة إلى مكان (the park)."
+      },
+      {
+       "stem": "There ____ some milk in the fridge.",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "there-is-uncountable",
+       "topicType": "grammar",
+       "explanationAr": "milk غير معدود؛ لذلك نستعمل There is.",
+       "ruleAr": "milk غير معدود؛ لذلك نستعمل There is."
+      }
+     ]
+    },
+    {
+     "key": "reading1",
+     "marks": 5,
+     "grid": "images",
+     "options": [
+      "grades5-6/images/telescope.webp",
+      "grades5-6/images/pharmacy.webp",
+      "grades5-6/images/keyboard.webp",
+      "grades5-6/images/star.webp",
+      "grades5-6/images/spacesuit.webp"
+     ],
+     "questions": [
+      {
+       "stem": "The scientist looks at the stars with a telescope.",
+       "answer": 0,
+       "kind": "short",
+       "target": "grades5-6/images/telescope.webp"
+      },
+      {
+       "stem": "We buy medicine at the pharmacy near our house.",
+       "answer": 1,
+       "kind": "short",
+       "target": "grades5-6/images/pharmacy.webp"
+      },
+      {
+       "stem": "The pupil types the story on a keyboard.",
+       "answer": 2,
+       "kind": "short",
+       "target": "grades5-6/images/keyboard.webp"
+      },
+      {
+       "stem": "They saw a bright star next to the Moon.",
+       "answer": 3,
+       "kind": "short",
+       "target": "grades5-6/images/star.webp"
+      },
+      {
+       "stem": "The astronaut’s spacesuit is white and heavy.",
+       "answer": 4,
+       "kind": "short",
+       "target": "grades5-6/images/spacesuit.webp"
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 5,
+     "passage": "Yesterday, Noor's class visited a small farm near their town. They went there by bus with their teacher, Mr Salim. First, a farmer showed the children many date trees and gave everyone a sweet date. Then Noor and her friends helped to pick tomatoes and put them in green boxes. One boy saw a white goat and gave it some grass to eat. At half past eleven, the class sat under the trees and drank cold milk from the farm. Before they left, Mr Salim took a photograph of everyone with the farmer. Noor wrote about the visit in her notebook that evening because she wanted to remember the nice day.",
+     "questions": [
+      {
+       "stem": "The class visited a farm.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "They went there by car.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "The farmer gave everyone an apple.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Noor gave some grass to a goat.",
+       "answer": 1,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      },
+      {
+       "stem": "Noor wrote about the visit in the evening.",
+       "answer": 0,
+       "options": [
+        "True",
+        "False"
+       ],
+       "kind": "tf"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "minWords": 40,
+     "lead": "Write a descriptive text of at least 40 words on the following topic:",
+     "topic": "My school",
+     "plan": [
+      "Where is your school?",
+      "What does it look like?",
+      "Who do you see there?",
+      "What do you like doing there?"
+     ]
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "minWords": 40,
+     "lead": "Complete the following task. Write at least 40 words.",
+     "situation": "Your friend wants some information about **your favourite day at school**. Write an **email** to your friend Ali/ Aisha telling him/her about your favourite day at school.",
+     "plan": [
+      "What day was it?",
+      "What lessons did you have?",
+      "What did you do at break time and why did you like it?"
+     ]
+    }
+   ]
+  }
+ ]
+}
