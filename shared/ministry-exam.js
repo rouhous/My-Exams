@@ -3076,14 +3076,22 @@ function start(cfg) {
     const fullReview = [];
     if (cfg.mode !== 'skill' && g.MyExamsLearning) {
       for (const { id, key, q } of questions) {
-        if (!Array.isArray(q.options) || !q.options.length) continue;
         const sel = mount.querySelector('select[name="' + id + '"]');
         const chk = mount.querySelector('input[name="' + id + '"]:checked');
-        const val = sel ? sel.value : chk ? chk.value : '';
-        if (val !== '' && Number(val) === q.answer) continue;
+        let val;
+        if (!Array.isArray(q.options) || !q.options.length) {
+          const typed = mount.querySelector('input[name="' + id + '"]');
+          if (!typed) continue;
+          val = typed.value;
+          const verdict = g.MyExamsShortAnswers.evaluate(val, q);
+          if (verdict.reason === 'manual' || (val.trim() !== '' && verdict.correct)) continue;
+        } else {
+          val = sel ? sel.value : chk ? chk.value : '';
+          if (val !== '' && Number(val) === q.answer) continue;
+        }
         try {
           const part = cfg.sections[key] || {};
-          fullReview.push('<section class="mrev"><h3>' + esc(NAMES[key]) + ' · ' + esc(q.stem) + '</h3>' + (val === '' ? '<p dir="rtl" lang="ar">لم تُجب عن هذا السؤال.</p>' : '') +
+          fullReview.push('<section class="mrev"><h3>' + esc(NAMES[key]) + ' · ' + esc(q.stem) + '</h3>' + (String(val).trim() === '' ? '<p dir="rtl" lang="ar">لم تُجب عن هذا السؤال.</p>' : '') +
             g.MyExamsLearning.feedback(q, { skill: key, passage: part.passage, script: part.script || part.transcript }, false) + '</section>');
         } catch (e) { /* score still shows */ }
       }
