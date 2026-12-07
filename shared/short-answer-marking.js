@@ -21,15 +21,63 @@ function numbers(tokens){
  }
  flush();return out;
 }
-function words(value){
- return numbers(String(value==null?"":value)
+function rawWords(value){
+ return String(value==null?"":value)
  .normalize("NFKC").toLowerCase().replace(/[\u2019\u2018]/g,"'")
  .replace(/(\d),(?=\d{3}\b)/g,"$1")
  .replace(/\b(\d+)\s*[-\u2013]\s*(\d+)\b/g,"$1 $2")
- .replace(/[^\p{L}\p{N}]+/gu," ").trim().split(/\s+/).filter(Boolean));
+ .replace(/[^\p{L}\p{N}]+/gu," ").trim().split(/\s+/).filter(Boolean);
+}
+function words(value){return numbers(rawWords(value));}
+/* Sound-based spelling tolerance: a typed word is read as the expected word when it sounds like it
+   (same consonant skeleton, similar number of vowel groups) or is a simple slip (swapped or doubled letters).
+   The expected word must have 4+ letters. Real words that appear elsewhere in the question or text are not changed. */
+function phon(w){
+ let s=String(w).toLowerCase().replace(/[^a-z]/g,"");
+ if(!s)return "";
+ s=s.replace(/^kn/,"n").replace(/^wr/,"r").replace(/^wh/,"w").replace(/^ps/,"s");
+ if(s.length>3)s=s.replace(/([^aeiouy])e$/,"$1");
+ s=s.replace(/tsh|tch|sh|ch/g,"1").replace(/ph/g,"f").replace(/th/g,"t").replace(/ck/g,"k").replace(/gh/g,"").replace(/qu/g,"kw").replace(/x/g,"ks").replace(/c(?=[eiy])/g,"s").replace(/j/g,"1");
+ const M={"1":"S",s:"S",z:"S",p:"P",b:"P",t:"T",d:"T",k:"K",g:"K",c:"K",q:"K",f:"F",v:"F",m:"M",n:"N",l:"L",r:"R"};
+ let out="";
+ for(let i=0;i<s.length;i++){
+  const c=s[i];let k;
+  if(M[c])k=M[c];
+  else if(c==="h")k=i===0?"H":"";
+  else if(c==="w")k=(i===0&&/[aeiouy]/.test(s[i+1]||""))?"W":"V";
+  else k="V";
+  if(k&&out[out.length-1]!==k)out+=k;
+ }
+ return out;
+}
+function soundsLike(t,u){
+ if(t===u)return true;
+ if(t.length<3||u.length<4||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
+ const sq=x=>x.replace(/(.)\1+/g,"$1");
+ if(sq(t)===sq(u))return true;
+ if(t.length===u.length&&t.split("").sort().join("")===u.split("").sort().join("")){let d=0;for(let i=0;i<t.length;i++)if(t[i]!==u[i])d++;if(d<=2)return true;}
+ const a=phon(t),b=phon(u);
+ const ca=a.replace(/V/g,""),cb=b.replace(/V/g,"");
+ if(ca.length<2||ca!==cb)return false;
+ const va=(a.match(/V/g)||[]).length,vb=(b.match(/V/g)||[]).length;
+ return Math.abs(va-vb)<=(ca.length<=3?0:1);
+}
+const DIG={0:"zero",1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight",9:"nine",10:"ten",11:"eleven",12:"twelve",13:"thirteen",14:"fourteen",15:"fifteen",16:"sixteen",17:"seventeen",18:"eighteen",19:"nineteen",20:"twenty",30:"thirty",40:"forty",50:"fifty",60:"sixty",70:"seventy",80:"eighty",90:"ninety",100:"hundred",1000:"thousand"};
+function contextWords(q){
+ const set=new Set(),add=x=>{if(typeof x==="string")rawWords(x).forEach(w=>set.add(w));else if(Array.isArray(x))x.forEach(add);};
+ if(q){add(q.stem);add(q.options);add(q.choices);add(q.script);add(q.transcript);add(q.passage);if(q.source){add(q.source.passage);add(q.source.script);add(q.source.transcript);}}
+ return set;
+}
+function repair(typedRaw,targetRaw,ctx){
+ const names=targetRaw.map(u=>/^\d+$/.test(u)&&DIG[Number(u)]?DIG[Number(u)]:u);
+ return typedRaw.map(t=>{
+  if(names.includes(t)||targetRaw.includes(t)||ctx.has(t))return t;
+  for(const u of names)if(soundsLike(t,u))return u;
+  return t;
+ });
 }
 function evaluate(value,question){
- const typed=words(value),limit=Number(question&&question.maxWords);
+ const typedRaw=rawWords(value),typed=numbers(typedRaw),limit=Number(question&&question.maxWords);
  const maxWords=Number.isFinite(limit)&&limit>0?Math.floor(limit):4;
  /* A typed answer is accepted when it contains the expected answer and has at most 8 words in total. */
  const permitted=Math.max(8,maxWords+4);
@@ -38,11 +86,13 @@ function evaluate(value,question){
  const reference=variants.length?variants[0]:"";
  if(!typed.length)return {correct:false,reason:"empty",wordCount:0,maxWords,permitted,reference};
  if(typed.length>permitted)return {correct:false,reason:"too-long",wordCount:typed.length,maxWords,permitted,reference};
+ const ctx=contextWords(question);
  for(const v of variants){
-  const target=words(v);
+  const targetRaw=rawWords(v),target=numbers(targetRaw);
   if(!target.length)continue;
-  for(let i=0;i<=typed.length-target.length;i++){
-   if(target.every((word,j)=>typed[i+j]===word)){
+  const t2=numbers(repair(typedRaw,targetRaw,ctx));
+  for(let i=0;i<=t2.length-target.length;i++){
+   if(target.every((word,j)=>t2[i+j]===word)){
     return {correct:true,reason:"matched",wordCount:typed.length,maxWords,permitted,reference};
    }
   }
