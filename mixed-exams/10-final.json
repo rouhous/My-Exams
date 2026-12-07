@@ -559,8 +559,8 @@
         {
           "key": "writing1",
           "marks": 5,
-          "prompt": "The chart below compares the hours per week that 60 boys and 60 girls in Grade 10 spend on different media activities. Describe the chart. Write at least 80 words. Compare boys and girls, and mention the most and the least popular activities.",
-          "minWords": 80,
+          "prompt": "The chart below compares the hours per week that 60 boys and 60 girls in Grade 10 spend on different media activities. Describe the chart. Write at least 100 words. Compare boys and girls, and mention the most and the least popular activities.",
+          "minWords": 100,
           "chart": {
             "chartType": "column",
             "title": "Weekly hours spent on media activities by Grade 10 students (60 boys, 60 girls)",
