@@ -467,7 +467,7 @@
     {
      "key": "writing1",
      "marks": 5,
-     "prompt": "A survey asked 100 students a question. Write a report of at least 80 words describing the chart. Include all the information and give an overall conclusion.",
+     "prompt": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
      "minWords": 80,
      "survey": [
       {
@@ -482,6 +482,23 @@
         35,
         44,
         21
+       ],
+       "unit": "%"
+      },
+      {
+       "chartType": "pie",
+       "title": "Which chore do students do most?",
+       "labels": [
+        "Washing dishes",
+        "Cleaning rooms",
+        "Cooking",
+        "Shopping"
+       ],
+       "values": [
+        34,
+        29,
+        20,
+        17
        ],
        "unit": "%"
       }

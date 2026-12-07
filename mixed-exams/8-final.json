@@ -468,7 +468,7 @@
     {
      "key": "writing1",
      "marks": 5,
-     "prompt": "A survey asked 100 students a question. Write a report of at least 80 words describing the chart. Include all the information and give an overall conclusion.",
+     "prompt": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
      "minWords": 80,
      "survey": [
       {
@@ -483,6 +483,23 @@
         58,
         27,
         15
+       ],
+       "unit": "%"
+      },
+      {
+       "chartType": "pie",
+       "title": "What do students save for?",
+       "labels": [
+        "A new phone",
+        "Sports equipment",
+        "A trip",
+        "Books"
+       ],
+       "values": [
+        31,
+        26,
+        24,
+        19
        ],
        "unit": "%"
       }

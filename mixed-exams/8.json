@@ -460,7 +460,7 @@
     {
      "key": "writing1",
      "marks": 5,
-     "prompt": "A survey asked 100 students a question. Write a report of at least 80 words describing the chart. Include all the information and give an overall conclusion.",
+     "prompt": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
      "minWords": 80,
      "survey": [
       {
@@ -475,6 +475,23 @@
         84,
         10,
         6
+       ],
+       "unit": "%"
+      },
+      {
+       "chartType": "pie",
+       "title": "Which action is the best way to help the environment?",
+       "labels": [
+        "Save water",
+        "Reduce plastic",
+        "Plant trees",
+        "Walk to school"
+       ],
+       "values": [
+        38,
+        29,
+        21,
+        12
        ],
        "unit": "%"
       }
@@ -944,7 +961,7 @@
     {
      "key": "writing1",
      "marks": 5,
-     "prompt": "A survey asked 100 students a question. Write a report of at least 80 words describing the chart. Include all the information and give an overall conclusion.",
+     "prompt": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
      "minWords": 80,
      "survey": [
       {
@@ -959,6 +976,23 @@
         68,
         20,
         12
+       ],
+       "unit": "%"
+      },
+      {
+       "chartType": "pie",
+       "title": "Which adventure sport would you most like to try?",
+       "labels": [
+        "Kayaking",
+        "Climbing",
+        "Cycling",
+        "Hiking"
+       ],
+       "values": [
+        34,
+        27,
+        24,
+        15
        ],
        "unit": "%"
       }
@@ -1431,7 +1465,7 @@
     {
      "key": "writing1",
      "marks": 5,
-     "prompt": "A survey asked 100 students a question. Write a report of at least 80 words describing the chart. Include all the information and give an overall conclusion.",
+     "prompt": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
      "minWords": 80,
      "survey": [
       {
@@ -1446,6 +1480,23 @@
         79,
         14,
         7
+       ],
+       "unit": "%"
+      },
+      {
+       "chartType": "pie",
+       "title": "What do you mainly do with your weekly pocket money?",
+       "labels": [
+        "Save",
+        "Food",
+        "Transport",
+        "Entertainment"
+       ],
+       "values": [
+        41,
+        28,
+        17,
+        14
        ],
        "unit": "%"
       }
