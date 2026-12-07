@@ -1,1 +1,443 @@
-{"id": "final-10-final2", "grade": 10, "durationMinutes": 150, "marks": 60, "status": "final_all_new", "sections": {"vcb": {"title": "Vocabulary cloze", "marks": 5, "passage": "Our school's media club had a busy year. The students decided to (1) _____ their own website at the open day. In the playground they now (2) _____ their tablets from the new solar panels. In the main hall, the school held an (3) _____ of the students' pottery. The club also planted trees to (4) _____ the amount of carbon in the air. For their best project, Bilal had to (5) _____ the shopkeepers before writing their stories.", "questions": [{"stem": "Gap 1", "options": ["catch", "launch", "hide"], "answer": 1, "meaningAr": "يطلق / يدشن", "explanationAr": "launch تعني يطلق أو يدشن موقعاً أو مشروعاً جديداً.", "category": "vocabulary", "type": "mc"}, {"stem": "Gap 2", "options": ["break", "charge", "paint"], "answer": 1, "meaningAr": "نشحن", "explanationAr": "charge تعني نشحن الأجهزة بالكهرباء.", "category": "vocabulary", "type": "mc"}, {"stem": "Gap 3", "options": ["engine", "accident", "exhibition"], "answer": 2, "meaningAr": "معرض", "explanationAr": "exhibition تعني معرضاً لعرض الأعمال.", "category": "vocabulary", "type": "mc"}, {"stem": "Gap 4", "options": ["increase", "reduce", "waste"], "answer": 1, "meaningAr": "يقلل", "explanationAr": "reduce تعني يقلل أو يخفض الكمية.", "category": "vocabulary", "type": "mc"}, {"stem": "Gap 5", "options": ["ignore", "interview", "invent"], "answer": 1, "meaningAr": "يُجري مقابلة", "explanationAr": "interview تعني يجري مقابلة مع شخص لجمع المعلومات.", "category": "vocabulary", "type": "mc"}]}, "grm": {"title": "Grammar: Dialogue cloze", "marks": 5, "passage": "Mona: I hear you made a film about the museum, Salem.\nSalem: Yes, three of us worked on it. The documentary (1) _____ by three students, but the whole class helped.\nMona: Great! Did the museum like it?\nSalem: We (2) _____ a letter from the museum yesterday. They want to show it to visitors.\nMona: Wonderful. I have lived in Muscat (3) _____ 2015, and I still learn new things about it.\nSalem: Me too. Our film shows that solar energy is (4) _____ than people think.\nMona: I agree. (5) _____ the rain, our class trip to the museum continued last week.", "questions": [{"stem": "Gap 1", "options": ["made", "was made"], "answer": 1, "ruleAr": "was made: مبني للمجهول في الماضي؛ الفيلم صُنع بواسطة الطلاب.", "category": "grammar", "type": "mc"}, {"stem": "Gap 2", "options": ["received", "have received"], "answer": 0, "ruleAr": "yesterday تدل على الماضي البسيط: received.", "category": "grammar", "type": "mc"}, {"stem": "Gap 3", "options": ["for", "since"], "answer": 1, "ruleAr": "since مع سنة أو نقطة زمنية محددة (2015)، وfor مع مدة.", "category": "grammar", "type": "mc"}, {"stem": "Gap 4", "options": ["more useful", "most useful"], "answer": 0, "ruleAr": "than تدل على المقارنة: more useful.", "category": "grammar", "type": "mc"}, {"stem": "Gap 5", "options": ["Because", "Despite"], "answer": 1, "ruleAr": "Despite تعني بالرغم من وتأتي قبل اسم: Despite the rain. المعنى هنا تناقض.", "category": "grammar", "type": "mc"}]}, "rdg1": {"title": "Reading 1", "marks": 10, "passage": "When sixteen-year-old Bilal joined the media club at his school in Nizwa, he expected to film football matches. Instead, his teacher asked the club to build an audio guide for the old souq, so that visitors could listen to stories on their phones while they walked.\n\nThe club started in November. First, the students chose twelve stops, from the silver workshops to the spice corner. Bilal's job was to interview the shopkeepers. At first, many of them were shy, so Bilal visited them every Thursday after school, drank tea with them and explained the project. Slowly, they began to talk.\n\nOne silversmith, Mr Hamad, showed Bilal a tiny box his grandfather had made for a bride in 1955. The story was so moving that the club decided to make it the first stop of the guide. Another shopkeeper, Fatma, told the students how her mother had sold woven baskets at the same table for forty years.\n\nThe technical work was harder than the interviews. The students wrote English and Arabic scripts, and their English teacher, Miss Helen, checked every sentence and taught them to write short, clear lines. Bilal's cousin, who studies sound engineering, taught them to record clear voices in a noisy market.\n\nThe guide went online in April. In the first month, visitors from fifteen countries used it. The wali's office printed a small map with a code for each stop, and the souq's shopkeepers now point proudly to the signs. Bilal is already planning version two, with stories from the farmers who bring dates to the Friday market.", "questions": [{"stem": "Bilal expected to film ____________ when he joined the club.", "options": ["football matches", "school plays", "news reports"], "answer": 0, "evidence": "he expected to film football matches.", "type": "mc"}, {"stem": "The audio guide was made for ____________.", "options": ["the school library", "the old souq", "the new museum"], "answer": 1, "evidence": "to build an audio guide for the old souq", "type": "mc"}, {"stem": "The club chose ____________ stops for the guide.", "options": ["twelve", "twenty", "fifteen"], "answer": 0, "evidence": "the students chose twelve stops", "type": "mc"}, {"stem": "At first, many of the shopkeepers were ____________.", "options": ["angry", "shy", "busy"], "answer": 1, "evidence": "many of them were shy", "type": "mc"}, {"stem": "Mr Hamad's tiny box was made for a bride in ____________.", "options": ["1955", "1968", "1975"], "answer": 0, "evidence": "made for a bride in 1955", "type": "mc"}, {"stem": "Bilal's cousin taught the students to record ____________.", "options": ["long videos", "music for the guide", "clear voices in a noisy market"], "answer": 2, "evidence": "taught them to record clear voices in a noisy market", "type": "mc"}, {"stem": "Bilal visited the shopkeepers ____________ after school.", "answer": "every Thursday", "maxWords": 2, "answers": ["every Thursday", "on Thursdays", "Thursdays"], "evidence": "Bilal visited them every Thursday after school", "type": "gap"}, {"stem": "____________ checked every sentence of the scripts.", "answer": "Miss Helen", "maxWords": 2, "answers": ["Miss Helen", "their English teacher", "the English teacher"], "evidence": "their English teacher, Miss Helen, checked every sentence", "type": "gap"}, {"stem": "In the first month, visitors from ____________ countries used the guide.", "answer": "fifteen", "maxWords": 2, "answers": ["fifteen", "15"], "evidence": "visitors from fifteen countries used it", "type": "gap"}, {"stem": "Version two will include stories from the date ____________.", "answer": "farmers", "maxWords": 2, "answers": ["farmers", "date farmers"], "evidence": "stories from the farmers who bring dates to the Friday market", "type": "gap"}]}, "rdg2": {"title": "Reading 2", "marks": 10, "passage": "Mangrove trees are one of Oman's quiet treasures. They grow where the land meets the sea, in places where few other trees can live, because their roots can drink salty water. In Oman, the most famous mangrove forest is at Qurm, only a few minutes from the centre of Muscat.\n\nMangroves do important work. Their thick roots hold the soft mud together and protect the coast from strong waves during storms. Between the roots, small fish and crabs hide from bigger animals, so the forest is like a school for young sea life. Many birds, including flamingos and herons, rest in the trees during their long journeys.\n\nFifty years ago, mangroves grew along much of Oman's coast, but many were cut for wood or lost when new roads and buildings were built. In 1975, the government began to protect the forest at Qurm, and it later became a nature reserve.\n\nToday, school groups visit the reserve to learn about the trees and to plant young mangroves. Each seedling is pushed into the mud by hand, and students return later to see how much it has grown. Teachers say the children remember their muddy hands more than any classroom lesson. Scientists say one hectare of mangroves can store three to five times more carbon than the same area of land forest, so every new tree helps the whole planet.\n\nVisitors can also explore the water channels in small boats at high tide, but they must keep quiet and must not drop anything in the water.", "questions": [{"stem": "Where is Oman's most famous mangrove forest?", "answer": "at Qurm", "maxWords": 4, "answers": ["at Qurm", "Qurm", "in Qurm"], "evidence": "the most famous mangrove forest is at Qurm", "type": "short"}, {"stem": "What do the roots protect the coast from?", "answer": "strong waves", "maxWords": 4, "answers": ["strong waves", "waves", "strong waves during storms"], "evidence": "protect the coast from strong waves during storms", "type": "short"}, {"stem": "Name one bird that rests in the mangrove trees.", "answer": "flamingos", "maxWords": 4, "answers": ["flamingos", "herons", "flamingo", "heron"], "evidence": "including flamingos and herons", "type": "short"}, {"stem": "When did the government begin to protect Qurm?", "answer": "in 1975", "maxWords": 4, "answers": ["in 1975", "1975"], "evidence": "In 1975, the government began to protect the forest at Qurm", "type": "short"}, {"stem": "How do students plant each seedling?", "answer": "by hand", "maxWords": 4, "answers": ["by hand", "pushed into the mud by hand", "into the mud by hand"], "evidence": "Each seedling is pushed into the mud by hand", "type": "short"}, {"stem": "When can visitors explore the water channels?", "answer": "at high tide", "maxWords": 4, "answers": ["at high tide", "high tide"], "evidence": "explore the water channels in small boats at high tide", "type": "short"}, {"stem": "Mangrove roots need fresh water to live.", "options": ["True", "False"], "answer": 1, "evidence": "their roots can drink salty water", "type": "tf"}, {"stem": "Young fish hide between the mangrove roots.", "options": ["True", "False"], "answer": 0, "evidence": "small fish and crabs hide from bigger animals", "type": "tf"}, {"stem": "Land forests store more carbon than mangroves.", "options": ["True", "False"], "answer": 1, "evidence": "three to five times more carbon than the same area of land forest", "type": "tf"}, {"stem": "Visitors may travel in the channels in small boats.", "options": ["True", "False"], "answer": 0, "evidence": "explore the water channels in small boats", "type": "tf"}]}, "wrt1": {"title": "Writing 1", "marks": 5, "prompt": "The chart below shows how many Grade 10 students (40 boys and 40 girls) joined different after-school clubs this term. Describe the chart. Write at least 80 words. Compare boys and girls, and mention the most and the least popular clubs.", "minWords": 80, "chart": {"chartType": "column", "title": "Students joining after-school clubs in Grade 10 (40 boys, 40 girls)", "unit": "students", "categories": ["Robotics", "Photography", "Football", "Cooking", "Reading"], "series": [{"name": "Boys", "values": [14, 10, 22, 4, 8]}, {"name": "Girls", "values": [12, 15, 6, 11, 10]}]}, "grading": "teacher review"}, "wrt2": {"title": "Writing 2", "marks": 10, "prompt": "Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you.", "minWords": 100, "grading": "teacher review", "tasks": [{"type": "Formal email", "prompt": "You are a member of your school's science club. Your class has finished a school project and you would like to show it at the school's open day.\nWrite a formal email to your principal, Mr Nasser, asking for permission.\nIn your email, include the following:\n• what the project is about\n• where and when you would like to show it\n• what help the class needs\nWrite at least 100 words."}, {"type": "Informal email", "prompt": "Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you."}]}}}
+{
+ "id": "final-10-final2",
+ "grade": 10,
+ "durationMinutes": 150,
+ "marks": 60,
+ "status": "final_all_new",
+ "sections": {
+  "vcb": {
+   "title": "Vocabulary cloze",
+   "marks": 5,
+   "passage": "Our school's media club had a busy year. The students decided to (1) _____ their own website at the open day. In the playground they now (2) _____ their tablets from the new solar panels. In the main hall, the school held an (3) _____ of the students' pottery. The club also planted trees to (4) _____ the amount of carbon in the air. For their best project, Bilal had to (5) _____ the shopkeepers before writing their stories. Their work was printed in the school newsletter.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "catch",
+      "launch",
+      "hide",
+      "sleep"
+     ],
+     "answer": 1,
+     "meaningAr": "يطلق / يدشن",
+     "explanationAr": "launch تعني يطلق أو يدشن موقعاً أو مشروعاً جديداً.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "break",
+      "charge",
+      "paint",
+      "wash"
+     ],
+     "answer": 1,
+     "meaningAr": "نشحن",
+     "explanationAr": "charge تعني نشحن الأجهزة بالكهرباء.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "engine",
+      "accident",
+      "exhibition",
+      "umbrella"
+     ],
+     "answer": 2,
+     "meaningAr": "معرض",
+     "explanationAr": "exhibition تعني معرضاً لعرض الأعمال.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "increase",
+      "reduce",
+      "waste",
+      "paint"
+     ],
+     "answer": 1,
+     "meaningAr": "يقلل",
+     "explanationAr": "reduce تعني يقلل أو يخفض الكمية.",
+     "category": "vocabulary",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "ignore",
+      "interview",
+      "invent",
+      "dance"
+     ],
+     "answer": 1,
+     "meaningAr": "يُجري مقابلة",
+     "explanationAr": "interview تعني يجري مقابلة مع شخص لجمع المعلومات.",
+     "category": "vocabulary",
+     "type": "mc"
+    }
+   ]
+  },
+  "grm": {
+   "title": "Grammar: Dialogue cloze",
+   "marks": 5,
+   "passage": "Mona: I hear you made a film about the museum, Salem.\nSalem: Yes. The documentary (1) _____ by three students.\nMona: Great! Did the museum like it?\nSalem: We (2) _____ a letter from the museum yesterday.\nMona: Wonderful. I have lived in Muscat (3) _____ 2015, and I still learn new things about it.\nSalem: Me too. Our film shows that solar energy is (4) _____ than people think.\nMona: I agree. (5) _____ the rain, our class trip to the museum continued last week.",
+   "questions": [
+    {
+     "stem": "Gap 1",
+     "options": [
+      "made",
+      "was made"
+     ],
+     "answer": 1,
+     "ruleAr": "was made: مبني للمجهول في الماضي؛ الفيلم صُنع بواسطة الطلاب.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 2",
+     "options": [
+      "received",
+      "have received"
+     ],
+     "answer": 0,
+     "ruleAr": "yesterday تدل على الماضي البسيط: received.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 3",
+     "options": [
+      "for",
+      "since"
+     ],
+     "answer": 1,
+     "ruleAr": "since مع سنة أو نقطة زمنية محددة (2015)، وfor مع مدة.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 4",
+     "options": [
+      "more useful",
+      "most useful"
+     ],
+     "answer": 0,
+     "ruleAr": "than تدل على المقارنة: more useful.",
+     "category": "grammar",
+     "type": "mc"
+    },
+    {
+     "stem": "Gap 5",
+     "options": [
+      "Because",
+      "Despite"
+     ],
+     "answer": 1,
+     "ruleAr": "Despite تعني بالرغم من وتأتي قبل اسم: Despite the rain. المعنى هنا تناقض.",
+     "category": "grammar",
+     "type": "mc"
+    }
+   ]
+  },
+  "rdg1": {
+   "title": "Reading 1",
+   "marks": 10,
+   "passage": "When sixteen-year-old Bilal joined the media club at his school in Nizwa, he expected to film football matches. Instead, his teacher asked the club to build an audio guide for the old souq, so that visitors could listen to stories on their phones while they walked.\n\nThe club started in November. First, the students chose twelve stops, from the silver workshops to the spice corner. Bilal's job was to interview the shopkeepers. At first, many of them were shy, so Bilal visited them every Thursday after school, drank tea with them and explained the project. Slowly, they began to talk.\n\nOne silversmith, Mr Hamad, showed Bilal a tiny box his grandfather had made for a bride in 1955. The story was so moving that the club decided to make it the first stop of the guide. Another shopkeeper, Fatma, told the students how her mother had sold woven baskets at the same table for forty years.\n\nThe technical work was harder than the interviews. The students wrote English and Arabic scripts, and their English teacher, Miss Helen, checked every sentence and taught them to write short, clear lines. Bilal's cousin, who studies sound engineering, taught them to record clear voices in a noisy market.\n\nThe guide went online in April. In the first month, visitors from fifteen countries used it. The wali's office printed a small map with a code for each stop, and the souq's shopkeepers now point proudly to the signs. Bilal is already planning version two, with stories from the farmers who bring dates to the Friday market.",
+   "questions": [
+    {
+     "stem": "Bilal expected to film ____________ when he joined the club.",
+     "options": [
+      "football matches",
+      "school plays",
+      "news reports"
+     ],
+     "answer": 0,
+     "evidence": "he expected to film football matches.",
+     "type": "mc"
+    },
+    {
+     "stem": "The audio guide was made for ____________.",
+     "options": [
+      "the school library",
+      "the old souq",
+      "the new museum"
+     ],
+     "answer": 1,
+     "evidence": "to build an audio guide for the old souq",
+     "type": "mc"
+    },
+    {
+     "stem": "The club chose ____________ stops for the guide.",
+     "options": [
+      "twelve",
+      "twenty",
+      "fifteen"
+     ],
+     "answer": 0,
+     "evidence": "the students chose twelve stops",
+     "type": "mc"
+    },
+    {
+     "stem": "At first, many of the shopkeepers were ____________.",
+     "options": [
+      "angry",
+      "shy",
+      "busy"
+     ],
+     "answer": 1,
+     "evidence": "many of them were shy",
+     "type": "mc"
+    },
+    {
+     "stem": "Mr Hamad's tiny box was made for a bride in ____________.",
+     "options": [
+      "1955",
+      "1968",
+      "1975"
+     ],
+     "answer": 0,
+     "evidence": "made for a bride in 1955",
+     "type": "mc"
+    },
+    {
+     "stem": "Bilal's cousin taught the students to record ____________.",
+     "options": [
+      "long videos",
+      "music for the guide",
+      "clear voices in a noisy market"
+     ],
+     "answer": 2,
+     "evidence": "taught them to record clear voices in a noisy market",
+     "type": "mc"
+    },
+    {
+     "stem": "Bilal visited the shopkeepers ____________ after school.",
+     "answer": "every Thursday",
+     "maxWords": 2,
+     "answers": [
+      "every Thursday",
+      "on Thursdays",
+      "Thursdays"
+     ],
+     "evidence": "Bilal visited them every Thursday after school",
+     "type": "gap"
+    },
+    {
+     "stem": "____________ checked every sentence of the scripts.",
+     "answer": "Miss Helen",
+     "maxWords": 2,
+     "answers": [
+      "Miss Helen",
+      "their English teacher",
+      "the English teacher"
+     ],
+     "evidence": "their English teacher, Miss Helen, checked every sentence",
+     "type": "gap"
+    },
+    {
+     "stem": "In the first month, visitors from ____________ countries used the guide.",
+     "answer": "fifteen",
+     "maxWords": 2,
+     "answers": [
+      "fifteen",
+      "15"
+     ],
+     "evidence": "visitors from fifteen countries used it",
+     "type": "gap"
+    },
+    {
+     "stem": "Version two will include stories from the date ____________.",
+     "answer": "farmers",
+     "maxWords": 2,
+     "answers": [
+      "farmers",
+      "date farmers"
+     ],
+     "evidence": "stories from the farmers who bring dates to the Friday market",
+     "type": "gap"
+    }
+   ]
+  },
+  "rdg2": {
+   "title": "Reading 2",
+   "marks": 10,
+   "passage": "Mangrove trees are one of Oman's quiet treasures. They grow where the land meets the sea, in places where few other trees can live, because their roots can drink salty water. In Oman, the most famous mangrove forest is at Qurm, only a few minutes from the centre of Muscat.\n\nMangroves do important work. Their thick roots hold the soft mud together and protect the coast from strong waves during storms. Between the roots, small fish and crabs hide from bigger animals, so the forest is like a school for young sea life. Many birds, including flamingos and herons, rest in the trees during their long journeys.\n\nFifty years ago, mangroves grew along much of Oman's coast, but many were cut for wood or lost when new roads and buildings were built. In 1975, the government began to protect the forest at Qurm, and it later became a nature reserve.\n\nToday, school groups visit the reserve to learn about the trees and to plant young mangroves. Each seedling is pushed into the mud by hand, and students return later to see how much it has grown. Teachers say the children remember their muddy hands more than any classroom lesson. Scientists say one hectare of mangroves can store three to five times more carbon than the same area of land forest, so every new tree helps the whole planet.\n\nVisitors can also explore the water channels in small boats at high tide, but they must keep quiet and must not drop anything in the water.",
+   "questions": [
+    {
+     "stem": "Where is Oman's most famous mangrove forest?",
+     "answer": "at Qurm",
+     "maxWords": 4,
+     "answers": [
+      "at Qurm",
+      "Qurm",
+      "in Qurm"
+     ],
+     "evidence": "the most famous mangrove forest is at Qurm",
+     "type": "short"
+    },
+    {
+     "stem": "What do the roots protect the coast from?",
+     "answer": "strong waves",
+     "maxWords": 4,
+     "answers": [
+      "strong waves",
+      "waves",
+      "strong waves during storms"
+     ],
+     "evidence": "protect the coast from strong waves during storms",
+     "type": "short"
+    },
+    {
+     "stem": "Name one bird that rests in the mangrove trees.",
+     "answer": "flamingos",
+     "maxWords": 4,
+     "answers": [
+      "flamingos",
+      "herons",
+      "flamingo",
+      "heron"
+     ],
+     "evidence": "including flamingos and herons",
+     "type": "short"
+    },
+    {
+     "stem": "When did the government begin to protect Qurm?",
+     "answer": "in 1975",
+     "maxWords": 4,
+     "answers": [
+      "in 1975",
+      "1975"
+     ],
+     "evidence": "In 1975, the government began to protect the forest at Qurm",
+     "type": "short"
+    },
+    {
+     "stem": "How do students plant each seedling?",
+     "answer": "by hand",
+     "maxWords": 4,
+     "answers": [
+      "by hand",
+      "pushed into the mud by hand",
+      "into the mud by hand"
+     ],
+     "evidence": "Each seedling is pushed into the mud by hand",
+     "type": "short"
+    },
+    {
+     "stem": "When can visitors explore the water channels?",
+     "answer": "at high tide",
+     "maxWords": 4,
+     "answers": [
+      "at high tide",
+      "high tide"
+     ],
+     "evidence": "explore the water channels in small boats at high tide",
+     "type": "short"
+    },
+    {
+     "stem": "Mangrove roots need fresh water to live.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "their roots can drink salty water",
+     "type": "tf"
+    },
+    {
+     "stem": "Young fish hide between the mangrove roots.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "small fish and crabs hide from bigger animals",
+     "type": "tf"
+    },
+    {
+     "stem": "Land forests store more carbon than mangroves.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 1,
+     "evidence": "three to five times more carbon than the same area of land forest",
+     "type": "tf"
+    },
+    {
+     "stem": "Visitors may travel in the channels in small boats.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": 0,
+     "evidence": "explore the water channels in small boats",
+     "type": "tf"
+    }
+   ]
+  },
+  "wrt1": {
+   "title": "Writing 1",
+   "marks": 5,
+   "prompt": "The chart below shows how many Grade 10 students (40 boys and 40 girls) joined different after-school clubs this term. Describe the chart. Write at least 100 words. Compare boys and girls, and mention the most and the least popular clubs.",
+   "minWords": 100,
+   "chart": {
+    "chartType": "column",
+    "title": "Students joining after-school clubs in Grade 10 (40 boys, 40 girls)",
+    "unit": "students",
+    "categories": [
+     "Robotics",
+     "Photography",
+     "Football",
+     "Cooking",
+     "Reading"
+    ],
+    "series": [
+     {
+      "name": "Boys",
+      "values": [
+       14,
+       10,
+       22,
+       4,
+       8
+      ]
+     },
+     {
+      "name": "Girls",
+      "values": [
+       12,
+       15,
+       6,
+       11,
+       10
+      ]
+     }
+    ]
+   },
+   "grading": "teacher review"
+  },
+  "wrt2": {
+   "title": "Writing 2",
+   "marks": 10,
+   "prompt": "Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you.",
+   "minWords": 100,
+   "grading": "teacher review",
+   "tasks": [
+    {
+     "type": "Formal email",
+     "prompt": "You are a member of your school's science club. Your class has finished a school project and you would like to show it at the school's open day.\nWrite a formal email to your principal, Mr Nasser, asking for permission.\nIn your email, include the following:\n• what the project is about\n• where and when you would like to show it\n• what help the class needs\nWrite at least 100 words."
+    },
+    {
+     "type": "Informal email",
+     "prompt": "Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you."
+    }
+   ]
+  }
+ }
+}
