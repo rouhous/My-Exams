@@ -436,7 +436,7 @@
         : window.MyExamsShortAnswers.evaluate(selected, q).correct);
       if (okay) correct++;
       if (!selected.trim()) unanswered++;
-      if (!okay && window.MyExamsLearning && q.options) {
+      if (!okay && window.MyExamsLearning) {
         try {
           const n = id.split('-').pop();
           const ctx = { skill: skill, passage: q.passage || q.source && q.source.passage || '', script: q.script || q.source && q.source.script || '' };
