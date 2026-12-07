@@ -79,8 +79,12 @@ function contextWords(q){
 function repair(typedRaw,targetRaw,ctx){
  const names=targetRaw.map(u=>/^\d+$/.test(u)&&DIG[Number(u)]?DIG[Number(u)]:u);
  return typedRaw.map(t=>{
-  if(names.includes(t)||targetRaw.includes(t)||ctx.has(t))return t;
-  for(const u of names)if(soundsLike(t,u))return u;
+  if(names.includes(t)||targetRaw.includes(t))return t;
+  for(const u of names){
+   /* A word that is in the item text counts as a different word, unless the expected word is in the text too (the text supports the answer). */
+   if(ctx.has(t)&&!ctx.has(u))continue;
+   if(soundsLike(t,u))return u;
+  }
   return t;
  });
 }
