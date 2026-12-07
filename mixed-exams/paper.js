@@ -129,6 +129,15 @@
         task.tasks.map((t, i) => '<div class="writing-sub"><p class="prompt"><b>Writing 2 ' + labels[i] + '</b> (' + escape(t.type) + ')\n' + escape(t.prompt) + '</p><textarea name="' + task.key + labels[i] + '" data-writing data-min-words="' +
           escape(task.minWords || '') + '" aria-label="Write your answer for task ' + labels[i] + '"></textarea><p id="' + task.key + labels[i] + '-words"></p></div>').join('') + '</div>';
     }
+    if (task.lead) {
+      const bold = t => escape(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+      const plan = (task.plan && task.plan.length) ? '<p class="wplan-h">Use these questions to plan your writing:</p><ul class="wplan">' + task.plan.map(x => '<li>' + escape(x) + '</li>').join('') + '</ul><p class="wclear">Your writing should be <b>clear</b> and <b>organised</b>.</p>' : '';
+      const marker = document.body.classList.contains('mm') ? '<table class="wmark"><thead><tr><th>Marker A</th><th>Marker B</th><th>Average</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table>' : '';
+      return '<div class="writing-task wm" data-unit="' + task.unit + '"><p class="prompt"><span class="wlead">' + bold(task.lead) + '</span>' +
+        (task.topic ? '<span class="wtopic">\u201c' + escape(task.topic) + '\u201d</span>' : '') +
+        (task.situation ? '<span class="wsit"><u>Situation</u>: ' + bold(task.situation) + '</span>' : '') + '</p>' + plan +
+        '<textarea name="' + task.key + '" data-writing data-min-words="' + escape(task.minWords || '') + '" aria-label="Write your answer"></textarea><p id="' + task.key + '-words"></p>' + marker + '</div>';
+    }
     return '<div class="writing-task" data-unit="' + task.unit + '">' + charts + facts + images +
       '<p class="prompt">' + escape(task.prompt) + '</p>' + (task.starter ? '<p class="starter">' + escape(task.starter) + '</p>' : '') + '<textarea name="' + task.key + '" data-writing data-min-words="' +
       escape(task.minWords || '') + '" aria-label="Write your answer"></textarea><p id="' + task.key + '-words"></p></div>';
@@ -257,6 +266,7 @@
     const qs = s.questions || [];
     const noOpts = qs.length && qs.every(q => !q.options);
     let text;
+    if (s.writing && s.writing.lead) return '';
     if (s.writing) text = 'Complete the task below.' + (s.writing.minWords ? ' Write at least <b>' + s.writing.minWords + ' words</b>.' : '') + ' Your writing should be <b>clear</b> and <b>well-organised</b>.';
     else if (s.matching) text = 'Read the texts. Match each text with the correct option by shading in the bubble. There is <b>one extra option</b>.';
     else if (s.grid) text = s.key.startsWith('listening') ? 'Listen to the recording twice. Match each text with the correct option by shading in the bubble under it.' : 'Look at the pictures and words. For each item, shade in the bubble under the correct option.';

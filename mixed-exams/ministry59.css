@@ -166,3 +166,16 @@ body.mm.g6 #writing2 textarea{min-height:640px;height:640px;font-size:16px}
   body.mm textarea { background: linear-gradient(to bottom, #fff 35px, #7a7a7a 35px, #7a7a7a 36px) 0 0 / 100% 36px repeat-y !important; line-height: 36px !important; min-height: 340px !important; font-size: 16px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 @media print { body.mm #writing2 textarea { min-height: 560px !important; } }
+
+/* Ministry writing layout (G5): lead line, quoted topic, Situation, planning questions, Marker A/B/Average box */
+.writing-task.wm .prompt{white-space:normal}
+.wm .wlead{display:block;font-style:italic}
+.wm .wtopic{display:block;text-align:center;font-weight:700;margin:6px 0 10px}
+.wm .wsit{display:block;margin-top:6px;font-style:normal}
+.wm .wplan-h{margin:10px 0 2px 14px;font-style:italic}
+.wm .wplan{margin:0 0 8px 40px;padding-left:20px;font-style:italic}
+.wm .wclear{margin:8px 0;font-style:italic}
+.wm .wmark{margin:10px 0 0 auto;border-collapse:collapse;direction:ltr}
+.wm .wmark th,.wm .wmark td{border:1.5px solid #000;padding:4px 10px;text-align:center;font-size:12px}
+.wm .wmark td{height:30px;min-width:70px}
+body.mm #writing1 .wm textarea{min-height:290px}
