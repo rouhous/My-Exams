@@ -32,12 +32,13 @@ function words(value){return numbers(rawWords(value));}
 /* Sound-based spelling tolerance: a typed word is read as the expected word when it sounds like it
    (same consonant skeleton, similar number of vowel groups) or is a simple slip (swapped or doubled letters).
    The expected word must have 4+ letters. Real words that appear elsewhere in the question or text are not changed. */
-function phon(w){
+function phon(w,thS){
  let s=String(w).toLowerCase().replace(/[^a-z]/g,"");
  if(!s)return "";
- s=s.replace(/^kn/,"n").replace(/^wr/,"r").replace(/^wh/,"w").replace(/^ps/,"s");
+ s=s.replace(/^sch(?=[aeiou])/,"sk").replace(/^kn/,"n").replace(/^wr/,"r").replace(/^wh/,"w").replace(/^ps/,"s");
+ s=s.replace(/ng$/,"n").replace(/mb$/,"m").replace(/ture$/,"cher").replace(/[st]ion/g,"shon").replace(/([a-z])dge$|([a-z])ge$/,"$1$2j");
  if(s.length>3)s=s.replace(/([^aeiouy])e$/,"$1");
- s=s.replace(/tsh|tch|sh|ch/g,"1").replace(/ph/g,"f").replace(/th/g,"t").replace(/ck/g,"k").replace(/gh/g,"").replace(/qu/g,"kw").replace(/x/g,"ks").replace(/c(?=[eiy])/g,"s").replace(/j/g,"1");
+  s=s.replace(/tsh|tch|sh|ch/g,"1").replace(/ph/g,"f").replace(/th/g,thS?"s":"t").replace(/ck/g,"k").replace(/gh/g,"").replace(/qu/g,"kw").replace(/x/g,"ks").replace(/c(?=[eiy])/g,"s").replace(/j/g,"1");
  const M={"1":"S",s:"S",z:"S",p:"P",b:"P",t:"T",d:"T",k:"K",g:"K",c:"K",q:"K",f:"F",v:"F",m:"M",n:"N",l:"L",r:"R"};
  let out="";
  for(let i=0;i<s.length;i++){
@@ -50,22 +51,21 @@ function phon(w){
  }
  return out;
 }
-function firstVowel(w){const m=String(w).match(/[aeiou]/)||String(w).match(/y/);return m?m[0]:"";}
 function soundsLike(t,u){
  if(t===u)return true;
- if(t.length<3||u.length<3||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
+ if(t.length<2||u.length<3||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
  const sq=x=>x.replace(/(.)\1+/g,"$1");
  if(u.length>=4){
   if(sq(t)===sq(u))return true;
   if(t.length===u.length&&t.split("").sort().join("")===u.split("").sort().join("")){let d=0;for(let i=0;i<t.length;i++)if(t[i]!==u[i])d++;if(d<=2)return true;}
  }
  const a=phon(t),b=phon(u);
- const ca=a.replace(/V/g,""),cb=b.replace(/V/g,"");
- if(!ca.length||ca!==cb)return false;
- const va=(a.match(/V/g)||[]).length,vb=(b.match(/V/g)||[]).length;
- /* Short words and one-consonant words need the same number of vowel groups and the same first vowel letter. */
- if(u.length<=3||ca.length<2)return va===vb&&firstVowel(t)===firstVowel(u);
- return Math.abs(va-vb)<=(ca.length<=3?0:1);
+ const ca=a.replace(/V/g,""),cb=b.replace(/V/g,""),cb2=/th/.test(u)?phon(u,true).replace(/V/g,""):cb;
+ /* Consonants decide, vowels are flexible: the same consonants in the same order count as the same word,
+    even when the vowels are wrong, missing, or the word is written with consonants only. */
+ if(!ca.length||(ca!==cb&&ca!==cb2))return false;
+ if(ca.length===1){const va=(a.match(/V/g)||[]).length,vb=(b.match(/V/g)||[]).length;return va===vb&&t.length>=3;}
+ return true;
 }
 const DIG={0:"zero",1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight",9:"nine",10:"ten",11:"eleven",12:"twelve",13:"thirteen",14:"fourteen",15:"fifteen",16:"sixteen",17:"seventeen",18:"eighteen",19:"nineteen",20:"twenty",30:"thirty",40:"forty",50:"fifty",60:"sixty",70:"seventy",80:"eighty",90:"ninety",100:"hundred",1000:"thousand"};
 function contextWords(q){
