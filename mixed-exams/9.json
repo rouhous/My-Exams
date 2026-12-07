@@ -311,8 +311,10 @@
       }
      ],
      "cloze": {
-      "text": "Every autumn, our school (1) an identity week. Huda usually (2) family stories with her grandmother, but this month she (3) a photo board. Her classmates (4) helping her choose captions. Huda is sometimes shy, yet she becomes (5) when she describes her subjects. She (6) learning about other traditions and never (7) a new pupil by appearance. Today she (8) her classmates about hobbies, and she always (9) the answers carefully. She is interested (10) different skills.",
+      "text": "Every autumn, our school (1) an identity week at the end of term. Huda usually (2) family stories with her grandmother, but this month she (3) a photo board. Her classmates (4) helping her choose captions. Huda is sometimes shy, yet she becomes (5) when she describes her subjects. She (6) learning about other traditions and never (7) a new pupil by appearance. Today she (8) her classmates about hobbies, and she always (9) the answers carefully. She is interested (10) many different skills and hobbies.",
       "gaps": [
+       0,
+       1,
        2,
        3,
        4,
@@ -320,9 +322,7 @@
        6,
        7,
        8,
-       9,
-       10,
-       11
+       9
       ]
      },
      "extraQuestions": [
@@ -436,7 +436,7 @@
     {
      "key": "reading2",
      "marks": 6,
-     "passage": "When Aisha moved to a new school in Sohar, she was sure nobody would share her interests. She loved astronomy and spent most Friday evenings on the roof with a small telescope. Her desk partner, Salma, was very different: she was always drawing, and for the first week the two girls hardly spoke.\n\nThen their teacher announced a display for identity week. Aisha suggested a model of the solar system, and Salma immediately offered to design the posters. Two more classmates joined them. Hamad was happy to talk to visitors, while Noura preferred to organise the details quietly in the background.\n\nOn the day, the display was a success. Visitors enjoyed the model, the posters were colourful and nothing was forgotten. Afterwards, Aisha said that she had been wrong about identity. \"I used to think it was where you come from and what you look like,\" she explained. \"Now I think it is also your values, your habits and the way you treat other people.\"\n\nShe still talks about astronomy all the time, but she has learned to listen first. It makes it much easier to understand other people, and Salma is now her best friend.",
+     "passage": "When Aisha moved to a new school in Sohar, she was sure nobody would share her interests. She loved astronomy and spent most Friday evenings on the roof with a small telescope. Her desk partner, Salma, was very different: she was always drawing, and for the first week the two girls hardly spoke.\n\nThen their teacher announced a display for identity week. Aisha suggested a model of the solar system, and Salma immediately offered to design the posters. Two more classmates joined them. Hamad was happy to talk to visitors, while Noura preferred to organise the details quietly in the background.\n\nLooking back, the teacher said the display worked because every pupil was allowed to contribute in a different way. Some people believe that groups succeed only when everyone is similar, but this example suggests the opposite. The girls disagreed more than once during the preparation, yet they solved each problem by discussing it calmly. The experience was not perfect, since the model nearly fell apart on the morning of the display, but it was certainly worth the effort.\n\nOn the day, the display was a success. Visitors enjoyed the model, the posters were colourful and nothing was forgotten. Afterwards, Aisha said that she had been wrong about identity. \"I used to think it was where you come from and what you look like,\" she explained. \"Now I think it is also your values, your habits and the way you treat other people.\"\n\nShe still talks about astronomy all the time, but she has learned to listen first. It makes it much easier to understand other people, and Salma is now her best friend.",
      "questions": [
       {
        "stem": "What subject does Aisha enjoy studying in the evening?",
@@ -805,8 +805,10 @@
       }
      ],
      "cloze": {
-      "text": "Last month, our class (1) a short film about communication. While we (2) older relatives, one student (3) an unfamiliar expression. We asked the speaker (4) explain its meaning. The grandparents enjoyed (5) about their old messages. When the microphone (6) working, we checked its batteries and (7) the question. Our teacher reminded us to listen (8) every answer and to speak (9) visitors politely. By the end, we (10) several new words.",
+      "text": "Last month, our class (1) a short film about communication in our town. While we (2) older relatives, one student (3) an unfamiliar expression. We asked the speaker (4) explain its meaning. The grandparents enjoyed (5) about their old messages. When the microphone (6) working, we checked its batteries and (7) the question again. Our teacher reminded us to listen (8) every answer and to speak (9) visitors politely. By the end, we (10) several new words and phrases from the interviews.",
       "gaps": [
+       0,
+       1,
        2,
        3,
        4,
@@ -814,9 +816,7 @@
        6,
        7,
        8,
-       9,
-       10,
-       11
+       9
       ]
      },
      "extraQuestions": [
@@ -930,7 +930,7 @@
     {
      "key": "reading2",
      "marks": 6,
-     "passage": "Last term, Mariam's class made a short film about how people communicate in their town. They talked to grandparents, who remembered sending news by letter, and to younger people, who use messaging apps every day.\n\nWhile they were editing the film, something went wrong. One of the interviews disappeared from the shared folder, and everybody thought it had been deleted. Mariam was searching the computer when she saw a message from Bilal. He had moved the recording to another folder to protect it from accidental changes, but he had forgotten to tell the team.\n\nEveryone laughed with relief. Still, the students had learned something: a good idea can cause confusion if nobody explains it. They agreed to write down every time a file is moved, and to listen carefully when someone has a worry.\n\nThe finished film was about more than technology. It showed that clear messages and careful listening matter in every generation.",
+     "passage": "Last term, Mariam's class made a short film about how people communicate in their town. They talked to grandparents, who remembered sending news by letter, and to younger people, who use messaging apps every day.\n\nWhile they were editing the film, something went wrong. One of the interviews disappeared from the shared folder, and everybody thought it had been deleted. Mariam was searching the computer when she saw a message from Bilal. He had moved the recording to another folder to protect it from accidental changes, but he had forgotten to tell the team.\n\nTheir teacher was pleased with the project, but she also asked the class to think about its weaknesses. In her opinion, the film could have included more voices from different parts of the town, and the sound in two of the interviews was not very clear. On the other hand, she praised the way the students shared the work fairly. Each pupil had a clear job, and they met every Thursday to check their progress. She said that the project was a good example of teamwork, even though it took longer than planned. Several parents who watched the film at the school open day said it reminded them of their own childhood.\n\nEveryone laughed with relief. Still, the students had learned something: a good idea can cause confusion if nobody explains it. They agreed to write down every time a file is moved, and to listen carefully when someone has a worry.\n\nThe finished film was about more than technology. It showed that clear messages and careful listening matter in every generation.",
      "questions": [
       {
        "stem": "What did Mariam's class make about communication?",
@@ -1301,6 +1301,8 @@
      "cloze": {
       "text": "Our science club (1) a smart-home exhibition next month. We agreed on the plan, and we (2) an engineer on Wednesday. The programme (3) at nine o'clock on Thursday. I think more families (4) use technology in future. Its light is flashing, so it (5) need checking. If a test fails, we (6) the measurements. Why don't we (7) a clearer guide? The group is going to (8) the software. We must remember to (9) off equipment and (10) up unfamiliar words.",
       "gaps": [
+       0,
+       1,
        2,
        3,
        4,
@@ -1308,9 +1310,7 @@
        6,
        7,
        8,
-       9,
-       10,
-       11
+       9
       ]
      },
      "extraQuestions": [
@@ -1424,7 +1424,7 @@
     {
      "key": "reading2",
      "marks": 6,
-     "passage": "A group of students at a school in Nizwa is planning a smart garden. Sensors will measure the moisture in the soil, and a simple app will show the results on a phone. The students are going to test their first prototype next month.\n\nTheir science teacher has given them some advice. A sensor cannot decide everything, she says. If the app reports that the soil is dry, the students should still look at the plants before they turn on the water. Some pupils are excited about using artificial intelligence in the garden, but others worry that a broken sensor could waste a lot of water.\n\nOn Tuesday the group is meeting a local engineer to talk about these problems. Then, on Thursday, the school exhibition opens at nine o'clock, and they hope to show the garden to visitors. After that, they will collect opinions, improve the design and, if everything works, build a bigger garden.\n\n\"Good inventions need clever technology and good human judgement,\" their teacher says.",
+     "passage": "A group of students at a school in Nizwa is planning a smart garden. Sensors will measure the moisture in the soil, and a simple app will show the results on a phone. The students are going to test their first prototype next month.\n\nTheir science teacher has given them some advice. A sensor cannot decide everything, she says. If the app reports that the soil is dry, the students should still look at the plants before they turn on the water. Some pupils are excited about using artificial intelligence in the garden, but others worry that a broken sensor could waste a lot of water.\n\nThe project has clear advantages. It could save water, and it gives pupils a chance to practise skills that are useful outside school. However, it also has some disadvantages: the equipment is expensive, and the students will need help to repair it if something goes wrong. For this reason, the headteacher has asked them to keep a careful record of the money they spend. Many parents have already offered to help with the cost, and the school council has also promised to support the idea.\n\nOn Tuesday the group is meeting a local engineer to talk about these problems. Then, on Thursday, the school exhibition opens at nine o'clock, and they hope to show the garden to visitors. After that, they will collect opinions, improve the design and, if everything works, build a bigger garden.\n\n\"Good inventions need clever technology and good human judgement,\" their teacher says.",
      "questions": [
       {
        "stem": "Which property will the smart garden's sensors measure?",

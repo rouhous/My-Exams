@@ -1,490 +1,490 @@
 {
-  "grade": 9,
-  "minutes": 120,
-  "marks": 40,
-  "units": [
+ "grade": 9,
+ "minutes": 120,
+ "marks": 40,
+ "units": [
+  {
+   "unit": 4,
+   "sections": [
     {
-      "unit": 4,
-      "sections": [
-        {
-          "key": "listening1",
-          "marks": 5,
-          "audio": "mixed-exams/final-audio/g9-final-listening1.mp3",
-          "script": "Text 1. Nasser was asked to bring one object that shows his family's history. He thought about bringing his father's old camera, and his uncle offered a compass from his travels. In the end he chose three wooden frames with photographs of his grandfather, because they show the faces of the people who came before him.\nText 2. Our class wanted to visit the old village for the interviews. We had imagined cycling there, and one pupil suggested going by boat along the coast. But the road was long, the day was hot and we were carrying equipment. So the school arranged a minibus, and we arrived fresh and on time.\nText 3. Reem wanted to keep her grandmother's stories for the family. Her laptop was too big to carry, and the camera made her grandmother nervous. So she used a small handheld recorder and placed it on the table between them. Her grandmother soon forgot it was there and spoke freely.\nText 4. The robotics club will show its project in the school hall next week. Some members wanted to use tablets, but the screens are too small for a large audience. The laptop will only store the slides, so the club decided to use a projector, which lets everyone in the hall see the robot's movements clearly.\nText 5. The heritage club has changed its meeting place. We used to meet in the garden, and last month we gathered near the sports display. However, it is getting colder in the evenings, so on Thursday we are going to meet at the library entrance, where the notice board shows the new timetable.",
-          "timing": {
-            "intro": [
-              0,
-              8.904
-            ],
-            "repeat": [
-              143.276,
-              145.148
-            ],
-            "items": [
-              [
-                12.204,
-                33.944
-              ],
-              [
-                37.444,
-                62.064
-              ],
-              [
-                65.564,
-                86.272
-              ],
-              [
-                89.772,
-                112.352
-              ],
-              [
-                115.852,
-                139.776
-              ]
-            ]
-          },
-          "questions": [
-            {
-              "stem": "Which object did Nasser bring to show his family's history?",
-              "options": [
-                "wooden frames",
-                "camera",
-                "compass"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "images": [
-                "grade9/images/wooden-frames-g9d.webp",
-                "grade9/images/camera-g9d.webp",
-                "grade9/images/compass-walk-g9d.webp"
-              ],
-              "script": "Nasser was asked to bring one object that shows his family's history. He thought about bringing his father's old camera, and his uncle offered a compass from his travels. In the end he chose three wooden frames with photographs of his grandfather, because they show the faces of the people who came before him."
-            },
-            {
-              "stem": "How did the class travel to the village?",
-              "options": [
-                "by minibus",
-                "by bicycle",
-                "by boat"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "images": [
-                "grade9/images/minibus-g9d.webp",
-                "grade9/images/village-bicycles-g9d.webp",
-                "grade9/images/village-boat-g9d.webp"
-              ],
-              "script": "Our class wanted to visit the old village for the interviews. We had imagined cycling there, and one pupil suggested going by boat along the coast. But the road was long, the day was hot and we were carrying equipment. So the school arranged a minibus, and we arrived fresh and on time."
-            },
-            {
-              "stem": "Which device did Reem use to record her grandmother's stories?",
-              "options": [
-                "handheld recorder",
-                "camera",
-                "laptop"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "images": [
-                "grade9/images/handheld-recorder-g9d.webp",
-                "grade9/images/camera-g9d.webp",
-                "grade9/images/laptop-g9d.webp"
-              ],
-              "script": "Reem wanted to keep her grandmother's stories for the family. Her laptop was too big to carry, and the camera made her grandmother nervous. So she used a small handheld recorder and placed it on the table between them. Her grandmother soon forgot it was there and spoke freely."
-            },
-            {
-              "stem": "Which equipment will the robotics club use to show its work to the whole hall?",
-              "options": [
-                "projector",
-                "tablets",
-                "laptop"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "images": [
-                "grade9/images/projector-g9d.webp",
-                "grade9/images/tablets-g9d.webp",
-                "grade9/images/laptop-g9d.webp"
-              ],
-              "script": "The robotics club will show its project in the school hall next week. Some members wanted to use tablets, but the screens are too small for a large audience. The laptop will only store the slides, so the club decided to use a projector, which lets everyone in the hall see the robot's movements clearly."
-            },
-            {
-              "stem": "Where is the heritage club going to meet on Thursday?",
-              "options": [
-                "at the library entrance",
-                "in the garden",
-                "near the sports display"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "images": [
-                "grade9/images/library-entrance-g9d.webp",
-                "grade9/images/garden-display-g9d.webp",
-                "grade9/images/sports-display-g9d.webp"
-              ],
-              "script": "The heritage club has changed its meeting place. We used to meet in the garden, and last month we gathered near the sports display. However, it is getting colder in the evenings, so on Thursday we are going to meet at the library entrance, where the notice board shows the new timetable."
-            }
-          ]
-        },
-        {
-          "key": "listening2",
-          "marks": 5,
-          "audio": "mixed-exams/final-audio/g9-final-listening2.mp3",
-          "script": "Interviewer: Today we are speaking to Mariam, a ninth-grade student who has designed a mobile app for her community. Mariam, where did the idea come from?\nMariam: My grandfather lives alone, and he felt uncomfortable using his phone. I was teaching him every evening, and I realised that many older people in our town have the same problem.\nInterviewer: So what does the app do?\nMariam: It connects pupils with older neighbours. A student explains how to send a message or make a video call, and in return the neighbour shares a story about life in the village long ago.\nInterviewer: Has the project been difficult?\nMariam: The biggest challenge was the voice instructions. In the first test, the app could not understand some local expressions, so we recorded real conversations to improve it.\nInterviewer: What are you planning to do next?\nMariam: Next month we are going to test it in two more schools. If it works well, we will ask the council to put it in the community centre.\nInterviewer: What have you learned about yourself?\nMariam: I used to be shy, but explaining things to people has made me more confident.",
-          "questions": [
-            {
-              "stem": "What gave Mariam the idea for the app?",
-              "options": [
-                "Teaching her grandfather to use his phone",
-                "Winning a school competition",
-                "Reading an article about robots"
-              ],
-              "answer": 0,
-              "kind": "mc"
-            },
-            {
-              "stem": "What does a neighbour do in return for help with technology?",
-              "options": [
-                "Pays a small fee",
-                "Shares a story about village life",
-                "Teaches the student to cook"
-              ],
-              "answer": 1,
-              "kind": "mc"
-            },
-            {
-              "stem": "What problem happened during the first test?",
-              "options": [
-                "The batteries stopped working",
-                "Users could not download the app",
-                "The app did not understand some local expressions"
-              ],
-              "answer": 2,
-              "kind": "mc"
-            },
-            {
-              "stem": "What is the team going to do next month?",
-              "options": [
-                "Present the app to the council",
-                "Translate the app into English",
-                "Test the app in two more schools"
-              ],
-              "answer": 2,
-              "kind": "mc"
-            },
-            {
-              "stem": "How has the project changed Mariam?",
-              "options": [
-                "She has become more confident",
-                "She has become more interested in design",
-                "She has decided to leave school clubs"
-              ],
-              "answer": 0,
-              "kind": "mc"
-            }
-          ]
-        },
-        {
-          "key": "grammarvocabulary",
-          "marks": 10,
-          "items": 10,
-          "questions": [
-            {
-              "stem": "Every year, our school _____ a Heritage and Technology week.",
-              "options": [
-                "holds",
-                "is holding",
-                "held",
-                "has held"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "point": "present-simple",
-              "topicType": "grammar",
-              "explanationAr": "holds: المضارع البسيط للعادات والأحداث المتكررة (Every year).",
-              "ruleAr": "holds: المضارع البسيط للعادات والأحداث المتكررة (Every year)."
-            },
-            {
-              "stem": "While Mariam _____ a video about her village, her phone stopped working.",
-              "options": [
-                "filmed",
-                "was filming",
-                "has filmed",
-                "films"
-              ],
-              "answer": 1,
-              "kind": "mc",
-              "point": "past-continuous",
-              "topicType": "grammar",
-              "explanationAr": "was filming: الماضي المستمر لحدث كان جارياً عندما حدث حدث آخر قصير.",
-              "ruleAr": "was filming: الماضي المستمر لحدث كان جارياً عندما حدث حدث آخر قصير."
-            },
-            {
-              "stem": "While Mariam was filming, her phone _____ working, so she borrowed a laptop.",
-              "options": [
-                "stops",
-                "was stopping",
-                "stopped",
-                "stop"
-              ],
-              "answer": 2,
-              "kind": "mc",
-              "point": "past-simple",
-              "topicType": "grammar",
-              "explanationAr": "stopped: الماضي البسيط للحدث القصير الذي قاطع الحدث الجاري.",
-              "ruleAr": "stopped: الماضي البسيط للحدث القصير الذي قاطع الحدث الجاري."
-            },
-            {
-              "stem": "She asked her friends _____ her edit the clips.",
-              "options": [
-                "help",
-                "to help",
-                "helping",
-                "helped"
-              ],
-              "answer": 1,
-              "kind": "mc",
-              "point": "infinitive",
-              "topicType": "grammar",
-              "explanationAr": "to help: بعد asked + مفعول نستعمل to + فعل.",
-              "ruleAr": "to help: بعد asked + مفعول نستعمل to + فعل."
-            },
-            {
-              "stem": "Salim enjoys _____ with new software.",
-              "options": [
-                "experimenting",
-                "experiment",
-                "to experimented",
-                "experimented"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "point": "gerund",
-              "topicType": "grammar",
-              "explanationAr": "experimenting: بعد الفعل enjoy نستعمل الفعل بصيغة ing.",
-              "ruleAr": "experimenting: بعد الفعل enjoy نستعمل الفعل بصيغة ing."
-            },
-            {
-              "stem": "At the moment he _____ a short documentary about fishing.",
-              "options": [
-                "makes",
-                "is making",
-                "made",
-                "make"
-              ],
-              "answer": 1,
-              "kind": "mc",
-              "point": "present-continuous",
-              "topicType": "grammar",
-              "explanationAr": "is making: المضارع المستمر لما يحدث الآن (at the moment).",
-              "ruleAr": "is making: المضارع المستمر لما يحدث الآن (at the moment)."
-            },
-            {
-              "stem": "Next week, we _____ our work to the whole school; the head teacher has already arranged the hall.",
-              "options": [
-                "present",
-                "are presenting",
-                "presented",
-                "presenting"
-              ],
-              "answer": 1,
-              "kind": "mc",
-              "point": "arrangement",
-              "topicType": "grammar",
-              "explanationAr": "are presenting: المضارع المستمر للترتيبات المستقبلية المؤكدة.",
-              "ruleAr": "are presenting: المضارع المستمر للترتيبات المستقبلية المؤكدة."
-            },
-            {
-              "stem": "We hope the film will _____ people about our traditions.",
-              "options": [
-                "inform",
-                "information",
-                "informative",
-                "informing"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "point": null,
-              "topicType": "vocabulary",
-              "explanationAr": "inform فعل يعني يُعلِم؛ نحتاج فعلاً بعد will.",
-              "meaningAr": "يُعلِم / يُطلِع"
-            },
-            {
-              "stem": "If the audience likes it, we _____ it to other schools.",
-              "options": [
-                "will send",
-                "would send",
-                "sent",
-                "send"
-              ],
-              "answer": 0,
-              "kind": "mc",
-              "point": "conditional",
-              "topicType": "grammar",
-              "explanationAr": "will send: الشرط الأول: If + مضارع بسيط ... will + فعل.",
-              "ruleAr": "will send: الشرط الأول: If + مضارع بسيط ... will + فعل."
-            },
-            {
-              "stem": "Finally, our teacher reminded us to _____ up any unfamiliar words in a dictionary.",
-              "options": [
-                "see",
-                "look",
-                "watch",
-                "find"
-              ],
-              "answer": 1,
-              "kind": "mc",
-              "point": "phrasal-verb",
-              "topicType": "vocabulary",
-              "explanationAr": "look up: فعل مركّب يعني يبحث عن معنى كلمة في القاموس.",
-              "meaningAr": "يبحث عن (معنى كلمة)"
-            }
-          ],
-          "cloze": {
-            "text": "Every year, our school (1) a Heritage and Technology week. This year, while Mariam (2) a video about her village, her phone (3) working, so she borrowed a laptop. She asked her friends (4) her edit the clips. Salim enjoys (5) with new software, and at the moment he (6) a short documentary about fishing. Next week, we (7) our work to the whole school; the head teacher has already arranged the hall. We hope the film will (8) people about our traditions. If the audience likes it, we (9) it to other schools. Finally, our teacher reminded us to (10) up any unfamiliar words in a dictionary.",
-            "gaps": [
-              0,
-              1,
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8,
-              9
-            ]
-          }
-        },
-        {
-          "key": "reading1",
-          "marks": 4,
-          "items": 4,
-          "questions": [
-            {
-              "stem": "Reem is interested in building small robots and wants to learn how to programme them.",
-              "options": [
-                "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
-                "Football skills camp: train every Friday with qualified coaches.",
-                "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
-                "Public speaking club: gain confidence by giving short talks to a friendly audience.",
-                "Digital safety lab: learn to check sources, spot false information and protect your data."
-              ],
-              "answer": 0,
-              "kind": "match"
-            },
-            {
-              "stem": "Khalid wants to understand how his grandparents' generation kept in touch before mobile phones existed.",
-              "options": [
-                "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
-                "Football skills camp: train every Friday with qualified coaches.",
-                "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
-                "Public speaking club: gain confidence by giving short talks to a friendly audience.",
-                "Digital safety lab: learn to check sources, spot false information and protect your data."
-              ],
-              "answer": 2,
-              "kind": "match"
-            },
-            {
-              "stem": "Maha is shy and would like to practise speaking confidently in front of other people.",
-              "options": [
-                "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
-                "Football skills camp: train every Friday with qualified coaches.",
-                "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
-                "Public speaking club: gain confidence by giving short talks to a friendly audience.",
-                "Digital safety lab: learn to check sources, spot false information and protect your data."
-              ],
-              "answer": 3,
-              "kind": "match"
-            },
-            {
-              "stem": "Omar needs to find reliable information online for a school project and wants to avoid false news.",
-              "options": [
-                "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
-                "Football skills camp: train every Friday with qualified coaches.",
-                "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
-                "Public speaking club: gain confidence by giving short talks to a friendly audience.",
-                "Digital safety lab: learn to check sources, spot false information and protect your data."
-              ],
-              "answer": 4,
-              "kind": "match"
-            }
-          ]
-        },
-        {
-          "key": "reading2",
-          "marks": 6,
-          "items": 6,
-          "passage": "Last spring, Yousuf noticed that the school's recycling bins were always full of paper, but nobody knew how much was collected. He decided to build a small device with a sensor that measured how full each bin was and sent the information to a mobile phone. His science teacher, Mrs Hanan, liked the idea, although she warned him that the first version would probably have faults.\n\nYousuf was right to be careful. During the first test, the sensor kept sending messages even when the bin was empty. After two evenings of checking the wires, he discovered that a tiny piece of tape was covering part of the sensor. Once he removed it, the device worked perfectly.\n\nThe next step was to make the information easy to read. Yousuf's cousin, Layla, who studies design at university, suggested using green, yellow and red lights instead of numbers. Younger pupils could then understand the message at a glance.\n\nBy the end of term, the school had installed six devices. The cleaners now empty only the bins that need attention, which saves time and electricity. Yousuf is planning to present his project at the regional science fair in March, and he hopes that other schools will copy his idea.",
-          "questions": [
-            {
-              "stem": "What did Yousuf notice about the recycling bins?",
-              "answers": [
-                "they were always full of paper",
-                "always full of paper",
-                "full of paper"
-              ],
-              "kind": "short"
-            },
-            {
-              "stem": "Who warned Yousuf that the first version would probably have faults?",
-              "answers": [
-                "Mrs Hanan",
-                "his science teacher",
-                "the science teacher"
-              ],
-              "kind": "short"
-            },
-            {
-              "stem": "What was covering part of the sensor?",
-              "answers": [
-                "a tiny piece of tape",
-                "a piece of tape",
-                "tape"
-              ],
-              "kind": "short"
-            },
-            {
-              "stem": "Who suggested using coloured lights instead of numbers?",
-              "answers": [
-                "Layla",
-                "his cousin",
-                "his cousin Layla"
-              ],
-              "kind": "short"
-            },
-            {
-              "stem": "How many devices had the school installed by the end of term?",
-              "answers": [
-                "six",
-                "6"
-              ],
-              "kind": "short"
-            },
-            {
-              "stem": "Where is Yousuf planning to present his project?",
-              "answers": [
-                "at the regional science fair",
-                "regional science fair",
-                "the regional science fair"
-              ],
-              "kind": "short"
-            }
-          ]
-        },
-        {
-          "key": "writing1",
-          "marks": 5,
-          "prompt": "Write a story about a day when a new piece of technology helped you connect with someone from a different place or a different generation. Describe what happened, how the people felt and what you learned. Use past simple and past continuous and write at least 100 words.",
-          "minWords": 100
-        },
-        {
-          "key": "writing2",
-          "marks": 5,
-          "prompt": "Write an email to a friend about a heritage or technology project your school is planning. Say what you are going to do, who will help you and how the project will show your identity. Use future forms and write at least 100 words.",
-          "minWords": 100
-        }
+     "key": "listening1",
+     "marks": 5,
+     "audio": "mixed-exams/final-audio/g9-final-listening1.mp3",
+     "script": "Text 1. Nasser was asked to bring one object that shows his family's history. He thought about bringing his father's old camera, and his uncle offered a compass from his travels. In the end he chose three wooden frames with photographs of his grandfather, because they show the faces of the people who came before him.\nText 2. Our class wanted to visit the old village for the interviews. We had imagined cycling there, and one pupil suggested going by boat along the coast. But the road was long, the day was hot and we were carrying equipment. So the school arranged a minibus, and we arrived fresh and on time.\nText 3. Reem wanted to keep her grandmother's stories for the family. Her laptop was too big to carry, and the camera made her grandmother nervous. So she used a small handheld recorder and placed it on the table between them. Her grandmother soon forgot it was there and spoke freely.\nText 4. The robotics club will show its project in the school hall next week. Some members wanted to use tablets, but the screens are too small for a large audience. The laptop will only store the slides, so the club decided to use a projector, which lets everyone in the hall see the robot's movements clearly.\nText 5. The heritage club has changed its meeting place. We used to meet in the garden, and last month we gathered near the sports display. However, it is getting colder in the evenings, so on Thursday we are going to meet at the library entrance, where the notice board shows the new timetable.",
+     "timing": {
+      "intro": [
+       0,
+       8.904
+      ],
+      "repeat": [
+       143.276,
+       145.148
+      ],
+      "items": [
+       [
+        12.204,
+        33.944
+       ],
+       [
+        37.444,
+        62.064
+       ],
+       [
+        65.564,
+        86.272
+       ],
+       [
+        89.772,
+        112.352
+       ],
+       [
+        115.852,
+        139.776
+       ]
       ]
+     },
+     "questions": [
+      {
+       "stem": "Which object did Nasser bring to show his family's history?",
+       "options": [
+        "wooden frames",
+        "camera",
+        "compass"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grade9/images/wooden-frames-g9d.webp",
+        "grade9/images/camera-g9d.webp",
+        "grade9/images/compass-walk-g9d.webp"
+       ],
+       "script": "Nasser was asked to bring one object that shows his family's history. He thought about bringing his father's old camera, and his uncle offered a compass from his travels. In the end he chose three wooden frames with photographs of his grandfather, because they show the faces of the people who came before him."
+      },
+      {
+       "stem": "How did the class travel to the village?",
+       "options": [
+        "by minibus",
+        "by bicycle",
+        "by boat"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grade9/images/minibus-g9d.webp",
+        "grade9/images/village-bicycles-g9d.webp",
+        "grade9/images/village-boat-g9d.webp"
+       ],
+       "script": "Our class wanted to visit the old village for the interviews. We had imagined cycling there, and one pupil suggested going by boat along the coast. But the road was long, the day was hot and we were carrying equipment. So the school arranged a minibus, and we arrived fresh and on time."
+      },
+      {
+       "stem": "Which device did Reem use to record her grandmother's stories?",
+       "options": [
+        "handheld recorder",
+        "camera",
+        "laptop"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grade9/images/handheld-recorder-g9d.webp",
+        "grade9/images/camera-g9d.webp",
+        "grade9/images/laptop-g9d.webp"
+       ],
+       "script": "Reem wanted to keep her grandmother's stories for the family. Her laptop was too big to carry, and the camera made her grandmother nervous. So she used a small handheld recorder and placed it on the table between them. Her grandmother soon forgot it was there and spoke freely."
+      },
+      {
+       "stem": "Which equipment will the robotics club use to show its work to the whole hall?",
+       "options": [
+        "projector",
+        "tablets",
+        "laptop"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grade9/images/projector-g9d.webp",
+        "grade9/images/tablets-g9d.webp",
+        "grade9/images/laptop-g9d.webp"
+       ],
+       "script": "The robotics club will show its project in the school hall next week. Some members wanted to use tablets, but the screens are too small for a large audience. The laptop will only store the slides, so the club decided to use a projector, which lets everyone in the hall see the robot's movements clearly."
+      },
+      {
+       "stem": "Where is the heritage club going to meet on Thursday?",
+       "options": [
+        "at the library entrance",
+        "in the garden",
+        "near the sports display"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "images": [
+        "grade9/images/library-entrance-g9d.webp",
+        "grade9/images/garden-display-g9d.webp",
+        "grade9/images/sports-display-g9d.webp"
+       ],
+       "script": "The heritage club has changed its meeting place. We used to meet in the garden, and last month we gathered near the sports display. However, it is getting colder in the evenings, so on Thursday we are going to meet at the library entrance, where the notice board shows the new timetable."
+      }
+     ]
+    },
+    {
+     "key": "listening2",
+     "marks": 5,
+     "audio": "mixed-exams/final-audio/g9-final-listening2.mp3",
+     "script": "Interviewer: Today we are speaking to Mariam, a ninth-grade student who has designed a mobile app for her community. Mariam, where did the idea come from?\nMariam: My grandfather lives alone, and he felt uncomfortable using his phone. I was teaching him every evening, and I realised that many older people in our town have the same problem.\nInterviewer: So what does the app do?\nMariam: It connects pupils with older neighbours. A student explains how to send a message or make a video call, and in return the neighbour shares a story about life in the village long ago.\nInterviewer: Has the project been difficult?\nMariam: The biggest challenge was the voice instructions. In the first test, the app could not understand some local expressions, so we recorded real conversations to improve it.\nInterviewer: What are you planning to do next?\nMariam: Next month we are going to test it in two more schools. If it works well, we will ask the council to put it in the community centre.\nInterviewer: What have you learned about yourself?\nMariam: I used to be shy, but explaining things to people has made me more confident.",
+     "questions": [
+      {
+       "stem": "What gave Mariam the idea for the app?",
+       "options": [
+        "Teaching her grandfather to use his phone",
+        "Winning a school competition",
+        "Reading an article about robots"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      },
+      {
+       "stem": "What does a neighbour do in return for help with technology?",
+       "options": [
+        "Pays a small fee",
+        "Shares a story about village life",
+        "Teaches the student to cook"
+       ],
+       "answer": 1,
+       "kind": "mc"
+      },
+      {
+       "stem": "What problem happened during the first test?",
+       "options": [
+        "The batteries stopped working",
+        "Users could not download the app",
+        "The app did not understand some local expressions"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      },
+      {
+       "stem": "What is the team going to do next month?",
+       "options": [
+        "Present the app to the council",
+        "Translate the app into English",
+        "Test the app in two more schools"
+       ],
+       "answer": 2,
+       "kind": "mc"
+      },
+      {
+       "stem": "How has the project changed Mariam?",
+       "options": [
+        "She has become more confident",
+        "She has become more interested in design",
+        "She has decided to leave school clubs"
+       ],
+       "answer": 0,
+       "kind": "mc"
+      }
+     ]
+    },
+    {
+     "key": "grammarvocabulary",
+     "marks": 10,
+     "items": 10,
+     "questions": [
+      {
+       "stem": "Every year, our school _____ a Heritage and Technology week.",
+       "options": [
+        "holds",
+        "is holding",
+        "held",
+        "has held"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "present-simple",
+       "topicType": "grammar",
+       "explanationAr": "holds: المضارع البسيط للعادات والأحداث المتكررة (Every year).",
+       "ruleAr": "holds: المضارع البسيط للعادات والأحداث المتكررة (Every year)."
+      },
+      {
+       "stem": "While Mariam _____ a video about her village, her phone stopped working.",
+       "options": [
+        "filmed",
+        "was filming",
+        "has filmed",
+        "films"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "past-continuous",
+       "topicType": "grammar",
+       "explanationAr": "was filming: الماضي المستمر لحدث كان جارياً عندما حدث حدث آخر قصير.",
+       "ruleAr": "was filming: الماضي المستمر لحدث كان جارياً عندما حدث حدث آخر قصير."
+      },
+      {
+       "stem": "While Mariam was filming, her phone _____ working, so she borrowed a laptop.",
+       "options": [
+        "stops",
+        "was stopping",
+        "stopped",
+        "stop"
+       ],
+       "answer": 2,
+       "kind": "mc",
+       "point": "past-simple",
+       "topicType": "grammar",
+       "explanationAr": "stopped: الماضي البسيط للحدث القصير الذي قاطع الحدث الجاري.",
+       "ruleAr": "stopped: الماضي البسيط للحدث القصير الذي قاطع الحدث الجاري."
+      },
+      {
+       "stem": "She asked her friends _____ her edit the clips.",
+       "options": [
+        "help",
+        "to help",
+        "helping",
+        "helped"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "infinitive",
+       "topicType": "grammar",
+       "explanationAr": "to help: بعد asked + مفعول نستعمل to + فعل.",
+       "ruleAr": "to help: بعد asked + مفعول نستعمل to + فعل."
+      },
+      {
+       "stem": "Salim enjoys _____ with new software.",
+       "options": [
+        "experimenting",
+        "experiment",
+        "to experimented",
+        "experimented"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "gerund",
+       "topicType": "grammar",
+       "explanationAr": "experimenting: بعد الفعل enjoy نستعمل الفعل بصيغة ing.",
+       "ruleAr": "experimenting: بعد الفعل enjoy نستعمل الفعل بصيغة ing."
+      },
+      {
+       "stem": "At the moment he _____ a short documentary about fishing.",
+       "options": [
+        "makes",
+        "is making",
+        "made",
+        "make"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "present-continuous",
+       "topicType": "grammar",
+       "explanationAr": "is making: المضارع المستمر لما يحدث الآن (at the moment).",
+       "ruleAr": "is making: المضارع المستمر لما يحدث الآن (at the moment)."
+      },
+      {
+       "stem": "Next week, we _____ our work to the whole school; the head teacher has already arranged the hall.",
+       "options": [
+        "present",
+        "are presenting",
+        "presented",
+        "presenting"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "arrangement",
+       "topicType": "grammar",
+       "explanationAr": "are presenting: المضارع المستمر للترتيبات المستقبلية المؤكدة.",
+       "ruleAr": "are presenting: المضارع المستمر للترتيبات المستقبلية المؤكدة."
+      },
+      {
+       "stem": "We hope the film will _____ people about our traditions.",
+       "options": [
+        "inform",
+        "information",
+        "informative",
+        "informing"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": null,
+       "topicType": "vocabulary",
+       "explanationAr": "inform فعل يعني يُعلِم؛ نحتاج فعلاً بعد will.",
+       "meaningAr": "يُعلِم / يُطلِع"
+      },
+      {
+       "stem": "If the audience likes it, we _____ it to other schools.",
+       "options": [
+        "will send",
+        "would send",
+        "sent",
+        "send"
+       ],
+       "answer": 0,
+       "kind": "mc",
+       "point": "conditional",
+       "topicType": "grammar",
+       "explanationAr": "will send: الشرط الأول: If + مضارع بسيط ... will + فعل.",
+       "ruleAr": "will send: الشرط الأول: If + مضارع بسيط ... will + فعل."
+      },
+      {
+       "stem": "Finally, our teacher reminded us to _____ up any unfamiliar words in a dictionary.",
+       "options": [
+        "see",
+        "look",
+        "watch",
+        "find"
+       ],
+       "answer": 1,
+       "kind": "mc",
+       "point": "phrasal-verb",
+       "topicType": "vocabulary",
+       "explanationAr": "look up: فعل مركّب يعني يبحث عن معنى كلمة في القاموس.",
+       "meaningAr": "يبحث عن (معنى كلمة)"
+      }
+     ],
+     "cloze": {
+      "text": "Every year, our school (1) a Heritage and Technology week. This year, while Mariam (2) a video about her village, her phone (3) working. She asked her friends (4) her edit the clips. Salim enjoys (5) with new software, and at the moment he (6) a short documentary. Next week, we (7) our work to the whole school. We hope the film will (8) people about our traditions. If the audience likes it, we (9) it to other schools. Finally, our teacher reminded us to (10) up any unfamiliar words.",
+      "gaps": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     }
+    },
+    {
+     "key": "reading1",
+     "marks": 4,
+     "items": 4,
+     "questions": [
+      {
+       "stem": "Reem is interested in building small robots and wants to learn how to programme them.",
+       "options": [
+        "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
+        "Football skills camp: train every Friday with qualified coaches.",
+        "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
+        "Public speaking club: gain confidence by giving short talks to a friendly audience.",
+        "Digital safety lab: learn to check sources, spot false information and protect your data."
+       ],
+       "answer": 0,
+       "kind": "match"
+      },
+      {
+       "stem": "Khalid wants to understand how his grandparents' generation kept in touch before mobile phones existed.",
+       "options": [
+        "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
+        "Football skills camp: train every Friday with qualified coaches.",
+        "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
+        "Public speaking club: gain confidence by giving short talks to a friendly audience.",
+        "Digital safety lab: learn to check sources, spot false information and protect your data."
+       ],
+       "answer": 2,
+       "kind": "match"
+      },
+      {
+       "stem": "Maha is shy and would like to practise speaking confidently in front of other people.",
+       "options": [
+        "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
+        "Football skills camp: train every Friday with qualified coaches.",
+        "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
+        "Public speaking club: gain confidence by giving short talks to a friendly audience.",
+        "Digital safety lab: learn to check sources, spot false information and protect your data."
+       ],
+       "answer": 3,
+       "kind": "match"
+      },
+      {
+       "stem": "Omar needs to find reliable information online for a school project and wants to avoid false news.",
+       "options": [
+        "Robotics workshop: design, build and programme a small robot with the help of an engineer.",
+        "Football skills camp: train every Friday with qualified coaches.",
+        "Heritage talks: older visitors describe letters, radio and the first telephones in our town.",
+        "Public speaking club: gain confidence by giving short talks to a friendly audience.",
+        "Digital safety lab: learn to check sources, spot false information and protect your data."
+       ],
+       "answer": 4,
+       "kind": "match"
+      }
+     ]
+    },
+    {
+     "key": "reading2",
+     "marks": 6,
+     "items": 6,
+     "passage": "Last spring, Yousuf noticed that the school's recycling bins were always full of paper, but nobody knew how much was collected. He decided to build a small device with a sensor that measured how full each bin was and sent the information to a mobile phone. His science teacher, Mrs Hanan, liked the idea, although she warned him that the first version would probably have faults.\n\nYousuf was right to be careful. During the first test, the sensor kept sending messages even when the bin was empty. After two evenings of checking the wires, he discovered that a tiny piece of tape was covering part of the sensor. Once he removed it, the device worked perfectly.\n\nThe next step was to make the information easy to read. Yousuf's cousin, Layla, who studies design at university, suggested using green, yellow and red lights instead of numbers. Younger pupils could then understand the message at a glance.\n\nThe project is successful for two reasons. First, it solves a real problem in a simple way. Second, it teaches pupils that they can improve their own school. Some teachers, however, think the lights could confuse visitors who are colour-blind, so Yousuf plans to add a small symbol beside each light.\n\nBy the end of term, the school had installed six devices. The cleaners now empty only the bins that need attention, which saves time and electricity. Yousuf is planning to present his project at the regional science fair in March, and he hopes that other schools will copy his idea.",
+     "questions": [
+      {
+       "stem": "What did Yousuf notice about the recycling bins?",
+       "answers": [
+        "they were always full of paper",
+        "always full of paper",
+        "full of paper"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "Who warned Yousuf that the first version would probably have faults?",
+       "answers": [
+        "Mrs Hanan",
+        "his science teacher",
+        "the science teacher"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "What was covering part of the sensor?",
+       "answers": [
+        "a tiny piece of tape",
+        "a piece of tape",
+        "tape"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "Who suggested using coloured lights instead of numbers?",
+       "answers": [
+        "Layla",
+        "his cousin",
+        "his cousin Layla"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "How many devices had the school installed by the end of term?",
+       "answers": [
+        "six",
+        "6"
+       ],
+       "kind": "short"
+      },
+      {
+       "stem": "Where is Yousuf planning to present his project?",
+       "answers": [
+        "at the regional science fair",
+        "regional science fair",
+        "the regional science fair"
+       ],
+       "kind": "short"
+      }
+     ]
+    },
+    {
+     "key": "writing1",
+     "marks": 5,
+     "prompt": "Write a story about a day when a new piece of technology helped you connect with someone from a different place or a different generation. Describe what happened, how the people felt and what you learned. Use past simple and past continuous and write at least 100 words.",
+     "minWords": 100
+    },
+    {
+     "key": "writing2",
+     "marks": 5,
+     "prompt": "Write an email to a friend about a heritage or technology project your school is planning. Say what you are going to do, who will help you and how the project will show your identity. Use future forms and write at least 100 words.",
+     "minWords": 100
     }
-  ]
+   ]
+  }
+ ]
 }
