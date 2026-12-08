@@ -60,8 +60,10 @@ function keys(u){
  if(/g[eiy]/.test(u)){out.push(phon(u,false,true));if(/th/.test(u))out.push(phon(u,true,true));}
  return out;
 }
+var BLK={};[["steam","stream"],["fiend","friend"],["pitcher","picture"],["hostel","hospital"],["mounting","mountain"]].forEach(function(p){BLK[p[0]+"|"+p[1]]=1;BLK[p[1]+"|"+p[0]]=1;});
 function soundsLike(t,u){
  if(t===u)return true;
+ if(BLK[t+"|"+u])return false;
  if(t.length<2||u.length<3||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
  const sq=x=>x.replace(/(.)\1+/g,"$1");
  if(u.length>=4){
