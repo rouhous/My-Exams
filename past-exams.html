@@ -12,19 +12,18 @@
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
 </head>
-<body class="om-shell jz">
+<body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
 <header class="om-hero"><h1>جاهز للاختبار</h1><p>اختباراتك ومراجعتك للصفوف من الخامس إلى الثاني عشر</p></header>
 <main class="om-content"><div class="c" style="padding:0">
-<div class="mt"><a href="./index.html">تدريب</a><a class="on" href="./past-exams.html">اختبارات سابقة</a></div>
 <div id="app"></div></div></main>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zaw.js"></script><script src="./shared/zseg.js"></script><script src="./shared/past-exams.js"></script>
 <script>
-function nav(h){location.hash=h}
+function nav(h){location.replace('#'+h)}
 function toast(m){window.jzToast&&jzToast(m)}
 function fopen(p,mode,pg){var u=pastFileUrl(p);if(pg&&mode!=='save')u+='#page='+pg;if(mode==='save'&&p.indexOf('P:')!==0){var a=document.createElement('a');a.href=u;a.download='';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}else window.open(u,'_blank','noopener')}
-function render(){document.getElementById('app').innerHTML=pastHTML(location.hash.replace(/^#/,'').split('/'))}
+function render(){var h=location.hash.replace(/^#/,'').split('/');if(!h[4]){location.replace('./index.html');return}window.PAST_FIXED=true;var g=+h[1],n=decodeURIComponent(h[4]);var GN={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};document.querySelector('.om-hero p').textContent='الصف '+(GN[g]||'')+' · '+n;document.getElementById('app').innerHTML=pastHTML(h)}
 window.addEventListener('hashchange',render);render();
 </script>
 <script src="./shared/jahez-nav.js"></script>

@@ -7,16 +7,18 @@ function pastHTML(h) {
   var gr_rows = ZAW.filter(function (r) { return r[0] === gr; });
   var subs = []; gr_rows.forEach(function (r) { if (subs.indexOf(r[3]) < 0) subs.push(r[3]); });
   subs.sort(function (a, b) { var ea = /إنجليزية/.test(a) ? 0 : 1, eb = /إنجليزية/.test(b) ? 0 : 1; return ea - eb || a.localeCompare(b, 'ar'); });
-  if (subs.indexOf(sub) < 0) sub = subs[0];
-  var ys = []; gr_rows.forEach(function (r) { if (ys.indexOf(r[1]) < 0) ys.push(r[1]); }); ys.sort().reverse();
+  if (subs.indexOf(sub) < 0 && !window.PAST_FIXED) sub = subs[0];
+  var ys = []; gr_rows.forEach(function (r) { if (r[3] === sub && ys.indexOf(r[1]) < 0) ys.push(r[1]); }); ys.sort().reverse();
   if (!yr || ys.indexOf(yr) < 0) yr = ys[0];
   var rows = gr_rows.filter(function (r) { return r[3] === sub && r[1] === yr; });
   var ss = []; rows.forEach(function (r) { if (ss.indexOf(r[2]) < 0) ss.push(r[2]); }); ss.sort();
   if (ss.indexOf(sm) < 0) sm = ss[0] || 1;
   function u(g, y, s, f) { return 'p/' + g + '/' + (y || '') + '/' + (s || '') + '/' + encodeURIComponent(f || ''); }
   var o = '<div class="src">اختبارات الوزارة السابقة من مكتبة زاويتي · تُفتح الملفات من موقع وزارة التعليم مباشرة، ولا ننسخ محتواها.</div>';
+  if (!window.PAST_FIXED) {
   o += '<h2 style="margin-top:6px">الصف</h2><div class="g4">' + G.map(function (g) { return '<div class="grade' + (g === gr ? ' gon' : '') + '" onclick="nav(\'' + u(g, '', '', '') + '\')">الصف<br>' + ar[g].replace(' ', '<br>') + '</div>'; }).join('') + '</div>';
   o += '<div class="sel"><label>المادة</label><select onchange="nav(\'p/' + gr + '/' + yr + '/' + sm + '/\'+encodeURIComponent(this.value))">' + subs.map(function (s) { return '<option value="' + esc(s) + '"' + (s === sub ? ' selected' : '') + '>' + esc(s) + '</option>'; }).join('') + '</select></div>';
+  }
   o += '<div class="sel"><label>السنة</label><select onchange="nav(\'p/' + gr + '/\'+this.value+\'//' + encodeURIComponent(sub) + '\')">' + ys.map(function (y) { return '<option value="' + y + '"' + (y === yr ? ' selected' : '') + '>' + y + '</option>'; }).join('') + '</select></div>';
   o += '<div class="tabs">' + [1, 2].map(function (s) { var has = ss.indexOf(s) >= 0; return '<div class="' + (s === sm ? 'on' : '') + '" style="' + (has ? '' : 'opacity:.45') + '" onclick="' + (has ? 'nav(\'' + u(gr, yr, s, sub) + '\')' : 'toast(\'لا توجد ملفات منشورة لهذا الفصل\')') + '">' + (s === 1 ? 'الفصل الأول' : 'الفصل الثاني') + '</div>'; }).join('') + '</div>';
   var L = rows.filter(function (r) { return r[2] === sm; });

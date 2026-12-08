@@ -11,14 +11,11 @@
     star: '<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/>'
   };
   const items = [
-    ['index.html', 'الرئيسية', 'home', ''], ['index.html#grades', 'تدريب', 'train', '#grades'],
-    ['past-exams.html', 'اختبارات سابقة', 'past', ''], ['results.html', 'نتائجي', 'star', '']
+    ['index.html', 'الرئيسية', 'home', ''], ['results.html', 'نتائجي', 'star', '']
   ];
   function activeIdx() {
-    if (here === 'past-exams.html') return 2;
-    if (here === 'results.html') return 3;
-    if (here === 'index.html' || here === '') return 0;
-    return 1;
+    if (here === 'results.html') return 1;
+    return 0;
   }
   if (document.body.classList.contains('om-shell')) {
     const brand = document.querySelector('.om-brand');
@@ -31,6 +28,13 @@
     const a = activeIdx();
     nav.innerHTML = items.map((it, i) => '<a href="' + root + it[0] + '"' + (i === a ? ' class="on"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + icon[it[2]] + '</svg>' + it[1] + '</a>').join('');
     document.body.appendChild(nav); document.body.classList.add('jz-has-bn');
+    const bk = document.body.getAttribute('data-back'), top = document.querySelector('.om-top');
+    if (bk && top) {
+      const b = document.createElement('a'); b.href = root + bk; b.textContent = '‹ رجوع';
+      b.style.cssText = 'margin-inline-start:auto;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap';
+      b.addEventListener('click', e => { if (history.length > 1) { e.preventDefault(); history.back(); } });
+      top.appendChild(b);
+    }
   }
   window.jzToast = m => { const t = document.createElement('div'); t.className = 'jz-toast'; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
   const mount = document.getElementById('jz-continue');
