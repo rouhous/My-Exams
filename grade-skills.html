@@ -26,7 +26,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
 <div class="om-top"><a class="om-brand" href="./exams.html"><svg class="om-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7C8 4 4 4 2 5v14c4-1 7 0 10 2 3-2 6-3 10-2V5c-2-1-6-1-10 2zm0 0v14"/></svg> My Exams</a></div>
 <header class="om-hero"><span class="om-mark" aria-hidden="true">✦</span><h1 id="gradeTitle">اختبارات اللغة الإنجليزية</h1><p id="enTitle" lang="en">English Exams</p></header>
 <main class="om-content">
-<nav class="om-breadcrumb"><a href="./exams.html">⌂ جميع الصفوف</a><a id="trackBack" hidden>‹ اختيار المسار</a></nav>
+<nav class="om-breadcrumb"><a id="bkB" href="./index.html">‹ رجوع</a><a href="./index.html">الرئيسية</a><a id="subjBack" href="./grade.html">جميع المواد</a><a id="trackBack" hidden>‹ اختيار المسار</a></nav><script>(function(){var g=+(new URLSearchParams(location.search).get('grade'))||5;document.getElementById("subjBack").href="./grade.html?grade="+g;document.getElementById("bkB").onclick=function(e){if(history.length>1){e.preventDefault();history.back()}}})()</script>
 <section class="om-section" id="chooseTrack" hidden aria-labelledby="trackHeading">
  <h2 id="trackHeading">اختر المسار</h2>
  <div class="om-actions">
