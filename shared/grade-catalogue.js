@@ -69,7 +69,9 @@
   revBar.style.cssText = 'margin:0 0 10px';
   revBar.innerHTML = '<a class="om-btn gold" style="width:100%;font-size:1.05rem" href="./revision/g' + revFile + '.html"><bdi dir="ltr">المراجعة الذكية</bdi></a>';
   const gc = $('gradeContent');
-  if (gc) gc.insertBefore(revBar, gc.firstChild);
+  let hideRev = false;
+  try { hideRev = sessionStorage.getItem('jzRev') === '1'; } catch (e) {}
+  if (gc && !hideRev) gc.insertBefore(revBar, gc.firstChild);
 
   const topics = units[isUpper ? grade + '-' + track : grade];
   function unitLink(index, skill) {
