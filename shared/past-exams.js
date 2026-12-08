@@ -64,9 +64,13 @@ function pastHTML(h) {
       cards += card('▤', t, 'ص ' + d.s + '–' + d.e + ' · زاويتي · وزارة التعليم', b);
     });
   });
+  var cnt = {}, seen = {};
+  lis.forEach(function (lr, i) { if (!used[i]) cnt[lr[4] || ''] = (cnt[lr[4] || ''] || 0) + 1; });
   lis.forEach(function (lr, i) {
     if (used[i]) return;
-    cards += card('♪', lr[4] || 'تسجيل الاستماع', 'تسجيل الاستماع · زاويتي · وزارة التعليم', btn(lr[5] || lr[6], 'استماع', 1));
+    var k0 = lr[4] || '', nm = k0 || 'تسجيل الاستماع';
+    if (cnt[k0] > 1) { seen[k0] = (seen[k0] || 0) + 1; nm += ' · تسجيل ' + seen[k0]; }
+    cards += card('♪', nm, 'تسجيل الاستماع · زاويتي · وزارة التعليم', btn(lr[5] || lr[6], 'استماع', 1));
   });
   o += '<div class="cg2">' + cards + '</div>';
   return o;
