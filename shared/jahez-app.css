@@ -26,3 +26,13 @@
 .hero{text-align:center;padding:14px 10px;border-bottom:1px solid #e3dccb;background:#efe6d3}.hero h1{margin:0;font-size:20px;color:#0f4c55}.hero small{color:#5f7a7c}
 .cont{display:block;background:#fff;border:1px solid #b5d6d2;border-radius:14px;padding:12px 14px;margin-top:14px;cursor:pointer}.cont b{display:block;font-size:15px;color:#0f4c55}.cont small{color:#5f7a7c;font-size:12.5px}
 .res{display:grid;grid-template-columns:1fr auto;gap:2px 12px;background:#fff;border:1px solid #e3dccb;border-radius:12px;padding:10px 14px;margin-bottom:8px;cursor:pointer}.res b{font-size:14px}.res .m{grid-column:1;color:#5f7a7c;font-size:12.5px}.res .s{grid-column:2;grid-row:1/3;align-self:center;font-weight:800;font-size:18px;color:#1f7a80}.res .s small{font-weight:400;color:#5f7a7c}
+/* card grid layout (old site look, new colours) */
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
+.cg .row{flex-direction:column;text-align:center;gap:6px;margin:0;padding:12px 6px;border-color:#b5d6d2;position:relative}
+.cg .row b{font-size:13px;line-height:1.35}.cg .row small{text-align:center}
+.cg .row .pill{margin:0;font-size:10.5px;padding:2px 8px}
+.cg .row .ic{width:38px;height:38px;border-radius:12px}
+.cg2{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.cg2 .row2{margin:0;padding:12px 8px;border-color:#b5d6d2}
+.cg2 .rt{flex-direction:column;text-align:center;gap:6px}.cg2 .rt b{font-size:13px;line-height:1.35}.cg2 .rt small{font-size:10.5px}
+.cg2 .fr{flex-direction:column}.cg2 .fg{min-width:0}.cg2 .fb.off{min-width:0}

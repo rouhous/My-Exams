@@ -22,6 +22,7 @@ function pastHTML(h) {
   var L = rows.filter(function (r) { return r[2] === sm; });
   o += '<h2>' + esc(sub) + ' · <span style="direction:ltr;unicode-bidi:isolate">' + yr + '</span></h2>';
   if (!L.length) o += '<div class="card"><small>لا توجد ملفات منشورة في زاويتي لهذا الاختيار.</small></div>';
+  o += '<div class="cg2">';
   L.forEach(function (r) {
     var lis = r[7] === 'l';
     function btn(p, lab, pri) {
@@ -32,6 +33,7 @@ function pastHTML(h) {
     o += '<div class="row2"><div class="rt"><div class="ic">' + (lis ? '♪' : '▤') + '</div><div><b>' + esc(r[4] || (lis ? 'تسجيل الاستماع' : 'الامتحان')) + '</b><small>' + (lis ? 'تسجيل الاستماع · ' : '') + 'زاويتي · وزارة التعليم</small></div></div><div class="fr">' +
       (lis ? btn(r[5] || r[6], 'استماع', 1) : btn(r[5], 'الأسئلة', 1) + btn(r[6], 'الإجابة', 0)) + '</div></div>';
   });
+  o += '</div>';
   return o;
 }
 function pastFileUrl(p) { return p.indexOf('P:') === 0 ? ZAW_BASE + 'ar/zawity/' + p.slice(2) : ZAW_BASE + 'files/zawity/' + p; }
