@@ -61,7 +61,7 @@ function pastHTML(h) {
       lis.forEach(function (lr, i) { if (lmatch(lr, d)) { used[i] = 1; b += btn(lr[5] || lr[6], /\.mp3$/i.test(lr[5] || '') ? 'استماع' : 'نص الاستماع', 1); } });
       b += btn(r[5], 'الأسئلة', b ? 0 : 1, d.s, d.g ? d.g - 1 : d.e, t + ' · الأسئلة');
       if (d.g) b += btn(r[5], 'التصحيح', 0, d.g, d.e, t + ' · التصحيح');
-      else if (r[6]) b += btn(r[6], 'التصحيح', 0);
+      else if (r[6]) b += d.gs ? btn(r[6], 'التصحيح', 0, d.gs, d.ge, t + ' · التصحيح') : btn(r[6], 'التصحيح', 0);
       else b += '<span class="fb off">التصحيح · غير متوفر</span>';
       cards += card('▤', t, 'ص ' + d.s + '–' + d.e + ' · زاويتي · وزارة التعليم', b);
     });
