@@ -447,7 +447,7 @@
     }
     const result = $('result');
     result.hidden = false;
-    result.innerHTML = '<h2>' + (expired ? 'Time is up · Result' : 'Your result') +
+    result.innerHTML = '<h2>' + (expired ? 'انتهى الوقت · النتيجة' : 'نتيجتك') +
       '</h2><p class="exam-final-score"><strong>' + correct + ' / ' + assessed.length + '</strong></p>' +
       (review.length ? '<h3 dir="rtl" lang="ar">مراجعة الإجابات الخاطئة (' + review.length + ')</h3>' + review.join('') : '');
 

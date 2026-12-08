@@ -1,8 +1,8 @@
 /* Shared visual treatment for the existing exam and skill interfaces. */
 :root {
   --exam-paper: #faf6ed;
-  --exam-ink: #173c32;
-  --exam-green: #0b543c;
+  --exam-ink: #1c3a3f;
+  --exam-green: #1f7a80;
   --exam-gold: #b2873d;
 }
 body {
@@ -10,8 +10,8 @@ body {
   color: var(--exam-ink);
 }
 body > header {
-  background: linear-gradient(115deg, #073b2d, #155c44);
-  border-bottom: 3px solid #cfaa58;
+  background: linear-gradient(115deg, #0f4c55, #1f7a80);
+  border-bottom: 3px solid #8fc9c6;
   color: #fffdf5;
 }
 body > header a { color: #fae0a6; }

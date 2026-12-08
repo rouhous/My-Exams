@@ -401,14 +401,14 @@ function boot(){mount();if(w.MutationObserver){const o=new MutationObserver(()=>
 if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",boot);else if(d.body)boot();
 w.MyExamsLearning={feedback,answer,evidence,explanation,mount,metadata};
 })(window,document);
-</script><link rel="stylesheet" href="../../shared/assessment-theme.css?v=30"><style>.images .choice{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:6px}.images .choice img{width:100%;aspect-ratio:1;object-fit:contain}.images .choice input[type="radio"]{margin:2px auto;min-width:19px;min-height:19px}</style><script src="../../shared/mixed-exam-links.js" data-exam-source="9" defer></script><link rel="stylesheet" href="../../shared/reading-split.css?v=5"><link rel="stylesheet" href="../../shared/exam-pages.css?v=3"><script defer src="../../shared/reading-split.js?v=3"></script><script defer src="../../shared/exam-pages.js?v=1" data-host="tasks" data-reset="back"></script><script defer src="../../shared/journey-results.js"></script></head><body data-study-tools="compact"><header><a href="../../grade-skills.html?grade=9">← اختبارات الصف التاسع</a>
+</script><link rel="stylesheet" href="../../shared/assessment-theme.css?v=30"><style>.images .choice{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:6px}.images .choice img{width:100%;aspect-ratio:1;object-fit:contain}.images .choice input[type="radio"]{margin:2px auto;min-width:19px;min-height:19px}</style><script src="../../shared/mixed-exam-links.js" data-exam-source="9" defer></script><link rel="stylesheet" href="../../shared/reading-split.css?v=5"><link rel="stylesheet" href="../../shared/exam-pages.css?v=3"><script defer src="../../shared/reading-split.js?v=3"></script><script defer src="../../shared/exam-pages.js?v=1" data-host="tasks" data-reset="back"></script><script defer src="../../shared/journey-results.js"></script><script src="../../shared/resume.js"></script></head><body data-study-tools="compact"><header><a href="../../grade-skills.html?grade=9">← اختبارات الصف التاسع</a>
 <h1>Grade 9 · Gold Experience Oman 9A</h1><p>Unit exams and skills practice</p></header>
 <main>
 <section class="setup" id="setup"><div class="topgrid"><label>Unit exam<select id="unit"><option value="U1">الوحدة الأولى · Identity</option><option value="U2">الوحدة الثانية · Connections</option><option value="U3">الوحدة الثالثة · The future is now</option></select></label>
 <label>Mode<select id="mode"><option value="full">Full 40-mark paper · 120-minute timer</option><option value="skill">Individual skill · no timer</option><option value="mixed">Comprehensive exam · 120-minute timer</option><option value="random">Random exam · 120-minute timer</option></select></label></div>
 <label id="skillWrap" hidden>Skill<select id="skill"><option value="0">Listening 1 · Pictures</option><option value="1">Listening 2 · Interview</option><option value="2">Grammar and Vocabulary</option><option value="3">Reading 1</option><option value="4">Reading 2</option><option value="5">Writing 1</option><option value="6">Writing 2</option></select></label>
 <p id="ready" class="muted">Loading exam…</p><button id="start" disabled>Start activities</button></section>
-<div id="paper" class="paper"><section><div class="row"><h2 id="paperTitle">Paper</h2><span id="marks"></span><span class="clock" id="clock"></span></div><div class="row"><button id="back">Back to unit choice</button><button id="end">Finish and review</button></div></section>
+<div id="paper" class="paper"><section><div class="row"><h2 id="paperTitle">Paper</h2><span id="marks"></span><span class="clock" id="clock"></span></div><div class="row"><button id="back">Back to unit choice</button><button id="end">إنهاء ومراجعة</button></div></section>
 <div id="tasks"></div><section id="results" hidden aria-live="polite"></section></div>
 <details id="offlineOptions"><summary>استخدام الاختبارات دون إنترنت</summary><button id="saveUnitOffline" type="button" disabled>تنزيل اختبارات الوحدات</button><p id="offlineProgress" aria-live="polite"></p></details>
 </main><script src="../offline_controller.js?v=2"></script><script>
@@ -475,7 +475,7 @@ $('saveUnitOffline').onclick = async () => {
  const files = [
   'index.html', 'models.json', 'audio/manifest.json',
   '../offline_controller.js?v=2', '../../grade-skills.html?grade=9',
-  '../../shared/grade-catalogue.js?v=33', '../../shared/oman-theme.css?v=29',
+  '../../shared/grade-catalogue.js?v=33', '../../shared/oman-theme.css?v=30',
   '../../shared/assessment-theme.css?v=30', '../../shared/short-answer-marking.js',
   '../../shared/learning-feedback.js?v=8', '../../shared/exam-tools.js?v=3', '../../shared/exam-tools.css?v=3'
  ];

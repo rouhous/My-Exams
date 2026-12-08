@@ -67,7 +67,7 @@
   const revBar = document.createElement('div');
   revBar.className = 'om-actions rev-bar';
   revBar.style.cssText = 'margin:0 0 10px';
-  revBar.innerHTML = '<a class="om-btn gold" style="width:100%;font-size:1.05rem" href="./revision/g' + revFile + '.html"><bdi dir="ltr">Revision · مراجعة</bdi></a>';
+  revBar.innerHTML = '<a class="om-btn gold" style="width:100%;font-size:1.05rem" href="./revision/g' + revFile + '.html"><bdi dir="ltr">المراجعة الذكية</bdi></a>';
   const gc = $('gradeContent');
   if (gc) gc.insertBefore(revBar, gc.firstChild);
 

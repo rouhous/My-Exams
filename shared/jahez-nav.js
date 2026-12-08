@@ -1,0 +1,47 @@
+/* جاهز للاختبار: bottom navigation for portal pages, brand icon, "تابع من حيث توقفت" card. */
+(() => {
+  'use strict';
+  const cs = document.currentScript;
+  const root = cs ? new URL('../', cs.src).href : './';
+  const here = location.pathname.replace(/^.*\//, '') || 'index.html';
+  const icon = {
+    home: '<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    train: '<path d="M4 20h4l10-10-4-4L4 16zM14 6l4 4"/>',
+    past: '<path d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h8"/>',
+    star: '<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/>'
+  };
+  const items = [
+    ['index.html', 'الرئيسية', 'home', ''], ['index.html#grades', 'تدريب', 'train', '#grades'],
+    ['past-exams.html', 'اختبارات سابقة', 'past', ''], ['results.html', 'نتائجي', 'star', '']
+  ];
+  function activeIdx() {
+    if (here === 'past-exams.html') return 2;
+    if (here === 'results.html') return 3;
+    if (here === 'index.html' || here === '') return 0;
+    return 1;
+  }
+  if (document.body.classList.contains('om-shell')) {
+    const brand = document.querySelector('.om-brand');
+    if (brand && !brand.querySelector('img')) {
+      const img = document.createElement('img'); img.src = root + 'shared/icons/jahez-icon-256.png'; img.alt = '';
+      const svg = brand.querySelector('svg'); if (svg) svg.replaceWith(img); else brand.prepend(img);
+      brand.childNodes.forEach(n => { if (n.nodeType === 3 && /My Exams/.test(n.textContent)) n.textContent = ' جاهز للاختبار'; });
+    }
+    const nav = document.createElement('nav'); nav.className = 'jz-bn'; nav.setAttribute('aria-label', 'التنقل');
+    const a = activeIdx();
+    nav.innerHTML = items.map((it, i) => '<a href="' + root + it[0] + '"' + (i === a ? ' class="on"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + icon[it[2]] + '</svg>' + it[1] + '</a>').join('');
+    document.body.appendChild(nav); document.body.classList.add('jz-has-bn');
+  }
+  window.jzToast = m => { const t = document.createElement('div'); t.className = 'jz-toast'; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
+  const mount = document.getElementById('jz-continue');
+  if (mount) {
+    try {
+      const r = JSON.parse(localStorage.getItem('JZ_RESUME_V1') || 'null');
+      if (r && r.href && Date.now() - r.ts < 30 * 864e5) {
+        const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+        mount.innerHTML = '<a class="jz-continue" href="' + esc(r.href) + '"><b>تابع من حيث توقفت</b><small>' + esc(r.title || 'اختبار') + '</small></a>';
+        mount.hidden = false;
+      }
+    } catch {}
+  }
+})();

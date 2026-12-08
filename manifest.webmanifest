@@ -1,6 +1,6 @@
 {
-  "name": "My Exams",
-  "short_name": "My Exams",
+  "name": "جاهز للاختبار",
+  "short_name": "جاهز",
   "description": "اختبارات اللغة الإنجليزية والتدريب على المهارات للصفوف 5–12",
   "start_url": "./index.html",
   "scope": "./",
@@ -8,11 +8,26 @@
   "orientation": "portrait",
   "lang": "ar",
   "dir": "rtl",
-  "background_color": "#073b2d",
-  "theme_color": "#073b2d",
+  "background_color": "#f9f5eb",
+  "theme_color": "#0f4c55",
   "icons": [
-    {"src": "shared/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "shared/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "shared/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "shared/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "shared/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

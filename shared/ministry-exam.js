@@ -138,7 +138,7 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
     let b = secHeader('Writing ' + wnum, 0, true);
     b += (sec.chartGuide ? chartGuideHTML(sec) : '') + ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', ((key === 'wrt2' && sec.tasks) ? 11 : 12) + (sec.chartGuide ? 2 : 0));
-    if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
+    if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>إنهاء ومراجعة</button>';
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
   }
 }
@@ -235,7 +235,7 @@ function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     let b = secHeader('WRITING ' + wnum, 0, true);
     b += (sec.chartGuide ? chartGuideHTML(sec) : '') + ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', ((key === 'wrt2' && sec.tasks) ? 10 : 11) + (sec.chartGuide ? 2 : 0));
     b += g10Markers();
-    if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
+    if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>إنهاء ومراجعة</button>';
     sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
   }
 }
@@ -2783,7 +2783,7 @@ function buildSheets(cfg, selected, questions) {
       sheets.push({ title: NAMES[key], html: sheet(a, nextNo(), 'left') });
       let b = secHeader('Writing ' + wnum, 0, true);
       b += (sec.chartGuide ? chartGuideHTML(sec) : '') + ((key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 1) : '') + ruledArea('write-' + key + '-cont', ((key === 'wrt2' && sec.tasks) ? 11 : 12) + (sec.chartGuide ? 2 : 0));
-      if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>Finish and review</button>';
+      if (full && key === 'wrt2') b += '<div class="mend">[ End of Examination ]</div><button type="button" class="mfinbig" data-mfinish>إنهاء ومراجعة</button>';
       sheets.push({ title: NAMES[key], html: sheet(b, nextNo(), 'right') });
     }
   }
@@ -2880,14 +2880,14 @@ function start(cfg) {
 
   mount.innerHTML =
     '<div class="mnav">' +
-    '<button type="button" data-mprev>‹ Previous</button>' +
+    '<button type="button" data-mprev dir="rtl">السابق</button>' +
     '<div class="mmid"><strong data-mtitle></strong><small data-mcount></small></div>' +
-    '<button type="button" data-mnext>Next ›</button>' +
+    '<button type="button" data-mnext dir="rtl">التالي</button>' +
     (full ? '<span class="mclock" data-mclock></span>' : '') +
-    '<button type="button" class="mfin" data-mfinish>Finish and review</button>' +
-    '<button type="button" class="mtool" data-mpdf title="Print or save as PDF">PDF \u2B07</button>' +
-    '<button type="button" class="mtool" data-moff title="Save listening audio for offline use">Offline \u2B07</button>' +
-    '<button type="button" class="mexit" data-mexit>Back to selection</button>' +
+    '<button type="button" class="mfin" data-mfinish dir="rtl">إنهاء ومراجعة</button>' +
+    '<button type="button" class="mtool" data-mpdf dir="rtl" title="طباعة أو حفظ كملف PDF">تحميل PDF \u2B07</button>' +
+    '<button type="button" class="mtool" data-moff dir="rtl" title="حفظ ملفات الاستماع للاستخدام دون إنترنت">بدون إنترنت \u2B07</button>' +
+    '<button type="button" class="mexit" data-mexit dir="rtl">العودة للاختيار</button>' +
     '</div>' +
     '<div class="mpaper">' + sheets.map(s => s.html).join('') + '</div>';
 

@@ -6,13 +6,13 @@
 
 .mnav {
   position: sticky; top: 0; z-index: 60;
-  background: #073b2d; color: #fff;
+  background: #0f4c55; color: #fff;
   display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-  padding: 8px 12px; border-bottom: 3px solid #cfaa58;
+  padding: 8px 12px; border-bottom: 3px solid #8fc9c6;
   font-size: 14px;
 }
 .mnav button {
-  background: #fff; color: #073b2d; border: 0; border-radius: 6px;
+  background: #fff; color: #0f4c55; border: 0; border-radius: 6px;
   padding: 7px 13px; font-weight: bold; font-size: 14px; cursor: pointer; min-height: 0;
 }
 .mnav button:disabled { opacity: .45; cursor: default; }
@@ -20,8 +20,8 @@
 .mnav .mmid strong { display: block; font-size: 14px; }
 .mnav .mmid small { font-size: 11.5px; opacity: .85; }
 .mnav .mclock { font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; }
-.mnav .mfin { background: #f0c94a; color: #1d1d1d; }
-.mnav .mexit { background: transparent; color: #ffe9ad; text-decoration: underline; }
+.mnav .mfin { background: #e8806a; color: #fff; }
+.mnav .mexit { background: transparent; color: #d9eeec; text-decoration: underline; }
 
 .msheet {
   position: relative; background: #fff; color: #000;
@@ -146,7 +146,7 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
 .wtopic { text-align: center; font-weight: bold; font-size: 16.5px; margin: 8px 0; font-family: 'Liberation Serif', 'Times New Roman', serif; white-space: pre-wrap; }
 .wguid { font-family: 'Liberation Serif', 'Times New Roman', serif; font-style: italic; font-size: 15.5px; margin: 8px 0 14px; }
 .mend { text-align: center; font-weight: bold; font-size: 16px; margin-top: 26px; }
-.mfinbig { display: block; margin: 26px auto 6px; padding: 13px 30px; font-size: 17px; font-weight: bold; background: #073b2d; color: #fff; border: 0; border-radius: 8px; cursor: pointer; }
+.mfinbig { display: block; margin: 26px auto 6px; padding: 13px 30px; font-size: 17px; font-weight: bold; background: #0f4c55; color: #fff; border: 0; border-radius: 8px; cursor: pointer; }
 
 /* results sheet */
 .mresults h2 { font-size: 22px; margin: 4px 0 10px; }
@@ -213,7 +213,7 @@ textarea.ruled:focus { outline: 1.5px solid #999; }
   main { padding: 0 !important; max-width: none !important; margin: 0 !important; }
   audio, .maudio { display: none !important; }
 }
-.mtool { background: #fff; color: #0b543c; border: 1px solid #b9cfc2; border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+.mtool { background: #fff; color: #1f7a80; border: 1px solid #b5d6d2; border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px; cursor: pointer; }
 .mtool:disabled { opacity: .7; }
 
 /* Elective track extras */

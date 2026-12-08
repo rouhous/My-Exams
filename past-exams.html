@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<title>اختبارات سابقة | جاهز للاختبار</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+</head>
+<body class="om-shell jz">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
+<header class="om-hero"><h1>جاهز للاختبار</h1><p>اختباراتك ومراجعتك للصفوف من الخامس إلى الثاني عشر</p></header>
+<main class="om-content"><div class="c" style="padding:0">
+<div class="mt"><a href="./index.html">تدريب</a><a class="on" href="./past-exams.html">اختبارات سابقة</a></div>
+<div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<script src="./shared/zaw.js"></script><script src="./shared/past-exams.js"></script>
+<script>
+function nav(h){location.hash=h}
+function toast(m){window.jzToast&&jzToast(m)}
+function fopen(p,mode){var u=pastFileUrl(p);if(mode==='save'&&p.indexOf('P:')!==0){var a=document.createElement('a');a.href=u;a.download='';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}else window.open(u,'_blank','noopener')}
+function render(){document.getElementById('app').innerHTML=pastHTML(location.hash.replace(/^#/,'').split('/'))}
+window.addEventListener('hashchange',render);render();
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>

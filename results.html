@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<title>نتائجي | جاهز للاختبار</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+</head>
+<body class="om-shell jz">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
+<header class="om-hero"><h1>نتائجي</h1><p>درجات الاختبارات التي أنهيتها على هذا الجهاز</p></header>
+<main class="om-content"><div class="c" style="padding:0" id="list"></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<script src="./shared/journey-results.js"></script>
+<script>
+(function(){
+  var rows=(window.MyExamsLocalResults&&MyExamsLocalResults.read())||[];
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function gname(r){return r.grade?'الصف '+r.grade+(r.track==='core'?' Core':r.track==='elective'?' Elective':''):(r.grades==='grades5-6'?'الصفان 5-6':r.grades==='grades7-8'?'الصفان 7-8':'')}
+  var el=document.getElementById('list');
+  if(!rows.length){el.innerHTML='<div class="card" style="text-align:center">لا توجد نتائج بعد. أنهِ أي اختبار وستظهر درجته هنا.</div>';return}
+  var best=rows.reduce(function(a,r){return a+(r.possible?r.earned/r.possible:0)},0)/rows.length;
+  el.innerHTML='<div class="card" style="text-align:center"><b>'+rows.length+'</b> اختبار · المتوسط <b>'+Math.round(best*100)+'%</b></div>'+rows.slice(0,60).map(function(r){
+    var pct=r.possible?Math.round(100*r.earned/r.possible):0,d=new Date(r.ts);
+    var when=d.toLocaleDateString('ar-OM-u-nu-latn',{day:'numeric',month:'short'});
+    return '<div class="res" onclick="location.href=\''+esc(r.href)+'\'"><b>'+esc(r.title||'اختبار')+'</b><span class="m">'+esc(gname(r))+' · '+(r.skill?'مهارة: '+esc(r.skill):'اختبار كامل')+' · '+esc(when)+'</span><span class="s">'+pct+'%<br><small>'+r.earned+'/'+r.possible+'</small></span></div>'}).join('');
+})();
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>

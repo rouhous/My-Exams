@@ -2,12 +2,12 @@
 body.mm{background:#e9e6dc}
 body.mm .paper-shell{width:min(100% - 16px,860px)}
 body.mm .paper-shell>h1{font-size:1.15rem;margin:.4rem 0}
-body.mm .exam-bar,body.mm .exam-page-nav{background:#073b2d;color:#fff;border:0;border-bottom:3px solid #cfaa58;border-radius:0}
+body.mm .exam-bar,body.mm .exam-page-nav{background:#0f4c55;color:#fff;border:0;border-bottom:3px solid #8fc9c6;border-radius:0}
 body.mm .exam-page-nav{position:sticky;top:0;margin:0}
-body.mm .exam-bar button,body.mm .exam-page-nav button{background:#fff;color:#073b2d;font-weight:700;border-radius:6px}
+body.mm .exam-bar button,body.mm .exam-page-nav button{background:#fff;color:#0f4c55;font-weight:700;border-radius:6px}
 body.mm .exam-page-nav button:disabled{opacity:.45}
 body.mm #clock,body.mm #paperMarks{color:#fff}
-body.mm #finish{background:#f0c94a;color:#1d1d1d}
+body.mm #finish{background:#e8806a;color:#fff}
 body.mm #paper>.exam-part{position:relative;background:#fff;color:#000;border:0;border-radius:0;box-shadow:0 3px 16px rgba(0,0,0,.28);margin:18px auto;padding:46px 56px 70px;min-height:900px;overflow:hidden;font-family:'Liberation Sans',Arial,sans-serif}
 body.mm #paper>.exam-part.paper-cover{padding:26px 46px 40px;min-height:0}
 body.mm .exam-part::after{content:"Mr. Houssem Rouatbi";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-45deg);font-size:44px;font-weight:700;color:rgba(0,0,0,.06);white-space:nowrap;pointer-events:none}
