@@ -23,7 +23,7 @@
 function nav(h){location.replace('#'+h)}
 function toast(m){window.jzToast&&jzToast(m)}
 function fopen(p,mode,pg){var u=pastFileUrl(p);if(pg&&mode!=='save')u+='#page='+pg;if(mode==='save'&&p.indexOf('P:')!==0){var a=document.createElement('a');a.href=u;a.download='';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}else window.open(u,'_blank','noopener')}
-function render(){var h=location.hash.replace(/^#/,'').split('/');if(!h[4]){location.replace('./index.html');return}window.PAST_FIXED=true;var g=+h[1],n=decodeURIComponent(h[4]);var GN={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};document.querySelector('.om-hero p').textContent='الصف '+(GN[g]||'')+' · '+n;document.getElementById('app').innerHTML=pastHTML(h)}
+function render(){var h=location.hash.replace(/^#/,'').split('/');if(!h[4]){location.replace('./index.html');return}window.PAST_FIXED=true;var g=+h[1],n=decodeURIComponent(h[4]);var GN={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};document.querySelector('.om-hero h1').textContent=n+' · الاختبارات السابقة';document.querySelector('.om-hero p').textContent='الصف '+(GN[g]||'');document.getElementById('app').innerHTML=pastHTML(h)}
 window.addEventListener('hashchange',render);render();
 </script>
 <script src="./shared/jahez-nav.js"></script>

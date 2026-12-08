@@ -20,7 +20,7 @@
 <script src="./shared/zaw.js"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return n==='اللغة الإنجليزية'?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
 var g=+Q('grade');if(!GN[g])location.replace('./index.html');
-document.querySelector('.om-hero p').textContent=GN[g]||'';document.title=(GN[g]||'')+' | جاهز للاختبار';
+document.querySelector('.om-hero h1').textContent=GN[g]||'';document.querySelector('.om-hero p').textContent='اختر المادة';document.title=(GN[g]||'')+' | جاهز للاختبار';
 var subs=[];ZAW.forEach(function(r){if(r[0]===g&&subs.indexOf(r[3])<0)subs.push(r[3])});
 if(subs.indexOf('اللغة الإنجليزية')<0)subs.push('اللغة الإنجليزية');
 subs.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar')});
