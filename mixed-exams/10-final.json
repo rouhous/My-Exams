@@ -131,16 +131,6 @@
        "evidence": "they can charge thirty tablets at the same time"
       },
       {
-       "stem": "Where did the students plant the trees?",
-       "answer": "behind the sports field",
-       "maxWords": 4,
-       "kind": "short",
-       "answers": [
-        "behind the sports field"
-       ],
-       "evidence": "planted ghaf trees behind the sports field"
-      },
-      {
        "stem": "The screens in the computer room were switched off at lunchtime.",
        "options": [
         "True",
@@ -149,6 +139,16 @@
        "answer": 1,
        "kind": "tf",
        "evidence": "the screens were never switched off at lunchtime."
+      },
+      {
+       "stem": "Where did the students plant the trees?",
+       "answer": "behind the sports field",
+       "maxWords": 4,
+       "kind": "short",
+       "answers": [
+        "behind the sports field"
+       ],
+       "evidence": "planted ghaf trees behind the sports field"
       },
       {
        "stem": "Mr Salim's class reduced its electricity use by thirty-five per cent.",

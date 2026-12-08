@@ -123,6 +123,16 @@
        "evidence": "Each class then chose three ways to save energy"
       },
       {
+       "stem": "The solar panels were a gift from the head teacher.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "a gift from a local company"
+      },
+      {
        "stem": "By how much did Mr Salim's class reduce its electricity use?",
        "answer": "twenty per cent",
        "maxWords": 4,
@@ -145,16 +155,6 @@
         "shade"
        ],
        "evidence": "it gives shade for birds and people"
-      },
-      {
-       "stem": "The solar panels were a gift from the head teacher.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "a gift from a local company"
       },
       {
        "stem": "More than two hundred students planted trees.",

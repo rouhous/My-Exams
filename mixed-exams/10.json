@@ -132,6 +132,16 @@
        "evidence": "The average student in my class posted forty-five photographs in one month."
       },
       {
+       "stem": "At the start of the project, forty of Dana's photographs were private.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "forty of my photographs were public, and I had never noticed"
+      },
+      {
        "stem": "Where did the class display their posters?",
        "answer": "in the school hall",
        "maxWords": 4,
@@ -142,16 +152,6 @@
         "school hall"
        ],
        "evidence": "We displayed the posters in the school hall, near the main entrance"
-      },
-      {
-       "stem": "At the start of the project, forty of Dana's photographs were private.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "forty of my photographs were public, and I had never noticed"
       },
       {
        "stem": "Most students were surprised by what they found.",
@@ -749,6 +749,16 @@
        "evidence": "can hold up to half of the rainwater"
       },
       {
+       "stem": "A green roof is only for beauty.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "Many people think that green roofs are only for beauty, but they have three serious advantages."
+      },
+      {
        "stem": "Which plants do experts recommend for Oman?",
        "answer": "local plants",
        "maxWords": 4,
@@ -759,16 +769,6 @@
         "aloe"
        ],
        "evidence": "Experts recommend local plants that need very little water"
-      },
-      {
-       "stem": "A green roof is only for beauty.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "Many people think that green roofs are only for beauty, but they have three serious advantages."
       },
       {
        "stem": "Green roofs cost less to build than ordinary roofs.",
@@ -1361,6 +1361,16 @@
        "evidence": "one team cleans four hundred panels in an hour"
       },
       {
+       "stem": "Strong cleaning is safe for the glass of the panels.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 1,
+       "kind": "tf",
+       "evidence": "strong cleaning can scratch the glass"
+      },
+      {
        "stem": "Why is each battery room kept cool?",
        "answer": "because batteries must stay cool",
        "maxWords": 4,
@@ -1371,16 +1381,6 @@
         "to protect the batteries"
        ],
        "evidence": "Each battery room must stay cool"
-      },
-      {
-       "stem": "Strong cleaning is safe for the glass of the panels.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "answer": 1,
-       "kind": "tf",
-       "evidence": "strong cleaning can scratch the glass"
       },
       {
        "stem": "The station produces the most power around noon.",
