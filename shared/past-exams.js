@@ -14,7 +14,7 @@ function pastHTML(h) {
   var ss = []; rows.forEach(function (r) { if (ss.indexOf(r[2]) < 0) ss.push(r[2]); }); ss.sort();
   if (ss.indexOf(sm) < 0) sm = ss[0] || 1;
   function u(g, y, s, f) { return 'p/' + g + '/' + (y || '') + '/' + (s || '') + '/' + encodeURIComponent(f || ''); }
-  var o = '<div class="src">اختبارات الوزارة السابقة من مكتبة زاويتي · تُفتح الملفات من موقع وزارة التعليم مباشرة، ولا ننسخ محتواها.</div>';
+  var o = '';
   if (!window.PAST_FIXED) {
   o += '<h2 style="margin-top:6px">الصف</h2><div class="g4">' + G.map(function (g) { return '<div class="grade' + (g === gr ? ' gon' : '') + '" onclick="nav(\'' + u(g, '', '', '') + '\')">الصف<br>' + ar[g].replace(' ', '<br>') + '</div>'; }).join('') + '</div>';
   o += '<div class="sel"><label>المادة</label><select onchange="nav(\'p/' + gr + '/' + yr + '/' + sm + '/\'+encodeURIComponent(this.value))">' + subs.map(function (s) { return '<option value="' + esc(s) + '"' + (s === sub ? ' selected' : '') + '>' + esc(s) + '</option>'; }).join('') + '</select></div>';
