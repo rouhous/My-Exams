@@ -22,18 +22,53 @@ function pastHTML(h) {
   var L = rows.filter(function (r) { return r[2] === sm; });
   o += '<h2>' + esc(sub) + ' · <span style="direction:ltr;unicode-bidi:isolate">' + yr + '</span></h2>';
   if (!L.length) o += '<div class="card"><small>لا توجد ملفات منشورة في زاويتي لهذا الاختيار.</small></div>';
-  o += '<div class="cg2">';
+  var seg = (typeof ZSEG !== 'undefined') ? ZSEG : {};
+  var KN = { f: 'الدور الأول', s: 'الدور الثاني', r: 'دور الإعادة' }, PN = { m: 'الفترة الصباحية', e: 'الفترة المسائية' };
+  var REGS = ['ظفار', 'الظاهرة', 'البريمي'];
+  var lis = L.filter(function (r) { return r[7] === 'l'; }), used = {};
+  function lmatch(lr, d) {
+    var t = lr[4] || '';
+    if (d.y) return false;
+    if (d.k === 'r') { if (!/إعادة/.test(t)) return false; }
+    else if (t.indexOf(KN[d.k]) < 0) return false;
+    if (/الصباحية/.test(t) && d.p !== 'm') return false;
+    if (/المسائية/.test(t) && d.p !== 'e') return false;
+    var hasR = REGS.filter(function (x) { return t.indexOf(x) >= 0; });
+    if (d.r ? hasR.indexOf(d.r) < 0 : hasR.length) return false;
+    return true;
+  }
+  function btn(p, lab, pri, pg, pe, ti) {
+    if (!p) return '<span class="fb off">' + lab + ' · غير متوفر</span>';
+    var aud = /\.mp3$/i.test(p);
+    return '<span class="fg"><span class="fb' + (pri ? ' pri' : '') + '" onclick="fopen(\'' + p + '\',\'view\'' + (pg ? ',' + pg + ',' + (pe || 0) + ',\'' + String(ti || '').replace(/'/g, '') + '\'' : '') + ')">' + (aud ? '▶ ' : '👁 ') + lab + '</span><span class="fb dl" onclick="fopen(\'' + p + '\',\'save\')" title="تحميل">⬇</span></span>';
+  }
+  function card(icon, title, sub2, btns) {
+    return '<div class="row2"><div class="rt"><div class="ic">' + icon + '</div><div><b>' + esc(title) + '</b><small>' + sub2 + '</small></div></div><div class="fr">' + btns + '</div></div>';
+  }
+  var cards = '';
   L.forEach(function (r) {
-    var lis = r[7] === 'l';
-    function btn(p, lab, pri) {
-      if (!p) return '<span class="fb off">' + lab + ' · غير متوفر</span>';
-      var aud = /\.mp3$/i.test(p);
-      return '<span class="fg"><span class="fb' + (pri ? ' pri' : '') + '" onclick="fopen(\'' + p + '\',\'view\')">' + (aud ? '▶ ' : '👁 ') + lab + '</span><span class="fb dl" onclick="fopen(\'' + p + '\',\'save\')" title="تحميل">⬇</span></span>';
+    if (r[7] === 'l') return;
+    var S = seg[r[5]];
+    if (!S) {
+      cards += card('▤', r[4] || 'الامتحان', 'زاويتي · وزارة التعليم', btn(r[5], 'الأسئلة', 1) + btn(r[6], 'الإجابة', 0));
+      return;
     }
-    o += '<div class="row2"><div class="rt"><div class="ic">' + (lis ? '♪' : '▤') + '</div><div><b>' + esc(r[4] || (lis ? 'تسجيل الاستماع' : 'الامتحان')) + '</b><small>' + (lis ? 'تسجيل الاستماع · ' : '') + 'زاويتي · وزارة التعليم</small></div></div><div class="fr">' +
-      (lis ? btn(r[5] || r[6], 'استماع', 1) : btn(r[5], 'الأسئلة', 1) + btn(r[6], 'الإجابة', 0)) + '</div></div>';
+    S.forEach(function (d) {
+      var t = KN[d.k] + (d.p ? ' · ' + PN[d.p] : '') + (d.r ? ' · ' + d.r : '') + (d.y ? ' · ' + d.y : '');
+      var b = '';
+      lis.forEach(function (lr, i) { if (lmatch(lr, d)) { used[i] = 1; b += btn(lr[5] || lr[6], /\.mp3$/i.test(lr[5] || '') ? 'استماع' : 'نص الاستماع', 1); } });
+      b += btn(r[5], 'الأسئلة', b ? 0 : 1, d.s, d.g ? d.g - 1 : d.e, t + ' · الأسئلة');
+      if (d.g) b += btn(r[5], 'التصحيح', 0, d.g, d.e, t + ' · التصحيح');
+      else if (r[6]) b += btn(r[6], 'التصحيح', 0);
+      else b += '<span class="fb off">التصحيح · غير متوفر</span>';
+      cards += card('▤', t, 'ص ' + d.s + '–' + d.e + ' · زاويتي · وزارة التعليم', b);
+    });
   });
-  o += '</div>';
+  lis.forEach(function (lr, i) {
+    if (used[i]) return;
+    cards += card('♪', lr[4] || 'تسجيل الاستماع', 'تسجيل الاستماع · زاويتي · وزارة التعليم', btn(lr[5] || lr[6], 'استماع', 1));
+  });
+  o += '<div class="cg2">' + cards + '</div>';
   return o;
 }
 function pastFileUrl(p) { return p.indexOf('P:') === 0 ? ZAW_BASE + 'ar/zawity/' + p.slice(2) : ZAW_BASE + 'files/zawity/' + p; }

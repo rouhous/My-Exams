@@ -19,11 +19,11 @@
 <div class="mt"><a href="./index.html">تدريب</a><a class="on" href="./past-exams.html">اختبارات سابقة</a></div>
 <div id="app"></div></div></main>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
-<script src="./shared/zaw.js"></script><script src="./shared/past-exams.js"></script>
+<script src="./shared/zaw.js"></script><script src="./shared/zseg.js"></script><script src="./shared/past-exams.js"></script>
 <script>
 function nav(h){location.hash=h}
 function toast(m){window.jzToast&&jzToast(m)}
-function fopen(p,mode){var u=pastFileUrl(p);if(mode==='save'&&p.indexOf('P:')!==0){var a=document.createElement('a');a.href=u;a.download='';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}else window.open(u,'_blank','noopener')}
+function fopen(p,mode,pg){var u=pastFileUrl(p);if(pg&&mode!=='save')u+='#page='+pg;if(mode==='save'&&p.indexOf('P:')!==0){var a=document.createElement('a');a.href=u;a.download='';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}else window.open(u,'_blank','noopener')}
 function render(){document.getElementById('app').innerHTML=pastHTML(location.hash.replace(/^#/,'').split('/'))}
 window.addEventListener('hashchange',render);render();
 </script>
