@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<title>الملخصات | جاهز للاختبار</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<style>
+.zsem{display:flex;gap:8px;margin:0 0 12px}
+.zsem button{flex:1;padding:8px;border:1px solid #0f4c55;background:#fff;color:#0f4c55;border-radius:10px;font:inherit;cursor:pointer}
+.zsem button.on{background:#0f4c55;color:#fff}
+.zu{background:#fff;border-radius:14px;padding:12px 16px;margin:0 0 12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.zu summary{font-weight:700;cursor:pointer;font-size:1.05em}
+.zu h4{color:#0f4c55;margin:14px 0 6px}
+.zu h5{margin:10px 0 4px}
+.zu ul{margin:0;padding-inline-start:20px}
+.zu li{margin:3px 0}
+.zu dl{margin:0}
+.zu dt{font-weight:700;margin-top:6px}
+.zu dd{margin:0 0 4px;color:#333}
+.zu ol small{display:block;color:#2e7d32}
+.zi{background:#eef6f7;border-radius:10px;padding:8px 12px}
+</style>
+</head>
+<body class="om-shell jz" data-back="subject.html">
+<div class="om-top"><a class="om-brand" href="./index.html">My Exams</a></div>
+<header class="om-hero"><h1>ملخصات</h1><p></p></header>
+<main class="om-content"><div id="app"></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<script src="./shared/zsum.js"></script>
+<script>
+function Q(k){return new URLSearchParams(location.search).get(k)||''}
+var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+var g=Q('grade'),n=Q('subject');
+var d=(ZSUM[g]||{})[n]||{};
+var sems=Object.keys(d).sort();
+document.querySelector('.om-hero h1').textContent='ملخصات '+n;
+document.querySelector('.om-hero p').textContent=GN[g]||'';
+document.title='ملخصات '+n+' | جاهز للاختبار';
+var app=document.getElementById('app');
+if(!sems.length){app.innerHTML='<p>الملخصات قيد الإعداد لهذه المادة.</p>';}
+else{
+  var sn={'1':'الفصل الدراسي الأول','2':'الفصل الدراسي الثاني'};
+  var bar='';
+  if(sems.length>1){bar='<div class="zsem">'+sems.map(function(s){return '<button data-s="'+s+'">'+sn[s]+'</button>'}).join('')+'</div>'}
+  app.innerHTML=bar+'<div id="zlist"></div>';
+  function show(s){
+    document.querySelectorAll('.zsem button').forEach(function(b){b.classList.toggle('on',b.dataset.s===s)});
+    document.getElementById('zlist').innerHTML=d[s].map(function(u){return '<details class="zu"><summary>'+u.t+'</summary>'+u.h+'</details>'}).join('');
+    var f=document.querySelector('.zu');if(f)f.open=true;
+  }
+  document.querySelectorAll('.zsem button').forEach(function(b){b.onclick=function(){show(b.dataset.s)}});
+  show(sems[0]);
+}
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>
