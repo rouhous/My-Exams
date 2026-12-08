@@ -41,37 +41,36 @@
    "type": "short"
   },
   {
-   "stem": "How many friends joined the club?",
-   "answer": "six",
-   "maxWords": 2,
+   "stem": "What was the dish the grandmother made every Thursday?",
+   "answer": "shuwa",
+   "maxWords": 1,
    "answers": [
-    "six",
-    "6"
+    "shuwa",
+    "the shuwa"
    ],
-   "evidence": "Six friends from school joined me",
+   "evidence": "Every Thursday, she made shuwa",
    "type": "short"
   },
   {
-   "stem": "How long was shuwa once cooked underground?",
-   "answer": "two days",
-   "maxWords": 3,
+   "stem": "How old was the speaker when her grandmother said 'Write it down'?",
+   "answer": "fifteen",
+   "maxWords": 2,
    "answers": [
-    "two days",
-    "two whole days",
-    "for two whole days"
+    "fifteen",
+    "15"
    ],
-   "evidence": "shuwa was once cooked underground for two whole days",
+   "evidence": "When I turned fifteen, my grandmother said",
    "type": "short"
   },
   {
-   "stem": "How many guests came to the heritage dinner?",
-   "answer": "forty",
+   "stem": "What did the speaker watch while helping?",
+   "answer": "the fire",
    "maxWords": 2,
    "answers": [
-    "forty",
-    "40"
+    "the fire",
+    "fire"
    ],
-   "evidence": "a heritage dinner for forty guests at school",
+   "evidence": "watching the fire",
    "type": "short"
   },
   {
@@ -89,10 +88,10 @@
    "type": "gap"
   },
   {
-   "stem": "Complete: The speaker counted the cardamom _____.",
-   "answer": "pods",
+   "stem": "Complete: The notebook grew into a _____.",
+   "answer": "club",
    "maxWords": 1,
-   "evidence": "counting the cardamom pods",
+   "evidence": "The notebook grew into a club",
    "type": "gap"
   },
   {

@@ -1,101 +1,100 @@
 {
-  "id": "final-12-core-final2-lst2",
-  "skill": "Listening 2",
-  "title": "Listening 2",
-  "marks": 8,
-  "script": "Part One\nMy name is Balqis. Last term, our geography teacher asked our class to organise a real field trip, and we chose the turtle reserve at Ras Al Jinz. Planning it taught us more than any textbook chapter.\nFirst, we needed money. The bus and the night at the reserve cost one hundred and eighty rials for the class, so we formed three teams. The food team sold sandwiches at break time, the ticket team organised a quiz evening for parents, and the poster team designed advertisements. In three weeks, we collected two hundred and ten rials.\nPart Two\nThen came the letters. Every student needed a signed permission letter from a parent, and chasing those letters was the hardest part of the whole project. Two students brought theirs on the morning of the trip.\nThe trip itself was unforgettable. At midnight, we watched a giant green turtle lay her eggs in the sand, and our guide asked us to stay completely silent. On the way home, our teacher smiled and said the turtles were not the real lesson. The real lesson was that thirty teenagers can organise anything when each person owns one small job.",
-  "passage": "Part One\nMy name is Balqis. Last term, our geography teacher asked our class to organise a real field trip, and we chose the turtle reserve at Ras Al Jinz. Planning it taught us more than any textbook chapter.\nFirst, we needed money. The bus and the night at the reserve cost one hundred and eighty rials for the class, so we formed three teams. The food team sold sandwiches at break time, the ticket team organised a quiz evening for parents, and the poster team designed advertisements. In three weeks, we collected two hundred and ten rials.\nPart Two\nThen came the letters. Every student needed a signed permission letter from a parent, and chasing those letters was the hardest part of the whole project. Two students brought theirs on the morning of the trip.\nThe trip itself was unforgettable. At midnight, we watched a giant green turtle lay her eggs in the sand, and our guide asked us to stay completely silent. On the way home, our teacher smiled and said the turtles were not the real lesson. The real lesson was that thirty teenagers can organise anything when each person owns one small job.",
-  "questions": [
-    {
-      "stem": "Where did the class go for their field trip?",
-      "answer": "Ras Al Jinz",
-      "maxWords": 3,
-      "answers": [
-        "Ras Al Jinz",
-        "the turtle reserve",
-        "the turtle reserve at Ras Al Jinz"
-      ],
-      "evidence": "we chose the turtle reserve at Ras Al Jinz",
-      "type": "short"
-    },
-    {
-      "stem": "How much money did the class collect?",
-      "answer": "two hundred and ten rials",
-      "maxWords": 5,
-      "answers": [
-        "two hundred and ten rials",
-        "210 rials",
-        "two hundred ten rials"
-      ],
-      "evidence": "we collected two hundred and ten rials",
-      "type": "short"
-    },
-    {
-      "stem": "Who was the quiz evening for?",
-      "answer": "parents",
-      "maxWords": 2,
-      "answers": [
-        "parents",
-        "the parents"
-      ],
-      "evidence": "the ticket team organised a quiz evening for parents",
-      "type": "short"
-    },
-    {
-      "stem": "What did the guide ask the students to do?",
-      "answer": "stay completely silent",
-      "maxWords": 4,
-      "answers": [
-        "stay completely silent",
-        "stay silent",
-        "to stay completely silent"
-      ],
-      "evidence": "our guide asked us to stay completely silent",
-      "type": "short"
-    },
-    {
-      "stem": "How much did the bus and the night at the reserve cost the class?",
-      "options": [
-        "Two hundred and ten rials",
-        "One hundred and eighty rials",
-        "One hundred rials"
-      ],
-      "answer": 1,
-      "evidence": "cost one hundred and eighty rials for the class",
-      "type": "mc"
-    },
-    {
-      "stem": "How many teams did the class form?",
-      "options": [
-        "Two",
-        "Three",
-        "Four"
-      ],
-      "answer": 1,
-      "evidence": "we formed three teams",
-      "type": "mc"
-    },
-    {
-      "stem": "When did two students bring their permission letters?",
-      "options": [
-        "On the morning of the trip",
-        "A week before the trip",
-        "Three weeks before"
-      ],
-      "answer": 0,
-      "evidence": "Two students brought theirs on the morning of the trip",
-      "type": "mc"
-    },
-    {
-      "stem": "When did the students watch the turtle lay her eggs?",
-      "options": [
-        "In the evening",
-        "At midnight",
-        "At dawn"
-      ],
-      "answer": 1,
-      "evidence": "At midnight, we watched a giant green turtle lay her eggs",
-      "type": "mc"
-    }
-  ]
+ "id": "final-12-core-final2-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nMy name is Balqis. Last term, our geography teacher asked our class to organise a real field trip, and we chose the turtle reserve at Ras Al Jinz. Planning it taught us more than any textbook chapter.\nFirst, we needed money. The bus and the night at the reserve cost one hundred and eighty rials for the class, so we formed three teams. The food team sold sandwiches at break time, the ticket team organised a quiz evening for parents, and the poster team designed advertisements. In three weeks, we collected two hundred and ten rials.\nPart Two\nThen came the letters. Every student needed a signed permission letter from a parent, and chasing those letters was the hardest part of the whole project. Two students brought theirs on the morning of the trip.\nThe trip itself was unforgettable. At midnight, we watched a giant green turtle lay her eggs in the sand, and our guide asked us to stay completely silent. On the way home, our teacher smiled and said the turtles were not the real lesson. The real lesson was that thirty teenagers can organise anything when each person owns one small job.",
+ "passage": "Part One\nMy name is Balqis. Last term, our geography teacher asked our class to organise a real field trip, and we chose the turtle reserve at Ras Al Jinz. Planning it taught us more than any textbook chapter.\nFirst, we needed money. The bus and the night at the reserve cost one hundred and eighty rials for the class, so we formed three teams. The food team sold sandwiches at break time, the ticket team organised a quiz evening for parents, and the poster team designed advertisements. In three weeks, we collected two hundred and ten rials.\nPart Two\nThen came the letters. Every student needed a signed permission letter from a parent, and chasing those letters was the hardest part of the whole project. Two students brought theirs on the morning of the trip.\nThe trip itself was unforgettable. At midnight, we watched a giant green turtle lay her eggs in the sand, and our guide asked us to stay completely silent. On the way home, our teacher smiled and said the turtles were not the real lesson. The real lesson was that thirty teenagers can organise anything when each person owns one small job.",
+ "questions": [
+  {
+   "stem": "Where did the class go for their field trip?",
+   "answer": "Ras Al Jinz",
+   "maxWords": 3,
+   "answers": [
+    "Ras Al Jinz",
+    "the turtle reserve",
+    "the turtle reserve at Ras Al Jinz"
+   ],
+   "evidence": "we chose the turtle reserve at Ras Al Jinz",
+   "type": "short"
+  },
+  {
+   "stem": "How much money did the class collect?",
+   "answer": "two hundred and ten rials",
+   "maxWords": 5,
+   "answers": [
+    "two hundred and ten rials",
+    "210 rials",
+    "two hundred ten rials"
+   ],
+   "evidence": "we collected two hundred and ten rials",
+   "type": "short"
+  },
+  {
+   "stem": "Who was the quiz evening for?",
+   "answer": "parents",
+   "maxWords": 2,
+   "answers": [
+    "parents",
+    "the parents"
+   ],
+   "evidence": "the ticket team organised a quiz evening for parents",
+   "type": "short"
+  },
+  {
+   "stem": "Who sold sandwiches at break time?",
+   "answer": "the food team",
+   "maxWords": 3,
+   "answers": [
+    "the food team",
+    "food team"
+   ],
+   "evidence": "The food team sold sandwiches at break time",
+   "type": "short"
+  },
+  {
+   "stem": "Who signed the permission letters?",
+   "options": [
+    "The teacher",
+    "A parent",
+    "The guide"
+   ],
+   "answer": 1,
+   "evidence": "Every student needed a signed permission letter from a parent",
+   "type": "mc"
+  },
+  {
+   "stem": "What was the hardest part of the whole project?",
+   "options": [
+    "Raising the money",
+    "Finding a bus",
+    "Chasing the permission letters"
+   ],
+   "answer": 2,
+   "evidence": "chasing those letters was the hardest part of the whole project",
+   "type": "mc"
+  },
+  {
+   "stem": "When did two students bring their permission letters?",
+   "options": [
+    "On the morning of the trip",
+    "A week before the trip",
+    "Three weeks before"
+   ],
+   "answer": 0,
+   "evidence": "Two students brought theirs on the morning of the trip",
+   "type": "mc"
+  },
+  {
+   "stem": "When did the students watch the turtle lay her eggs?",
+   "options": [
+    "In the evening",
+    "At midnight",
+    "At dawn"
+   ],
+   "answer": 1,
+   "evidence": "At midnight, we watched a giant green turtle lay her eggs",
+   "type": "mc"
+  }
+ ]
 }

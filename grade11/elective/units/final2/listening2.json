@@ -43,37 +43,38 @@
    "type": "short"
   },
   {
-   "stem": "When did the speaker stop fearing the phone?",
-   "answer": "by the third week",
-   "maxWords": 5,
-   "answers": [
-    "by the third week",
-    "in the third week",
-    "the third week"
-   ],
-   "evidence": "By the third week, something changed",
-   "type": "short"
-  },
-  {
-   "stem": "How much did the job pay per hour?",
-   "answer": "three rials",
-   "maxWords": 3,
-   "answers": [
-    "three rials",
-    "3 rials",
-    "three rials an hour"
-   ],
-   "evidence": "The job paid three rials an hour",
-   "type": "short"
-  },
-  {
-   "stem": "What will the speaker study at college?",
-   "answer": "tourism",
+   "stem": "How long did the speaker work at the hotel?",
+   "answer": "six weeks",
    "maxWords": 2,
    "answers": [
-    "tourism"
+    "six weeks",
+    "for six weeks",
+    "6 weeks"
    ],
-   "evidence": "Next year I will study tourism at college",
+   "evidence": "I worked for six weeks in a big hotel in Muscat",
+   "type": "short"
+  },
+  {
+   "stem": "Which languages did the speaker use on the phone?",
+   "answer": "English and Arabic",
+   "maxWords": 3,
+   "answers": [
+    "English and Arabic",
+    "Arabic and English"
+   ],
+   "evidence": "answer the phone in English and Arabic",
+   "type": "short"
+  },
+  {
+   "stem": "What was the first week like?",
+   "answer": "terrible",
+   "maxWords": 2,
+   "answers": [
+    "terrible",
+    "it was terrible",
+    "the first week was terrible"
+   ],
+   "evidence": "The first week was terrible",
    "type": "short"
   },
   {

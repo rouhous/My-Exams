@@ -1,101 +1,101 @@
 {
-  "id": "final-12-core-final3-lst2",
-  "skill": "Listening 2",
-  "title": "Listening 2",
-  "marks": 8,
-  "script": "Part One\nMy name is Fahad. Last summer, I worked for six weeks at a desert camp near Bidiyah, and it changed how I see my own country. The camp has fifteen tents around a fire pit, and guests come from every continent to sleep under the stars.\nMy job had three parts. In the morning, I helped the cook prepare breakfast boxes for guests going on camel rides. In the afternoon, I checked the tents: water bottles full, torches working, sand swept from the doorways. In the evening, I served dinner by the fire and answered a hundred questions about Oman.\nPart Two\nThe hardest part was not the heat, as everyone expects. It was the five o'clock starts. At home I woke up at nine in the summer; at the camp, breakfast boxes were ready by half past five.\nThe best part was the questions. A visitor from Japan asked me why the desert is quiet, and I had no answer, so I just sat with him in the sand and we listened. Quiet is not empty, I told him at last. It is full of small sounds you have to slow down to hear. He wrote that sentence in his notebook.\nI came home tired and proud, and I told my little brothers: tourists fly across the world to see what is behind our house. Look at it properly.",
-  "passage": "Part One\nMy name is Fahad. Last summer, I worked for six weeks at a desert camp near Bidiyah, and it changed how I see my own country. The camp has fifteen tents around a fire pit, and guests come from every continent to sleep under the stars.\nMy job had three parts. In the morning, I helped the cook prepare breakfast boxes for guests going on camel rides. In the afternoon, I checked the tents: water bottles full, torches working, sand swept from the doorways. In the evening, I served dinner by the fire and answered a hundred questions about Oman.\nPart Two\nThe hardest part was not the heat, as everyone expects. It was the five o'clock starts. At home I woke up at nine in the summer; at the camp, breakfast boxes were ready by half past five.\nThe best part was the questions. A visitor from Japan asked me why the desert is quiet, and I had no answer, so I just sat with him in the sand and we listened. Quiet is not empty, I told him at last. It is full of small sounds you have to slow down to hear. He wrote that sentence in his notebook.\nI came home tired and proud, and I told my little brothers: tourists fly across the world to see what is behind our house. Look at it properly.",
-  "questions": [
-    {
-      "stem": "Where was the desert camp?",
-      "answer": "near Bidiyah",
-      "maxWords": 3,
-      "answers": [
-        "near Bidiyah",
-        "Bidiyah",
-        "at a desert camp near Bidiyah"
-      ],
-      "evidence": "at a desert camp near Bidiyah",
-      "type": "short"
-    },
-    {
-      "stem": "How many tents did the camp have?",
-      "answer": "fifteen",
-      "maxWords": 2,
-      "answers": [
-        "fifteen",
-        "15",
-        "fifteen tents"
-      ],
-      "evidence": "The camp has fifteen tents",
-      "type": "short"
-    },
-    {
-      "stem": "What did guests ride in the morning?",
-      "answer": "camels",
-      "maxWords": 2,
-      "answers": [
-        "camels",
-        "camel"
-      ],
-      "evidence": "guests going on camel rides",
-      "type": "short"
-    },
-    {
-      "stem": "Where was dinner served?",
-      "answer": "by the fire",
-      "maxWords": 4,
-      "answers": [
-        "by the fire",
-        "by the fire pit",
-        "near the fire"
-      ],
-      "evidence": "I served dinner by the fire",
-      "type": "short"
-    },
-    {
-      "stem": "How long did Fahad work at the desert camp?",
-      "options": [
-        "Six weeks",
-        "Six days",
-        "Six months"
-      ],
-      "answer": 0,
-      "evidence": "I worked for six weeks at a desert camp",
-      "type": "mc"
-    },
-    {
-      "stem": "What was the hardest part of the job?",
-      "options": [
-        "The heat",
-        "Not the heat",
-        "The long hours"
-      ],
-      "answer": 1,
-      "evidence": "The hardest part was not the heat",
-      "type": "mc"
-    },
-    {
-      "stem": "What time did Fahad wake up at home in the summer?",
-      "options": [
-        "At five",
-        "At seven",
-        "At nine"
-      ],
-      "answer": 2,
-      "evidence": "At home I woke up at nine in the summer",
-      "type": "mc"
-    },
-    {
-      "stem": "What did the visitor from Japan do with Fahad's sentence?",
-      "options": [
-        "He wrote it in his notebook",
-        "He recorded it",
-        "He translated it aloud"
-      ],
-      "answer": 0,
-      "evidence": "He wrote that sentence in his notebook",
-      "type": "mc"
-    }
-  ]
+ "id": "final-12-core-final3-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nMy name is Fahad. Last summer, I worked for six weeks at a desert camp near Bidiyah, and it changed how I see my own country. The camp has fifteen tents around a fire pit, and guests come from every continent to sleep under the stars.\nMy job had three parts. In the morning, I helped the cook prepare breakfast boxes for guests going on camel rides. In the afternoon, I checked the tents: water bottles full, torches working, sand swept from the doorways. In the evening, I served dinner by the fire and answered a hundred questions about Oman.\nPart Two\nThe hardest part was not the heat, as everyone expects. It was the five o'clock starts. At home I woke up at nine in the summer; at the camp, breakfast boxes were ready by half past five.\nThe best part was the questions. A visitor from Japan asked me why the desert is quiet, and I had no answer, so I just sat with him in the sand and we listened. Quiet is not empty, I told him at last. It is full of small sounds you have to slow down to hear. He wrote that sentence in his notebook.\nI came home tired and proud, and I told my little brothers: tourists fly across the world to see what is behind our house. Look at it properly.",
+ "passage": "Part One\nMy name is Fahad. Last summer, I worked for six weeks at a desert camp near Bidiyah, and it changed how I see my own country. The camp has fifteen tents around a fire pit, and guests come from every continent to sleep under the stars.\nMy job had three parts. In the morning, I helped the cook prepare breakfast boxes for guests going on camel rides. In the afternoon, I checked the tents: water bottles full, torches working, sand swept from the doorways. In the evening, I served dinner by the fire and answered a hundred questions about Oman.\nPart Two\nThe hardest part was not the heat, as everyone expects. It was the five o'clock starts. At home I woke up at nine in the summer; at the camp, breakfast boxes were ready by half past five.\nThe best part was the questions. A visitor from Japan asked me why the desert is quiet, and I had no answer, so I just sat with him in the sand and we listened. Quiet is not empty, I told him at last. It is full of small sounds you have to slow down to hear. He wrote that sentence in his notebook.\nI came home tired and proud, and I told my little brothers: tourists fly across the world to see what is behind our house. Look at it properly.",
+ "questions": [
+  {
+   "stem": "Where was the desert camp?",
+   "answer": "near Bidiyah",
+   "maxWords": 3,
+   "answers": [
+    "near Bidiyah",
+    "Bidiyah",
+    "at a desert camp near Bidiyah"
+   ],
+   "evidence": "at a desert camp near Bidiyah",
+   "type": "short"
+  },
+  {
+   "stem": "How many tents did the camp have?",
+   "answer": "fifteen",
+   "maxWords": 2,
+   "answers": [
+    "fifteen",
+    "15",
+    "fifteen tents"
+   ],
+   "evidence": "The camp has fifteen tents",
+   "type": "short"
+  },
+  {
+   "stem": "What did guests ride in the morning?",
+   "answer": "camels",
+   "maxWords": 2,
+   "answers": [
+    "camels",
+    "camel"
+   ],
+   "evidence": "guests going on camel rides",
+   "type": "short"
+  },
+  {
+   "stem": "Where was dinner served?",
+   "answer": "by the fire",
+   "maxWords": 4,
+   "answers": [
+    "by the fire",
+    "by the fire pit",
+    "near the fire"
+   ],
+   "evidence": "I served dinner by the fire",
+   "type": "short"
+  },
+  {
+   "stem": "What time were the breakfast boxes ready at the camp?",
+   "options": [
+    "Nine o'clock",
+    "Half past five",
+    "Half past seven"
+   ],
+   "answer": 1,
+   "evidence": "breakfast boxes were ready by half past five",
+   "type": "mc"
+  },
+  {
+   "stem": "What was the hardest part of the job?",
+   "options": [
+    "The heat",
+    "Not the heat",
+    "The long hours"
+   ],
+   "answer": 1,
+   "evidence": "The hardest part was not the heat",
+   "type": "mc"
+  },
+  {
+   "stem": "What time did Fahad wake up at home in the summer?",
+   "options": [
+    "At five",
+    "At seven",
+    "At nine"
+   ],
+   "answer": 2,
+   "evidence": "At home I woke up at nine in the summer",
+   "type": "mc"
+  },
+  {
+   "stem": "What did the visitor from Japan do with Fahad's sentence?",
+   "options": [
+    "He wrote it in his notebook",
+    "He recorded it",
+    "He translated it aloud"
+   ],
+   "answer": 0,
+   "evidence": "He wrote that sentence in his notebook",
+   "type": "mc"
+  }
+ ]
 }

@@ -40,23 +40,24 @@
    "type": "short"
   },
   {
-   "stem": "Where did the students plant the trees?",
-   "answer": "behind the sports field",
-   "maxWords": 4,
+   "stem": "What did Mr Salim's class open instead of switching on the lights?",
+   "answer": "the curtains",
+   "maxWords": 2,
    "answers": [
-    "behind the sports field"
+    "the curtains",
+    "curtains"
    ],
-   "evidence": "planted ghaf trees behind the sports field",
+   "evidence": "to open the curtains instead of switching on the lights",
    "type": "short"
   },
   {
-   "stem": "The screens in the computer room were switched off at lunchtime.",
+   "stem": "The ghaf tree needs a lot of water.",
    "options": [
     "True",
     "False"
    ],
    "answer": 1,
-   "evidence": "the screens were never switched off at lunchtime.",
+   "evidence": "We chose the ghaf because it needs very little water",
    "type": "tf"
   },
   {

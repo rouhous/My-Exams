@@ -1,98 +1,99 @@
 {
-  "id": "final-12-core-lst2",
-  "skill": "Listening 2",
-  "title": "Listening 2",
-  "marks": 8,
-  "script": "Part One\nMy name is Mariam. Last month, our class organised a Consumer Rights Day at school, and it taught us more about shopping than twelve years of buying things ever did.\nThe idea began with a bad purchase. Our classmate Bilal bought expensive headphones online, and they stopped working after two days. The shop refused to refund them. Bilal felt helpless, so our teacher suggested we learn what the law actually says.\nWe invited an inspector from the Consumer Protection Authority, and her talk shocked us. We learned that every buyer has the right to a clear receipt, that shops must show prices including tax, and that a damaged product can be returned within fifteen days. The inspector also explained that advertisements must not lie: if a poster says \"half price\", the product really was sold at the full price before.\nPart Two\nAfter the talk, we built a \"complaint clinic\" in the school hall. Students brought real problems: a phone with a cracked screen, a football that lost its air in a week, a jacket whose zip broke immediately. We helped them write polite but firm complaint letters, and we practised the conversations they needed in shops.\nThe results surprised everyone. The phone was repaired for free. The football was replaced. The jacket was refunded. Only one shop refused to answer, and the Authority promised to contact it.\nOur head teacher now wants every grade to learn these rights. Bilal says the day changed him forever. \"I used to think complaining was rude,\" he told us. \"Now I know that accepting bad service is worse.\" As for his headphones, the shop sent him new ones, and an apology.",
-  "passage": "Part One\nMy name is Mariam. Last month, our class organised a Consumer Rights Day at school, and it taught us more about shopping than twelve years of buying things ever did.\nThe idea began with a bad purchase. Our classmate Bilal bought expensive headphones online, and they stopped working after two days. The shop refused to refund them. Bilal felt helpless, so our teacher suggested we learn what the law actually says.\nWe invited an inspector from the Consumer Protection Authority, and her talk shocked us. We learned that every buyer has the right to a clear receipt, that shops must show prices including tax, and that a damaged product can be returned within fifteen days. The inspector also explained that advertisements must not lie: if a poster says \"half price\", the product really was sold at the full price before.\nPart Two\nAfter the talk, we built a \"complaint clinic\" in the school hall. Students brought real problems: a phone with a cracked screen, a football that lost its air in a week, a jacket whose zip broke immediately. We helped them write polite but firm complaint letters, and we practised the conversations they needed in shops.\nThe results surprised everyone. The phone was repaired for free. The football was replaced. The jacket was refunded. Only one shop refused to answer, and the Authority promised to contact it.\nOur head teacher now wants every grade to learn these rights. Bilal says the day changed him forever. \"I used to think complaining was rude,\" he told us. \"Now I know that accepting bad service is worse.\" As for his headphones, the shop sent him new ones, and an apology.",
-  "questions": [
-    {
-      "stem": "What did Bilal buy online?",
-      "answer": "headphones",
-      "maxWords": 3,
-      "answers": [
-        "headphones",
-        "expensive headphones"
-      ],
-      "evidence": "Our classmate Bilal bought expensive headphones online",
-      "type": "short"
-    },
-    {
-      "stem": "Who did the class invite to speak?",
-      "answer": "an inspector",
-      "maxWords": 4,
-      "answers": [
-        "an inspector",
-        "an inspector from the Consumer Protection Authority"
-      ],
-      "evidence": "We invited an inspector from the Consumer Protection Authority",
-      "type": "short"
-    },
-    {
-      "stem": "Within how many days can a damaged product be returned?",
-      "answer": "fifteen days",
-      "maxWords": 3,
-      "answers": [
-        "fifteen days",
-        "15 days"
-      ],
-      "evidence": "a damaged product can be returned within fifteen days",
-      "type": "short"
-    },
-    {
-      "stem": "Where was the complaint clinic?",
-      "answer": "in the school hall",
-      "maxWords": 4,
-      "answers": [
-        "in the school hall",
-        "the school hall"
-      ],
-      "evidence": "we built a \"complaint clinic\" in the school hall",
-      "type": "short"
-    },
-    {
-      "stem": "When did Bilal's headphones stop working?",
-      "options": [
-        "After a week",
-        "After two days",
-        "After a month"
-      ],
-      "answer": 1,
-      "evidence": "they stopped working after two days",
-      "type": "mc"
-    },
-    {
-      "stem": "What must shops show?",
-      "options": [
-        "Prices including tax",
-        "Prices without tax",
-        "Only discounts"
-      ],
-      "answer": 0,
-      "evidence": "shops must show prices including tax",
-      "type": "mc"
-    },
-    {
-      "stem": "What did one shop do?",
-      "options": [
-        "It solved the problem",
-        "It gave a refund",
-        "It refused to answer"
-      ],
-      "answer": 2,
-      "evidence": "Only one shop refused to answer",
-      "type": "mc"
-    },
-    {
-      "stem": "What does the head teacher want now?",
-      "options": [
-        "Every grade to learn consumer rights",
-        "Only Grade Twelve to learn them",
-        "Shops to visit the school"
-      ],
-      "answer": 0,
-      "evidence": "Our head teacher now wants every grade to learn these rights.",
-      "type": "mc"
-    }
-  ]
+ "id": "final-12-core-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 8,
+ "script": "Part One\nMy name is Mariam. Last month, our class organised a Consumer Rights Day at school, and it taught us more about shopping than twelve years of buying things ever did.\nThe idea began with a bad purchase. Our classmate Bilal bought expensive headphones online, and they stopped working after two days. The shop refused to refund them. Bilal felt helpless, so our teacher suggested we learn what the law actually says.\nWe invited an inspector from the Consumer Protection Authority, and her talk shocked us. We learned that every buyer has the right to a clear receipt, that shops must show prices including tax, and that a damaged product can be returned within fifteen days. The inspector also explained that advertisements must not lie: if a poster says \"half price\", the product really was sold at the full price before.\nPart Two\nAfter the talk, we built a \"complaint clinic\" in the school hall. Students brought real problems: a phone with a cracked screen, a football that lost its air in a week, a jacket whose zip broke immediately. We helped them write polite but firm complaint letters, and we practised the conversations they needed in shops.\nThe results surprised everyone. The phone was repaired for free. The football was replaced. The jacket was refunded. Only one shop refused to answer, and the Authority promised to contact it.\nOur head teacher now wants every grade to learn these rights. Bilal says the day changed him forever. \"I used to think complaining was rude,\" he told us. \"Now I know that accepting bad service is worse.\" As for his headphones, the shop sent him new ones, and an apology.",
+ "passage": "Part One\nMy name is Mariam. Last month, our class organised a Consumer Rights Day at school, and it taught us more about shopping than twelve years of buying things ever did.\nThe idea began with a bad purchase. Our classmate Bilal bought expensive headphones online, and they stopped working after two days. The shop refused to refund them. Bilal felt helpless, so our teacher suggested we learn what the law actually says.\nWe invited an inspector from the Consumer Protection Authority, and her talk shocked us. We learned that every buyer has the right to a clear receipt, that shops must show prices including tax, and that a damaged product can be returned within fifteen days. The inspector also explained that advertisements must not lie: if a poster says \"half price\", the product really was sold at the full price before.\nPart Two\nAfter the talk, we built a \"complaint clinic\" in the school hall. Students brought real problems: a phone with a cracked screen, a football that lost its air in a week, a jacket whose zip broke immediately. We helped them write polite but firm complaint letters, and we practised the conversations they needed in shops.\nThe results surprised everyone. The phone was repaired for free. The football was replaced. The jacket was refunded. Only one shop refused to answer, and the Authority promised to contact it.\nOur head teacher now wants every grade to learn these rights. Bilal says the day changed him forever. \"I used to think complaining was rude,\" he told us. \"Now I know that accepting bad service is worse.\" As for his headphones, the shop sent him new ones, and an apology.",
+ "questions": [
+  {
+   "stem": "What did Bilal buy online?",
+   "answer": "headphones",
+   "maxWords": 3,
+   "answers": [
+    "headphones",
+    "expensive headphones"
+   ],
+   "evidence": "Our classmate Bilal bought expensive headphones online",
+   "type": "short"
+  },
+  {
+   "stem": "Who did the class invite to speak?",
+   "answer": "an inspector",
+   "maxWords": 4,
+   "answers": [
+    "an inspector",
+    "an inspector from the Consumer Protection Authority"
+   ],
+   "evidence": "We invited an inspector from the Consumer Protection Authority",
+   "type": "short"
+  },
+  {
+   "stem": "Within how many days can a damaged product be returned?",
+   "answer": "fifteen days",
+   "maxWords": 3,
+   "answers": [
+    "fifteen days",
+    "15 days"
+   ],
+   "evidence": "a damaged product can be returned within fifteen days",
+   "type": "short"
+  },
+  {
+   "stem": "What must advertisements not do?",
+   "answer": "lie",
+   "maxWords": 2,
+   "answers": [
+    "lie",
+    "tell lies",
+    "not lie"
+   ],
+   "evidence": "advertisements must not lie",
+   "type": "short"
+  },
+  {
+   "stem": "What happened to the phone with a cracked screen?",
+   "options": [
+    "It was refunded",
+    "It was replaced",
+    "It was repaired for free"
+   ],
+   "answer": 2,
+   "evidence": "The phone was repaired for free.",
+   "type": "mc"
+  },
+  {
+   "stem": "What happened to the football?",
+   "options": [
+    "It was replaced",
+    "It was repaired for free",
+    "It was thrown away"
+   ],
+   "answer": 0,
+   "evidence": "The football was replaced.",
+   "type": "mc"
+  },
+  {
+   "stem": "What did one shop do?",
+   "options": [
+    "It solved the problem",
+    "It gave a refund",
+    "It refused to answer"
+   ],
+   "answer": 2,
+   "evidence": "Only one shop refused to answer",
+   "type": "mc"
+  },
+  {
+   "stem": "What does the head teacher want now?",
+   "options": [
+    "Every grade to learn consumer rights",
+    "Only Grade Twelve to learn them",
+    "Shops to visit the school"
+   ],
+   "answer": 0,
+   "evidence": "Our head teacher now wants every grade to learn these rights.",
+   "type": "mc"
+  }
+ ]
 }
