@@ -26,6 +26,14 @@
 .zu dd{margin:0 0 4px;color:#333}
 .zu ol small{display:block;color:#2e7d32}
 .zi{background:#eef6f7;border-radius:10px;padding:8px 12px}
+.zbk{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.zbc{flex:1 1 260px;display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.zbc img{width:74px;height:auto;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.zbt{display:flex;flex-direction:column;gap:4px}
+.zbt b{color:#0f4c55;font-size:1.02em}
+.zbt small{color:#5c6f72}
+.zrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;margin:0 0 8px;background:#f6fafb;border:1px solid #dfeaea;border-radius:12px;text-decoration:none;color:inherit}
+.zrow .p{color:#1f7a80;white-space:nowrap;font-size:.9em}
 </style>
 </head>
 <body class="om-shell jz" data-back="subject.html">
@@ -34,27 +42,43 @@
 <main class="om-content"><div id="app"></div></main>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zsum.js"></script>
+<script src="./shared/zunits.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
 var g=Q('grade'),n=Q('subject');
 var d=(ZSUM[g]||{})[n]||{};
 var sems=Object.keys(d).sort();
+var ZU=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
+var sn={'1':'الفصل الدراسي الأول','2':'الفصل الدراسي الثاني'};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 document.querySelector('.om-hero h1').textContent='ملخصات '+n;
 document.querySelector('.om-hero p').textContent=GN[g]||'';
 document.title='ملخصات '+n+' | جاهز للاختبار';
 var app=document.getElementById('app');
-if(!sems.length){app.innerHTML='<p>الملخصات قيد الإعداد لهذه المادة.</p>';}
+function booksHtml(){
+  if(!ZU||!ZU.units||!ZU.units.length)return '';
+  var term=ZU.term||'1';
+  var base='https://ict.moe.gov.om/book/PDF/'+g+'/'+ZU.book+'/';
+  var h='<div class="zbk"><div class="zbc"><img loading="lazy" src="'+base+'files/mobile/1.jpg" alt="غلاف '+esc(n)+'"><div class="zbt"><b>'+esc(n)+'</b><small>'+(sn[term]||'')+' · كتاب الوزارة</small></div></div></div>';
+  h+='<div class="zu"><h3>وحدات '+(sn[term]||'')+'</h3><p class="hint">ملخص كل وحدة وأهم نقاطها وشرح دروسها صفحة صفحة.</p>';
+  h+=ZU.units.map(function(u){
+    return '<a class="zrow" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+'"><span>الوحدة '+u.u+' · '+esc(u.t)+'</span><span class="p">'+(u.lessons?u.lessons.length:0)+' دروس ›</span></a>';
+  }).join('');
+  h+='</div>';
+  return h;
+}
+var bhtml=booksHtml();
+if(!sems.length){app.innerHTML=bhtml||'<p>الملخصات قيد الإعداد لهذه المادة.</p>';}
 else{
-  var sn={'1':'الفصل الدراسي الأول','2':'الفصل الدراسي الثاني'};
   var bar='';
   if(sems.length>1){bar='<div class="zsem">'+sems.map(function(s){return '<button data-s="'+s+'">'+sn[s]+'</button>'}).join('')+'</div>'}
-  app.innerHTML=bar+'<div id="zlist"></div>';
-  function show(s){
+  app.innerHTML=bhtml+bar+'<div id="zlist"></div>';
+  var show=function(s){
     document.querySelectorAll('.zsem button').forEach(function(b){b.classList.toggle('on',b.dataset.s===s)});
     document.getElementById('zlist').innerHTML=d[s].map(function(u){return '<details class="zu"><summary>'+u.t+'</summary>'+u.h+'</details>'}).join('');
-    var f=document.querySelector('.zu');if(f)f.open=true;
-  }
+    var f=document.querySelector('#zlist .zu');if(f)f.open=true;
+  };
   document.querySelectorAll('.zsem button').forEach(function(b){b.onclick=function(){show(b.dataset.s)}});
   show(sems[0]);
 }
