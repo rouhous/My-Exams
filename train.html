@@ -12,29 +12,38 @@
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
 <style>
-#app{padding-bottom:104px}
-.zu{background:#fff;border-radius:14px;padding:12px 16px;margin:0 0 12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-.zu h3{margin:0 0 8px;color:#0f4c55;font-size:1.08em}
+#app{padding-bottom:110px}
+.zu{background:#fff;border-radius:16px;padding:14px 16px;margin:0 0 12px;box-shadow:0 2px 8px rgba(15,76,85,.07);border:1px solid #eef2f1}
+.zu h3{margin:0 0 10px;color:#0f4c55;font-size:1.08em;display:flex;align-items:center;gap:8px}
 .zu .hint{color:#666;font-size:.9em;margin:0 0 10px}
+.zgs{background:linear-gradient(180deg,#f1f8f7,#eaf4f2);border-inline-start:5px solid #1f7a80;border-radius:12px;padding:12px 14px;line-height:1.95;margin:0 0 6px;font-size:.97em;color:#20393c}
 .zles{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #eee;font-size:.98em;text-decoration:none;color:inherit}
 .zles:last-of-type{border-bottom:0}
 .zles span.p{color:#0f4c55;font-weight:700;white-space:nowrap}
-.zles .go{color:#1f7a80;font-size:.9em}
-.zgs{background:#f2f7f6;border-inline-start:4px solid #0f4c55;border-radius:10px;padding:10px 12px;line-height:1.9;margin:0 0 10px}
-.zs{border-top:1px solid #eee;padding:8px 0}
-.zs summary{cursor:pointer;color:#0f4c55;font-weight:700;font-size:.98em}
-.zs summary small{color:#777;font-weight:400}
-.zs p{margin:6px 0 0;line-height:1.9;font-size:.96em}
+.lcard{border:1px solid #e8eeee;border-radius:14px;margin:0 0 12px;overflow:hidden;background:#fff}
+.lcard .lh{background:linear-gradient(90deg,#0f4c55,#1f7a80);color:#fff;padding:9px 12px;font-weight:700;font-size:.97em;display:flex;justify-content:space-between;gap:8px}
+.lcard .lh small{opacity:.85;font-weight:400}
+.lcard .lb{padding:10px 12px;line-height:1.9;font-size:.95em;color:#243b3e}
+.lcard .lb img{width:100%;max-width:260px;border-radius:10px;display:block;margin:10px auto 2px;border:1px solid #e3e9e8}
+.lcard .lb .cap{text-align:center;color:#7a8b8a;font-size:.82em;margin-top:4px}
+.lcard .lb a.open{display:inline-block;margin-top:8px;color:#1f7a80;font-size:.9em;text-decoration:none}
 .zpt{list-style:none;margin:0;padding:0}
-.zpt li{position:relative;padding:7px 18px 7px 0;line-height:1.85;font-size:.96em;border-bottom:1px solid #f0f0f0}
+.zpt li{position:relative;padding:8px 22px 8px 0;line-height:1.9;font-size:.96em;border-bottom:1px dashed #eef2f1}
 .zpt li:last-child{border-bottom:0}
-.zpt li:before{content:"◆";position:absolute;right:0;color:#c9a227;font-size:.8em;top:10px}
-.zq{margin:12px 0;padding:10px 12px;background:#f7f8f7;border-radius:10px;line-height:1.8}
+.zpt li:before{content:"◆";position:absolute;right:2px;color:#c9a227;font-size:.8em;top:11px}
+.zq{margin:10px 0;padding:11px 13px;background:#f6faf9;border-radius:12px;line-height:1.85;border:1px solid #e8f0ef}
 .zq b{color:#0f4c55}
 .zq details{margin-top:6px}
-.zq summary{cursor:pointer;color:#1f7a80;font-size:.95em}
+.zq summary{cursor:pointer;color:#1f7a80;font-size:.95em;font-weight:600}
 .zq .pgnote{color:#777;font-size:.9em;margin-top:6px}
-.zu .om-btn{display:block;text-align:center;margin-top:12px}
+.om-btn{display:block;text-align:center;margin-top:12px}
+.om-btn.gold{background:#c9a227;color:#fff}
+.ugrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ugrid a{display:block;background:#fff;border:1px solid #e3e9e8;border-radius:14px;padding:12px 10px;text-decoration:none;color:inherit;text-align:center;box-shadow:0 1px 4px rgba(15,76,85,.06)}
+.ugrid a .ic{display:inline-flex;width:38px;height:38px;border-radius:11px;background:#0f4c55;color:#fff;align-items:center;justify-content:center;font-size:1.05em;margin-bottom:6px}
+.ugrid a b{display:block;font-size:.95em;color:#0f4c55;line-height:1.5}
+.ugrid a small{display:block;color:#7a8b8a;font-size:.8em;margin-top:3px}
+.ugrid a.on{outline:2px solid #1f7a80}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
 .chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:#0f4c55;text-decoration:none;font-size:.9em;white-space:nowrap}
 .chips a.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
@@ -57,15 +66,16 @@ if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
 var unit=subj.units.filter(function(x){return x.u===u})[0]||subj.units[0];
 var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';
+var IMG='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/files/mobile/';
 document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
 document.title=n+' — '+unit.t+' | جاهز للاختبار';
 var h='';
-h+='<div class="chips">'+subj.units.map(function(x){return '<a class="'+(x.u===unit.u?'on':'')+'" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+'">الوحدة '+x.u+'</a>'}).join('')+'</div>';
+h+='<div class="zu"><h3>🗂️ اختبارات الوحدة</h3><div class="ugrid">'+subj.units.map(function(x){return '<a class="'+(x.u===unit.u?'on':'')+'" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+'"><span class="ic">'+x.u+'</span><b>الوحدة '+x.u+'</b><small>'+esc(x.t)+'</small></a>'}).join('')+'</div></div>';
 if(unit.q&&unit.q.length){
- h+=unit.q.map(function(b){return '<div class="zu"><details open><summary style="font-weight:700;color:#0f4c55;cursor:pointer">أسئلة '+esc(b.t)+' <small style="color:#777">(ص '+b.p+')</small></summary>'+b.qs.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+(q[1]?'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details>':'<div class="pgnote">الإجابة في الكتاب ص '+b.p+' (الشكل)</div>')+'</div>'}).join('')+'</details></div>'}).join('');
-}else{h+='<div class="zu"><p>لا توجد أسئلة منشورة لهذه الوحدة بعد.</p></div>'}
-h+='<div class="zu"><a class="om-btn" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'">ملخص الوحدة وأهم نقاطها</a></div>';
+ h+='<div class="zu"><h3>✏️ أسئلة الوحدة '+unit.u+'</h3><p class="hint">اضغط الإجابة لتظهر.</p>'+unit.q.map(function(b){return '<div class="lcard"><div class="lh"><span>'+esc(b.t)+'</span><small>ص '+b.p+'</small></div><div class="lb">'+b.qs.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+(q[1]?'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details>':'<div class="pgnote">الإجابة في الكتاب ص '+b.p+' (الشكل)</div>')+'</div>'}).join('')+'</div></div>'}).join('')+'</div>';
+}
+h+='<div class="zu"><h3>📘 المراجعة</h3><p class="hint">ملخص الوحدة وأهم نقاطها وشرح الدروس.</p><a class="om-btn" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'">ملخص الوحدة '+unit.u+'</a></div>';
 
 document.getElementById('app').innerHTML=h;
 }

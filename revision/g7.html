@@ -1,41 +1,68 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revision · الصف السابع</title><meta name="theme-color" content="#0f4c55"><link rel="stylesheet" href="style.css?v=5"><style>:root{--c:#0f4c55;--c2:#1f7a80}
 .wrapx{padding:10px 12px 0}
-.tabs{display:flex;gap:8px;margin:0 0 12px}
-.tabs button{flex:1;padding:11px 8px;border-radius:12px;border:1px solid #dfe6e5;background:#fff;color:#0f4c55;font:inherit;font-weight:700;cursor:pointer}
-.tabs button.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
-.sec{background:#fff;border-radius:14px;padding:12px 14px;margin:0 0 12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-.sec h3{margin:0 0 4px;color:#0f4c55;font-size:1.02em}
-.sec p.subj{margin:0 0 6px;color:#777;font-size:.9em}
-.sec a.u{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #eee;text-decoration:none;color:inherit;font-size:.97em}
-.sec a.u:last-child{border-bottom:0}
-.sec a.u small{color:#777}
-.sec a.u .go{color:#1f7a80}
-.sec a.eng{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #eee;text-decoration:none;color:inherit}
-.empty{color:#777;font-size:.92em;padding:6px 0}
+h2.sec-t{font-size:1em;color:#0f4c55;margin:4px 2px 10px}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.sgrid a{display:block;background:#fff;border:1px solid #e3e9e8;border-radius:14px;padding:12px 10px;text-decoration:none;color:inherit;text-align:center;box-shadow:0 1px 4px rgba(15,76,85,.06)}
+.sgrid a .ic{display:inline-flex;width:40px;height:40px;border-radius:12px;background:#0f4c55;color:#fff;align-items:center;justify-content:center;font-size:1.1em;margin-bottom:6px}
+.sgrid a b{display:block;font-size:.96em;color:#0f4c55}
+.sgrid a small{display:block;color:#7a8b8a;font-size:.8em;margin-top:3px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.cgrid a{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e3e9e8;border-radius:14px;padding:8px;text-align:center;box-shadow:0 1px 4px rgba(15,76,85,.06)}
+.cgrid a img{width:100%;border-radius:10px;display:block}
+.cgrid a b{display:block;margin-top:6px;font-size:.95em;color:#0f4c55}
+.ulist{background:#fff;border:1px solid #e3e9e8;border-radius:14px;padding:4px 14px;box-shadow:0 1px 4px rgba(15,76,85,.06);margin-bottom:14px}
+.ulist a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid #eef2f1;text-decoration:none;color:inherit;font-size:.97em}
+.ulist a:last-child{border-bottom:0}
+.ulist a .go{color:#1f7a80}
+.back2{display:inline-block;margin:0 0 10px;color:#1f7a80;text-decoration:none;font-size:.9em}
+.empty{background:#fff;border:1px dashed #dfe6e5;border-radius:14px;padding:14px;color:#7a8b8a;font-size:.92em;text-align:center}
 </style></head><body><div class="wrap idx" style="padding:0"><div class="topbar"><a class="back" href="../grade-skills.html?grade=7" onclick="if(history.length>1){history.back();return false}">‹ رجوع</a><a class="back" href="../index.html" style="margin-inline-start:8px">الرئيسية</a><span class="ttl">📚 الصف السابع</span></div>
-<div class="wrapx"><div class="tabs"><button id="t1" class="on" onclick="jzTerm('1')">الفصل الأول</button><button id="t2" onclick="jzTerm('2')">الفصل الثاني</button></div>
-<div id="pane1"></div><div id="pane2" style="display:none"></div></div>
+<div class="wrapx"><div id="view"></div></div>
 <div class="foot">المراجعة الذكية · جاهز للاختبار</div></div>
 <script src="../shared/zunits.js"></script>
 <script>
-var ENG={ '1':[['v71.html','الكتاب كامل · Team Together Oman 7']], '2':[['v72.html','الكتاب كامل · Team Together Oman 7']] };
-function jzTerm(t){document.getElementById('t1').className=(t==='1'?'on':'');document.getElementById('t2').className=(t==='2'?'on':'');document.getElementById('pane1').style.display=(t==='1'?'':'none');document.getElementById('pane2').style.display=(t==='2'?'':'none')}
-function jzBuild(){
- var d=(typeof ZUNITS!=='undefined'&&ZUNITS[7])?ZUNITS[7]:{};
- ['1','2'].forEach(function(t){
-  var h='';
-  for(var s in d){ if(!d.hasOwnProperty(s))continue; if((d[s].term||'1')!==t)continue;
-   var us=d[s].units||[]; if(!us.length)continue;
-   h+='<div class="sec"><h3>'+s+'</h3><p class="subj">'+us.length+' وحدات · '+us[0].t+'</p>';
-   us.forEach(function(x){h+='<a class="u" href="../unit.html?grade=7&subject='+encodeURIComponent(s)+'&unit='+x.u+'"><span>الوحدة '+x.u+': '+x.t+'</span><span class="go">›</span></a>'});
-   h+='</div>';
-  }
-  var en=ENG[t]||[];
-  if(en.length){h+='<div class="sec"><h3>اللغة الإنجليزية</h3>';en.forEach(function(e){h+='<a class="eng" href="'+e[0]+'"><span>'+e[1]+'</span><span class="go">›</span></a>'});h+='</div>'}
-  if(!h)h='<div class="sec"><p class="empty">لا توجد مراجعة منشورة لهذا الفصل بعد.</p></div>';
-  document.getElementById('pane'+t).innerHTML=h;
- });
+var G=7;
+var SB='https://ict.moe.gov.om/book/PDF/7/';
+var SUBJ={
+ 'العلوم':{icon:'🔬',sub:'وحدات الكتاب وملخصاتها',terms:[
+   {t:1,cover:SB+'cls7_Science_talib_p1/files/mobile/1.jpg',book:'cls7_Science_talib_p1'},
+   {t:2,cover:SB+'cls7_P2_ScienceStudent/files/mobile/1.jpg',book:'cls7_P2_ScienceStudent'}]},
+ 'اللغة الإنجليزية':{icon:'🌍',sub:'مراجعة الكتاب كاملاً',terms:[
+   {t:1,cover:'img/g7s1-2.jpg',href:'v71.html'},
+   {t:2,cover:'img/g7s2-2.jpg',href:'v72.html'}]}
+};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function qs(){var p=new URLSearchParams(location.search);return {s:p.get('s')||'',t:p.get('t')||''}}
+function unitsOf(s,t){
+ var d=(typeof ZUNITS!=='undefined'&&ZUNITS[G]&&ZUNITS[G][s])?ZUNITS[G][s]:null;
+ if(!d)return [];
+ return (d.units||[]).filter(function(x){return (d.term||'1')===String(t)});
 }
-jzBuild();
+function draw(){
+ var q=qs(),v=document.getElementById('view'),h='';
+ if(!q.s){
+  h+='<h2 class="sec-t">المواد</h2><div class="sgrid">';
+  for(var k in SUBJ){h+='<a href="?s='+encodeURIComponent(k)+'"><span class="ic">'+SUBJ[k].icon+'</span><b>'+k+'</b><small>'+SUBJ[k].sub+'</small></a>'}
+  h+='</div>';
+ } else if(!q.t){
+  var S=SUBJ[q.s];
+  h+='<a class="back2" href="?">‹ كل المواد</a><h2 class="sec-t">'+q.s+' · الفصلان</h2><div class="cgrid">';
+  (S?S.terms:[]).forEach(function(t){
+   var href=t.href?t.href:('?s='+encodeURIComponent(q.s)+'&t='+t.t);
+   h+='<a href="'+href+'"><img loading="lazy" src="'+t.cover+'" alt="غلاف الكتاب"><b>الفصل '+(t.t===1?'الأول':'الثاني')+'</b></a>';
+  });
+  h+='</div>';
+ } else {
+  var us=unitsOf(q.s,q.t);
+  h+='<a class="back2" href="?s='+encodeURIComponent(q.s)+'">‹ الفصلان</a><h2 class="sec-t">'+q.s+' · الفصل '+(q.t==='1'?'الأول':'الثاني')+'</h2>';
+  if(us.length){
+   h+='<div class="ulist">'+us.map(function(x){return '<a href="../unit.html?grade='+G+'&subject='+encodeURIComponent(q.s)+'&unit='+x.u+'"><span>الوحدة '+x.u+': '+esc(x.t)+'</span><span class="go">›</span></a>'}).join('')+'</div>';
+  } else {
+   h+='<div class="empty">لم تُنشر وحدات هذا الفصل بعد.</div>';
+  }
+ }
+ v.innerHTML=h;
+}
+draw();
 </script>
 <script src="app.js"></script></body></html>
