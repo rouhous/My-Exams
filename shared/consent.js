@@ -96,4 +96,21 @@
     aiOn: aiOn, accepted: accepted, setAi: setAi, setPriv: setPriv,
     open: function () { showScreen(true); }, paint: paint, offBlock: offBlock, TXT: TXT, KEY: KEY
   };
+
+  /* Hard stop at the send: no writing text leaves the device while the AI consent is off,
+     whatever button or script asks for it. */
+  try {
+    var _fetch = w.fetch;
+    if (_fetch && !_fetch.__mexGuarded) {
+      var _guarded = function (u, o) {
+        var url = typeof u === 'string' ? u : (u && u.url) || '';
+        if (/mej-writing-ai/.test(url) && !aiOn()) {
+          return Promise.resolve(new Response(JSON.stringify({ ok: false, message: 'consent_off' }), { status: 403, headers: { 'Content-Type': 'application/json' } }));
+        }
+        return _fetch.apply(w, arguments);
+      };
+      _guarded.__mexGuarded = true;
+      w.fetch = _guarded;
+    }
+  } catch (e) {}
 })(window, document);
