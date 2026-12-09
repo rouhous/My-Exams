@@ -28,6 +28,12 @@
     const a = activeIdx();
     nav.innerHTML = items.map((it, i) => '<a href="' + root + it[0] + '"' + (i === a ? ' class="on"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + icon[it[2]] + '</svg>' + it[1] + '</a>').join('');
     document.body.appendChild(nav); document.body.classList.add('jz-has-bn');
+    if (!document.querySelector('.jz-consent-link')) {
+      const cl = document.createElement('a'); cl.className = 'jz-consent-link'; cl.href = '#'; cl.textContent = 'الإعدادات';
+      cl.style.cssText = 'position:fixed;bottom:64px;inset-inline-end:10px;z-index:60;background:#0b6348;color:#fff;border-radius:14px;padding:6px 12px;font:700 12px system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18)';
+      cl.addEventListener('click', e => { e.preventDefault(); if (window.MexConsent) window.MexConsent.open(); });
+      document.body.appendChild(cl);
+    }
     const ptop = document.querySelector('.om-top');
     if (ptop && !ptop.querySelector('.jz-priv')) { const pl = document.createElement('a'); pl.className = 'jz-priv'; pl.href = 'https://rouhous.github.io/privacy.html'; pl.textContent = 'الخصوصية';
       pl.style.cssText = 'margin-inline-start:8px;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap'; ptop.appendChild(pl); }
