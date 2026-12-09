@@ -132,6 +132,7 @@ function electSheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     let a = secHeader('Writing ' + wnum, sec.marks);
     a += (key === 'wrt2' && sec.tasks) ? twoMinstr(sec) : '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
     a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+    a += '<div class="wai-note" dir="rtl">تنبيه: عند تسليم الاختبار يُرسل نص الكتابة إلى خدمة ذكاء اصطناعي للمراجعة التدريبية فقط. لا تُدخل بيانات شخصية.</div>';
     if (sec.chart && window.MyExamsCharts) a += '<div class="mchart">' + window.MyExamsCharts.render(sec.chart) + '</div>';
     a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
     a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 6 : 6);
@@ -228,6 +229,7 @@ function g10SheetsFor(cfg, key, sec, st, questions, sheets, nextNo, full) {
     } else {
       a += (key === 'wrt2' && sec.tasks) ? twoMinstr(sec) : '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
       a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+    a += '<div class="wai-note" dir="rtl">تنبيه: عند تسليم الاختبار يُرسل نص الكتابة إلى خدمة ذكاء اصطناعي للمراجعة التدريبية فقط. لا تُدخل بيانات شخصية.</div>';
     }
     a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
     a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 8 : 8);
@@ -2777,6 +2779,7 @@ function buildSheets(cfg, selected, questions) {
       } else {
         a += (key === 'wrt2' && sec.tasks) ? twoMinstr(sec) : '<div class="minstr">Complete the following task. Write at least <b>' + sec.minWords + ' words</b>.</div>';
         a += (key === 'wrt2' && sec.tasks) ? twoPrompt(sec, 0) : '<div class="wprompt">' + esc(sec.prompt) + '</div>';
+    a += '<div class="wai-note" dir="rtl">تنبيه: عند تسليم الاختبار يُرسل نص الكتابة إلى خدمة ذكاء اصطناعي للمراجعة التدريبية فقط. لا تُدخل بيانات شخصية.</div>';
       }
       a += '<div class="wguid">Your writing should be <b>clear</b> and <b>well-organised</b>.</div>';
       a += ruledArea('write-' + key, (key === 'wrt2' && sec.tasks) ? 6 : 6);

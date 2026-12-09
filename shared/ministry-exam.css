@@ -105,6 +105,7 @@ input.mr:focus-visible + .mbub { outline: 2px solid #a8771e; outline-offset: 2px
 .gopt { font-weight: bold; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; }
 /* Keep the paper sheets official-clean: the site-wide AI writing panel stays available on other pages. */
 .msheet .mex-ai-panel { display: block !important; margin: 10px 0 4px; }
+.wai-note { margin: 8px 0 4px; padding: 7px 10px; border: 1px solid #e6c98a; border-radius: 8px; background: #fff8e3; color: #7a5514; font: 13px/1.5 system-ui, sans-serif; }
 .wbox + .mex-ai-panel { margin-top: 10px; }
 .gopt .mbub { margin: 0 5px; }
 .msheet label { display: inline-flex; }
