@@ -2,6 +2,9 @@
 (function(w,d){
 "use strict";
 if(w.MyExamsLearning)return;
+/* Load the consent module from this script folder so the gate works on every page that can send writing. */
+try{if(!w.MexConsent&&!d.getElementById("mex-consent-script")){var _cs=document.currentScript;var _b=_cs&&_cs.src?_cs.src.replace(/[^\/]*$/,""):"";var _s=d.createElement("script");_s.id="mex-consent-script";_s.src=_b+"consent.js";(d.head||d.documentElement).appendChild(_s);}}catch(e){}
+
 const API="https://xboracsbzikojobumcke.supabase.co/functions/v1/mej-writing-ai";
 const esc=x=>String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=x=>String(x==null?"":x).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
@@ -206,10 +209,15 @@ function mount(){
   if(!ta.matches("[data-writing],[data-write],textarea[name^='wrt'],textarea[name^='writing'],textarea[name='dataAnalysis'],textarea[id^='write'],textarea[data-k$=':text']")&&!/writing|essay|story|paragraph|email|chart|write at least|اكتب|الكتابة/.test(surroundings))return;
   seen.add(ta);
   const panel=d.createElement("div");panel.className="mex-ai-panel";
-  const button=d.createElement("button");button.type="button";button.className="mex-ai-trigger";button.textContent="✨ راجع كتابتي بالذكاء الاصطناعي · AI Writing Feedback";
-  const status=d.createElement("p");status.className="mex-ai-status";status.textContent="تقدير تدريبي فقط. عند الضغط يُرسل النص إلى خدمة AI للمراجعة؛ لا تُدخل بيانات شخصية.";
+  const button=d.createElement("button");button.type="button";button.className="mex-ai-trigger";button.setAttribute("data-mex-ai-only","");button.textContent="✨ راجع كتابتي بالذكاء الاصطناعي · AI Writing Feedback";
+  const status=d.createElement("p");status.className="mex-ai-status";status.textContent="تقدير تدريبي فقط. يُرسل نص كتابتك فقط، دون أي بيانات شخصية، إلى خدمة الذكاء الاصطناعي للتصحيح والملاحظات، وبموافقتك المحفوظة في هذا الجهاز.";
   const result=d.createElement("div");result.className="mex-ai-result";
-  panel.append(button,status,result);const wb=ta.closest(".wbox");if(wb&&wb.parentElement){wb.insertAdjacentElement("afterend",panel)}else{ta.insertAdjacentElement("afterend",panel)}
+  panel.append(button,status,result);
+  const wb=ta.closest(".wbox");if(wb&&wb.parentElement){wb.insertAdjacentElement("afterend",panel)}else{ta.insertAdjacentElement("afterend",panel)}
+  const cons=w.MexConsent;
+  const gate=()=>{const on=!!(cons&&cons.aiOn());button.hidden=!on;status.hidden=!on;const old=panel.querySelector(".mexc-off");if(on){if(old)old.remove();return;}if(!old&&cons&&cons.offBlock){panel.appendChild(cons.offBlock());}};
+  gate();if(cons&&cons.paint)cons.paint();
+
   button.addEventListener("click",async()=>{
    const mode=String(d.querySelector("#mode")?.value||"").toLowerCase();
    const fullExam=["exam","full","random"].includes(mode);
