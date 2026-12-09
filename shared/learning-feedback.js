@@ -209,7 +209,7 @@ function mount(){
   const button=d.createElement("button");button.type="button";button.className="mex-ai-trigger";button.textContent="✨ راجع كتابتي بالذكاء الاصطناعي · AI Writing Feedback";
   const status=d.createElement("p");status.className="mex-ai-status";status.textContent="تقدير تدريبي فقط. عند الضغط يُرسل النص إلى خدمة AI للمراجعة؛ لا تُدخل بيانات شخصية.";
   const result=d.createElement("div");result.className="mex-ai-result";
-  panel.append(button,status,result);ta.insertAdjacentElement("afterend",panel);
+  panel.append(button,status,result);const wb=ta.closest(".wbox");if(wb&&wb.parentElement){wb.insertAdjacentElement("afterend",panel)}else{ta.insertAdjacentElement("afterend",panel)}
   button.addEventListener("click",async()=>{
    const mode=String(d.querySelector("#mode")?.value||"").toLowerCase();
    const fullExam=["exam","full","random"].includes(mode);
