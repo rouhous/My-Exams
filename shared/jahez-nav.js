@@ -28,6 +28,9 @@
     const a = activeIdx();
     nav.innerHTML = items.map((it, i) => '<a href="' + root + it[0] + '"' + (i === a ? ' class="on"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + icon[it[2]] + '</svg>' + it[1] + '</a>').join('');
     document.body.appendChild(nav); document.body.classList.add('jz-has-bn');
+    const ptop = document.querySelector('.om-top');
+    if (ptop && !ptop.querySelector('.jz-priv')) { const pl = document.createElement('a'); pl.className = 'jz-priv'; pl.href = 'https://rouhous.github.io/privacy.html'; pl.textContent = 'الخصوصية';
+      pl.style.cssText = 'margin-inline-start:8px;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap'; ptop.appendChild(pl); }
     const bk = document.body.getAttribute('data-back'), top = document.querySelector('.om-top');
     if (bk && top) {
       const b = document.createElement('a'); b.href = root + bk; b.textContent = '‹ رجوع';
