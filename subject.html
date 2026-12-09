@@ -19,7 +19,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
-<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(n==='اللغة الإنجليزية')return g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g;var zu=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;return zu?'./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+zu.units[0].u:''}
+<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(n==='اللغة الإنجليزية')return g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g;var zu=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;return zu?'./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+zu.units[0].u:''}
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
 document.querySelector('.om-hero h1').textContent=n;document.querySelector('.om-hero p').textContent=GN[g]||'';document.title=n+' | جاهز للاختبار';
 try{sessionStorage.setItem('jzRev','1')}catch(e){}var te=trainURL(n,g),t=te,o='<div class="cg">';
@@ -27,7 +27,7 @@ var sm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
 if(!t&&sm)t='./summaries.html?grade='+g+'&subject='+encodeURIComponent(n);
 o+=t?'<a class="row live" style="text-decoration:none;color:inherit" href="'+t+'"><div class="ic">✎</div><div><b>تدريب</b><small>'+(sm?'ملخصات الوحدات ومراجعتها':'تدريب ومراجعة حسب وحدات الكتاب')+'</small></div></a>':'<div class="row soon" onclick="jzToast(\'التدريب قيد الإعداد لهذه المادة\')"><div class="ic">✎</div><div><b>تدريب</b><small>قيد الإعداد</small></div></div>';
 o+='<a class="row live" style="text-decoration:none;color:inherit" href="./past-exams.html#p/'+g+'///'+encodeURIComponent(n)+'"><div class="ic">▤</div><div><b>الاختبارات السابقة</b><small>اختبارات الوزارة من زاويتي مع الاستماع والتصحيح</small></div></a>';
-if(te)o+='<a class="row live" style="text-decoration:none;color:inherit" href="./revision/g'+g+'.html"><div class="ic">⟳</div><div><b>المراجعة الذكية</b><small>مراجعة موجّهة حسب أدائك</small></div></a>';
+o+='<a class="row live" style="text-decoration:none;color:inherit" href="./revision/g'+g+'.html"><div class="ic">⟳</div><div><b>المراجعة الذكية</b><small>ملخصات الوحدات وأهم نقاطها لكل مواد الصف</small></div></a>';
 document.getElementById('app').innerHTML=o+'</div>';
 </script>
 <script src="./shared/jahez-nav.js"></script>

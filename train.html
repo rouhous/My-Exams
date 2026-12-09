@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<title>تدريب | جاهز للاختبار</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<style>
+#app{padding-bottom:104px}
+.zu{background:#fff;border-radius:14px;padding:12px 16px;margin:0 0 12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.zu h3{margin:0 0 8px;color:#0f4c55;font-size:1.08em}
+.zu .hint{color:#666;font-size:.9em;margin:0 0 10px}
+.zles{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #eee;font-size:.98em;text-decoration:none;color:inherit}
+.zles:last-of-type{border-bottom:0}
+.zles span.p{color:#0f4c55;font-weight:700;white-space:nowrap}
+.zles .go{color:#1f7a80;font-size:.9em}
+.zgs{background:#f2f7f6;border-inline-start:4px solid #0f4c55;border-radius:10px;padding:10px 12px;line-height:1.9;margin:0 0 10px}
+.zs{border-top:1px solid #eee;padding:8px 0}
+.zs summary{cursor:pointer;color:#0f4c55;font-weight:700;font-size:.98em}
+.zs summary small{color:#777;font-weight:400}
+.zs p{margin:6px 0 0;line-height:1.9;font-size:.96em}
+.zpt{list-style:none;margin:0;padding:0}
+.zpt li{position:relative;padding:7px 18px 7px 0;line-height:1.85;font-size:.96em;border-bottom:1px solid #f0f0f0}
+.zpt li:last-child{border-bottom:0}
+.zpt li:before{content:"◆";position:absolute;right:0;color:#c9a227;font-size:.8em;top:10px}
+.zq{margin:12px 0;padding:10px 12px;background:#f7f8f7;border-radius:10px;line-height:1.8}
+.zq b{color:#0f4c55}
+.zq details{margin-top:6px}
+.zq summary{cursor:pointer;color:#1f7a80;font-size:.95em}
+.zq .pgnote{color:#777;font-size:.9em;margin-top:6px}
+.zu .om-btn{display:block;text-align:center;margin-top:12px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
+.chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:#0f4c55;text-decoration:none;font-size:.9em;white-space:nowrap}
+.chips a.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
+</style>
+</head>
+<body class="om-shell jz" data-back="index.html">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
+<header class="om-hero"><h1>جاهز للاختبار</h1><p></p></header>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<script src="./shared/zsum.js"></script>
+<script src="./shared/zunits.js"></script>
+<script>
+function Q(k){return new URLSearchParams(location.search).get(k)||''}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+var g=+Q('grade'),n=Q('subject'),u=+Q('unit')||1;
+var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
+if(!GN[g]||!n||!subj){location.replace('./index.html')}
+else{
+var unit=subj.units.filter(function(x){return x.u===u})[0]||subj.units[0];
+var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';
+document.querySelector('.om-hero h1').textContent=n;
+document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
+document.title=n+' — '+unit.t+' | جاهز للاختبار';
+var h='';
+h+='<div class="chips">'+subj.units.map(function(x){return '<a class="'+(x.u===unit.u?'on':'')+'" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+'">الوحدة '+x.u+'</a>'}).join('')+'</div>';
+if(unit.q&&unit.q.length){
+ h+=unit.q.map(function(b){return '<div class="zu"><details open><summary style="font-weight:700;color:#0f4c55;cursor:pointer">أسئلة '+esc(b.t)+' <small style="color:#777">(ص '+b.p+')</small></summary>'+b.qs.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+(q[1]?'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details>':'<div class="pgnote">الإجابة في الكتاب ص '+b.p+' (الشكل)</div>')+'</div>'}).join('')+'</details></div>'}).join('');
+}else{h+='<div class="zu"><p>لا توجد أسئلة منشورة لهذه الوحدة بعد.</p></div>'}
+h+='<div class="zu"><a class="om-btn" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'">ملخص الوحدة وأهم نقاطها</a></div>';
+
+document.getElementById('app').innerHTML=h;
+}
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>
