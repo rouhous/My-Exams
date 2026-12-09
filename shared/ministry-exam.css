@@ -105,6 +105,14 @@ input.mr:focus-visible + .mbub { outline: 2px solid #a8771e; outline-offset: 2px
 .gopt { font-weight: bold; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; }
 /* Keep the paper sheets official-clean: the site-wide AI writing panel stays available on other pages. */
 .msheet .mex-ai-panel { display: block !important; margin: 10px 0 4px; }
+.mai-choice { margin: 8px 0 4px; }
+.mai-ask { font: 700 14px/1.5 system-ui, sans-serif; margin: 0 0 8px; color: #0b6348; }
+.mai-yes, .mai-no { margin-inline-end: 8px; padding: 10px 18px; border-radius: 10px; font: 700 14px system-ui, sans-serif; cursor: pointer; }
+.mai-yes { background: #0b6348; color: #fff; border: 0; }
+.mai-no { background: #fff; color: #0b6348; border: 1px solid #0b6348; }
+.mai-done { font: 13px/1.5 system-ui, sans-serif; color: #7a5514; margin: 6px 0 0; }
+.mai-consent { display: inline-block; margin: 6px 0 10px; padding: 10px 14px; border: 0; border-radius: 10px; background: #0b6348; color: #fff; font: 700 14px/1.4 system-ui, sans-serif; cursor: pointer; }
+.mai-consent:disabled { opacity: .6; cursor: default; }
 .wai-note { margin: 8px 0 4px; padding: 7px 10px; border: 1px solid #e6c98a; border-radius: 8px; background: #fff8e3; color: #7a5514; font: 13px/1.5 system-ui, sans-serif; }
 .wbox + .mex-ai-panel { margin-top: 10px; }
 .gopt .mbub { margin: 0 5px; }
