@@ -3137,8 +3137,8 @@ function start(cfg) {
 
     const aiList = aiTasks();
     if (aiList.length) {
-      rh += '<div class="mai-box" dir="rtl" lang="ar"><h3>تصحيح الكتابة بالذكاء الاصطناعي</h3><p class="mai-note">تقدير تدريبي من خدمة AI المستخدمة في تطبيق «رحلتي مع الإنجليزية»، وليس تقييمًا رسميًا. يُصحَّح كل نص على حدة.</p>' +
-        aiList.map((t, n) => '<div class="mai-item" data-ai="' + n + '"><h4 dir="ltr" lang="en">' + esc(t.label) + '</h4><div class="mai-body"><p>في الانتظار...</p></div></div>').join('') + '</div>';
+      rh += '<div class="mai-box" dir="rtl" lang="ar"><h3>تصحيح الكتابة بالذكاء الاصطناعي</h3><p class="mai-note">تقدير تدريبي وليس تقييمًا رسميًا. يُرسل نص كتابتك فقط، دون أي بيانات شخصية، إلى خدمة الذكاء الاصطناعي للتصحيح والملاحظات، وبموافقتك المحفوظة في هذا الجهاز.</p>' +
+        '<div class="mai-items" hidden>' + aiList.map((t, n) => '<div class="mai-item" data-ai="' + n + '"><h4 dir="ltr" lang="en">' + esc(t.label) + '</h4><div class="mai-body"><p>في الانتظار...</p></div></div>').join('') + '</div></div>';
     }
     const resSheet = sheet(rh, null, 'left', 'mresults');
     mount.querySelector('.mpaper').insertAdjacentHTML('beforeend', resSheet);
@@ -3146,7 +3146,27 @@ function start(cfg) {
     sheets.push({ title: 'Result' });
     mount.querySelectorAll('[data-mfinish]').forEach(b => { b.disabled = true; });
     show(sheetEls.length - 1, true);
-    const aiBox = mount.querySelector('.mai-box'); if (aiBox) aiRun(aiBox, aiList);
+    const aiBox = mount.querySelector('.mai-box');
+    if (aiBox) {
+      const items = aiBox.querySelector('.mai-items');
+      const consentOn = () => !!(g.MexConsent && g.MexConsent.aiOn());
+      const startReview = () => { if (items) items.hidden = false; aiRun(aiBox, aiList); };
+      if (consentOn()) { startReview(); }
+      else if (items) {
+        items.hidden = true;
+      }
+      if (!consentOn() && !aiBox.querySelector('.mai-choice')) {
+        const ch = document.createElement('div'); ch.className = 'mai-choice'; ch.setAttribute('dir', 'rtl');
+        ch.innerHTML = '<p class="mai-ask">تصحيح الاختبار بالذكاء الاصطناعي</p>';
+        const yes = document.createElement('button'); yes.type = 'button'; yes.className = 'mai-yes'; yes.textContent = 'أوافق';
+        const no = document.createElement('button'); no.type = 'button'; no.className = 'mai-no'; no.textContent = 'لا';
+        const done = document.createElement('p'); done.className = 'mai-done'; done.hidden = true; done.textContent = 'لن يُرسل شيء. تصحيح الكتابة بالذكاء الاصطناعي متوقف لهذا الاختبار.';
+        yes.addEventListener('click', () => { ch.hidden = true; startReview(); });
+        no.addEventListener('click', () => { ch.hidden = true; done.hidden = false; });
+        ch.appendChild(yes); ch.appendChild(no); aiBox.appendChild(ch); aiBox.appendChild(done);
+      }
+      if (g.MexConsent && g.MexConsent.paint) g.MexConsent.paint();
+    }
     if (cfg.onFinished) cfg.onFinished({ correct, objective, manual, writings });
   }
 
