@@ -219,6 +219,7 @@ function mount(){
   gate();if(cons&&cons.paint)cons.paint();
 
   button.addEventListener("click",async()=>{
+   if(!(w.MexConsent&&w.MexConsent.aiOn())){status.hidden=false;status.textContent="التصحيح بالذكاء الاصطناعي متوقف. لتفعيله اضغط على الإعدادات.";return}
    const mode=String(d.querySelector("#mode")?.value||"").toLowerCase();
    const fullExam=["exam","full","random"].includes(mode);
    const finishControl=d.querySelector("#submit,#end,#finish,#finishBtn");
