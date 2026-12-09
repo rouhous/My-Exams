@@ -31,7 +31,10 @@
     if (!document.querySelector('.jz-consent-link')) {
       const cl = document.createElement('a'); cl.className = 'jz-consent-link'; cl.href = '#'; cl.textContent = 'الإعدادات';
       cl.style.cssText = 'position:fixed;bottom:64px;inset-inline-end:10px;z-index:60;background:#0b6348;color:#fff;border-radius:14px;padding:6px 12px;font:700 12px system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18)';
-      cl.addEventListener('click', e => { e.preventDefault(); if (window.MexConsent) window.MexConsent.open(); });
+      cl.addEventListener('click', e => { e.preventDefault(); if (window.MexConsent) { window.MexConsent.open(); return; } setTimeout(() => { if (window.MexConsent) window.MexConsent.open(); }, 500); });
+      if (!window.MexConsent && !document.getElementById('mex-consent-script')) {
+        const cs = document.createElement('script'); cs.id = 'mex-consent-script'; cs.src = root + 'shared/consent.js'; (document.head || document.documentElement).appendChild(cs);
+      }
       document.body.appendChild(cl);
     }
     const ptop = document.querySelector('.om-top');
