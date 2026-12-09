@@ -1,0 +1,99 @@
+/* My Exams: one-time consent screen (privacy + optional AI writing review).
+   The saved choice is read by the code that sends writing to the AI service, so an
+   unticked AI consent blocks every send, not only the screen. */
+(function (w, d) {
+  'use strict';
+  var KEY = 'MEX_CONSENT_V1';
+  var PRIVACY = 'https://rouhous.github.io/privacy.html';
+  var TXT = {
+    title: 'قبل أن تبدأ',
+    ai: 'أوافق على تصحيح إجاباتي الكتابية بالذكاء الاصطناعي',
+    aiNote: 'اختياري. يُرسل نص كتابتك فقط، دون أي بيانات شخصية، إلى خدمة الذكاء الاصطناعي للتصحيح والملاحظات. يمكنك تغيير الاختيار في أي وقت.',
+    priv: 'أوافق على سياسة الخصوصية لهذا الموقع',
+    go: 'متابعة',
+    off: 'التصحيح بالذكاء الاصطناعي متوقف.',
+    offLink: 'لتفعيله اضغط هنا.',
+    oneTest: 'فعّل التصحيح لهذا الاختبار فقط',
+    settings: 'الإعدادات',
+    aiRow: 'تصحيح الكتابة بالذكاء الاصطناعي',
+    privRow: 'سياسة الخصوصية'
+  };
+
+  function read() {
+    try { return JSON.parse(w.localStorage.getItem(KEY)) || null; } catch (e) { return null; }
+  }
+  function save(rec) {
+    try { w.localStorage.setItem(KEY, JSON.stringify(rec)); } catch (e) {}
+  }
+  function accepted() { var r = read(); return !!(r && r.priv); }
+  function aiOn() { var r = read(); return !!(r && r.ai); }
+  function setAi(v) { var r = read() || { priv: true }; r.ai = !!v; r.at = new Date().toISOString(); save(r); paint(); }
+  function setPriv(v) { var r = read() || {}; r.priv = !!v; r.at = new Date().toISOString(); save(r); }
+
+  var style = [
+    '.mexc-veil{position:fixed;inset:0;z-index:9999;background:rgba(6,45,35,.55);display:flex;align-items:flex-end;justify-content:center;padding:0}',
+    '.mexc-box{width:100%;max-width:560px;background:#f9f5eb;border-radius:16px 16px 0 0;padding:18px 16px 22px;direction:rtl;text-align:right;font:15px/1.6 system-ui,Tahoma,sans-serif;color:#1c3a3f;max-height:92vh;overflow:auto}',
+    '.mexc-box h2{font-size:19px;margin:0 0 12px}',
+    '.mexc-lab{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid #cfe3dd;border-radius:12px;background:#fff;margin:0 0 10px}',
+    '.mexc-lab input{margin-top:4px;width:20px;height:20px;flex:0 0 auto}',
+    '.mexc-note{font-size:12.5px;color:#4b6b60;margin:2px 0 0}',
+    '.mexc-go{width:100%;margin-top:8px;padding:13px;border:0;border-radius:12px;background:#0b6348;color:#fff;font:700 16px system-ui,sans-serif}',
+    '.mexc-go:disabled{opacity:.5}',
+    '.mexc-off{margin:8px 0 4px;padding:8px 10px;border:1px solid #e6c98a;border-radius:8px;background:#fff8e3;color:#7a5514;font:13px/1.5 system-ui,sans-serif}',
+    '.mexc-off a{color:#0b6348;font-weight:700;cursor:pointer;text-decoration:underline}',
+    '.mexc-one{display:inline-block;margin:6px 0 0;padding:8px 12px;border:1px solid #0b6348;border-radius:9px;background:#fff;color:#0b6348;font:700 13px system-ui,sans-serif;cursor:pointer}'
+  ].join('');
+  function injectStyle() {
+    if (d.getElementById('mexc-style')) return;
+    var s = d.createElement('style'); s.id = 'mexc-style'; s.textContent = style; (d.head || d.documentElement).appendChild(s);
+  }
+
+  var veil = null;
+  function showScreen(force) {
+    if (!force && accepted()) return;
+    injectStyle();
+    if (veil) { veil.remove(); veil = null; }
+    veil = d.createElement('div'); veil.className = 'mexc-veil';
+    var box = d.createElement('div'); box.className = 'mexc-box';
+    box.innerHTML = '<h2>' + TXT.title + '</h2>' +
+      '<label class="mexc-lab"><input type="checkbox" id="mexc-ai"><span><b>' + TXT.ai + '</b><span class="mexc-note">' + TXT.aiNote + '</span></span></label>' +
+      '<label class="mexc-lab"><input type="checkbox" id="mexc-priv"><span><b>' + TXT.priv.replace('سياسة الخصوصية', '<a href="' + PRIVACY + '" target="_blank" rel="noopener">سياسة الخصوصية</a>') + '</b></span></label>' +
+      '<button type="button" class="mexc-go" disabled>' + TXT.go + '</button>';
+    veil.appendChild(box); d.body.appendChild(veil);
+    var ai = box.querySelector('#mexc-ai'), pv = box.querySelector('#mexc-priv'), go = box.querySelector('.mexc-go');
+    var rec = read() || {};
+    ai.checked = !!rec.ai; pv.checked = !!rec.priv; go.disabled = !pv.checked;
+    pv.addEventListener('change', function () { go.disabled = !pv.checked; });
+    go.addEventListener('click', function () {
+      save({ priv: !!pv.checked, ai: !!ai.checked, at: new Date().toISOString() });
+      veil.remove(); veil = null; paint();
+    });
+  }
+
+  /* Replaces the writing-review control with an off-state line when consent is off. */
+  function paint() {
+    var on = aiOn();
+    d.querySelectorAll('[data-mex-ai-only]').forEach(function (el) { el.hidden = !on; });
+    d.querySelectorAll('[data-mex-ai-off]').forEach(function (el) { el.hidden = on; });
+  }
+
+  /* Called by the paper page: builds the off-state block for a writing box. */
+  function offBlock() {
+    var box = d.createElement('div'); box.className = 'mexc-off'; box.setAttribute('data-mex-ai-off', '');
+    box.innerHTML = TXT.off + ' <a role="button" tabindex="0">' + TXT.offLink + '</a>';
+    box.querySelector('a').addEventListener('click', function () { showScreen(true); });
+    return box;
+  }
+
+  function boot() {
+    injectStyle();
+    if (!accepted()) showScreen();
+    paint();
+  }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot); else boot();
+
+  w.MexConsent = {
+    aiOn: aiOn, accepted: accepted, setAi: setAi, setPriv: setPriv,
+    open: function () { showScreen(true); }, paint: paint, offBlock: offBlock, TXT: TXT, KEY: KEY
+  };
+})(window, document);
