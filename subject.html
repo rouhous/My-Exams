@@ -29,40 +29,42 @@ function termObj(t){if(!ZU)return null;if(t==='2'){var T=ZU.t2;return T?{book:T.
 var t1=termObj('1'),t2=termObj('2');
 var hasT1=!!(t1&&((t1.units&&t1.units.length)||t1.book));
 var hasT2=!!(t2&&t2.units&&t2.units.length);
-var term=(Q('term')==='2'&&hasT2)?'2':'1';
-var cur=term==='2'?t2:t1;
-var tk=term==='2'?'&term=2':'';
-var enc=encodeURIComponent(n);
-var zbase='./ztest.html?grade='+g+'&subject='+enc+tk;
-var zt='';
-if(cur){var us0=cur.units||[];var hasT=!!((cur.comp&&cur.comp.length)||us0.some(function(x){return x.tq&&x.tq.length}));if(hasT)zt=zbase;}
-var te=trainURL(n,g);
+var enc=encodeURIComponent(n),te=trainURL(n,g);
 function grp(t){return '<div class="tree-h">'+t+'</div>'}
-function row(href,ic,t,sm,soon){return soon?'<div class="row soon" onclick="jzToast(\'قيد الإعداد\')"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></div>':'<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
-var o='<div class="cg">';
-if(hasT1&&hasT2){
- o+='<div style="grid-column:1/-1;display:flex;gap:8px;padding:6px 2px 2px">';
- ['1','2'].forEach(function(tt){
-  var ob=tt==='2'?t2:t1,on=tt===term;
-  o+='<a class="row live" style="flex:1;text-decoration:none;color:inherit;'+(on?'':'opacity:.55')+'" href="?grade='+g+'&subject='+enc+'&term='+tt+'"><div class="ic">'+(tt==='2'?'2':'1')+'</div><div><b>الفصل '+(tt==='2'?'الثاني':'الأول')+'</b><small>'+((ob.units||[]).length)+' وحدة</small></div></a>';
- });
- o+='</div>';
+function row(href,ic,t,sm){return '<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
+var terms=[];if(hasT1)terms.push('1');if(hasT2)terms.push('2');
+function parse(){var h=location.hash.replace(/^#/,'').split('/');var t=h[0].replace('t','');var sec=h[1]||'';if(terms.length===1&&terms[0]!==t){t=terms[0]}
+ if(!t&&Q('term')==='2'&&hasT2)t='2';if(!t&&terms.length<2)t=terms[0]||'1';if(!t&&Q('term')==='1'&&hasT1)t='1';return {t:t,sec:sec}}
+function go(t,sec){location.hash='t'+t+(sec?'/'+sec:'')}
+function render(){
+ var st=parse(),term=st.t,sec=st.sec,cur=term==='2'?t2:t1;
+ var tk=term==='2'?'&term=2':'';var zbase='./ztest.html?grade='+g+'&subject='+enc+tk;
+ var o='<div class="cg">';
+ if(!term){
+  ['1','2'].forEach(function(tt){var ob=tt==='2'?t2:t1;if(!ob)return;o+=row('#t'+tt,tt,'الفصل '+(tt==='2'?'الثاني':'الأول'),((ob.units||[]).length)+' وحدة')});
+ }else if(!sec){
+  var units=(cur&&cur.units)||[];var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
+  var hasT=!!(cur&&((cur.comp&&cur.comp.length)||units.some(function(x){return x.tq&&x.tq.length})));
+  if(smm||units.length)o+=row('#t'+term+'/rev','☰','مراجعة','ملخصات الوحدات ودروسها');
+  if(te||hasT)o+=row('#t'+term+'/train','✎','تدريب','أسئلة قصيرة واختبارات حسب الوحدة');
+  o+=row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات','اختبارات الوزارة بالاسم والدور');
+ }else if(sec==='rev'){
+  var units=(cur&&cur.units)||[];
+  units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
+  var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
+  if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
+  if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
+ }else if(sec==='train'){
+  var units=(cur&&cur.units)||[];
+  var hasT=!!(cur&&((cur.comp&&cur.comp.length)||units.some(function(x){return x.tq&&x.tq.length})));
+  if(te)o+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');
+  units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
+  if(cur&&cur.comp&&cur.comp.length)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
+  if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
+ }
+ document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);
 }
-var units=(cur&&cur.units)||[];
-o+=grp('تدريب');
-if(te)o+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');
-units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
-if(cur&&cur.comp&&cur.comp.length)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
-if(zt)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
-o+=grp('اختبارات');
-o+=row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات الوزارة','بالاسم والدور، من زاويتي مع الاستماع والتصحيح');
-o+=grp('مراجعة');
-units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
-var sm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
-var has=!!(sm||units.length);
-if(has)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
-if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
-document.getElementById('app').innerHTML=o+'</div>';
+window.addEventListener('hashchange',render);render();
 </script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>
