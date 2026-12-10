@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P1","term":"1","off":2,"units":[]});
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={});S.book="cls10_Chem_SB_P1";S.term="1";S.off=2;S.units=S.units||[];
 S.units.push({
  "u": 1,
  "t": "الفلزات وخصائصها",
@@ -183,4 +183,5 @@ S.units.push({
  ],
  "v": 2
 });
+S.units.sort(function(a,b){return a.u-b.u;});if(S.t2&&S.t2.units)S.t2.units.sort(function(a,b){return a.u-b.u;});
 })();

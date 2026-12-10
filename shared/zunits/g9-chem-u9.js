@@ -1,7 +1,7 @@
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls9_Student_P1_chemistry","term":"1","off":1,"units":[]});
-var T=S.t2||(S.t2={"book":"cls9_Chem_P2_Student","term":"2","off":2,"units":[]});
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={});S.book="cls9_Student_P1_chemistry";S.term="1";S.off=1;S.units=S.units||[];
+var T=S.t2||(S.t2={});T.book="cls9_Chem_P2_Student";T.term="2";T.off=2;T.units=T.units||[];
 T.units.push({
  "u": 9,
  "t": "التحليل الكيميائي",
@@ -309,5 +309,5 @@ T.units.push({
  ],
  "v": 2
 });
-if(S.t2&&S.t2.units)S.t2.units.sort(function(a,b){return a.u-b.u;});
+S.units.sort(function(a,b){return a.u-b.u;});if(S.t2&&S.t2.units)S.t2.units.sort(function(a,b){return a.u-b.u;});
 })();

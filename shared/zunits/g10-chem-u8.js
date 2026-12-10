@@ -1,7 +1,7 @@
 (function(){
 var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P1","term":"1","off":2,"units":[]});
-var T=S.t2||(S.t2={"book":"cls10_Chem_SB_P2","term":"2","off":0,"units":[]});
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={});S.book="cls10_Chem_SB_P1";S.term="1";S.off=2;S.units=S.units||[];
+var T=S.t2||(S.t2={});T.book="cls10_Chem_SB_P2";T.term="2";T.off=0;T.units=T.units||[];
 T.units.push({
  "u": 8,
  "t": "الطاقة الكيميائية والاتزان",
@@ -313,4 +313,5 @@ T.comp = [
   "e": "عملية التلامس تمرر الغازات على أكسيد الفناديوم V2O5 عند نحو 450 درجة مئوية لتكوين ثالثي أكسيد الكبريت."
  }
 ];
+S.units.sort(function(a,b){return a.u-b.u;});if(S.t2&&S.t2.units)S.t2.units.sort(function(a,b){return a.u-b.u;});
 })();

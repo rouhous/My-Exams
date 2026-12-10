@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls9_Student_P1_chemistry","term":"1","off":1,"units":[]});
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={});S.book="cls9_Student_P1_chemistry";S.term="1";S.off=1;S.units=S.units||[];
 S.units.push({
  "u": 4,
  "t": "الروابط الكيميائية",
@@ -186,4 +186,5 @@ S.units.push({
  ],
  "v": 2
 });
+S.units.sort(function(a,b){return a.u-b.u;});if(S.t2&&S.t2.units)S.t2.units.sort(function(a,b){return a.u-b.u;});
 })();
