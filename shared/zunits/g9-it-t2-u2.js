@@ -1,8 +1,8 @@
 /* grade 9 information technology (تقنية المعلومات) term 2 — unit 2 الحوسبة السحابية */
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["تقنية المعلومات"]||(Z["تقنية المعلومات"]={});S.book="cls9_it_p1";S.pdf="https://ict.moe.gov.om/book/PDF/9/cls9_it_p1/files/downloads/cls9_it_p1.pdf";S.term="1";S.off=2;S.units=S.units||[];
-var T=S.t2||(S.t2={});T.book="cls9_it_p1";T.pdf="https://ict.moe.gov.om/book/PDF/9/cls9_it_p1/files/downloads/cls9_it_p1.pdf";T.term="2";T.off=2;T.units=T.units||[];
+var S=Z["تقنية المعلومات"]||(Z["تقنية المعلومات"]={});S.book="cls9_it_p1";S.pdf="https://ict.moe.gov.om/book/PDF/9/cls9_it_p1/files/downloads/cls9_it_p1.pdf";S.term="1";S.off=1;S.units=S.units||[];
+var T=S.t2||(S.t2={});T.book="cls9_it_p1";T.pdf="https://ict.moe.gov.om/book/PDF/9/cls9_it_p1/files/downloads/cls9_it_p1.pdf";T.term="2";T.off=1;T.units=T.units||[];
 T.units.push({
  "u": 2,
  "t": "الوحدة الثانية: الحوسبة السحابية",
