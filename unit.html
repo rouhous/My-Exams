@@ -87,7 +87,7 @@ var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
 if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
 var unit=subj.units.filter(function(x){return x.u===u})[0]||subj.units[0];
-var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';
+var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';var BOOKOFF={'cls7_Math_talib_p1':14};var OFF=BOOKOFF[subj.book]||0;
 var IMG='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/files/mobile/';
 document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
@@ -119,8 +119,8 @@ if(unit.sum&&unit.sum.length){
 if(unit.pts&&unit.pts.length){h+='<div class="zu"><h3>⭐ أهم النقاط</h3><ul class="zpt">'+unit.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}
 }
 if(unit.sample&&unit.sample.length){h+='<div class="zu"><h3>✍️ نموذج سؤال وجواب</h3>'+unit.sample.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details></div>'}).join('')+'</div>'}
-h+='<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><ul style="list-style:none;margin:0;padding:0">'+unit.lessons.map(function(l){return '<li><a class="zles" href="'+BB+l[1]+'" target="_blank" rel="noopener"><span>'+esc(l[0])+'</span><span class="p">ص '+l[1]+' ›</span></a></li>'}).join('')+'</ul></div>';
-h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">أسئلة الكتاب على دروس هذه الوحدة.</p><a class="om-btn gold" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'">تدريب الوحدة</a></div>';
+h+='<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><ul style="list-style:none;margin:0;padding:0">'+unit.lessons.map(function(l){return '<li><a class="zles" href="'+BB+(l[1]+OFF)+'" target="_blank" rel="noopener"><span>'+esc(l[0])+'</span><span class="p">ص '+l[1]+' ›</span></a></li>'}).join('')+'</ul></div>';
+var _tq=(unit.tq&&unit.tq.length)||(subj.comp&&subj.comp.length);h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">'+(_tq?'أسئلة على الوحدة مع تصحيح فوري.':'أسئلة الكتاب على دروس هذه الوحدة.')+'</p><a class="om-btn gold" href="'+(_tq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u))+'">تدريب الوحدة</a></div>';
 
 document.getElementById('app').innerHTML=h;
 }
