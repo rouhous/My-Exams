@@ -21,8 +21,7 @@ S.units.push({
     "الهستون: بروتين يرتبط بالـ DNA في الكروماتين",
     "الكروماتيد: أحد جزأي الكروموسوم المتطابقين",
     "السنترومير: موضع ارتباط الكروماتيدين"
-   ],
-   "im": "<svg viewBox='0 0 320 100' xmlns='http://www.w3.org/2000/svg'><line x1='110' y1='16' x2='110' y2='44' stroke='#4a7fb5' stroke-width='7' stroke-linecap='round'/><line x1='110' y1='56' x2='110' y2='84' stroke='#4a7fb5' stroke-width='7' stroke-linecap='round'/><line x1='150' y1='16' x2='150' y2='44' stroke='#7fb3d5' stroke-width='7' stroke-linecap='round'/><line x1='150' y1='56' x2='150' y2='84' stroke='#7fb3d5' stroke-width='7' stroke-linecap='round'/><circle cx='130' cy='50' r='7' fill='#c98b3a'/><text x='130' y='96' font-size='10' text-anchor='middle'>السنترومير</text><text x='230' y='50' font-size='10'>كروماتيدان متطابقان</text></svg>"
+   ]
   },
   {
    "t": "4-2 الانقسام المتساوي",

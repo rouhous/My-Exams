@@ -22,8 +22,7 @@ S.units.push({
     "معقد الإنزيم والمادة المتفاعلة: ما يتكوّن عند الارتباط",
     "طاقة التنشيط: الطاقة اللازمة لبدء التفاعل",
     "الليزوزيم: إنزيم يفكّك جدران خلايا البكتيريا"
-   ],
-   "im": "<svg viewBox='0 0 340 110' xmlns='http://www.w3.org/2000/svg'><path d='M20 80 q40 -60 80 0 q20 -30 40 0' fill='#e8f1fb' stroke='#4a7fb5' stroke-width='2'/><text x='60' y='98' font-size='10' text-anchor='middle'>إنزيم</text><circle cx='60' cy='52' r='10' fill='#f6c98a' stroke='#c98b3a'/><text x='60' y='30' font-size='10' text-anchor='middle'>مادة متفاعلة</text><path d='M190 80 q40 -60 80 0 q20 -30 40 0' fill='#e8f1fb' stroke='#4a7fb5' stroke-width='2'/><circle cx='230' cy='52' r='10' fill='#f6c98a' stroke='#c98b3a'/><circle cx='250' cy='56' r='6' fill='#f6c98a' stroke='#c98b3a'/><text x='230' y='98' font-size='10' text-anchor='middle'>ناتج + إنزيم حرّ</text></svg>"
+   ]
   },
   {
    "t": "3-2 استقصاء سير تفاعل محفّز بالإنزيم",

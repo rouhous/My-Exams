@@ -21,8 +21,7 @@ S.units.push({
     "بدائيّ النواة: كائن حيّ بلا نواة محاطة بغشاء",
     "المجهر الضوئيّ: يستخدم الضوء لتكبير الخلايا",
     "المجهر الإلكترونيّ: يستخدم الإلكترونات لبيان التركيب الدقيق"
-   ],
-   "im": "<svg viewBox='0 0 320 90' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='18' width='130' height='54' rx='8' fill='#e8f4ff' stroke='#4a90c2'/><text x='71' y='40' font-size='11' text-anchor='middle'>خليّة حقيقيّة النواة</text><circle cx='71' cy='56' r='9' fill='#8ec5e8' stroke='#4a90c2'/><rect x='184' y='18' width='130' height='54' rx='8' fill='#fff3e0' stroke='#c98b3a'/><text x='249' y='40' font-size='11' text-anchor='middle'>خليّة بدائيّة النواة</text><path d='M236 60 q14 -14 28 0 q-14 12 -28 0' fill='none' stroke='#c98b3a'/></svg>"
+   ]
   },
   {
    "t": "1-2 الخلايا النباتيّة والخلايا الحيوانيّة كما تُرى بالمجهر الضوئيّ",
@@ -43,8 +42,7 @@ S.units.push({
     "الصفيحة الوسطى: طبقة تربط بين جدارَي خليّتين متجاورتين",
     "الروابط البلازميّة: قنوات تربط السيتوبلازم في خلايا متجاورة",
     "الخملات الدقيقة: نتوءات تزيد مساحة سطح الخليّة"
-   ],
-   "im": "<svg viewBox='0 0 340 120' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='14' width='150' height='94' rx='10' fill='#eefaf0' stroke='#3f8f57' stroke-width='2'/><rect x='16' y='22' width='134' height='78' rx='6' fill='#ffffff' stroke='#9ccfa9'/><text x='83' y='14' font-size='10' text-anchor='middle' dy='0'>نباتيّة</text><rect x='36' y='44' width='60' height='40' rx='6' fill='#d8f0e0' stroke='#3f8f57'/><text x='66' y='68' font-size='9' text-anchor='middle'>فجوة مركزيّة</text><ellipse cx='118' cy='90' rx='12' ry='7' fill='#a8e0b8' stroke='#3f8f57'/><rect x='182' y='14' width='150' height='94' rx='10' fill='#eef4fb' stroke='#3d6fa8' stroke-width='2'/><circle cx='257' cy='61' r='18' fill='#cfe3f7' stroke='#3d6fa8'/><text x='257' y='64' font-size='9' text-anchor='middle'>نواة</text><circle cx='212' cy='86' r='6' fill='#b9d4ef' stroke='#3d6fa8'/><circle cx='300' cy='86' r='6' fill='#b9d4ef' stroke='#3d6fa8'/></svg>"
+   ]
   },
   {
    "t": "1-3 حساب القياسات ومقدار التكبير",
@@ -60,8 +58,7 @@ S.units.push({
     "مقدار التكبير = قياس الصورة ÷ القياس الحقيقيّ",
     "القياس الحقيقيّ = قياس الصورة ÷ مقدار التكبير",
     "1 مم = 1000 ميكرومتر"
-   ],
-   "im": "<svg viewBox='0 0 330 96' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='26' width='300' height='44' rx='8' fill='#fdf6e3' stroke='#b99a4a'/><text x='160' y='18' font-size='11' text-anchor='middle'>مقدار التكبير = قياس الصورة ÷ القياس الحقيقيّ</text><line x1='30' y1='48' x2='290' y2='48' stroke='#7a6a3a'/><line x1='60' y1='42' x2='60' y2='54' stroke='#7a6a3a'/><line x1='260' y1='42' x2='260' y2='54' stroke='#7a6a3a'/><text x='160' y='66' font-size='10' text-anchor='middle'>قياس الصورة</text></svg>"
+   ]
   },
   {
    "t": "1-4 الخلايا النباتيّة والحيوانيّة كما تُرى بالمجهر الإلكترونيّ",

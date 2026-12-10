@@ -19,8 +19,7 @@ S.units.push({
     "البوليمر: جزيء كبير من مونومرات مرتبطة",
     "الرابطة الجلايكوسيديّة: رابطة بين وحدات السكريات",
     "الرابطة الببتيديّة: رابطة بين الأحماض الأمينيّة"
-   ],
-   "im": "<svg viewBox='0 0 320 90' xmlns='http://www.w3.org/2000/svg'><circle cx='40' cy='50' r='14' fill='#d9eafc' stroke='#4a7fb5'/><circle cx='90' cy='50' r='14' fill='#d9eafc' stroke='#4a7fb5'/><circle cx='140' cy='50' r='14' fill='#d9eafc' stroke='#4a7fb5'/><circle cx='190' cy='50' r='14' fill='#d9eafc' stroke='#4a7fb5'/><line x1='54' y1='50' x2='76' y2='50' stroke='#4a7fb5' stroke-width='2'/><line x1='104' y1='50' x2='126' y2='50' stroke='#4a7fb5' stroke-width='2'/><line x1='154' y1='50' x2='176' y2='50' stroke='#4a7fb5' stroke-width='2'/><text x='110' y='24' font-size='11' text-anchor='middle'>بوليمر من مونومرات</text></svg>"
+   ]
   },
   {
    "t": "2-2 الكربوهيدرات",
