@@ -34,6 +34,15 @@
 .zbt small{color:#5c6f72}
 .zrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;margin:0 0 8px;background:#f6fafb;border:1px solid #dfeaea;border-radius:12px;text-decoration:none;color:inherit}
 .zrow .p{color:#1f7a80;white-space:nowrap;font-size:.9em}
+
+.zlacc{border:1px solid #e8eeee;border-radius:12px;margin:8px 0;background:#fff;overflow:hidden}
+.zlacc>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:.96em;color:#0f4c55;background:#f6faf9}
+.zlacc>summary::-webkit-details-marker{display:none}
+.zlacc>summary:after{content:"\25BE";font-size:.72em;color:#1f7a80}
+.zlacc[open]>summary:after{content:"\25B4"}
+.zlacc[open]>summary{border-bottom:1px solid #eef2f1}
+.zlacc>*:not(summary){margin-inline:12px}
+.zlacc ul{padding-inline-start:34px}
 </style>
 </head>
 <body class="om-shell jz" data-back="subject.html">
@@ -56,6 +65,16 @@ document.querySelector('.om-hero h1').textContent='ملخصات '+n;
 document.querySelector('.om-hero p').textContent=GN[g]||'';
 document.title='ملخصات '+n+' | جاهز للاختبار';
 var app=document.getElementById('app');
+function foldLessons(root){
+  Array.prototype.slice.call(root.querySelectorAll('h5')).forEach(function(h){
+    var wrap=document.createElement('details');wrap.className='zlacc';
+    var sum=document.createElement('summary');sum.innerHTML=h.innerHTML;wrap.appendChild(sum);
+    h.parentNode.insertBefore(wrap,h);h.parentNode.removeChild(h);
+    var n=wrap.nextSibling;
+    while(n && !(n.nodeType===1 && n.tagName==='H5')){var next=n.nextSibling;wrap.appendChild(n);n=next;}
+  });
+}
+
 function booksHtml(){
   if(!ZU||!ZU.units||!ZU.units.length)return '';
   var term=ZU.term||'1';
@@ -77,7 +96,7 @@ else{
   var show=function(s){
     document.querySelectorAll('.zsem button').forEach(function(b){b.classList.toggle('on',b.dataset.s===s)});
     document.getElementById('zlist').innerHTML=d[s].map(function(u){return '<details class="zu"><summary>'+u.t+'</summary>'+u.h+'</details>'}).join('');
-    var f=document.querySelector('#zlist .zu');if(f)f.open=true;
+    foldLessons(document.getElementById('zlist'));
   };
   document.querySelectorAll('.zsem button').forEach(function(b){b.onclick=function(){show(b.dataset.s)}});
   show(sems[0]);
