@@ -11,6 +11,7 @@
 <title>المادة | جاهز للاختبار</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<style>.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}</style>
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
@@ -30,25 +31,37 @@ var hasT1=!!(t1&&((t1.units&&t1.units.length)||t1.book));
 var hasT2=!!(t2&&t2.units&&t2.units.length);
 var term=(Q('term')==='2'&&hasT2)?'2':'1';
 var cur=term==='2'?t2:t1;
+var tk=term==='2'?'&term=2':'';
+var enc=encodeURIComponent(n);
+var zbase='./ztest.html?grade='+g+'&subject='+enc+tk;
 var zt='';
-if(cur){var us=cur.units||[];var hasT=!!((cur.comp&&cur.comp.length)||us.some(function(x){return x.tq&&x.tq.length}));if(hasT)zt='./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+(term==='2'?'&term=2':'');}
-var te=trainURL(n,g),t=te||zt,o='<div class="cg">';
+if(cur){var us0=cur.units||[];var hasT=!!((cur.comp&&cur.comp.length)||us0.some(function(x){return x.tq&&x.tq.length}));if(hasT)zt=zbase;}
+var te=trainURL(n,g);
+function grp(t){return '<div class="tree-h">'+t+'</div>'}
+function row(href,ic,t,sm,soon){return soon?'<div class="row soon" onclick="jzToast(\'قيد الإعداد\')"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></div>':'<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
+var o='<div class="cg">';
 if(hasT1&&hasT2){
- o+='<div style="display:flex;gap:8px;padding:6px 2px 2px">';
+ o+='<div style="grid-column:1/-1;display:flex;gap:8px;padding:6px 2px 2px">';
  ['1','2'].forEach(function(tt){
   var ob=tt==='2'?t2:t1,on=tt===term;
-  o+='<a class="row live" style="flex:1;text-decoration:none;color:inherit;'+(on?'':'opacity:.55')+'" href="?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+tt+'"><div class="ic">'+(tt==='2'?'2':'1')+'</div><div><b>الفصل '+(tt==='2'?'الثاني':'الأول')+'</b><small>'+((ob.units||[]).length)+' وحدة</small></div></a>';
+  o+='<a class="row live" style="flex:1;text-decoration:none;color:inherit;'+(on?'':'opacity:.55')+'" href="?grade='+g+'&subject='+enc+'&term='+tt+'"><div class="ic">'+(tt==='2'?'2':'1')+'</div><div><b>الفصل '+(tt==='2'?'الثاني':'الأول')+'</b><small>'+((ob.units||[]).length)+' وحدة</small></div></a>';
  });
  o+='</div>';
 }
-if(cur&&cur.units&&cur.units.length){o+='<div class="cg" style="margin-top:6px">'+cur.units.map(function(u){return '<a class="row live" style="text-decoration:none;color:inherit" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+(term==='2'?'&term=2':'')+'"><div class="ic">'+u.u+'</div><div><b>الوحدة '+u.u+'</b><small>'+esc(u.t||'')+'</small></div></a>'}).join('')+'</div>';}
+var units=(cur&&cur.units)||[];
+o+=grp('تدريب');
+if(te)o+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');
+units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
+if(cur&&cur.comp&&cur.comp.length)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
+if(zt)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
+o+=grp('اختبارات');
+o+=row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات الوزارة','بالاسم والدور، من زاويتي مع الاستماع والتصحيح');
+o+=grp('مراجعة');
+units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
 var sm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
-var zu=!!(cur&&cur.units&&cur.units.length);var has=!!(sm||zu);
-var rev=has?('./revision/rev.html?grade='+g+'&subject='+encodeURIComponent(n)+(term==='2'?'&term=2':'')):'';
-o+=(te||zt)?'<a class="row live" style="text-decoration:none;color:inherit" href="'+(te||zt)+'"><div class="ic">✎</div><div><b>تدريب</b><small>أسئلة قصيرة واختبارات تجريبية حسب الوحدة وشاملة</small></div></a>':'<div class="row soon" onclick="jzToast(\'التدريب قيد الإعداد لهذه المادة\')"><div class="ic">✎</div><div><b>تدريب</b><small>قيد الإعداد</small></div></div>';
-o+='<a class="row live" style="text-decoration:none;color:inherit" href="./past-exams.html#p/'+g+'///'+encodeURIComponent(n)+'"><div class="ic">▤</div><div><b>الاختبارات السابقة</b><small>اختبارات الوزارة من زاويتي مع الاستماع والتصحيح</small></div></a>';
-if(rev)o+='<a class="row live" style="text-decoration:none;color:inherit" href="'+rev+'"><div class="ic">📘</div><div><b>مراجعة</b><small>ملخصات الوحدات ومراجعتها</small></div></a>';
-if(te)o+='<a class="row live" style="text-decoration:none;color:inherit" href="./revision/g'+g+'.html"><div class="ic">⟳</div><div><b>المراجعة الذكية</b><small>مراجعة موجّهة حسب أدائك</small></div></a>';
+var has=!!(sm||units.length);
+if(has)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
+if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
 document.getElementById('app').innerHTML=o+'</div>';
 </script>
 <script src="./shared/jahez-nav.js"></script>
