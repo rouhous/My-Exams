@@ -47,6 +47,28 @@
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
 .chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:#0f4c55;text-decoration:none;font-size:.9em;white-space:nowrap}
 .chips a.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
+
+.uacc{background:#fff;border:1px solid #eef2f1;border-radius:16px;box-shadow:0 2px 8px rgba(15,76,85,.07);overflow:hidden}
+.uacc>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:linear-gradient(90deg,#0f4c55,#1f7a80);color:#fff;font-weight:700;font-size:1em}
+.uacc>summary::-webkit-details-marker{display:none}
+.uacc>summary small{opacity:.85;font-weight:400;font-size:.8em;white-space:nowrap}
+.uacc>summary:after{content:"\25BE";font-size:.75em;opacity:.9}
+.uacc[open]>summary:after{content:"\25B4"}
+.uless{padding:10px 12px}
+.lacc{border:1px solid #e8eeee;border-radius:12px;margin:0 0 10px;background:#fff;overflow:hidden}
+.lacc>summary{list-style:none;cursor:pointer;padding:11px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:700;font-size:.95em;color:#0f4c55;background:#f6faf9}
+.lacc>summary::-webkit-details-marker{display:none}
+.lacc>summary small{color:#6b7f7e;font-weight:400;white-space:nowrap;font-size:.85em}
+.lacc[open]>summary{border-bottom:1px solid #eef2f1}
+.zb{list-style:none;margin:0;padding:6px 12px 0}
+.zb li{position:relative;padding:7px 20px 7px 0;line-height:1.85;font-size:.95em;color:#243b3e;border-bottom:1px dashed #f0f4f3}
+.zb li:last-child{border-bottom:0}
+.zb li:before{content:"\2022";position:absolute;right:2px;top:6px;color:#c9a227;font-size:1.15em}
+.kwrow{padding:8px 12px 6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kwrow b{font-size:.82em;color:#1f7a80;width:100%;margin-bottom:2px}
+.kw{background:#eef7f6;color:#0f4c55;border:1px solid #d6e8e6;border-radius:999px;padding:3px 10px;font-size:.82em}
+.lacc img{width:100%;max-width:230px;border-radius:10px;display:block;margin:10px auto 2px;border:1px solid #e3e9e8}
+.lacc a.open{display:block;text-align:center;padding:10px 12px;color:#1f7a80;font-size:.9em;text-decoration:none}
 </style>
 </head>
 <body class="om-shell jz" data-back="index.html">
@@ -71,6 +93,18 @@ document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
 document.title=n+' — '+unit.t+' | جاهز للاختبار';
 var h='';
+if(unit.v===2){
+ h+='<div class="zu" style="background:none;box-shadow:none;border:0;padding:0;margin:0"><details class="uacc"><summary><span>'+esc('الوحدة '+unit.u+' · '+unit.t)+'</span><small>'+unit.sum.length+' دروس · ص '+unit.p+'</small></summary><div class="uless">';
+ h+=unit.sum.map(function(s){
+  var b=(s.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
+  var k=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
+  return '<details class="lacc"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'
+   +'<ul class="zb">'+b+'</ul>'
+   +(k?'<div class="kwrow"><b>كلمات للحفظ</b>'+k+'</div>':'')
+   +'<img loading="lazy" src="'+IMG+s.p+'.jpg" alt="صفحة '+s.p+'">'
+   +'<a class="open" href="'+BB+s.p+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a></details>';
+ }).join('')+'</div></details></div>';
+}else{
 h+='<div class="zu"><h3>📘 ملخص الوحدة</h3>';
 if(unit.gs)h+='<div class="zgs">'+esc(unit.gs)+'</div>';
 h+='</div>';
@@ -83,6 +117,7 @@ if(unit.sum&&unit.sum.length){
  }).join('')+'</div>';
 }
 if(unit.pts&&unit.pts.length){h+='<div class="zu"><h3>⭐ أهم النقاط</h3><ul class="zpt">'+unit.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}
+}
 if(unit.sample&&unit.sample.length){h+='<div class="zu"><h3>✍️ نموذج سؤال وجواب</h3>'+unit.sample.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details></div>'}).join('')+'</div>'}
 h+='<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><ul style="list-style:none;margin:0;padding:0">'+unit.lessons.map(function(l){return '<li><a class="zles" href="'+BB+l[1]+'" target="_blank" rel="noopener"><span>'+esc(l[0])+'</span><span class="p">ص '+l[1]+' ›</span></a></li>'}).join('')+'</ul></div>';
 h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">أسئلة الكتاب على دروس هذه الوحدة.</p><a class="om-btn gold" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'">تدريب الوحدة</a></div>';
