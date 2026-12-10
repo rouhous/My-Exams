@@ -57,9 +57,9 @@ def verify():
         extra = [n for n in got if n not in want]
         print('MISMATCH: folder %d files, loader %d entries' % (len(want), len(got)), file=sys.stderr)
         if missing:
-            print('  in the folder but not listed (%d): %s' % (len(missing), ', '.join(missing)), file=sys.stderr)
+            print('  in the folder but not listed (%d): %s' % (len(missing), ' '.join(missing)), file=sys.stderr)
         if extra:
-            print('  listed but not in the folder (%d): %s' % (len(extra), ', '.join(extra)), file=sys.stderr)
+            print('  listed but not in the folder (%d): %s' % (len(extra), ' '.join(extra)), file=sys.stderr)
         if not missing and not extra:
             print('  same names, different order', file=sys.stderr)
         return 1
