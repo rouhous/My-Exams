@@ -252,9 +252,9 @@ S.units.push(
    "q": "Choose the correct form: While I ______ with some local teenagers, I realised my French was useful.",
    "o": [
     "was chatting",
-    "chatted",
+    "chat",
     "am chatting",
-    "chat"
+    "chatted"
    ],
    "a": 0,
    "e": "فعل جارٍ في الماضي يقطعه فعل آخر بالماضي البسيط (realised)، فنستخدم الماضي المستمر."
@@ -274,9 +274,9 @@ S.units.push(
    "q": "Which verb is NOT used in the past continuous?",
    "o": [
     "walk",
-    "chat",
+    "play",
     "know",
-    "play"
+    "chat"
    ],
    "a": 2,
    "e": "know فعل حالة (sensing and knowing) ولا يُستخدم في الصيغة المستمرة."
@@ -284,100 +284,100 @@ S.units.push(
   {
    "q": "Complete: I ______ French on signs and in stores, and I heard it on TV.",
    "o": [
+    "see",
     "was seeing",
-    "saw",
     "am seeing",
-    "see"
+    "saw"
    ],
-   "a": 1,
+   "a": 3,
    "e": "see فعل حالة، فيأتي في الماضي البسيط: I saw."
   },
   {
    "q": "Complete: It’s helpful to ______ what the teacher says.",
    "o": [
-    "translate",
     "repeat",
+    "translate",
     "pronounce",
     "mean"
    ],
-   "a": 1,
+   "a": 0,
    "e": "المعنى: من المفيد أن تعيد ما يقوله المعلم، فالفعل repeat."
   },
   {
    "q": "Complete: If I don’t know what a word ______, I look it up.",
    "o": [
     "says",
-    "speaks",
     "means",
+    "speaks",
     "tells"
    ],
-   "a": 2,
+   "a": 1,
    "e": "نسأل عن معنى الكلمة بالفعل mean: what a word means."
   },
   {
    "q": "Which is correct?",
    "o": [
-    "She explained me the rule.",
-    "She explained the rule to me.",
+    "She explained me to the rule.",
     "She explained to me the rule.",
-    "She explained me to the rule."
+    "She explained the rule to me.",
+    "She explained me the rule."
    ],
-   "a": 1,
+   "a": 2,
    "e": "التركيب الصحيح: explain something to someone."
   },
   {
    "q": "Which is correct?",
    "o": [
     "He told the story to us.",
-    "He told us the story.",
+    "He spoke us the story.",
     "He said us the story.",
-    "He spoke us the story."
+    "He told us the story."
    ],
-   "a": 1,
+   "a": 3,
    "e": "نقول tell someone something، أي He told us the story."
   },
   {
    "q": "What does the study tip for sentence and note completion advise?",
    "o": [
-    "To write long answers",
     "To predict the kind of word you need before listening",
+    "To ignore the gaps",
     "To read the questions after listening",
-    "To ignore the gaps"
+    "To write long answers"
    ],
-   "a": 1,
+   "a": 0,
    "e": "النصيحة: توقع نوع الكلمة المطلوبة في الفراغ قبل الاستماع."
   },
   {
    "q": "Which sentence uses the -ing form correctly?",
    "o": [
-    "Copying this allowed Monty to communicate with horses.",
     "Copy this allowed Monty to communicate.",
+    "Copying this allowed Monty to communicate with horses.",
     "To copying this allowed Monty.",
     "Copied this allowed Monty."
    ],
-   "a": 0,
+   "a": 1,
    "e": "صيغة -ing تعمل فاعلًا: Copying this allowed..."
   },
   {
    "q": "Choose the correct rule about strong adjectives.",
    "o": [
     "We use very with strong adjectives.",
+    "We never use adverbs with adjectives.",
     "We use absolutely with strong adjectives.",
-    "We use extremely with strong adjectives.",
-    "We never use adverbs with adjectives."
+    "We use extremely with strong adjectives."
    ],
-   "a": 1,
+   "a": 2,
    "e": "لا نستخدم very أو extremely مع الصفات القوية، بل absolutely: absolutely fantastic."
   },
   {
    "q": "What should you do first when writing a story, according to the study tip?",
    "o": [
     "Write the ending",
-    "Think of an idea that could follow the sentence given",
     "Count the words",
-    "Choose the title"
+    "Choose the title",
+    "Think of an idea that could follow the sentence given"
    ],
-   "a": 1,
+   "a": 3,
    "e": "النصيحة: ابدأ بفكرة تصلح أن تتبع الجملة المعطاة في المهمة، ثم خطط."
   }
  ]

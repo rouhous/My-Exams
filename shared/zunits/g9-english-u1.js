@@ -289,8 +289,8 @@ S.units.push(
    "o": [
     "live",
     "am living",
-    "living",
-    "lives"
+    "lives",
+    "living"
    ],
    "a": 0,
    "e": "حالة دائمة (permanent state)، فنستخدم المضارع البسيط: I live."
@@ -300,8 +300,8 @@ S.units.push(
    "o": [
     "stay",
     "staying",
-    "stays",
-    "stayed"
+    "stayed",
+    "stays"
    ],
    "a": 1,
    "e": "حدث يقع هذه الفترة (this summer)، فنستخدم المضارع المستمر: I’m staying."
@@ -310,9 +310,9 @@ S.units.push(
    "q": "Which sentence uses a stative verb correctly?",
    "o": [
     "I am knowing the answer.",
-    "She is wanting a new phone.",
+    "He is liking football.",
     "I don’t understand this exercise.",
-    "He is liking football."
+    "She is wanting a new phone."
    ],
    "a": 2,
    "e": "understand فعل حالة لا يُستخدم في الصيغة المستمرة، فنقول I don’t understand."
@@ -320,43 +320,43 @@ S.units.push(
   {
    "q": "Choose the correct sentence.",
    "o": [
-    "She is always late for class.",
-    "She always is late for class.",
     "She late always is for class.",
-    "Always she is late for class."
+    "She always is late for class.",
+    "Always she is late for class.",
+    "She is always late for class."
    ],
-   "a": 0,
+   "a": 3,
    "e": "ظرف التكرار always يأتي بعد فعل be: She is always late."
   },
   {
    "q": "Complete: I’m very ______ on sport, but only watching it, not playing it!",
    "o": [
-    "interested",
     "keen",
     "good",
+    "interested",
     "afraid"
    ],
-   "a": 1,
+   "a": 0,
    "e": "التركيب keen on، كما في نص كودي: I’m also keen on sport."
   },
   {
    "q": "Complete: Frank’s brilliant ______ cooking.",
    "o": [
     "in",
-    "on",
     "at",
-    "of"
+    "of",
+    "on"
    ],
-   "a": 2,
+   "a": 1,
    "e": "good/brilliant تُتبع بـ at: brilliant at cooking."
   },
   {
    "q": "Which adjective describes someone who enjoys spending time with other people?",
    "o": [
     "shy",
-    "serious",
+    "lazy",
     "sociable",
-    "lazy"
+    "serious"
    ],
    "a": 2,
    "e": "sociable هو من يستمتع بوقت الناس ويحب مخالطتهم، كما في تعريفات الدرس."
@@ -364,21 +364,21 @@ S.units.push(
   {
    "q": "Which adjective means unkind to other people?",
    "o": [
+    "lazy",
     "rude",
     "noisy",
-    "unpleasant",
-    "lazy"
+    "unpleasant"
    ],
-   "a": 2,
+   "a": 3,
    "e": "unpleasant في الدرس: someone who is unkind to other people."
   },
   {
    "q": "What is a megacity?",
    "o": [
     "A city with more than ten million people.",
-    "A city near the sea.",
     "A very old city.",
-    "A city with no cars."
+    "A city with no cars.",
+    "A city near the sea."
    ],
    "a": 0,
    "e": "الدرس يعرّفها: مدينة يسكنها أكثر من عشرة ملايين نسمة."
@@ -386,10 +386,10 @@ S.units.push(
   {
    "q": "In the study tip for multiple matching, what must you check?",
    "o": [
-    "Only the first piece of information",
-    "That all the information matches, not just some of it",
     "The spelling of every word",
-    "The number of paragraphs"
+    "That all the information matches, not just some of it",
+    "The number of paragraphs",
+    "Only the first piece of information"
    ],
    "a": 1,
    "e": "نصيحة الدرس: تأكد من مطابقة كل المعلومات لا بعضها فقط."
@@ -397,23 +397,23 @@ S.units.push(
   {
    "q": "What are the four content points of the email in Lesson 6?",
    "o": [
-    "Name, age, school, marks",
-    "Where you live, what you enjoy, what you are like, why they should choose you",
+    "Food, music, sport, travel",
     "Family, friends, hobbies, holidays",
-    "Food, music, sport, travel"
+    "Where you live, what you enjoy, what you are like, why they should choose you",
+    "Name, age, school, marks"
    ],
-   "a": 1,
+   "a": 2,
    "e": "الإعلان يطلب هذه النقاط الأربع، ونموذج رهف يغطيها في أربع فقرات."
   },
   {
    "q": "Complete: My life is ______ unusual because I live in a small village.",
    "o": [
-    "quite",
     "very much",
     "many",
-    "a lot"
+    "a lot",
+    "quite"
    ],
-   "a": 0,
+   "a": 3,
    "e": "من نموذج رهف: My life is very unusual... وتُستخدم quite/very مع الصفات؛ quite هو الخيار الصحيح هنا."
   }
  ]
