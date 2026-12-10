@@ -6,7 +6,7 @@ S.book="cls9_Social_Studies_P1";S.pdf="https://home.moe.gov.om/files/manaheg/ict
 var T=S.t2||(S.t2={});T.book="cls9_Social_Studies_P2";T.pdf="https://ict.moe.gov.om/book/PDF/9/cls9_Social_Studies_P2/files/downloads/cls9_Social_Studies_P2.pdf";T.term="2";T.off=4;T.units=T.units||[];
 T.units.push({
  "u": 5,
- "t": "الوحدة الخامسة: المواقع الاقتصادية للحضارات العمانية",
+ "t": "الوحدة الخامسة: التواصل الحضاري البحري العماني",
  "p": 39,
  "lessons": [
   [
