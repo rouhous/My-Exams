@@ -47,6 +47,23 @@
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
 .chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:#0f4c55;text-decoration:none;font-size:.9em;white-space:nowrap}
 .chips a.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
+
+.uless{padding:2px 0}
+.lacc{border:1px solid #e8eeee;border-radius:12px;margin:8px 0;background:#fff;overflow:hidden}
+.lacc>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:.95em;color:#0f4c55;background:#f6faf9}
+.lacc>summary::-webkit-details-marker{display:none}
+.lacc>summary:after{content:"\25BE";font-size:.72em;color:#1f7a80}
+.lacc[open]>summary:after{content:"\25B4"}
+.lacc[open]>summary{border-bottom:1px solid #eef2f1}
+.zb{list-style:none;margin:0;padding:6px 12px 0}
+.zb li{position:relative;padding:7px 20px 7px 0;line-height:1.85;font-size:.95em;color:#243b3e;border-bottom:1px dashed #f0f4f3}
+.zb li:last-child{border-bottom:0}
+.zb li:before{content:"\2022";position:absolute;right:2px;top:6px;color:#c9a227;font-size:1.15em}
+.kwrow{padding:8px 12px 6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kwrow b{font-size:.82em;color:#1f7a80;width:100%;margin-bottom:2px}
+.kw{background:#eef7f6;color:#0f4c55;border:1px solid #d6e8e6;border-radius:999px;padding:3px 10px;font-size:.82em}
+.ztxt{margin:0;padding:10px 12px;line-height:1.9;font-size:.95em;color:#243b3e}
+.lacc img{width:100%;max-width:230px;border-radius:10px;display:block;margin:10px auto 2px;border:1px solid #e3e9e8}
 </style>
 </head>
 <body class="om-shell jz" data-back="index.html">
@@ -75,7 +92,19 @@ h+='<div class="zu"><h3>🗂️ اختبارات الوحدة</h3><div class="ug
 if(unit.q&&unit.q.length){
  h+='<div class="zu"><h3>✏️ أسئلة الوحدة '+unit.u+'</h3><p class="hint">اضغط الإجابة لتظهر.</p>'+unit.q.map(function(b){return '<div class="lcard"><div class="lh"><span>'+esc(b.t)+'</span><small>ص '+b.p+'</small></div><div class="lb">'+b.qs.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+(q[1]?'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details>':'<div class="pgnote">الإجابة في الكتاب ص '+b.p+' (الشكل)</div>')+'</div>'}).join('')+'</div></div>'}).join('')+'</div>';
 }
-h+='<div class="zu"><h3>📘 المراجعة</h3><p class="hint">ملخص الوحدة وأهم نقاطها وشرح الدروس.</p><a class="om-btn" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'">ملخص الوحدة '+unit.u+'</a></div>';
+h+='<div class="zu"><h3>📘 المراجعة</h3>';
+var su=unit.sum||[];
+if(su.length){
+ h+='<div class="uless">'+su.map(function(s){
+  var body;
+  if(s.b&&s.b.length){body='<ul class="zb">'+s.b.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
+    +((s.key&&s.key.length)?'<div class="kwrow"><b>كلمات للحفظ</b>'+s.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>':'');}
+  else{body='<p class="ztxt">'+esc(s.s||'')+'</p>';}
+  return '<details class="lacc"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'+body
+   +(s.im?'<img loading="lazy" src="'+esc(s.im)+'" alt="">':'')+'</details>';
+ }).join('')+'</div>';
+}else{h+='<p class="hint">ملخص هذه الوحدة قيد الإعداد.</p>';}
+h+='</div>';
 
 document.getElementById('app').innerHTML=h;
 }
