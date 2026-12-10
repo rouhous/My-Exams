@@ -117,7 +117,10 @@ h+='</div>';
 if(unit.sum&&unit.sum.length){
  h+='<div class="zu"><h3>🔎 شرح الدروس صفحة صفحة</h3><p class="hint">ملخص كل درس مأخوذ من صفحات الكتاب، وصورة الصفحة تحتها لفتحها.</p>';
  h+=unit.sum.map(function(s){
-  return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+esc(s.s)
+  var txt=(s.s&&String(s.s).trim())?esc(s.s):((s.b||[]).map(function(x){return '<div class="lbul">• '+esc(x)+'</div>'}).join('')||'');
+  var kw=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
+  return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+txt
+   +(kw?'<div class="kwrow"><b>كلمات للحفظ</b>'+kw+'</div>':'')
    +'<img loading="lazy" src="'+IMG+(s.p+OFF)+'.jpg" onerror="zimgFallback(this,'+(s.p+OFF)+')" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
    +'<a class="open" href="'+BB+(s.p+OFF)+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a></div></div>';
  }).join('')+'</div>';
