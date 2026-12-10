@@ -10,7 +10,7 @@ Two modes:
 Both modes exit non-zero when the list does not match the folder, so a stale
 list is a loud failure and never a silent gap.
 """
-import os, re, sys
+import os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOADER = os.path.join(ROOT, 'shared', 'zunits.js')
@@ -64,6 +64,30 @@ def verify():
             print('  same names, different order', file=sys.stderr)
         return 1
     print('loader matches the folder: %d files' % len(want))
+    return subject_index(True)
+
+
+def subject_index(check_only):
+    """Build (or verify) shared/zsubjects.js, the grade -> subject list grade.html
+    reads. Kept in the same step as the loader so the two can never drift apart."""
+    script = os.path.join(ROOT, 'scripts', 'build-subject-index.mjs')
+    if not os.path.exists(script):
+        print('missing builder: %s' % script, file=sys.stderr)
+        return 1
+    args = ['node', script] + (['--check'] if check_only else [])
+    try:
+        r = subprocess.run(args, capture_output=True, text=True, cwd=ROOT)
+    except FileNotFoundError:
+        print('node not found: cannot build shared/zsubjects.js', file=sys.stderr)
+        return 1
+    out = (r.stdout or '').strip()
+    if out:
+        print(out)
+    if r.returncode != 0:
+        err = (r.stderr or '').strip()
+        if err:
+            print(err, file=sys.stderr)
+        return 1
     return 0
 
 
@@ -89,6 +113,8 @@ def main(argv):
     current = '  var files = [' + hits[0] + '];'
     if current == newline:
         print('loader already lists %d files, nothing to do' % len(names))
+        if subject_index(False):
+            return 1
         return verify()
     out = PAT.sub(lambda m: newline, src, count=1)
     if NEEDLE not in out:
@@ -97,6 +123,8 @@ def main(argv):
     with open(LOADER, 'w', encoding='utf-8') as f:
         f.write(out)
     print('loader updated: %d files' % len(names))
+    if subject_index(False):
+        return 1
     return verify()
 
 

@@ -18,13 +18,15 @@
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zaw.js"></script>
+<script src="./shared/zsubjects.js"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return /الإنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
 var g=+Q('grade');if(!GN[g])location.replace('./index.html');
 document.querySelector('.om-hero h1').textContent=GN[g]||'';document.querySelector('.om-hero p').textContent='اختر المادة';document.title=(GN[g]||'')+' | جاهز للاختبار';
 var subs=[];ZAW.forEach(function(r){if(r[0]===g&&subs.indexOf(r[3])<0)subs.push(r[3])});
+if(typeof ZSUBJ!=='undefined'&&ZSUBJ[g])ZSUBJ[g].forEach(function(n){if(subs.indexOf(n)<0)subs.push(n)});
 if(subs.indexOf('اللغة الإنجليزية')<0)subs.push('اللغة الإنجليزية');
 subs.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar')});
-document.getElementById('app').innerHTML='<h2>المواد</h2><div class="cg">'+subs.map(function(n){return '<a class="row live" style="text-decoration:none;color:inherit" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'"><div class="ic">▤</div><div><b>'+esc(n)+'</b><small>'+(trainURL(n,g)?'تدريب · اختبارات سابقة':'اختبارات سابقة')+'</small></div></a>'}).join('')+'</div>';
+document.getElementById('app').innerHTML='<h2>المواد</h2><div class="cg">'+subs.map(function(n){var hp=ZAW.some(function(r){return r[0]===g&&r[3]===n});var lab=trainURL(n,g)?'تدريب · اختبارات سابقة':(hp?'اختبارات سابقة':'دروس ومراجعة');return '<a class="row live" style="text-decoration:none;color:inherit" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'"><div class="ic">▤</div><div><b>'+esc(n)+'</b><small>'+lab+'</small></div></a>'}).join('')+'</div>';
 </script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>
