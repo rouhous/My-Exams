@@ -1832,15 +1832,22 @@
    "minWords": 50,
    "prompt": "Look at the three pictures. Write a story of at least 50 words about joining a new free-time sports club. Explain what happened first, next and finally. Use past-time expressions.",
    "pictureOptions": [
+    "bus",
     "park",
-    "beach",
-    "bus"
+    "beach"
    ],
    "pictureFiles": {
-    "beach": "beach-v6a",
-    "bus": "bus-v6a",
-    "park": "park-v6a"
-   }
+    "bus": "bus-g6a-2d.svg",
+    "park": "park-g6a-2d.svg",
+    "beach": "beach-g6a-2d.svg"
+   },
+   "wordBank": [
+    "club",
+    "coach",
+    "team",
+    "match",
+    "practise"
+   ]
   },
   {
    "id": "g6-a-writing-2",
