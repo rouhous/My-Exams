@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["الرياضيات"]||(Z["الرياضيات"]={"book":"cls9_Student_P1_math","pdf":"https://home.moe.gov.om/files/manaheg/ict-g09-cls9-math-student-s1-book.pdf","term":"1","units":[]});
+var S=Z["الرياضيات"]||(Z["الرياضيات"]={"book":"cls9_Math_Student_S1_book","pdf":"https://home.moe.gov.om/files/manaheg/ict-g09-cls9-math-student-s1-book.pdf","term":"1","units":[]});
 S.units.push({
  "u": 1,
  "t": "أنواع الأعداد والعمليات عليها",
