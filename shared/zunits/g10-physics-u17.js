@@ -1,6 +1,8 @@
 (function(){var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-var S=Z["الفيزياء"]||(Z["الفيزياء"]={"book":"cls10_Phys_SB_P1","term":"1","off":2,"units":[]});
-var T=S.t2||(S.t2={"book":"cls10_Physics_Talib_P2","term":"2","off":1,"units":[]});
+var S=Z["الفيزياء"]||(Z["الفيزياء"]={});
+S.book="cls10_Phys_SB_P1";S.term="1";S.off=2;S.units=S.units||[];
+var T=S.t2||(S.t2={});
+T.book="cls10_Physics_Talib_P2";T.term="2";T.off=1;T.units=T.units||[];
 T.units.push({
  "u": 17,
  "t": "تأثير المحرك",
