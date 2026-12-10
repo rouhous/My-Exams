@@ -217,7 +217,7 @@
     "التعرية",
     "الرباعي"
    ],
-   "im": "https://rouhous.github.io/my-exams-ill/g7-science-u5-l9.webp"
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g7-science-u5-l9.webp"
   }
  ],
  "pts": [
