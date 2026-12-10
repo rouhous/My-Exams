@@ -450,7 +450,8 @@
     "التشريح",
     "الفسيولوجيا",
     "علم الأعصاب"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g7-science-u1-l10.webp"
   }
  ],
  "pts": [
