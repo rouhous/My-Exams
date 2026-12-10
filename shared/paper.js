@@ -22,7 +22,7 @@
   }
   if (!/^[a-z0-9\-]{3,64}$/i.test(pid)) { fail('لم يتم تحديد ورقة. افتح هذه الصفحة من رابط الورقة.'); return; }
   var sc = document.createElement('script');
-  sc.src = './papers/' + pid + '.js';
+  sc.src = './shared/papers/' + pid + '.js';
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
     if (!P) { fail('لم أجد هذه الورقة: ' + pid); return; }
