@@ -1833,13 +1833,13 @@
    "prompt": "Look at the three pictures. Write a story of at least 50 words about joining a new free-time sports club. Explain what happened first, next and finally. Use past-time expressions.",
    "pictureOptions": [
     "bus",
-    "park",
+    "pitch",
     "beach"
    ],
    "pictureFiles": {
-    "bus": "bus-g6a-2d.svg",
-    "park": "park-g6a-2d.svg",
-    "beach": "beach-g6a-2d.svg"
+    "bus": "g6a-1-bus.webp",
+    "pitch": "g6a-2-pitch.webp",
+    "beach": "g6a-3-beach.webp"
    },
    "wordBank": [
     "club",
@@ -2217,13 +2217,22 @@
    "minWords": 50,
    "prompt": "Look at the three pictures. Write a story of at least 50 words about preparing a simple technology project for school. Explain how you used the devices and what happened.",
    "pictureOptions": [
-    "recycling-station",
-    "magnifying-leaf",
-    "library"
+    "library",
+    "recycling",
+    "magnifier"
    ],
    "pictureFiles": {
-    "library": "library-v6b"
-   }
+    "library": "g6b-1-library.webp",
+    "recycling": "g6b-2-recycling.webp",
+    "magnifier": "g6b-3-magnifier.webp"
+   },
+   "wordBank": [
+    "project",
+    "research",
+    "materials",
+    "device",
+    "present"
+   ]
   },
   {
    "id": "g6-b-writing-2",
@@ -2592,13 +2601,22 @@
    "minWords": 50,
    "prompt": "Look at the three pictures. Write a story of at least 50 words about exploring an unfamiliar place in Oman. Include your journey, something you discovered and how you returned home.",
    "pictureOptions": [
-    "boat",
-    "mountain",
-    "backpack"
+    "signpost",
+    "cave",
+    "sail"
    ],
    "pictureFiles": {
-    "boat": "boat-v6c"
-   }
+    "signpost": "g6c-1-signpost.webp",
+    "cave": "g6c-2-cave.webp",
+    "sail": "g6c-3-sail.webp"
+   },
+   "wordBank": [
+    "journey",
+    "explore",
+    "discover",
+    "path",
+    "return"
+   ]
   },
   {
    "id": "g6-c-writing-2",
@@ -2981,10 +2999,17 @@
    "sourceActivityId": "g6-c-writing-1",
    "mediaId": "g6-c-writing-1",
    "pictureFiles": {
-    "beach": "beach-v6d",
-    "boat": "boat-v6d",
-    "bridge": "bridge-v6d"
-   }
+    "bridge": "g6d-1-bridge.webp",
+    "beach": "g6d-2-rockpool.webp",
+    "boat": "g6d-3-boat.webp"
+   },
+   "wordBank": [
+    "bridge",
+    "cross",
+    "discover",
+    "shells",
+    "return"
+   ]
   },
   {
    "id": "g6-d-writing-2",
