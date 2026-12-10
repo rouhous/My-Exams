@@ -37,6 +37,7 @@ function parse(){var h=location.hash.replace(/^#/,'').split('/');var t=h[0].repl
  if(!t&&Q('term')==='2'&&hasT2)t='2';if(!t&&terms.length<2)t=terms[0]||'1';if(!t&&Q('term')==='1'&&hasT1)t='1';return {t:t,sec:sec}}
 function go(t,sec){location.hash='t'+t+(sec?'/'+sec:'')}
 function render(){
+ if(!ZU||(!hasT1&&!hasT2)){var e='<div class="cg">'+grp(esc(n))+'<div class="row" style="color:inherit"><div class="ic">◌</div><div><b>هذه المادة قيد الإعداد</b><small>لم تُنشر وحدات '+esc(n)+' للصف '+(GN[g]||'')+' بعد، وستظهر هنا فور جهوزها.</small></div></div>';if(te)e+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');e+=row('./grade.html?grade='+g,'↩','رجوع إلى مواد الصف','كل مواد '+(GN[g]||''));document.getElementById('app').innerHTML=e+'</div>';window.scrollTo(0,0);return}
  var st=parse(),term=st.t,sec=st.sec,cur=term==='2'?t2:t1;
  var tk=term==='2'?'&term=2':'';var zbase='./ztest.html?grade='+g+'&subject='+enc+tk;
  var o='<div class="cg">';
