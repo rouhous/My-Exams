@@ -116,13 +116,14 @@ window.zimgFallback=function(el,n){if(el.getAttribute('data-tried')==='1'){el.st
 document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
 document.title=n+' — '+unit.t+' | جاهز للاختبار';
+var FROM_SUM=/[?&]from=sum(&|$)/.test(location.search);
 var h='';
 if(unit.v===2){
- h+='<div class="zu" style="background:none;box-shadow:none;border:0;padding:0;margin:0"><details class="uacc"><summary><span>'+esc('الوحدة '+unit.u+' · '+unit.t)+'</span><small>'+unit.sum.length+' دروس · ص '+unit.p+'</small></summary><div class="uless">';
+ h+='<div class="zu" style="background:none;box-shadow:none;border:0;padding:0;margin:0"><details class="uacc"'+(FROM_SUM?' open':'')+'><summary><span>'+esc('الوحدة '+unit.u+' · '+unit.t)+'</span><small>'+unit.sum.length+' دروس · ص '+unit.p+'</small></summary><div class="uless">';
  h+=unit.sum.map(function(s,li){
   var b=(s.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
   var k=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
-  return '<details class="lacc"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'
+  return '<details class="lacc"'+(FROM_SUM?' open':'')+'><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'
    +'<ul class="zb">'+b+'</ul>'
    +(k?'<div class="kwrow"><b>كلمات للحفظ</b>'+k+'</div>':'')
    +(s.im?zfig(s):'')
