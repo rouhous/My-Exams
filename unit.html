@@ -87,7 +87,7 @@ var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
 if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
 var unit=subj.units.filter(function(x){return x.u===u})[0]||subj.units[0];
-var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';var BOOKOFF={'cls7_Math_talib_p1':14};var OFF=BOOKOFF[subj.book]||0;
+var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';var BOOKOFF={'cls7_Math_talib_p1':14};var OFF=(subj.off!==undefined&&subj.off!==null)?subj.off:(BOOKOFF[subj.book]||0);
 var IMG='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/files/mobile/';
 document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
