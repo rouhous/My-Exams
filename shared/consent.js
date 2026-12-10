@@ -13,6 +13,7 @@
     go: 'متابعة',
     off: 'التصحيح بالذكاء الاصطناعي متوقف.',
     offLink: 'لتفعيله اضغط هنا.',
+    note: 'تقدير تدريبي وليس تقييمًا رسميًا. عند الموافقة يُرسل نص كتابتك وموضوع المهمة ونوعها وصفك إلى خدمة الذكاء الاصطناعي (Groq) للتصحيح والملاحظات. لا تكتب اسمك أو عنوانك أو رقم هاتفك.',
     oneTest: 'فعّل التصحيح لهذا الاختبار فقط',
     settings: 'الإعدادات',
     aiRow: 'تصحيح الكتابة بالذكاء الاصطناعي',
@@ -75,6 +76,8 @@
     var on = aiOn();
     d.querySelectorAll('[data-mex-ai-only]').forEach(function (el) { el.hidden = !on; });
     d.querySelectorAll('[data-mex-ai-off]').forEach(function (el) { el.hidden = on; });
+    /* The paper pages build their own note; keep the wording identical to the one above. */
+    d.querySelectorAll('.mai-note').forEach(function (el) { if (el.textContent !== TXT.note) el.textContent = TXT.note; });
   }
 
   /* Called by the paper page: builds the off-state block for a writing box. */
@@ -91,6 +94,13 @@
     paint();
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot); else boot();
+
+  /* A paper page asks per exam when the saved choice is off. That answer is the consent,
+     so record it before the page's own handler starts the send. */
+  d.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (t && t.closest && t.closest('.mai-yes') && !aiOn()) setAi(true);
+  }, true);
 
   w.MexConsent = {
     aiOn: aiOn, accepted: accepted, setAi: setAi, setPriv: setPriv,
