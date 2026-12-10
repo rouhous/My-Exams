@@ -58,6 +58,7 @@ function render(){
   var units=(cur&&cur.units)||[];
   var hasT=!!(cur&&((cur.comp&&cur.comp.length)||units.some(function(x){return x.tq&&x.tq.length})));
   if(te)o+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');
+  if(hasT)o+=row('./cards.html?grade='+g+'&subject='+enc+tk,'▣','بطاقات الأسئلة','بطاقات من أسئلة المادة: وحدة أو مخصص');
   units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
   if(cur&&cur.comp&&cur.comp.length)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');

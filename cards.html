@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<title>بطاقات الأسئلة | جاهز للاختبار</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<style>
+.cd-box{background:#fff;border:1px solid #eef2f1;border-radius:16px;box-shadow:0 2px 8px rgba(15,76,85,.07);padding:14px;margin:0 0 12px}
+.cd-box h3{margin:0 0 10px;color:#0f4c55;font-size:1.02em}
+.cd-modes{display:flex;gap:8px;margin-bottom:12px}
+.cd-modes button{flex:1;padding:10px;border-radius:12px;border:1px solid #dfe6e5;background:#fff;color:#0f4c55;font:inherit;font-weight:700}
+.cd-modes button.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
+.cd-u{display:flex;align-items:center;gap:10px;padding:9px 6px;border-bottom:1px dashed #eef2f1;line-height:1.7;cursor:pointer}
+.cd-u:last-child{border-bottom:0}
+.cd-u input{width:18px;height:18px;accent-color:#0f4c55;flex:0 0 auto}
+.cd-u small{color:#6b7f7e;margin-inline-start:auto;white-space:nowrap}
+.cd-go{display:block;width:100%;padding:13px;border:0;border-radius:14px;background:#0f4c55;color:#fff;font:inherit;font-weight:700;font-size:1.02em;margin-top:6px}
+.cd-go[disabled]{opacity:.4}
+.cd-bar{display:flex;align-items:center;gap:10px;margin:0 0 10px;color:#0f4c55;font-weight:700}
+.cd-bar i{flex:1;height:6px;border-radius:6px;background:#e3ecea;overflow:hidden;font-style:normal}
+.cd-bar i b{display:block;height:100%;background:#0f4c55;width:0}
+.cd-card{background:#fff;border:1px solid #dfe6e5;border-radius:18px;box-shadow:0 4px 14px rgba(15,76,85,.10);padding:18px 16px;min-height:220px}
+.cd-q{margin:0 0 12px;line-height:2;font-size:1.05em;color:#243b3e}
+.cd-o{display:flex;flex-direction:column;gap:7px}
+.cd-o div{padding:8px 11px;border:1px solid #e3e9e8;border-radius:10px;background:#fbfdfd;line-height:1.7}
+.cd-o div.ok{border-color:#2e7d32;background:#eef8ee;font-weight:700}
+.cd-e{margin-top:12px;padding:10px 12px;border-radius:12px;background:#eef7f6;color:#1d4a4f;line-height:1.9}
+.cd-nav{display:flex;gap:8px;margin-top:12px}
+.cd-nav button{flex:1;padding:12px;border-radius:12px;border:1px solid #0f4c55;background:#fff;color:#0f4c55;font:inherit;font-weight:700}
+.cd-nav button.p{background:#0f4c55;color:#fff}
+.cd-nav button[disabled]{opacity:.35}
+</style>
+</head>
+<body class="om-shell jz" data-back="index.html">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
+<header class="om-hero"><h1>بطاقات الأسئلة</h1><p></p></header>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<script src="./shared/zsum.js"></script>
+<script src="./shared/zunits.js"></script>
+<script>
+function Q(k){return new URLSearchParams(location.search).get(k)||''}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var g=+Q('grade'),n=Q('subject');if(!g||!n)location.replace('./index.html');
+var term=Q('term')==='2'?'2':'1',tk=term==='2'?'&term=2':'';
+document.querySelector('.om-hero p').textContent=n;document.title='بطاقات الأسئلة | '+n;
+var ZU=(typeof ZUNITS!=='undefined'&&ZUNITS[g]&&ZUNITS[g][n])||null;
+var cur=ZU?(term==='2'?ZU.t2:ZU):null;if(!cur){cur=ZU}
+var units=((cur&&cur.units)||[]).filter(function(u){return u.tq&&u.tq.length});
+var comp=((cur&&cur.comp)||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length});
+var groups=units.map(function(u){return {id:String(u.u),t:'الوحدة '+u.u+' — '+(u.t||''),qs:u.tq}});
+if(comp.length)groups.push({id:'comp',t:'شامل',qs:comp});
+var mode='unit',pick={},app=document.getElementById('app'),deck=[],i=0,shown=false;
+var AR='٠١٢٣٤٥٦٧٨٩';function num(x){return String(x).replace(/\d/g,function(d){return AR[d]})}
+function setup(){
+ if(!groups.length){app.innerHTML='<div class="cd-box">لا توجد أسئلة لهذه المادة بعد.</div>';return}
+ if(!Object.keys(pick).length||mode==='unit'&&Object.keys(pick).length>1){pick={};pick[groups[0].id]=1}
+ var o='<div class="cd-modes"><button class="'+(mode==='unit'?'on':'')+'" id="m1">وحدة</button><button class="'+(mode==='custom'?'on':'')+'" id="m2">مخصص</button></div><div class="cd-box"><h3>'+(mode==='unit'?'اختر وحدة':'اختر وحدة أو أكثر')+'</h3>';
+ groups.forEach(function(x){o+='<label class="cd-u"><input type="'+(mode==='unit'?'radio':'checkbox')+'" name="u" value="'+x.id+'"'+(pick[x.id]?' checked':'')+'><span>'+esc(x.t)+'</span><small>'+num(x.qs.length)+' بطاقة</small></label>'});
+ o+='</div><button class="cd-go" id="go">ابدأ البطاقات</button>';
+ app.innerHTML=o;
+ document.getElementById('m1').onclick=function(){mode='unit';setup()};
+ document.getElementById('m2').onclick=function(){mode='custom';setup()};
+ var go=document.getElementById('go');
+ function upd(){go.disabled=!Object.keys(pick).length}
+ [].forEach.call(app.querySelectorAll('.cd-u input'),function(el){el.onchange=function(){if(mode==='unit')pick={};if(el.checked)pick[el.value]=1;else delete pick[el.value];upd()}});
+ upd();
+ go.onclick=function(){deck=[];groups.forEach(function(x){if(pick[x.id])x.qs.forEach(function(q){deck.push(q)})});if(mode==='custom'){for(var k=deck.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=deck[k];deck[k]=deck[j];deck[j]=t}}i=0;shown=false;play()};
+}
+function play(){
+ var c=deck[i];
+ var o='<div class="cd-bar"><span>'+num(i+1)+' / '+num(deck.length)+'</span><i><b style="width:'+Math.round((i+1)/deck.length*100)+'%"></b></i></div><div class="cd-card"><p class="cd-q">'+esc(c.q)+'</p><div class="cd-o">';
+ (c.o||[]).forEach(function(t,k){o+='<div'+(shown&&k===c.a?' class="ok"':'')+'>'+esc(t)+'</div>'});
+ o+='</div>';
+ if(shown&&c.e)o+='<div class="cd-e">'+esc(c.e)+'</div>';
+ o+='</div><div class="cd-nav"><button id="pv"'+(i?'':' disabled')+'>السابق</button><button class="p" id="sh">'+(shown?'إخفاء الإجابة':'أظهر الإجابة')+'</button><button id="nx"'+(i<deck.length-1?'':' disabled')+'>التالي</button></div><div class="cd-nav"><button id="bk">تغيير الاختيار</button></div>';
+ app.innerHTML=o;
+ document.getElementById('pv').onclick=function(){i--;shown=false;play()};
+ document.getElementById('nx').onclick=function(){i++;shown=false;play()};
+ document.getElementById('sh').onclick=function(){shown=!shown;play()};
+ document.getElementById('bk').onclick=setup;
+}
+var u0=Q('unit');if(u0){mode='unit';pick={};pick[u0]=1}
+setup();
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>
