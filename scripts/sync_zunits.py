@@ -9,14 +9,26 @@ LOADER = os.path.join(ROOT, 'shared', 'zunits.js')
 FOLDER = os.path.join(ROOT, 'shared', 'zunits')
 NEEDLE = 'base + "zunits/" + files[j]'
 
+def load_order(name):
+    """Grade, then subject, then units in name order, and a "comp" summary file
+    last for its subject: a comp file reads the unit files of its subject, so it
+    has to load after at least one of them."""
+    parts = name.split('-')
+    grade = parts[0] if parts else ''
+    subject = parts[1] if len(parts) > 1 else ''
+    is_comp = 1 if parts and parts[-1] == 'comp' else 0
+    return (grade, subject, is_comp, name)
+
+
 def main():
     with open(LOADER, encoding='utf-8') as f:
         src = f.read()
     if NEEDLE not in src:
         print('refusing: document.write line is not the expected shape', file=sys.stderr)
         return 1
-    names = sorted(n[:-3] for n in os.listdir(FOLDER)
-                   if n.endswith('.js') and os.path.isfile(os.path.join(FOLDER, n)))
+    names = sorted((n[:-3] for n in os.listdir(FOLDER)
+                    if n.endswith('.js') and os.path.isfile(os.path.join(FOLDER, n))),
+                   key=load_order)
     if not names:
         print('refusing: no unit files found', file=sys.stderr)
         return 1
