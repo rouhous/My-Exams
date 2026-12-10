@@ -1,7 +1,7 @@
 /* grade 9 Arabic (لغتي الجميلة) term 1 — unit 5 */
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["اللغة العربية"]||(Z["اللغة العربية"]={"book":"lugati_jamila_g9p1_Classical","pdf":"https://home.moe.gov.om/files/manaheg/ict-g09-lugati-jamila-g9p1-classical.pdf","term":"1","off":4,"units":[]});
+var S=Z["اللغة العربية"]||(Z["اللغة العربية"]={});S.book="lugati_jamila_g9p1_Classical";S.pdf="https://home.moe.gov.om/files/manaheg/ict-g09-lugati-jamila-g9p1-classical.pdf";S.term="1";S.off=4;S.units=S.units||[];
 S.units.push(
 {
  "u": 5,

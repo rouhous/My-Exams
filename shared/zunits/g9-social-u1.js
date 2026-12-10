@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["الدراسات الاجتماعية"]||(Z["الدراسات الاجتماعية"]={"book":"cls9_Social_Studies_P1","pdf":"https://home.moe.gov.om/files/manaheg/ict-g09-cls9-social-studies-p1.pdf","term":"1","off":4,"units":[]});
+var S=Z["الدراسات الاجتماعية"]||(Z["الدراسات الاجتماعية"]={});S.book="cls9_Social_Studies_P1";S.pdf="https://home.moe.gov.om/files/manaheg/ict-g09-cls9-social-studies-p1.pdf";S.term="1";S.off=4;S.units=S.units||[];
 S.units.push({
  "u": 1,
  "t": "الوحدة الأولى",

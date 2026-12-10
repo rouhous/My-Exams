@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["9"]||(ZUNITS["9"]={});
-var S=Z["التربية الإسلامية"]||(Z["التربية الإسلامية"]={"book":"cls9_Islamic_S1_book","pdf":"https://home.moe.gov.om/files/manaheg/ict-g09-cls9-islamic-s1-book.pdf","term":"1","off":2,"units":[]});
+var S=Z["التربية الإسلامية"]||(Z["التربية الإسلامية"]={});S.book="cls9_Islamic_S1_book";S.pdf="https://home.moe.gov.om/files/manaheg/ict-g09-cls9-islamic-s1-book.pdf";S.term="1";S.off=2;S.units=S.units||[];
 S.units.push({
  "u": 1,
  "t": "الوحدة الأولى",
