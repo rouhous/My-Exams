@@ -10,14 +10,18 @@ FOLDER = os.path.join(ROOT, 'shared', 'zunits')
 NEEDLE = 'base + "zunits/" + files[j]'
 
 def load_order(name):
-    """Grade, then subject, then units in name order, and a "comp" summary file
-    last for its subject: a comp file reads the unit files of its subject, so it
-    has to load after at least one of them."""
+    """Grade, then subject, then units in natural order (u1, u2, ... u9, u10),
+    and a "comp" summary file last for its subject: a comp file reads the unit
+    files of its subject, so it has to load after them."""
     parts = name.split('-')
     grade = parts[0] if parts else ''
     subject = parts[1] if len(parts) > 1 else ''
     is_comp = 1 if parts and parts[-1] == 'comp' else 0
-    return (grade, subject, is_comp, name)
+    rest = tuple(
+        (t.rstrip('0123456789'), int(m.group(1)) if (m := re.search(r'(\d+)$', t)) else -1)
+        for t in parts[2:]
+    )
+    return (grade, subject, is_comp, rest, name)
 
 
 def main():
