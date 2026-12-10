@@ -119,7 +119,7 @@ if(unit.sum&&unit.sum.length){
  h+=unit.sum.map(function(s){
   return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+esc(s.s)
    +'<img loading="lazy" src="'+IMG+(s.p+OFF)+'.jpg" onerror="zimgFallback(this,'+(s.p+OFF)+')" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
-   +'<a class="open" href="'+BB+s.p+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a></div></div>';
+   +'<a class="open" href="'+BB+(s.p+OFF)+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a></div></div>';
  }).join('')+'</div>';
 }
 if(unit.pts&&unit.pts.length){h+='<div class="zu"><h3>⭐ أهم النقاط</h3><ul class="zpt">'+unit.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}
