@@ -32,11 +32,13 @@
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var g=Q('grade'),n=Q('subject');
+var term=Q('term')==='2'?'2':'1';
 var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
+var src=subj?(term==='2'?subj.t2:subj):null;
 if(subj){
- document.getElementById('ttl').textContent='📚 '+n+' · الفصل '+((subj.term||'1')==='1'?'الأول':'الثاني');
+ document.getElementById('ttl').textContent='📚 '+n+' · الفصل '+(term==='2'?'الثاني':'الأول');
  document.getElementById('back').setAttribute('href','rev.html?grade='+g+'&subject='+encodeURIComponent(n));
- var h=(subj.units||[]).map(function(u){
+ var h=((src&&src.units)||[]).map(function(u){
   var les=(u.sum||[]).map(function(s){
    var body;
    if(s.b&&s.b.length){body='<ul class="zb">'+s.b.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
