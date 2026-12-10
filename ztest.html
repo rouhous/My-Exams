@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<title>اختبار | جاهز للاختبار</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
+.chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:#0f4c55;text-decoration:none;font-size:.9em;white-space:nowrap}
+.chips a.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
+.zt{background:#fff;border:1px solid #eef2f1;border-radius:16px;box-shadow:0 2px 8px rgba(15,76,85,.07);padding:12px 14px;margin:0 0 12px}
+.zt h3{margin:4px 0 10px;color:#0f4c55;font-size:1.02em}
+.q{padding:10px 0;border-bottom:1px dashed #eef2f1}
+.q:last-child{border-bottom:0}
+.q>p{margin:0 0 8px;line-height:1.9;font-size:.97em;color:#243b3e}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;align-items:center;gap:9px;padding:7px 10px;border:1px solid #e3e9e8;border-radius:10px;background:#fbfdfd;cursor:pointer;font-size:.95em;line-height:1.7}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.bub{flex:0 0 auto;width:17px;height:12px;border:1.6px solid #7a8b8a;border-radius:50%;background:#fff}
+.opt.sel{border-color:#0f4c55;background:#eef7f6}
+.opt.sel .bub{background:#0f4c55;border-color:#0f4c55}
+.opt.ok{border-color:#2e7d32;background:#eef8ee}
+.opt.ok .bub{background:#2e7d32;border-color:#2e7d32}
+.opt.bad{border-color:#c62828;background:#fdeeee}
+.opt.bad .bub{background:#c62828;border-color:#c62828}
+.fb{margin:8px 0 0;padding:8px 10px;border-radius:10px;font-size:.9em;line-height:1.8;display:none}
+.fb.on{display:block}
+.fb.good{background:#eef8ee;color:#1b5e20}
+.fb.bad{background:#fdeeee;color:#8e1c1c}
+.score{position:sticky;top:0;z-index:5;background:#0f4c55;color:#fff;border-radius:14px;padding:10px 14px;margin:0 0 12px;display:none;font-weight:700;text-align:center}
+.score.on{display:block}
+.zbtn{display:block;width:100%;padding:12px;border:0;border-radius:12px;background:#c9a227;color:#fff;font:inherit;font-weight:700;font-size:1em;cursor:pointer;margin:6px 0 14px}
+.zbtn.alt{background:#0f4c55}
+</style>
+</head>
+<body class="om-shell jz" data-back="index.html">
+<div class="om-top"><a class="om-brand" href="./index.html">My Exams</a></div>
+<header class="om-hero"><h1>جاهز للاختبار</h1><p></p></header>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<script src="./shared/zunits.js"></script>
+<script>
+function Q(k){return new URLSearchParams(location.search).get(k)||''}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+var g=+Q('grade'),n=Q('subject'),u=Q('unit')||'0';
+var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
+if(!GN[g]||!n||!subj){location.replace('./index.html')}
+else{
+var units=subj.units||[];
+var cur=u==='comp'?null:(units.filter(function(x){return String(x.u)===String(u)})[0]||units[0]);
+var qs=(u==='comp')?(subj.comp||[]):((cur&&cur.tq)||[]);
+document.querySelector('.om-hero h1').textContent=n;
+document.querySelector('.om-hero p').textContent=GN[g]+(u==='comp'?' · اختبار شامل':(cur?' · '+cur.t:''));
+document.title=n+' — اختبار | جاهز للاختبار';
+var h='<div class="chips">';
+h+=units.map(function(x){return '<a class="'+(u!=='comp'&&String(x.u)===String(cur.u)?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+'">الوحدة '+x.u+'</a>'}).join('');
+h+='<a class="'+(u==='comp'?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit=comp">شامل</a></div>';
+if(!qs.length){h+='<div class="zt"><p class="hint">أسئلة هذا الاختبار قيد الإعداد.</p></div>';document.getElementById('app').innerHTML=h;}
+else{
+h+='<div class="score" id="sc"></div>';
+h+='<div class="zt"><h3>'+(u==='comp'?esc(subj.compTitle||'اختبار شامل'):'اختبار الوحدة '+cur.u+' · '+esc(cur.t))+'</h3><p class="hint" style="margin:0 0 6px">'+qs.length+' سؤالًا · اختر إجابة واحدة لكل سؤال ثم اضغط «صحّح». التصحيح فوري مع تفسير الإجابة.</p>';
+h+=qs.map(function(q,i){
+ var opts=q.o.map(function(t,j){return '<label class="opt" data-q="'+i+'" data-j="'+j+'"><input type="radio" name="q'+i+'" value="'+j+'"><span class="bub"></span><span>'+esc(t)+'</span></label>'}).join('');
+ return '<div class="q" id="q'+i+'"><p><b>'+(i+1)+')</b> '+esc(q.q)+'</p><div class="opts">'+opts+'</div><div class="fb" id="fb'+i+'"></div></div>';
+}).join('');
+h+='</div><button class="zbtn" id="go">صحّح الاختبار</button><button class="zbtn alt" id="rs" style="display:none">أعد المحاولة</button>';
+document.getElementById('app').innerHTML=h;
+var chosen={};
+document.querySelectorAll('.opt').forEach(function(el){
+ el.addEventListener('click',function(ev){
+  var i=el.dataset.q,j=el.dataset.j;
+  if(document.getElementById('go').disabled)return;
+  chosen[i]=+j;
+  document.querySelectorAll('.opt[data-q="'+i+'"]').forEach(function(o){o.classList.remove('sel')});
+  el.classList.add('sel');
+ });
+});
+document.getElementById('go').onclick=function(){
+ var right=0;
+ qs.forEach(function(q,i){
+  var fb=document.getElementById('fb'+i);
+  document.querySelectorAll('.opt[data-q="'+i+'"]').forEach(function(o){
+   var j=+o.dataset.j;
+   if(j===q.a)o.classList.add('ok');
+   if(chosen[i]===j&&j!==q.a)o.classList.add('bad');
+  });
+  var ok=chosen[i]===q.a;
+  if(ok)right++;
+  fb.className='fb on '+(ok?'good':'bad');
+  fb.innerHTML=(ok?'✔ إجابة صحيحة. ':'✘ الإجابة الصحيحة: '+esc(q.o[q.a])+'. ')+(q.e?'<br>'+esc(q.e):'');
+ });
+ var pct=Math.round(right*100/qs.length);
+ var sc=document.getElementById('sc');
+ sc.className='score on';
+ sc.textContent='نتيجتك: '+right+' من '+qs.length+' ('+pct+'%)';
+ this.disabled=true;this.style.opacity=.6;
+ document.getElementById('rs').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+};
+document.getElementById('rs').onclick=function(){location.reload()};
+}
+}
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>
