@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" font-family="sans-serif">
+<rect width="320" height="260" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<text x="160" y="20" font-size="13" fill="#111111" text-anchor="middle">أسطوانة</text>
+<ellipse cx="160" cy="90" rx="44.0" ry="14.1" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<line x1="116.0" y1="90" x2="116.0" y2="200.0" stroke="#111111" stroke-width="2"/>
+<line x1="204.0" y1="90" x2="204.0" y2="200.0" stroke="#111111" stroke-width="2"/>
+<path d="M116.0,200.0 A44.0,14.1 0 0 0 204.0,200.0" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<line x1="160" y1="90" x2="204.0" y2="90" stroke="#111111" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="182.0" y="120.1" font-size="12" fill="#111111" text-anchor="middle">٢ سم</text>
+<line x1="218.0" y1="90" x2="218.0" y2="200.0" stroke="#111111" stroke-width="1.2" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="224.0" y="149.0" font-size="12" fill="#111111">٥ سم</text>
+</svg>

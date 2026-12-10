@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" font-family="sans-serif">
+<rect width="320" height="320" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<rect x="120" y="34" width="80" height="34" rx="6" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="160" y="56" font-size="12" fill="#111111" text-anchor="middle">الفم</text>
+<line x1="160" y1="68" x2="160" y2="100" stroke="#111111" stroke-width="2"/>
+<text x="226" y="92" font-size="11" fill="#111111" text-anchor="middle">المريء</text>
+<line x1="190" y1="92" x2="172" y2="92" stroke="#111111" stroke-width="1"/>
+<rect x="108" y="100" width="104" height="62" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="160" y="136" font-size="12" fill="#111111" text-anchor="middle">المعدة</text>
+<line x1="160" y1="162" x2="160" y2="186" stroke="#111111" stroke-width="2"/>
+<path d="M120,186 L200,186 Q212,186 212,198 Q212,210 200,210 L120,210 Q108,210 108,222 Q108,234 120,234 L200,234" fill="none" stroke="#111111" stroke-width="2"/>
+<text x="268" y="214" font-size="11" fill="#111111" text-anchor="middle">الأمعاء الدقيقة</text>
+<line x1="232" y1="208" x2="208" y2="208" stroke="#111111" stroke-width="1"/>
+<path d="M74,178 L74,286 L246,286 L246,178" fill="none" stroke="#111111" stroke-width="2"/>
+<text x="160" y="306" font-size="11" fill="#111111" text-anchor="middle">الأمعاء الغليظة</text>
+</svg>

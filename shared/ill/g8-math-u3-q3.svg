@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250" font-family="sans-serif">
+<rect width="300" height="250" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<text x="150" y="20" font-size="13" fill="#111111" text-anchor="middle">زوايا حول نقطة</text>
+<line x1="150" y1="125" x2="150.0" y2="30.0" stroke="#111111" stroke-width="2"/>
+<line x1="150" y1="125" x2="232.3" y2="77.5" stroke="#111111" stroke-width="2"/>
+<line x1="150" y1="125" x2="197.5" y2="207.3" stroke="#111111" stroke-width="2"/>
+<line x1="150" y1="125" x2="55.0" y2="125.0" stroke="#111111" stroke-width="2"/>
+<path d="M150.0,91.0 A34,34 0 0 1 179.4,108.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="176.0" y="84.0" font-size="12" fill="#111111" text-anchor="middle">؟</text>
+<path d="M179.4,108.0 A34,34 0 0 1 167.0,154.4" fill="none" stroke="#111111" stroke-width="1.2"/>
+<path d="M167.0,154.4 A34,34 0 0 1 116.0,125.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<path d="M116.0,125.0 A34,34 0 0 1 150.0,91.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+</svg>
