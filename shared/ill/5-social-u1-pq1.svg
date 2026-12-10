@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="250" viewBox="0 0 340 250" role="img" aria-label="كرة من الفضة عليها نقش الأقاليم السبعة">
+  <rect width="340" height="250" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <circle cx="170" cy="108" r="76"/>
+    <ellipse cx="170" cy="108" rx="36" ry="76"/>
+    <ellipse cx="170" cy="108" rx="64" ry="76"/>
+    <line x1="94" y1="108" x2="246" y2="108"/>
+    <ellipse cx="170" cy="108" rx="76" ry="32" stroke-dasharray="5 4"/>
+    <path d="M126 186h88l14 34h-116z"/>
+    <line x1="112" y1="220" x2="228" y2="220"/>
+  </g>
+  <g font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111" text-anchor="middle">
+    <text x="152" y="74">١</text>
+    <text x="200" y="92">٢</text>
+    <text x="126" y="98">٣</text>
+    <text x="170" y="126">٤</text>
+    <text x="212" y="120">٥</text>
+    <text x="138" y="146">٦</text>
+    <text x="186" y="158">٧</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="300" viewBox="0 0 380 300" role="img" aria-label="الكرة الأرضية وعليها خطوط الطول ودوائر العرض">
+  <rect width="380" height="300" fill="#fff"/>
+  <g fill="none" stroke="#777" stroke-width="1.4">
+    <ellipse cx="190" cy="150" rx="88" ry="13"/>
+    <ellipse cx="190" cy="105" rx="72" ry="11"/>
+    <ellipse cx="190" cy="195" rx="72" ry="11"/>
+    <ellipse cx="190" cy="72" rx="42" ry="7"/>
+    <ellipse cx="190" cy="228" rx="42" ry="7"/>
+    <ellipse cx="190" cy="150" rx="32" ry="95"/>
+    <ellipse cx="190" cy="150" rx="64" ry="95"/>
+  </g>
+  <circle cx="190" cy="150" r="95" fill="none" stroke="#111" stroke-width="2"/>
+  <line x1="190" y1="55" x2="190" y2="245" stroke="#111" stroke-width="2.4"/>
+  <line x1="95" y1="150" x2="285" y2="150" stroke="#111" stroke-width="2.4"/>
+  <g font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#111" text-anchor="middle">
+    <text x="190" y="40">خط جرينتش</text>
+    <text x="325" y="154">دائرة الاستواء</text>
+  </g>
+</svg>

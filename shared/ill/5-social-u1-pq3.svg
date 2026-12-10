@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="250" viewBox="0 0 260 250" role="img" aria-label="جهاز محمول باليد لتحديد المواقع">
+  <rect width="260" height="250" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="2.5">
+    <rect x="76" y="18" width="108" height="212" rx="16"/>
+    <rect x="88" y="40" width="84" height="102" rx="7" fill="#f2f4f4"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <path d="M130 66c-11 0-20 9-20 20 0 16 20 34 20 34s20-18 20-34c0-11-9-20-20-20z"/>
+  </g>
+  <circle cx="130" cy="86" r="6.5" fill="#111"/>
+  <g fill="none" stroke="#111" stroke-width="1.6">
+    <path d="M96 34a26 26 0 0 1 24-14"/>
+    <path d="M92 26a34 34 0 0 1 32-18"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <circle cx="112" cy="172" r="10"/>
+    <circle cx="148" cy="172" r="10"/>
+    <rect x="104" y="196" width="52" height="12" rx="6"/>
+  </g>
+</svg>

@@ -1,0 +1,279 @@
+/* ============================================================
+   Ministry-shape paper view for subject papers (My Exams).
+   Renders a paper from window.PAPERS[<id>] (see papers/README.md):
+   figures inside a question (item fields f + fc, the same names the
+   unit-test page uses), written-answer items, a mark on every item in
+   the margin, and the paper total.
+   Used only by paper.html; no existing page loads this file.
+   ============================================================ */
+(function () {
+  'use strict';
+  var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+  var LETTERS = ['أ', 'ب', 'ج', 'د', 'هـ'];
+  function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var app = document.getElementById('app');
+  var bar = document.getElementById('bar');
+  var pid = (new URLSearchParams(location.search).get('paper') || '').trim();
+
+  function fail(msg) {
+    if (app) app.innerHTML = '<div class="sheet"><p style="padding:24px;text-align:center;color:#8e1c1c;font-size:15px">' + esc(msg) + '</p></div>';
+  }
+  if (!/^[a-z0-9\-]{3,64}$/i.test(pid)) { fail('لم يتم تحديد ورقة. افتح هذه الصفحة من رابط الورقة.'); return; }
+  var sc = document.createElement('script');
+  sc.src = './papers/' + pid + '.js';
+  sc.onload = function () {
+    var P = (window.PAPERS || {})[pid];
+    if (!P) { fail('لم أجد هذه الورقة: ' + pid); return; }
+    boot(P);
+  };
+  sc.onerror = function () { fail('لم أجد هذه الورقة: ' + pid); };
+  document.head.appendChild(sc);
+
+  function boot(P) {
+    var SKEY = 'myexams-paper-v1:' + pid;
+    var state = { c: {}, t: {}, k: {}, done: false, key: /[?&]key=1\b/.test(location.search) };
+    try { var raw = localStorage.getItem(SKEY); if (raw) { var o = JSON.parse(raw); for (var k in o) state[k] = o[k]; } } catch (e) { }
+    function save() { try { localStorage.setItem(SKEY, JSON.stringify(state)); } catch (e) { } }
+
+    var figs = {}, figN = 0, num = 0, meta = [], total = 0, allItems = [];
+
+    function figHtml(path, n, cap) {
+      return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cap || 'شكل') + '" style="display:block;max-width:340px;width:100%;height:auto"></span>' +
+        '<figcaption>الشكل (' + toAr(n) + ')' + (cap ? ': ' + esc(cap) : '') + '</figcaption></figure>';
+    }
+    function marks(it) { return it.parts ? it.parts.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
+    function areaHtml(k, lines) {
+      var n = Math.max(2, lines);
+      return '<div class="wr"><div class="rules"></div><textarea data-area="' + k + '" rows="' + n + '" style="height:' + (n * 30 + 4) + 'px" placeholder="اكتب إجابتك هنا"></textarea></div>';
+    }
+    function pointLis(pts, prefix) {
+      return pts.map(function (p, idx) {
+        var pk = prefix + '.p' + idx;
+        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + esc(p.t) + '</span></li>';
+      }).join('');
+    }
+    function modelHtml(key, m, pts, rec) {
+      if (!pts || !pts.length) return '';
+      pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
+      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات</small></h4><ul>' + pointLis(pts, key) +
+        '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li></ul></div>';
+    }
+    function modelHtmlParts(key, m, parts) {
+      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات</small></h4><ul>';
+      parts.forEach(function (p, pi) {
+        h += '<li class="ph">' + esc(p.t) + '</li>' + pointLis(p.points || [], key + '.q' + pi);
+      });
+      h += '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li></ul></div>';
+      return h;
+    }
+
+    var body = '';
+    var secMeta = [];
+    P.sections.forEach(function (sec, si) {
+      var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
+      secMeta.push({ title: sec.title, m: secM, got: 0 });
+      body += '<div class="sect"><h2><span>' + esc(sec.title) + '</span><span class="sm">' + toAr(secM) + ' درجة</span></h2>';
+      if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
+      sec.items.forEach(function (it) {
+        num++;
+        allItems.push(it);
+        var key = 'i' + num, m = marks(it), kind = it.kind || (it.o ? 'mcq' : (it.rows ? 'table' : 'written'));
+        total += m;
+        var rec = { key: key, kind: kind, m: m, a: it.a, si: si, points: [] };
+        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + toAr(m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
+        body += '<p class="pstem"><span class="qno">' + toAr(num) + ')</span>' + esc(it.q) + '</p>';
+        if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc); }
+
+        if (kind === 'mcq') {
+          body += '<div class="popts">';
+          it.o.forEach(function (t, oi) {
+            body += '<label class="popt" data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span><span class="ol">' + LETTERS[oi] + '.</span><span>' + esc(t) + '</span></label>';
+          });
+          body += '</div><div class="fb" data-fb="' + key + '"></div>';
+        } else if (kind === 'table') {
+          body += '<table class="ptab"><thead><tr>' + it.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>';
+          it.rows.forEach(function (row, ri) {
+            body += '<tr>';
+            row.forEach(function (cell, ci) {
+              if (typeof cell === 'string') { body += '<td class="lbl">' + esc(cell) + '</td>'; return; }
+              var ck = key + '.r' + ri + '.c' + ci;
+              body += '<td' + (cell.span ? ' colspan="' + cell.span + '"' : '') + '><textarea rows="2" data-cell="' + ck + '" aria-label="فراغ"></textarea></td>';
+            });
+            body += '</tr>';
+          });
+          body += '</tbody></table>';
+          body += modelHtml(key, m, it.points, rec);
+        } else {
+          if (it.parts) {
+            body += '<div class="parts">';
+            it.parts.forEach(function (p, pi) {
+              body += '<div class="part"><p class="plabel">' + esc(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>' + areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
+              (p.points || []).forEach(function (pt, idx) { rec.points.push({ key: key + '.q' + pi + '.p' + idx, m: pt.m }); });
+            });
+            body += '</div>' + modelHtmlParts(key, m, it.parts);
+          } else {
+            body += areaHtml(key + '.a', it.lines || 5);
+            body += modelHtml(key, m, it.points, rec);
+          }
+        }
+        body += '</div></div>';
+        meta.push(rec);
+      });
+      body += '</div>';
+    });
+
+    var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
+      '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
+      '<h1>' + esc(P.paperLabel || 'اختبار') + ' <span class="trial">(تجريبي)</span></h1>' +
+      '<p class="cvsub">' + esc(P.subject) + ' · ' + esc(P.gradeAr || '') + ' · ' + esc(P.termAr || '') + '</p>' +
+      '<table class="cvmeta"><tr><th>المادة</th><td>' + esc(P.subject) + '</td><th>الدرجة الكلية</th><td>' + toAr(total) + '</td></tr>' +
+      '<tr><th>الصف</th><td>' + esc((P.gradeAr || '').replace('الصف ', '')) + '</td><th>الزمن</th><td>' + toAr(P.timeMinutes || 60) + ' دقيقة</td></tr>' +
+      '<tr><th>الوحدة</th><td>' + (P.unit ? toAr(P.unit) : '—') + '</td><th>عدد المفردات</th><td>' + toAr(num) + '</td></tr></table>' +
+      (P.unitTitle ? '<p class="cvsub" style="margin-top:8px">' + esc(P.unitTitle) + '</p>' : '') +
+      '</div>';
+
+    app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div></div>' +
+      '<p class="pnote noprint">ورقة بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
+
+    if (P.totalMarks && P.totalMarks !== total) console.warn('paper total mismatch', P.totalMarks, total);
+
+    bar.innerHTML = '<div class="pscore" id="psc"></div><div class="prow">' +
+      '<button id="pgo" class="gold">صحّح</button>' +
+      '<button id="pkey">نموذج الإجابة</button>' +
+      '<button id="pprint">طباعة</button>' +
+      '<button id="prs">إعادة</button></div>';
+
+    function earnedOf(rec) {
+      if (rec.kind === 'mcq') return state.c[rec.key] === rec.a ? rec.m : 0;
+      return rec.points.reduce(function (a, p) { return a + (state.k[p.key] ? p.m : 0); }, 0);
+    }
+    function paintScore() {
+      var earned = 0, answered = 0;
+      meta.forEach(function (rec) {
+        earned += earnedOf(rec);
+        if (rec.kind === 'mcq') { if (state.c[rec.key] != null) answered++; }
+        else {
+          var any = Object.keys(state.t).some(function (k) {
+            return k.indexOf(rec.key + '.') === 0 && String(state.t[k] || '').trim() !== '';
+          });
+          if (any) answered++;
+        }
+      });
+      var box = document.getElementById('psc');
+      if (box) box.innerHTML = 'الدرجة: ' + toAr(earned) + ' من ' + toAr(total) + '<small>أجبت ' + toAr(answered) + ' من ' + toAr(meta.length) + ' مفردة</small>';
+      var sum = document.getElementById('psum');
+      if (sum) {
+        if (!state.done) { sum.className = 'psum'; sum.innerHTML = ''; }
+        else {
+          secMeta.forEach(function (sm) { sm.got = 0; });
+          meta.forEach(function (rec) { secMeta[rec.si].got += earnedOf(rec); });
+          sum.className = 'psum on';
+          sum.innerHTML = '<h3>الدرجة النهائية: ' + toAr(earned) + ' من ' + toAr(total) + '</h3><table><tbody>' +
+            secMeta.map(function (sm) {
+              return '<tr><td>' + esc(sm.title) + '</td><td><b>' + toAr(sm.got) + '</b> من ' + toAr(sm.m) + '</td></tr>';
+            }).join('') +
+            '<tr class="tot"><td>المجموع</td><td><b>' + toAr(earned) + '</b> من ' + toAr(total) + '</td></tr></tbody></table>';
+        }
+      }
+      meta.forEach(function (rec) {
+        var cell = document.querySelector('[data-mk="' + rec.key + '"]');
+        if (!cell) return;
+        if (!state.done) { cell.textContent = ''; return; }
+        var got = earnedOf(rec);
+        cell.textContent = toAr(got);
+        cell.className = 'got' + (got ? '' : ' zero');
+      });
+    }
+    function paintMcq(rec) {
+      var it = allItems[+rec.key.slice(1) - 1];
+      document.querySelectorAll('.popt[data-item="' + rec.key + '"]').forEach(function (o) {
+        var oi = +o.getAttribute('data-opt');
+        o.classList.add('lock');
+        if (oi === rec.a) o.classList.add('ok');
+        if (state.c[rec.key] === oi && oi !== rec.a) o.classList.add('bad');
+        if (state.c[rec.key] === oi) o.classList.add('sel');
+      });
+      var fb = document.querySelector('[data-fb="' + rec.key + '"]');
+      if (!fb) return;
+      var ok = state.c[rec.key] === rec.a;
+      fb.className = 'fb on ' + (ok ? 'good' : 'bad');
+      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + esc(it.o[rec.a]) + '.') + (it.e ? '<br>' + esc(it.e) : '');
+    }
+
+    /* restore saved answers */
+    document.querySelectorAll('[data-area]').forEach(function (el) {
+      var k = el.getAttribute('data-area');
+      if (state.t[k] != null) el.value = state.t[k];
+    });
+    document.querySelectorAll('[data-cell]').forEach(function (el) {
+      var k = el.getAttribute('data-cell');
+      if (state.t[k] != null) el.value = state.t[k];
+    });
+    document.querySelectorAll('[data-pt]').forEach(function (el) {
+      if (state.k[el.getAttribute('data-pt')]) el.checked = true;
+    });
+    meta.forEach(function (rec) {
+      if (rec.kind !== 'mcq' || state.c[rec.key] == null) return;
+      var opt = document.querySelector('.popt[data-item="' + rec.key + '"][data-opt="' + state.c[rec.key] + '"]');
+      if (opt) opt.classList.add('sel');
+    });
+
+    app.addEventListener('click', function (ev) {
+      var lab = ev.target.closest ? ev.target.closest('.popt') : null;
+      if (!lab) return;
+      ev.preventDefault();
+      if (state.done) return;
+      var key = lab.getAttribute('data-item'), oi = +lab.getAttribute('data-opt');
+      state.c[key] = oi;
+      document.querySelectorAll('.popt[data-item="' + key + '"]').forEach(function (o) { o.classList.remove('sel'); });
+      lab.classList.add('sel');
+      save(); paintScore();
+    });
+    app.addEventListener('input', function (ev) {
+      var el = ev.target;
+      if (!el.hasAttribute) return;
+      if (el.hasAttribute('data-area')) { state.t[el.getAttribute('data-area')] = el.value; save(); paintScore(); }
+      else if (el.hasAttribute('data-cell')) { state.t[el.getAttribute('data-cell')] = el.value; save(); paintScore(); }
+    });
+    app.addEventListener('change', function (ev) {
+      var el = ev.target;
+      if (el.hasAttribute && el.hasAttribute('data-pt')) { state.k[el.getAttribute('data-pt')] = el.checked; save(); paintScore(); }
+    });
+
+    document.getElementById('pgo').onclick = function () {
+      state.done = true;
+      meta.forEach(function (rec) { if (rec.kind === 'mcq') paintMcq(rec); });
+      document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
+      this.disabled = true;
+      paintScore(); save();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    document.getElementById('pkey').onclick = function () {
+      state.key = !state.key;
+      this.classList.toggle('on', state.key);
+      document.body.classList.toggle('keyon', state.key);
+      document.querySelectorAll('.model').forEach(function (m) { m.classList.toggle('on', state.key || state.done); });
+      save();
+    };
+    document.getElementById('pprint').onclick = function () { window.print(); };
+    document.getElementById('prs').onclick = function () {
+      try { localStorage.removeItem(SKEY); } catch (e) { }
+      location.reload();
+    };
+    if (state.key) {
+      document.body.classList.add('keyon');
+      document.getElementById('pkey').classList.add('on');
+      document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
+    }
+    if (state.done) {
+      meta.forEach(function (rec) { if (rec.kind === 'mcq') paintMcq(rec); });
+      document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
+      document.getElementById('pgo').disabled = true;
+      document.getElementById('pkey').classList.toggle('on', !!state.key);
+      document.body.classList.toggle('keyon', !!state.key);
+    }
+    paintScore();
+  }
+})();

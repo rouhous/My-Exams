@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="300" viewBox="0 0 380 300" role="img" aria-label="شبكة إحداثيات فيها النقطتان أ و ب">
+  <rect width="380" height="300" fill="#fff"/>
+  <rect x="86" y="26" width="240" height="210" fill="none" stroke="#111" stroke-width="2"/>
+  <g stroke="#8a9795" stroke-width="1.2">
+    <line x1="146" y1="26" x2="146" y2="236"/>
+    <line x1="206" y1="26" x2="206" y2="236"/>
+    <line x1="266" y1="26" x2="266" y2="236"/>
+    <line x1="86" y1="96" x2="326" y2="96"/>
+    <line x1="86" y1="166" x2="326" y2="166"/>
+  </g>
+  <g font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#111" text-anchor="middle">
+    <text x="146" y="254">٢٠°</text>
+    <text x="206" y="254">٤٠°</text>
+    <text x="266" y="254">٦٠°</text>
+    <text x="196" y="276" font-size="12" fill="#444">خطوط الطول (شرقًا)</text>
+    <text x="70" y="100">٣٠°</text>
+    <text x="70" y="170">٢٠°</text>
+    <text x="70" y="240">١٠°</text>
+    <text x="44" y="140" font-size="12" fill="#444" transform="rotate(-90 44 140)">دوائر العرض (شمالًا)</text>
+  </g>
+  <circle cx="206" cy="166" r="6" fill="#111"/>
+  <circle cx="146" cy="96" r="6" fill="#111"/>
+  <g font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111" text-anchor="middle">
+    <text x="206" y="188">(أ)</text>
+    <text x="146" y="84">(ب)</text>
+  </g>
+</svg>
