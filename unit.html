@@ -122,7 +122,7 @@ if(unit.pts&&unit.pts.length){h+='<div class="zu"><h3>⭐ أهم النقاط</h
 }
 if(unit.sample&&unit.sample.length){h+='<div class="zu"><h3>✍️ نموذج سؤال وجواب</h3>'+unit.sample.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details></div>'}).join('')+'</div>'}
 h+='<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><ul style="list-style:none;margin:0;padding:0">'+unit.lessons.map(function(l){return '<li><a class="zles" href="'+BB+(l[1]+OFF)+'" target="_blank" rel="noopener"><span>'+esc(l[0])+'</span><span class="p">ص '+l[1]+' ›</span></a></li>'}).join('')+'</ul></div>';
-var _tq=(unit.tq&&unit.tq.length)||(subj.comp&&subj.comp.length);h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">'+(_tq?'أسئلة على الوحدة مع تصحيح فوري.':'أسئلة الكتاب على دروس هذه الوحدة.')+'</p><a class="om-btn gold" href="'+(_tq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u))+'">تدريب الوحدة</a></div>';
+var _tq=(unit.tq&&unit.tq.length)||(subj.comp&&subj.comp.length);h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">'+(_tq?'أسئلة على الوحدة مع تصحيح فوري.':'أسئلة الكتاب على دروس هذه الوحدة.')+'</p><a class="om-btn gold" href="'+(_tq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'')):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'')))+'">تدريب الوحدة</a></div>';
 
 document.getElementById('app').innerHTML=h;
 }

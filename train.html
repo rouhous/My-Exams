@@ -90,7 +90,7 @@ document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
 document.title=n+' — '+unit.t+' | جاهز للاختبار';
 var h='';
-h+='<div class="zu"><h3>🗂️ اختبارات الوحدة</h3><div class="ugrid">'+subj.units.map(function(x){return '<a class="'+(x.u===unit.u?'on':'')+'" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+'"><span class="ic">'+x.u+'</span><b>الوحدة '+x.u+'</b><small>'+esc(x.t)+'</small></a>'}).join('')+'</div></div>';
+h+='<div class="zu"><h3>🗂️ اختبارات الوحدة</h3><div class="ugrid">'+subj.units.map(function(x){return '<a class="'+(x.u===unit.u?'on':'')+'" href="./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+(term==='2'?'&term=2':'')+'"><span class="ic">'+x.u+'</span><b>الوحدة '+x.u+'</b><small>'+esc(x.t)+'</small></a>'}).join('')+'</div></div>';
 if(unit.q&&unit.q.length){
  h+='<div class="zu"><h3>✏️ أسئلة الوحدة '+unit.u+'</h3><p class="hint">اضغط الإجابة لتظهر.</p>'+unit.q.map(function(b){return '<div class="lcard"><div class="lh"><span>'+esc(b.t)+'</span><small>ص '+b.p+'</small></div><div class="lb">'+b.qs.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+(q[1]?'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details>':'<div class="pgnote">الإجابة في الكتاب ص '+b.p+' (الشكل)</div>')+'</div>'}).join('')+'</div></div>'}).join('')+'</div>';
 }

@@ -50,17 +50,19 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp
 var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
 var g=+Q('grade'),n=Q('subject'),u=Q('unit')||'0';
 var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
+var term=Q('term')==='2'?'2':'1';
+if(subj&&term==='2'&&subj.t2){subj=subj.t2;}
 if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
 var units=subj.units||[];
 var cur=u==='comp'?null:(units.filter(function(x){return String(x.u)===String(u)})[0]||units[0]);
 var qs=(u==='comp')?(subj.comp||[]):((cur&&cur.tq)||[]);
 document.querySelector('.om-hero h1').textContent=n;
-document.querySelector('.om-hero p').textContent=GN[g]+(u==='comp'?' · اختبار شامل':(cur?' · '+cur.t:''));
+document.querySelector('.om-hero p').textContent=GN[g]+(term==='2'?' · الفصل الثاني':'')+(u==='comp'?' · اختبار شامل':(cur?' · '+cur.t:''));
 document.title=n+' — اختبار | جاهز للاختبار';
 var h='<div class="chips">';
-h+=units.map(function(x){return '<a class="'+(u!=='comp'&&String(x.u)===String(cur.u)?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+'">الوحدة '+x.u+'</a>'}).join('');
-h+='<a class="'+(u==='comp'?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit=comp">شامل</a></div>';
+h+=units.map(function(x){return '<a class="'+(u!=='comp'&&String(x.u)===String(cur.u)?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+(term==='2'?'&term=2':'')+'">الوحدة '+x.u+'</a>'}).join('');
+h+='<a class="'+(u==='comp'?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit=comp'+(term==='2'?'&term=2':'')+'">شامل</a></div>';
 if(!qs.length){h+='<div class="zt"><p class="hint">أسئلة هذا الاختبار قيد الإعداد.</p></div>';document.getElementById('app').innerHTML=h;}
 else{
 h+='<div class="score" id="sc"></div>';
