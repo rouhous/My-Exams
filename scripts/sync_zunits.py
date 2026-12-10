@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Rewrite the files array inside shared/zunits.js from the files actually
+present in shared/zunits/. Touches nothing else. Exits 0 without writing when
+the list is already correct."""
+import os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOADER = os.path.join(ROOT, 'shared', 'zunits.js')
+FOLDER = os.path.join(ROOT, 'shared', 'zunits')
+NEEDLE = 'base + "zunits/" + files[j]'
+
+def main():
+    with open(LOADER, encoding='utf-8') as f:
+        src = f.read()
+    if NEEDLE not in src:
+        print('refusing: document.write line is not the expected shape', file=sys.stderr)
+        return 1
+    names = sorted(n[:-3] for n in os.listdir(FOLDER)
+                   if n.endswith('.js') and os.path.isfile(os.path.join(FOLDER, n)))
+    if not names:
+        print('refusing: no unit files found', file=sys.stderr)
+        return 1
+    newline = '  var files = [' + ', '.join('"%s"' % n for n in names) + '];'
+    pat = re.compile(r'^[ \t]*var files = \[.*?\];[ \t]*$', re.M)
+    hits = pat.findall(src)
+    if len(hits) != 1:
+        print('refusing: expected exactly one files array, found %d' % len(hits), file=sys.stderr)
+        return 1
+    if hits[0] == newline:
+        print('loader already lists %d files, nothing to do' % len(names))
+        return 0
+    out = pat.sub(lambda m: newline, src, count=1)
+    if NEEDLE not in out:
+        print('refusing: rewrite would break the document.write line', file=sys.stderr)
+        return 1
+    with open(LOADER, 'w', encoding='utf-8') as f:
+        f.write(out)
+    print('loader updated: %d files' % len(names))
+    return 0
+
+if __name__ == '__main__':
+    sys.exit(main())
