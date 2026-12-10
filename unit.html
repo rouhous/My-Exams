@@ -141,6 +141,7 @@ if(unit.sum&&unit.sum.length){
   var kw=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
   return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+txt
    +(kw?'<div class="kwrow"><b>كلمات للحفظ</b>'+kw+'</div>':'')
+   +(s.im?zfig(s):'')
    +(NOBOOK?'':'<img loading="lazy" src="'+psrc(pg(s.p)+loff(s))+'" onerror="zimgFallback(this,'+(pg(s.p)+loff(s))+')" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
    +'<a class="open" href="'+phref(pg(s.p)+loff(s))+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a>'
    +((s.cm||(unit.tq||[]).some(function(q){return q.l===li}))?'<a class="open" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'&l='+li+(term==='2'?'&term=2':'')+'">اختبر هذا الدرس ›</a>':''))+'</div></div>';
