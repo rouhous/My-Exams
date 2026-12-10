@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="340" height="230" font-family="sans-serif">
+<rect width="340" height="230" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<text x="170" y="20" font-size="13" fill="#111111" text-anchor="middle">ربع دورة</text>
+<polygon points="90,70 90,150 140,150" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<polygon points="230,90 310,90 310,140" fill="#ffffff" stroke="#111111" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M150,60 A70,70 0 0 1 250,110" fill="none" stroke="#111111" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m)"/>
+<text x="200" y="48" font-size="12" fill="#111111" text-anchor="middle">٩٠°</text>
+<text x="112" y="176" font-size="11" fill="#111111" text-anchor="middle">قبل</text>
+<text x="272" y="176" font-size="11" fill="#111111" text-anchor="middle">بعد</text>
+</svg>

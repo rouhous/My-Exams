@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" font-family="sans-serif">
+<rect width="340" height="250" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<text x="170" y="20" font-size="13" fill="#111111" text-anchor="middle">مثلث</text>
+<polygon points="199.4,60.6 60.0,200.0 280.0,200.0" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<path d="M81.2,178.8 A30,30 0 0 1 90.0,200.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="106.2" y="184.9" font-size="12" fill="#111111" text-anchor="middle">٤٥°</text>
+<path d="M250.0,200.0 A30,30 0 0 1 265.0,174.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="236.7" y="179.0" font-size="12" fill="#111111" text-anchor="middle">٦٠°</text>
+<path d="M213.4,84.8 A28,28 0 0 1 179.6,80.4" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="193.1" y="112.2" font-size="12" fill="#111111" text-anchor="middle">؟</text>
+<text x="170" y="236" font-size="12" fill="#111111" text-anchor="middle">ما قياس الزاوية الثالثة؟</text>
+</svg>
