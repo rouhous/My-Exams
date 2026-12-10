@@ -64,7 +64,24 @@ def verify():
             print('  same names, different order', file=sys.stderr)
         return 1
     print('loader matches the folder: %d files' % len(want))
+    subject_field_check()
     return subject_index(True)
+
+
+def subject_field_check():
+    """Warn when a file that loads last (a comp) changes the book or offset its
+    units set: the loader puts comps last, so that silently moves every lesson
+    link. Advisory only, so it never blocks a push."""
+    script = os.path.join(ROOT, 'scripts', 'check-subject-fields.mjs')
+    if not os.path.exists(script):
+        return
+    try:
+        r = subprocess.run(['node', script], capture_output=True, text=True, cwd=ROOT)
+    except FileNotFoundError:
+        return
+    out = (r.stdout or '').strip()
+    if out:
+        print(out)
 
 
 def subject_index(check_only):
