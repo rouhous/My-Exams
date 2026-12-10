@@ -16,7 +16,8 @@ else{
  document.getElementById('back').setAttribute('href','../subject.html?grade='+g+'&subject='+encodeURIComponent(n));
  var mk=function(t,book){
   var cover='https://ict.moe.gov.om/book/PDF/'+g+'/'+(book||subj.book)+'/files/mobile/1.jpg';
-  return '<a class="mc" style="--gc:#1f7a80" href="revterm.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+t+'"><img src="'+cover+'" alt="" loading="lazy"><small>ف'+t+'</small></a>';
+  var coverT='https://ict.moe.gov.om/book/PDF/'+g+'/'+(book||subj.book)+'/files/thumb/1.jpg';
+  return '<a class="mc" style="--gc:#1f7a80" href="revterm.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+t+'"><img src="'+cover+'" alt="" loading="lazy" onerror="if(this.getAttribute(\'d\')!==\'1\'){this.setAttribute(\'d\',\'1\');this.src=\''+coverT+'\'}else{this.style.visibility=\'hidden\'}"><small>ف'+t+'</small></a>';
  };
  var has1=!!((subj.units&&subj.units.length)||subj.book);
  var has2=!!(subj.t2&&subj.t2.units&&subj.t2.units.length);
