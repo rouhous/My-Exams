@@ -22,6 +22,13 @@
 .kw{background:#eef7f6;color:#0f4c55;border:1px solid #d6e8e6;border-radius:999px;padding:3px 10px;font-size:.8em}
 .les img{width:100%;max-width:240px;border-radius:10px;display:block;margin:6px auto 10px;border:1px solid #e3e9e8}
 .ptxt{margin:0;padding:10px 12px;line-height:1.85;font-size:.94em;color:#243b3e}
+
+.ilfig{margin:10px auto 2px;max-width:260px}
+.ilfig .ilwrap{position:relative;display:block;text-decoration:none}
+.ilfig .ilwrap img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid #e3e9e8}
+.ilb{position:absolute;transform:translate(-50%,-50%);background:rgba(15,76,85,.92);color:#fff;font-style:normal;font-weight:700;font-size:10px;line-height:1;padding:4px 6px;border-radius:5px;white-space:nowrap}
+.ilfig figcaption{color:#7a8b8a;font-size:.82em;text-align:center;margin-top:5px;line-height:1.6}
+.ilfig figcaption span{display:block}
 </style></head><body>
 <div class="wrapx">
 <div class="topbar" style="margin:0 -12px 10px"><a class="back" id="back" href="rev.html">‹ رجوع</a><a class="back" href="../index.html" style="margin-inline-start:8px">الرئيسية</a><span class="ttl" id="ttl">📚</span></div>
@@ -31,6 +38,12 @@
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function zfig(s){
+ var lb=(s.lb||[]).map(function(a){return '<i class="ilb" style="left:'+a[1]+'%;top:'+a[2]+'%">'+esc(a[0])+'</i>'}).join('');
+ var cap=(s.cap||[]).map(function(t){return '<span>'+esc(t)+'</span>'}).join('');
+ return '<figure class="ilfig"><a href="'+esc(s.im)+'" target="_blank" rel="noopener" class="ilwrap"><img loading="lazy" src="'+esc(s.im)+'" alt="">'+lb+'</a>'+(cap?'<figcaption>'+cap+'</figcaption>':'')+'</figure>';
+}
+
 var g=Q('grade'),n=Q('subject');
 var term=Q('term')==='2'?'2':'1';
 var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
@@ -44,7 +57,7 @@ if(subj){
    if(s.b&&s.b.length){body='<ul class="zb">'+s.b.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
      +((s.key&&s.key.length)?'<div class="kwrow"><b>كلمات للحفظ</b>'+s.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>':'');}
    else{body='<p class="ptxt">'+esc(s.s||'')+'</p>';}
-   return '<details class="les"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'+body+(s.im?'<img loading="lazy" src="'+esc(s.im)+'" alt="">':'')+'</details>';
+   return '<details class="les"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'+body+(s.im?zfig(s):'')+'</details>';
   }).join('');
   return '<details class="unit"><summary><span>الوحدة '+u.u+' · '+esc(u.t)+'</span><small>'+(u.sum?u.sum.length:0)+' دروس</small></summary><div class="uless">'+les+'</div></details>';
  }).join('');
