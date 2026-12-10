@@ -1,7 +1,7 @@
 (function(){
 var Z=ZUNITS["8"]||(ZUNITS["8"]={});
 var S=Z["العلوم"]||(Z["العلوم"]={"book":"","term":"1","units":[]});
-var T=S.t2||(S.t2={"book":"cls8_Sci_SB_P2","off":9,"term":"2","units":[]});
+var T=S.t2||(S.t2={"book":"cls8_Sci_SB_P2","off":0,"term":"2","units":[]});
 T.units.push({
  "u": 4,
  "t": "الصوت",
