@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P1","term":"1","units":[]});
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P1","term":"1","off":2,"units":[]});
 S.units.push({
  "u": 1,
  "t": "الفلزات وخصائصها",

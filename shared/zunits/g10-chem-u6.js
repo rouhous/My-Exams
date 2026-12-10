@@ -1,7 +1,8 @@
 (function(){
 var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P2","term":"2","units":[]});
-S.units.push({
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P1","term":"1","off":2,"units":[]});
+var T=S.t2||(S.t2={"book":"cls10_Chem_SB_P2","term":"2","off":0,"units":[]});
+T.units.push({
  "u": 6,
  "t": "الكيمياء الكهربائية",
  "p": 25,

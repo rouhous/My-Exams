@@ -1,7 +1,8 @@
 (function(){
 var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P2","term":"2","units":[]});
-S.units.push({
+var S=Z["الكيمياء"]||(Z["الكيمياء"]={"book":"cls10_Chem_SB_P1","term":"1","off":2,"units":[]});
+var T=S.t2||(S.t2={"book":"cls10_Chem_SB_P2","term":"2","off":0,"units":[]});
+T.units.push({
  "u": 8,
  "t": "الطاقة الكيميائية والاتزان",
  "p": 68,
@@ -171,8 +172,8 @@ S.units.push({
  ],
  "v": 2
 });
-S.compTitle = "اختبار شامل · الكيمياء · الصف العاشر";
-S.comp = [
+T.compTitle = "اختبار شامل · الكيمياء · الصف العاشر";
+T.comp = [
  {
   "q": "أي العبارات الآتية تفسر توصيل الفلزات للكهرباء؟",
   "o": [
