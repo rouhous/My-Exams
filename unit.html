@@ -112,7 +112,7 @@ if(unit.sum&&unit.sum.length){
  h+='<div class="zu"><h3>🔎 شرح الدروس صفحة صفحة</h3><p class="hint">ملخص كل درس مأخوذ من صفحات الكتاب، وصورة الصفحة تحتها لفتحها.</p>';
  h+=unit.sum.map(function(s){
   return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+esc(s.s)
-   +'<img loading="lazy" src="'+IMG+s.p+'.jpg" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
+   +'<img loading="lazy" src="'+IMG+(s.p+OFF)+'.jpg" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
    +'<a class="open" href="'+BB+s.p+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a></div></div>';
  }).join('')+'</div>';
 }
