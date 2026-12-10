@@ -67,7 +67,7 @@
 .kwrow{padding:8px 12px 6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .kwrow b{font-size:.82em;color:#1f7a80;width:100%;margin-bottom:2px}
 .kw{background:#eef7f6;color:#0f4c55;border:1px solid #d6e8e6;border-radius:999px;padding:3px 10px;font-size:.82em}
-.lacc img{width:100%;max-width:230px;border-radius:10px;display:block;margin:10px auto 2px;border:1px solid #e3e9e8}
+.lacc img{width:100%;max-width:100%;height:auto;border-radius:10px;display:block;margin:10px auto 2px;border:1px solid #e3e9e8}
 .lacc a.open{display:block;text-align:center;padding:10px 12px;color:#1f7a80;font-size:.9em;text-decoration:none}
 </style>
 </head>
@@ -101,7 +101,7 @@ if(unit.v===2){
   return '<details class="lacc"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'
    +'<ul class="zb">'+b+'</ul>'
    +(k?'<div class="kwrow"><b>كلمات للحفظ</b>'+k+'</div>':'')
-   +(s.im?'<img loading="lazy" src="'+esc(s.im)+'" alt="">':'')
+   +(s.im?'<a href="'+esc(s.im)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(s.im)+'" alt=""></a>':'')
    +'</details>';
  }).join('')+'</div></details></div>';
 }else{
