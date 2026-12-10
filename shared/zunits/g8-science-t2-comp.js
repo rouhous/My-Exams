@@ -1,7 +1,7 @@
 (function(){
 var Z=ZUNITS["8"]||(ZUNITS["8"]={});
-var S=Z["العلوم"]||(Z["العلوم"]={"book":"cls8_Sci_SB_P1","off":0,"term":"1","units":[]});
-var T=S.t2||(S.t2={"book":"cls8_Sci_SB_P2","off":0,"term":"2","units":[]});
+var S=Z["العلوم"]||(Z["العلوم"]={"book":"cls8_Sci_SB_P1","off":0,"term":"1","units":[]});S.book="cls8_Sci_SB_P1";S.off=0;S.term="1";S.units=S.units||[];
+var T=S.t2||(S.t2={"book":"cls8_Sci_SB_P2","off":0,"term":"2","units":[]});T.book="cls8_Sci_SB_P2";T.off=0;T.term="2";T.units=T.units||[];
 T.compTitle="اختبار شامل - العلوم - الصف الثامن - الفصل الدراسي الثاني";
 T.comp=[
  {"q": "ما وظيفة خلايا الدم الحمراء؟", "o": ["نقل الأكسجين", "الدفاع عن الجسم", "تجلّط الدم", "إنتاج الهرمونات"], "a": 0, "e": "خلايا الدم الحمراء تنقل الأكسجين إلى الخلايا."},

@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["8"]||(ZUNITS["8"]={});
-var S=Z["العلوم"]||(Z["العلوم"]={"book":"cls8_Sci_SB_P1","off":0,"term":"1","units":[]});
+var S=Z["العلوم"]||(Z["العلوم"]={"book":"cls8_Sci_SB_P1","off":0,"term":"1","units":[]});S.book="cls8_Sci_SB_P1";S.off=0;S.term="1";S.units=S.units||[];
 S.units.push({
  "u": 6,
  "t": "الحركة وعزم القوّة",

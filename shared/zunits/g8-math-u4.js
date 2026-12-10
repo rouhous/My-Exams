@@ -1,6 +1,6 @@
 (function(){
 var Z=ZUNITS["8"]||(ZUNITS["8"]={});
-var S=Z["الرياضيات"]||(Z["الرياضيات"]={"book":"cls8_Math_talib_p1","off":1,"term":"1","units":[]});
+var S=Z["الرياضيات"]||(Z["الرياضيات"]={"book":"cls8_Math_talib_p1","off":1,"term":"1","units":[]});S.book="cls8_Math_talib_p1";S.off=1;S.term="1";S.units=S.units||[];
 S.units.push({
  "u": 4,
  "t": "الكسور",
