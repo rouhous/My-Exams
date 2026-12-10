@@ -16,6 +16,8 @@
 .lz{background:#fff;border-radius:16px;padding:14px 16px;margin:0 0 12px;box-shadow:0 2px 8px rgba(15,76,85,.07);border:1px solid #eef2f1}
 .lz h3{margin:0 0 10px;color:#0f4c55;font-size:1.05em;display:flex;align-items:center;gap:8px}
 .lz .hint{color:#666;font-size:.9em;margin:0 0 10px;line-height:1.8}
+.lesson-summary-figure{margin:12px auto 14px;max-width:100%;text-align:center}
+.lesson-summary-figure img{display:block;width:100%;height:auto;max-height:55vh;object-fit:contain;border-radius:10px;background:#fff}
 .zb{list-style:none;margin:0;padding:0}
 .zb li{position:relative;padding:8px 20px 8px 0;line-height:1.95;font-size:.96em;color:#243b3e;border-bottom:1px dashed #eef2f1}
 .zb li:last-child{border-bottom:0}
@@ -74,6 +76,7 @@ var backHref='./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u
 var h='';
 h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
 if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
+if(les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
 h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
 if(les.key&&les.key.length){h+='<div class="kwrow"><b>كلمات للحفظ</b>'+les.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>'}
 h+='</div>';

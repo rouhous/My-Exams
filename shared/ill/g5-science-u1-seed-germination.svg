@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Seed structure and germination stages">
+<rect width="1000" height="750" rx="24" fill="white"/>
+<g stroke="black" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<!-- cutaway seed -->
+<path d="M103 372C103 214 209 104 362 104c157 0 257 115 257 270S515 645 362 645 103 530 103 372Z" fill="#b86c36"/>
+<path d="M127 372c0-139 94-237 235-237s234 98 234 237-93 237-234 237-235-98-235-237Z" fill="#f0c77d"/>
+<path d="M160 372c0-119 76-202 202-202 54 0 100 12 136 40-62 8-111 30-145 64-34 35-56 90-59 156-2 62 9 119 30 169-103-12-164-100-164-227Z" fill="#f9e6ac"/>
+<path d="M570 372c0-119-76-202-202-202-54 0-100 12-136 40 62 8 111 30 145 64 34 35 56 90 59 156 2 62-9 119-30 169 103-12 164-100 164-227Z" fill="#f9e6ac"/>
+<path d="M356 269c-7-73 19-107 47-119 13 57 12 98 1 141 27-41 54-65 95-72-8 51-37 89-88 119l-8 134c-4 56-25 99-42 126-15-33-27-78-23-132l10-119c-42-22-65-54-73-96 37 3 64 8 81 18Z" fill="#78b95c"/>
+<path d="M366 463c-18 50-24 105-20 169" fill="none" stroke="black" stroke-width="18"/>
+<!-- stage soil beds -->
+<path d="M670 450h272v156c0 25-21 46-46 46H716c-25 0-46-21-46-46Z" fill="#b86c36"/>
+<path d="M670 450c56-29 216-29 272 0" fill="#9b7148"/>
+<path d="M704 450c20-11 36-11 55 0" fill="none" stroke="black" stroke-width="5"/>
+<path d="M799 450c20-11 36-11 55 0" fill="none" stroke="black" stroke-width="5"/>
+<!-- seed stage -->
+<ellipse cx="760" cy="401" rx="49" ry="31" fill="#7ab957" transform="rotate(-20 760 401)"/>
+<!-- sprout stage -->
+<path d="M839 450c-4-24-1-49 6-74" fill="none" stroke="black" stroke-width="13"/>
+<path d="M846 386c-31-36-58-33-74-24 12 30 38 41 74 35" fill="#b86c36"/>
+<path d="M845 379c31-39 58-40 77-29-12 32-39 45-77 40" fill="#78b95c"/>
+<path d="M839 477c-18 28-24 49-31 70m31-52c12 20 20 37 25 60m-25-43c-5 18-5 31-3 50" fill="none" stroke="black" stroke-width="8"/>
+</g>
+<path d="M657 650h295" stroke="black" stroke-width="5" stroke-dasharray="12 14"/>
+<g fill="#78b95c"><circle cx="689" cy="487" r="7"/><circle cx="730" cy="522" r="6"/><circle cx="907" cy="542" r="7"/><circle cx="715" cy="579" r="6"/><circle cx="880" cy="610" r="6"/></g>
+</svg>

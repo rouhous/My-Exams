@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Flower parts, pollination and plant life cycle">
+<rect width="1000" height="750" rx="24" fill="white"/>
+<g stroke="black" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<!-- petals -->
+<g fill="#b86c36">
+<ellipse cx="493" cy="245" rx="70" ry="145"/><ellipse cx="493" cy="245" rx="70" ry="145" transform="rotate(60 493 350)"/><ellipse cx="493" cy="245" rx="70" ry="145" transform="rotate(120 493 350)"/>
+</g>
+<g fill="#f0c77d" stroke-width="4"><ellipse cx="493" cy="245" rx="42" ry="95"/><ellipse cx="493" cy="245" rx="42" ry="95" transform="rotate(60 493 350)"/><ellipse cx="493" cy="245" rx="42" ry="95" transform="rotate(120 493 350)"/></g>
+<!-- sepals and stem -->
+<path d="M460 387c-41-16-82-19-112 1 32 45 66 55 111 27m70-28c41-16 82-19 112 1-32 45-66 55-111 27" fill="#f9e6ac"/>
+<path d="M492 384c-5 92-4 166 0 245" fill="none" stroke="black" stroke-width="22"/>
+<path d="M490 535c-50-45-92-31-110 3 42 37 79 38 113 16m8-19c49-45 91-31 109 3-42 37-79 38-113 16" fill="#f9e6ac"/>
+<!-- pistil -->
+<path d="M493 128v224" fill="none" stroke="black" stroke-width="20"/>
+<path d="M469 131c10-30 37-30 48 0-9 19-38 19-48 0Z" fill="#78b95c"/>
+<path d="M465 324c0 41 9 61 28 64 20-3 29-23 29-64" fill="#b86c36"/>
+<g fill="#9b7148" stroke-width="5"><ellipse cx="493" cy="345" rx="9" ry="13"/><ellipse cx="477" cy="353" rx="8" ry="12"/><ellipse cx="510" cy="353" rx="8" ry="12"/></g>
+<!-- stamens -->
+<g fill="none" stroke="black" stroke-width="12"><path d="M423 338 388 193"/><path d="M451 330 436 169"/><path d="M536 330 551 169"/><path d="M564 338 600 193"/></g>
+<g fill="#7ab957"><ellipse cx="384" cy="184" rx="20" ry="14"/><ellipse cx="435" cy="161" rx="20" ry="14"/><ellipse cx="552" cy="161" rx="20" ry="14"/><ellipse cx="604" cy="184" rx="20" ry="14"/></g>
+<!-- pollination dots -->
+<g fill="#b86c36" stroke="none"><circle cx="393" cy="151" r="8"/><circle cx="412" cy="132" r="7"/><circle cx="430" cy="148" r="7"/><circle cx="565" cy="133" r="8"/><circle cx="582" cy="148" r="7"/><circle cx="606" cy="131" r="7"/><circle cx="472" cy="98" r="7"/><circle cx="515" cy="93" r="7"/></g>
+<!-- simplified life cycle around edges -->
+<ellipse cx="167" cy="151" rx="37" ry="20" fill="#78b95c" transform="rotate(-25 167 151)"/>
+<path d="M167 230c-3-29 1-48 8-67m-7 32c-24-28-45-24-56-16 10 24 28 31 56 27m2-18c22-27 42-27 54-20-9 22-26 32-53 29" fill="none" stroke="black" stroke-width="12"/>
+<path d="M153 245c27 3 42 3 56 0" stroke="black" stroke-width="4" stroke-dasharray="9 10"/>
+<path d="M823 125c-7-31-2-57 4-81m-4 26c-31-34-55-27-68-17 12 28 33 39 68 32m5-14c25-34 50-34 63-24-11 28-32 39-64 36" fill="none" stroke="black" stroke-width="12"/>
+<path d="M827 145v105m0-69-28 47m28-15 32 44" fill="none" stroke="black" stroke-width="8"/>
+<path d="M785 230h84v52h-84z" fill="#78b95c"/>
+<g fill="#e4f1df" stroke-width="4"><circle cx="804" cy="246" r="8"/><circle cx="827" cy="264" r="8"/><circle cx="851" cy="245" r="8"/></g>
+</g>
+</svg>

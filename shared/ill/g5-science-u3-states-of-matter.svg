@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Particle arrangement in solid, liquid and gas">
+<rect width="1000" height="750" rx="24" fill="#fff"/>
+<g font-family="sans-serif" font-size="34" font-weight="700" fill="#24423a" text-anchor="middle">
+<text x="200" y="95">صلبة</text><text x="500" y="95">سائلة</text><text x="800" y="95">غازية</text>
+</g>
+<g stroke="#d99a33" stroke-width="10" stroke-linejoin="round">
+<path d="M65 150h270v405H65z" rx="24" fill="#eef6fb"/><path d="M365 150h270v405H365z" fill="#eef6fb"/><path d="M665 150h270v405H665z" fill="#80c9e8"/>
+<path d="M75 454h250v91H75z" fill="#80c9e8" stroke="none"/>
+<path d="M375 380h250v165H375z" fill="#428fc6" stroke="none"/>
+</g>
+<g fill="#428fc6" stroke="#24423a" stroke-width="5">
+<!-- solid close, orderly -->
+<circle cx="120" cy="455" r="22"/><circle cx="175" cy="455" r="22"/><circle cx="230" cy="455" r="22"/><circle cx="285" cy="455" r="22"/>
+<circle cx="120" cy="500" r="22"/><circle cx="175" cy="500" r="22"/><circle cx="230" cy="500" r="22"/><circle cx="285" cy="500" r="22"/>
+<!-- liquid close, irregular -->
+<circle cx="411" cy="493" r="22"/><circle cx="462" cy="475" r="22"/><circle cx="516" cy="500" r="22"/><circle cx="567" cy="475" r="22"/><circle cx="607" cy="510" r="22"/>
+<circle cx="433" cy="530" r="22"/><circle cx="487" cy="531" r="22"/><circle cx="541" cy="538" r="22"/><circle cx="590" cy="540" r="22"/>
+<!-- gas far apart -->
+<circle cx="735" cy="230" r="22"/><circle cx="859" cy="285" r="22"/><circle cx="790" cy="376" r="22"/><circle cx="890" cy="462" r="22"/><circle cx="716" cy="493" r="22"/>
+</g>
+<g fill="none" stroke="#d99a33" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M125 263h150m-150 0-22-22m22 22-22 22M425 263h150m-150 0-22-22m22 22-22 22M725 263h150m-150 0-22-22m22 22-22 22"/>
+</g>
+<g stroke="#527454" stroke-width="8" stroke-linecap="round" fill="none"><path d="M145 350v35m-15-17 15-18 15 18"/><path d="M500 350v35m-15-17 15-18 15 18"/><path d="M800 350v35m-15-17 15-18 15 18"/></g>
+</svg>
