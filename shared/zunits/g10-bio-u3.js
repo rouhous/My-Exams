@@ -1,6 +1,7 @@
 (function(){
   var Z=ZUNITS["10"]||(ZUNITS["10"]={});
-  var S=Z["الأحياء"]||(Z["الأحياء"]={"book":"cls10_Bio_SB_P1","term":"1","units":[]});
+  var S=Z["الأحياء"]||(Z["الأحياء"]={});
+  S.book="cls10_Bio_SB_P1";S.term="1";S.off=2;S.units=S.units||[];
   S.units.push({
   "u": 3,
   "t": "التكاثر في النبات",
