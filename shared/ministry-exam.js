@@ -3137,7 +3137,7 @@ function start(cfg) {
 
     const aiList = aiTasks();
     if (aiList.length) {
-      rh += '<div class="mai-box" dir="rtl" lang="ar"><h3>تصحيح الكتابة بالذكاء الاصطناعي</h3><p class="mai-note">تقدير تدريبي وليس تقييمًا رسميًا. يُرسل نص كتابتك فقط، دون أي بيانات شخصية، إلى خدمة الذكاء الاصطناعي للتصحيح والملاحظات، وبموافقتك المحفوظة في هذا الجهاز.</p>' +
+      rh += '<div class="mai-box" dir="rtl" lang="ar"><h3>تصحيح الكتابة بالذكاء الاصطناعي</h3><p class="mai-note">تقدير تدريبي وليس تقييمًا رسميًا. عند الموافقة يُرسل نص كتابتك وموضوع المهمة ونوعها وصفك إلى خدمة الذكاء الاصطناعي (Groq) للتصحيح والملاحظات. لا تكتب اسمك أو عنوانك أو رقم هاتفك.</p>' +
         '<div class="mai-items" hidden>' + aiList.map((t, n) => '<div class="mai-item" data-ai="' + n + '"><h4 dir="ltr" lang="en">' + esc(t.label) + '</h4><div class="mai-body"><p>في الانتظار...</p></div></div>').join('') + '</div></div>';
     }
     const resSheet = sheet(rh, null, 'left', 'mresults');
@@ -3161,7 +3161,7 @@ function start(cfg) {
         const yes = document.createElement('button'); yes.type = 'button'; yes.className = 'mai-yes'; yes.textContent = 'أوافق';
         const no = document.createElement('button'); no.type = 'button'; no.className = 'mai-no'; no.textContent = 'لا';
         const done = document.createElement('p'); done.className = 'mai-done'; done.hidden = true; done.textContent = 'لن يُرسل شيء. تصحيح الكتابة بالذكاء الاصطناعي متوقف لهذا الاختبار.';
-        yes.addEventListener('click', () => { ch.hidden = true; startReview(); });
+        yes.addEventListener('click', () => { if (g.MexConsent && g.MexConsent.setAi) g.MexConsent.setAi(true); ch.hidden = true; startReview(); });
         no.addEventListener('click', () => { ch.hidden = true; done.hidden = false; });
         ch.appendChild(yes); ch.appendChild(no); aiBox.appendChild(ch); aiBox.appendChild(done);
       }
