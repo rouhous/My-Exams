@@ -1,4 +1,4 @@
-(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["الرياضيات"]||(Z["الرياضيات"]={"book":"Math Talib cls5 p1","term":"1","po":1,"units":[]});S.units.push({
+(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["الرياضيات"]||(Z["الرياضيات"]={"book":"Math Talib cls5 p1","term":"1","po":1,"off":1,"units":[]});S.units.push({
  "u": 11,
  "t": "استراتيجيات الضرب والمضاعفة والتنصيف",
  "p": 64,

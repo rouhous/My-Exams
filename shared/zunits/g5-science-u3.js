@@ -1,4 +1,4 @@
-(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["العلوم"]||(Z["العلوم"]={"book":"cls5_SciStudent_P1","term":"1","po":2,"units":[]});S.units.push({
+(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["العلوم"]||(Z["العلوم"]={"book":"cls5_SciStudent_P1","term":"1","po":2,"off":2,"units":[]});S.units.push({
  "u": 3,
  "t": "حالات المادة",
  "p": 44,

@@ -1,4 +1,4 @@
-(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["الدراسات الاجتماعية"]||(Z["الدراسات الاجتماعية"]={"book":"cls5_Social_P1","term":"1","po":1,"units":[]});S.units.push({
+(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["الدراسات الاجتماعية"]||(Z["الدراسات الاجتماعية"]={"book":"cls5_Social_P1","term":"1","po":1,"off":1,"units":[]});S.units.push({
  "u": 2,
  "t": "الوحدة الثانية: شبه الجزيرة العربية وعُمان قبل الإسلام",
  "p": 55,

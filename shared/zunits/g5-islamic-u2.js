@@ -1,4 +1,4 @@
-(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["التربية الإسلامية"]||(Z["التربية الإسلامية"]={"book":"cls5_Islamic_P1","term":"1","po":1,"units":[]});S.units.push({
+(function(){var Z=ZUNITS["5"]||(ZUNITS["5"]={});var S=Z["التربية الإسلامية"]||(Z["التربية الإسلامية"]={"book":"cls5_Islamic_P1","term":"1","po":1,"off":1,"units":[]});S.units.push({
  "u": 2,
  "t": "الوحدة الثانية: أحكام التلاوة والتفسير",
  "p": 60,
