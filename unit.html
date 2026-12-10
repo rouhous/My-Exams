@@ -78,6 +78,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
+<script src="./shared/book-pages.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -89,7 +90,7 @@ var subjBase=subj;if(subj&&term==='2'&&subj.t2){subj=subj.t2;}
 if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
 var unit=subj.units.filter(function(x){return x.u===u})[0]||subj.units[0];
-var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';var BOOKOFF={};var OFF=(unit.off!==undefined&&unit.off!==null)?unit.off:((subj.off!==undefined&&subj.off!==null)?subj.off:((subjBase&&subjBase.off!==undefined&&subjBase.off!==null)?subjBase.off:(BOOKOFF[subj.book]||0)));
+var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';var NOBOOK=!!((window.BOOKPAGES_BAD||{})[subj.book]);var BOOKOFF={};var OFF=(unit.off!==undefined&&unit.off!==null)?unit.off:((subj.off!==undefined&&subj.off!==null)?subj.off:((subjBase&&subjBase.off!==undefined&&subjBase.off!==null)?subjBase.off:(BOOKOFF[subj.book]||0)));
 var IMGBASE='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/files/';
 var IMGKEY='zimgf:'+g+':'+subj.book;
 var IMGF='mobile';try{IMGF=localStorage.getItem(IMGKEY)||'mobile'}catch(e){}
@@ -121,14 +122,14 @@ if(unit.sum&&unit.sum.length){
   var kw=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
   return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+txt
    +(kw?'<div class="kwrow"><b>كلمات للحفظ</b>'+kw+'</div>':'')
-   +'<img loading="lazy" src="'+IMG+(s.p+OFF)+'.jpg" onerror="zimgFallback(this,'+(s.p+OFF)+')" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
-   +'<a class="open" href="'+BB+(s.p+OFF)+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a></div></div>';
+   +(NOBOOK?'':'<img loading="lazy" src="'+IMG+(s.p+OFF)+'.jpg" onerror="zimgFallback(this,'+(s.p+OFF)+')" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
+   +'<a class="open" href="'+BB+(s.p+OFF)+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a>')+'</div></div>';
  }).join('')+'</div>';
 }
 if(unit.pts&&unit.pts.length){h+='<div class="zu"><h3>⭐ أهم النقاط</h3><ul class="zpt">'+unit.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}
 }
 if(unit.sample&&unit.sample.length){h+='<div class="zu"><h3>✍️ نموذج سؤال وجواب</h3>'+unit.sample.map(function(q,i){return '<div class="zq"><b>'+(i+1)+')</b> '+esc(q[0])+'<details><summary>الإجابة</summary><div>'+esc(q[1])+'</div></details></div>'}).join('')+'</div>'}
-h+='<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><ul style="list-style:none;margin:0;padding:0">'+unit.lessons.map(function(l){return '<li><a class="zles" href="'+BB+(l[1]+OFF)+'" target="_blank" rel="noopener"><span>'+esc(l[0])+'</span><span class="p">ص '+l[1]+' ›</span></a></li>'}).join('')+'</ul></div>';
+h+=NOBOOK?'<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><p class="hint">صفحات هذا الكتاب لا تُعرض على موقع الوزارة الآن، والدروس كاملة في البطاقات أعلاه.</p></div>':'<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3><ul style="list-style:none;margin:0;padding:0">'+unit.lessons.map(function(l){return '<li><a class="zles" href="'+BB+(l[1]+OFF)+'" target="_blank" rel="noopener"><span>'+esc(l[0])+'</span><span class="p">ص '+l[1]+' ›</span></a></li>'}).join('')+'</ul></div>';
 var _tq=(unit.tq&&unit.tq.length)||(subj.comp&&subj.comp.length);h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">'+(_tq?'أسئلة على الوحدة مع تصحيح فوري.':'أسئلة الكتاب على دروس هذه الوحدة.')+'</p><a class="om-btn gold" href="'+(_tq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'')):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'')))+'">تدريب الوحدة</a></div>';
 
 document.getElementById('app').innerHTML=h;
