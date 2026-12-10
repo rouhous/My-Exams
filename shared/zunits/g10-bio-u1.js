@@ -28,7 +28,7 @@
   "sum": [
     {
       "t": "الجهاز الدوري",
-      "p": 15,
+      "p": 15,"im": "https://rouhous.github.io/My-Exams/shared/ill/g10-bio-u1-l2.svg",
 "im": "https://rouhous.github.io/My-Exams/shared/ill/g10-bio-u1-l1.svg",
       "b": [
         "يتكون جهاز الثدييات من قلب وأوعية دموية ودم، ويعمل ضمن دورة رئوية وأخرى جهازية.",

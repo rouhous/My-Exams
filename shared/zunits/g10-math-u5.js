@@ -22,7 +22,7 @@ S.book="cls10_Math_S1_book";S.term="1";S.off=1;S.units=S.units||[];S.units.push(
  "sum": [
   {
    "t": "1-5 المقاييس الإحصائية",
-   "p": 112,
+   "p": 112,"im": "https://rouhous.github.io/My-Exams/shared/ill/g10-math-u5-l3.svg",
 "im": "https://rouhous.github.io/My-Exams/shared/ill/g10-math-u5-l1.svg",
    "s": "المقاييس الإحصائية تصف مجموعة البيانات بأرقام قليلة: الوسط الحسابي (المجموع ÷ العدد)، والوسيط (القيمة الوسطى بعد الترتيب)، والمنوال (الأكثر تكرارًا)، والمدى (الأكبر − الأصغر).",
    "b": [
