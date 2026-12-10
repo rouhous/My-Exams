@@ -19,10 +19,10 @@ function pastHTML(h) {
   o += '<h2 style="margin-top:6px">الصف</h2><div class="g4">' + G.map(function (g) { return '<div class="grade' + (g === gr ? ' gon' : '') + '" onclick="nav(\'' + u(g, '', '', '') + '\')">الصف<br>' + ar[g].replace(' ', '<br>') + '</div>'; }).join('') + '</div>';
   o += '<div class="sel"><label>المادة</label><select onchange="nav(\'p/' + gr + '/' + yr + '/' + sm + '/\'+encodeURIComponent(this.value))">' + subs.map(function (s) { return '<option value="' + esc(s) + '"' + (s === sub ? ' selected' : '') + '>' + esc(s) + '</option>'; }).join('') + '</select></div>';
   }
-  o += '<div class="sel"><label>السنة</label><select onchange="nav(\'p/' + gr + '/\'+this.value+\'//' + encodeURIComponent(sub) + '\')">' + ys.map(function (y) { return '<option value="' + y + '"' + (y === yr ? ' selected' : '') + '>' + y + '</option>'; }).join('') + '</select></div>';
+  if (ys.length) o += '<div class="sel"><label>السنة</label><select onchange="nav(\'p/' + gr + '/\'+this.value+\'//' + encodeURIComponent(sub) + '\')">' + ys.map(function (y) { return '<option value="' + y + '"' + (y === yr ? ' selected' : '') + '>' + y + '</option>'; }).join('') + '</select></div>';
   o += '<div class="tabs">' + [1, 2].map(function (s) { var has = ss.indexOf(s) >= 0; return '<div class="' + (s === sm ? 'on' : '') + '" style="' + (has ? '' : 'opacity:.45') + '" onclick="' + (has ? 'nav(\'' + u(gr, yr, s, sub) + '\')' : 'toast(\'لا توجد ملفات منشورة لهذا الفصل\')') + '">' + (s === 1 ? 'الفصل الأول' : 'الفصل الثاني') + '</div>'; }).join('') + '</div>';
   var L = rows.filter(function (r) { return r[2] === sm; });
-  o += '<h2>' + esc(sub) + ' · <span style="direction:ltr;unicode-bidi:isolate">' + yr + '</span></h2>';
+  o += '<h2>' + esc(sub) + (yr ? ' · <span style="direction:ltr;unicode-bidi:isolate">' + yr + '</span>' : '') + '</h2>';
   if (!L.length) o += '<div class="card"><small>لا توجد ملفات منشورة في زاويتي لهذا الاختيار.</small></div>';
   var seg = (typeof ZSEG !== 'undefined') ? ZSEG : {};
   var KN = { f: 'الدور الأول', s: 'الدور الثاني', r: 'دور الإعادة' }, PN = { m: 'الفترة الصباحية', e: 'الفترة المسائية' };
