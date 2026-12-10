@@ -106,13 +106,14 @@ document.title=n+' — '+unit.t+' | جاهز للاختبار';
 var h='';
 if(unit.v===2){
  h+='<div class="zu" style="background:none;box-shadow:none;border:0;padding:0;margin:0"><details class="uacc"><summary><span>'+esc('الوحدة '+unit.u+' · '+unit.t)+'</span><small>'+unit.sum.length+' دروس · ص '+unit.p+'</small></summary><div class="uless">';
- h+=unit.sum.map(function(s){
+ h+=unit.sum.map(function(s,li){
   var b=(s.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
   var k=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
   return '<details class="lacc"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'
    +'<ul class="zb">'+b+'</ul>'
    +(k?'<div class="kwrow"><b>كلمات للحفظ</b>'+k+'</div>':'')
    +(s.im?'<a href="'+esc(s.im)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(s.im)+'" alt=""></a>':'')
+   +((s.cm||(unit.tq||[]).some(function(q){return q.l===li}))?'<a class="open" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'&l='+li+(term==='2'?'&term=2':'')+'">اختبر هذا الدرس ›</a>':'')
    +'</details>';
  }).join('')+'</div></details></div>';
 }else{
@@ -121,13 +122,14 @@ if(unit.gs)h+='<div class="zgs">'+esc(unit.gs)+'</div>';
 h+='</div>';
 if(unit.sum&&unit.sum.length){
  h+='<div class="zu"><h3>🔎 شرح الدروس صفحة صفحة</h3><p class="hint">ملخص كل درس مأخوذ من صفحات الكتاب، وصورة الصفحة تحتها لفتحها.</p>';
- h+=unit.sum.map(function(s){
+ h+=unit.sum.map(function(s,li){
   var txt=(s.s&&String(s.s).trim())?esc(s.s):((s.b||[]).map(function(x){return '<div class="lbul">• '+esc(x)+'</div>'}).join('')||'');
   var kw=(s.key||[]).map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('');
   return '<div class="lcard"><div class="lh"><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></div><div class="lb">'+txt
    +(kw?'<div class="kwrow"><b>كلمات للحفظ</b>'+kw+'</div>':'')
    +(NOBOOK?'':'<img loading="lazy" src="'+psrc(pg(s.p)+loff(s))+'" onerror="zimgFallback(this,'+(pg(s.p)+loff(s))+')" alt="صفحة '+s.p+'"><div class="cap">صفحة '+s.p+' من كتاب الوزارة</div>'
-   +'<a class="open" href="'+phref(pg(s.p)+loff(s))+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a>')+'</div></div>';
+   +'<a class="open" href="'+phref(pg(s.p)+loff(s))+'" target="_blank" rel="noopener">افتح الصفحة في الكتاب ›</a>'
+   +((s.cm||(unit.tq||[]).some(function(q){return q.l===li}))?'<a class="open" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+'&l='+li+(term==='2'?'&term=2':'')+'">اختبر هذا الدرس ›</a>':''))+'</div></div>';
  }).join('')+'</div>';
 }
 if(unit.pts&&unit.pts.length){h+='<div class="zu"><h3>⭐ أهم النقاط</h3><ul class="zpt">'+unit.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}
