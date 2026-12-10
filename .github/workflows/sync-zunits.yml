@@ -37,3 +37,45 @@ jobs:
             git pull --rebase --autostash origin main || true
             sleep 3
           done
+
+  fix-back:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Drop the history.back() interception, keep the parent href
+        run: |
+          python3 - <<'PY'
+          import re, glob
+          attr = re.compile(r' onclick="if\(history\.length>1\)\{history\.back\(\);return false\}"')
+          handler = re.compile(r'\.onclick=function\(e\)\{if\(history\.length>1\)\{e\.preventDefault\(\);history\.back\(\)\}\}')
+          changed = []
+          for f in sorted(glob.glob('revision/*.html')):
+              s = open(f, encoding='utf-8').read()
+              t = attr.sub('', s)
+              if t != s:
+                  open(f, 'w', encoding='utf-8').write(t)
+                  changed.append(f)
+          for f in ('grade-skills.html', 'grade12-skills.html'):
+              s = open(f, encoding='utf-8').read()
+              t = handler.sub('', s)
+              if t != s:
+                  open(f, 'w', encoding='utf-8').write(t)
+                  changed.append(f)
+          print('files changed:', len(changed))
+          PY
+      - name: Commit only when something changed
+        run: |
+          if git diff --quiet; then
+            echo "no change, nothing to commit"
+            exit 0
+          fi
+          git config user.name "zunits-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A revision grade-skills.html grade12-skills.html
+          git commit -m "fix(nav): revision pages use real parent URLs instead of history.back()"
+          for i in 1 2 3; do
+            git push && break
+            echo "push failed, retrying after rebase"
+            git pull --rebase --autostash origin main || true
+            sleep 3
+          done
