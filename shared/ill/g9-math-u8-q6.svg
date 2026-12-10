@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" font-family="sans-serif">
+<rect width="320" height="260" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<polygon points="108,52 240,52 240,184 108,184" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<line x1="64" y1="96" x2="108" y2="52" stroke="#111111" stroke-width="2"/>
+<line x1="196" y1="96" x2="240" y2="52" stroke="#111111" stroke-width="2"/>
+<line x1="196" y1="228" x2="240" y2="184" stroke="#111111" stroke-width="2"/>
+<line x1="64" y1="228" x2="108" y2="184" stroke="#111111" stroke-width="2"/>
+<polygon points="64,96 196,96 196,228 64,228" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+</svg>
