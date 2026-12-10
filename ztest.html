@@ -32,6 +32,8 @@
 .fb.on{display:block}
 .fb.good{background:#eef8ee;color:#1b5e20}
 .fb.bad{background:#fdeeee;color:#8e1c1c}
+.qfig{display:block;width:100%;max-width:320px;height:auto;margin:8px auto;border:1px solid #e3e9e8;border-radius:10px;background:#fff}
+.q .cap{text-align:center;color:#7a8b8a;font-size:.82em;margin:-4px 0 8px}
 .score{position:sticky;top:0;z-index:5;background:#0f4c55;color:#fff;border-radius:14px;padding:10px 14px;margin:0 0 12px;display:none;font-weight:700;text-align:center}
 .score.on{display:block}
 .zbtn{display:block;width:100%;padding:12px;border:0;border-radius:12px;background:#c9a227;color:#fff;font:inherit;font-weight:700;font-size:1em;cursor:pointer;margin:6px 0 14px}
@@ -69,7 +71,8 @@ h+='<div class="score" id="sc"></div>';
 h+='<div class="zt"><h3>'+(u==='comp'?esc(subj.compTitle||'اختبار شامل'):'اختبار الوحدة '+cur.u+' · '+esc(cur.t))+'</h3><p class="hint" style="margin:0 0 6px">'+qs.length+' سؤالًا · اختر إجابة واحدة لكل سؤال ثم اضغط «صحّح». التصحيح فوري مع تفسير الإجابة.</p>';
 h+=qs.map(function(q,i){
  var opts=q.o.map(function(t,j){return '<label class="opt" data-q="'+i+'" data-j="'+j+'"><input type="radio" name="q'+i+'" value="'+j+'"><span class="bub"></span><span>'+esc(t)+'</span></label>'}).join('');
- return '<div class="q" id="q'+i+'"><p><b>'+(i+1)+')</b> '+esc(q.q)+'</p><div class="opts">'+opts+'</div><div class="fb" id="fb'+i+'"></div></div>';
+ var fig=q.f?'<img class="qfig" loading="lazy" src="'+esc(q.f)+'" alt="شكل السؤال '+(i+1)+'">'+(q.fc?'<div class="cap">'+esc(q.fc)+'</div>':''):'';
+ return '<div class="q" id="q'+i+'"><p><b>'+(i+1)+')</b> '+esc(q.q)+'</p>'+fig+'<div class="opts">'+opts+'</div><div class="fb" id="fb'+i+'"></div></div>';
 }).join('');
 h+='</div><button class="zbtn" id="go">صحّح الاختبار</button><button class="zbtn alt" id="rs" style="display:none">أعد المحاولة</button>';
 document.getElementById('app').innerHTML=h;

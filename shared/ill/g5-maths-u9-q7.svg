@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" font-family="sans-serif">
+<rect width="320" height="240" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker><marker id="a1" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<text x="160" y="20" font-size="13" fill="#111111" text-anchor="middle">مثلث متطابق الأضلاع</text>
+<polygon points="160,66 70,200 250,200" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<line x1="112" y1="133" x2="119" y2="126" stroke="#111111" stroke-width="2"/>
+<line x1="201" y1="126" x2="208" y2="133" stroke="#111111" stroke-width="2"/>
+<line x1="157" y1="196" x2="163" y2="196" stroke="#111111" stroke-width="2"/>
+<text x="160" y="228" font-size="12" fill="#111111" text-anchor="middle">محيط المثلث ١٨ سم</text>
+</svg>
