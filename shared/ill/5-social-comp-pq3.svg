@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="250" viewBox="0 0 660 250" role="img" aria-label="ثلاث صور لصناعات عمانية قديمة مرقمة">
+  <rect width="660" height="250" fill="#fff"/>
+  <rect x="10" y="10" width="200" height="190" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="230" y="10" width="200" height="190" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="450" y="10" width="200" height="190" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <g fill="#fff" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M78 56 c0 -8 48 -8 48 0 c0 8 -48 8 -48 0"/>
+    <path d="M82 58 c-2 16 -14 26 -14 50 0 30 16 52 38 52 s38 -22 38 -52 c0 -24 -12 -34 -14 -50"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.5"><path d="M84 100 c12 8 26 8 34 0"/><path d="M82 142 c14 10 32 10 44 0"/></g>
+  <g fill="#fff" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M286 78 h88 l-10 16 h-68 Z"/>
+    <path d="M330 78 v-10"/><circle cx="330" cy="62" r="7"/>
+    <path d="M284 94 c-8 16 -12 30 -12 42 0 26 18 40 58 40 s58 -14 58 -40 c0 -12 -4 -26 -12 -42"/>
+    <path d="M272 110 c-14 2 -18 12 -14 22"/><path d="M388 110 c14 2 18 12 14 22"/>
+    <path d="M300 176 h60"/>
+  </g>
+  <g fill="#fff" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M478 168 h140 l-16 34 h-108 Z"/>
+    <path d="M550 54 v114"/>
+    <path d="M550 60 c28 16 36 40 32 62 h-32"/>
+    <path d="M546 66 c-26 18 -32 40 -28 58 h28"/>
+  </g>
+  <g><circle cx="110.0" cy="228.0" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="110.0" y="233" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">١</text></g>
+  <g><circle cx="330.0" cy="228.0" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="330.0" y="233" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٢</text></g>
+  <g><circle cx="550.0" cy="228.0" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="550.0" y="233" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٣</text></g>
+</svg>

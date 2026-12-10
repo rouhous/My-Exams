@@ -1,19 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="300" viewBox="0 0 380 300" role="img" aria-label="الكرة الأرضية وعليها خطوط الطول ودوائر العرض">
-  <rect width="380" height="300" fill="#fff"/>
-  <g fill="none" stroke="#777" stroke-width="1.4">
-    <ellipse cx="190" cy="150" rx="88" ry="13"/>
-    <ellipse cx="190" cy="105" rx="72" ry="11"/>
-    <ellipse cx="190" cy="195" rx="72" ry="11"/>
-    <ellipse cx="190" cy="72" rx="42" ry="7"/>
-    <ellipse cx="190" cy="228" rx="42" ry="7"/>
-    <ellipse cx="190" cy="150" rx="32" ry="95"/>
-    <ellipse cx="190" cy="150" rx="64" ry="95"/>
-  </g>
-  <circle cx="190" cy="150" r="95" fill="none" stroke="#111" stroke-width="2"/>
-  <line x1="190" y1="55" x2="190" y2="245" stroke="#111" stroke-width="2.4"/>
-  <line x1="95" y1="150" x2="285" y2="150" stroke="#111" stroke-width="2.4"/>
-  <g font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#111" text-anchor="middle">
-    <text x="190" y="40">خط جرينتش</text>
-    <text x="325" y="154">دائرة الاستواء</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="430" viewBox="0 0 560 430" role="img" aria-label="كرة أرضية مقسمة إلى مناطق إضاءة مرقمة">
+  <rect width="560" height="430" fill="#fff"/>
+  <circle cx="270" cy="215" r="152" fill="#fff" stroke="#111" stroke-width="2.6"/>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="6 6"><path d="M270 63 V367"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="6 5"><path d="M134 148 H148"/><path d="M282 148 H406"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="6 5"><path d="M118 215 H148"/><path d="M282 215 H422"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="6 5"><path d="M134 282 H148"/><path d="M282 282 H406"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.7"><path d="M8 108 L140 108"/><path d="132.7 111.3 L140 108 132.7 104.7" fill="#111" stroke="none"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.7"><path d="M8 170 L132 170"/><path d="125.5 173.3 L132 170 125.5 166.7" fill="#111" stroke="none"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.7"><path d="M8 215 L126 215"/><path d="118.7 218.3 L126 215 118.7 211.7" fill="#111" stroke="none"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.7"><path d="M8 262 L133 262"/><path d="126.1 265.3 L133 262 126.1 258.7" fill="#111" stroke="none"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.7"><path d="M8 322 L140 322"/><path d="132.7 325.3 L140 322 132.7 318.7" fill="#111" stroke="none"/></g>
+  <circle cx="270" cy="63" r="4.5" fill="#111"/><circle cx="270" cy="367" r="4.5" fill="#111"/>
+  <g fill="#fff" stroke="#111" stroke-width="1.5" stroke-dasharray="6 4"><rect x="150" y="92" width="130" height="36"/><rect x="150" y="196" width="130" height="36"/><rect x="150" y="300" width="130" height="36"/></g>
+  <g><circle cx="170.0" cy="110.0" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="170.0" y="115" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">١</text></g>
+  <g><circle cx="170.0" cy="214.0" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="170.0" y="219" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٢</text></g>
+  <g><circle cx="170.0" cy="318.0" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="170.0" y="323" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٣</text></g>
+  <g font-family="Segoe UI,Tahoma,Arial,sans-serif" fill="#111" font-size="15" direction="rtl">
+    <path d="M396 148 L404 146" stroke="#111" stroke-width="1.2"/><text x="470" y="150" text-anchor="middle">مدار السرطان</text>
+    <path d="M396 215 L404 215" stroke="#111" stroke-width="1.2"/><text x="470" y="217" text-anchor="middle">دائرة الاستواء</text>
+    <path d="M396 282 L404 284" stroke="#111" stroke-width="1.2"/><text x="470" y="286" text-anchor="middle">مدار الجدي</text>
   </g>
 </svg>

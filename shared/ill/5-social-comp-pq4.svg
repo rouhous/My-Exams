@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="230" viewBox="0 0 680 230" role="img" aria-label="أربع صور مرقمة تمثل مظاهر الانتماء والولاء للوطن">
+  <rect width="680" height="230" fill="#fff"/>
+  <rect x="10" y="10" width="150" height="176" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="180" y="10" width="150" height="176" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="350" y="10" width="150" height="176" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="520" y="10" width="150" height="176" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="85" cy="62" r="13"/><circle cx="55" cy="76" r="10"/><circle cx="115" cy="76" r="10"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 130 v-40 c0 -12 10 -20 23 -20 s23 8 23 20 v40"/><path d="M46 130 v-32 c0 -9 8 -15 16 -15"/><path d="M124 130 v-32 c0 -9 -8 -15 -16 -15"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M196 150 v-64 h118 v64"/><path d="M188 150 h134"/><path d="M214 86 l41 -26 l41 26"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M226 150 v-30 h20 v30 M262 150 v-30 h20 v30 M298 150 v-30 h-20"/><path d="M255 60 v-14 h10 v14"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M388 46 v96"/><path d="M388 50 h56 v30 h-56 Z"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M388 52 h56 v28 h-56 Z" fill="#fff"/><path d="M404 60 h24 M404 70 h18"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M456 118 l26 10 v26 c0 20 -14 34 -26 40 c-12 -6 -26 -20 -26 -40 v-26 Z"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M566 146 v-38 c0 -8 10 -8 10 0 v-8 c0 -8 10 -8 10 0 v-6 c0 -8 10 -8 10 0 v10 c0 -8 10 -8 10 0 v42"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M596 76 c-8 -10 -22 -6 -22 4 0 10 14 18 22 24 c8 -6 22 -14 22 -24 0 -10 -14 -14 -22 -4z"/>
+  </g>
+  <g><circle cx="85" cy="204" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="85" y="209" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">١</text></g>
+  <g><circle cx="255" cy="204" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="255" y="209" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٢</text></g>
+  <g><circle cx="425" cy="204" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="425" y="209" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٣</text></g>
+  <g><circle cx="595" cy="204" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="595" y="209" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٤</text></g>
+</svg>

@@ -14,6 +14,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   var app = document.getElementById('app');
+  window.PAPERS = window.PAPERS || {};
   var bar = document.getElementById('bar');
   var pid = (new URLSearchParams(location.search).get('paper') || '').trim();
 
@@ -54,14 +55,20 @@
         return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + esc(p.t) + '</span></li>';
       }).join('');
     }
-    function modelHtml(key, m, pts, rec) {
+    function srcTag(it) {
+      var t = [];
+      if (it && it.pg) t.push('كتاب ص ' + toAr(it.pg));
+      if (it && it.lv) t.push(it.lv);
+      return t.length ? ' · ' + esc(t.join(' · ')) : '';
+    }
+    function modelHtml(key, m, pts, rec, it) {
       if (!pts || !pts.length) return '';
       pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
-      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات</small></h4><ul>' + pointLis(pts, key) +
+      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>' + pointLis(pts, key) +
         '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li></ul></div>';
     }
-    function modelHtmlParts(key, m, parts) {
-      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات</small></h4><ul>';
+    function modelHtmlParts(key, m, parts, it) {
+      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>';
       parts.forEach(function (p, pi) {
         h += '<li class="ph">' + esc(p.t) + '</li>' + pointLis(p.points || [], key + '.q' + pi);
       });
@@ -73,7 +80,7 @@
     var secMeta = [];
     P.sections.forEach(function (sec, si) {
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
-      secMeta.push({ title: sec.title, m: secM, got: 0 });
+      secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
       body += '<div class="sect"><h2><span>' + esc(sec.title) + '</span><span class="sm">' + toAr(secM) + ' درجة</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
       sec.items.forEach(function (it) {
@@ -104,7 +111,7 @@
             body += '</tr>';
           });
           body += '</tbody></table>';
-          body += modelHtml(key, m, it.points, rec);
+          body += modelHtml(key, m, it.points, rec, it);
         } else {
           if (it.parts) {
             body += '<div class="parts">';
@@ -112,10 +119,10 @@
               body += '<div class="part"><p class="plabel">' + esc(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>' + areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
               (p.points || []).forEach(function (pt, idx) { rec.points.push({ key: key + '.q' + pi + '.p' + idx, m: pt.m }); });
             });
-            body += '</div>' + modelHtmlParts(key, m, it.parts);
+            body += '</div>' + modelHtmlParts(key, m, it.parts, it);
           } else {
             body += areaHtml(key + '.a', it.lines || 5);
-            body += modelHtml(key, m, it.points, rec);
+            body += modelHtml(key, m, it.points, rec, it);
           }
         }
         body += '</div></div>';
@@ -124,17 +131,40 @@
       body += '</div>';
     });
 
+    var cvRows = '';
+    secMeta.forEach(function (s) {
+      if (s.allMcq) {
+        cvRows += '<tr class="sec"><td>' + esc(s.title) + ' <span class="cr">(' + toAr(s.first) + ' ـ ' + toAr(s.last) + ')</span></td><td>' + toAr(s.m) + '</td><td></td><td></td><td></td></tr>';
+      } else {
+        cvRows += '<tr class="sec"><td colspan="5">' + esc(s.title) + '</td></tr>';
+        for (var n = s.first; n <= s.last; n++) {
+          cvRows += '<tr><td>' + toAr(n) + '</td><td>' + toAr(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
+        }
+      }
+    });
+    var year = P.year || '٢٠٢٦/٢٠٢٧';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
-      '<h1>' + esc(P.paperLabel || 'اختبار') + ' <span class="trial">(تجريبي)</span></h1>' +
-      '<p class="cvsub">' + esc(P.subject) + ' · ' + esc(P.gradeAr || '') + ' · ' + esc(P.termAr || '') + '</p>' +
-      '<table class="cvmeta"><tr><th>المادة</th><td>' + esc(P.subject) + '</td><th>الدرجة الكلية</th><td>' + toAr(total) + '</td></tr>' +
-      '<tr><th>الصف</th><td>' + esc((P.gradeAr || '').replace('الصف ', '')) + '</td><th>الزمن</th><td>' + toAr(P.timeMinutes || 60) + ' دقيقة</td></tr>' +
-      '<tr><th>الوحدة</th><td>' + (P.unit ? toAr(P.unit) : '—') + '</td><th>عدد المفردات</th><td>' + toAr(num) + '</td></tr></table>' +
-      (P.unitTitle ? '<p class="cvsub" style="margin-top:8px">' + esc(P.unitTitle) + '</p>' : '') +
-      '</div>';
+      '<h1>' + esc(P.h1 || 'اختبار') + ' <span class="trial">(تجريبي)</span></h1>' +
+      '<p class="cvline">' + esc(P.termAr || '') + ' – الدور الأول</p>' +
+      '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
+      (P.scope ? '<p class="cvscope">' + esc(P.scope) + '</p>' : '') +
+      '<ul class="cvbul">' +
+      '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(P.pages) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
+      '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
+      '<li>الإجابة في هذه الورقة نفسها</li>' +
+      '<li>الدرجة الكلية للامتحان: ' + toAr(total) + ' درجة</li>' +
+      '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
+      '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
+      '<table class="cvmarks"><thead><tr><th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr>' +
+      '<tr><th>اسم المصحح</th><th>اسم المراجع</th></tr></thead><tbody>' + cvRows +
+      '<tr class="sum"><td>مراجعة الجمع</td><td></td><td></td><td colspan="2"></td></tr>' +
+      '<tr class="sum"><td>المجموع الكلي</td><td>' + toAr(total) + '</td><td></td><td colspan="2"></td></tr>' +
+      '</tbody></table></div>';
 
-    app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div></div>' +
+    var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + ' - الدور الأول - العام الدراسي ' + year + 'م';
+    app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div>' +
+      '<div class="pfoot" aria-hidden="true">' + esc(footLine) + '</div></div>' +
       '<p class="pnote noprint">ورقة بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
 
     if (P.totalMarks && P.totalMarks !== total) console.warn('paper total mismatch', P.totalMarks, total);

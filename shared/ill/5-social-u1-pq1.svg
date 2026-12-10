@@ -1,21 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="250" viewBox="0 0 340 250" role="img" aria-label="كرة من الفضة عليها نقش الأقاليم السبعة">
-  <rect width="340" height="250" fill="#fff"/>
-  <g fill="none" stroke="#111" stroke-width="2">
-    <circle cx="170" cy="108" r="76"/>
-    <ellipse cx="170" cy="108" rx="36" ry="76"/>
-    <ellipse cx="170" cy="108" rx="64" ry="76"/>
-    <line x1="94" y1="108" x2="246" y2="108"/>
-    <ellipse cx="170" cy="108" rx="76" ry="32" stroke-dasharray="5 4"/>
-    <path d="M126 186h88l14 34h-116z"/>
-    <line x1="112" y1="220" x2="228" y2="220"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="430" viewBox="0 0 560 430" role="img" aria-label="خريطة تخطيطية مرقمة تشير إلى عناصر الخريطة">
+  <rect width="560" height="430" fill="#fff"/>
+  <rect x="22" y="22" width="516" height="386" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="150" y="42" width="260" height="30" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <path d="M170 57 H390" stroke="#111" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M42 300 C120 250 150 300 210 268 C270 236 300 200 360 210 C420 220 470 250 520 240 L520 386 L42 386 Z"/>
   </g>
-  <g font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#111" text-anchor="middle">
-    <text x="152" y="74">١</text>
-    <text x="200" y="92">٢</text>
-    <text x="126" y="98">٣</text>
-    <text x="170" y="126">٤</text>
-    <text x="212" y="120">٥</text>
-    <text x="138" y="146">٦</text>
-    <text x="186" y="158">٧</text>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M90 380 C140 330 200 340 240 300 C280 262 330 268 380 240"/>
   </g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 330 l14 -22 l14 22 Z"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 300 l14 -22 l14 22 Z"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M430 290 l14 -22 l14 22 Z"/>
+  </g>
+  <rect x="52" y="318" width="120" height="66" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M64 336 h24"/><path d="M64 352 l12 -10 l12 10 Z"/><path d="M64 370 h24" stroke-dasharray="5 4"/>
+  </g>
+  <g stroke="#111" stroke-width="1.6" fill="#fff"><rect x="360" y="356" width="40" height="12"/><rect x="400" y="356" width="40" height="12" fill="#111"/><rect x="440" y="356" width="40" height="12"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M470 96 l16 -34 l16 34 Z" fill="#fff"/><path d="M486 96 v18"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.8"><path d="M140 70 L150 57"/><path d="M147.9 65.8 L150 57 L142.1 61.3" fill="#111" stroke="none"/></g>
+  <g><circle cx="126" cy="86" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="126" y="91" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">١</text></g>
+  <g fill="none" stroke="#111" stroke-width="1.8"><path d="M150 330 L118 338"/><path d="M125.1 332.4 L118 338 L126.9 339.6" fill="#111" stroke="none"/></g>
+  <g><circle cx="150" cy="300" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="150" y="305" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٢</text></g>
+  <g fill="none" stroke="#111" stroke-width="1.8"><path d="M392 342 L392 354"/><path d="M388.3 345.8 L392 354 L395.7 345.8" fill="#111" stroke="none"/></g>
+  <g><circle cx="392" cy="326" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="392" y="331" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٣</text></g>
+  <g fill="none" stroke="#111" stroke-width="1.8"><path d="M500 140 L486 108"/><path d="M492.7 114.1 L486 108 L485.9 117.0" fill="#111" stroke="none"/></g>
+  <g><circle cx="508" cy="158" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="508" y="163" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٤</text></g>
 </svg>

@@ -1,20 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="260" height="250" viewBox="0 0 260 250" role="img" aria-label="جهاز محمول باليد لتحديد المواقع">
-  <rect width="260" height="250" fill="#fff"/>
-  <g fill="none" stroke="#111" stroke-width="2.5">
-    <rect x="76" y="18" width="108" height="212" rx="16"/>
-    <rect x="88" y="40" width="84" height="102" rx="7" fill="#f2f4f4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="540" viewBox="0 0 560 540" role="img" aria-label="شبكة إحداثيات جغرافية عليها أربعة مواقع مرقمة">
+  <rect width="560" height="540" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M314 60 V480"/><path d="M246 60 V480"/>
+    <path d="M60 304 H500"/><path d="M60 236 H500"/>
+    <path d="M348 60 V480"/><path d="M212 60 V480"/>
+    <path d="M60 338 H500"/><path d="M60 202 H500"/>
+    <path d="M382 60 V480"/><path d="M178 60 V480"/>
+    <path d="M60 372 H500"/><path d="M60 168 H500"/>
+    <path d="M416 60 V480"/><path d="M144 60 V480"/>
+    <path d="M60 406 H500"/><path d="M60 134 H500"/>
+    <path d="M450 60 V480"/><path d="M110 60 V480"/>
+    <path d="M60 440 H500"/><path d="M60 100 H500"/>
+    <path d="M484 60 V480"/><path d="M76 60 V480"/>
+    <path d="M60 474 H500"/><path d="M60 66 H500"/>
   </g>
-  <g fill="none" stroke="#111" stroke-width="2">
-    <path d="M130 66c-11 0-20 9-20 20 0 16 20 34 20 34s20-18 20-34c0-11-9-20-20-20z"/>
+  <g fill="none" stroke="#111" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M280 56 V484"/><path d="M56 270 H504"/>
   </g>
-  <circle cx="130" cy="86" r="6.5" fill="#111"/>
-  <g fill="none" stroke="#111" stroke-width="1.6">
-    <path d="M96 34a26 26 0 0 1 24-14"/>
-    <path d="M92 26a34 34 0 0 1 32-18"/>
+  <g font-family="Segoe UI,Tahoma,Arial,sans-serif" fill="#111" font-size="15" text-anchor="middle" direction="rtl">
+    <text x="314" y="500">١٠</text>
+    <text x="246" y="500">١٠</text>
+    <text x="34" y="309">١٠</text>
+    <text x="34" y="241">١٠</text>
+    <text x="348" y="500">٢٠</text>
+    <text x="212" y="500">٢٠</text>
+    <text x="34" y="343">٢٠</text>
+    <text x="34" y="207">٢٠</text>
+    <text x="382" y="500">٣٠</text>
+    <text x="178" y="500">٣٠</text>
+    <text x="34" y="377">٣٠</text>
+    <text x="34" y="173">٣٠</text>
+    <text x="416" y="500">٤٠</text>
+    <text x="144" y="500">٤٠</text>
+    <text x="34" y="411">٤٠</text>
+    <text x="34" y="139">٤٠</text>
+    <text x="450" y="500">٥٠</text>
+    <text x="110" y="500">٥٠</text>
+    <text x="34" y="445">٥٠</text>
+    <text x="34" y="105">٥٠</text>
+    <text x="484" y="500">٦٠</text>
+    <text x="76" y="500">٦٠</text>
+    <text x="34" y="479">٦٠</text>
+    <text x="34" y="71">٦٠</text>
+    <text x="280" y="50">خط جرينتش</text>
+    <text x="398" y="261" text-anchor="start">دائرة الاستواء</text>
   </g>
-  <g fill="none" stroke="#111" stroke-width="2">
-    <circle cx="112" cy="172" r="10"/>
-    <circle cx="148" cy="172" r="10"/>
-    <rect x="104" y="196" width="52" height="12" rx="6"/>
-  </g>
+  <g><circle cx="348" cy="134" r="15" fill="#fff" stroke="#111" stroke-width="2.2"/><text x="348" y="140" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="16" fill="#111" text-anchor="middle">أ</text></g>
+  <g><circle cx="178" cy="372" r="15" fill="#fff" stroke="#111" stroke-width="2.2"/><text x="178" y="378" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="16" fill="#111" text-anchor="middle">ب</text></g>
+  <g><circle cx="450" cy="304" r="15" fill="#fff" stroke="#111" stroke-width="2.2"/><text x="450" y="310" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="16" fill="#111" text-anchor="middle">ج</text></g>
+  <g><circle cx="144" cy="202" r="15" fill="#fff" stroke="#111" stroke-width="2.2"/><text x="144" y="208" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="16" fill="#111" text-anchor="middle">د</text></g>
 </svg>
