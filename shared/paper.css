@@ -201,3 +201,19 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g11-islamic-comp-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}
   body.pid-g11-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
+
+/* نصوص الورقة: نص المطالعة، والنص الشعري، والنص النثري، وشواهد البلاغة */
+.ptext{max-width:840px;margin:10px auto 16px;padding:10px 14px;border:1px solid #cfdedd;border-radius:8px;background:#fbfdfd}
+.ptext .ptt{font-size:15px;margin:0 0 8px;color:#0f4c55;text-align:center}
+.ptext .ppara{margin:0 0 8px;line-height:2;font-size:14px;text-align:justify;text-indent:14px}
+.ptext .pverse{display:flex;justify-content:space-between;gap:18px;margin:0 0 2px;line-height:1.95;font-size:14px}
+.ptext .pverse span{flex:1 1 50%;white-space:nowrap}
+.ptext .pverse span:first-child{text-align:right}
+.ptext .pverse span:last-child{text-align:left}
+.ptext .psrc{margin:8px 0 0;font-size:11.5px;color:#4a6266;line-height:1.7;border-top:1px dashed #cfdedd;padding-top:6px}
+.ptext .ptn{margin:4px 0 0;font-size:11.5px;color:#4a6266;line-height:1.7}
+@media print{
+  .ptext{border-color:#b9cdcb}
+  .ptext .pverse{page-break-inside:avoid}
+  .ptext .pverse span{white-space:normal}
+}
