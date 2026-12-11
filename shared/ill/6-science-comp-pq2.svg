@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M210 84 q58 -14 66 54 q8 68 -56 76 q-52 6 -58 -44 q-6 -58 48 -86z"/>
+<path d="M238 118 q-24 12 -22 40 q2 26 24 32"/>
+<path d="M276 132 q22 -4 30 10"/>
+<path d="M276 152 q22 6 26 22"/>
+<path d="M170 202 q-16 24 2 40"/>
+</g>
+<text x="316" y="132" font-family="serif" font-size="16" fill="#111">أ</text><text x="316" y="182" font-family="serif" font-size="16" fill="#111">ب</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#fff"/>
+<g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="200" cy="42" r="20"/>
+<path d="M200 62 v14"/>
+<path d="M156 78 q44 -10 88 0 q10 60 -8 96 q-36 12 -72 0 q-18 -36 -8 -96z"/>
+<path d="M176 100 q-14 6 -14 26 q0 22 14 26 q10 -26 0 -52z"/>
+<path d="M224 100 q14 6 14 26 q0 22 -14 26 q-10 -26 0 -52z"/>
+<path d="M200 112 q10 -8 14 2 q4 10 -14 22 q-18 -12 -14 -22 q4 -10 14 -2z"/>
+<path d="M158 150 q30 -8 44 6 q-6 16 -30 16 q-16 -2 -14 -22z"/>
+<path d="M212 150 q22 -6 26 14 q4 22 -20 24 q-18 2 -18 -16 q0 -16 12 -22z"/>
+<ellipse cx="182" cy="186" rx="12" ry="8" transform="rotate(-18 182 186)"/>
+<ellipse cx="218" cy="188" rx="12" ry="8" transform="rotate(18 218 188)"/>
+<path d="M162 112 L120 96"/>
+<path d="M238 162 L286 176"/>
+<path d="M160 158 L112 172"/>
+<path d="M196 196 L152 226"/>
+</g>
+<text x="108" y="92" font-family="serif" font-size="16" fill="#111">أ</text><text x="292" y="180" font-family="serif" font-size="16" fill="#111">ب</text><text x="94" y="176" font-family="serif" font-size="16" fill="#111">ج</text><text x="136" y="236" font-family="serif" font-size="16" fill="#111">د</text>
+</svg>
