@@ -1,0 +1,160 @@
+/* جاهز للاختبارات — shared helpers for the learning ladder (صف ← فصل ← مواد ← وحدة ← درس).
+   Used by grade.html, term.html, subject.html, unit.html, lesson.html, practice.html and papers.html
+   for grades 5 and 6 only. Grades 7–12 keep their own pages and never load this file. */
+(function () {
+  'use strict';
+  var GN = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var ORDER = ['اللغة العربية','التربية الإسلامية','الدراسات الاجتماعية','الرياضيات','العلوم','اللغة الإنجليزية'];
+  var GLYPH = {'اللغة العربية':'ع','التربية الإسلامية':'☾','الدراسات الاجتماعية':'▦','الرياضيات':'∑','العلوم':'⚗','اللغة الإنجليزية':'A'};
+
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  /* Arabic counting: 1 / 2 / 3–10 / 11+ each take a different form. */
+  function plural(n, forms) {
+    n = +n;
+    if (n === 1) return forms[0];
+    if (n === 2) return forms[1];
+    if (n >= 3 && n <= 10) return forms[2];
+    return forms[3];
+  }
+  /* Some unit titles already start with «الوحدة …» / «المحور …»; the rest get the number in front. */
+  function unitTitle(u) {
+    var t = String((u && u.t) || '');
+    if (/^(الوحدة|المحور|الدرس)/.test(t)) return t;
+    return 'الوحدة ' + ar(u && u.u) + ' — ' + t;
+  }
+  function units(n) { return plural(n, ['وحدة', 'وحدتان', 'وحدات', 'وحدة']); }
+  function lessons(n) { return plural(n, ['درس', 'درسان', 'دروس', 'درسًا']); }
+  function papersWord(n) { return plural(n, ['ورقة', 'ورقتان', 'أوراق', 'ورقة']); }
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function glyph(name) { return GLYPH[name] || '▤'; }
+
+  function subjectsOf(g) {
+    var list = [];
+    if (typeof ZSUBJ !== 'undefined' && ZSUBJ[g]) list = ZSUBJ[g].slice();
+    var out = ORDER.filter(function (s) { return list.indexOf(s) >= 0; });
+    list.forEach(function (s) { if (out.indexOf(s) < 0) out.push(s); });
+    return out;
+  }
+
+  function termObj(g, subject, term) {
+    var S = (typeof ZUNITS !== 'undefined' && ZUNITS[g]) ? ZUNITS[g][subject] : null;
+    if (!S) return null;
+    if (String(term) === '2') {
+      var T = S.t2;
+      return T ? {book: T.book || '', units: T.units || [], comp: T.comp || []} : null;
+    }
+    return {book: S.book || '', units: S.units || [], comp: S.comp || []};
+  }
+
+  function lessonCount(t) {
+    var n = 0;
+    (t && t.units || []).forEach(function (u) { n += (u.sum || []).length || (u.lessons || []).length; });
+    return n;
+  }
+
+  /* Unit list in the book's own order (unit numbers can be 1..14 or 15..32 in term 2). */
+  function unitsOf(g, subject, term) {
+    var t = termObj(g, subject, term);
+    return t ? t.units.slice().sort(function (a, b) { return a.u - b.u; }) : [];
+  }
+
+  function termTotals(g, term) {
+    var units = 0, lessons = 0, subs = 0;
+    subjectsOf(g).forEach(function (s) {
+      var t = termObj(g, s, term);
+      if (!t || !t.units.length) return;
+      subs++; units += t.units.length; lessons += lessonCount(t);
+    });
+    return {subjects: subs, units: units, lessons: lessons};
+  }
+
+  function statusOf(g, subject, term) {
+    var t = termObj(g, subject, term);
+    if (!t || !t.units.length) return {k: 'soon', label: 'قيد الإعداد'};
+    var withSum = 0, qs = 0, lessons = 0;
+    t.units.forEach(function (u) {
+      var s = (u.sum || []).length;
+      lessons += s; if (s) withSum++;
+      qs += (u.tq || []).length;
+    });
+    if (!lessons) return {k: 'soon', label: 'قيد الإعداد'};
+    if (withSum < t.units.length || !qs) return {k: 'part', label: 'قيد الإكمال'};
+    return {k: 'ok', label: 'جاهز'};
+  }
+
+  /* ---------- ministry-format papers (shared/papers/*.js), counted by probing the index ----------
+     Probes are throttled and retried once, and a result is only cached when every probe got a real
+     answer, so a flaky connection can never leave a wrong count behind for the rest of the session. */
+  function paperIds(g, subject, term) {
+    if (!window.PapersIndex || !PapersIndex.slug(subject)) return [];
+    var ids = [], t = termObj(g, subject, term);
+    (t && t.units || []).forEach(function (u) {
+      var id = PapersIndex.idFor(g, subject, u.u, term);
+      if (id) ids.push(id);
+    });
+    var c = PapersIndex.idFor(g, subject, 'comp', term);
+    if (c) ids.push(c);
+    return ids;
+  }
+
+  function cacheKey(g, term) { return 'LP_PAPERS_V2:' + g + ':' + term; }
+  function readCache(g, term) {
+    try { return JSON.parse(sessionStorage.getItem(cacheKey(g, term)) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function writeCache(g, term, store) {
+    try { sessionStorage.setItem(cacheKey(g, term), JSON.stringify(store)); } catch (e) {}
+  }
+
+  function probe(id, cb) {
+    var done = false;
+    var timer = setTimeout(function () { if (!done) { done = true; cb(false, true); } }, 7000);
+    try {
+      fetch('./shared/papers/' + id + '.js', {method: 'HEAD', cache: 'no-store'})
+        .then(function (r) { if (!done) { done = true; clearTimeout(timer); cb(!!(r && r.ok), false); } })
+        .catch(function () { if (!done) { done = true; clearTimeout(timer); cb(false, true); } });
+    } catch (e) { if (!done) { done = true; clearTimeout(timer); cb(false, true); } }
+  }
+
+  /* cb(count, idsThatExist) */
+  function papers(g, subject, term, cb) {
+    var store = readCache(g, term);
+    if (store[subject] !== undefined) { cb(store[subject].length, store[subject]); return; }
+    var ids = paperIds(g, subject, term);
+    if (!ids.length) { store[subject] = []; writeCache(g, term, store); cb(0, []); return; }
+    var found = [], failed = false, i = 0, active = 0, left = ids.length, LIMIT = 4;
+    function one(id) {
+      active++;
+      probe(id, function (ok, err) {
+        if (err) {
+          probe(id, function (ok2, err2) {
+            if (err2) failed = true; else if (ok2) found.push(id);
+            active--; if (--left === 0) finish(); else pump();
+          });
+          return;
+        }
+        if (ok) found.push(id);
+        active--; if (--left === 0) finish(); else pump();
+      });
+    }
+    function pump() { while (active < LIMIT && i < ids.length) one(ids[i++]); }
+    function finish() {
+      found.sort();
+      if (!failed) { store[subject] = found; writeCache(g, term, store); }
+      cb(found.length, found);
+    }
+    pump();
+  }
+
+  function paperUrl(id) { return './paper.html?paper=' + encodeURIComponent(id); }
+
+  window.LP = {
+    GN: GN, ar: ar, esc: esc, glyph: glyph, subjectsOf: subjectsOf, termObj: termObj,
+    unitsOf: unitsOf, lessonCount: lessonCount, termTotals: termTotals, statusOf: statusOf,
+    papers: papers, paperIds: paperIds, paperUrl: paperUrl,
+    plural: plural, unitTitle: unitTitle, units: units, lessons: lessons, papersWord: papersWord,
+    termName: function (t) { return String(t) === '2' ? 'الفصل الثاني' : 'الفصل الأول'; },
+    Q: function (k) { return new URLSearchParams(location.search).get(k) || ''; }
+  };
+})();

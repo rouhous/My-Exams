@@ -8,25 +8,59 @@
 <link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
 <link rel="icon" href="./favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
-<title>المواد | جاهز للاختبار</title>
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<title>الصف | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
 </head>
 <body class="om-shell jz" data-back="index.html">
-<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
-<header class="om-hero"><h1>جاهز للاختبار</h1><p></p></header>
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
+<header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
-<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zaw.js"></script>
 <script src="./shared/zsubjects.js"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return /الإنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
 var g=+Q('grade');if(!GN[g])location.replace('./index.html');
-document.querySelector('.om-hero h1').textContent=GN[g]||'';document.querySelector('.om-hero p').textContent='اختر المادة';document.title=(GN[g]||'')+' | جاهز للاختبار';
+
+/* ---------- grades 5 and 6: the ladder starts at the term (صف ← فصل ← مواد ← وحدة ← درس) ---------- */
+function loadScripts(list,done){var i=0;(function next(){if(i>=list.length){done();return}var s=document.createElement('script');s.src=list[i++];s.onload=s.onerror=next;document.head.appendChild(s)})()}
+function ladder(){
+ document.body.classList.add('lp');
+ document.title=GN[g]+' | جاهز للاختبارات';
+ var T1=LP.termTotals(g,'1'),T2=LP.termTotals(g,'2');
+ var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i>'+LP.esc(GN[g])+'</div>';
+ o+='<h1 class="lp-h1">'+LP.esc(GN[g])+'</h1>';
+ o+='<p class="lp-sub">'+LP.ar(T1.subjects)+' مواد · '+LP.ar(T1.units+T2.units)+' '+LP.units(T1.units+T2.units)+' · '+LP.ar(T1.lessons+T2.lessons)+' '+LP.lessons(T1.lessons+T2.lessons)+' في الفصلين. ابدأ بالفصل.</p>';
+ ['1','2'].forEach(function(t){
+  var T=t==='1'?T1:T2;
+  var badge=T.units?'':'<span class="lp-badge soon">قيد الإعداد</span>';
+  var sub=T.units?(LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' '+LP.units(T.units)+' · '+LP.ar(T.lessons)+' '+LP.lessons(T.lessons)):'لم تُنشر وحدات هذا الفصل بعد';
+  o+='<a class="lp-card" href="./term.html?grade='+g+'&term='+t+'"><div class="lp-ico">'+LP.ar(t)+'</div>'
+    +'<div class="lp-txt"><h3>'+LP.termName(t)+badge+'</h3><p>'+sub+'</p></div><div class="lp-arrow">‹</div></a>';
+ });
+ o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده الستّ، ثم الوحدات والدروس.</p>';
+ document.getElementById('app').innerHTML=o;
+}
+if(g===5||g===6){
+ /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
+ var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
+ loadScripts(['./shared/papers-index.js','./shared/learn-path.js'],function(){
+  window.addEventListener('zunits-ready',done);
+  var z=document.createElement('script');z.src='./shared/zunits.js';document.head.appendChild(z);
+  setTimeout(done,8000);
+ });
+}
+else{
+/* ---------- grades 7 to 12: unchanged ---------- */
+document.querySelector('.om-hero h1').textContent=GN[g]||'';document.querySelector('.om-hero p').textContent='اختر المادة';document.title=(GN[g]||'')+' | جاهز للاختبارات';
 var subs=[];ZAW.forEach(function(r){if(r[0]===g&&subs.indexOf(r[3])<0)subs.push(r[3])});
 if(typeof ZSUBJ!=='undefined'&&ZSUBJ[g])ZSUBJ[g].forEach(function(n){if(subs.indexOf(n)<0)subs.push(n)});
 if(subs.indexOf('اللغة الإنجليزية')<0)subs.push('اللغة الإنجليزية');
 subs.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar')});
 document.getElementById('app').innerHTML='<h2>المواد</h2><div class="cg">'+subs.map(function(n){var hp=ZAW.some(function(r){return r[0]===g&&r[3]===n});var lab=trainURL(n,g)?'تدريب · اختبارات سابقة':(hp?'اختبارات سابقة':'دروس ومراجعة');var hd=(typeof ZSUBJ!=='undefined'&&ZSUBJ[g]&&ZSUBJ[g].indexOf(n)>=0);var tu=trainURL(n,g);return '<a class="row live" style="text-decoration:none;color:inherit" href="'+((!hd&&tu)?tu:'./subject.html?grade='+g+'&subject='+encodeURIComponent(n))+'"><div class="ic">▤</div><div><b>'+esc(n)+'</b><small>'+lab+'</small></div></a>'}).join('')+'</div>';
+}
 </script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>

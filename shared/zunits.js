@@ -36,5 +36,19 @@ var ZUNITS = {};
     head += '<link rel="preload" as="script" href="' + base + "zunits/" + list[j] + '.js">';
     body += '<script src="' + base + "zunits/" + list[j] + '.js"><\/script>';
   }
-  document.write(head + body);
+  if (document.readyState === 'loading') {
+    document.write(head + body);
+  } else {
+    /* Loaded after parsing (a page that injects this file itself): append the same files in the
+       same order and announce when the last one has run, so the caller can read ZUNITS. */
+    var i = 0;
+    (function next() {
+      if (i >= list.length) { try { window.dispatchEvent(new Event('zunits-ready')); } catch (e) {} return; }
+      var el = document.createElement('script');
+      el.src = base + 'zunits/' + list[i++] + '.js';
+      el.async = false;
+      el.onload = el.onerror = next;
+      document.head.appendChild(el);
+    })();
+  }
 })();

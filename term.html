@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<title>الفصل | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
+</head>
+<body class="om-shell jz lp" data-back="index.html">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
+<script src="./shared/zsubjects.js"></script>
+<script src="./shared/zunits.js"></script>
+<script src="./shared/papers-index.js"></script>
+<script src="./shared/learn-path.js"></script>
+<script>
+var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1';
+if(g!==5&&g!==6){location.replace('./grade.html?grade='+(g||5));}
+else{
+document.title=LP.termName(t)+' · '+LP.GN[g]+' | جاهز للاختبارات';
+var T=LP.termTotals(g,t),subs=LP.subjectsOf(g);
+var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+LP.esc(LP.GN[g])+'</a><i>›</i>'+LP.termName(t)+'</div>';
+o+='<h1 class="lp-h1">'+LP.termName(t)+'</h1>';
+o+='<p class="lp-sub">'+LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' وحدة · '+LP.ar(T.lessons)+' درسًا</p>';
+var total={n:0,left:subs.length};
+subs.forEach(function(s,i){
+ var st=LP.statusOf(g,s,t),u=LP.unitsOf(g,s,t),lessons=LP.lessonCount({units:u});
+ var badge=st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>');
+ var sub=u.length?(LP.ar(u.length)+' '+LP.units(u.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)):'لم تُنشر وحدات هذه المادة بعد';
+ o+='<a class="lp-card" data-sub="'+i+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(s)+'&term='+t+'">'
+   +'<div class="lp-ico">'+LP.glyph(s)+'</div>'
+   +'<div class="lp-txt"><h3>'+LP.esc(s)+badge+'</h3><p>'+sub+'</p>'
+   +'<span class="lp-papers" data-papers="'+i+'">▤ …</span></div>'
+   +'<div class="lp-arrow">‹</div></a>';
+});
+o+='<h2 class="lp-sec">أدوات الفصل</h2>';
+o+='<a class="lp-card" href="./practice.html?grade='+g+'&term='+t+'"><div class="lp-ico">✎</div><div class="lp-txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل على الفصل</p></div><div class="lp-arrow">‹</div></a>';
+o+='<a class="lp-card" href="./papers.html?grade='+g+'&term='+t+'"><div class="lp-ico">▤</div><div class="lp-txt"><h3>أوراق الفصل الوزارية</h3><p data-ptotal>أوراق الوحدات والشاملة، بالشكل الوزاري</p></div><div class="lp-arrow">‹</div></a>';
+o+='<p class="lp-note">كل مادة تفتح على وحداتها في هذا الفصل، وكل وحدة على دروسها. الملخّص والأسئلة داخل صفحة الدرس.</p>';
+document.getElementById('app').innerHTML=o;
+subs.forEach(function(s,i){
+ LP.papers(g,s,t,function(n){
+  var el=document.querySelector('[data-papers="'+i+'"]');
+  if(el)el.textContent='▤ '+LP.ar(n)+' '+LP.papersWord(n)+' وزارية';
+  total.n+=n;total.left--;
+  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=LP.ar(total.n)+' ورقة للفصل، بالشكل الوزاري';}
+ });
+});
+}
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>

@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <meta name="theme-color" content="#0f4c55">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
 <link rel="icon" href="./favicon.ico" sizes="48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
-<title>الدرس | جاهز للاختبار</title>
+<title>الدرس | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
 <style>
 #app{padding-bottom:110px}
 .lz{background:#fff;border-radius:16px;padding:14px 16px;margin:0 0 12px;box-shadow:0 2px 8px rgba(15,76,85,.07);border:1px solid #eef2f1}
@@ -51,9 +53,10 @@
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
 <header class="om-hero"><h1 id="ht">الدرس</h1><p id="hp"></p></header>
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
-<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/journey-results.js"></script>
+<script src="./shared/learn-path.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -68,12 +71,19 @@ var unit=(subj.units||[]).filter(function(x){return x.u===u})[0]||(subj.units||[
 if(!unit){location.replace('./index.html')}
 var les=(unit.sum||[])[li]||null;
 if(!les){location.replace('./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':''))}
-var qs=((unit.tq||[]).filter(function(q){return q.l===li})).slice(0,8);
+var LP6=(g===5||g===6);if(LP6)document.body.classList.add('lp');
+var qs=((unit.tq||[]).filter(function(q){return q.l===li})).slice(0,LP6?4:8);
 document.getElementById('ht').textContent=les.t;
 document.getElementById('hp').textContent=GN[g]+' · '+n+' · '+unit.t+' · ص '+les.p;
-document.title=les.t+' — '+unit.t+' | جاهز للاختبار';
+document.title=les.t+' — '+unit.t+' | جاهز للاختبارات';
 var backHref='./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'');
 var h='';
+if(LP6){
+ var tu=encodeURIComponent(n);
+ h+='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a><i>›</i><a href="./subject.html?grade='+g+'&subject='+tu+'&term='+term+'">'+esc(n)+'</a><i>›</i><a href="./unit.html?grade='+g+'&subject='+tu+'&unit='+unit.u+'&term='+term+'">'+esc(LP.unitTitle(unit))+'</a></div>';
+ h+='<h1 class="lp-h1">'+esc(les.t)+'</h1>';
+ h+='<p class="lp-sub">'+(les.p?'الكتاب ص '+LP.ar(les.p)+' · ':'')+esc(n)+' · '+esc(unit.t||('الوحدة '+unit.u))+'</p>';
+}
 h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
 if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
 if(les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';

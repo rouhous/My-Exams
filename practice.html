@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<title>تدرّب | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
+<style>
+.lp-seg{display:flex;gap:6px;margin:0 0 14px;background:#ece5d5;padding:5px;border-radius:100px}
+.lp-seg a{flex:1;text-align:center;padding:9px 4px;border-radius:100px;font-size:12.5px;font-weight:800;color:#5f7a7c;text-decoration:none;line-height:1.4}
+.lp-seg a.on{background:#fffdf6;color:#0f4c55;box-shadow:0 1px 4px #0f4c5522}
+.pq{background:#fffdf6;border:1px solid #b5d6d2;border-radius:14px;padding:12px 14px;margin:0 0 10px}
+.pq>p{margin:0 0 8px;line-height:1.9;font-size:14.5px;color:#1c3a3f}
+.pq .cap{text-align:center;color:#5f7a7c;font-size:11.5px;margin:-4px 0 8px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;align-items:center;gap:9px;padding:8px 10px;border:1px solid #e3e9e8;border-radius:10px;background:#fff;cursor:pointer;font-size:14px;line-height:1.7;color:#1c3a3f}
+.bub{flex:0 0 auto;width:17px;height:12px;border:1.6px solid #7a8b8a;border-radius:50%;background:#fff}
+.opt.sel{border-color:#0f4c55;background:#eef7f6}.opt.sel .bub{background:#0f4c55;border-color:#0f4c55}
+.opt.ok{border-color:#2e7d32;background:#eef8ee}.opt.ok .bub{background:#2e7d32;border-color:#2e7d32}
+.opt.bad{border-color:#c62828;background:#fdeeee}.opt.bad .bub{background:#c62828;border-color:#c62828}
+.fb{margin:8px 0 0;padding:8px 10px;border-radius:10px;font-size:13px;line-height:1.8;display:none}
+.fb.on{display:block}.fb.good{background:#eef8ee;color:#1b5e20}.fb.bad{background:#fdeeee;color:#8e1c1c}
+.pz{position:sticky;top:0;z-index:5;background:#0f4c55;color:#fff;border-radius:14px;padding:10px 14px;margin:0 0 12px;display:none;font-weight:800;text-align:center;font-size:14px}
+.pz.on{display:block}
+.pbtn{display:block;width:100%;padding:13px;border:0;border-radius:12px;background:#c9a227;color:#fff;font:inherit;font-weight:800;font-size:15px;cursor:pointer;margin:6px 0 10px}
+.pbtn.alt{background:#fffdf6;color:#0f4c55;border:1px solid #b5d6d2}
+</style>
+</head>
+<body class="om-shell jz lp" data-back="index.html">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
+<script src="./shared/zsubjects.js"></script>
+<script src="./shared/zunits.js"></script>
+<script src="./shared/learn-path.js"></script>
+<script>
+var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1',n=LP.Q('subject'),mode=LP.Q('mode'),uu=LP.Q('unit'),li=LP.Q('l');
+if(g!==5&&g!==6){location.replace('./grade.html?grade='+(g||5));}
+else{
+var esc=LP.esc,ar=LP.ar;
+var tq=encodeURIComponent;
+var base='./practice.html?grade='+g+'&term='+t;
+var subs=LP.subjectsOf(g);
+function crumb(tail){
+ return '<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(LP.GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+t+'">'+LP.termName(t)+'</a>'+(n?'<i>›</i><a href="'+base+'&subject='+tq(n)+'">'+esc(n)+'</a>':'')+(tail?'<i>›</i>'+tail:'')+'</div>';
+}
+function qTotal(subject){var o=LP.termObj(g,subject,t);if(!o)return 0;var k=(o.comp||[]).length;(o.units||[]).forEach(function(u){k+=(u.tq||[]).length});return k}
+function subjCard(s){
+ var o=LP.termObj(g,s,t),units=o?o.units.length:0,q=qTotal(s),st=LP.statusOf(g,s,t);
+ var badge=st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>');
+ return '<a class="lp-card" href="'+base+'&subject='+tq(s)+'"><div class="lp-ico">'+LP.glyph(s)+'</div><div class="lp-txt"><h3>'+esc(s)+badge+'</h3><p>'+(units?(ar(units)+' وحدة · '+ar(q)+' سؤالًا'):'لا أسئلة منشورة بعد')+'</p></div><div class="lp-arrow">‹</div></a>';
+}
+function seg(cur){
+ return '<div class="lp-seg">'
+  +'<a class="'+(cur==='lesson'?'on':'')+'" href="'+base+'&subject='+tq(n)+'&mode=lesson">بالدرس</a>'
+  +'<a class="'+(cur==='unit'?'on':'')+'" href="'+base+'&subject='+tq(n)+'&mode=unit">بالوحدة</a>'
+  +'<a class="'+(cur==='comp'?'on':'')+'" href="'+base+'&subject='+tq(n)+'&mode=comp">شامل</a></div>';
+}
+function unitRows(toLesson){
+ var units=LP.unitsOf(g,n,t);
+ if(!units.length)return '<div class="lp-empty">لا وحدات منشورة لهذه المادة في '+LP.termName(t)+'.</div>';
+ return '<div class="lp-list">'+units.map(function(u){
+  var q=(u.tq||[]).length;
+  var href=base+'&subject='+tq(n)+'&mode='+(toLesson?'lesson':'unit')+'&unit='+u.u;
+  return '<a class="lp-row" href="'+href+'"><div class="t">'+esc(LP.unitTitle(u))+'</div><div class="p">'+(q?ar(q)+' سؤالًا':'لا أسئلة')+'</div></a>';
+ }).join('')+'</div>';
+}
+function lessonRows(unit){
+ var rows=[];
+ if((unit.sum||[]).length)unit.sum.forEach(function(s,i){rows.push({t:s.t,p:s.p,i:i})});
+ else (unit.lessons||[]).forEach(function(l,i){rows.push({t:l[0],p:l[1],i:i})});
+ if(!rows.length)return '<div class="lp-empty">لا دروس منشورة لهذه الوحدة.</div>';
+ return '<div class="lp-list">'+rows.map(function(r){
+  var q=(unit.tq||[]).filter(function(x){return x.l===r.i}).length;
+  return '<a class="lp-row" href="'+base+'&subject='+tq(n)+'&mode=lesson&unit='+unit.u+'&l='+r.i+'"><div class="t">'+esc(r.t)+'</div><div class="p">'+(q?ar(q)+' أسئلة':'لا أسئلة')+'</div></a>';
+ }).join('')+'</div>';
+}
+function quiz(title,sub,qs){
+ if(!qs.length)return '<h1 class="lp-h1">'+esc(title)+'</h1><div class="lp-empty">لا أسئلة منشورة لهذا الاختيار بعد.</div><a class="lp-btn sec" href="'+base+'&subject='+tq(n)+'">رجوع</a>';
+ var h='<h1 class="lp-h1">'+esc(title)+'</h1><p class="lp-sub">'+esc(sub)+' · '+ar(qs.length)+' سؤالًا · اختر إجابة واحدة لكل سؤال ثم اضغط «صحّح».</p>';
+ h+='<div class="pz" id="pz"></div>';
+ h+=qs.map(function(q,i){
+  var opts=q.o.map(function(o,j){return '<div class="opt" data-q="'+i+'" data-j="'+j+'"><span class="bub"></span><span>'+esc(o)+'</span></div>'}).join('');
+  var fig=q.f?'<img src="'+esc(q.f)+'" alt="" style="display:block;width:100%;max-width:320px;margin:8px auto;border:1px solid #e3e9e8;border-radius:10px">'+(q.fc?'<div class="cap">'+esc(q.fc)+'</div>':''):'';
+  return '<div class="pq" id="pq'+i+'"><p><b>'+(i+1)+')</b> '+esc(q.q)+'</p>'+fig+'<div class="opts">'+opts+'</div><div class="fb" id="fb'+i+'"></div></div>';
+ }).join('');
+ h+='<button class="pbtn" id="pgo">صحّح</button><button class="pbtn alt" id="prs" style="display:none">أعد المحاولة</button>';
+ h+='<p class="lp-note">التصحيح فوري بعد الضغط، وكل سؤال يأتي بتفسير إجابته.</p>';
+ return h;
+}
+function mountQuiz(){
+ var chosen={};
+ document.querySelectorAll('.opt').forEach(function(el){
+  el.addEventListener('click',function(){
+   if(document.getElementById('pgo').disabled)return;
+   var i=el.dataset.q;chosen[i]=+el.dataset.j;
+   document.querySelectorAll('.opt[data-q="'+i+'"]').forEach(function(o){o.classList.remove('sel')});
+   el.classList.add('sel');
+  });
+ });
+ document.getElementById('pgo').onclick=function(){
+  var right=0;
+  QS.forEach(function(q,i){
+   document.querySelectorAll('.opt[data-q="'+i+'"]').forEach(function(o){
+    var j=+o.dataset.j;
+    if(j===q.a)o.classList.add('ok');
+    if(chosen[i]===j&&j!==q.a)o.classList.add('bad');
+   });
+   var ok=chosen[i]===q.a;if(ok)right++;
+   var fb=document.getElementById('fb'+i);
+   fb.className='fb on '+(ok?'good':'bad');
+   fb.innerHTML=(ok?'✔ إجابة صحيحة. ':'✘ الإجابة الصحيحة: '+esc(q.o[q.a])+'. ')+(q.e?'<br>'+esc(q.e):'');
+  });
+  var pz=document.getElementById('pz');pz.className='pz on';
+  pz.textContent='نتيجتك: '+ar(right)+' من '+ar(QS.length)+' ('+ar(Math.round(right*100/QS.length))+'%)';
+  this.disabled=true;this.style.opacity=.6;document.getElementById('prs').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+ };
+ document.getElementById('prs').onclick=function(){location.reload()};
+}
+var QS=[];
+function render(){
+ var h='',sub=LP.termObj(g,n,t);
+ if(!n){
+  document.title='تدرّب · '+LP.termName(t)+' | جاهز للاختبارات';
+  h=crumb()+'<h1 class="lp-h1">تدرّب</h1><p class="lp-sub">'+LP.termName(t)+' · اختر المادة</p>';
+  h+=subs.map(subjCard).join('');
+  h+='<p class="lp-note">الأسئلة نفسها التي في صفحات الدروس والوحدات، مجمّعة في مكان واحد.</p>';
+ }else if(!mode){
+  document.title='تدرّب · '+n+' | جاهز للاختبارات';
+  var units=LP.unitsOf(g,n,t),q=qTotal(n);
+  h=crumb()+'<h1 class="lp-h1">تدرّب · '+esc(n)+'</h1><p class="lp-sub">'+LP.termName(t)+' · '+ar(units.length)+' '+LP.units(units.length)+' · '+ar(q)+' سؤالًا</p>';
+  h+='<a class="lp-card" href="'+base+'&subject='+tq(n)+'&mode=lesson"><div class="lp-ico">١</div><div class="lp-txt"><h3>بالدرس</h3><p>أربعة أسئلة على الدرس الواحد</p></div><div class="lp-arrow">‹</div></a>';
+  h+='<a class="lp-card" href="'+base+'&subject='+tq(n)+'&mode=unit"><div class="lp-ico">٢</div><div class="lp-txt"><h3>بالوحدة</h3><p>أسئلة الوحدة كاملة</p></div><div class="lp-arrow">‹</div></a>';
+  var cq=(sub&&sub.comp||[]).length;
+  h+=cq?'<a class="lp-card" href="'+base+'&subject='+tq(n)+'&mode=comp"><div class="lp-ico">٣</div><div class="lp-txt"><h3>شامل</h3><p>'+ar(cq)+' سؤالًا على الفصل كاملًا</p></div><div class="lp-arrow">‹</div></a>':'<div class="lp-card" style="opacity:.65"><div class="lp-ico">٣</div><div class="lp-txt"><h3>شامل <span class="lp-badge soon">قيد الإعداد</span></h3><p>لم يُنشر اختبار شامل لهذه المادة في هذا الفصل</p></div></div>';
+  h+='<p class="lp-note">ثلاثة أوضاع على نفس بنك الأسئلة. لا شيء آخر.</p>';
+ }else if(mode==='unit'&&!uu){
+  document.title='تدرّب بالوحدة · '+n+' | جاهز للاختبارات';
+  h=crumb('بالوحدة')+'<h1 class="lp-h1">بالوحدة</h1><p class="lp-sub">'+esc(n)+' · '+LP.termName(t)+'</p>'+seg('unit')+unitRows(false);
+ }else if(mode==='lesson'&&!uu){
+  document.title='تدرّب بالدرس · '+n+' | جاهز للاختبارات';
+  h=crumb('بالدرس')+'<h1 class="lp-h1">بالدرس</h1><p class="lp-sub">'+esc(n)+' · '+LP.termName(t)+' · اختر الوحدة ثم الدرس</p>'+seg('lesson')+unitRows(true);
+ }else if(mode==='lesson'){
+  var unit=LP.unitsOf(g,n,t).filter(function(x){return String(x.u)===String(uu)})[0];
+  if(!unit){location.replace(base+'&subject='+tq(n)+'&mode=lesson');}
+  else if(li===''||li===null){
+   document.title='تدرّب بالدرس · '+n+' | جاهز للاختبارات';
+   h=crumb('بالدرس')+'<h1 class="lp-h1">'+esc(LP.unitTitle(unit))+'</h1><p class="lp-sub">اختر الدرس</p>'+seg('lesson')+lessonRows(unit);
+  }else{
+   var idx=+li,les=((unit.sum||[])[idx]||{});
+   QS=(unit.tq||[]).filter(function(q){return q.l===idx});
+   document.title=(les.t||'تدرّب')+' | جاهز للاختبارات';
+   h=crumb(esc(LP.unitTitle(unit)))+seg('lesson')+quiz(les.t||('الدرس '+(idx+1)),esc(n)+' · '+LP.termName(t),QS);
+  }
+ }else if(mode==='unit'){
+  var un=LP.unitsOf(g,n,t).filter(function(x){return String(x.u)===String(uu)})[0];
+  if(!un){location.replace(base+'&subject='+tq(n)+'&mode=unit');}
+  else{
+   QS=(un.tq||[]);
+   document.title=(un.t||'تدرّب')+' | جاهز للاختبارات';
+   h=crumb(esc(LP.unitTitle(un)))+seg('unit')+quiz(LP.unitTitle(un),esc(n)+' · '+LP.termName(t),QS);
+  }
+ }else if(mode==='comp'){
+  QS=(sub&&sub.comp||[]);
+  document.title='شامل · '+n+' | جاهز للاختبارات';
+  h=crumb('شامل')+seg('comp')+quiz('اختبار شامل · '+n,LP.termName(t)+' · '+LP.GN[g],QS);
+ }
+ document.getElementById('app').innerHTML=h;
+ if(document.getElementById('pgo'))mountQuiz();
+}
+render();
+}
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>

@@ -1,4 +1,4 @@
-/* جاهز للاختبار: bottom navigation for portal pages, brand icon, "تابع من حيث توقفت" card. */
+/* جاهز للاختبارات: bottom navigation for portal pages, brand icon, "تابع من حيث توقفت" card. */
 (() => {
   'use strict';
   const cs = document.currentScript;
@@ -24,7 +24,7 @@
     if (brand && !brand.querySelector('img')) {
       const img = document.createElement('img'); img.src = root + 'shared/icons/jahez-icon-256.png'; img.alt = '';
       const svg = brand.querySelector('svg'); if (svg) svg.replaceWith(img); else brand.prepend(img);
-      brand.childNodes.forEach(n => { if (n.nodeType === 3 && /My Exams/.test(n.textContent)) n.textContent = ' جاهز للاختبار'; });
+      brand.childNodes.forEach(n => { if (n.nodeType === 3 && /My Exams/.test(n.textContent)) n.textContent = ' جاهز للاختبارات'; });
     }
     const nav = document.createElement('nav'); nav.className = 'jz-bn'; nav.setAttribute('aria-label', 'التنقل');
     const a = activeIdx();

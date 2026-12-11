@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<title>أوراق الفصل | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
+</head>
+<body class="om-shell jz lp" data-back="index.html">
+<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
+<script src="./shared/zsubjects.js"></script>
+<script src="./shared/zunits.js"></script>
+<script src="./shared/papers-index.js"></script>
+<script src="./shared/learn-path.js"></script>
+<script>
+var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1';
+if(g!==5&&g!==6){location.replace('./grade.html?grade='+(g||5));}
+else{
+var esc=LP.esc,ar=LP.ar,subs=LP.subjectsOf(g),total=0,left=subs.length;
+document.title='أوراق '+LP.termName(t)+' | جاهز للاختبارات';
+var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(LP.GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+t+'">'+LP.termName(t)+'</a><i>›</i>أوراق الفصل</div>';
+o+='<h1 class="lp-h1">أوراق '+LP.termName(t)+' الوزارية</h1>';
+o+='<p class="lp-sub" id="lpsub">أوراق الوحدات والشاملة، بالشكل الوزاري، مع نموذج الإجابة</p>';
+o+='<div id="lpsecs"></div>';
+o+='<div class="lp-empty" id="lpnone" hidden>لا توجد أوراق منشورة لهذا الفصل بعد. ستظهر هنا فور نشرها.</div>';
+o+='<p class="lp-note">الورقة تُحل على الشاشة أو تُطبع. الأسئلة نفسها موجودة في التدريب، والورقة شكل الامتحان.</p>';
+document.getElementById('app').innerHTML=o;
+var secs=document.getElementById('lpsecs');
+subs.forEach(function(s,i){
+ var box=document.createElement('div');box.setAttribute('data-sec',i);box.style.display='none';
+ secs.appendChild(box);
+ var labels={};
+ LP.unitsOf(g,s,t).forEach(function(u){
+  var id=PapersIndex.idFor(g,s,u.u,t);
+  if(id)labels[id]={t:LP.unitTitle(u),p:u.p,u:u.u};
+ });
+ var cid=PapersIndex.idFor(g,s,'comp',t);
+ if(cid)labels[cid]={t:'شامل · ورقة الفصل',p:0,u:0,comp:1};
+ LP.papers(g,s,t,function(count,ids){
+  if(ids&&ids.length){
+   ids.sort(function(a,b){var A=labels[a]||{},B=labels[b]||{};return (A.comp?1:0)-(B.comp?1:0)||(A.u||0)-(B.u||0)});
+   box.innerHTML='<h2 class="lp-sec">'+esc(s)+' — '+ar(ids.length)+' '+LP.papersWord(ids.length)+'</h2><div class="lp-list">'+ids.map(function(id){
+    var L=labels[id]||{};
+    return '<a class="lp-row" href="'+LP.paperUrl(id)+'"><div class="t">'+esc(L.t||id)+'</div><div class="p">'+(L.p?'ص '+ar(L.p):'ورقة كاملة')+'</div></a>';
+   }).join('')+'</div>';
+   box.style.display='';
+   total+=ids.length;
+  }
+  if(--left===0){
+   var none=document.getElementById('lpnone');
+   if(none&&!total)none.hidden=false;
+   var sub=document.getElementById('lpsub');
+   if(sub)sub.textContent=total?(ar(total)+' '+LP.papersWord(total)+' · '+LP.termName(t)+' · '+esc(LP.GN[g])):('أوراق '+LP.termName(t)+' بالشكل الوزاري');
+  }
+ });
+});
+}
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body></html>

@@ -3,27 +3,54 @@
 <head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <meta name="theme-color" content="#0f4c55">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
 <link rel="icon" href="./favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
-<title>المادة | جاهز للاختبار</title>
+<title>المادة | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
 <style>.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}</style>
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
-<header class="om-hero"><h1>جاهز للاختبار</h1><p></p></header>
+<header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
-<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
+<script src="./shared/learn-path.js"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return /الإنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
-document.querySelector('.om-hero h1').textContent=n;document.querySelector('.om-hero p').textContent=GN[g]||'';document.title=n+' | جاهز للاختبار';
+/* ---------- grades 5 and 6: the subject shows the units of one term (صف ← فصل ← مواد ← وحدة) ---------- */
+if(g===5||g===6){
+ document.body.classList.add('lp');
+ var term=Q('term')==='2'?'2':'1';
+ document.title=n+' · '+LP.termName(term)+' | جاهز للاختبارات';
+ var st=LP.statusOf(g,n,term),units=LP.unitsOf(g,n,term),lessons=LP.lessonCount({units:units});
+ var badge=st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>');
+ var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a></div>';
+ o+='<h1 class="lp-h1">'+esc(n)+' '+badge+'</h1>';
+ o+='<p class="lp-sub">'+(units.length?(LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)+' · '+LP.termName(term)):'لا وحدات منشورة في '+LP.termName(term))+'</p>';
+ if(!units.length){
+  o+='<div class="lp-empty">لم تُنشر وحدات هذه المادة للفصل بعد. ستظهر هنا فور جهوزها.</div>';
+ }else{
+  o+='<div class="lp-list">';
+  units.forEach(function(u){
+   var ln=((u.sum||[]).length||(u.lessons||[]).length);
+   o+='<a class="lp-row" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+'&term='+term+'"><div class="t">'+esc(LP.unitTitle(u))+'</div><div class="p">'+LP.ar(ln)+' '+LP.lessons(ln)+(u.p?' · ص '+LP.ar(u.p):'')+'</div></a>';
+  });
+  o+='</div>';
+ }
+ o+='<p class="lp-note">الوحدات فقط هنا. الدرس وملخّصه وأسئلته في صفحة الدرس.</p>';
+ document.getElementById('app').innerHTML=o;
+}else{
+
+document.querySelector('.om-hero h1').textContent=n;document.querySelector('.om-hero p').textContent=GN[g]||'';document.title=n+' | جاهز للاختبارات';
 try{sessionStorage.setItem('jzRev','1')}catch(e){}
 var ZU=(typeof ZUNITS!=='undefined'&&ZUNITS[g]&&ZUNITS[g][n])||null;
 function termObj(t){if(!ZU)return null;if(t==='2'){var T=ZU.t2;return T?{book:T.book||'',units:T.units||[],comp:T.comp||[]}:null}return {book:ZU.book||'',units:ZU.units||[],comp:ZU.comp||[]}}
@@ -77,6 +104,7 @@ function render(){
  document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);if(window.PapersIndex&&paps.length){var shown=0,left=paps.length;paps.forEach(function(pid){PapersIndex.exists(pid,function(ok){var el=document.querySelector('[data-paper="'+pid+'"]');if(ok){if(el)el.style.display='';shown++}else if(el&&el.parentNode){el.parentNode.removeChild(el)}if(--left===0){var pn=document.getElementById('pnone');if(pn&&!shown)pn.style.display=''}})})}
 }
 window.addEventListener('hashchange',render);render();window.addEventListener('load',function(){render()});
+}
 </script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>

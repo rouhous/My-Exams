@@ -3,14 +3,16 @@
 <head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <meta name="theme-color" content="#0f4c55">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
 <link rel="icon" href="./favicon.ico" sizes="48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
-<title>الوحدة | جاهز للاختبار</title>
+<title>الوحدة | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">
 <style>
 #app{padding-bottom:110px}
 .zu{background:#fff;border-radius:16px;padding:14px 16px;margin:0 0 12px;box-shadow:0 2px 8px rgba(15,76,85,.07);border:1px solid #eef2f1}
@@ -80,13 +82,14 @@
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
-<header class="om-hero"><h1>جاهز للاختبار</h1><p></p></header>
+<header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
-<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
 <script src="./shared/book-pages.js"></script>
+<script src="./shared/learn-path.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -103,6 +106,39 @@ var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
 var subjBase=subj;if(subj&&term==='2'&&subj.t2){subj=subj.t2;}
 if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
+/* ---------- grades 5 and 6: a plain lesson list, no bullets here (صف ← فصل ← مواد ← وحدة ← درس) ---------- */
+if(g===5||g===6){
+ document.body.classList.add('lp');
+ var lunit=(subj.units||[]).filter(function(x){return x.u===u})[0]||(subj.units||[])[0];
+ if(!lunit){location.replace('./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+term);}
+ else{
+ var rows=[];
+ if((lunit.sum||[]).length){lunit.sum.forEach(function(s,i){rows.push({t:s.t,p:s.p,i:i})});}
+ else{(lunit.lessons||[]).forEach(function(l,i){rows.push({t:l[0],p:l[1],i:i})});}
+ document.title=(lunit.t||'الوحدة')+' | جاهز للاختبارات';
+ var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a><i>›</i><a href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+term+'">'+esc(n)+'</a></div>';
+ o+='<h1 class="lp-h1">'+esc(LP.unitTitle(lunit))+'</h1>';
+ o+='<p class="lp-sub">'+LP.ar(rows.length)+' دروس'+(rows.length&&rows[0].p?' · تبدأ من ص '+LP.ar(rows[0].p):'')+' · '+esc(n)+'</p>';
+ o+='<div class="lp-list">';
+ rows.forEach(function(r){
+  o+='<a class="lp-row" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+'&l='+r.i+'&term='+term+'"><div class="t">'+esc(r.t)+'</div><div class="p">'+(r.p?'ص '+LP.ar(r.p):'')+'</div></a>';
+ });
+ o+='</div>';
+ o+='<div class="lp-btns one" id="lpbtns"><a class="lp-btn pri" href="./practice.html?grade='+g+'&term='+term+'&subject='+encodeURIComponent(n)+'&mode=unit&unit='+lunit.u+'">تدرّب على الوحدة</a></div>';
+ o+='<p class="lp-note">هذه الصفحة قائمة دروس وأرقام صفحات فقط. الملخّص والكلمات والخطأ الشائع والأسئلة مكانها صفحة الدرس.</p>';
+ document.getElementById('app').innerHTML=o;
+ if(window.PapersIndex){
+  var pid=PapersIndex.idFor(g,n,lunit.u,term);
+  PapersIndex.exists(pid,function(ok){
+   if(!ok)return;
+   var box=document.getElementById('lpbtns');if(!box)return;
+   box.className='lp-btns';
+   var a=document.createElement('a');a.className='lp-btn sec';a.href=PapersIndex.url(pid);a.textContent='ورقة الوحدة';
+   box.appendChild(a);
+  });
+ }
+ }
+}else{
 var unit=subj.units.filter(function(x){return x.u===u})[0]||subj.units[0];
 var BB='https://ict.moe.gov.om/book/PDF/'+g+'/'+subj.book+'/index.html#p=';var LIMG=(typeof BOOKIMG!=='undefined'&&BOOKIMG[subj.book])?BOOKIMG[subj.book]:'';var NOBOOK=!LIMG&&!!((window.BOOKPAGES_BAD||{})[subj.book]);var BOOKOFF={};var OFF=(unit.off!==undefined&&unit.off!==null)?unit.off:((subj.off!==undefined&&subj.off!==null)?subj.off:((subjBase&&subjBase.off!==undefined&&subjBase.off!==null)?subjBase.off:(BOOKOFF[subj.book]||0)));
 function pg(v){if(typeof v==='number')return v;var m=String(v==null?'':v).match(/-?\d+/);return m?parseInt(m[0],10):0}
@@ -116,7 +152,7 @@ var IMG=IMGBASE+IMGF+'/';
 window.zimgFallback=function(el,n){if(el.getAttribute('data-tried')==='1'){el.style.display='none';return}el.setAttribute('data-tried','1');var other=(IMGF==='mobile'?'thumb':'mobile');try{localStorage.setItem(IMGKEY,other)}catch(e){}el.src=IMGBASE+other+'/'+n+'.jpg'};
 document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+' · '+unit.t;
-document.title=n+' — '+unit.t+' | جاهز للاختبار';
+document.title=n+' — '+unit.t+' | جاهز للاختبارات';
 var FROM_SUM=/[?&]from=sum(&|$)/.test(location.search);
 var h='';
 if(unit.v===2){
@@ -164,6 +200,7 @@ if(window.PapersIndex){
   d.innerHTML='<h3>\uD83D\uDCC4 ورقة الوحدة بالشكل الوزاري</h3><p class="hint">ورقة كاملة على نمط امتحان الوزارة، تُحل على الشاشة أو تُطبع، مع نموذج الإجابة.</p><a class="om-btn gold" href="'+PapersIndex.url(pid)+'">افتح الورقة</a>';
   app.appendChild(d);
  });
+}
 }
 }
 </script>

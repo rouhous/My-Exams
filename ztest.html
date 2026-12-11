@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <meta name="theme-color" content="#0f4c55">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./favicon.ico" sizes="48x48">
-<title>اختبار | جاهز للاختبار</title>
+<title>اختبار | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
 <style>
@@ -42,9 +43,9 @@
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html">My Exams</a></div>
-<header class="om-hero"><h1>جاهز للاختبار</h1><p></p></header>
+<header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
-<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
+<footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zunits.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
@@ -61,7 +62,7 @@ var cur=u==='comp'?null:(units.filter(function(x){return String(x.u)===String(u)
 var qs=(u==='comp')?(subj.comp||[]):((cur&&cur.tq)||[]);
 document.querySelector('.om-hero h1').textContent=n;
 document.querySelector('.om-hero p').textContent=GN[g]+(term==='2'?' · الفصل الثاني':'')+(u==='comp'?' · اختبار شامل':(cur?' · '+cur.t:''));
-document.title=n+' — اختبار | جاهز للاختبار';
+document.title=n+' — اختبار | جاهز للاختبارات';
 var h='<div class="chips">';
 h+=units.map(function(x){return '<a class="'+(u!=='comp'&&String(x.u)===String(cur.u)?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+x.u+(term==='2'?'&term=2':'')+'">الوحدة '+x.u+'</a>'}).join('');
 h+='<a class="'+(u==='comp'?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit=comp'+(term==='2'?'&term=2':'')+'">شامل</a></div>';
