@@ -343,6 +343,10 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g7-science-comp-t1 .cvmarks th,body.pid-g7-science-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
   body.pid-g7-science-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
   body.pid-g7-science-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g8-maths-comp-t1 .cvmarks{font-size:8pt}
+  body.pid-g8-maths-comp-t1 .cvmarks th,body.pid-g8-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.1}
+  body.pid-g8-maths-comp-t1 .cvbul{margin:4px 0 4px;padding:4px 10px}
+  body.pid-g8-maths-comp-t1 .cover{padding-bottom:4px;margin-bottom:6px}
 }
 
 /* نصوص الورقة: نص المطالعة، والنص الشعري، والنص النثري، وشواهد البلاغة */
