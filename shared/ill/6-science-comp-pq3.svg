@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
 <rect width="400" height="300" fill="#fff"/>
-<g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M196 34 q-6 40 8 66"/>
-<path d="M204 100 q-40 8 -34 42 q6 32 42 26 q34 -6 30 -40 q-6 -32 -38 -28z"/>
-<path d="M214 170 q50 6 48 44 q-2 40 -52 36 q-36 -4 -34 -30 q2 -24 30 -28"/>
-<path d="M182 122 L140 104"/>
+<g fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M196 24 v54"/>
+<path d="M196 78 q-34 2 -32 34 q2 34 40 34 q30 0 30 -26 q0 -22 -22 -24 q-16 -2 -16 -18"/>
+<path d="M234 130 q22 6 20 28 q-2 24 -30 24 q-28 0 -28 -24"/>
+<path d="M196 158 q-46 4 -44 44 q2 40 46 40 q44 0 44 -40 q0 -40 -44 -44z"/>
+<path d="M170 176 q28 10 52 0 M166 196 q34 12 60 0 M170 216 q28 10 52 0"/>
+<path d="M196 24 h-8"/>
+<path d="M170 96 L128 82"/>
 </g>
-<text x="120" y="100" font-family="serif" font-size="16" fill="#111">A</text>
+<text x="108" y="78" font-family="serif" font-size="16" fill="#111">A</text>
 </svg>

@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
 <rect width="400" height="300" fill="#fff"/>
-<g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M210 84 q58 -14 66 54 q8 68 -56 76 q-52 6 -58 -44 q-6 -58 48 -86z"/>
-<path d="M238 118 q-24 12 -22 40 q2 26 24 32"/>
-<path d="M276 132 q22 -4 30 10"/>
-<path d="M276 152 q22 6 26 22"/>
-<path d="M170 202 q-16 24 2 40"/>
+<g fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M232 74 q72 -6 84 62 q12 68 -56 92 q-68 24 -96 -40 q-16 -40 10 -62 q-14 -24 4 -38 q20 -16 54 -14z"/>
+<path d="M232 74 q-24 10 -22 34 q2 22 18 30"/>
+<path d="M158 130 q-26 -6 -38 -24"/>
+<path d="M162 158 q-30 2 -44 20"/>
+<path d="M186 214 q-8 34 10 48 q12 10 24 2"/>
 </g>
-<text x="316" y="132" font-family="serif" font-size="16" fill="#111">أ</text><text x="316" y="182" font-family="serif" font-size="16" fill="#111">ب</text>
+<text x="96" y="98" font-family="serif" font-size="16" fill="#111">أ</text>
+<text x="100" y="192" font-family="serif" font-size="16" fill="#111">ب</text>
 </svg>
