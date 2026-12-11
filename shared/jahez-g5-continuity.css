@@ -1,0 +1,45 @@
+/* Grade 5 subject → unit → lesson visual continuity. All selectors are scoped to Grade 5. */
+body.jz-g5-flow{background:var(--jc-paper)!important;color:var(--jc-ink)}
+body.jz-g5-flow .concept-header{position:sticky;top:0;z-index:40}
+body.jz-g5-flow .om-content{width:min(100%,1240px);max-width:none;margin:0 auto;padding:34px 22px 60px;flex:1}
+body.jz-g5-flow .om-content>.c{width:100%;max-width:none;margin:0;padding:0;box-sizing:border-box}
+body.jz-g5-flow #app{max-width:none;padding:0}
+.g5-flow-intro{margin:0 0 24px;padding:23px 28px;border-radius:23px;background:var(--jc-deep);color:#fff;position:relative;overflow:hidden;box-shadow:var(--jc-shadow)}
+.g5-flow-intro:after{content:"";position:absolute;width:220px;height:220px;left:-80px;top:-130px;border:1px solid #ffffff30;border-radius:50%;box-shadow:0 0 0 22px #ffffff09,0 0 0 44px #ffffff06;pointer-events:none}
+.g5-flow-intro .lp-crumb{position:relative;z-index:1;padding:0;color:#d8e6df}
+.g5-flow-intro .lp-crumb a{color:var(--jc-lime)}
+.g5-flow-intro .lp-h1{position:relative;z-index:1;margin:12px 0 4px;color:#fff;font-size:clamp(24px,3.2vw,38px);font-weight:1000;line-height:1.45}
+.g5-flow-intro .lp-sub{position:relative;z-index:1;margin:0;color:#d8e6df;font-size:12px;line-height:1.8}
+.g5-flow-page .lp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;overflow:visible;border:0;background:transparent;box-shadow:none}
+.g5-flow-page .lp-row{display:flex;align-items:center;gap:14px;min-width:0;min-height:112px;margin:0;padding:15px;border:1px solid var(--jc-line);border-radius:17px;background:var(--jc-white);color:var(--jc-ink);box-shadow:0 8px 24px rgba(20,55,47,.055);transition:transform .16s,border-color .16s,box-shadow .16s}
+.g5-flow-page .lp-row:hover{transform:translateY(-2px);border-color:#a9c7ad;box-shadow:0 12px 28px rgba(20,55,47,.09)}
+.g5-flow-page .lp-row .g5-flow-art{display:block;flex:none;width:76px;height:76px;object-fit:contain;padding:4px;border:1px solid var(--jc-line);border-radius:15px;background:#fff}
+.g5-flow-page .lp-row .t{min-width:0;flex:1;color:var(--jc-deep);font-size:14px;font-weight:950;line-height:1.8;overflow-wrap:anywhere}
+.g5-flow-page .lp-row .p{flex:none;color:var(--jc-muted);font-size:10px;white-space:normal;text-align:left;line-height:1.7}
+.g5-flow-page .lp-empty{border-color:var(--jc-line);background:var(--jc-white)}
+.g5-flow-page .lz,.g5-flow-page .q,.g5-flow-page .res{border:1px solid var(--jc-line);border-radius:17px;background:var(--jc-white);box-shadow:0 8px 24px rgba(20,55,47,.05)}
+.g5-flow-page .lz{padding:18px 20px;margin-bottom:14px}
+.g5-flow-page .lz h3,.g5-flow-page .q .qt{color:var(--jc-deep)}
+.g5-flow-page .lz .hint{color:var(--jc-muted)}
+.g5-flow-page .lesson-summary-figure img{max-height:440px;object-fit:contain}
+.g5-flow-page .kw{background:#edf3e8;border-color:var(--jc-line);color:var(--jc-deep)}
+.g5-flow-page .cm{border-color:#f0dca8;border-inline-start-color:var(--jc-coral)}
+.g5-flow-page .q{padding:16px;margin-bottom:12px}
+.g5-flow-page .opt{background:#f7f8f2;border-color:var(--jc-line);color:var(--jc-ink)}
+.g5-flow-page .opt.ok{background:#e8f6ec;border-color:#8cc79c;color:#1d5c2e}
+.g5-flow-page .opt.no{background:#fdeceb;border-color:#e5a3a0;color:#8a2420}
+.g5-flow-page .res{background:var(--jc-white);border-color:var(--jc-line)}
+body.jz-g5-flow[data-jz-theme="energetic"] .g5-flow-intro{background:linear-gradient(115deg,#30266f,#5141c8 60%,#087eae)}
+body.jz-g5-flow[data-jz-theme="energetic"] .g5-flow-intro .lp-crumb a{color:#ffd166}
+body.jz-g5-flow[data-jz-theme="energetic"] .lp-row .t{color:#30266f}
+body.jz-g5-flow[data-jz-theme="energetic"] .lp-row .g5-flow-art{border-color:#e1def7}
+@media(max-width:760px){
+ body.jz-g5-flow .om-content{padding:22px 13px 42px}
+ .g5-flow-intro{padding:19px 17px;border-radius:18px;margin-bottom:16px}
+ .g5-flow-page .lp-list{grid-template-columns:1fr;gap:9px}
+ .g5-flow-page .lp-row{min-height:94px;padding:12px;gap:12px}
+ .g5-flow-page .lp-row .g5-flow-art{width:64px;height:64px}
+ .g5-flow-page .lp-row .t{font-size:13px}
+ .g5-flow-page .lz{padding:14px}
+}
+@media(prefers-reduced-motion:reduce){.g5-flow-page .lp-row{transition:none}.g5-flow-page .lp-row:hover{transform:none}}
