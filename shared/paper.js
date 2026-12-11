@@ -175,6 +175,10 @@
       '<button id="pkey">نموذج الإجابة</button>' +
       '<button id="pprint">طباعة</button>' +
       '<button id="prs">إعادة</button></div>';
+    var printHint = document.createElement('p');
+    printHint.className = 'pnote noprint';
+    printHint.textContent = 'لطباعة نظيفة، ألغِ علامة «رؤوس الصفحات وتذييلها» في نافذة الطباعة.';
+    bar.parentNode.insertBefore(printHint, bar.nextSibling);
 
     function earnedOf(rec) {
       if (rec.kind === 'mcq') return state.c[rec.key] === rec.a ? rec.m : 0;
