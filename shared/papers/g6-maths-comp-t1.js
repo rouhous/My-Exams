@@ -15,7 +15,7 @@ window.PAPERS['g6-maths-comp-t1'] = {
   totalMarks: 40,
   timeMinutes: 90,
   timeAr: 'ساعة ونصف',
-  pages: 4,
+  pages: 5,
   sections: [
     {
       title: 'أجب عن جميع الأسئلة الآتية:',
