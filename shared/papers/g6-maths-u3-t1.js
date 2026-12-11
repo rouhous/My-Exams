@@ -15,7 +15,7 @@ window.PAPERS['g6-maths-u3-t1'] = {
   "totalMarks": 30,
   "timeMinutes": 60,
   "timeAr": "ساعة واحدة",
-  "pages": 6,
+  "pages": 5,
   "sections": [
     {
       "title": "أولاً: الأسئلة الموضوعية",

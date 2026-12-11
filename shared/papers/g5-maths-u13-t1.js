@@ -11,7 +11,7 @@ window.PAPERS['g5-maths-u13-t1'] = {
   h1: 'اختبار مادة الرياضيات للصف الخامس',
   scope: 'الوحدة 13: الطرح والجمع وجمع وطرح المبالغ المالية',
   year: '٢٠٢٦/٢٠٢٧',
-  totalMarks: 30, timeMinutes: 60, timeAr: 'ساعة واحدة', pages: 6,
+  totalMarks: 30, timeMinutes: 60, timeAr: 'ساعة واحدة', pages: 5,
   sections: [
     {
       title: 'أولاً: الأسئلة الموضوعية',

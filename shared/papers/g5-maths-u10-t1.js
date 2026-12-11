@@ -11,7 +11,7 @@ window.PAPERS['g5-maths-u10-t1'] = {
   h1: 'اختبار مادة الرياضيات للصف الخامس',
   scope: 'الوحدة 10: المتتاليات (٢) والعبارات العامة والأعداد الموجبة والسالبة',
   year: '٢٠٢٦/٢٠٢٧',
-  totalMarks: 30, timeMinutes: 60, timeAr: 'ساعة واحدة', pages: 6,
+  totalMarks: 30, timeMinutes: 60, timeAr: 'ساعة واحدة', pages: 5,
   sections: [
     {
       title: 'أولاً: الأسئلة الموضوعية',

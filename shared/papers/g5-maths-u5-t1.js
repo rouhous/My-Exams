@@ -11,7 +11,7 @@ window.PAPERS['g5-maths-u5-t1'] = {
   h1: 'اختبار مادة الرياضيات للصف الخامس',
   scope: 'الوحدة 5: الخطوط المتوازية والمتعامدة والمثلثات والمجسمات',
   year: '٢٠٢٦/٢٠٢٧',
-  totalMarks: 30, timeMinutes: 60, timeAr: 'ساعة واحدة', pages: 6,
+  totalMarks: 30, timeMinutes: 60, timeAr: 'ساعة واحدة', pages: 7,
   sections: [
     {
       title: 'أولاً: الأسئلة الموضوعية',
