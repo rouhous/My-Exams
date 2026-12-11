@@ -62,3 +62,10 @@ body.jz-concept-grade .om-content > .c{width:100%;max-width:none;margin:0;paddin
 .concept-term-switch small{display:block;color:var(--jc-muted);font-size:10px;font-weight:750}
 body.jz-concept-grade[data-jz-theme="energetic"] .concept-term-switch .is-current{background:#eeebff;border-color:#c8c0f5}
 @media(max-width:420px){.concept-term-switch{grid-template-columns:1fr}}
+
+
+/* Keep the Grade 5 header in normal document flow while pinning it during scroll.
+   The page content therefore starts after the header and cannot sit underneath it. */
+body.jz-concept-grade .concept-header{position:sticky;top:0;z-index:40}
+body.jz-concept-grade .om-content{padding-top:34px}
+@media(max-width:700px){body.jz-concept-grade .om-content{padding-top:20px}}
