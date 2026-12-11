@@ -48,7 +48,9 @@
   var units=LP.unitsOf(5,subject,term),unit=units.filter(function(x){return +x.u===unitNo;})[0]||units[0],lessonIndex=+(params.get('l')||0);
   var source=unit?Preview.imageFor(subject,unit,lessonIndex):'';
   var first=app.querySelector('.lz');
-  if(source&&first&&!first.querySelector('.lesson-summary-figure img')){
+  var existing=first&&first.querySelector('.lesson-summary-figure img');
+  if(source&&existing){existing.src=source;}
+  else if(source&&first){
    var figure=document.createElement('figure');figure.className='lesson-summary-figure';
    var img=document.createElement('img');img.src=source;img.alt='';img.loading='lazy';img.decoding='async';img.setAttribute('aria-hidden','true');
    figure.appendChild(img);var heading=first.querySelector('h3');if(heading&&heading.nextSibling)first.insertBefore(figure,heading.nextSibling);else first.insertBefore(figure,first.firstChild);
