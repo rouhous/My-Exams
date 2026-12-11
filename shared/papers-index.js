@@ -8,6 +8,9 @@
      <subject-slug>-u<unit>-t<term>    a unit paper
      <subject-slug>-comp-t<term>       the comprehensive paper
 
+   with the grade in front (g5-social-u1-t1), matching the files in this
+   folder.
+
    exists() probes the file, so a page only shows the link once someone
    has published that paper. Adding a paper for any grade or subject is
    enough for the link to appear.
@@ -30,11 +33,14 @@
   function idFor(grade, subject, unit, term) {
     var s = slug(subject);
     if (!s) return '';
+    var gr = parseInt(grade, 10);
+    if (!gr) return '';
+    var pre = 'g' + gr + '-' + s;
     var t = (String(term) === '2') ? '2' : '1';
-    if (unit === 'comp' || unit === 'c') return s + '-comp-t' + t;
+    if (unit === 'comp' || unit === 'c') return pre + '-comp-t' + t;
     var u = parseInt(unit, 10);
     if (!u) return '';
-    return s + '-u' + u + '-t' + t;
+    return pre + '-u' + u + '-t' + t;
   }
 
   function exists(id, cb) {
