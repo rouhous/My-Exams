@@ -16,7 +16,6 @@ body.jz-g5-flow #app{max-width:none;padding:0}
 .g5-flow-page .lp-row .g5-flow-art{display:block;flex:none;width:76px;height:76px;object-fit:contain;padding:4px;border:1px solid var(--jc-line);border-radius:15px;background:#fff}
 .g5-flow-page .lp-row .t{min-width:0;flex:1;color:var(--jc-deep);font-size:14px;font-weight:950;line-height:1.8;overflow-wrap:anywhere}
 .g5-flow-page .lp-row .p{flex:none;color:var(--jc-muted);font-size:10px;white-space:normal;text-align:left;line-height:1.7}
-.g5-flow-page .lp-note{margin-top:18px;padding:13px 15px;border-inline-start:3px solid var(--jc-coral);border-radius:0 12px 12px 0;background:var(--jc-white);color:var(--jc-muted)}
 .g5-flow-page .lp-empty{border-color:var(--jc-line);background:var(--jc-white)}
 .g5-flow-page .lz,.g5-flow-page .q,.g5-flow-page .res{border:1px solid var(--jc-line);border-radius:17px;background:var(--jc-white);box-shadow:0 8px 24px rgba(20,55,47,.05)}
 .g5-flow-page .lz{padding:18px 20px;margin-bottom:14px}
@@ -34,7 +33,6 @@ body.jz-g5-flow[data-jz-theme="energetic"] .g5-flow-intro{background:linear-grad
 body.jz-g5-flow[data-jz-theme="energetic"] .g5-flow-intro .lp-crumb a{color:#ffd166}
 body.jz-g5-flow[data-jz-theme="energetic"] .lp-row .t{color:#30266f}
 body.jz-g5-flow[data-jz-theme="energetic"] .lp-row .g5-flow-art{border-color:#e1def7}
-body.jz-g5-flow[data-jz-theme="energetic"] .lp-note{border-inline-start-color:#ff6f91}
 @media(max-width:760px){
  body.jz-g5-flow .om-content{padding:22px 13px 42px}
  .g5-flow-intro{padding:19px 17px;border-radius:18px;margin-bottom:16px}
