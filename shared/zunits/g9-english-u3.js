@@ -197,8 +197,11 @@ S.units.push(
    "p": 46,
    "s": "برنامج Switch On عن التقنية التي تساعد الناس، ومشروع تصميم تقنية جديدة تخدم الصحة.",
    "b": [
-    "برنامج Switch On بعنوان Technology helps everyone، ومشروع تصميم تقنية جديدة للصحة.",
-    "الدرس يربط مفردات التقنية بفائدتها للناس."
+    "برنامج Switch On بعنوان Technology helps everyone عن التقنية التي تساعد في الصحة والطب في أنحاء العالم.",
+    "من نص الفيديو: الأجهزة الذكية تحسب الخطوات وتتابع النوم (track sleep)، وطباعة 3D تحسّن الصحة، والدرون (drone) تنقل الدم والدواء إلى أماكن يصعب الوصول إليها.",
+    "مفردات المقطع: telemedicine الطب عن بعد، وsmartwatches، و3D printing، وtrack يتابع، وimprove يحسّن، وcomfortable مريح، وhard to reach بعيد يصعب الوصول إليه.",
+    "مناقشة: هل يتمتع الجميع بالوصول نفسه إلى الرعاية الصحية والتقنية، ولماذا.",
+    "مشروع الوحدة: البحث في تقنية صحية موجودة، ثم تصميم تقنية جديدة لمشكلة صحية، وكتابة وصف قصير لها، وذكر ثلاثة أسباب لأهميتها، وتقديمها أمام الصف والتصويت على الأفضل."
    ],
    "key": [
     "Switch On",
@@ -215,15 +218,22 @@ S.units.push(
    "p": 47,
    "s": "مراجعة الوحدة: مفردات التقنية والأفعال المركبة، وصيغ المستقبل، والنصيحة والاقتراح.",
    "b": [
-    "قائمة مفردات الوحدة: التقنية في البيت والأفعال المركبة.",
-    "مراجعة صيغ المستقبل والنصيحة والاقتراح في جمل ومواقف."
+    "قائمة مفردات الوحدة (Wordlist) لقسم تقنية البيت ص41: air conditioning، coffee maker، dishwasher، fridge-freezer، kettle، microwave، speaker، TV، washing machine.",
+    "الأفعال المركبة ص41: switch on/off، turn up/down، plug in، set up، go off، come on.",
+    "قسم Smart homes ص41: app، battery، central heating، click، device، download، icon، machine، robot، smart speaker، system.",
+    "قسم Other في القائمة: challenge، convince، create، digital، earphones، games controller، headphones، hologram، interactive، lifelike، platform، preference، regularly، screen، smartwatch، social media، tablet، transform، version، virtual reality.",
+    "تدريب ص47: استبدال العبارات بفعل مركّب مناسب، وإكمال محادثات بمفردات الوحدة، وإكمال جمل بصيغ المستقبل، واستماع وتصحيح."
    ],
    "key": [
-    "unit check",
-    "wordlist",
-    "review",
-    "future forms",
-    "advice"
+    "hologram",
+    "lifelike",
+    "virtual reality",
+    "interactive",
+    "platform",
+    "smartwatch",
+    "transform",
+    "plug in",
+    "go off"
    ],
    "cm": "الخطأ: الخلط بين will وbe going to في التنبؤ المبني على دليل. الصواب: دليل مرئي الآن ← be going to، وتنبؤ عام بلا دليل ← will.",
    "fc": "طالب يراجع مفردات التقنية على لوح إلكتروني"
