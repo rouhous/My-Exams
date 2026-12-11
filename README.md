@@ -1,23 +1,29 @@
-# My Exams | اختباراتي
+# My Exams | منصة المراجعة والتدريب والاختبارات
 
-تطبيق مستقل للتدريب على اختبارات اللغة الإنجليزية للصفوف 5–12 وفق بنية اختبارات وزارة التعليم في سلطنة عمان.
+منصة تعليمية متعددة المواد للصفوف 5–12، تجمع أقسام المراجعة والتدريب والاختبارات والاختبارات الوزارية السابقة ضمن مسار تصفح واحد: الصف ← المادة ← الفصل الدراسي ← الوحدة ← الدرس.
 
-## Project status
-This repository is being prepared for the exam application release. The full reviewed bundle, including graded exam models and offline image/audio media, must be imported from the release ZIP before the student version can be considered usable.
+## نطاق المنصة
 
-- Grades 5–12, with Core/Elective streams where applicable
-- Unit-based models and comprehensive randomized models
-- Exam timed mode and individual untimed practice
-- Ministry-style listening with black-and-white illustrations
-- Offline media download support (upon deployment of full assets)
+- الصفوف 5–12.
+- جميع المواد التي تتوفر لها بيانات منهجية أو أوراق اختبارات في المستودع.
+- الفصل الدراسي الأول والثاني بحسب توفر بيانات المنهج لكل مادة وصف.
+- صفحات المواد تربط مراجعة الوحدات والدروس بالتدريب والاختبارات وأوراق النماذج السابقة حيثما نُشر المحتوى.
+- اختبارات تفاعلية، نماذج عشوائية، اختبارات مؤقتة وتدريب غير مؤقت.
+- دعم PWA والتصفح المتجاوب، مع تخزين دون اتصال للموارد المدرجة في Service Worker.
+- بعض مسارات اللغة الإنجليزية تتضمن مهارات الاستماع والقواعد والمفردات والقراءة والكتابة، مع دعم المسارات الأساسية والاختيارية حيث ينطبق.
 
-**IMPORTANT:** The natural audio recordings are not fully available as local MP3 assets yet. Existing local audio assets are provisional. Do not share this repository with students as a final product until tests and offline media verification pass.
+## حالة المحتوى
 
-## Repository
-https://github.com/rouhous/My-Exams
+تختلف درجة اكتمال المحتوى باختلاف الصف والمادة والفصل. لا تعرض المنصة وحدة أو اختباراً على أنه مكتمل أو معتمد ما لم تتوفر بياناته فعلياً. يجب مراجعة مطابقة الأنشطة والوحدات مع الكتاب المدرسي ودليل المعلم قبل اعتماد التصنيف.
 
-## Deployment
-GitHub Pages from GitHub Actions, after adding the complete source package.
+**ملاحظة مهمة:** التسجيلات الصوتية الطبيعية ليست متاحة بالكامل كملفات MP3 محلية في جميع المسارات؛ بعض الأصول الصوتية الحالية تجريبية أو خارجية. يجب اختبار الصوتيات والتنزيل دون اتصال قبل اعتبار أي إصدار نهائياً للطلاب.
 
-## Source ownership
-Original practice activities are authored for this project. Official exam documents are used only as format and specification references, not copied as student exam content.
+## المستودع والنشر
+
+- Repository: https://github.com/rouhous/My-Exams
+- Live site: https://rouhous.github.io/My-Exams/
+- GitHub Pages: النشر عبر GitHub Actions من الفرع الرئيسي.
+
+## حقوق المحتوى
+
+الأنشطة الأصلية مؤلفة لهذا المشروع. تُستخدم أوراق الاختبارات الرسمية السابقة ومصادر الوزارة وفق حقوق الاستخدام وشروط النشر، ويجب إظهار المصدر وعدم إعادة نشر مواد غير مصرح بها.
