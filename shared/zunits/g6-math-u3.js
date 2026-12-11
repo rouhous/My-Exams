@@ -98,7 +98,7 @@
     "مثلث",
     "مجموع الزوايا"
    ],
-   "im": "https://rouhous.github.io/my-exams-ill/g6-math-u3-l9.webp"
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g6-math-u3-l9.webp"
   },
   {
    "t": "1-10 وصف الانسحاب",

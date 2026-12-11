@@ -108,7 +108,7 @@
     "المستطيل",
     "المربع"
    ],
-   "im": "https://rouhous.github.io/my-exams-ill/g6-math-u2-l5.webp"
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g6-math-u2-l5.webp"
   }
  ],
  "pts": [
