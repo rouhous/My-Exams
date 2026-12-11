@@ -12,7 +12,7 @@
 <title>الصف | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
-<link rel="stylesheet" href="./shared/learn-path.css?v=1">
+<link rel="stylesheet" href="./shared/learn-path.css?v=1">\n<link rel="stylesheet" href="./shared/jahez-concept.css?v=1">
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
@@ -30,18 +30,29 @@ function ladder(){
  document.body.classList.add('lp');
  document.title=GN[g]+' | جاهز للاختبارات';
  var T1=LP.termTotals(g,'1'),T2=LP.termTotals(g,'2');
- var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i>'+LP.esc(GN[g])+'</div>';
- o+='<h1 class="lp-h1">'+LP.esc(GN[g])+'</h1>';
- o+='<p class="lp-sub">'+LP.ar(LP.subjectCount(g))+' مواد · '+LP.ar(T1.units+T2.units)+' '+LP.units(T1.units+T2.units)+' · '+LP.ar(T1.lessons+T2.lessons)+' '+LP.lessons(T1.lessons+T2.lessons)+' في الفصلين. ابدأ بالفصل.</p>';
- ['1','2'].forEach(function(t){
-  var T=t==='1'?T1:T2;
-  var badge=T.units?'':'<span class="lp-badge soon">قيد الإعداد</span>';
-  var sub=T.units?(LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' '+LP.units(T.units)+' · '+LP.ar(T.lessons)+' '+LP.lessons(T.lessons)):'لم تُنشر وحدات هذا الفصل بعد';
-  o+='<a class="lp-card" href="./term.html?grade='+g+'&term='+t+'"><div class="lp-ico">'+LP.ar(t)+'</div>'
-    +'<div class="lp-txt"><h3>'+LP.termName(t)+badge+'</h3><p>'+sub+'</p></div><div class="lp-arrow">‹</div></a>';
- });
- o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده، ثم الوحدات والدروس.</p>';
+ if(g!==5){
+  var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i>'+LP.esc(GN[g])+'</div>';
+  o+='<h1 class="lp-h1">'+LP.esc(GN[g])+'</h1>';
+  o+='<p class="lp-sub">'+LP.ar(LP.subjectCount(g))+' مواد · '+LP.ar(T1.units+T2.units)+' '+LP.units(T1.units+T2.units)+' · '+LP.ar(T1.lessons+T2.lessons)+' '+LP.lessons(T1.lessons+T2.lessons)+' في الفصلين. ابدأ بالفصل.</p>';
+  ['1','2'].forEach(function(t){var T=t==='1'?T1:T2;var badge=T.units?'':'<span class="lp-badge soon">قيد الإعداد</span>';var sub=T.units?(LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' '+LP.units(T.units)+' · '+LP.ar(T.lessons)+' '+LP.lessons(T.lessons)):'لم تُنشر وحدات هذا الفصل بعد';o+='<a class="lp-card" href="./term.html?grade='+g+'&term='+t+'"><div class="lp-ico">'+LP.ar(t)+'</div><div class="lp-txt"><h3>'+LP.termName(t)+badge+'</h3><p>'+sub+'</p></div><div class="lp-arrow">‹</div></a>';});
+  o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده، ثم الوحدات والدروس.</p>';document.getElementById('app').innerHTML=o;return;
+ }
+ document.body.classList.add('jz-concept-grade');
+ var totalUnits=T1.units+T2.units,totalLessons=T1.lessons+T2.lessons;
+ var header=document.querySelector('.om-top');
+ header.className='concept-header';
+ header.innerHTML='<a class="home-brand" href="./index.html">'+header.querySelector('.om-brand').innerHTML.replace(/<svg[\s\S]*?<\/svg>/,'<span class="concept-brand-mark" aria-hidden="true">ج</span>')+'</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';
+ document.querySelector('.om-hero').remove();
+ var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li><b>02</b><span>الفصل</span></li><li><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
+ o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+LP.esc(GN[g])+'</h1><p>ابدأ بالفصل الدراسي، ثم انتقل إلى المواد والوحدات والدروس.</p></div><span class="concept-grade-seal">05</span></div>';
+ o+='<div class="concept-grade-stats"><div><b>'+LP.ar(LP.subjectCount(g))+'</b><span>مواد</span></div><div><b>'+LP.ar(totalUnits)+'</b><span>'+LP.units(totalUnits)+'</span></div><div><b>'+LP.ar(totalLessons)+'</b><span>'+LP.lessons(totalLessons)+'</span></div></div>';
+ o+='<div class="concept-term-heading"><div><span class="concept-kicker">اختر نقطة البداية</span><h2>الفصول الدراسية</h2></div><span>02 فصول</span></div><div class="concept-term-list">';
+ ['1','2'].forEach(function(t){var T=t==='1'?T1:T2;var sub=T.units?(LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' '+LP.units(T.units)+' · '+LP.ar(T.lessons)+' '+LP.lessons(T.lessons)):'لم تُنشر وحدات هذا الفصل بعد';var status=T.units?'<span class="concept-term-status">متاح للاستعراض</span>':'<span class="concept-term-status muted">قيد الإعداد</span>';o+='<a class="concept-term-card term-'+t+'" href="./term.html?grade=5&term='+t+'"><span class="concept-term-number">0'+t+'</span><span class="concept-term-info"><strong>'+LP.termName(t)+'</strong><small>'+sub+'</small>'+status+'</span><span class="concept-term-arrow" aria-hidden="true">↗</span></a>';});
+ o+='</div><p class="concept-grade-footnote">الترتيب: الصف ← الفصل ← المواد ← الوحدة ← الدرس</p></section></div>';
  document.getElementById('app').innerHTML=o;
+ var saved='modern';try{var stored=localStorage.getItem('JZ_VISUAL_THEME_V1');if(stored==='energetic'||stored==='modern')saved=stored;}catch(e){}
+ function applyTheme(theme,save){document.body.setAttribute('data-jz-theme',theme);var b=document.getElementById('jz-theme-toggle'),energetic=theme==='energetic';b.setAttribute('aria-pressed',energetic?'true':'false');b.setAttribute('aria-label',energetic?'التبديل إلى النمط الأكاديمي':'التبديل إلى النمط الحيوي');b.querySelector('.jz-theme-label').textContent=energetic?'النمط الأكاديمي':'النمط الحيوي';b.querySelector('.jz-theme-icon').textContent=energetic?'◈':'✦';var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=energetic?'#4934b8':'#0f4c55';if(save){try{localStorage.setItem('JZ_VISUAL_THEME_V1',theme);}catch(e){}}}
+ applyTheme(saved,false);document.getElementById('jz-theme-toggle').addEventListener('click',function(){applyTheme(document.body.getAttribute('data-jz-theme')==='energetic'?'modern':'energetic',true);});
 }
 if(g===5||g===6){
  /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
