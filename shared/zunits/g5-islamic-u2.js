@@ -198,3 +198,13 @@ U.tq.push({"q": "بمَ شبّه النبي ﷺ الصلوات الخمس؟", "o
 {"q": "ما تعريف الثقة بالنفس في الدرس؟", "o": ["أن يثق المسلم بقدراته وإمكاناته التي وهبها الله تعالى إياه", "أن يتكبّر على الناس", "أن يعتمد على غيره", "أن يترك العمل"], "a": 0, "e": "الثقة بالنفس: الثقة بالقدرات والإمكانات التي وهبها الله تعالى للإنسان."},
 {"q": "بمَ ذكّرت المعلمة تنسيم لتشجيعها؟", "o": ["بموهبتها في اللغة وسرعة البديهة وإدارة الحوار", "بكثرة الأصدقاء", "بحسن الصوت فقط", "بقوة الحفظ"], "a": 0, "e": "ذكّرتها بسلامة اللغة وسرعة البديهة والتمكّن من مهارات إدارة الحوار."});
 })();
+
+;(function(){var S=(ZUNITS["5"]||{})["التربية الإسلامية"];if(!S)return;var U=null,i;for(i=0;i<S.units.length;i++){if(S.units[i].u===2){U=S.units[i];break}}if(!U)return;
+U.sum[0].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l1.webp";
+U.sum[1].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l2.webp";
+U.sum[2].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l3.webp";
+U.sum[3].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l4.webp";
+U.sum[4].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l5.webp";
+U.sum[5].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l6.webp";
+U.sum[6].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u2-l7.webp";
+})();

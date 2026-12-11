@@ -263,3 +263,12 @@
   }
  ]
 });})();
+
+;(function(){var S=(ZUNITS["5"]||{})["التربية الإسلامية"];if(!S)return;var U=null,i;for(i=0;i<S.units.length;i++){if(S.units[i].u===4){U=S.units[i];break}}if(!U)return;
+U.sum[0].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u4-l1.webp";
+U.sum[1].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u4-l2.webp";
+U.sum[2].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u4-l3.webp";
+U.sum[3].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u4-l4.webp";
+U.sum[4].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u4-l5.webp";
+U.sum[5].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u4-l6.webp";
+})();
