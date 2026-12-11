@@ -61,7 +61,9 @@
     "المبني",
     "همزة الوصل",
     "همزة القطع"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l1.webp",
+   "cap": ["المعرب يتغيّر آخره، والمبني يلزم حالًا واحدة"]
   },
   {
    "t": "الدرس الثاني: الجملة الاسمية",
@@ -79,7 +81,8 @@
     "الخبر",
     "مرفوع"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l2.webp"
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l2.webp",
+   "cap": ["الجملة الاسمية: مبتدأ وخبر"]
   },
   {
    "t": "الدرس الثالث: مراجعة الإعراب والجملة الاسمية",
@@ -94,7 +97,9 @@
     "المعرب",
     "المبني",
     "المبتدأ والخبر"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l3.webp",
+   "cap": ["مراجعة الإعراب والجملة الاسمية"]
   },
   {
    "t": "الدرس الأول: الفاعل وهمزة ابن",
@@ -113,7 +118,8 @@
     "همزة ابن",
     "راشد بن عُميرة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l4.webp"
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l4.webp",
+   "cap": ["الفاعل: من قام بالفعل"]
   },
   {
    "t": "الدرس الثاني: المفعول به",
@@ -130,7 +136,9 @@
     "الفاعل",
     "المفعول به",
     "منصوب بالفتحة"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l5.webp",
+   "cap": ["المفعول به: من وقع عليه الفعل"]
   },
   {
    "t": "الدرس الثالث: الفاعل والمفعول به",
@@ -145,7 +153,9 @@
     "الفاعل",
     "المفعول به",
     "الوصف"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l6.webp",
+   "cap": ["الفاعل والمفعول به في جملة واحدة"]
   },
   {
    "t": "الدرس الأول: حروف الجر والفاصلة",
@@ -166,7 +176,8 @@
     "الفاصلة",
     "علامات الترقيم"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l7.webp"
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l7.webp",
+   "cap": ["حروف الجر: في، على، تحت، عند"]
   },
   {
    "t": "الدرس الثاني: شبه الجملة",
@@ -184,7 +195,9 @@
     "حرف الجر",
     "الاسم المجرور",
     "الفاصلة"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l8.webp",
+   "cap": ["شبه الجملة: جار ومجرور وظرف"]
   },
   {
    "t": "الدرس الثالث: مراجعة شبه الجملة والنص الحواري",
@@ -199,7 +212,9 @@
     "شبه الجملة",
     "الفاصلة",
     "النص الحواري"
-   ]
+   ],
+   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l9.webp",
+   "cap": ["النص الحواري: حوار بين طفلين"]
   }
  ],
  "tq": [
