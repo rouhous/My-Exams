@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" width="560" height="500" font-family="sans-serif"><rect width="560" height="500" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none">
+<circle cx="280" cy="250" r="150"/>
+<circle cx="280" cy="250" r="88"/>
+<circle cx="280" cy="250" r="34"/>
+</g><g fill="#111111">
+<!-- nucleus particles -->
+<circle cx="268" cy="240" r="7"/><circle cx="292" cy="240" r="7"/><circle cx="280" cy="262" r="7"/>
+<!-- electrons on the first shell (2) -->
+<circle cx="280" cy="162" r="8"/><circle cx="280" cy="338" r="8"/>
+<!-- electrons on the second shell (8) -->
+<circle cx="430" cy="250" r="8"/><circle cx="130" cy="250" r="8"/>
+<circle cx="386" cy="144" r="8"/><circle cx="174" cy="144" r="8"/>
+<circle cx="386" cy="356" r="8"/><circle cx="174" cy="356" r="8"/>
+<circle cx="280" cy="100" r="8"/><circle cx="280" cy="400" r="8"/>
+</g><g font-size="24" font-weight="700" fill="#111111" text-anchor="middle">
+<g stroke="#111111" stroke-width="1.6"><line x1="248" y1="270" x2="150" y2="330"/></g><circle cx="248" cy="270" r="3.4" fill="#111111"/><text x="136" y="338">١</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="292" y1="240" x2="420" y2="180"/></g><circle cx="292" cy="240" r="3.4" fill="#111111"/><text x="436" y="176">٢</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="430" y1="250" x2="500" y2="300"/></g><circle cx="430" cy="250" r="3.4" fill="#111111"/><text x="512" y="310">٣</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="280" y1="100" x2="150" y2="64"/></g><circle cx="280" cy="100" r="3.4" fill="#111111"/><text x="132" y="70">٤</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="sans-serif"><rect width="700" height="420" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- flask neck with stopper -->
+<line x1="148" y1="176" x2="148" y2="214"/>
+<line x1="192" y1="176" x2="192" y2="214"/>
+<line x1="142" y1="176" x2="198" y2="176"/>
+<line x1="142" y1="164" x2="198" y2="164"/>
+<!-- flask bulb -->
+<circle cx="170" cy="272" r="62"/>
+<!-- liquid in the flask -->
+<path d="M116 288a56 56 0 0 0 108 0"/>
+<!-- flame -->
+<path d="M170 344c12 14 18 22 18 32a18 18 0 0 1-36 0c0-10 6-18 18-32z"/>
+<path d="M170 366c-4 4-5 9-2 13"/>
+<!-- thermometer -->
+<line x1="170" y1="70" x2="170" y2="236"/>
+<circle cx="170" cy="242" r="7"/>
+<line x1="160" y1="70" x2="180" y2="70"/>
+<!-- delivery arm from the flask neck to the condenser -->
+<path d="M192 186h30c16 0 16-26 32-26h46"/>
+<!-- condenser jacket -->
+<rect x="300" y="150" width="220" height="60" rx="10"/>
+<line x1="300" y1="180" x2="520" y2="180"/>
+<!-- cooling water in -->
+<path d="M330 210v30h-44"/>
+<!-- cooling water out -->
+<path d="M490 150v-32h44"/>
+<!-- outlet to the receiver -->
+<path d="M520 180h28c14 0 14 24 28 24h8"/>
+<!-- receiver neck -->
+<line x1="580" y1="236" x2="580" y2="268"/>
+<line x1="612" y1="236" x2="612" y2="268"/>
+<line x1="574" y1="236" x2="618" y2="236"/>
+<!-- receiver bulb -->
+<circle cx="596" cy="310" r="44"/>
+<path d="M554 320a42 42 0 0 0 84 0"/>
+</g><g font-size="24" font-weight="700" fill="#111111" text-anchor="middle">
+<g stroke="#111111" stroke-width="1.6"><line x1="150" y1="300" x2="66" y2="336"/></g><circle cx="150" cy="300" r="3.4" fill="#111111"/><text x="52" y="344">١</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="410" y1="210" x2="410" y2="296"/></g><circle cx="410" cy="210" r="3.4" fill="#111111"/><text x="410" y="322">٢</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="300" y1="240" x2="272" y2="296"/></g><circle cx="300" cy="240" r="3.4" fill="#111111"/><text x="262" y="320">٣</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="622" y1="330" x2="664" y2="360"/></g><circle cx="622" cy="330" r="3.4" fill="#111111"/><text x="668" y="370">٤</text>
+</g></svg>
