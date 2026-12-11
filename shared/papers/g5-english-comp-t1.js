@@ -23,206 +23,14 @@ window.PAPERS['g5-english-comp-t1'] = {
       "items": [
         {
           "m": 1,
-          "q": "أي كلمة تعني «مؤدب»؟",
-          "o": [
-            "polite",
-            "untidy",
-            "rude",
-            "mean"
-          ],
-          "a": 0,
-          "e": "polite مؤدب، و rude عكسها."
-        },
-        {
-          "m": 1,
-          "q": "في القصة، من ساعد فاطمة على المسرح؟",
-          "o": [
-            "المعلّم",
-            "بو (Bo)",
-            "سامي",
-            "القطة"
-          ],
-          "a": 1,
-          "e": "بو جاء ليساعد فاطمة حتى تُكمل عرضها."
-        },
-        {
-          "m": 1,
-          "q": "Choose the correct sentence.",
-          "o": [
-            "Sara is taller than Ali.",
-            "Sara is tall than Ali.",
-            "Sara is tallest than Ali.",
-            "Sara is more tall than Ali."
-          ],
-          "a": 0,
-          "e": "المقارنة بين اثنين: taller than."
-        },
-        {
-          "m": 1,
-          "q": "I'm good ___ swimming.",
-          "o": [
-            "to",
-            "on",
-            "at",
-            "in"
-          ],
-          "a": 2,
-          "e": "good at + فعل + ing."
-        },
-        {
-          "m": 1,
-          "q": "ماذا نقول عند الطلب بأدب؟",
-          "o": [
-            "thank you",
-            "please",
-            "hello",
-            "sorry"
-          ],
-          "a": 1,
-          "e": "please هي «الكلمة السحرية» في الطلب."
-        },
-        {
-          "m": 1,
-          "q": "أي عبارة من عبارات مشروع كتاب الآداب؟",
-          "o": [
-            "In Oman, you must…",
-            "Must in Oman…",
-            "In Oman you is…",
-            "Oman must you…"
-          ],
-          "a": 0,
-          "e": "من الكتاب: In Oman, you must…"
-        },
-        {
-          "m": 1,
-          "q": "كيف نسأل عن طبع شخص؟",
-          "o": [
-            "Who's he?",
-            "What's he like?",
-            "How old is he?",
-            "Where's he?"
-          ],
-          "a": 1,
-          "e": "السؤال عن الطبع: What's he like?"
-        },
-        {
-          "m": 1,
-          "q": "What kind of text is «Chief Inspector Fleming's report»؟",
-          "o": [
-            "a report",
-            "a song",
-            "a blog",
-            "a letter"
-          ],
-          "a": 0,
-          "e": "العنوان نفسه يقول report، وهو تقرير شرطة."
-        },
-        {
-          "m": 1,
-          "q": "أي كلمة تعني «كسول»؟",
-          "o": [
-            "lazy",
-            "hard-working",
-            "tidy",
-            "kind"
-          ],
-          "a": 0,
-          "e": "lazy كسول، وعكسها hard-working."
-        },
-        {
-          "m": 1,
-          "q": "ما اسم القطة في القصة؟",
-          "o": [
-            "Sara",
-            "Lottie",
-            "Fatma",
-            "Bo"
-          ],
-          "a": 1,
-          "e": "القطة اسمها Lottie، وهي التي قطعت العرض."
-        },
-        {
-          "m": 1,
-          "q": "The correct comparative of «good» is:",
-          "o": [
-            "best",
-            "more good",
-            "gooder",
-            "better"
-          ],
-          "a": 3,
-          "e": "good ← better ← the best."
-        },
-        {
-          "m": 1,
-          "q": "Which word means «يتهجّى»؟",
-          "o": [
-            "spell",
-            "count",
-            "fix",
-            "throw"
-          ],
-          "a": 0,
-          "e": "spell يتهجّى."
-        },
-        {
-          "m": 1,
-          "q": "كيف تكون المصافحة في عُمان حسب الكتاب؟",
-          "o": [
-            "خفيفة جدًا",
-            "بلا مصافحة",
-            "قوية",
-            "بيد واحدة فقط"
-          ],
-          "a": 2,
-          "e": "في عُمان مصافحة قوية."
-        },
-        {
-          "m": 1,
-          "q": "من الآداب الحسنة في عُمان حسب الكتاب:",
-          "o": [
-            "دخول البيت بالحذاء",
-            "الاستماع إلى كبار السن",
-            "الأكل واقفًا",
-            "رفع الصوت"
-          ],
-          "a": 1,
-          "e": "الاستماع إلى كبار السن من الآداب الحسنة."
-        },
-        {
-          "m": 1,
-          "q": "ماذا تعني «He seems very confident»؟",
-          "o": [
-            "يبدو خجولًا",
-            "يبدو واثقًا جدًا",
-            "يبدو متعبًا",
-            "يبدو غاضبًا"
-          ],
-          "a": 1,
-          "e": "confident واثق، و seems يبدو."
-        },
-        {
-          "m": 1,
-          "q": "ما اسم المفتش في النص؟",
-          "o": [
-            "Parker",
-            "Morgan",
-            "Fleming",
-            "Willow"
-          ],
-          "a": 2,
-          "e": "Chief Inspector Fleming صاحب التقرير."
-        },
-        {
-          "m": 1,
           "q": "ما عكس friendly؟",
           "o": [
-            "unfriendly",
             "polite",
             "kind",
+            "unfriendly",
             "tidy"
           ],
-          "a": 0,
+          "a": 2,
           "e": "friendly ودود، وعكسها unfriendly."
         },
         {
@@ -231,22 +39,22 @@ window.PAPERS['g5-english-comp-t1'] = {
           "o": [
             "بو",
             "المعلّم",
-            "القطة",
-            "سامي"
+            "سامي",
+            "القطة"
           ],
-          "a": 2,
+          "a": 3,
           "e": "القطة دخلت المسرح وتشوّش العرض."
         },
         {
           "m": 1,
           "q": "The correct superlative of «bad» is:",
           "o": [
+            "baddest",
             "more bad",
             "worst",
-            "worse",
-            "baddest"
+            "worse"
           ],
-          "a": 1,
+          "a": 2,
           "e": "bad ← worse ← the worst."
         },
         {
@@ -254,12 +62,204 @@ window.PAPERS['g5-english-comp-t1'] = {
           "q": "Which sentence is correct?",
           "o": [
             "I'm good at swimming.",
+            "I'm good at swims.",
             "I'm good at swim.",
-            "I'm good in swimming.",
-            "I'm good at swims."
+            "I'm good in swimming."
           ],
           "a": 0,
           "e": "بعد good at يأتي الفعل + ing."
+        },
+        {
+          "m": 1,
+          "q": "كيف تكون المصافحة في عُمان حسب الكتاب؟",
+          "o": [
+            "قوية",
+            "خفيفة جدًا",
+            "بيد واحدة فقط",
+            "بلا مصافحة"
+          ],
+          "a": 0,
+          "e": "في عُمان مصافحة قوية."
+        },
+        {
+          "m": 1,
+          "q": "من الآداب الحسنة في عُمان حسب الكتاب:",
+          "o": [
+            "دخول البيت بالحذاء",
+            "رفع الصوت",
+            "الأكل واقفًا",
+            "الاستماع إلى كبار السن"
+          ],
+          "a": 3,
+          "e": "الاستماع إلى كبار السن من الآداب الحسنة."
+        },
+        {
+          "m": 1,
+          "q": "ماذا تعني «He seems very confident»؟",
+          "o": [
+            "يبدو خجولًا",
+            "يبدو غاضبًا",
+            "يبدو متعبًا",
+            "يبدو واثقًا جدًا"
+          ],
+          "a": 3,
+          "e": "confident واثق، و seems يبدو."
+        },
+        {
+          "m": 1,
+          "q": "ما اسم المفتش في النص؟",
+          "o": [
+            "Morgan",
+            "Willow",
+            "Fleming",
+            "Parker"
+          ],
+          "a": 2,
+          "e": "Chief Inspector Fleming صاحب التقرير."
+        },
+        {
+          "m": 1,
+          "q": "أي صفة تصف من يرتّب أشياءه دائمًا؟",
+          "o": [
+            "tidy",
+            "untidy",
+            "lazy",
+            "rude"
+          ],
+          "a": 0,
+          "e": "tidy مرتب، وعكسها untidy."
+        },
+        {
+          "m": 1,
+          "q": "بماذا شبّه الأصدقاء فاطمة في القصة؟",
+          "o": [
+            "You're rude",
+            "You're late",
+            "You're lazy",
+            "You're the best"
+          ],
+          "a": 3,
+          "e": "من القصة: You're the best, Fatma!"
+        },
+        {
+          "m": 1,
+          "q": "Ali is 12 and Sara is 10. Ali is ___ than Sara.",
+          "o": [
+            "old",
+            "older",
+            "oldest",
+            "younger"
+          ],
+          "a": 1,
+          "e": "المقارنة بين اثنين: older than."
+        },
+        {
+          "m": 1,
+          "q": "«What are you great ___?» — «I'm great at spelling.»",
+          "o": [
+            "on",
+            "in",
+            "at",
+            "for"
+          ],
+          "a": 2,
+          "e": "السؤال What are you great at?"
+        },
+        {
+          "m": 1,
+          "q": "في أي بلد يُعدّ إنهاء الطبق كله وقحًا؟",
+          "o": [
+            "أمريكا",
+            "الصين",
+            "بريطانيا",
+            "عُمان"
+          ],
+          "a": 1,
+          "e": "في الصين إنهاء الطبق وقح، وفي أمريكا وبريطانيا مؤدب."
+        },
+        {
+          "m": 1,
+          "q": "من الآداب السيئة حسب الكتاب:",
+          "o": [
+            "مساعدة الأم",
+            "قول please",
+            "الاستماع إلى الكبار",
+            "دخول البيت بالحذاء"
+          ],
+          "a": 3,
+          "e": "دخول البيت بالحذاء من الآداب السيئة."
+        },
+        {
+          "m": 1,
+          "q": "ماذا تعني «the boy with fair hair»؟",
+          "o": [
+            "الولد الطويل",
+            "الولد ذو الشعر الأشقر",
+            "الولد الصغير",
+            "الولد ذو الشعر الأسود"
+          ],
+          "a": 1,
+          "e": "fair hair شعر أشقر."
+        },
+        {
+          "m": 1,
+          "q": "ماذا سُرق من بيت السيدة مورجان؟",
+          "o": [
+            "ألماسة",
+            "هاتف",
+            "كتاب",
+            "نقود"
+          ],
+          "a": 0,
+          "e": "سُرق صندوق زجاجي فيه ألماسة."
+        },
+        {
+          "m": 1,
+          "q": "أي كلمة تعني «وقح»؟",
+          "o": [
+            "polite",
+            "rude",
+            "friendly",
+            "kind"
+          ],
+          "a": 1,
+          "e": "rude وقح، وعكسها polite."
+        },
+        {
+          "m": 1,
+          "q": "ماذا كان الناس يكتبون بدل البريد الإلكتروني؟",
+          "o": [
+            "blogs",
+            "letters",
+            "messages",
+            "reports"
+          ],
+          "a": 1,
+          "e": "كانوا يرسلون emails لكن الناس ما زالوا يكتبون letters."
+        },
+        {
+          "m": 1,
+          "q": "We ___ to the beach last Friday.",
+          "o": [
+            "gone",
+            "goed",
+            "went",
+            "go"
+          ],
+          "a": 2,
+          "e": "went ماضي go."
+        },
+        {
+          "m": 1,
+          "q": "«When I was one, I ___ walk.»",
+          "o": [
+            "could",
+            "can",
+            "will",
+            "am"
+          ],
+          "a": 0,
+          "e": "could للماضي المثبت."
         }
       ]
     },
