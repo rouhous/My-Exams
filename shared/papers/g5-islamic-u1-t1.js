@@ -14,7 +14,7 @@ window.PAPERS['g5-islamic-u1-t1'] = {
   paperLabel: 'اختبار الوحدة الأولى',
   h1: 'امتحان مادة التربية الإسلامية للصف الخامس',
   scope: 'الوحدة الأولى: التلاوة والحفظ (الدروس ١ – ٧)',
-  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 6,
+  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 8,
   sections: [
     {
       title: 'السؤال الأول: القرآن الكريم والحديث الشريف',

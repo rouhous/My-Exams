@@ -12,7 +12,7 @@ window.PAPERS['g5-islamic-u3-t1'] = {
   paperLabel: 'اختبار الوحدة الثالثة',
   h1: 'امتحان مادة التربية الإسلامية للصف الخامس',
   scope: 'الوحدة الثالثة: التلاوة والتفسير والسيرة (الدروس ١ – ٧)',
-  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 6,
+  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 8,
   sections: [
     {
       title: 'السؤال الأول: القرآن الكريم والحديث الشريف',

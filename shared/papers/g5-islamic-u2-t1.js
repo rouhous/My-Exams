@@ -12,7 +12,7 @@ window.PAPERS['g5-islamic-u2-t1'] = {
   paperLabel: 'اختبار الوحدة الثانية',
   h1: 'امتحان مادة التربية الإسلامية للصف الخامس',
   scope: 'الوحدة الثانية: أحكام التلاوة والتفسير (الدروس ١ – ٧)',
-  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 6,
+  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 8,
   sections: [
     {
       title: 'السؤال الأول: القرآن الكريم والحديث الشريف',
