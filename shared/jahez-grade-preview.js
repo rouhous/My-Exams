@@ -32,11 +32,12 @@
  function render(ctx){
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName,Z=window.ZUNITS&&window.ZUNITS[grade]||{};
   var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(s){return Z[s]&&Z[s].units&&Z[s].units.length;});
-  var totalUnits=0,totalLessons=0;
-  termSubjects.forEach(function(s){LP.unitsOf(grade,s,'1').forEach(function(u){totalUnits++;totalLessons+=lessonsFor(u).length;});});
+  /* Grade-wide totals must include both terms and all subjects, not only the visible Term 1 cards. */
+  var termOne=LP.termTotals(grade,'1'),termTwo=LP.termTotals(grade,'2');
+  var totalSubjects=LP.subjectCount(grade),totalUnits=termOne.units+termTwo.units,totalLessons=termOne.lessons+termTwo.lessons;
   var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li class="active"><b>04</b><span>الوحدة</span></li><li class="active"><b>05</b><span>الدرس</span></li></ol></aside>';
   o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>'+esc(LP,LP.termName('1'))+'</p></div><span class="concept-grade-seal">05</span></div>';
-  o+='<div class="concept-preview-counts"><span>'+LP.ar(termSubjects.length)+' مواد</span><span>'+LP.ar(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+LP.ar(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div>';
+  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف</span><div class="concept-preview-counts"><span>'+LP.ar(totalSubjects)+' مواد</span><span>'+LP.ar(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+LP.ar(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
   o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+esc(LP,LP.termName('1'))+'</span><h2>المواد</h2></div><span>'+LP.ar(termSubjects.length)+' مواد</span></div>';
   o+='<div class="concept-subject-grid">';
   termSubjects.forEach(function(subject,si){
@@ -64,7 +65,7 @@
    }
    o+='</article>';
   });
-  o+='</div><p class="concept-grade-footnote">الترتيب: الصف ← الفصل ← المواد ← الوحدة ← الدرس</p></section></div>';
+  o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;
   var saved='modern';try{var stored=localStorage.getItem('JZ_VISUAL_THEME_V1');if(stored==='energetic'||stored==='modern')saved=stored;}catch(e){}
   function applyTheme(theme,save){
