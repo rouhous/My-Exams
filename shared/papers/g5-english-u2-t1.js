@@ -25,10 +25,10 @@ window.PAPERS['g5-english-u2-t1'] = {
           "m": 1,
           "q": "أي جهاز نستعمل للكتابة على الحاسوب؟",
           "o": [
-            "keyboard",
-            "printer",
-            "mouse",
-            "screen"
+            "⁦keyboard⁩",
+            "⁦printer⁩",
+            "⁦mouse⁩",
+            "⁦screen⁩"
           ],
           "a": 0,
           "e": "keyboard لوحة المفاتيح."
@@ -37,34 +37,34 @@ window.PAPERS['g5-english-u2-t1'] = {
           "m": 1,
           "q": "قبل عشر سنوات لم يكن لدى الأم والأب:",
           "o": [
-            "computer",
-            "phone",
-            "tablet",
-            "television"
+            "⁦computer⁩",
+            "⁦phone⁩",
+            "⁦tablet⁩",
+            "⁦television⁩"
           ],
           "a": 2,
           "e": "كان لديهم computer لكن لم يكن لديهم tablet."
         },
         {
           "m": 1,
-          "q": "Choose the past of «go».",
+          "q": "⁦Choose the past of «go».⁩",
           "o": [
-            "went",
-            "going",
-            "gone",
-            "goed"
+            "⁦went⁩",
+            "⁦going⁩",
+            "⁦gone⁩",
+            "⁦goed⁩"
           ],
           "a": 0,
           "e": "go ← went، فعل شاذ."
         },
         {
           "m": 1,
-          "q": "I ___ walk when I was one, but I couldn't talk.",
+          "q": "⁦I ___ walk when I was one, but I couldn't talk.⁩",
           "o": [
-            "could",
-            "will",
-            "couldn't",
-            "can"
+            "⁦could⁩",
+            "⁦will⁩",
+            "⁦couldn't⁩",
+            "⁦can⁩"
           ],
           "a": 0,
           "e": "could للمثبت في الماضي."
@@ -97,10 +97,10 @@ window.PAPERS['g5-english-u2-t1'] = {
           "m": 1,
           "q": "كيف نطلب معلومات بأدب؟",
           "o": [
-            "I want information.",
-            "Give me information.",
-            "Information now!",
-            "I'd like some information about the museum, please."
+            "⁦I want information.⁩",
+            "⁦Give me information.⁩",
+            "⁦Information now!⁩",
+            "⁦I'd like some information about the museum, please.⁩"
           ],
           "a": 3,
           "e": "الطلب المؤدب يبدأ بـ I'd like… please."
@@ -109,17 +109,17 @@ window.PAPERS['g5-english-u2-t1'] = {
           "m": 1,
           "q": "من اخترع صندوق الكرتون؟",
           "o": [
-            "Mrs Morgan",
-            "Chris Hadfield",
-            "Robert Gair",
-            "Jack Allen"
+            "⁦Mrs Morgan⁩",
+            "⁦Chris Hadfield⁩",
+            "⁦Robert Gair⁩",
+            "⁦Jack Allen⁩"
           ],
           "a": 2,
           "e": "من القراءة: Robert Gair invented the cardboard box."
         },
         {
           "m": 1,
-          "q": "ما معنى carry؟",
+          "q": "ما معنى ⁦carry⁩؟",
           "o": [
             "يدرس",
             "يتصل",
@@ -133,29 +133,29 @@ window.PAPERS['g5-english-u2-t1'] = {
           "m": 1,
           "q": "قبل مئة سنة كان أهل البيوت الكبيرة يستعملون:",
           "o": [
-            "tablet",
-            "speaking tube",
-            "computer",
-            "mobile phone"
+            "⁦tablet⁩",
+            "⁦speaking tube⁩",
+            "⁦computer⁩",
+            "⁦mobile phone⁩"
           ],
           "a": 1,
           "e": "speaking tube أنبوب كلام يشبه الهاتف."
         },
         {
           "m": 1,
-          "q": "Did you have a phone ten years ago? — Yes, we ___.",
+          "q": "⁦Did you have a phone ten years ago? — Yes, we ___.⁩",
           "o": [
-            "do",
-            "did",
-            "had",
-            "were"
+            "⁦do⁩",
+            "⁦did⁩",
+            "⁦had⁩",
+            "⁦were⁩"
           ],
           "a": 1,
           "e": "الجواب القصير: Yes, we did."
         },
         {
           "m": 1,
-          "q": "ما معنى couldn't؟",
+          "q": "ما معنى ⁦couldn't⁩؟",
           "o": [
             "لم يكن يستطيع",
             "سوف يستطيع",
@@ -173,45 +173,45 @@ window.PAPERS['g5-english-u2-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "Yesterday I ... a new game on the tablet.   ( play / played / playing / plays )",
+          "q": "⁦Yesterday I ... a new game on the tablet.   ( play / played / playing / plays )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "played"
+              "t": "⁦played⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "He ... read when he was four.   ( can / could / can't / couldn't )",
+          "q": "⁦He ... read when he was four.   ( can / could / can't / couldn't )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "could"
+              "t": "⁦could⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "We ... see the stars; it was cloudy.   ( can / could / couldn't / can't )",
+          "q": "⁦We ... see the stars; it was cloudy.   ( can / could / couldn't / can't )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "couldn't"
+              "t": "⁦couldn't⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "I ... my homework and then watched TV.   ( do / did / done / doing )",
+          "q": "⁦I ... my homework and then watched TV.   ( do / did / done / doing )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "did"
+              "t": "⁦did⁩"
             }
           ]
         }
@@ -223,31 +223,31 @@ window.PAPERS['g5-english-u2-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "She goed to the museum yesterday.",
+          "q": "⁦She goed to the museum yesterday.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "She went to the museum yesterday."
+              "t": "⁦She went to the museum yesterday.⁩"
             },
             {
               "m": 1,
-              "t": "ماضي go الشاذ هو went وليس goed"
+              "t": "ماضي ⁦go⁩ الشاذ هو ⁦went⁩ وليس ⁦goed⁩"
             }
           ]
         },
         {
           "m": 3,
-          "q": "I couldn't to find my phone.",
+          "q": "⁦I couldn't to find my phone.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "I couldn't find my phone."
+              "t": "⁦I couldn't find my phone.⁩"
             },
             {
               "m": 1,
-              "t": "بعد couldn't يأتي الفعل في المصدر بدون to"
+              "t": "بعد ⁦couldn't⁩ يأتي الفعل في المصدر بدون ⁦to⁩"
             }
           ]
         }
@@ -264,7 +264,7 @@ window.PAPERS['g5-english-u2-t1'] = {
           "points": [
             {
               "m": 1,
-              "t": "جملة تذكر الجهاز، مثل: I use a tablet at home."
+              "t": "جملة تذكر الجهاز، مثل⁦: I use a tablet at home.⁩"
             },
             {
               "m": 2,

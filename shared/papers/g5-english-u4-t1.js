@@ -25,10 +25,10 @@ window.PAPERS['g5-english-u4-t1'] = {
           "m": 1,
           "q": "أين نشتري اللحم؟",
           "o": [
-            "kiosk",
-            "butcher's",
-            "greengrocer's",
-            "pharmacy"
+            "⁦kiosk⁩",
+            "⁦butcher's⁩",
+            "⁦greengrocer's⁩",
+            "⁦pharmacy⁩"
           ],
           "a": 1,
           "e": "butcher's محل اللحم."
@@ -47,24 +47,24 @@ window.PAPERS['g5-english-u4-t1'] = {
         },
         {
           "m": 1,
-          "q": "This is the shop ___ my brother works.",
+          "q": "⁦This is the shop ___ my brother works.⁩",
           "o": [
-            "which",
-            "what",
-            "where",
-            "who"
+            "⁦which⁩",
+            "⁦what⁩",
+            "⁦where⁩",
+            "⁦who⁩"
           ],
           "a": 2,
           "e": "للمكان نستعمل where."
         },
         {
           "m": 1,
-          "q": "I ___ get some pocket money.",
+          "q": "⁦I ___ get some pocket money.⁩",
           "o": [
-            "have to",
-            "am have to",
-            "has to",
-            "having to"
+            "⁦have to⁩",
+            "⁦am have to⁩",
+            "⁦has to⁩",
+            "⁦having to⁩"
           ],
           "a": 0,
           "e": "مع I نستعمل have to."
@@ -73,10 +73,10 @@ window.PAPERS['g5-english-u4-t1'] = {
           "m": 1,
           "q": "في أستراليا يُسمّى المحل الصغير:",
           "o": [
-            "milk bar",
-            "bodega",
-            "corner store",
-            "dairy"
+            "⁦milk bar⁩",
+            "⁦bodega⁩",
+            "⁦corner store⁩",
+            "⁦dairy⁩"
           ],
           "a": 0,
           "e": "من القراءة: في أستراليا milk bar."
@@ -95,24 +95,24 @@ window.PAPERS['g5-english-u4-t1'] = {
         },
         {
           "m": 1,
-          "q": "How much ___ it?",
+          "q": "⁦How much ___ it?⁩",
           "o": [
-            "be",
-            "are",
-            "is",
-            "am"
+            "⁦be⁩",
+            "⁦are⁩",
+            "⁦is⁩",
+            "⁦am⁩"
           ],
           "a": 2,
           "e": "How much is it? للسؤال عن السعر."
         },
         {
           "m": 1,
-          "q": "What does Razan's mother buy her?",
+          "q": "⁦What does Razan's mother buy her?⁩",
           "o": [
-            "a phone case",
-            "blue shoes",
-            "a necklace",
-            "a notebook"
+            "⁦a phone case⁩",
+            "⁦blue shoes⁩",
+            "⁦a necklace⁩",
+            "⁦a notebook⁩"
           ],
           "a": 1,
           "e": "من الرسالة: اشترت لها الحذاء الأزرق هدية."
@@ -121,10 +121,10 @@ window.PAPERS['g5-english-u4-t1'] = {
           "m": 1,
           "q": "أين نشتري الدواء؟",
           "o": [
-            "jeweller's",
-            "pharmacy",
-            "butcher's",
-            "toy shop"
+            "⁦jeweller's⁩",
+            "⁦pharmacy⁩",
+            "⁦butcher's⁩",
+            "⁦toy shop⁩"
           ],
           "a": 1,
           "e": "من الكتاب: pharmacy."
@@ -143,19 +143,19 @@ window.PAPERS['g5-english-u4-t1'] = {
         },
         {
           "m": 1,
-          "q": "That's the girl ___ bought a basketball.",
+          "q": "⁦That's the girl ___ bought a basketball.⁩",
           "o": [
-            "where",
-            "when",
-            "who",
-            "which"
+            "⁦where⁩",
+            "⁦when⁩",
+            "⁦who⁩",
+            "⁦which⁩"
           ],
           "a": 2,
           "e": "للشخص نستعمل who."
         },
         {
           "m": 1,
-          "q": "ما معنى save؟",
+          "q": "ما معنى ⁦save⁩؟",
           "o": [
             "يشتري",
             "يبيع",
@@ -173,45 +173,45 @@ window.PAPERS['g5-english-u4-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "The boy ... won the prize is my friend.   ( who / which / where / when )",
+          "q": "⁦The boy ... won the prize is my friend.   ( who / which / where / when )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "who"
+              "t": "⁦who⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "This is the shop ... sells shoes.   ( who / which / where / when )",
+          "q": "⁦This is the shop ... sells shoes.   ( who / which / where / when )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "which"
+              "t": "⁦which⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "That is the market ... my father works.   ( who / which / where / when )",
+          "q": "⁦That is the market ... my father works.   ( who / which / where / when )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "where"
+              "t": "⁦where⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "We ... wear a uniform at school.   ( have to / has to / having to / had )",
+          "q": "⁦We ... wear a uniform at school.   ( have to / has to / having to / had )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "have to"
+              "t": "⁦have to⁩"
             }
           ]
         }
@@ -223,31 +223,31 @@ window.PAPERS['g5-english-u4-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "The man which sells fruit is kind.",
+          "q": "⁦The man which sells fruit is kind.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "The man who sells fruit is kind."
+              "t": "⁦The man who sells fruit is kind.⁩"
             },
             {
               "m": 1,
-              "t": "نستعمل who للأشخاص"
+              "t": "نستعمل ⁦who⁩ للأشخاص"
             }
           ]
         },
         {
           "m": 3,
-          "q": "I have to buys a new pen.",
+          "q": "⁦I have to buys a new pen.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "I have to buy a new pen."
+              "t": "⁦I have to buy a new pen.⁩"
             },
             {
               "m": 1,
-              "t": "بعد have to يأتي الفعل في المصدر"
+              "t": "بعد ⁦have to⁩ يأتي الفعل في المصدر"
             }
           ]
         }
@@ -264,7 +264,7 @@ window.PAPERS['g5-english-u4-t1'] = {
           "points": [
             {
               "m": 1,
-              "t": "جملة تحدد المحل وموقعه، مثل: The greengrocer is near my house."
+              "t": "جملة تحدد المحل وموقعه، مثل⁦: The greengrocer is near my house.⁩"
             },
             {
               "m": 1,

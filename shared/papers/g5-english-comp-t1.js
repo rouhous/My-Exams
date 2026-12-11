@@ -23,12 +23,12 @@ window.PAPERS['g5-english-comp-t1'] = {
       "items": [
         {
           "m": 1,
-          "q": "ما عكس friendly؟",
+          "q": "ما عكس ⁦friendly⁩؟",
           "o": [
-            "polite",
-            "kind",
-            "unfriendly",
-            "tidy"
+            "⁦polite⁩",
+            "⁦kind⁩",
+            "⁦unfriendly⁩",
+            "⁦tidy⁩"
           ],
           "a": 2,
           "e": "friendly ودود، وعكسها unfriendly."
@@ -47,27 +47,27 @@ window.PAPERS['g5-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "The correct superlative of «bad» is:",
+          "q": "⁦Choose the correct sentence.⁩",
           "o": [
-            "baddest",
-            "more bad",
-            "worst",
-            "worse"
+            "⁦Sara is taller than Ali.⁩",
+            "⁦Sara is tall than Ali.⁩",
+            "⁦Sara is tallest than Ali.⁩",
+            "⁦Sara is more tall than Ali.⁩"
           ],
-          "a": 2,
-          "e": "bad ← worse ← the worst."
+          "a": 0,
+          "e": "المقارنة بين اثنين: taller than."
         },
         {
           "m": 1,
-          "q": "Which sentence is correct?",
+          "q": "⁦I'm good ___ swimming.⁩",
           "o": [
-            "I'm good at swimming.",
-            "I'm good at swims.",
-            "I'm good at swim.",
-            "I'm good in swimming."
+            "⁦to⁩",
+            "⁦on⁩",
+            "⁦at⁩",
+            "⁦in⁩"
           ],
-          "a": 0,
-          "e": "بعد good at يأتي الفعل + ing."
+          "a": 2,
+          "e": "good at + فعل + ing."
         },
         {
           "m": 1,
@@ -95,7 +95,7 @@ window.PAPERS['g5-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "ماذا تعني «He seems very confident»؟",
+          "q": "ماذا تعني ⁦«He seems very confident»⁩؟",
           "o": [
             "يبدو خجولًا",
             "يبدو غاضبًا",
@@ -107,24 +107,24 @@ window.PAPERS['g5-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "ما اسم المفتش في النص؟",
+          "q": "⁦What kind of text is «Chief Inspector Fleming's report»⁩؟",
           "o": [
-            "Morgan",
-            "Willow",
-            "Fleming",
-            "Parker"
+            "⁦a report⁩",
+            "⁦a song⁩",
+            "⁦a blog⁩",
+            "⁦a letter⁩"
           ],
-          "a": 2,
-          "e": "Chief Inspector Fleming صاحب التقرير."
+          "a": 0,
+          "e": "العنوان نفسه يقول report، وهو تقرير شرطة."
         },
         {
           "m": 1,
           "q": "أي صفة تصف من يرتّب أشياءه دائمًا؟",
           "o": [
-            "tidy",
-            "untidy",
-            "lazy",
-            "rude"
+            "⁦tidy⁩",
+            "⁦untidy⁩",
+            "⁦lazy⁩",
+            "⁦rude⁩"
           ],
           "a": 0,
           "e": "tidy مرتب، وعكسها untidy."
@@ -133,37 +133,37 @@ window.PAPERS['g5-english-comp-t1'] = {
           "m": 1,
           "q": "بماذا شبّه الأصدقاء فاطمة في القصة؟",
           "o": [
-            "You're rude",
-            "You're late",
-            "You're lazy",
-            "You're the best"
+            "⁦You're rude⁩",
+            "⁦You're late⁩",
+            "⁦You're lazy⁩",
+            "⁦You're the best⁩"
           ],
           "a": 3,
           "e": "من القصة: You're the best, Fatma!"
         },
         {
           "m": 1,
-          "q": "Ali is 12 and Sara is 10. Ali is ___ than Sara.",
+          "q": "⁦The correct comparative of «good» is:⁩",
           "o": [
-            "old",
-            "older",
-            "oldest",
-            "younger"
+            "⁦best⁩",
+            "⁦more good⁩",
+            "⁦gooder⁩",
+            "⁦better⁩"
           ],
-          "a": 1,
-          "e": "المقارنة بين اثنين: older than."
+          "a": 3,
+          "e": "good ← better ← the best."
         },
         {
           "m": 1,
-          "q": "«What are you great ___?» — «I'm great at spelling.»",
+          "q": "⁦Which word means «⁩يتهجّى»؟",
           "o": [
-            "on",
-            "in",
-            "at",
-            "for"
+            "⁦spell⁩",
+            "⁦count⁩",
+            "⁦fix⁩",
+            "⁦throw⁩"
           ],
-          "a": 2,
-          "e": "السؤال What are you great at?"
+          "a": 0,
+          "e": "spell يتهجّى."
         },
         {
           "m": 1,
@@ -182,7 +182,7 @@ window.PAPERS['g5-english-comp-t1'] = {
           "q": "من الآداب السيئة حسب الكتاب:",
           "o": [
             "مساعدة الأم",
-            "قول please",
+            "قول ⁦please⁩",
             "الاستماع إلى الكبار",
             "دخول البيت بالحذاء"
           ],
@@ -191,7 +191,7 @@ window.PAPERS['g5-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "ماذا تعني «the boy with fair hair»؟",
+          "q": "ماذا تعني ⁦«the boy with fair hair»⁩؟",
           "o": [
             "الولد الطويل",
             "الولد ذو الشعر الأشقر",
@@ -203,24 +203,24 @@ window.PAPERS['g5-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "ماذا سُرق من بيت السيدة مورجان؟",
+          "q": "ما اسم المفتش في النص؟",
           "o": [
-            "ألماسة",
-            "هاتف",
-            "كتاب",
-            "نقود"
+            "⁦Parker⁩",
+            "⁦Morgan⁩",
+            "⁦Fleming⁩",
+            "⁦Willow⁩"
           ],
-          "a": 0,
-          "e": "سُرق صندوق زجاجي فيه ألماسة."
+          "a": 2,
+          "e": "Chief Inspector Fleming صاحب التقرير."
         },
         {
           "m": 1,
           "q": "أي كلمة تعني «وقح»؟",
           "o": [
-            "polite",
-            "rude",
-            "friendly",
-            "kind"
+            "⁦polite⁩",
+            "⁦rude⁩",
+            "⁦friendly⁩",
+            "⁦kind⁩"
           ],
           "a": 1,
           "e": "rude وقح، وعكسها polite."
@@ -229,37 +229,37 @@ window.PAPERS['g5-english-comp-t1'] = {
           "m": 1,
           "q": "ماذا كان الناس يكتبون بدل البريد الإلكتروني؟",
           "o": [
-            "blogs",
-            "letters",
-            "messages",
-            "reports"
+            "⁦blogs⁩",
+            "⁦letters⁩",
+            "⁦messages⁩",
+            "⁦reports⁩"
           ],
           "a": 1,
           "e": "كانوا يرسلون emails لكن الناس ما زالوا يكتبون letters."
         },
         {
           "m": 1,
-          "q": "We ___ to the beach last Friday.",
+          "q": "⁦The correct superlative of «bad» is:⁩",
           "o": [
-            "gone",
-            "goed",
-            "went",
-            "go"
+            "⁦more bad⁩",
+            "⁦worst⁩",
+            "⁦worse⁩",
+            "⁦baddest⁩"
           ],
-          "a": 2,
-          "e": "went ماضي go."
+          "a": 1,
+          "e": "bad ← worse ← the worst."
         },
         {
           "m": 1,
-          "q": "«When I was one, I ___ walk.»",
+          "q": "⁦Which sentence is correct?⁩",
           "o": [
-            "could",
-            "can",
-            "will",
-            "am"
+            "⁦I'm good at swimming.⁩",
+            "⁦I'm good at swim.⁩",
+            "⁦I'm good in swimming.⁩",
+            "⁦I'm good at swims.⁩"
           ],
           "a": 0,
-          "e": "could للماضي المثبت."
+          "e": "بعد good at يأتي الفعل + ing."
         }
       ]
     },
@@ -269,56 +269,56 @@ window.PAPERS['g5-english-comp-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "Huda is the ... student in the class.   ( tall / taller / tallest / more tall )",
+          "q": "⁦Huda is the ... student in the class.   ( tall / taller / tallest / more tall )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "tallest"
+              "t": "⁦tallest⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "Last week we ... to the museum.   ( go / went / going / goes )",
+          "q": "⁦Last week we ... to the museum.   ( go / went / going / goes )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "went"
+              "t": "⁦went⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "I think it ... rain tomorrow.   ( will / won't / was / did )",
+          "q": "⁦I think it ... rain tomorrow.   ( will / won't / was / did )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "will"
+              "t": "⁦will⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "This is the shop ... sells toys.   ( who / which / where / when )",
+          "q": "⁦This is the shop ... sells toys.   ( who / which / where / when )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "which"
+              "t": "⁦which⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "He is good ... English.   ( at / in / on / of )",
+          "q": "⁦He is good ... English.   ( at / in / on / of )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "at"
+              "t": "⁦at⁩"
             }
           ]
         }
@@ -330,31 +330,31 @@ window.PAPERS['g5-english-comp-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "They goed to the market yesterday.",
+          "q": "⁦They goed to the market yesterday.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "They went to the market yesterday."
+              "t": "⁦They went to the market yesterday.⁩"
             },
             {
               "m": 1,
-              "t": "ماضي go هو went"
+              "t": "ماضي ⁦go⁩ هو ⁦went⁩"
             }
           ]
         },
         {
           "m": 3,
-          "q": "The girl which is singing is my sister.",
+          "q": "⁦The girl which is singing is my sister.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "The girl who is singing is my sister."
+              "t": "⁦The girl who is singing is my sister.⁩"
             },
             {
               "m": 1,
-              "t": "نستعمل who للأشخاص"
+              "t": "نستعمل ⁦who⁩ للأشخاص"
             }
           ]
         }

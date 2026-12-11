@@ -23,43 +23,43 @@ window.PAPERS['g6-english-u1-t1'] = {
       "items": [
         {
           "m": 1,
-          "q": "أي فعل يوضع قبل board games؟",
+          "q": "أي فعل يوضع قبل ⁦board games⁩؟",
           "o": [
-            "go",
-            "play",
-            "make",
-            "do"
+            "⁦go⁩",
+            "⁦play⁩",
+            "⁦make⁩",
+            "⁦do⁩"
           ],
           "a": 1,
-          "e": "نقول play board games لأن play تأتي مع الألعاب."
+          "e": "نقول ⁦play board games⁩ لأن ⁦play⁩ تأتي مع الألعاب."
         },
         {
           "m": 1,
-          "q": "«What are you doing?» — «I ___ the WOW! Quiz.»",
+          "q": "⁦«What are you doing?» — «I ___ the WOW! Quiz.»⁩",
           "o": [
-            "am reading",
-            "read",
-            "reads",
-            "reading"
+            "⁦am reading⁩",
+            "⁦read⁩",
+            "⁦reads⁩",
+            "⁦reading⁩"
           ],
           "a": 0,
           "e": "الحدث يجري الآن، فنستعمل المضارع المستمر."
         },
         {
           "m": 1,
-          "q": "«Sara ... volleyball every day.» أي صيغة صحيحة؟",
+          "q": "⁦«⁦Sara⁩ ... ⁦volleyball every day⁩.»⁩ أي صيغة صحيحة؟",
           "o": [
-            "played",
-            "is playing",
-            "plays",
-            "play"
+            "⁦played⁩",
+            "⁦is playing⁩",
+            "⁦plays⁩",
+            "⁦play⁩"
           ],
           "a": 2,
-          "e": "every day تدل على عادة، فنستعمل المضارع البسيط مع s للفاعل المفرد."
+          "e": "⁦every day⁩ تدل على عادة، فنستعمل المضارع البسيط مع ⁦s⁩ للفاعل المفرد."
         },
         {
           "m": 1,
-          "q": "في قصة Book club، ماذا تحكي الصور؟",
+          "q": "في قصة ⁦Book club⁩، ماذا تحكي الصور؟",
           "o": [
             "الأحداث",
             "القواعد",
@@ -71,12 +71,12 @@ window.PAPERS['g6-english-u1-t1'] = {
         },
         {
           "m": 1,
-          "q": "أي عبارة صحيحة مع puzzles؟",
+          "q": "أي عبارة صحيحة مع ⁦puzzles⁩؟",
           "o": [
-            "make puzzles",
-            "do puzzles",
-            "go puzzles",
-            "play puzzles"
+            "⁦make puzzles⁩",
+            "⁦do puzzles⁩",
+            "⁦go puzzles⁩",
+            "⁦play puzzles⁩"
           ],
           "a": 1,
           "e": "do puzzles."
@@ -85,10 +85,10 @@ window.PAPERS['g6-english-u1-t1'] = {
           "m": 1,
           "q": "أي رياضة مشهورة في نيوزيلندا؟",
           "o": [
-            "snorkelling",
-            "windsurfing",
-            "rugby",
-            "cross-country skiing"
+            "⁦snorkelling⁩",
+            "⁦windsurfing⁩",
+            "⁦rugby⁩",
+            "⁦cross-country skiing⁩"
           ],
           "a": 2,
           "e": "Rugby is a very popular sport in New Zealand."
@@ -97,22 +97,22 @@ window.PAPERS['g6-english-u1-t1'] = {
           "m": 1,
           "q": "أي عبارة تُستعمل لتقديم اقتراح؟",
           "o": [
-            "Cycling is fun.",
-            "I went cycling.",
-            "She cycles.",
-            "Shall we go cycling?"
+            "⁦Cycling is fun.⁩",
+            "⁦I went cycling.⁩",
+            "⁦She cycles.⁩",
+            "⁦Shall we go cycling?⁩"
           ],
           "a": 3,
-          "e": "Shall we ...? من صيغ تقديم الاقتراح."
+          "e": "⁦Shall we⁩ ...? من صيغ تقديم الاقتراح."
         },
         {
           "m": 1,
           "q": "ما اسم المتحدث في المقابلة؟",
           "o": [
-            "Arlo",
-            "Henry Wilson",
-            "Cody",
-            "Hashim"
+            "⁦Arlo⁩",
+            "⁦Henry Wilson⁩",
+            "⁦Cody⁩",
+            "⁦Hashim⁩"
           ],
           "a": 1,
           "e": "Henry Wilson is a keen cyclist."
@@ -131,39 +131,39 @@ window.PAPERS['g6-english-u1-t1'] = {
         },
         {
           "m": 1,
-          "q": "أي فعل يوضع قبل gardening؟",
+          "q": "ما الذي نصنعه في مشروع الوحدة ١؟",
           "o": [
-            "make",
-            "play",
-            "do",
-            "go"
+            "دليل إلى متحف",
+            "ملصق عن الأجهزة",
+            "كتب مصغّرة عن أنشطة وقت الفراغ",
+            "كتيّب عن مدينة قديمة"
           ],
-          "a": 3,
-          "e": "نقول go gardening لأن go تأتي مع النشاط المنتهي بـ-ing."
+          "a": 2,
+          "e": "المشروع مكتبة صفية من كتب مصغّرة عن أنشطة وقت الفراغ الشائعة."
+        },
+        {
+          "m": 1,
+          "q": "أي فعل يوضع قبل ⁦gardening⁩؟",
+          "o": [
+            "⁦go⁩",
+            "⁦play⁩",
+            "⁦do⁩",
+            "⁦make⁩"
+          ],
+          "a": 0,
+          "e": "نقول ⁦go gardening⁩ لأن ⁦go⁩ تأتي مع النشاط المنتهي بـ-⁦ing⁩."
         },
         {
           "m": 1,
           "q": "أين كان أرو وسلطان في الحوار؟",
           "o": [
-            "في البيت",
-            "في المدرسة",
             "في الحديقة",
-            "في النادي"
+            "في النادي",
+            "في البيت",
+            "في المدرسة"
           ],
-          "a": 2,
+          "a": 0,
           "e": "Arlo and Sultan are in the park today."
-        },
-        {
-          "m": 1,
-          "q": "«He ... a helmet now.» أي صيغة صحيحة؟",
-          "o": [
-            "wear",
-            "wore",
-            "is wearing",
-            "wears"
-          ],
-          "a": 2,
-          "e": "now تدل على ما يحدث الآن، فنستعمل المضارع المستمر."
         }
       ]
     },
@@ -173,45 +173,45 @@ window.PAPERS['g6-english-u1-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "I ... karate with my brother on Fridays.   ( play / go / do / make )",
+          "q": "⁦I ... karate with my brother on Fridays.   ( play / go / do / make )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "do"
+              "t": "⁦do⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "We ... cycling in the mountains every winter.   ( play / go / do / make )",
+          "q": "⁦We ... cycling in the mountains every winter.   ( play / go / do / make )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "go"
+              "t": "⁦go⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "Sara ... models of ships at home.   ( play / go / do / make )",
+          "q": "⁦Sara ... models of ships at home.   ( play / go / do / make )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "makes"
+              "t": "⁦makes⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "They ... board games after school.   ( play / go / do / make )",
+          "q": "⁦They ... board games after school.   ( play / go / do / make )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "play"
+              "t": "⁦play⁩"
             }
           ]
         }
@@ -223,31 +223,31 @@ window.PAPERS['g6-english-u1-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "He is knowing the answer.",
+          "q": "⁦He is knowing the answer.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "He knows the answer."
+              "t": "⁦He knows the answer.⁩"
             },
             {
               "m": 1,
-              "t": "know فعل حالة لا يُستعمل في المضارع المستمر"
+              "t": "⁦know⁩ فعل حالة لا يُستعمل في المضارع المستمر"
             }
           ]
         },
         {
           "m": 3,
-          "q": "She play volleyball every day.",
+          "q": "⁦She play volleyball every day.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "She plays volleyball every day."
+              "t": "⁦She plays volleyball every day.⁩"
             },
             {
               "m": 1,
-              "t": "الفاعل مفرد غائب، فنضيف s إلى الفعل في المضارع البسيط"
+              "t": "الفاعل مفرد غائب، فنضيف ⁦s⁩ إلى الفعل في المضارع البسيط"
             }
           ]
         }
@@ -264,15 +264,15 @@ window.PAPERS['g6-english-u1-t1'] = {
           "points": [
             {
               "m": 2,
-              "t": "جملة سليمة تذكر الهواية، مثل: My favourite hobby is playing football."
+              "t": "جملة سليمة تذكر الهواية، مثل⁦: My favourite hobby is playing football.⁩"
             },
             {
               "m": 1,
-              "t": "جملة تذكر الوقت أو التكرار، مثل: I play it every Friday."
+              "t": "جملة تذكر الوقت أو التكرار، مثل⁦: I play it every Friday.⁩"
             },
             {
               "m": 1,
-              "t": "جملة تذكر من يشارك، مثل: I play with my friends."
+              "t": "جملة تذكر من يشارك، مثل⁦: I play with my friends.⁩"
             }
           ]
         }

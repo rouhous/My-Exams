@@ -23,7 +23,7 @@ window.PAPERS['g5-english-u3-t1'] = {
       "items": [
         {
           "m": 1,
-          "q": "ما معنى satellite؟",
+          "q": "ما معنى ⁦satellite⁩؟",
           "o": [
             "تلسكوب",
             "صاروخ",
@@ -47,24 +47,24 @@ window.PAPERS['g5-english-u3-t1'] = {
         },
         {
           "m": 1,
-          "q": "I ___ get him a present later.",
+          "q": "⁦I ___ get him a present later.⁩",
           "o": [
-            "am",
-            "will",
-            "did",
-            "was"
+            "⁦am⁩",
+            "⁦will⁩",
+            "⁦did⁩",
+            "⁦was⁩"
           ],
           "a": 1,
           "e": "will للمستقبل."
         },
         {
           "m": 1,
-          "q": "How ___ is the Sea of Oman? — It's 3,700 metres deep.",
+          "q": "⁦How ___ is the Sea of Oman? — It's 3,700 metres deep.⁩",
           "o": [
-            "high",
-            "tall",
-            "far",
-            "deep"
+            "⁦high⁩",
+            "⁦tall⁩",
+            "⁦far⁩",
+            "⁦deep⁩"
           ],
           "a": 3,
           "e": "السؤال عن العمق بـ How deep."
@@ -97,17 +97,17 @@ window.PAPERS['g5-english-u3-t1'] = {
           "m": 1,
           "q": "كيف نسأل عن تهجئة اسم العائلة؟",
           "o": [
-            "Where do you live?",
-            "How do you spell your last name?",
-            "How old are you?",
-            "What's your name?"
+            "⁦Where do you live?⁩",
+            "⁦How do you spell your last name?⁩",
+            "⁦How old are you?⁩",
+            "⁦What's your name?⁩"
           ],
           "a": 1,
           "e": "من الكتاب: How do you spell your last name?"
         },
         {
           "m": 1,
-          "q": "The ISS travels at ___ kilometres per hour.",
+          "q": "⁦The ISS travels at ___ kilometres per hour.⁩",
           "o": [
             "3,700",
             "380,000",
@@ -121,17 +121,17 @@ window.PAPERS['g5-english-u3-t1'] = {
           "m": 1,
           "q": "أي كلمة تعني «بدلة فضاء»؟",
           "o": [
-            "telescope",
-            "spacesuit",
-            "rocket",
-            "space station"
+            "⁦telescope⁩",
+            "⁦spacesuit⁩",
+            "⁦rocket⁩",
+            "⁦space station⁩"
           ],
           "a": 1,
           "e": "spacesuit بدلة الفضاء."
         },
         {
           "m": 1,
-          "q": "The Moon is about ___ kilometres from the Earth.",
+          "q": "⁦The Moon is about ___ kilometres from the Earth.⁩",
           "o": [
             "1,000",
             "380,000",
@@ -143,19 +143,19 @@ window.PAPERS['g5-english-u3-t1'] = {
         },
         {
           "m": 1,
-          "q": "We ___ have time to make a new model later.",
+          "q": "⁦We ___ have time to make a new model later.⁩",
           "o": [
-            "didn't",
-            "won't",
-            "don't",
-            "aren't"
+            "⁦didn't⁩",
+            "⁦won't⁩",
+            "⁦don't⁩",
+            "⁦aren't⁩"
           ],
           "a": 1,
           "e": "won't = will not للنفي في المستقبل."
         },
         {
           "m": 1,
-          "q": "ما معنى a million؟",
+          "q": "ما معنى ⁦a million⁩؟",
           "o": [
             "مئة",
             "ألف",
@@ -173,45 +173,45 @@ window.PAPERS['g5-english-u3-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "Tomorrow we ... visit the science centre.   ( will / won't / are / did )",
+          "q": "⁦Tomorrow we ... visit the science centre.   ( will / won't / are / did )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "will"
+              "t": "⁦will⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "He ... come to school tomorrow; he is ill.   ( will / won't / don't / doesn't )",
+          "q": "⁦He ... come to school tomorrow; he is ill.   ( will / won't / don't / doesn't )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "won't"
+              "t": "⁦won't⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "1000 = one ...   ( hundred / thousand / million / billion )",
+          "q": "⁦1000 = one ...   ( hundred / thousand / million / billion )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "thousand"
+              "t": "⁦thousand⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "The ... is a place in space where astronauts live and work.   ( museum / space station / market / castle )",
+          "q": "⁦The ... is a place in space where astronauts live and work.   ( museum / space station / market / castle )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "space station"
+              "t": "⁦space station⁩"
             }
           ]
         }
@@ -223,31 +223,31 @@ window.PAPERS['g5-english-u3-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "I will going to the space centre.",
+          "q": "⁦I will going to the space centre.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "I will go to the space centre."
+              "t": "⁦I will go to the space centre.⁩"
             },
             {
               "m": 1,
-              "t": "بعد will يأتي الفعل في المصدر"
+              "t": "بعد ⁦will⁩ يأتي الفعل في المصدر"
             }
           ]
         },
         {
           "m": 3,
-          "q": "She won't comes tomorrow.",
+          "q": "⁦She won't comes tomorrow.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "She won't come tomorrow."
+              "t": "⁦She won't come tomorrow.⁩"
             },
             {
               "m": 1,
-              "t": "بعد won't يأتي الفعل في المصدر بدون s"
+              "t": "بعد ⁦won't⁩ يأتي الفعل في المصدر بدون ⁦s⁩"
             }
           ]
         }
@@ -264,11 +264,11 @@ window.PAPERS['g5-english-u3-t1'] = {
           "points": [
             {
               "m": 2,
-              "t": "جملة بwill تصف ما ستفعله، مثل: I will visit the science centre."
+              "t": "جملة ب⁦will⁩ تصف ما ستفعله، مثل⁦: I will visit the science centre.⁩"
             },
             {
               "m": 1,
-              "t": "جملة تذكر ما لن تفعله، مثل: I won't be late."
+              "t": "جملة تذكر ما لن تفعله، مثل⁦: I won't be late.⁩"
             },
             {
               "m": 1,

@@ -23,7 +23,7 @@ window.PAPERS['g6-english-u3-t1'] = {
       "items": [
         {
           "m": 1,
-          "q": "ما معنى harbour؟",
+          "q": "ما معنى ⁦harbour⁩؟",
           "o": [
             "ميناء",
             "برج",
@@ -31,47 +31,47 @@ window.PAPERS['g6-english-u3-t1'] = {
             "قلعة"
           ],
           "a": 0,
-          "e": "harbour ميناء."
+          "e": "⁦harbour⁩ ميناء."
         },
         {
           "m": 1,
           "q": "ما السؤال الذي يفتتح درس الحوار؟",
           "o": [
-            "Which places do Reem and Julia talk about?",
-            "How old are you?",
-            "Where do you live?",
-            "What are you doing?"
+            "⁦Which places do Reem and Julia talk about?⁩",
+            "⁦How old are you?⁩",
+            "⁦Where do you live?⁩",
+            "⁦What are you doing?⁩"
           ],
           "a": 0,
           "e": "سؤال الدرس عن الأماكن التي تحدثت عنها ريم وجوليا."
         },
         {
           "m": 1,
-          "q": "«He's the doctor ___ Julia saw in the hospital.»",
+          "q": "⁦«He's the doctor ___ Julia saw in the hospital.»⁩",
           "o": [
-            "who",
-            "when",
-            "which",
-            "where"
+            "⁦who⁩",
+            "⁦when⁩",
+            "⁦which⁩",
+            "⁦where⁩"
           ],
           "a": 0,
-          "e": "who للشخص."
+          "e": "⁦who⁩ للشخص."
         },
         {
           "m": 1,
-          "q": "«The new cinema is ___ the library.» (في الجهة المقابلة)",
+          "q": "⁦«⁦The new cinema is⁩ ___ ⁦the library⁩.» (⁩في الجهة المقابلة)",
           "o": [
-            "next to",
-            "near",
-            "in",
-            "opposite"
+            "⁦next to⁩",
+            "⁦near⁩",
+            "⁦in⁩",
+            "⁦opposite⁩"
           ],
           "a": 3,
-          "e": "opposite في الجهة المقابلة."
+          "e": "⁦opposite⁩ في الجهة المقابلة."
         },
         {
           "m": 1,
-          "q": "ما نوع النص في Book club؟",
+          "q": "ما نوع النص في ⁦Book club⁩؟",
           "o": [
             "تقرير",
             "رسالة",
@@ -83,7 +83,7 @@ window.PAPERS['g6-english-u3-t1'] = {
         },
         {
           "m": 1,
-          "q": "ما معنى ceiling؟",
+          "q": "ما معنى ⁦ceiling⁩؟",
           "o": [
             "سطح المبنى",
             "الحائط",
@@ -91,7 +91,7 @@ window.PAPERS['g6-english-u3-t1'] = {
             "الأرضية"
           ],
           "a": 2,
-          "e": "ceiling سقف الغرفة من الداخل."
+          "e": "⁦ceiling⁩ سقف الغرفة من الداخل."
         },
         {
           "m": 1,
@@ -109,13 +109,13 @@ window.PAPERS['g6-english-u3-t1'] = {
           "m": 1,
           "q": "كيف نسأل عن مكان المحل بأدب؟",
           "o": [
-            "Where shoe shop?",
-            "Tell me where is shoe shop.",
-            "Shoe shop where?",
-            "Can you tell me where the shoe shop is, please?"
+            "⁦Where shoe shop?⁩",
+            "⁦Tell me where is shoe shop.⁩",
+            "⁦Shoe shop where?⁩",
+            "⁦Can you tell me where the shoe shop is, please?⁩"
           ],
           "a": 3,
-          "e": "من الحوار: Can you tell me where the shoe shop is, please?"
+          "e": "من الحوار: ⁦Can you tell me where the shoe shop is, please⁩?"
         },
         {
           "m": 1,
@@ -143,27 +143,27 @@ window.PAPERS['g6-english-u3-t1'] = {
         },
         {
           "m": 1,
-          "q": "أي مكان نشاهد فيه المباريات؟",
+          "q": "ما الذي نصنعه في مشروع الوحدة ٣؟",
           "o": [
-            "harbour",
-            "stadium",
-            "palace",
-            "factory"
+            "رسالة إلى صديق",
+            "كتيّبًا سياحيًا عن مدينة قديمة",
+            "مخططًا عنكبوتيًا",
+            "كتابًا مصغّرًا عن الهوايات"
           ],
           "a": 1,
-          "e": "stadium ملعب."
+          "e": "المشروع كتيّب سياحي (⁦tourist brochure⁩) عن مدينة قديمة."
         },
         {
           "m": 1,
-          "q": "أي مكان لا يحب أحد البقاء فيه حسب الحوار؟",
+          "q": "أي مكان نشاهد فيه المباريات؟",
           "o": [
-            "الملعب",
-            "المستشفى",
-            "القصر",
-            "الميناء"
+            "⁦palace⁩",
+            "⁦stadium⁩",
+            "⁦harbour⁩",
+            "⁦factory⁩"
           ],
           "a": 1,
-          "e": "I wasn't happy at that time… I wanted to go home."
+          "e": "⁦stadium⁩ ملعب."
         }
       ]
     },
@@ -173,45 +173,45 @@ window.PAPERS['g6-english-u3-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "We walk on the ... of the room.   ( ceiling / floor / roof / wall )",
+          "q": "⁦We walk on the ... of the room.   ( ceiling / floor / roof / wall )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "floor"
+              "t": "⁦floor⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "We went up the ... to the first floor.   ( lift / stairs / corridor / exit )",
+          "q": "⁦We went up the ... to the first floor.   ( lift / stairs / corridor / exit )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "stairs"
+              "t": "⁦stairs⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "A ... is a very tall building in a city.   ( castle / skyscraper / harbour / stadium )",
+          "q": "⁦A ... is a very tall building in a city.   ( castle / skyscraper / harbour / stadium )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "skyscraper"
+              "t": "⁦skyscraper⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "The bus stop is ... the school, only fifty metres away.   ( opposite / near / between / behind )",
+          "q": "⁦The bus stop is ... the school, only fifty metres away.   ( opposite / near / between / behind )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "near"
+              "t": "⁦near⁩"
             }
           ]
         }
@@ -223,31 +223,31 @@ window.PAPERS['g6-english-u3-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "This is the man which helped me.",
+          "q": "⁦This is the man which helped me.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "This is the man who helped me."
+              "t": "⁦This is the man who helped me.⁩"
             },
             {
               "m": 1,
-              "t": "نستعمل who للأشخاص وwhich للأشياء"
+              "t": "نستعمل ⁦who⁩ للأشخاص و⁦which⁩ للأشياء"
             }
           ]
         },
         {
           "m": 3,
-          "q": "That is the house who I lived in.",
+          "q": "⁦That is the house who I lived in.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "That is the house where I lived. / That is the house which I lived in."
+              "t": "⁦That is the house where I lived. / That is the house which I lived in.⁩"
             },
             {
               "m": 1,
-              "t": "للمكان نستعمل where أو which مع حرف الجر"
+              "t": "للمكان نستعمل ⁦where⁩ أو ⁦which⁩ مع حرف الجر"
             }
           ]
         }
@@ -264,11 +264,11 @@ window.PAPERS['g6-english-u3-t1'] = {
           "points": [
             {
               "m": 1,
-              "t": "جملة تحدد المكان وموقعه، مثل: Last year I visited Nizwa."
+              "t": "جملة تحدد المكان وموقعه، مثل⁦: Last year I visited Nizwa.⁩"
             },
             {
               "m": 2,
-              "t": "جملة تصف ما رأيته بجملة سليمة، مثل: I saw the old fort and the market."
+              "t": "جملة تصف ما رأيته بجملة سليمة، مثل⁦: I saw the old fort and the market.⁩"
             },
             {
               "m": 1,

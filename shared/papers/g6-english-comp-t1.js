@@ -23,63 +23,63 @@ window.PAPERS['g6-english-comp-t1'] = {
       "items": [
         {
           "m": 1,
-          "q": "أي فعل يوضع قبل ⁦board games⁩؟",
+          "q": "أي فعل يوضع قبل ⁦photography⁩؟",
           "o": [
-            "make",
-            "do",
-            "play",
-            "go"
+            "⁦make⁩",
+            "⁦do⁩",
+            "⁦go⁩",
+            "⁦play⁩"
           ],
-          "a": 2,
-          "e": "نقول ⁦play board games⁩ لأن ⁦play⁩ تأتي مع الألعاب."
+          "a": 1,
+          "e": "نقول ⁦do photography⁩."
         },
         {
           "m": 1,
-          "q": "أي سؤال عن شيء يحدث الآن؟",
+          "q": "⁦«What are you doing?» — «I ___ the WOW! Quiz.»⁩",
           "o": [
-            "What are you doing?",
-            "Where do you live?",
-            "How old are you?",
-            "What do you do?"
+            "⁦reads⁩",
+            "⁦am reading⁩",
+            "⁦reading⁩",
+            "⁦read⁩"
           ],
-          "a": 0,
-          "e": "⁦What are you doing⁩? للسؤال عن الحدث الجاري."
+          "a": 1,
+          "e": "الحدث يجري الآن، فنستعمل المضارع المستمر."
         },
         {
           "m": 1,
-          "q": "«⁦Sara⁩ ... ⁦volleyball every day⁩.» أي صيغة صحيحة؟",
+          "q": "⁦«⁦Sara⁩ ... ⁦volleyball every day⁩.»⁩ أي صيغة صحيحة؟",
           "o": [
-            "play",
-            "plays",
-            "is playing",
-            "played"
+            "⁦play⁩",
+            "⁦plays⁩",
+            "⁦is playing⁩",
+            "⁦played⁩"
           ],
           "a": 1,
           "e": "⁦every day⁩ تدل على عادة، فنستعمل المضارع البسيط مع ⁦s⁩ للفاعل المفرد."
         },
         {
           "m": 1,
-          "q": "في قصة ⁦Book club⁩، ماذا تحكي الصور؟",
+          "q": "في القصة المصوّرة، من يحكي القصة عادة؟",
           "o": [
-            "الأرقام",
-            "الأحداث",
-            "القواعد",
-            "المفردات"
+            "المعلّم",
+            "الشخصيات كلها",
+            "الراوي",
+            "الصور فقط"
           ],
-          "a": 1,
-          "e": "الصور في القصة المصوّرة تحكي الأحداث، والنص يشرحها."
+          "a": 2,
+          "e": "Usually, there is only a narrator."
         },
         {
           "m": 1,
-          "q": "أي عبارة صحيحة مع ⁦puzzles⁩؟",
+          "q": "⁦«I ___ models with wood.»⁩",
           "o": [
-            "do puzzles",
-            "make puzzles",
-            "go puzzles",
-            "play puzzles"
+            "⁦go⁩",
+            "⁦play⁩",
+            "⁦make⁩",
+            "⁦do⁩"
           ],
-          "a": 0,
-          "e": "do puzzles."
+          "a": 2,
+          "e": "make models."
         },
         {
           "m": 1,
@@ -97,10 +97,10 @@ window.PAPERS['g6-english-comp-t1'] = {
           "m": 1,
           "q": "ما الرد المهذّب على اقتراح لا نريده؟",
           "o": [
-            "Never.",
-            "No!",
-            "Stop.",
-            "I'd rather not, thanks."
+            "⁦Never.⁩",
+            "⁦No!⁩",
+            "⁦Stop.⁩",
+            "⁦I'd rather not, thanks.⁩"
           ],
           "a": 3,
           "e": "⁦I'd rather not, thanks⁩. رفض مهذّب."
@@ -121,97 +121,97 @@ window.PAPERS['g6-english-comp-t1'] = {
           "m": 1,
           "q": "أي أداة استفهام للسؤال عن السبب؟",
           "o": [
-            "where",
-            "when",
-            "why",
-            "who"
+            "⁦where⁩",
+            "⁦when⁩",
+            "⁦why⁩",
+            "⁦who⁩"
           ],
           "a": 2,
           "e": "⁦why⁩ للسؤال عن السبب."
         },
         {
           "m": 1,
-          "q": "ما الذي نصنعه في مشروع الوحدة ١؟",
+          "q": "أي عبارة نستعملها لوصف نشاط شائع في عُمان؟",
           "o": [
-            "ملصق عن الأجهزة",
-            "كتيّب عن مدينة قديمة",
-            "دليل إلى متحف",
-            "كتب مصغّرة عن أنشطة وقت الفراغ"
+            "⁦Today you can see …⁩",
+            "⁦In Oman, … is very popular.⁩",
+            "⁦You can use … to help you …⁩",
+            "⁦The most important buildings are …⁩"
+          ],
+          "a": 1,
+          "e": "عبارة ⁦In Oman⁩, … ⁦is very popular⁩ من عبارات كتابة الكتب المصغّرة."
+        },
+        {
+          "m": 1,
+          "q": "أي معلومات نبحث عنها عن المدينة القديمة؟",
+          "o": [
+            "سعر التذاكر فقط",
+            "عدد سكانها الآن",
+            "اسم الفندق",
+            "عمرها وأهم مبانيها وما نراه فيها اليوم"
           ],
           "a": 3,
-          "e": "المشروع مكتبة صفية من كتب مصغّرة عن أنشطة وقت الفراغ الشائعة."
+          "e": "نبحث عن العمر وأهم المباني وما يمكن رؤيته اليوم."
         },
         {
           "m": 1,
-          "q": "ما الذي نصنعه في مشروع الوحدة ٣؟",
+          "q": "أي فعل يوضع قبل ⁦models⁩؟",
           "o": [
-            "كتابًا مصغّرًا عن الهوايات",
-            "رسالة إلى صديق",
-            "كتيّبًا سياحيًا عن مدينة قديمة",
-            "مخططًا عنكبوتيًا"
+            "⁦make⁩",
+            "⁦go⁩",
+            "⁦play⁩",
+            "⁦do⁩"
           ],
-          "a": 2,
-          "e": "المشروع كتيّب سياحي (⁦tourist brochure⁩) عن مدينة قديمة."
+          "a": 0,
+          "e": "نقول ⁦make models⁩."
         },
         {
           "m": 1,
-          "q": "أي فعل يوضع قبل ⁦gardening⁩؟",
+          "q": "أي سؤال عن شيء يحدث الآن؟",
           "o": [
-            "make",
-            "do",
-            "go",
-            "play"
+            "⁦What are you doing?⁩",
+            "⁦What do you do?⁩",
+            "⁦How old are you?⁩",
+            "⁦Where do you live?⁩"
           ],
-          "a": 2,
-          "e": "نقول ⁦go gardening⁩ لأن ⁦go⁩ تأتي مع النشاط المنتهي بـ-⁦ing⁩."
+          "a": 0,
+          "e": "⁦What are you doing⁩? للسؤال عن الحدث الجاري."
         },
         {
           "m": 1,
-          "q": "ماذا تعني «⁦Do you really do all those sports⁩?»؟",
+          "q": "⁦«⁦He⁩ ... ⁦a helmet now⁩.»⁩ أي صيغة صحيحة؟",
           "o": [
-            "متى تمارس الرياضة؟",
-            "هل تحب الرياضة؟",
-            "أين تمارس الرياضة؟",
-            "هل تمارس كل تلك الرياضات فعلًا؟"
-          ],
-          "a": 3,
-          "e": "سؤال عن حقيقة ممارسته لكل تلك الرياضات."
-        },
-        {
-          "m": 1,
-          "q": "«⁦He⁩ ... ⁦a helmet now⁩.» أي صيغة صحيحة؟",
-          "o": [
-            "is wearing",
-            "wear",
-            "wore",
-            "wears"
+            "⁦is wearing⁩",
+            "⁦wear⁩",
+            "⁦wore⁩",
+            "⁦wears⁩"
           ],
           "a": 0,
           "e": "⁦now⁩ تدل على ما يحدث الآن، فنستعمل المضارع المستمر."
         },
         {
           "m": 1,
-          "q": "في القصة المصوّرة، من يحكي القصة عادة؟",
+          "q": "ماذا تفعل الصور في القصة المصوّرة؟",
           "o": [
-            "الصور فقط",
-            "المعلّم",
-            "الراوي",
-            "الشخصيات كلها"
+            "تحكي القصة",
+            "لا شيء",
+            "تعطي الأرقام",
+            "تعطي القواعد"
           ],
-          "a": 2,
-          "e": "Usually, there is only a narrator."
+          "a": 0,
+          "e": "Pictures tell the story."
         },
         {
           "m": 1,
-          "q": "«I ___ models with wood.»",
+          "q": "أي نشاط يبدأ بـ ⁦play⁩؟",
           "o": [
-            "go",
-            "do",
-            "play",
-            "make"
+            "⁦gardening⁩",
+            "⁦photography⁩",
+            "⁦board games⁩",
+            "⁦models⁩"
           ],
-          "a": 3,
-          "e": "make models."
+          "a": 2,
+          "e": "play board games."
         },
         {
           "m": 1,
@@ -227,11 +227,11 @@ window.PAPERS['g6-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "«⁦How about⁩ ...?» يأتي بعدها:",
+          "q": "⁦«⁦How about⁩ ...?»⁩ يأتي بعدها:",
           "o": [
-            "⁦to⁩ + فعل",
+            "⁦⁦to⁩ +⁩ فعل",
             "فعل في الماضي",
-            "اسم أو فعل بـ-⁦ing⁩",
+            "اسم أو فعل بـ⁦-⁦ing⁩⁩",
             "فعل مجرّد"
           ],
           "a": 2,
@@ -251,7 +251,7 @@ window.PAPERS['g6-english-comp-t1'] = {
         },
         {
           "m": 1,
-          "q": "ماذا تعني «⁦What is your biggest model⁩?»؟",
+          "q": "ماذا تعني ⁦«⁦What is your biggest model⁩?»⁩؟",
           "o": [
             "لماذا صنعته؟",
             "من ساعدك؟",
@@ -269,56 +269,56 @@ window.PAPERS['g6-english-comp-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "My sister ... swimming every week.   ( go / goes / going / went )",
+          "q": "⁦My sister ... swimming every week.   ( go / goes / going / went )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "goes"
+              "t": "⁦goes⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "They ... wear a uniform last year.   ( have to / had to / has to / having to )",
+          "q": "⁦They ... wear a uniform last year.   ( have to / had to / has to / having to )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "had to"
+              "t": "⁦had to⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "This is the shop ... sells phones.   ( who / which / where / when )",
+          "q": "⁦This is the shop ... sells phones.   ( who / which / where / when )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "which"
+              "t": "⁦which⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "The ... of the building is painted white.   ( floor / wall / roof / ceiling )",
+          "q": "⁦The ... of the building is painted white.   ( floor / wall / roof / ceiling )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "wall"
+              "t": "⁦wall⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "I ... a message to my friend yesterday.   ( send / sends / sent / sending )",
+          "q": "⁦I ... a message to my friend yesterday.   ( send / sends / sent / sending )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "sent"
+              "t": "⁦sent⁩"
             }
           ]
         }
@@ -330,31 +330,31 @@ window.PAPERS['g6-english-comp-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "She is wanting a new phone.",
+          "q": "⁦She is wanting a new phone.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "She wants a new phone."
+              "t": "⁦She wants a new phone.⁩"
             },
             {
               "m": 1,
-              "t": "want فعل حالة لا يُستعمل في المضارع المستمر"
+              "t": "⁦want⁩ فعل حالة لا يُستعمل في المضارع المستمر"
             }
           ]
         },
         {
           "m": 3,
-          "q": "The book who I read was good.",
+          "q": "⁦The book who I read was good.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "The book which I read was good."
+              "t": "⁦The book which I read was good.⁩"
             },
             {
               "m": 1,
-              "t": "نستعمل which للأشياء"
+              "t": "نستعمل ⁦which⁩ للأشياء"
             }
           ]
         }
@@ -379,7 +379,7 @@ window.PAPERS['g6-english-comp-t1'] = {
             },
             {
               "m": 1,
-              "t": "جملة ختامية مع حرف مكان مثل near أو opposite أو next to"
+              "t": "جملة ختامية مع حرف مكان مثل ⁦near⁩ أو ⁦opposite⁩ أو ⁦next to⁩"
             }
           ]
         }

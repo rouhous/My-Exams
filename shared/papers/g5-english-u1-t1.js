@@ -25,10 +25,10 @@ window.PAPERS['g5-english-u1-t1'] = {
           "m": 1,
           "q": "أي كلمة تعني «مؤدب»؟",
           "o": [
-            "untidy",
-            "polite",
-            "mean",
-            "rude"
+            "⁦untidy⁩",
+            "⁦polite⁩",
+            "⁦mean⁩",
+            "⁦rude⁩"
           ],
           "a": 1,
           "e": "polite مؤدب، و rude عكسها."
@@ -38,7 +38,7 @@ window.PAPERS['g5-english-u1-t1'] = {
           "q": "في القصة، من ساعد فاطمة على المسرح؟",
           "o": [
             "المعلّم",
-            "بو (Bo)",
+            "بو ⁦(Bo)⁩",
             "سامي",
             "القطة"
           ],
@@ -47,24 +47,24 @@ window.PAPERS['g5-english-u1-t1'] = {
         },
         {
           "m": 1,
-          "q": "Choose the correct sentence.",
+          "q": "⁦Choose the correct sentence.⁩",
           "o": [
-            "Sara is more tall than Ali.",
-            "Sara is tall than Ali.",
-            "Sara is tallest than Ali.",
-            "Sara is taller than Ali."
+            "⁦Sara is more tall than Ali.⁩",
+            "⁦Sara is tall than Ali.⁩",
+            "⁦Sara is tallest than Ali.⁩",
+            "⁦Sara is taller than Ali.⁩"
           ],
           "a": 3,
           "e": "المقارنة بين اثنين: taller than."
         },
         {
           "m": 1,
-          "q": "I'm good ___ swimming.",
+          "q": "⁦I'm good ___ swimming.⁩",
           "o": [
-            "on",
-            "in",
-            "at",
-            "to"
+            "⁦on⁩",
+            "⁦in⁩",
+            "⁦at⁩",
+            "⁦to⁩"
           ],
           "a": 2,
           "e": "good at + فعل + ing."
@@ -73,10 +73,10 @@ window.PAPERS['g5-english-u1-t1'] = {
           "m": 1,
           "q": "ماذا نقول عند الطلب بأدب؟",
           "o": [
-            "thank you",
-            "please",
-            "sorry",
-            "hello"
+            "⁦thank you⁩",
+            "⁦please⁩",
+            "⁦sorry⁩",
+            "⁦hello⁩"
           ],
           "a": 1,
           "e": "please هي «الكلمة السحرية» في الطلب."
@@ -85,10 +85,10 @@ window.PAPERS['g5-english-u1-t1'] = {
           "m": 1,
           "q": "أي عبارة من عبارات مشروع كتاب الآداب؟",
           "o": [
-            "In Oman, you must…",
-            "In Oman you is…",
-            "Must in Oman…",
-            "Oman must you…"
+            "⁦In Oman, you must…⁩",
+            "⁦In Oman you is…⁩",
+            "⁦Must in Oman…⁩",
+            "⁦Oman must you…⁩"
           ],
           "a": 0,
           "e": "من الكتاب: In Oman, you must…"
@@ -97,22 +97,22 @@ window.PAPERS['g5-english-u1-t1'] = {
           "m": 1,
           "q": "كيف نسأل عن طبع شخص؟",
           "o": [
-            "Who's he?",
-            "How old is he?",
-            "What's he like?",
-            "Where's he?"
+            "⁦Who's he?⁩",
+            "⁦How old is he?⁩",
+            "⁦What's he like?⁩",
+            "⁦Where's he?⁩"
           ],
           "a": 2,
           "e": "السؤال عن الطبع: What's he like?"
         },
         {
           "m": 1,
-          "q": "What kind of text is «Chief Inspector Fleming's report»؟",
+          "q": "⁦What kind of text is «Chief Inspector Fleming's report»⁩؟",
           "o": [
-            "a song",
-            "a report",
-            "a blog",
-            "a letter"
+            "⁦a song⁩",
+            "⁦a report⁩",
+            "⁦a blog⁩",
+            "⁦a letter⁩"
           ],
           "a": 1,
           "e": "العنوان نفسه يقول report، وهو تقرير شرطة."
@@ -121,10 +121,10 @@ window.PAPERS['g5-english-u1-t1'] = {
           "m": 1,
           "q": "أي كلمة تعني «كسول»؟",
           "o": [
-            "lazy",
-            "kind",
-            "hard-working",
-            "tidy"
+            "⁦lazy⁩",
+            "⁦kind⁩",
+            "⁦hard-working⁩",
+            "⁦tidy⁩"
           ],
           "a": 0,
           "e": "lazy كسول، وعكسها hard-working."
@@ -133,34 +133,34 @@ window.PAPERS['g5-english-u1-t1'] = {
           "m": 1,
           "q": "ما اسم القطة في القصة؟",
           "o": [
-            "Sara",
-            "Bo",
-            "Lottie",
-            "Fatma"
+            "⁦Sara⁩",
+            "⁦Bo⁩",
+            "⁦Lottie⁩",
+            "⁦Fatma⁩"
           ],
           "a": 2,
           "e": "القطة اسمها Lottie، وهي التي قطعت العرض."
         },
         {
           "m": 1,
-          "q": "The correct comparative of «good» is:",
+          "q": "⁦The correct comparative of «good» is:⁩",
           "o": [
-            "more good",
-            "gooder",
-            "best",
-            "better"
+            "⁦more good⁩",
+            "⁦gooder⁩",
+            "⁦best⁩",
+            "⁦better⁩"
           ],
           "a": 3,
           "e": "good ← better ← the best."
         },
         {
           "m": 1,
-          "q": "Which word means «يتهجّى»؟",
+          "q": "⁦Which word means «⁩يتهجّى»؟",
           "o": [
-            "count",
-            "fix",
-            "spell",
-            "throw"
+            "⁦count⁩",
+            "⁦fix⁩",
+            "⁦spell⁩",
+            "⁦throw⁩"
           ],
           "a": 2,
           "e": "spell يتهجّى."
@@ -173,45 +173,45 @@ window.PAPERS['g5-english-u1-t1'] = {
       "items": [
         {
           "m": 2,
-          "q": "Ali is ... than his brother.   ( tall / taller / tallest / more tall )",
+          "q": "⁦Ali is ... than his brother.   ( tall / taller / tallest / more tall )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "taller"
+              "t": "⁦taller⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "Huda is the ... girl in the class.   ( clever / cleverer / cleverest / more clever )",
+          "q": "⁦Huda is the ... girl in the class.   ( clever / cleverer / cleverest / more clever )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "cleverest"
+              "t": "⁦cleverest⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "I am good ... swimming.   ( at / in / on / of )",
+          "q": "⁦I am good ... swimming.   ( at / in / on / of )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "at"
+              "t": "⁦at⁩"
             }
           ]
         },
         {
           "m": 2,
-          "q": "You must ... thank you when someone helps you.   ( say / said / saying / says )",
+          "q": "⁦You must ... thank you when someone helps you.   ( say / said / saying / says )⁩",
           "lines": 1,
           "points": [
             {
               "m": 2,
-              "t": "say"
+              "t": "⁦say⁩"
             }
           ]
         }
@@ -223,31 +223,31 @@ window.PAPERS['g5-english-u1-t1'] = {
       "items": [
         {
           "m": 3,
-          "q": "He is more tall than me.",
+          "q": "⁦He is more tall than me.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "He is taller than me."
+              "t": "⁦He is taller than me.⁩"
             },
             {
               "m": 1,
-              "t": "الصفة القصيرة تأخذ er في المقارنة، ولا نستعمل more معها"
+              "t": "الصفة القصيرة تأخذ ⁦er⁩ في المقارنة، ولا نستعمل ⁦more⁩ معها"
             }
           ]
         },
         {
           "m": 3,
-          "q": "She is good in hockey.",
+          "q": "⁦She is good in hockey.⁩",
           "lines": 2,
           "points": [
             {
               "m": 2,
-              "t": "She is good at hockey."
+              "t": "⁦She is good at hockey.⁩"
             },
             {
               "m": 1,
-              "t": "نقول good at وليس good in"
+              "t": "نقول ⁦good at⁩ وليس ⁦good in⁩"
             }
           ]
         }
@@ -264,15 +264,15 @@ window.PAPERS['g5-english-u1-t1'] = {
           "points": [
             {
               "m": 1,
-              "t": "جملة تصف الشكل، مثل: My friend is tall and has black hair."
+              "t": "جملة تصف الشكل، مثل⁦: My friend is tall and has black hair.⁩"
             },
             {
               "m": 1,
-              "t": "جملة تصف الشخصية، مثل: He is kind and polite."
+              "t": "جملة تصف الشخصية، مثل⁦: He is kind and polite.⁩"
             },
             {
               "m": 2,
-              "t": "جملة عن مهارته بجملة سليمة، مثل: He is good at football."
+              "t": "جملة عن مهارته بجملة سليمة، مثل⁦: He is good at football.⁩"
             }
           ]
         }
