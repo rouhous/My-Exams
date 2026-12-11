@@ -53,7 +53,7 @@
     "القمر",
     "المدار"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u6-l1.webp"
+   "im": "shared/ill/g5-science-t2-u6-l1.webp"
   },
   {
    "t": "٦-٢ هل تتحرّك الشمس؟",
@@ -82,7 +82,7 @@
     "دورة كاملة",
     "تعاقب الليل والنهار"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u6-l3.webp"
+   "im": "shared/ill/g5-science-t2-u6-l3.webp"
   },
   {
    "t": "٦-٤ شروق الشمس وغروبها",
@@ -114,7 +114,7 @@
     "ميل المحور",
     "الفصول"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u6-l5.webp"
+   "im": "shared/ill/g5-science-t2-u6-l5.webp"
   },
   {
    "t": "٦-٦ استكشاف النظام الشمسي",

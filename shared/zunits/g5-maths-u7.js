@@ -13,7 +13,7 @@
   {
    "t": "7-1 الكتلة",
    "p": 46,
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-maths-u7-l1.webp",
+   "im": "shared/ill/g5-maths-u7-l1.webp",
    "fc": "رسم توضيحي لدرس 7-1 الكتلة",
    "b": [
     "الكتلة: مقدار المادة التي يحتويها الجسم.",

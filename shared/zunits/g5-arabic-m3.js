@@ -39,7 +39,7 @@
     "الحوت الكبير",
     "المهارة والعلم"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m3-l1.webp",
+   "im": "shared/ill/g5-arabic-m3-l1.webp",
    "cap": ["الإبحار يحتاج مهارة وعلمًا"],
    "fc": "الإبحار يحتاج مهارة وعلمًا"
   },
@@ -62,7 +62,7 @@
     "التدريب والتأهيل",
     "احترام المهن"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m3-l2.webp",
+   "im": "shared/ill/g5-arabic-m3-l2.webp",
    "cap": ["العمل اليدوي ليس عيبًا"],
    "fc": "العمل اليدوي ليس عيبًا"
   },
@@ -86,7 +86,7 @@
     "عزم الشباب",
     "الكسول والخمول"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m3-l3.webp",
+   "im": "shared/ill/g5-arabic-m3-l3.webp",
    "cap": ["العمل يُحيي الأمل"],
    "fc": "العمل يُحيي الأمل"
   }

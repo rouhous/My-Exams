@@ -37,7 +37,7 @@
     "الأصدقاء الجدد",
     "الأمل"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m1-l1.webp",
+   "im": "shared/ill/g5-arabic-m1-l1.webp",
    "cap": ["العام الجديد يبدأ بأمل ونظام وتعاون"],
    "fc": "العام الجديد يبدأ بأمل ونظام وتعاون"
   },
@@ -59,7 +59,7 @@
     "عمل الخير",
     "القدوة الحسنة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m1-l2.webp",
+   "im": "shared/ill/g5-arabic-m1-l2.webp",
    "cap": ["في الشدّة يظهر التعاون والتضامن"],
    "fc": "في الشدّة يظهر التعاون والتضامن"
   },
@@ -82,7 +82,7 @@
     "أوصلت الرسالة",
     "الندامة لا تُجدي"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m1-l3.webp",
+   "im": "shared/ill/g5-arabic-m1-l3.webp",
    "cap": ["الرسالة تصل: الشعر القصصي يحكي أحداثًا وشخصيات"],
    "fc": "الرسالة تصل: الشعر القصصي يحكي أحداثًا وشخصيات"
   }

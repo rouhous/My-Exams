@@ -37,7 +37,7 @@
     "الهوايات",
     "السلطان هيثم بن طارق"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m2-l1.webp",
+   "im": "shared/ill/g5-arabic-m2-l1.webp",
    "cap": ["النهضة تُبنى بالعلم والصحة والعمران"],
    "fc": "النهضة تُبنى بالعلم والصحة والعمران"
   },
@@ -60,7 +60,7 @@
     "التربية المشتركة",
     "شكر صانع المعروف"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m2-l2.webp",
+   "im": "shared/ill/g5-arabic-m2-l2.webp",
    "cap": ["القرية كلها تشارك في تربية الصغار"],
    "fc": "القرية كلها تشارك في تربية الصغار"
   },
@@ -82,7 +82,7 @@
     "الاقتباس القرآني",
     "عُمان الأم"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m2-l3.webp",
+   "im": "shared/ill/g5-arabic-m2-l3.webp",
    "cap": ["عُمان سبّاقة إلى الخير والهدى"],
    "fc": "عُمان سبّاقة إلى الخير والهدى"
   }

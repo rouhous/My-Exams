@@ -46,7 +46,7 @@
     "الجسم المضيء",
     "الضوء المنعكس"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u4-l1.webp"
+   "im": "shared/ill/g5-science-t2-u4-l1.webp"
   },
   {
    "t": "٤-٢ المرايا",
@@ -64,7 +64,7 @@
     "المرآة المحدبة",
     "الصورة المنعكسة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u4-l2.webp"
+   "im": "shared/ill/g5-science-t2-u4-l2.webp"
   },
   {
    "t": "٤-٣ رؤية ما خلفك",
@@ -111,7 +111,7 @@
     "العمود المقام",
     "خطوط مستقيمة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u4-l5.webp"
+   "im": "shared/ill/g5-science-t2-u4-l5.webp"
   },
   {
    "t": "٤-٦ تحقّق من تقدّمك",

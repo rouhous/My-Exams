@@ -52,7 +52,7 @@
     "جسم معتم",
     "الظل"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u5-l1.webp"
+   "im": "shared/ill/g5-science-t2-u5-l1.webp"
   },
   {
    "t": "٥-٢ ما المواد التي تسمح بمرور الضوء؟",
@@ -99,7 +99,7 @@
     "مصدر الضوء",
     "المسافة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-science-t2-u5-l4.webp"
+   "im": "shared/ill/g5-science-t2-u5-l4.webp"
   },
   {
    "t": "٥-٥ استقصاء أطوال الظل",

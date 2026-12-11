@@ -4,13 +4,13 @@
 })();
 
 ;(function(){var S=(ZUNITS["5"]||{})["التربية الإسلامية"];if(!S)return;var U=null,i;for(i=0;i<S.units.length;i++){if(S.units[i].u===1){U=S.units[i];break}}if(!U)return;
-U.sum[0].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l1.webp";
-U.sum[1].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l2.webp";
-U.sum[2].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l3.webp";
-U.sum[3].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l4.webp";
-U.sum[4].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l5.webp";
-U.sum[5].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l6.webp";
-U.sum[6].im="https://rouhous.github.io/My-Exams/shared/ill/g5-islamic-u1-l7.webp";
+U.sum[0].im="shared/ill/g5-islamic-u1-l1.webp";
+U.sum[1].im="shared/ill/g5-islamic-u1-l2.webp";
+U.sum[2].im="shared/ill/g5-islamic-u1-l3.webp";
+U.sum[3].im="shared/ill/g5-islamic-u1-l4.webp";
+U.sum[4].im="shared/ill/g5-islamic-u1-l5.webp";
+U.sum[5].im="shared/ill/g5-islamic-u1-l6.webp";
+U.sum[6].im="shared/ill/g5-islamic-u1-l7.webp";
 })();
 
 ;(function(){var S=(ZUNITS["5"]||{})["التربية الإسلامية"];if(!S)return;var U=null,i;for(i=0;i<S.units.length;i++){if(S.units[i].u===1){U=S.units[i];break}}if(!U)return;

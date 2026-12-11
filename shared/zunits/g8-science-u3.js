@@ -65,7 +65,7 @@ S.units.push({
   {
    "t": "3-4 كيف ينكسر الضوء؟",
    "p": 63,
-   "im":"https://rouhous.github.io/My-Exams/shared/ill/g8-science-u3-l4.webp",
+   "im":"shared/ill/g8-science-u3-l4.webp",
    "s": "الضوء ينحرف عند انتقاله من وسط إلى آخر، وهذا هو الانكسار.",
    "b": [
     "الانكسار هو انحراف مسار الضوء عند انتقاله من وسط شفاف إلى وسط آخر.",
@@ -81,7 +81,7 @@ S.units.push({
   {
    "t": "3-5 طيف الضوء الأبيض",
    "p": 65,
-   "im":"https://rouhous.github.io/My-Exams/shared/ill/g8-science-u3-l5.webp",
+   "im":"shared/ill/g8-science-u3-l5.webp",
    "s": "الضوء الأبيض مزيج من ألوان الطيف، والمنشور يفصل بينها.",
    "b": [
     "يتكوّن قوس المطر عندما تمطر السماء وتسطّع الشمس في الوقت نفسه.",

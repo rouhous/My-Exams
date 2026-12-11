@@ -77,7 +77,7 @@ S.units.push({
   {
    "t": "6-5 عزم دوران القوّة",
    "p": 111,
-   "im":"https://rouhous.github.io/My-Exams/shared/ill/g8-science-u6-l5.webp",
+   "im":"shared/ill/g8-science-u6-l5.webp",
    "s": "عزم القوّة أثر تدويري للقوّة حول محور، ويعتمد على القوّة والمسافة.",
    "b": [
     "عند دفع مفك البراغي تدور القوّة على طول ذراع المفك.",

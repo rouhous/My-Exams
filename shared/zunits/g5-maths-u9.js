@@ -17,7 +17,7 @@
   {
    "t": "9-1 المساحة (١)",
    "p": 52,
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-maths-u9-l1.webp",
+   "im": "shared/ill/g5-maths-u9-l1.webp",
    "fc": "رسم توضيحي لدرس 9-1 المساحة (١)",
    "b": [
     "المساحة: عدد الوحدات المربعة التي تغطي سطحًا.",
@@ -36,7 +36,7 @@
   {
    "t": "9-2 المحيط (١)",
    "p": 54,
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-maths-u9-l2.webp",
+   "im": "shared/ill/g5-maths-u9-l2.webp",
    "fc": "رسم توضيحي لدرس 9-2 المحيط (١)",
    "b": [
     "المحيط: طول الخط الذي يحيط بالشكل، أي مجموع أطوال أضلاعه.",

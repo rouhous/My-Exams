@@ -17,7 +17,7 @@
   {
    "t": "8-1 قراءة الوقت",
    "p": 48,
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-maths-u8-l1.webp",
+   "im": "shared/ill/g5-maths-u8-l1.webp",
    "fc": "رسم توضيحي لدرس 8-1 قراءة الوقت",
    "b": [
     "نظام ١٢ ساعة يقسم اليوم إلى فترتين كل فترة ١٢ ساعة: صباحًا ومساءً.",
@@ -36,7 +36,7 @@
   {
    "t": "8-2 الجداول الزمنية",
    "p": 50,
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-maths-u8-l2.webp",
+   "im": "shared/ill/g5-maths-u8-l2.webp",
    "fc": "رسم توضيحي لدرس 8-2 الجداول الزمنية",
    "b": [
     "الجدول الزمني يوضح أوقات الوصول والانتقال بين المحطات.",

@@ -63,7 +63,7 @@
     "همزة الوصل",
     "همزة القطع"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l1.webp",
+   "im": "shared/ill/g5-arabic-m4-l1.webp",
    "cap": ["المعرب يتغيّر آخره، والمبني يلزم حالًا واحدة"],
    "fc": "المعرب يتغيّر آخره، والمبني يلزم حالًا واحدة"
   },
@@ -84,7 +84,7 @@
     "الخبر",
     "مرفوع"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l2.webp",
+   "im": "shared/ill/g5-arabic-m4-l2.webp",
    "cap": ["المبتدأ والخبر مرفوعان"],
    "fc": "المبتدأ والخبر مرفوعان"
   },
@@ -103,7 +103,7 @@
     "المبني",
     "المبتدأ والخبر"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l3.webp",
+   "im": "shared/ill/g5-arabic-m4-l3.webp",
    "cap": ["مراجعة: علامة صحيحة بعد كل تدريب"],
    "fc": "مراجعة: علامة صحيحة بعد كل تدريب"
   },
@@ -125,7 +125,7 @@
     "همزة ابن",
     "راشد بن عُميرة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l4.webp",
+   "im": "shared/ill/g5-arabic-m4-l4.webp",
    "cap": ["الفاعل: من قام بالفعل"],
    "fc": "الفاعل: من قام بالفعل"
   },
@@ -146,7 +146,7 @@
     "المفعول به",
     "منصوب بالفتحة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l5.webp",
+   "im": "shared/ill/g5-arabic-m4-l5.webp",
    "cap": ["المفعول به: من وقع عليه الفعل"],
    "fc": "المفعول به: من وقع عليه الفعل"
   },
@@ -165,7 +165,7 @@
     "المفعول به",
     "الوصف"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l6.webp",
+   "im": "shared/ill/g5-arabic-m4-l6.webp",
    "cap": ["الفاعل مرفوع والمفعول به منصوب"],
    "fc": "الفاعل مرفوع والمفعول به منصوب"
   },
@@ -189,7 +189,7 @@
     "الفاصلة",
     "علامات الترقيم"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l7.webp",
+   "im": "shared/ill/g5-arabic-m4-l7.webp",
    "cap": ["حرف الجر يجرّ الاسم بعده بالكسرة"],
    "fc": "حرف الجر يجرّ الاسم بعده بالكسرة"
   },
@@ -211,7 +211,7 @@
     "الاسم المجرور",
     "الفاصلة"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l8.webp",
+   "im": "shared/ill/g5-arabic-m4-l8.webp",
    "cap": ["شبه الجملة لا يتمّم المعنى وحدها"],
    "fc": "شبه الجملة لا يتمّم المعنى وحدها"
   },
@@ -230,7 +230,7 @@
     "الفاصلة",
     "النص الحواري"
    ],
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-arabic-m4-l9.webp",
+   "im": "shared/ill/g5-arabic-m4-l9.webp",
    "cap": ["الحوار في النص السردي يحتاج ترقيمًا واضحًا"],
    "fc": "الحوار في النص السردي يحتاج ترقيمًا واضحًا"
   }

@@ -13,7 +13,7 @@
   {
    "t": "14-1 الضرب والقسمة",
    "p": 74,
-   "im": "https://rouhous.github.io/My-Exams/shared/ill/g5-maths-u14-l1.webp",
+   "im": "shared/ill/g5-maths-u14-l1.webp",
    "fc": "رسم توضيحي لدرس 14-1 الضرب والقسمة",
    "b": [
     "نستعمل الضرب والقسمة لحل مسائل الحياة اليومية.",
