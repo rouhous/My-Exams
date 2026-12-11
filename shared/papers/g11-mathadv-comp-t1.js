@@ -13,7 +13,7 @@ window.PAPERS['g11-mathadv-comp-t1'] = {
  "totalMarks": 60,
  "timeMinutes": 150,
  "timeAr": "ساعتان ونصف",
- "pages": 6,
+ "pages": 7,
  "sections": [
   {
    "title": "أولاً: الأسئلة الموضوعية",
