@@ -11,10 +11,16 @@
     aiNote: 'اختياري. عند الموافقة يُرسل نص كتابتك وموضوع المهمة ونوعها وصفك إلى خدمة الذكاء الاصطناعي (Groq) للتصحيح، وقد تحتفظ به حتى 30 يومًا لأغراض الأمان. لا تكتب اسمك أو عنوانك أو رقم هاتفك. يمكنك تغيير الاختيار في أي وقت من الإعدادات.',
     priv: 'أوافق على سياسة الخصوصية لهذا الموقع',
     go: 'متابعة',
+    on: 'تم تفعيل التصحيح بالذكاء الاصطناعي على هذا الجهاز.',
     off: 'التصحيح بالذكاء الاصطناعي متوقف.',
     offLink: 'لتفعيله اضغط هنا.',
     note: 'تقدير تدريبي وليس تقييمًا رسميًا. عند الموافقة يُرسل نص كتابتك وموضوع المهمة ونوعها وصفك إلى خدمة الذكاء الاصطناعي (Groq) للتصحيح والملاحظات. لا تكتب اسمك أو عنوانك أو رقم هاتفك.',
     oneTest: 'فعّل التصحيح لهذا الاختبار فقط',
+    ask: 'لتصحيح كتابتك بالذكاء الاصطناعي يُرسل نص كتابتك وموضوع المهمة ونوعها وصفك إلى خدمة الذكاء الاصطناعي (Groq) للتصحيح. هل توافق؟',
+    yes: 'أوافق',
+    no: 'لا، ليس الآن',
+    foot: 'باستخدامك هذا الموقع فإنك توافق على ',
+    footLink: 'سياسة الخصوصية',
     settings: 'الإعدادات',
     aiRow: 'تصحيح الكتابة بالذكاء الاصطناعي',
     privRow: 'سياسة الخصوصية'
@@ -42,6 +48,12 @@
     '.mexc-go:disabled{opacity:.5}',
     '.mexc-off{margin:8px 0 4px;padding:8px 10px;border:1px solid #e6c98a;border-radius:8px;background:#fff8e3;color:#7a5514;font:13px/1.5 system-ui,sans-serif}',
     '.mexc-off a{color:#0b6348;font-weight:700;cursor:pointer;text-decoration:underline}',
+    '.mexc-inline-yes,.mexc-inline-no{margin:4px 4px 0 0;padding:7px 12px;border-radius:8px;font:700 13px system-ui,sans-serif;cursor:pointer}',
+    '.mexc-inline-yes{border:1px solid #0b6348;background:#0b6348;color:#fff}',
+    '.mexc-inline-no{border:1px solid #cfe3dd;background:#fff;color:#1c3a3f}',
+    '.mexc-foot{max-width:900px;margin:18px auto 26px;padding:0 14px;text-align:center;font:12.5px/1.7 system-ui,Tahoma,sans-serif;color:#5c6f68;direction:rtl}',
+    '.mexc-foot a{color:#0b6348}',
+    '@media print{.mexc-foot{display:none}}',
     '.mexc-one{display:inline-block;margin:6px 0 0;padding:8px 12px;border:1px solid #0b6348;border-radius:9px;background:#fff;color:#0b6348;font:700 13px system-ui,sans-serif;cursor:pointer}'
   ].join('');
   function injectStyle() {
@@ -80,18 +92,37 @@
     d.querySelectorAll('.mai-note').forEach(function (el) { if (el.textContent !== TXT.note) el.textContent = TXT.note; });
   }
 
-  /* Called by the paper page: builds the off-state block for a writing box. */
-  function offBlock() {
+  /* Inline consent, asked at the moment a pupil first asks for the AI review of a written
+     answer. Nothing is sent until they press أوافق here. */
+  function inlineAsk(onYes) {
     var box = d.createElement('div'); box.className = 'mexc-off'; box.setAttribute('data-mex-ai-off', '');
-    box.innerHTML = TXT.off + ' <a role="button" tabindex="0">' + TXT.offLink + '</a>';
-    box.querySelector('a').addEventListener('click', function () { showScreen(true); });
+    box.innerHTML = '<span class="mexc-ask-txt">' + TXT.ask + '</span> ' +
+      '<button type="button" class="mexc-inline-yes">' + TXT.yes + '</button> ' +
+      '<button type="button" class="mexc-inline-no">' + TXT.no + '</button>';
+    box.querySelector('.mexc-inline-yes').addEventListener('click', function () {
+      setAi(true);
+      box.innerHTML = TXT.on;
+      if (onYes) onYes();
+    });
+    box.querySelector('.mexc-inline-no').addEventListener('click', function () { box.innerHTML = TXT.off; });
     return box;
+  }
+
+  /* Kept for callers that want the same block without a callback. */
+  function offBlock() { return inlineAsk(null); }
+
+  /* A quiet footer line: the policy is readable, and reading is never gated. */
+  function footLine() {
+    if (d.getElementById('mexc-foot')) return;
+    var p = d.createElement('p'); p.id = 'mexc-foot'; p.className = 'mexc-foot'; p.dir = 'rtl';
+    p.innerHTML = TXT.foot + '<a href="' + PRIVACY + '" target="_blank" rel="noopener">' + TXT.footLink + '</a>';
+    (d.body || d.documentElement).appendChild(p);
   }
 
   function boot() {
     injectStyle();
-    if (!accepted()) showScreen();
     paint();
+    footLine();
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', boot); else boot();
 
@@ -104,7 +135,7 @@
 
   w.MexConsent = {
     aiOn: aiOn, accepted: accepted, setAi: setAi, setPriv: setPriv,
-    open: function () { showScreen(true); }, paint: paint, offBlock: offBlock, TXT: TXT, KEY: KEY
+    open: function () { showScreen(true); }, paint: paint, offBlock: offBlock, inlineAsk: inlineAsk, TXT: TXT, KEY: KEY
   };
 
   /* Hard stop at the send: no writing text leaves the device while the AI consent is off,

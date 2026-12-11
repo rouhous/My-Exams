@@ -215,7 +215,7 @@ function mount(){
   panel.append(button,status,result);
   const wb=ta.closest(".wbox");if(wb&&wb.parentElement){wb.insertAdjacentElement("afterend",panel)}else{ta.insertAdjacentElement("afterend",panel)}
   const cons=w.MexConsent;
-  const gate=()=>{const on=!!(cons&&cons.aiOn());button.hidden=!on;status.hidden=!on;const old=panel.querySelector(".mexc-off");if(on){if(old)old.remove();return;}if(!old&&cons&&cons.offBlock){panel.appendChild(cons.offBlock());}};
+  const gate=()=>{const on=!!(cons&&cons.aiOn());button.hidden=!on;status.hidden=!on;const old=panel.querySelector(".mexc-off");if(on){if(old)old.remove();return;}if(!old&&cons&&cons.inlineAsk){panel.appendChild(cons.inlineAsk(gate));}};
   gate();if(cons&&cons.paint)cons.paint();
 
   button.addEventListener("click",async()=>{
