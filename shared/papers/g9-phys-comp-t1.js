@@ -16,7 +16,7 @@ window.PAPERS['g9-phys-comp-t1'] = {
   totalMarks: 40,
   timeMinutes: 90,
   timeAr: 'ساعة ونصف',
-  pages: 8,
+  pages: 7,
   sections: [
     {
       title: 'أجب عن جميع الأسئلة الآتية:',
