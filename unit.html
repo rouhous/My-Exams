@@ -119,7 +119,7 @@ if(g===5||g===6){
  var rows=[];
  if((lunit.sum||[]).length){lunit.sum.forEach(function(s,i){rows.push({t:s.t,p:s.p,i:i})});}
  else{(lunit.lessons||[]).forEach(function(l,i){rows.push({t:l[0],p:l[1],i:i})});}
- document.title=(lunit.t||'الوحدة')+' | جاهز للاختبارات';
+ document.title=LP.ui(lunit.t||'الوحدة')+' | جاهز للاختبارات';
  var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a><i>›</i><a href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+term+'">'+esc(n)+'</a></div>';
  o+='<h1 class="lp-h1">'+esc(LP.unitTitle(lunit))+'</h1>';
  o+='<p class="lp-sub">'+LP.ar(rows.length)+' دروس'+(rows.length&&rows[0].p?' · تبدأ من ص '+LP.ar(rows[0].p):'')+' · '+esc(n)+'</p>';
