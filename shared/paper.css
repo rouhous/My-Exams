@@ -188,3 +188,9 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g6-science-comp-t1 .cover{padding-bottom:8px;margin-bottom:10px}
   body.pid-g6-science-comp-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}
 }
+
+/* ===== g11-env-comp-t1: keep the cover marks table on page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-env-comp-t1 .cvmarks th,body.pid-g11-env-comp-t1 .cvmarks td{padding:1px 4px;line-height:1.35}
+  body.pid-g11-env-comp-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}
+}
