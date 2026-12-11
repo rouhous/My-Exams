@@ -60,12 +60,12 @@
     o+='<div class="concept-unit-list">';
     units.forEach(function(unit,ui){
      var lessons=lessonsFor(unit),unitImg='';for(var k=0;k<lessons.length&&!unitImg;k++)unitImg=lessonImage(subject,unit,lessons[k]);
-     o+='<section class="concept-unit-card"><a class="concept-unit-head" href="'+hrefUnit(subject,unit)+'">'+img(unitImg,'concept-unit-image')+'<span class="concept-unit-name">'+esc(LP,unit.t||'')+'</span><span class="concept-unit-meta">'+LP.ar(lessons.length)+' '+LP.lessons(lessons.length)+' <i>↗</i></span></a>';
+     o+='<section class="concept-unit-card"><a class="concept-unit-head" href="'+hrefUnit(subject,unit)+'">'+img(unitImg,'concept-unit-image')+'<span class="concept-unit-name">'+esc(LP,LP.ui(unit.t||''))+'</span><span class="concept-unit-meta">'+LP.ar(lessons.length)+' '+LP.lessons(lessons.length)+' <i>↗</i></span></a>';
      if(lessons.length){
       o+='<div class="concept-lesson-grid">';
       lessons.forEach(function(lesson){
        var source=lessonImage(subject,unit,lesson);
-       o+='<a class="concept-lesson-card" href="'+hrefLesson(subject,unit,lesson.index)+'">'+img(source,'concept-lesson-image')+'<span class="concept-lesson-copy"><strong>'+esc(LP,lesson.title)+'</strong>'+(lesson.page?'<small>ص '+LP.ar(lesson.page)+'</small>':'')+'</span></a>';
+       o+='<a class="concept-lesson-card" href="'+hrefLesson(subject,unit,lesson.index)+'">'+img(source,'concept-lesson-image')+'<span class="concept-lesson-copy"><strong>'+esc(LP,LP.ui(lesson.title))+'</strong>'+(lesson.page?'<small>ص '+LP.ar(lesson.page)+'</small>':'')+'</span></a>';
       });
       o+='</div>';
      }

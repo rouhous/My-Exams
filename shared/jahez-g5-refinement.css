@@ -1,0 +1,276 @@
+/* Grade 5 four-level design refinement. Presentation only; scoped to the Grade 5 pages. */
+:root{
+ --g5-radius-xl:24px;--g5-radius-lg:18px;--g5-radius-md:14px;
+ --g5-card-shadow:0 10px 28px rgba(20,55,47,.065);
+ --g5-card-shadow-hover:0 16px 34px rgba(20,55,47,.12);
+}
+body.jz-concept-grade:not(.jz-g5-flow) .om-content,
+body.jz-g5-flow .om-content{padding-inline:clamp(13px,2.2vw,28px)}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-shell{gap:clamp(14px,2vw,24px)}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail{
+ border-radius:var(--g5-radius-lg);box-shadow:var(--g5-card-shadow);
+ border-color:#d6dfd3
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li{min-height:49px}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-heading{
+ min-height:148px;padding:clamp(20px,3vw,32px);
+ border-radius:var(--g5-radius-xl);box-shadow:var(--jc-shadow)
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-seal{
+ width:clamp(58px,7vw,78px);height:clamp(58px,7vw,78px);border-radius:20px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-summary{margin:13px 0 21px}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-summary-label{font-size:11px;line-height:1.7}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-counts{gap:7px}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-counts span{
+ min-height:36px;display:inline-flex;align-items:center;justify-content:center;
+ padding:7px 12px;border-radius:12px;font-size:11px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-switch{gap:9px;margin-bottom:24px}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-switch>a,
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-switch>.is-current{
+ min-height:68px;padding:12px 15px;border-radius:15px;line-height:1.7
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-heading{margin-bottom:13px}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-heading h2{font-size:clamp(20px,2.3vw,25px)}
+/* The grade level is a gateway: show subject cards here, not nested unit/lesson content. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-unit-list{display:none}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-grid{
+ gap:clamp(10px,1.35vw,17px);align-items:stretch
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-card{
+ border-radius:var(--g5-radius-lg);box-shadow:var(--g5-card-shadow);
+ transition:transform .18s,border-color .18s,box-shadow .18s
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-card:hover{
+ transform:translateY(-3px);border-color:#b5cbb7;box-shadow:var(--g5-card-shadow-hover)
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-head{
+ min-height:100px;padding:16px;gap:14px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-image{
+ width:64px;height:64px;border-radius:16px;padding:5px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title a{
+ font-size:clamp(14px,1.25vw,16px);line-height:1.8
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title small{font-size:10px;line-height:1.7}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-open{
+ width:34px;height:34px;border:1px solid var(--jc-line);border-radius:11px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-card:focus-within{
+ outline:3px solid #ef765e55;outline-offset:3px
+}
+/* Shared subject → unit → lesson shell. */
+body.jz-g5-flow .om-content{padding-top:clamp(20px,3vw,34px);padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+body.jz-g5-flow .g5-flow-intro{
+ border-radius:var(--g5-radius-xl);padding:clamp(17px,2.2vw,25px) clamp(16px,2.8vw,30px);
+ margin-bottom:clamp(15px,2vw,23px);box-shadow:var(--jc-shadow)
+}
+body.jz-g5-flow .g5-flow-intro .lp-crumb{font-size:11px;line-height:1.9}
+body.jz-g5-flow .g5-flow-intro .lp-h1{
+ font-size:clamp(22px,2.6vw,34px);line-height:1.55;overflow-wrap:anywhere
+}
+body.jz-g5-flow .g5-flow-intro .lp-sub{font-size:clamp(11px,1vw,12px);line-height:1.9}
+body.jz-g5-flow .lp-list{
+ gap:clamp(9px,1.2vw,14px);align-items:stretch
+}
+body.jz-g5-flow .lp-row{
+ min-height:clamp(94px,9vw,116px);padding:clamp(10px,1.3vw,16px);
+ border-radius:var(--g5-radius-lg);box-shadow:var(--g5-card-shadow);
+ transition:transform .18s,border-color .18s,box-shadow .18s
+}
+body.jz-g5-flow .lp-row:hover{
+ transform:translateY(-3px);border-color:#a8c5ad;box-shadow:var(--g5-card-shadow-hover)
+}
+body.jz-g5-flow .lp-row:focus-visible,
+body.jz-g5-flow .concept-subject-card a:focus-visible{
+ outline:3px solid var(--jc-coral);outline-offset:3px
+}
+body.jz-g5-flow .lp-row .g5-flow-art{
+ width:clamp(58px,6vw,78px);height:clamp(58px,6vw,78px);
+ border-radius:var(--g5-radius-md);padding:5px;background:#fff
+}
+body.jz-g5-flow .lp-row .t{font-size:clamp(12px,1.15vw,14px);line-height:1.9}
+body.jz-g5-flow .lp-row .p{font-size:clamp(10px,.9vw,11px);line-height:1.8}
+body.jz-g5-flow .lp-note{margin:13px 2px 18px;line-height:1.9}
+body.jz-g5-flow .lp-empty{border-radius:var(--g5-radius-lg);padding:clamp(14px,2vw,20px)}
+/* Lesson reading and practice cards. Keep text and controls comfortably readable. */
+body.jz-g5-flow .lz,
+body.jz-g5-flow .q,
+body.jz-g5-flow .res{
+ border-radius:var(--g5-radius-lg);box-shadow:var(--g5-card-shadow);
+ border-color:var(--jc-line)
+}
+body.jz-g5-flow .lz{padding:clamp(14px,2vw,22px);margin-bottom:14px}
+body.jz-g5-flow .lz h3{font-size:clamp(15px,1.35vw,17px);line-height:1.8}
+body.jz-g5-flow .lz .hint,
+body.jz-g5-flow .zb li,
+body.jz-g5-flow .cm{font-size:clamp(13px,1.05vw,15px);line-height:2}
+body.jz-g5-flow .lesson-summary-figure{margin:16px auto;max-width:min(100%,820px)}
+body.jz-g5-flow .lesson-summary-figure img{
+ width:100%;max-height:min(58vh,560px);object-fit:contain;
+ border:1px solid var(--jc-line);border-radius:16px;background:#fff;padding:6px
+}
+body.jz-g5-flow .lesson-summary-caption{margin-top:7px;color:var(--jc-muted);font-size:11px;line-height:1.8}
+body.jz-g5-flow .kwrow{gap:7px}
+body.jz-g5-flow .kw{padding:5px 11px;font-size:11px;line-height:1.6}
+body.jz-g5-flow .cm{border-radius:14px;padding:13px 15px}
+body.jz-g5-flow .sc{
+ top:calc(78px + 10px);border:1px solid #ffffff30;border-radius:14px;
+ box-shadow:0 8px 22px rgba(20,55,47,.16)
+}
+body.jz-g5-flow .q{padding:clamp(13px,1.7vw,18px);margin-bottom:13px}
+body.jz-g5-flow .q .qt{font-size:clamp(14px,1.1vw,16px);line-height:1.9}
+body.jz-g5-flow .opt{min-height:46px;padding:11px 14px;border-radius:12px;line-height:1.8}
+body.jz-g5-flow .exp{border:1px solid var(--jc-line);border-radius:12px;line-height:1.9}
+body.jz-g5-flow .res{padding:18px}
+body.jz-g5-flow .btn{min-height:46px;border-radius:13px}
+body.jz-g5-flow[data-jz-theme="energetic"] .lp-row .g5-flow-art,
+body.jz-g5-flow[data-jz-theme="energetic"] .lesson-summary-figure img{border-color:#ddd8f6}
+body.jz-g5-flow[data-jz-theme="energetic"] .lp-row:hover{border-color:#b9b0ef}
+body.jz-g5-flow[data-jz-theme="energetic"] .q .qt,
+body.jz-g5-flow[data-jz-theme="energetic"] .lz h3{color:#30266f}
+body.jz-g5-flow[data-jz-theme="energetic"] .sc{background:#30266f}
+@media(min-width:901px) and (max-width:1050px){
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-heading{min-height:118px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-summary{margin-bottom:17px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-counts span{flex:1 1 auto}
+ body.jz-g5-flow .om-content{padding-inline:13px;padding-top:20px}
+ body.jz-g5-flow .g5-flow-intro{border-radius:18px}
+ body.jz-g5-flow .lp-list{grid-template-columns:1fr;gap:10px}
+ body.jz-g5-flow .lp-row{min-height:92px}
+ body.jz-g5-flow .lp-row .g5-flow-art{width:62px;height:62px}
+ body.jz-g5-flow .sc{top:calc(70px + 8px)}
+ body.jz-g5-flow .lesson-summary-figure img{max-height:48vh}
+}
+@media(max-width:480px){
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-heading{padding:18px 16px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-heading h1{font-size:25px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-seal{width:54px;height:54px;border-radius:16px;font-size:21px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-head{min-height:88px;padding:12px;gap:10px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-image{width:56px;height:56px}
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title small{font-size:9px}
+ body.jz-g5-flow .g5-flow-intro{padding:16px 14px}
+ body.jz-g5-flow .lp-row{gap:10px;padding:10px}
+ body.jz-g5-flow .lp-row .p{max-width:31%;white-space:normal;text-align:left}
+ body.jz-g5-flow .lz{padding:14px}
+}
+@media(max-width:360px){
+ body.jz-g5-flow .lp-row .g5-flow-art{width:54px;height:54px}
+ body.jz-g5-flow .lp-row .t{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.jz-g5-flow .lp-row,body.jz-concept-grade .concept-subject-card{transition:none}
+ body.jz-g5-flow .lp-row:hover,body.jz-concept-grade .concept-subject-card:hover{transform:none}
+}
+
+/* Explicit card-title link normalization.
+   Grade-page subject names are anchors; match the unit and lesson card title treatment. */
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a,
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:visited,
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:active{
+ color:#123f39;font-size:clamp(14px,1.25vw,16px);font-weight:950;line-height:1.8;
+ text-decoration:none
+}
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:hover,
+body.jz-concept-grade .concept-subject-card:hover .concept-subject-title > a{
+ color:#123f39;text-decoration:none
+}
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:focus-visible{
+ color:#123f39;text-decoration:none;outline:3px solid var(--jc-coral);outline-offset:3px;border-radius:3px
+}
+/* Title-pattern guardrails for every card on the three downstream levels. */
+body.jz-g5-flow .lp-list > a.lp-row .t{color:#123f39;font-weight:950;text-decoration:none}
+body.jz-concept-grade .concept-unit-head .concept-unit-name{color:#123f39;font-weight:950;text-decoration:none}
+body.jz-concept-grade .concept-lesson-card .concept-lesson-copy strong{color:var(--jc-ink);font-weight:850;text-decoration:none}
+body.jz-g5-flow .g5-flow-intro .lp-h1,
+body.jz-g5-flow .lz h3,
+body.jz-g5-flow .q .qt{text-decoration:none}
+body.jz-g5-flow[data-jz-theme="energetic"] .lp-list > a.lp-row .t,
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-subject-card .concept-subject-title > a,
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-unit-head .concept-unit-name{color:#30266f}
+
+/* Correct markup: the card head itself is the link; the title is a strong child. */
+body.jz-concept-grade a.concept-subject-head,
+body.jz-concept-grade a.concept-subject-head:visited,
+body.jz-concept-grade a.concept-subject-head:hover,
+body.jz-concept-grade a.concept-subject-head:active{
+ color:inherit;text-decoration:none
+}
+body.jz-concept-grade a.concept-subject-head .concept-subject-title strong{
+ color:#123f39;font-weight:950;text-decoration:none
+}
+body.jz-concept-grade a.concept-subject-head:hover .concept-subject-title strong,
+body.jz-concept-grade .concept-subject-card:hover a.concept-subject-head .concept-subject-title strong{
+ color:#123f39;text-decoration:none
+}
+body.jz-concept-grade a.concept-subject-head:focus-visible{
+ outline:3px solid var(--jc-coral);outline-offset:3px;border-radius:3px
+}
+body.jz-concept-grade[data-jz-theme="energetic"] a.concept-subject-head .concept-subject-title strong,
+body.jz-concept-grade[data-jz-theme="energetic"] a.concept-subject-head:hover .concept-subject-title strong{
+ color:#30266f
+}
+
+/* Grade-page count legibility: retain Arabic-Indic digits; improve size and contrast only. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-counts span{
+ font-size:11px;color:#17685d
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-switch > a[href*="term=2"] small{
+ font-size:11px;color:#17685d
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-heading > span{
+ font-size:11px;color:#17685d
+}
+
+/* Subject-card metadata counts are part of the grade-page count system too. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title small{
+ font-size:11px;color:#17685d;line-height:1.7
+}
+
+/* Four-level legibility and touch-target pass: visual properties only. */
+/* Unit practice CTA: dark foreground on gold for WCAG AA text contrast. */
+body.jz-g5-flow .lp-btn.pri{
+ color:#15362a
+}
+/* Grade learning rail: make every step readable while preserving active-state emphasis. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li{
+ color:#52665c;font-size:11px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li b{
+ color:#52665c;font-size:11px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li.active{
+ color:var(--jc-deep)
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li.active b{
+ color:var(--jc-deep)
+}
+/* Metadata/count lines on the subject and unit learning-path pages. */
+body.jz-g5-flow .lp-row .p{
+ font-size:11px
+}
+/* Keep every breadcrumb link and back action comfortably tappable. */
+body.jz-g5-flow .lp-crumb a{
+ display:inline-flex;align-items:center;min-height:44px;padding:8px 3px
+}
+body.jz-concept-grade .concept-back{
+ display:inline-flex;align-items:center;min-height:44px;padding:5px 2px
+}
+body.jz-g5-flow .btn.ghost,
+body.jz-g5-flow a.lp-back,
+body.jz-g5-flow a.om-back,
+body.jz-g5-flow button.om-back{
+ min-height:44px;display:flex;align-items:center;justify-content:center
+}
+/* Theme switch: 44px minimum touch height on desktop and mobile. */
+body.jz-concept-grade .jz-theme-toggle{
+ min-height:44px!important
+}
+body.jz-concept-grade .om-top a:not(.home-brand){
+ display:inline-flex;align-items:center;min-height:44px
+}

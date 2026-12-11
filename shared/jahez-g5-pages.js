@@ -12,6 +12,13 @@
   page==='unit.html'?'subject.html?grade=5&subject='+encodeURIComponent(subject)+'&term='+term:
   'unit.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+unitNo+'&term='+term;
  bodyBack();
+ /* Grade 5 Back always opens the direct parent level, even after an external/direct entry. */
+ document.addEventListener('click',function(event){
+  var link=event.target&&event.target.closest?event.target.closest('.om-top a'):null;
+  if(!link||!/^‹?\\s*رجوع/.test((link.textContent||'').trim()))return;
+  event.preventDefault();event.stopImmediatePropagation();
+  location.assign('./'+parentHref);
+ },true);
  function bodyBack(){document.body.setAttribute('data-back',parentHref);}
 
  var body=document.body,app=document.getElementById('app'),LP=window.LP,Preview=window.JahezGradePreview;
