@@ -56,13 +56,26 @@
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
 var g=Q('grade'),n=Q('subject');
+var ORDER=['اللغة العربية','التربية الإسلامية','اللغة الإنجليزية','الرياضيات','العلوم','الدراسات الاجتماعية','المهارات الحياتية','المعلوماتية'];
+function subjectsFor(grade){
+  var out=[],seen={};
+  var zs=ZSUM[grade]||{},zu=(typeof ZUNITS!=='undefined'&&ZUNITS[grade])?ZUNITS[grade]:{};
+  Object.keys(zs).forEach(function(k){if(!seen[k]){seen[k]=1;out.push(k)}});
+  Object.keys(zu).forEach(function(k){if(!seen[k]){seen[k]=1;out.push(k)}});
+  out.sort(function(a,b){
+    var ia=ORDER.indexOf(a),ib=ORDER.indexOf(b);
+    if(ia<0)ia=99;if(ib<0)ib=99;
+    return ia-ib||a.localeCompare(b,'ar');
+  });
+  return out;
+}
 var d=(ZSUM[g]||{})[n]||{};
 var sems=Object.keys(d).sort();
 var ZU=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
 var sn={'1':'الفصل الدراسي الأول','2':'الفصل الدراسي الثاني'};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-document.querySelector('.om-hero h1').textContent='ملخصات '+n;
-document.querySelector('.om-hero p').textContent=GN[g]||'';
+document.querySelector('.om-hero h1').textContent=n?('ملخصات '+n):('ملخصات الصف '+(GN[g]||'').replace('الصف ',''));
+document.querySelector('.om-hero p').textContent=n?(GN[g]||''):'اختر المادة لتفتح ملخصات وحداتها';
 document.title='ملخصات '+n+' | جاهز للاختبار';
 var app=document.getElementById('app');
 function foldLessons(root){
@@ -87,6 +100,19 @@ function booksHtml(){
   h+='</div>';
   return h;
 }
+if(!n){
+  var subs=subjectsFor(g);
+  if(!subs.length){app.innerHTML='<p>الملخصات قيد الإعداد لهذا الصف.</p>';}
+  else{
+    var rows=subs.map(function(k){
+      var zu=(typeof ZUNITS!=='undefined'&&ZUNITS[g]&&ZUNITS[g][k])||null;
+      var un=(zu&&zu.units)?zu.units.length:0;
+      var det=un?(un+' وحدات · ملخص كل درس بالصور'):'ملخصات الوحدة';
+      return '<a class="zrow" href="./summaries.html?grade='+g+'&subject='+encodeURIComponent(k)+'"><span>'+esc(k)+'</span><span class="p">'+det+' ›</span></a>';
+    }).join('');
+    app.innerHTML='<div class="zu"><h3>مواد '+(GN[g]||'')+'</h3><p class="hint">ملخصات الفصل الدراسي الأول، مادة مادة.</p>'+rows+'</div>';
+  }
+}else{
 var bhtml=booksHtml();
 if(!sems.length){app.innerHTML=bhtml||'<p>الملخصات قيد الإعداد لهذه المادة.</p>';}
 else{
@@ -100,6 +126,7 @@ else{
   };
   document.querySelectorAll('.zsem button').forEach(function(b){b.onclick=function(){show(b.dataset.s)}});
   show(sems[0]);
+}
 }
 </script>
 <script src="./shared/jahez-nav.js"></script>
