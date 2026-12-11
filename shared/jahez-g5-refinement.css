@@ -325,3 +325,26 @@ body.jz-g5-flow[data-jz-theme="energetic"] .lp-term-switch a.on{background:#eeeb
 .g5-flow-page .g5-past-exams-copy .p{display:block;flex:none;text-align:right;font-size:11px;line-height:1.7;white-space:normal}
 body.jz-g5-flow[data-jz-theme="energetic"] .g5-past-exams-icon{background:linear-gradient(145deg,#30266f,#5141c8)}
 @media(max-width:599px){.lp-term-switch{grid-template-columns:1fr}}
+
+/* At wide desktop widths, reserve a full text column for long subject names. */
+@media(min-width:1200px){
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-head{
+  display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-areas:"image title" "open title";
+  align-content:center;align-items:center;column-gap:11px;row-gap:7px
+ }
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-image{
+  grid-area:image;width:40px;height:40px;min-width:40px;border-radius:12px;padding:4px
+ }
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title{
+  grid-area:title;min-width:0;width:100%;overflow-wrap:normal;word-break:normal
+ }
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title strong{
+  display:block;min-width:0;overflow-wrap:normal;word-break:normal;line-height:1.75
+ }
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title small{
+  display:block;overflow-wrap:normal;word-break:normal
+ }
+ body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-open{
+  grid-area:open;justify-self:center;align-self:start;width:27px;height:27px;border-radius:9px
+ }
+}
