@@ -16,7 +16,7 @@ window.PAPERS['g10-bio-comp-t1'] = {
   totalMarks: 60,
   timeMinutes: 120,
   timeAr: 'ساعتان',
-  pages: 11,
+  pages: 8,
   sections: [
     {
       title: 'أجب عن جميع الأسئلة الآتية:',
