@@ -77,9 +77,9 @@ var les=(unit.sum||[])[li]||null;
 if(!les){location.replace('./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':''))}
 var LP6=(g===5||g===6);if(LP6)document.body.classList.add('lp');
 var qs=((unit.tq||[]).filter(function(q){return q.l===li})).slice(0,LP6?4:8);
-document.getElementById('ht').textContent=les.t;
+document.getElementById('ht').textContent=LP.ui(les.t);
 document.getElementById('hp').textContent=GN[g]+' · '+n+' · '+unit.t+' · ص '+les.p;
-document.title=les.t+' — '+unit.t+' | جاهز للاختبارات';
+document.title=LP.ui(les.t)+' — '+LP.ui(unit.t)+' | جاهز للاختبارات';
 var backHref='./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'');
 var h='';
 if(LP6){
