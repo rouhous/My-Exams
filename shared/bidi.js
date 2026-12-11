@@ -125,7 +125,20 @@
 
   window.BIDI = { fix: fix, apply: apply, watch: watch };
 
-  function start() { apply(document.body); watch(document.body); }
+  /* a teacher who copies a question or a model answer must get clean text, so
+     the isolates are stripped from whatever leaves the page */
+  function cleanCopy() {
+    document.addEventListener('copy', function (e) {
+      var sel = window.getSelection && window.getSelection();
+      if (!sel || !e.clipboardData) return;
+      var txt = String(sel);
+      if (txt.indexOf(LRI) < 0 && txt.indexOf(PDI) < 0) return;
+      e.clipboardData.setData('text/plain', txt.split(LRI).join('').split(PDI).join(''));
+      e.preventDefault();
+    });
+  }
+
+  function start() { apply(document.body); watch(document.body); cleanCopy(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
