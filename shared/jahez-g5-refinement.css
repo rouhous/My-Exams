@@ -215,3 +215,14 @@ body.jz-concept-grade[data-jz-theme="energetic"] a.concept-subject-head .concept
 body.jz-concept-grade[data-jz-theme="energetic"] a.concept-subject-head:hover .concept-subject-title strong{
  color:#30266f
 }
+
+/* Grade-page count legibility: retain Arabic-Indic digits; improve size and contrast only. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-preview-counts span{
+ font-size:11px;color:#17685d
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-switch > a[href*="term=2"] small{
+ font-size:11px;color:#17685d
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-term-heading > span{
+ font-size:11px;color:#17685d
+}
