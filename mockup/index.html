@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>نموذج تصميم · اختباراتي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0f4c55; --teal:#1f7a80; --paper:#f9f5eb; --card:#fffdf6;
+  --text:#1c3a3f; --muted:#5f7a7c; --border:#b5d6d2; --soft:#e6f2ef; --coral:#e8806a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--text);font-family:"Noto Kufi Arabic",Tahoma,system-ui,sans-serif;font-size:15px;line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:430px;margin:0 auto;min-height:100vh;background:var(--paper);padding-bottom:86px;overflow-x:hidden}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;background:linear-gradient(105deg,#0f4c55,#1f7a80 65%,#0f4c55);color:#fff;padding:9px 12px;border-bottom:2px solid #8fc9c6}
+.back{background:#ffffff22;border:0;color:#fff;width:36px;height:36px;border-radius:11px;font-size:17px;line-height:1;cursor:pointer;flex:none}
+.brand{font-weight:700;font-size:16px;flex:1}
+.tag{font-size:10.5px;font-weight:600;background:#f4a08c;color:#3a1d13;border-radius:100px;padding:3px 9px}
+.crumb{font-size:11.5px;color:var(--muted);padding:10px 14px 0;line-height:1.6}
+h1{font-size:19px;margin:6px 14px 3px;line-height:1.45}
+.sub{font-size:12.5px;color:var(--muted);margin:0 14px 14px}
+.hero{background:linear-gradient(140deg,#0f4c55,#1f7a80 70%,#166a70);color:#fff;border-radius:16px;margin:10px 12px 12px;padding:16px 16px 18px;box-shadow:0 4px 14px #0f4c5522}
+.hero h2{margin:0 0 6px;font-size:19px;line-height:1.4}
+.hero p{margin:0;font-size:12.5px;color:#d8eeec;line-height:1.75}
+.quick{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:0 12px 16px}
+.q{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 6px;text-align:center;text-decoration:none;color:var(--deep);box-shadow:0 1px 2px #0f4c5510}
+.q .qi{font-size:19px;display:block;margin-bottom:4px;color:var(--teal)}
+.q .qt{font-size:11.5px;font-weight:700;line-height:1.45;display:block}
+.seg{display:flex;gap:6px;margin:0 12px 14px;background:#ece5d5;padding:5px;border-radius:100px}
+.seg button{flex:1;border:0;background:transparent;padding:9px 0;border-radius:100px;font:inherit;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer}
+.seg button.on{background:var(--card);color:var(--deep);box-shadow:0 1px 4px #0f4c5522}
+.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 14px;margin:0 12px 10px;box-shadow:0 1px 2px #0f4c5510;text-decoration:none;color:inherit}
+.door{display:flex;align-items:center;gap:12px}
+.ico{width:46px;height:46px;border-radius:13px;background:var(--soft);color:var(--deep);display:grid;place-items:center;font-size:21px;flex:none}
+.door .txt{flex:1;min-width:0}
+.door h3{margin:0;font-size:15.5px;font-weight:700}
+.door h3 a{color:inherit;text-decoration:none}
+.door p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+.arrow{color:var(--border);font-size:18px;flex:none}
+.dim{opacity:.55}
+.note{font-size:12px;color:var(--muted);margin:2px 16px 14px;line-height:1.7}
+.badge{font-size:10.5px;font-weight:600;border-radius:100px;padding:3px 9px;display:inline-block;flex:none}
+.badge.ph{background:#f4e3d8;color:#8a4a2f}
+.badge.st{background:#dcefe4;color:#1c6b4a}
+.badge.soon{background:#f6e7cf;color:#8a5a1f}
+.mini{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--deep);background:#eef6f3;border:1px solid #cfe3dd;border-radius:100px;padding:4px 10px;margin-top:7px;text-decoration:none}
+.row{display:flex;align-items:center;gap:10px;padding:12px 2px;border-bottom:1px dashed #cfe3dd;text-decoration:none;color:inherit}
+.row:last-child{border-bottom:0}
+.row .n{width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--deep);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.row .t{flex:1;font-size:13.6px;font-weight:600}
+.row .p{font-size:12px;color:var(--muted);flex:none}
+.btns{display:flex;gap:9px;margin:14px 12px 0}
+.btn{flex:1;border:0;border-radius:12px;padding:13px 10px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;display:block}
+.btn.pri{background:linear-gradient(120deg,#0f4c55,#1f7a80);color:#fff}
+.btn.sec{background:#fffdf6;color:var(--deep);border:1px solid var(--border)}
+.sec-h{font-size:12px;font-weight:700;color:var(--deep);margin:18px 14px 8px;display:flex;align-items:center;gap:8px}
+.sec-h::before{content:"";width:4px;height:15px;border-radius:3px;background:var(--teal);display:block}
+ul.b{margin:0;padding:0 18px 0 0;font-size:13.4px;line-height:1.85}
+ul.b li{margin-bottom:7px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:12px;background:var(--soft);color:var(--deep);border-radius:100px;padding:5px 11px;font-weight:600}
+.pic{aspect-ratio:16/10;border:2px dashed var(--border);border-radius:12px;background:#f2eddf;display:grid;place-items:center;color:#7c9698;font-size:12px;text-align:center;padding:10px}
+.q1{border-top:1px solid #e4ded0;padding-top:12px;margin-top:14px}
+.q1:first-child{border-top:0;padding-top:0;margin-top:0}
+.qh{font-size:13.6px;font-weight:700;line-height:1.65;margin:0 0 2px}
+.opt{display:block;width:100%;text-align:right;border:1px solid var(--border);background:#fff;border-radius:11px;padding:11px 12px;margin-top:8px;font:inherit;font-size:13.2px;line-height:1.6;color:var(--text);cursor:pointer}
+.opt.right{background:#e8f6ef;border-color:#3f9d6d;font-weight:700}
+.opt.wrong{background:#fdecea;border-color:#cf5c53}
+.opt:disabled{opacity:1}
+.exp{font-size:12.5px;background:#f2fbf7;border-right:3px solid var(--teal);padding:9px 11px;border-radius:9px;margin-top:9px;line-height:1.7}
+.score{background:var(--deep);color:#fff;font-size:12.5px;padding:10px 14px;border-radius:12px;margin:18px 12px 0;text-align:center;font-weight:600}
+.paper{display:flex;align-items:center;gap:10px;padding:11px 2px;border-bottom:1px dashed #cfe3dd}
+.paper:last-child{border-bottom:0}
+.paper .meta{flex:1;min-width:0}
+.paper .meta b{display:block;font-size:13px}
+.paper .meta span{font-size:11.5px;color:var(--muted)}
+.pdf{font-size:11.5px;font-weight:700;border:1px solid var(--border);border-radius:9px;padding:6px 9px;background:#fff;color:var(--deep);text-decoration:none}
+.foot{font-size:11px;color:#8ba3a4;text-align:center;margin:22px 14px 0;line-height:1.7}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 12px 10px}
+.two>.card{margin:0;padding:14px 12px}
+.two>.card h3{font-size:15px;margin:0 0 3px}
+.two>.card p{font-size:12px;color:var(--muted);margin:0;line-height:1.55}
+.hubjob{font-size:11.5px;color:var(--deep);background:var(--soft);border-radius:8px;padding:3px 8px;display:inline-block;margin-top:8px;font-weight:600}
+.tabs{position:fixed;bottom:0;left:0;right:0;max-width:430px;margin:0 auto;display:flex;background:#fffdf6;border-top:1px solid var(--border);padding:6px 4px 8px;z-index:30;box-shadow:0 -2px 10px #0f4c5514}
+.tab{flex:1;text-align:center;text-decoration:none;color:var(--muted);font-size:10.5px;font-weight:700;padding:3px 0;display:block}
+.tab .ti{display:block;font-size:18px;line-height:1.25;margin-bottom:1px}
+.tab.on{color:var(--deep)}
+.tab.on .ti{color:var(--teal)}
+@media print{.top,.seg,.btns,.score,.crumb,.tabs{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <button class="back" id="back" aria-label="رجوع">→</button>
+    <div class="brand">اختباراتي</div>
+    <span class="tag">نموذج تصميم</span>
+  </div>
+  <div id="app"></div>
+  <nav class="tabs" id="tabs"></nav>
+</div>
+<script>
+const D = {"unit": {"u": 1, "t": "الوحدة الأولى: التلاوة والحفظ", "p": 22, "v": 2, "lessons": [["الدرس الأول: أجَوِّدُ تلاوتي", 22], ["الدرس الثاني: آية الكرسي", 26], ["الدرس الثالث: فضل العلم", 32], ["الدرس الرابع: الإيمان بالله تعالى", 40], ["الدرس الخامس: أقوال الصلاة", 45], ["الدرس السادس: دعوة الرسول ﷺ أهل الطائف", 50], ["الدرس السابع: من آداب طالب العلم", 54]], "sum": [{"t": "الدرس الأول: أجَوِّدُ تلاوتي", "p": 22, "b": ["قال تعالى: ﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾ (المزمل: ٤).", "التجويد لغةً: التحسين والإتقان، واصطلاحًا: إعطاء كلمات القرآن الكريم وحروفه حقّها ومستحقّها من غير زيادة ولا نقصان.", "من فوائد علم التجويد: صون اللسان عن الوقوع في الخطأ عند تلاوة القرآن الكريم، وتحسين القراءة والوصول إلى أفضل درجات إتقان التلاوة.", "قال رسول الله ﷺ: «إذا قرأت القرآن فرتّله ترتيلًا».", "من صور الاقتداء: محاكاة المقرئ المجيد، وملازمة حلقات التجويد في المسجد، وتعليم الغير ما تعلّمناه."], "key": ["التجويد", "الترتيل", "صون اللسان", "إتقان التلاوة", "المزمل ٤"]}, {"t": "الدرس الثاني: آية الكرسي", "p": 26, "b": ["آية الكرسي في سورة البقرة، وهي أعظم آية في القرآن الكريم.", "من فضلها: من قرأها قبل نومه حفظه الله تعالى بها من كل شرّ.", "تدلّ الآية على توحيد الله تعالى وكمال علمه وقدرته وحياته القيومية.", "في الآية جملة من أسماء الله الحسنى، منها: الحيّ، القيوم.", "من آداب التلاوة: الاستعاذة بالله من الشيطان الرجيم قبل القراءة."], "key": ["آية الكرسي", "سورة البقرة", "أعظم آية", "أسماء الله الحسنى", "الاستعاذة"]}, {"t": "الدرس الثالث: فضل العلم", "p": 32, "b": ["سلّم التعليم في سلطنة عُمان: التعليم ما قبل المدرسة، ثم الصفوف (١-٤)، ثم الصفوف (٥-١٠)، ثم الصفان (١١-١٢)، ثم التعليم العالي.", "طلب العلم لا يتوقف عند مرحلة دراسية، بل يستمر مدى الحياة.", "الدرس فيه نشيد في فضل العلم للشاعرة عائشة بنت حميد الجامعية.", "من معاني النشيد: العلم مفتاح المعرفة وطريق العُلا، وبه تُصان الأوطان، وطلب العلم فريضة أوجبها الإسلام.", "من فضل العلم: به تُعرف آيات الله وتُصان الأوطان ويرتفع صاحبه."], "key": ["فضل العلم", "سلّم التعليم", "النشيد", "طلب العلم فريضة", "عائشة بنت حميد الجامعية"]}, {"t": "الدرس الرابع: الإيمان بالله تعالى", "p": 40, "b": ["نشأ سيدنا إبراهيم ﷺ في العراق بمدينة بابل.", "كان قومه يعبدون الأصنام، فحاجّهم إبراهيم ﷺ بالحجة والبرهان.", "من الآيات التي وردت في الدرس: سورة الأنعام (٧٤-٧٩).", "بيّنت الآيات بطلان عبادة الأصنام والشمس والقمر والنجوم، وأن المستحق للعبادة هو الله وحده.", "الإيمان بالله تعالى يتضمّن توحيده وإفراده بالعبادة وحده."], "key": ["الإيمان بالله", "إبراهيم ﷺ", "بابل", "محاجّة القوم", "الأنعام ٧٤-٧٩", "التوحيد"]}, {"t": "الدرس الخامس: أقوال الصلاة", "p": 45, "b": ["الصلاة عبادة يتقرّب بها المسلم من ربه وخالقه.", "قال تعالى: ﴿وَأَقِيمُوا الصَّلَاةَ﴾، وقال: ﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾.", "عن ابن عباس رضي الله عنه: لمّا نزل ﴿فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ﴾ قال ﷺ: «اجعلوها في ركوعكم»، ولمّا نزل ﴿سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى﴾ قال: «اجعلوها في سجودكم».", "المحافظة على أداء الصلاة في وقتها من علامات الإيمان.", "من صور الدرس: نسيان قراءة السورة يُجبَر بسجود السهو، ونسيان الفاتحة أو تكبيرة الإحرام يُبطل الصلاة."], "key": ["أقوال الصلاة", "الصلاة", "سجود السهو", "الركوع والسجود", "وقت الصلاة"]}, {"t": "الدرس السادس: دعوة الرسول ﷺ أهل الطائف", "p": 50, "b": ["خرج النبي ﷺ إلى الطائف بعد عام الحزن، بعد وفاة زوجته السيدة خديجة رضي الله عنها وعمّه أبي طالب.", "دعا ﷺ أهل الطائف إلى الإسلام، فردّوا عليه وتعرّض للأذى منهم.", "دافع زيد بن حارثة رضي الله عنه عن النبي ﷺ.", "من هدي النبي ﷺ في الدعوة: البحث عن مكان جديد للدعوة، والصبر على الأذى، ودعاء المخالفين بالهداية.", "من دروس الدرس: الثبات على الحق والصبر في سبيل الدعوة."], "key": ["الطائف", "عام الحزن", "زيد بن حارثة", "الصبر على الأذى", "الدعوة بالحكمة"]}, {"t": "الدرس السابع: من آداب طالب العلم", "p": 54, "b": ["أمر الإسلام طالبَ العلم بحسن التأدّب مع معلّمه.", "من آداب طالب العلم: الحرص على ملازمة مجالس العلم لاكتساب المزيد من العلوم النافعة.", "كان الصحابة رضي الله عنهم يعظّمون النبي ﷺ ويوقّرونه أشدّ التوقير.", "احترام المعلّم أدب من آداب طالب العلم، وليس مقصورًا على احترام النبي ﷺ.", "من ثمرات الأدب مع المعلّم: الفهم الصحيح والنفع بالعلم."], "key": ["آداب طالب العلم", "احترام المعلّم", "مجالس العلم", "توقير النبي ﷺ"]}], "tq": [{"q": "ما معنى التجويد اصطلاحًا كما في الدرس؟", "o": ["إعطاء كلمات القرآن وحروفه حقّها ومستحقّها من غير زيادة ولا نقصان", "قراءة القرآن بسرعة", "رفع الصوت بالقراءة", "حفظ القرآن كاملًا"], "a": 0, "e": "هذا هو تعريف التجويد اصطلاحًا في الدرس.", "l": 0}, {"q": "ما الآية التي استُدلّ بها على الترتيل في الدرس الأول؟", "o": ["﴿فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ﴾", "﴿سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى﴾", "﴿وَأَقِيمُوا الصَّلَاةَ﴾", "﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾"], "a": 3, "e": "الآية من سورة المزمل (٤).", "l": 0}, {"q": "من فوائد علم التجويد المذكورة في الدرس:", "o": ["الاستغناء عن المعلّم", "تقصير مدة التلاوة", "زيادة عدد السور المحفوظة", "صون اللسان عن الخطأ عند تلاوة القرآن"], "a": 3, "e": "من فوائده صون اللسان عن الوقوع في الخطأ وتحمين القراءة.", "l": 0}, {"q": "أين توجد آية الكرسي؟", "o": ["في سورة المرسلات", "في سورة الأنعام", "في سورة البقرة", "في سورة الفاتحة"], "a": 2, "e": "آية الكرسي في سورة البقرة، وهي أعظم آية في القرآن.", "l": 1}, {"q": "ما فضل قراءة آية الكرسي قبل النوم كما ورد في الدرس؟", "o": ["تُزيد الرزق", "يحفظه الله تعالى بها من كل شرّ", "تُغني عن الصلاة", "تُطيل العمر"], "a": 1, "e": "ورد في الدرس أن من قرأها قبل نومه حفظه الله بها من كل شرّ.", "l": 1}, {"q": "أين نشأ سيدنا إبراهيم ﷺ؟", "o": ["في العراق بمدينة بابل", "في الطائف", "في مصر", "في الشام"], "a": 0, "e": "نشأ سيدنا إبراهيم ﷺ في العراق بمدينة بابل.", "l": 3}, {"q": "ما السورة التي وردت آياتها في درس الإيمان بالله تعالى؟", "o": ["الأنعام", "المرسلات", "البقرة", "المزمل"], "a": 0, "e": "وردت آيات من سورة الأنعام (٧٤-٧٩).", "l": 3}, {"q": "بعد وفاة أي شخصين خرج النبي ﷺ إلى الطائف؟", "o": ["أباه وأمه", "ابنه إبراهيم وزوجته", "عمّه حمزة وأبا بكر", "زوجته خديجة وعمّه أبا طالب"], "a": 3, "e": "خرج ﷺ إلى الطائف بعد عام الحزن بعد وفاة السيدة خديجة وعمه أبي طالب.", "l": 5}, {"q": "من الذي دافع عن النبي ﷺ في الطائف كما ورد في الدرس؟", "o": ["أبو بكر الصديق", "عمر بن الخطاب", "علي بن أبي طالب", "زيد بن حارثة"], "a": 3, "e": "دافع عنه زيد بن حارثة رضي الله عنه.", "l": 5}, {"q": "بمَ أمر الإسلام طالبَ العلم تجاه معلّمه؟", "o": ["بعدم السؤال عنه", "بمخالفته", "بحسن التأدّب معه", "بترك مجالسه"], "a": 2, "e": "أمر الإسلام طالب العلم بحسن التأدب مع معلمه.", "l": 6}, {"q": "من فوائد علم التجويد المذكورة في الدرس:", "o": ["صون اللسان عن الخطأ وتحسين القراءة", "زيادة سرعة القراءة", "الاكتفاء بالحفظ دون الفهم", "القراءة في رمضان فقط"], "a": 0, "e": "من فوائده: صون اللسان عن الوقوع في الخطأ، وتحسين القراءة، والوصول إلى أفضل درجات إتقان التلاوة.", "l": 0}, {"q": "من أسماء الله الحسنى الواردة في آية الكرسي:", "o": ["الحيّ القيوم", "الرزّاق", "الفتّاح", "الباسط"], "a": 0, "e": "في الآية جملة من أسماء الله الحسنى، منها: الحيّ، القيوم.", "l": 1}, {"q": "بمَ يبدأ المسلم قبل تلاوة القرآن؟", "o": ["بالاستعاذة بالله من الشيطان الرجيم", "برفع الصوت", "بالسجود", "بالصيام"], "a": 0, "e": "من آداب التلاوة: الاستعاذة بالله من الشيطان الرجيم قبل القراءة.", "l": 1}, {"q": "ما سلّم التعليم في سلطنة عُمان كما ورد في الدرس؟", "o": ["ما قبل المدرسة، ثم الصفوف (١-٤)، ثم (٥-١٠)، ثم الصفان (١١-١٢)، ثم التعليم العالي", "ما قبل المدرسة، ثم الصفوف (١-٦)، ثم (٧-١٢)، ثم التعليم العالي", "الصفوف (١-٤)، ثم (٥-٩)، ثم (١٠-١٢)", "التعليم العالي، ثم (١١-١٢)، ثم (١-١٠)"], "a": 0, "e": "سلّم التعليم: ما قبل المدرسة، ثم الصفوف (١-٤)، ثم (٥-١٠)، ثم الصفان (١١-١٢)، ثم التعليم العالي.", "l": 2}, {"q": "طلب العلم في الإسلام:", "o": ["يستمر مدى الحياة ولا يتوقف عند مرحلة دراسية", "ينتهي بانتهاء الصف الثاني عشر", "يبدأ في الجامعة", "خاص بالمعلمين"], "a": 0, "e": "طلب العلم لا يتوقف عند مرحلة دراسية، بل يستمر مدى الحياة.", "l": 2}, {"q": "من معاني نشيد فضل العلم في الدرس:", "o": ["العلم مفتاح المعرفة وطريق العُلا، وبه تُصان الأوطان", "العلم سبب للتفاخر على الناس", "العلم يُطلب للدنيا وحدها", "العلم خاص بعلوم الدين وحدها"], "a": 0, "e": "من معاني النشيد: العلم مفتاح المعرفة وطريق العُلا، وبه تُصان الأوطان، وطلب العلم فريضة أوجبها الإسلام.", "l": 2}, {"q": "لمن النشيد الوارد في الدرس في فضل العلم؟", "o": ["الشاعرة عائشة بنت حميد الجامعية", "الشاعر سليمان الجزموري", "الشاعر أحمد شوقي", "الشاعر حافظ إبراهيم"], "a": 0, "e": "النشيد للشاعرة عائشة بنت حميد الجامعية.", "l": 2}, {"q": "كان قوم سيدنا إبراهيم ﷺ يعبدون:", "o": ["الأصنام", "الله وحده", "الملائكة", "الكتب"], "a": 0, "e": "كان قومه يعبدون الأصنام، فحاجّهم إبراهيم ﷺ بالحجة والبرهان.", "l": 3}, {"q": "بيّنت آيات الدرس أن المستحق للعبادة:", "o": ["الله وحده", "الشمس والقمر", "النجوم", "الأصنام"], "a": 0, "e": "بيّنت الآيات بطلان عبادة الأصنام والشمس والقمر والنجوم، وأن المستحق للعبادة هو الله وحده.", "l": 3}, {"q": "المحافظة على أداء الصلاة في وقتها:", "o": ["من علامات الإيمان", "مستحبة فقط", "مكروهة", "خاصة بالرجال"], "a": 0, "e": "المحافظة على أداء الصلاة في وقتها من علامات الإيمان.", "l": 4}, {"q": "قال ﷺ لمّا نزل ﴿فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ﴾:", "o": ["«اجعلوها في ركوعكم»", "«اجعلوها في سجودكم»", "«اجعلوها في القيام»", "«اجعلوها في التشهد»"], "a": 0, "e": "عن ابن عباس رضي الله عنه: قال ﷺ: «اجعلوها في ركوعكم».", "l": 4}, {"q": "قال ﷺ لمّا نزل ﴿سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى﴾:", "o": ["«اجعلوها في سجودكم»", "«اجعلوها في ركوعكم»", "«اجعلوها في القيام»", "«اجعلوها في السلام»"], "a": 0, "e": "قال ﷺ: «اجعلوها في سجودكم».", "l": 4}, {"q": "من نسي قراءة السورة في الصلاة:", "o": ["يُجبر بسجود السهو", "تبطل صلاته", "يعيد الصلاة من أولها", "لا شيء عليه ولا سجود"], "a": 0, "e": "نسيان قراءة السورة يُجبر بسجود السهو، ونسيان الفاتحة أو تكبيرة الإحرام يُبطل الصلاة.", "l": 4}, {"q": "متى خرج النبي ﷺ إلى الطائف؟", "o": ["بعد عام الحزن", "قبل الهجرة من المدينة", "في السنة التاسعة للهجرة", "بعد فتح مكة"], "a": 0, "e": "خرج ﷺ إلى الطائف بعد عام الحزن.", "l": 5}, {"q": "من هدي النبي ﷺ في الدعوة كما في الدرس:", "o": ["الصبر على الأذى والدعاء للمخالفين بالهداية", "الانتقام ممن أساء إليه", "ترك الدعوة بعد الأذى", "مجاراة الناس في باطلهم"], "a": 0, "e": "من هديه ﷺ: البحث عن مكان جديد للدعوة، والصبر على الأذى، ودعاء المخالفين بالهداية.", "l": 5}, {"q": "احترام المعلّم في الإسلام:", "o": ["أدب من آداب طالب العلم مع كل معلّم", "مقصور على توقير النبي ﷺ", "خاص بالمعلمين الكبار", "غير مطلوب"], "a": 0, "e": "احترام المعلّم أدب من آداب طالب العلم، وليس مقصورًا على احترام النبي ﷺ.", "l": 6}, {"q": "من آداب طالب العلم في الدرس:", "o": ["ملازمة مجالس العلم لاكتساب المزيد من العلوم النافعة", "الاكتفاء بالقراءة وحدها", "ترك السؤال عن الفهم", "الاستغناء عن المعلّم"], "a": 0, "e": "من الآداب: الحرص على ملازمة مجالس العلم لاكتساب المزيد من العلوم النافعة.", "l": 6}, {"q": "من ثمرات الأدب مع المعلّم:", "o": ["الفهم الصحيح والنفع بالعلم", "الشهرة بين الناس", "زيادة الجاه الدنيوي", "قلة الحاجة إلى العلم"], "a": 0, "e": "من ثمراته: الفهم الصحيح والنفع بالعلم.", "l": 6}]}, "papers": {"التربية الإسلامية": {"1": [{"y": "2023-2024", "r": "الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الدور الأول"}, {"y": "2024-2025", "r": "الأسئلة ونموذج الإجابة"}, {"y": "2025-2026", "r": ""}], "2": [{"y": "2023-2024", "r": ""}, {"y": "2024-2025", "r": ""}]}, "الدراسات الاجتماعية": {"1": [{"y": "2023-2024", "r": "مسندم - الدور الأول"}, {"y": "2023-2024", "r": "الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "الشرقية - الفترة المسائية"}, {"y": "2023-2024", "r": "الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الدور الثاني"}, {"y": "2023-2024", "r": "ظفار - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الفترة المسائية"}, {"y": "2024-2025", "r": "الأسئلة ونموذج الإجابة"}, {"y": "2025-2026", "r": ""}], "2": [{"y": "2023-2024", "r": ""}, {"y": "2024-2025", "r": ""}]}, "الرياضيات": {"1": [{"y": "2023-2024", "r": "مسندم - الدور الثاني"}, {"y": "2023-2024", "r": "مسندم - الدور الأول"}, {"y": "2023-2024", "r": "مسندم - الفترة المسائية"}, {"y": "2023-2024", "r": "الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "الشرقية - الفترة المسائية"}, {"y": "2023-2024", "r": "الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الدور الثاني"}, {"y": "2023-2024", "r": "ظفار - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الفترة المسائية"}, {"y": "2024-2025", "r": "الأسئلة ونموذج الإجابة"}, {"y": "2025-2026", "r": ""}], "2": [{"y": "2023-2024", "r": ""}, {"y": "2024-2025", "r": ""}]}, "العلوم": {"1": [{"y": "2023-2024", "r": "مسندم - الدور الثاني"}, {"y": "2023-2024", "r": "مسندم - الدور الأول"}, {"y": "2023-2024", "r": "مسندم - الفترة المسائية"}, {"y": "2023-2024", "r": "الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "الشرقية - الفترة المسائية"}, {"y": "2023-2024", "r": "الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الدور الثاني"}, {"y": "2023-2024", "r": "ظفار - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الفترة المسائية"}, {"y": "2024-2025", "r": "الأسئلة ونموذج الإجابة"}, {"y": "2025-2026", "r": ""}], "2": [{"y": "2023-2024", "r": ""}, {"y": "2024-2025", "r": ""}]}, "اللغة الإنجليزية": {"1": [{"y": "2023-2024", "r": "نص الاستماع - مسندم - الدور الثاني"}, {"y": "2023-2024", "r": "مسندم - الدور الثاني"}, {"y": "2023-2024", "r": "نص الاستماع - مسندم - الدور الأول"}, {"y": "2023-2024", "r": "مسندم - الدور الأول"}, {"y": "2023-2024", "r": "نص الاستماع - مسندم - الفترة المسائية"}, {"y": "2023-2024", "r": "مسندم - الفترة المسائية"}, {"y": "2023-2024", "r": "نص الاستماع - الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "نص الاستماع - الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "نص الاستماع - الشرقية - الفترة المسائية"}, {"y": "2023-2024", "r": "الشرقية - الفترة المسائية"}, {"y": "2023-2024", "r": "نص الاستماع - الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "نص الاستماع - الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "نص الاستماع - ظفار - الدور الثاني"}, {"y": "2023-2024", "r": "ظفار - الدور الثاني"}, {"y": "2023-2024", "r": "نص الاستماع - ظفار - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الدور الأول"}, {"y": "2023-2024", "r": "نص الاستماع - ظفار - الفترة المسائية"}, {"y": "2023-2024", "r": "ظفار - الفترة المسائية"}, {"y": "2024-2025", "r": "الأسئلة ونموذج الإجابة"}, {"y": "2025-2026", "r": "الدور الثاني"}, {"y": "2025-2026", "r": "الدور الأول - الفترة المسائية"}, {"y": "2025-2026", "r": "الدور الأول - الفترة الصباحية"}, {"y": "2025-2026", "r": ""}], "2": [{"y": "2023-2024", "r": ""}, {"y": "2024-2025", "r": ""}]}, "اللغة العربية": {"1": [{"y": "2023-2024", "r": "الشرقية - الدور الثاني"}, {"y": "2023-2024", "r": "الشرقية - الدور الأول"}, {"y": "2023-2024", "r": "الظاهرة - الدور الثاني"}, {"y": "2023-2024", "r": "الظاهرة - الدور الأول"}, {"y": "2023-2024", "r": "ظفار - الدور الثاني"}, {"y": "2024-2025", "r": "الأسئلة ونموذج الإجابة"}, {"y": "2025-2026", "r": ""}], "2": [{"y": "2023-2024", "r": ""}, {"y": "2024-2025", "r": ""}]}}, "subjects": ["اللغة العربية", "التربية الإسلامية", "الدراسات الاجتماعية", "الرياضيات", "العلوم", "اللغة الإنجليزية"]};
+const AR="٠١٢٣٤٥٦٧٨٩";
+const ar=n=>String(n).replace(/[0-9]/g,d=>AR[+d]);
+const U=D.unit;
+const LESSONS=U.lessons.map((x,i)=>({n:i+1,t:x[0],p:x[1],sum:U.sum[i],qs:U.tq.filter(q=>q.l===i)}));
+const S5=D.subjects;
+const SUBC={"اللغة العربية":[4,18],"التربية الإسلامية":[4,27],"الدراسات الاجتماعية":[3,8],"الرياضيات":[14,33],"العلوم":[3,24],"اللغة الإنجليزية":[4,32]};
+const UNITS=[{n:1,t:"الوحدة الأولى: التلاوة والحفظ",p:22,l:7,open:1},
+             {n:2,t:"الوحدة الثانية: أحكام التلاوة والتفسير",p:60,l:7},
+             {n:3,t:"الوحدة الثالثة: التلاوة والتفسير والسيرة",p:92,l:7},
+             {n:4,t:"الوحدة الرابعة: التجويد والتفسير والحديث والسيرة",p:130,l:6}];
+const app=document.getElementById('app');
+const base='#/g5/s/islamic/t1';
+const CR='الرئيسية › الصف الخامس › التربية الإسلامية › الفصل الأول';
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const papersOf=(s,t)=>((D.papers[s]||{})[String(t)]||[]);
+
+function head(crumb,title,sub){
+  return `<div class="crumb">${crumb}</div><h1>${title}</h1>`+(sub?`<p class="sub">${sub}</p>`:'');
+}
+function toTop(){window.scrollTo(0,0);}
+
+/* ---------- screens ---------- */
+function vHome(){
+  return `<div class="crumb">الرئيسية</div>`
+  + `<div class="hero"><h2>اختباراتي</h2><p>اختبارات وزارية وتدريب ومراجعة، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.</p></div>`
+  + `<div class="quick">
+      <a class="q" href="#/g5"><span class="qi">▦</span><span class="qt">المواد الدراسية</span></a>
+      <a class="q" href="#/g5/p/1/t1"><span class="qi">▤</span><span class="qt">أرشيف الاختبارات</span></a>
+      <a class="q" href="${base}/practice"><span class="qi">✎</span><span class="qt">التدريب والمراجعة</span></a>
+    </div>`
+  + `<div class="sec-h">الصفوف</div>`
+  + `<div class="two">`+[5,6,7,8].map(g=>`<a class="card ${g===5?'':'dim'}" href="${g===5?'#/g5':'javascript:void 0'}"><h3>الصف ${ar(g)}</h3><p>${g===5?'٦ مواد · التربية الإسلامية جاهزة':'خارج النموذج'}</p></a>`).join('')+`</div>`
+  + `<div class="two">`+[9,10,11,12].map(g=>`<div class="card dim"><h3>الصف ${ar(g)}</h3><p>خارج النموذج</p></div>`).join('')+`</div>`
+  + `<p class="note">النموذج يفتح مادة واحدة بمحتوى حقيقي: التربية الإسلامية للصف الخامس، الوحدة الأولى.</p>`;
+}
+function vGrade(){
+  const cards=S5.map((sub,i)=>{
+    const c=SUBC[sub]||[0,0];
+    const on=sub==='التربية الإسلامية';
+    const pp=papersOf(sub,1).length;
+    const t=on?`<a href="#/g5/s/islamic">${sub}</a>`:sub;
+    return `<div class="card"><div class="door">
+      <div class="ico">${on?'☾':'▤'}</div>
+      <div class="txt"><h3>${t}</h3>
+        <p>${ar(c[0])} وحدات · ${ar(c[1])} درسًا${on?'':' · خارج نطاق النموذج'}</p>
+        <a class="mini" href="#/g5/p/${i}/t1">▤ ${ar(pp)} أوراق وزارية</a>
+      </div>
+      <span class="badge st">متاح</span>
+    </div></div>`;
+  }).join('');
+  return head('الرئيسية › الصف الخامس','الصف الخامس','ستّ مواد، كلّها عندها وحدات ودروس. كل بطاقة تقول عدّها الحقيقي وحالتها.')
+  + cards
+  + `<p class="note">كل بطاقة تحمل لينك أوراقها الوزارية، حتى لا تبقى مادة بأوراق بلا طريق للأوراق.</p>`;
+}
+function vSubject(){
+  const c=SUBC['التربية الإسلامية'], pp=papersOf('التربية الإسلامية',1).length;
+  return head('الرئيسية › الصف الخامس › التربية الإسلامية','التربية الإسلامية <span class="badge st" style="vertical-align:middle">متاح</span>',`${ar(c[0])} وحدات · ${ar(c[1])} درسًا في الفصل الأول. الفصل هو البوابة، ومنه تدخل الوحدات.`)
+  + `<a class="card door" href="${base}">
+      <div class="ico">١</div>
+      <div class="txt"><h3>الفصل الأول</h3><p>${ar(c[0])} وحدات · ${ar(c[1])} درسًا · ${ar(pp)} أوراق وزارية</p></div>
+      <div class="arrow">‹</div></a>`
+  + `<div class="card door dim">
+      <div class="ico">٢</div>
+      <div class="txt"><h3>الفصل الثاني</h3><p>٣ وحدات · ٢١ درسًا · ورقتان وزاريتان · خارج نطاق النموذج</p></div>
+      <div class="arrow">‹</div></div>`
+  + `<a class="card door" href="${base}/papers"><div class="ico">▤</div><div class="txt"><h3>الأوراق الوزارية</h3><p>أوراق المادة للفصلين · ${ar(pp+papersOf('التربية الإسلامية',2).length)} أوراق</p></div><div class="arrow">‹</div></a>`
+  + `<p class="note">النموذج يفتح الفصل الأول بالكامل. الفصل الثاني معروض بعدّه الحقيقي فقط.</p>`;
+}
+function vTerm(shape){
+  const seg=`<div class="seg">
+      <button class="${shape==='a'?'on':''}" onclick="go('${base}/a')">أ</button>
+      <button class="${shape==='b'?'on':''}" onclick="go('${base}/b')">ب</button>
+      <button class="${shape==='c'?'on':''}" onclick="go('${base}/c')">ج</button>
+    </div>`;
+  const h='الفصل الأول', pp=papersOf('التربية الإسلامية',1).length;
+  if(shape==='a'){
+    return head(CR,h,'ثلاثة أبواب فقط. كل باب له وظيفة واحدة.')+seg
+    + `<a class="card door" href="${base}/units"><div class="ico">☰</div><div class="txt"><h3>اقرا</h3><p>الوحدات والدروس · ٤ وحدات · ٢٧ درسًا</p></div><div class="arrow">‹</div></a>`
+    + `<a class="card door" href="${base}/practice"><div class="ico">✎</div><div class="txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل</p></div><div class="arrow">‹</div></a>`
+    + `<a class="card door" href="${base}/papers"><div class="ico">▤</div><div class="txt"><h3>أوراق</h3><p>أوراق الفصل الوزارية · ${ar(pp)} أوراق</p></div><div class="arrow">‹</div></a>`
+    + `<p class="note">لا صفحة ملخّصات ولا صفحة مراجعة منفصلة: الملخّص داخل الدرس، والأسئلة داخل الدرس، والأوراق في بابها.</p>`;
+  }
+  if(shape==='b'){
+    return head(CR,h,'مساران فقط: اقرا، وتدرّب. والملخّصات تُطبع من مكان واحد.')+seg
+    + `<a class="card door" href="${base}/units"><div class="ico">☰</div><div class="txt"><h3>اقرا</h3><p>الوحدات والدروس · الملخّص والكلمات المفتاحية</p></div><div class="arrow">‹</div></a>`
+    + `<a class="card door" href="${base}/practice"><div class="ico">✎</div><div class="txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل</p></div><div class="arrow">‹</div></a>`
+    + `<div class="sec-h">الملخّصات والأوراق</div>`
+    + `<a class="card door" href="${base}/print"><div class="ico">⎙</div><div class="txt"><h3>طباعة الملخّصات</h3><p>ملخّصات الوحدة كلها في صفحة واحدة</p></div><div class="arrow">‹</div></a>`
+    + `<a class="card door" href="${base}/papers"><div class="ico">▤</div><div class="txt"><h3>أوراق الفصل الوزارية</h3><p>${ar(pp)} أوراق</p></div><div class="arrow">‹</div></a>`
+    + `<p class="note">الفرق عن «أ»: هنا مسار «اقرا» يحمل الملخّصات والطباعة، ولا يوجد باب ثالث مستقل للأوراق.</p>`;
+  }
+  return head(CR,h,'نفس الأبواب التي تعرفها اليوم، لكن كل باب يؤدي وظيفة واحدة لا أكثر.')+seg
+  + `<a class="card door" href="${base}/print"><div class="ico">◱</div><div class="txt"><h3>المراجعة</h3><p>ملخّصات الوحدة وكلماتها فقط</p><div class="hubjob">وظيفة واحدة: تُقرأ وتُطبع</div></div><div class="arrow">‹</div></a>`
+  + `<a class="card door" href="${base}/practice"><div class="ico">✎</div><div class="txt"><h3>التدريب</h3><p>أسئلة تُجاب وتُصحَّح فورًا فقط</p><div class="hubjob">وظيفة واحدة: تُحلّ الأسئلة</div></div><div class="arrow">‹</div></a>`
+  + `<a class="card door" href="${base}/papers"><div class="ico">▤</div><div class="txt"><h3>الأوراق الوزارية</h3><p>تحميل وطباعة فقط</p><div class="hubjob">وظيفة واحدة: تُنزَّل الورقة</div></div><div class="arrow">‹</div></a>`
+  + `<p class="note">لا تتكرّر المادة في بابين: الملخّص في المراجعة، والسؤال في التدريب، والورقة في الأوراق.</p>`;
+}
+function vUnits(){
+  return head(CR+' › اقرا','الوحدات','الوحدات الأربع كما في البيانات. الوحدة الأولى مفتوحة بالكامل في النموذج.')
+  + `<div class="card">`+UNITS.map(u=>u.open
+      ? `<a class="row" href="${base}/u1"><div class="n">${ar(u.n)}</div><div class="t">${u.t}</div><div class="p">${ar(u.l)} دروس · ص ${ar(u.p)}</div></a>`
+      : `<div class="row"><div class="n">${ar(u.n)}</div><div class="t" style="color:var(--muted)">${u.t}</div><div class="p">${ar(u.l)} دروس · ص ${ar(u.p)}</div></div>`).join('')+`</div>`
+  + `<p class="note">الوحدات ٢ و ٣ و ٤ معروضة بعنوانها وصفحتها وعدد دروسها؛ محتواها خارج نطاق النموذج.</p>`;
+}
+function vUnit(){
+  return head(CR+' › اقرا › الوحدة الأولى',U.t,`٤ وحدات · ٢٧ درسًا · تبدأ من ص ${ar(LESSONS[0].p)}`)
+  + `<div class="card">`+LESSONS.map(l=>`<a class="row" href="${base}/u1/l${l.n}"><div class="n">${ar(l.n)}</div><div class="t">${l.t}</div><div class="p">ص ${ar(l.p)}</div></a>`).join('')+`</div>`
+  + `<div class="btns"><a class="btn pri" href="${base}/practice">تدريب على الوحدة</a><a class="btn sec" href="${base}/print">طباعة الوحدة</a></div>`
+  + `<p class="note">صفحة الوحدة قائمة دروس وأرقام صفحات وبسّ. لا تُطبع فيها نقاط الدرس: كل شرح مكانه صفحة الدرس.</p>`;
+}
+function vLesson(n){
+  const l=LESSONS[n-1];
+  return head(CR+` › الوحدة الأولى › الدرس ${ar(l.n)}`,l.t,`الكتاب ص ${ar(l.p)}`)
+  + `<div class="sec-h">الملخّص</div><div class="card"><ul class="b">${l.sum.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div>`
+  + `<div class="sec-h">الكلمات المفتاحية</div><div class="card"><div class="chips">${l.sum.key.map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</div></div>`
+  + `<div class="sec-h">خطأ شائع</div><div class="card"><span class="badge ph">نصّ تجريبي للمكان</span><p style="margin:8px 0 0;font-size:13.2px;line-height:1.8">هنا يُكتب الخطأ الشائع لهذا الدرس من دليل المعلّم، ثم التصحيح في سطر واحد.</p></div>`
+  + `<div class="sec-h">صورة من الكتاب</div><div class="card"><div class="pic">مكان صورة الكتاب · ص ${ar(l.p)}</div></div>`
+  + `<div class="sec-h">أربعة أسئلة</div><div class="card" id="qs">${l.qs.map((q,qi)=>`<div class="q1"><p class="qh">${ar(qi+1)}) ${esc(q.q)}</p>${q.o.map((o,oi)=>`<button class="opt" data-q="${qi}" data-o="${oi}" onclick="pick(this,${q.a})">${esc(o)}</button>`).join('')}<div class="exp" hidden></div></div>`).join('')}</div>`
+  + `<div class="score" id="score">٠ من ${ar(l.qs.length)}</div>`
+  + `<div class="btns">${n>1?`<a class="btn sec" href="${base}/u1/l${n-1}">الدرس السابق</a>`:''}${n<LESSONS.length?`<a class="btn pri" href="${base}/u1/l${n+1}">الدرس التالي</a>`:''}</div>`;
+}
+function vPractice(){
+  return head(CR+' › تدرّب','تدرّب','صفحة تدريب واحدة بثلاثة أوضاع. لا شيء آخر غير الأسئلة.')
+  + `<a class="card door" href="javascript:void 0"><div class="ico">١</div><div class="txt"><h3>بالدرس</h3><p>٢٧ درسًا في الفصل · أربعة أسئلة لكل درس</p></div><div class="arrow">‹</div></a>`
+  + `<a class="card door" href="javascript:void 0"><div class="ico">٢</div><div class="txt"><h3>بالوحدة</h3><p>أسئلة الوحدة الأولى كاملة · ${ar(U.tq.length)} سؤالًا</p></div><div class="arrow">‹</div></a>`
+  + `<a class="card door" href="javascript:void 0"><div class="ico">٣</div><div class="txt"><h3>شامل</h3><p>كل وحدات الفصل، عشوائيًا</p></div><div class="arrow">‹</div></a>`
+  + `<p class="note">هذه الصفحة تحلّ محلّ «الاختبارات» و«التدريب» الموجودين اليوم، بلا تكرار.</p>`;
+}
+function vPapers(i,term){
+  const s=S5[i]||'التربية الإسلامية';
+  const list=papersOf(s,term);
+  return head(`الرئيسية › الصف الخامس › ${s} › الأوراق الوزارية`,`الأوراق الوزارية · ${s}`,`الفصل ${term===1?'الأول':'الثاني'} · ${ar(list.length)} أوراق`)
+  + `<div class="card">${list.map(p=>`<div class="paper"><div class="meta"><b>${p.r||'ورقة وزارية'}</b><span>${p.y}</span></div><a class="pdf" href="javascript:void 0">الورقة</a><a class="pdf" href="javascript:void 0">الإجابة</a></div>`).join('')}</div>`
+  + `<p class="note">في النموذج الأزرار لا تُحمّل شيئًا. الأعداد حقيقية من فهرس الموقع.</p>`;
+}
+function vPrint(){
+  return head(CR+' › طباعة الملخّصات','ملخّصات الوحدة الأولى','كل الدروس في صفحة واحدة، جاهزة للطباعة.')
+  + LESSONS.map(l=>`<div class="card"><div class="sec-h" style="margin:0 0 6px">${l.t} · ص ${ar(l.p)}</div><ul class="b">${l.sum.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul><div class="chips" style="margin-top:8px">${l.sum.key.map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</div></div>`).join('');
+}
+
+/* ---------- interaction ---------- */
+window.pick=function(btn,a){
+  const box=btn.parentElement;
+  if(box.dataset.done)return;
+  box.dataset.done='1';
+  const opts=[...box.querySelectorAll('.opt')];
+  const qi=+btn.dataset.q;
+  opts.forEach(o=>o.disabled=true);
+  const right=+btn.dataset.o===a;
+  box.dataset.correct=right?'1':'0';
+  btn.classList.add(right?'right':'wrong');
+  if(!right)opts[a].classList.add('right');
+  const exp=box.querySelector('.exp');
+  const q=U.tq.filter(q=>q.l===curLesson-1)[qi];
+  exp.textContent=(right?'صحيح. ':'الصواب: '+q.o[a]+'. ')+q.e;
+  exp.hidden=false;
+  const st=box.closest('#qs');
+  const done=[...st.querySelectorAll('.q1')].filter(x=>x.dataset.done).length;
+  const good=[...st.querySelectorAll('.q1')].filter(x=>x.dataset.correct==='1').length;
+  document.getElementById('score').textContent=`${ar(good)} من ${ar(curLessonQs)} · أجبت ${ar(done)}`;
+};
+let curLesson=1,curLessonQs=4;
+window.go=h=>{location.hash=h;};
+document.getElementById('back').onclick=()=>history.back();
+if(location.search.indexOf('flat')>=0){var tb=document.getElementById('tabs');tb.style.position='static';tb.style.boxShadow='none';document.querySelector('.wrap').style.paddingBottom='0';}
+
+/* ---------- router ---------- */
+function renderTabs(p){
+  const home=p.length===0;
+  const grades=p.length===1&&p[0]==='g5';
+  const exams=p.includes('p')||p.includes('papers');
+  const learn=p.includes('s')&&!exams;
+  const T=[['#/','⌂','الرئيسية',home],['#/g5','▦','الصفوف',grades],['#/g5/p/1/t1','▤','الاختبارات',exams],[base+'/units','☰','التعلّم',learn]];
+  document.getElementById('tabs').innerHTML=T.map(t=>`<a class="tab ${t[3]?'on':''}" href="${t[0]}"><span class="ti">${t[1]}</span>${t[2]}</a>`).join('');
+}
+function render(){
+  const h=location.hash.replace(/^#/,'')||'/';
+  const p=h.split('/').filter(Boolean);
+  let html='';
+  if(p.length===0){html=vHome();}
+  else if(p[0]==='g5'&&p.length===1){html=vGrade();}
+  else if(p[0]==='g5'&&p[1]==='p'){html=vPapers(+p[2]||0,+String(p[3]||'t1').slice(1));}
+  else if(p[0]==='g5'&&p[1]==='s'&&p[2]==='islamic'&&!p[3]){html=vSubject();}
+  else if(p[0]==='g5'&&p[1]==='s'&&p[3]==='t1'){
+    if(!p[4]){html=vTerm('a');}
+    else if(['a','b','c'].includes(p[4])){html=vTerm(p[4]);}
+    else if(p[4]==='units'){html=vUnits();}
+    else if(p[4]==='practice'){html=vPractice();}
+    else if(p[4]==='papers'){html=vPapers(1,1);}
+    else if(p[4]==='print'){html=vPrint();}
+    else if(p[4]==='u1'){
+      if(!p[5]){html=vUnit();}
+      else if(/^l[1-7]$/.test(p[5])){curLesson=+p[5].slice(1);curLessonQs=LESSONS[curLesson-1].qs.length;html=vLesson(curLesson);}
+      else html=vUnit();
+    }
+    else html=vTerm('a');
+  }
+  else html=vHome();
+  app.innerHTML=html;
+  renderTabs(p);
+  toTop();
+}
+window.addEventListener('hashchange',render);
+render();
+</script>
+</body>
+</html>
