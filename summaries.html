@@ -95,7 +95,7 @@ function booksHtml(){
   var h='<div class="zbk"><div class="zbc"><img loading="lazy" src="'+base+'files/mobile/1.jpg" alt="غلاف '+esc(n)+'"><div class="zbt"><b>'+esc(n)+'</b><small>'+(sn[term]||'')+' · كتاب الوزارة</small></div></div></div>';
   h+='<div class="zu"><h3>وحدات '+(sn[term]||'')+'</h3><p class="hint">ملخص كل وحدة وأهم نقاطها وشرح دروسها صفحة صفحة.</p>';
   h+=ZU.units.map(function(u){
-    return '<a class="zrow" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+'&from=sum"><span>الوحدة '+u.u+' · '+esc(u.t)+'</span><span class="p">'+(u.lessons?u.lessons.length:0)+' دروس ›</span></a>';
+    return '<a class="zrow" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+'&from=sum"><span>الوحدة '+u.u+' · '+esc(u.t)+'</span><span class="p">'+(u.sum?u.sum.length:(u.lessons?u.lessons.length:0))+' دروس ›</span></a>';
   }).join('');
   h+='</div>';
   return h;
@@ -107,7 +107,9 @@ if(!n){
     var rows=subs.map(function(k){
       var zu=(typeof ZUNITS!=='undefined'&&ZUNITS[g]&&ZUNITS[g][k])||null;
       var un=(zu&&zu.units)?zu.units.length:0;
-      var det=un?(un+' وحدات · ملخص كل درس بالصور'):'ملخصات الوحدة';
+      var allL=[],pics=0;
+      if(zu&&zu.units)zu.units.forEach(function(u){(u.sum||[]).forEach(function(s){allL.push(s);if(s.im)pics++;});});
+      var det=un?((allL.length&&pics===allL.length)?(un+' وحدات · ملخص كل درس بالصور'):(un+' وحدات · ملخصات الدروس')):'ملخصات الوحدة';
       return '<a class="zrow" href="./summaries.html?grade='+g+'&subject='+encodeURIComponent(k)+'"><span>'+esc(k)+'</span><span class="p">'+det+' ›</span></a>';
     }).join('');
     app.innerHTML='<div class="zu"><h3>مواد '+(GN[g]||'')+'</h3><p class="hint">ملخصات الفصل الدراسي الأول، مادة مادة.</p>'+rows+'</div>';
