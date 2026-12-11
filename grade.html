@@ -47,11 +47,20 @@ if(g===5||g===6){
  /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
  /* Draw as soon as the page is usable, then draw again when every unit file has run:
     a slow connection must never leave the counts short. */
- var done=function(){ladder();};
+ var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
  loadScripts(['./shared/papers-index.js','./shared/learn-path.js'],function(){
   window.addEventListener('zunits-ready',done);
   var z=document.createElement('script');z.src='./shared/zunits.js';document.head.appendChild(z);
-  setTimeout(done,8000);
+  /* zunits.js writes its unit files with document.write while the page is still parsing, so the
+     event above never fires and the page would wait for a timer. Poll until every subject of this
+     grade is registered, then draw once: no empty page, and never half a grade's counts. */
+  var want=(typeof ZSUBJ!=='undefined'&&ZSUBJ[g])?ZSUBJ[g].length:1,tries=0;
+  (function poll(){
+   if(drawn)return;
+   var got=(window.ZUNITS&&window.ZUNITS[g])?Object.keys(window.ZUNITS[g]).length:0;
+   if(got>=want||++tries>120){done();return}
+   setTimeout(poll,60);
+  })();
  });
 }
 else{

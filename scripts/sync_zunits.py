@@ -15,7 +15,7 @@ import os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOADER = os.path.join(ROOT, 'shared', 'zunits.js')
 FOLDER = os.path.join(ROOT, 'shared', 'zunits')
-NEEDLE = 'base + "zunits/" + files[j]'
+NEEDLE = 'base + "zunits/" + list[j]'
 PAT = re.compile(r'^[ \t]*var files = \[(.*?)\];[ \t]*$', re.M)
 
 

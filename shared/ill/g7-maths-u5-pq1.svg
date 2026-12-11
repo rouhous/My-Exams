@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200" font-family="sans-serif">
+<rect width="380" height="200" fill="#ffffff"/>
+<polygon points="60,170 264,170 226.8,30" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M 96,170 A 36,36 0 0 0 87.6,146.9" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M 228,170 A 36,36 0 0 1 254.7,135.2" fill="none" stroke="#000" stroke-width="2"/>
+<text x="106" y="160" font-size="17" text-anchor="middle" direction="rtl">٤٠°</text>
+<text x="232" y="146" font-size="17" text-anchor="middle" direction="rtl">٧٥°</text>
+<text x="56" y="192" font-size="19" text-anchor="middle" direction="rtl">(أ)</text>
+<text x="268" y="192" font-size="19" text-anchor="middle" direction="rtl">(ب)</text>
+<text x="216" y="24" font-size="19" text-anchor="middle" direction="rtl">(ج)</text>
+</svg>
