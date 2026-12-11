@@ -45,3 +45,12 @@ body.jz-g5-flow[data-jz-theme="energetic"] .lp-row .g5-flow-art{border-color:#e1
  .g5-flow-page .lz{padding:14px}
 }
 @media(prefers-reduced-motion:reduce){.g5-flow-page .lp-row{transition:none}.g5-flow-page .lp-row:hover{transform:none}}
+
+/* Non-image placeholders keep lesson cards intentional when an illustration is not available. */
+.g5-flow-page .lp-row .g5-flow-art-placeholder{object-fit:initial;padding:0}
+.g5-flow-page .g5-past-exams-entry{margin-top:13px;min-height:88px;text-decoration:none}
+.g5-flow-page .g5-past-exams-icon{display:flex;flex:none;width:58px;height:58px;align-items:center;justify-content:center;border-radius:15px;background:linear-gradient(145deg,var(--jc-deep),var(--jc-teal));color:#fff;font-size:25px;font-weight:800}
+.g5-flow-page .g5-past-exams-copy{display:flex;min-width:0;flex:1;flex-direction:column;gap:3px}
+.g5-flow-page .g5-past-exams-copy .t{display:block}
+.g5-flow-page .g5-past-exams-copy .p{display:block;flex:none;text-align:right;font-size:11px;line-height:1.7;white-space:normal}
+body.jz-g5-flow[data-jz-theme="energetic"] .g5-past-exams-icon{background:linear-gradient(145deg,#30266f,#5141c8)}

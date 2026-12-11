@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة واختبارات وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <meta name="theme-color" content="#0f4c55">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
@@ -50,8 +50,8 @@
 </style>
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-grade-preview.css?v=1">
-<link rel="stylesheet" href="./shared/jahez-g5-continuity.css?v=1">
-<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=7">
+<link rel="stylesheet" href="./shared/jahez-g5-continuity.css?v=2">
+<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=9">
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
@@ -60,7 +60,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/journey-results.js"></script>
-<script src="./shared/learn-path.js?v=2"></script>
+<script src="./shared/learn-path.js?v=3"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -73,27 +73,31 @@ if(!GN[g]||!n||!subj){location.replace('./index.html')}
 else{
 var unit=(subj.units||[]).filter(function(x){return x.u===u})[0]||(subj.units||[])[0];
 if(!unit){location.replace('./index.html')}
-var les=(unit.sum||[])[li]||null;
+var sourceLesson=(unit.lessons||[])[li]||null;
+var les=(unit.sum||[])[li]||(sourceLesson?{t:sourceLesson[0]||'',p:sourceLesson[1]||0,s:'',b:[],key:[],cm:'',im:''}:null);
 if(!les){location.replace('./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':''))}
-var LP6=(g===5||g===6);if(LP6)document.body.classList.add('lp');
+var LP6=(g===5||g===6),LP_DESIGN=g>=5&&g<=12;if(LP_DESIGN)document.body.classList.add('lp');
 var qs=((unit.tq||[]).filter(function(q){return q.l===li})).slice(0,LP6?4:8);
 document.getElementById('ht').textContent=LP.ui(les.t);
-document.getElementById('hp').textContent=GN[g]+' · '+n+' · '+unit.t+' · ص '+les.p;
+document.getElementById('hp').textContent=GN[g]+' · '+n+' · '+LP.ui(unit.t)+' · ص '+LP.ar(les.p);
 document.title=LP.ui(les.t)+' — '+LP.ui(unit.t)+' | جاهز للاختبارات';
 var backHref='./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'');
 var h='';
-if(LP6){
+if(LP_DESIGN){
  var tu=encodeURIComponent(n);
- h+='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a><i>›</i><a href="./subject.html?grade='+g+'&subject='+tu+'&term='+term+'">'+esc(n)+'</a><i>›</i><a href="./unit.html?grade='+g+'&subject='+tu+'&unit='+unit.u+'&term='+term+'">'+esc(LP.unitTitle(unit))+'</a></div>';
+ h+='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i>'+(g===5?'<a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a><i>›</i>':'')+'<a href="./subject.html?grade='+g+'&subject='+tu+'&term='+term+'">'+esc(n)+'</a><i>›</i><a href="./unit.html?grade='+g+'&subject='+tu+'&unit='+unit.u+'&term='+term+'">'+esc(LP.unitTitle(unit))+'</a></div>';
  h+='<h1 class="lp-h1">'+esc(LP.ui(les.t))+'</h1>';
  h+='<p class="lp-sub">'+(les.p?'الكتاب ص '+LP.ar(les.p)+' · ':'')+esc(n)+' · '+esc(LP.ui(unit.t||('الوحدة '+unit.u)))+'</p>';
 }
-h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
-if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
-if(les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
-h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
-if(les.key&&les.key.length){h+='<div class="kwrow"><b>كلمات للحفظ</b>'+les.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>'}
-h+='</div>';
+var hasLessonBody=!!(les.s||(les.b||[]).length||(les.key||[]).length||les.cm||(g===5&&les.im));
+if(g===5||hasLessonBody){
+ h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
+ if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
+ if(g===5&&les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
+ h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
+ if(les.key&&les.key.length){h+='<div class="kwrow"><b>كلمات للحفظ</b>'+les.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>'}
+ h+='</div>';
+}
 if(les.cm){h+='<div class="lz"><h3>⚠️ الخطأ الشائع</h3><div class="cm">'+esc(les.cm)+'</div></div>'}
 if(qs.length){
  h+='<div class="sc" id="sc"></div>';
@@ -155,7 +159,7 @@ function finish(){
 }
 }
 </script>
-<script src="./shared/jahez-grade-preview.js?v=2"></script>
-<script src="./shared/jahez-g5-pages.js"></script>
+<script src="./shared/jahez-grade-preview.js?v=4"></script>
+<script src="./shared/jahez-g5-pages.js?v=3"></script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>

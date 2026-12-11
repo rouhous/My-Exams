@@ -38,6 +38,7 @@
  function hrefUnit(subject,unit){return './unit.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&term=1';}
  function hrefLesson(subject,unit,index){return './lesson.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&l='+index+'&term=1';}
  function render(ctx){
+  if(ctx.grade!==5){renderExpanded(ctx);return;}
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName,Z=window.ZUNITS&&window.ZUNITS[grade]||{};
   var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(s){return Z[s]&&Z[s].units&&Z[s].units.length;});
   /* Grade-wide totals must include both terms and all subjects, not only the visible Term 1 cards. */
@@ -91,6 +92,105 @@
   applyTheme(saved,false);
   document.getElementById('jz-theme-toggle').addEventListener('click',function(){applyTheme(document.body.getAttribute('data-jz-theme')==='energetic'?'modern':'energetic',true);});
  }
+
+ /* Verified illustration filenames from shared/ill for Grades 6–12. */
+ var EXTRA_ASSETS={};
+ ["g10-ar-u1-l1.svg","g10-ar-u1-l2.svg","g10-ar-u1-l3.svg","g10-ar-u1-l4.svg","g10-ar-u2-l1.svg","g10-ar-u2-l2.svg","g10-ar-u2-l3.svg","g10-ar-u3-l1.svg","g10-ar-u3-l2.svg","g10-ar-u3-l3.svg","g10-ar-u3-l4.svg","g10-ar-u4-l1.svg","g10-ar-u4-l2.svg","g10-ar-u4-l3.svg","g10-ar-u4-l4.svg","g10-ar-u5-l1.svg","g10-ar-u5-l2.svg","g10-ar-u5-l3.svg","g10-ar-u6-l1.svg","g10-ar-u6-l2.svg","g10-ar-u6-l3.svg","g10-ar-u6-l4.svg","g10-ar-u7-l1.svg","g10-ar-u7-l2.svg","g10-ar-u7-l3.svg","g10-ar-u8-l1.svg","g10-ar-u8-l2.svg","g10-ar-u8-l3.svg","g10-ar-u8-l4.svg","g10-ar-u9-l1.svg","g10-ar-u9-l2.svg","g10-ar-u9-l3.svg","g10-ar-u9-l4.svg","g10-bio-u1-l1.svg","g10-bio-u1-l2.svg","g10-bio-u1-l4.svg","g10-bio-u2-l1.svg","g10-bio-u2-l2.svg","g10-bio-u3-l1.svg","g10-bio-u3-l3.svg","g10-bio-u4-l1.svg","g10-bio-u4-l2.svg","g10-bio-u4-l3.svg","g10-bio-u4-l4.svg","g10-chem-u1-l1.webp","g10-chem-u1-l2.svg","g10-chem-u1-l3.svg","g10-chem-u1-l4.webp","g10-chem-u2-l1.svg","g10-chem-u2-l2.webp","g10-chem-u2-l3.svg","g10-chem-u2-l4.webp","g10-chem-u3-l1.svg","g10-chem-u3-l2.webp","g10-chem-u3-l3.svg","g10-chem-u3-l4.webp","g10-chem-u3-l5.svg","g10-chem-u4-l1.webp","g10-chem-u4-l2.webp","g10-chem-u4-l3.webp","g10-chem-u5-l1.webp","g10-chem-u5-l2.webp","g10-chem-u6-l1.webp","g10-chem-u6-l2.webp","g10-chem-u6-l3.webp","g10-chem-u7-l1.webp","g10-chem-u7-l2.webp","g10-chem-u8-l1.webp","g10-chem-u8-l2.webp","g10-chem-u8-l3.webp","g10-isl-u1-l1.svg","g10-isl-u1-l2.svg","g10-isl-u1-l3.svg","g10-isl-u1-l4.svg","g10-isl-u2-l1.svg","g10-isl-u2-l2.svg","g10-isl-u2-l3.svg","g10-isl-u3-l1.svg","g10-isl-u3-l2.svg","g10-isl-u3-l3.svg","g10-isl-u3-l4.svg","g10-isl-u4-l1.svg","g10-isl-u4-l2.svg","g10-isl-u4-l3.svg","g10-isl-u4-l4.svg","g10-isl-u5-l1.svg","g10-isl-u5-l2.svg","g10-isl-u5-l3.svg","g10-isl-u5-l4.svg","g10-isl-u6-l1.svg","g10-isl-u6-l2.svg","g10-isl-u6-l3.svg","g10-math-u1-l1.svg","g10-math-u1-l2.svg","g10-math-u1-l3.svg","g10-math-u1-l4.svg","g10-math-u2-l1.svg","g10-math-u2-l2.svg","g10-math-u2-l3.svg","g10-math-u3-l1.svg","g10-math-u4-l1.svg","g10-math-u4-l2.svg","g10-math-u5-l1.svg","g10-math-u5-l3.svg","g10-math-u6-l1.svg","g10-math-u7-l1.svg","g10-math-u7-l2.svg","g10-math-u7-l3.svg","g10-math-u8-l1.svg","g10-physics-u1-l1.svg","g10-physics-u1-l2.webp","g10-physics-u1-l3.svg","g10-physics-u1-l4.svg","g10-physics-u10-l1.svg","g10-physics-u10-l2.svg","g10-physics-u10-l3.svg","g10-physics-u11-l1.svg","g10-physics-u2-l1.svg","g10-physics-u2-l2.webp","g10-physics-u3-l1.svg","g10-physics-u3-l2.svg","g10-physics-u4-l1.svg","g10-physics-u4-l2.svg","g10-physics-u4-l4.svg","g10-physics-u5-l1.svg","g10-physics-u5-l3.svg","g10-physics-u6-l1.svg","g10-physics-u6-l2.svg","g10-physics-u7-l1.svg","g10-physics-u8-l1.svg","g10-physics-u9-l1.svg","g10-physics-u9-l2.svg","g10-physics-u9-l3.svg","g10-so-u1-l1.svg","g10-so-u1-l2.svg","g10-so-u2-l1.svg","g10-so-u2-l2.svg","g10-so-u3-l1.svg","g10-so-u3-l2.svg","g10-so-u3-l3.svg","g12-arabic-u2-l1.webp","g12-arabic-u3-l5.webp","g12-biology-u1-l4.webp","g12-biology-u2-l4.webp","g12-biology-u3-l3.webp","g12-biology-u4-l2.webp","g12-islamic-u1-l1.webp","g12-islamic-u1-l2.webp","g12-islamic-u1-l3.webp","g12-islamic-u2-l1.webp","g12-islamic-u2-l2.webp","g12-islamic-u2-l3.webp","g12-islamic-u2-l4.webp","g12-islamic-u2-l5.webp","g12-islamic-u3-l1.webp","g12-islamic-u3-l2.webp","g12-islamic-u3-l3.webp","g12-islamic-u3-l4.webp","g12-islamic-u3-l5.webp","g12-islamic-u4-l1.webp","g12-islamic-u4-l2.webp","g12-islamic-u4-l3.webp","g12-islamic-u4-l4.webp","g12-islamic-u5-l1.webp","g12-islamic-u5-l2.webp","g12-islamic-u5-l3.webp","g12-islamic-u5-l4.webp","g12-islamic-u5-l5.webp","g12-islamic-u6-l1.webp","g12-islamic-u6-l2.webp","g12-islamic-u6-l3.webp","g12-islamic-u6-l4.webp","g12-islamic-u6-l5.webp","g6-arabic-u1-l3.webp","g6-arabic-u2-l1.webp","g6-arabic-u3-l1.webp","g6-islamic-u1-l1.webp","g6-islamic-u2-l5.webp","g6-islamic-u3-l1.webp","g6-islamic-u4-l1.webp","g6-math-u1-l1.webp","g6-math-u2-l5.webp","g6-math-u3-l9.webp","g6-math-u4-l6.webp","g6-science-u1-l2.webp","g6-science-u1-l5.webp","g6-science-u2-l2.webp","g6-science-u2-l8.webp","g6-science-u3-l2.webp","g6-social-u1-l1.svg","g6-social-u1-l1.webp","g6-social-u1-l2.svg","g6-social-u1-l2.webp","g6-social-u2-l1.svg","g6-social-u2-l1.webp","g6-social-u3-l2.svg","g7-science-u1-l1.webp","g7-science-u1-l10.webp","g7-science-u1-l3.webp","g7-science-u1-l4.webp","g7-science-u1-l5.webp","g7-science-u1-l8.webp","g7-science-u1-l9.webp","g7-science-u3-l1.webp","g7-science-u3-l10.webp","g7-science-u3-l11.webp","g7-science-u3-l12.webp","g7-science-u3-l13.webp","g7-science-u3-l14.webp","g7-science-u3-l2.webp","g7-science-u3-l3.webp","g7-science-u3-l4.webp","g7-science-u3-l6.webp","g7-science-u3-l7.webp","g7-science-u3-l8.webp","g7-science-u3-l9.webp","g7-science-u4-l1.webp","g7-science-u4-l2.webp","g7-science-u4-l3.webp","g7-science-u4-l4.webp","g7-science-u4-l5.webp","g7-science-u4-l8.webp","g7-science-u5-l2.webp","g7-science-u5-l3.webp","g7-science-u5-l4.webp","g7-science-u5-l5.webp","g7-science-u5-l6.webp","g7-science-u5-l7.webp","g7-science-u5-l9.webp","g7-science-u6-l1.webp","g7-science-u6-l3.webp","g7-science-u6-l4.webp","g7-science-u6-l6.webp","g7-science-u6-l7.webp","g8-math-u1-l1.webp","g8-math-u2-l2.webp","g8-math-u3-l1.webp","g8-math-u4-l2.webp","g8-math-u5-l8.webp","g8-math-u6-l2.webp","g8-math-u7-l3.webp","g8-math-u8-l1.webp","g8-science-u1-l1.webp","g8-science-u1-l5.webp","g8-science-u2-l3.webp","g8-science-u3-l4.webp","g8-science-u3-l5.webp","g8-science-u4-l4.webp","g8-science-u5-l1.webp","g8-science-u6-l5.webp","g9-islamic-u1-l1.webp","g9-islamic-u1-l5.webp","g9-islamic-u2-l1.webp","g9-islamic-u2-l3.webp","g9-islamic-u3-l3.webp","g9-islamic-u3-l4.webp"].forEach(function(name){EXTRA_ASSETS[name]=1;});
+ var GRADE_SLUGS={
+  6:{'اللغة العربية':['arabic'],'التربية الإسلامية':['islamic'],'الدراسات الاجتماعية':['social'],'الرياضيات':['math'],'العلوم':['science'],'اللغة الإنجليزية':['english']},
+  7:{'اللغة العربية':['arabic'],'التربية الإسلامية':['islamic'],'الدراسات الاجتماعية':['social'],'الرياضيات':['math'],'العلوم':['science'],'اللغة الإنجليزية':['english']},
+  8:{'الرياضيات':['math'],'العلوم':['science']},
+  9:{'الأحياء':['bio'],'التربية الإسلامية':['islamic'],'الدراسات الاجتماعية':['social'],'الرياضيات':['math'],'الفيزياء':['phys'],'الكيمياء':['chem'],'اللغة الإنجليزية':['english'],'اللغة العربية':['arabic'],'المهارات الحياتية':['skills'],'تقنية المعلومات':['it']},
+  10:{'الأحياء':['bio'],'التربية الإسلامية':['isl'],'الدراسات الاجتماعية':['so'],'الرياضيات':['math'],'الفيزياء':['physics'],'الكيمياء':['chem'],'اللغة العربية':['ar']},
+  11:{},
+  12:{'الأحياء':['biology'],'التربية الإسلامية':['islamic'],'اللغة العربية':['arabic'],'الفيزياء':['physics'],'الكيمياء':['chemistry'],'الرياضيات الأساسية':['mathbasic'],'الرياضيات المتقدمة':['mathadv']}
+ };
+ function verifiedExtra(src){
+  var value=String(src||'').trim();
+  if(!/\.(?:webp|png|jpe?g|svg)(?:[?#].*)?$/i.test(value))return '';
+  var name=value.split(/[?#]/)[0].split('/').pop();
+  /* Remote illustrations are accepted only when an identical local asset is verified. */
+  return EXTRA_ASSETS[name]?'./shared/ill/'+name:'';
+ }
+ function lessonImageFor(grade,subject,unit,index){
+  var rows=lessonsFor(unit),lesson=rows[index];if(!lesson)return '';
+  var raw=lesson.raw&&verifiedExtra(lesson.raw.im);if(raw)return raw;
+  var aliases=(GRADE_SLUGS[grade]&&GRADE_SLUGS[grade][subject])||[];
+  var unitNo=+unit.u,lessonNo=lesson.index+1;
+  for(var a=0;a<aliases.length;a++){
+   var prefixes=['g'+grade+'-'+aliases[a]+'-u'+unitNo+'-l'+lessonNo,'g'+grade+'-'+aliases[a]+'-t2-u'+unitNo+'-l'+lessonNo];
+   for(var q=0;q<prefixes.length;q++){
+    var candidates=[prefixes[q]+'.webp',prefixes[q]+'.svg'];
+    for(var c=0;c<candidates.length;c++)if(EXTRA_ASSETS[candidates[c]])return './shared/ill/'+candidates[c];
+   }
+  }
+  return '';
+ }
+ function firstImageFor(grade,subject,unit){
+  var rows=lessonsFor(unit);
+  for(var i=0;i<rows.length;i++){var src=lessonImageFor(grade,subject,unit,i);if(src)return src;}
+  return '';
+ }
+ function subjectImageFor(grade,subject,units){
+  for(var i=0;i<units.length;i++){var src=firstImageFor(grade,subject,units[i]);if(src)return src;}
+  return '';
+ }
+ function gradeSubjects(grade,LP){
+  var list=[];
+  if(grade>=7){
+   if(Array.isArray(window.ZAW))window.ZAW.forEach(function(r){if(+r[0]===grade&&list.indexOf(r[3])<0)list.push(r[3]);});
+   if(window.ZSUBJ&&window.ZSUBJ[grade])window.ZSUBJ[grade].forEach(function(n){if(list.indexOf(n)<0)list.push(n);});
+   if(list.indexOf('اللغة الإنجليزية')<0)list.push('اللغة الإنجليزية');
+   list.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar');});
+   return list;
+  }
+  if(window.ZSUBJ&&window.ZSUBJ[grade])return window.ZSUBJ[grade].slice();
+  return LP.subjectsOf(grade);
+ }
+ function placeholder(label,className){
+  var safe=String(label==null?'':label).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});
+  return '<span class="'+className+' g5-flow-art-placeholder" aria-hidden="true">'+safe+'</span>';
+ }
+ function renderExpanded(ctx){
+  var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName;
+  document.body.setAttribute('data-grade',String(grade));
+  document.body.classList.add('jz-concept-grade');
+  var top=document.querySelector('.om-top');
+  if(top){top.className='concept-header';top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';}
+  var hero=document.querySelector('.om-hero');if(hero)hero.remove();
+  var subjects=gradeSubjects(grade,LP),T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
+  var totalUnits=T1.units+T2.units,totalLessons=T1.lessons+T2.lessons;
+  var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
+  o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>الفصلان الدراسيان</p></div><span class="concept-grade-seal">'+String(grade).padStart(2,'0')+'</span></div>';
+  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+String(subjects.length)+' مواد</span><span>'+String(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+String(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
+  o+='<div class="concept-term-heading"><div><span class="concept-kicker">الفصلان الدراسيان</span><h2>المواد</h2></div><span>'+String(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
+  subjects.forEach(function(subject,si){
+   var units1=LP.unitsOf(grade,subject,'1'),units2=LP.unitsOf(grade,subject,'2'),allUnits=units1.concat(units2);
+   var lessonTotal=0;allUnits.forEach(function(u){lessonTotal+=lessonsFor(u).length;});
+   var hasUnits=allUnits.length>0,hasPast=Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===grade&&r[3]===subject;});
+   var inOfficial=!!(window.ZSUBJ&&window.ZSUBJ[grade]&&window.ZSUBJ[grade].indexOf(subject)>=0);
+   var skill=/إنجليزية/.test(subject),skillUrl=skill?(grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade):'';
+   var href=(!inOfficial&&skillUrl)?skillUrl:'./subject.html?grade='+grade+'&subject='+encodeURIComponent(subject);
+   var label=(hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'';
+   var src=subjectImageFor(grade,subject,allUnits);
+   var visual=src?img(src,'concept-subject-image'):placeholder((subject||'').trim().charAt(0)||'•','concept-subject-image');
+   o+='<article class="concept-subject-card" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
+  });
+  o+='</div></section></div>';
+  document.getElementById('app').innerHTML=o;
+  var saved='modern';try{var stored=localStorage.getItem('JZ_VISUAL_THEME_V1');if(stored==='energetic'||stored==='modern')saved=stored;}catch(e){}
+  function applyTheme(theme,save){
+   document.body.setAttribute('data-jz-theme',theme);
+   var b=document.getElementById('jz-theme-toggle'),energetic=theme==='energetic';
+   if(b){b.setAttribute('aria-pressed',energetic?'true':'false');b.setAttribute('aria-label',energetic?'التبديل إلى النمط الأكاديمي':'التبديل إلى النمط الحيوي');var lab=b.querySelector('.jz-theme-label'),ico=b.querySelector('.jz-theme-icon');if(lab)lab.textContent=energetic?'النمط الأكاديمي':'النمط الحيوي';if(ico)ico.textContent=energetic?'◈':'✦';}
+   var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=energetic?'#4934b8':'#0f4c55';
+   if(save){try{localStorage.setItem('JZ_VISUAL_THEME_V1',theme);}catch(e){}}
+  }
+  applyTheme(saved,false);
+  var toggle=document.getElementById('jz-theme-toggle');
+  if(toggle)toggle.addEventListener('click',function(){applyTheme(document.body.getAttribute('data-jz-theme')==='energetic'?'modern':'energetic',true);});
+ }
+
  function imageFor(subject,unit,index){
   var rows=lessonsFor(unit),lesson=rows[index];
   return lesson?lessonImage(subject,unit,lesson):'';
@@ -100,5 +200,5 @@
   for(var i=0;i<rows.length;i++){var src=lessonImage(subject,unit,rows[i]);if(src)return src;}
   return '';
  }
- window.JahezGradePreview={render:render,imageFor:imageFor,firstImage:firstImage};
+ window.JahezGradePreview={render:render,imageFor:imageFor,firstImage:firstImage,lessonImageFor:lessonImageFor,firstImageFor:firstImageFor,subjectImageFor:subjectImageFor,gradeSubjects:gradeSubjects,placeholder:placeholder};
 })();
