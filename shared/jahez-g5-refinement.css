@@ -226,3 +226,8 @@ body.jz-concept-grade:not(.jz-g5-flow) .concept-term-switch > a[href*="term=2"] 
 body.jz-concept-grade:not(.jz-g5-flow) .concept-term-heading > span{
  font-size:11px;color:#17685d
 }
+
+/* Subject-card metadata counts are part of the grade-page count system too. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title small{
+ font-size:11px;color:#17685d;line-height:1.7
+}
