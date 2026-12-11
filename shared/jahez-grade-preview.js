@@ -106,8 +106,12 @@
   12:{'الأحياء':['biology'],'التربية الإسلامية':['islamic'],'اللغة العربية':['arabic'],'الفيزياء':['physics'],'الكيمياء':['chemistry'],'الرياضيات الأساسية':['mathbasic'],'الرياضيات المتقدمة':['mathadv']}
  };
  function verifiedExtra(src){
-  var value=raster(src);if(!value)return '';
+  var value=String(src||'').trim();
+  if(!/\.(?:webp|png|jpe?g|svg)(?:[?#].*)?$/i.test(value))return '';
   if(/^https:\/\/rouhous\.github\.io\/my-exams-ill\//i.test(value))return value;
+  var production='https://rouhous.github.io/My-Exams/';
+  if(value.indexOf(production)===0)value='./'+value.slice(production.length);
+  else if(value.indexOf('shared/ill/')===0)value='./'+value;
   var name=value.split(/[?#]/)[0].split('/').pop();
   return EXTRA_ASSETS[name]?'./shared/ill/'+name:'';
  }
