@@ -14,7 +14,7 @@ window.PAPERS['g7-science-comp-t1'] = {
   totalMarks: 40,
   timeMinutes: 90,
   timeAr: 'ساعة ونصف',
-  pages: 5,
+  pages: 6,
   sections: [
     {
       title: 'أجب عن جميع الأسئلة الآتية:',
