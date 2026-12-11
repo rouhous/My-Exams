@@ -14,8 +14,8 @@ Style rules, the same as the grade 5 English set (`shared/ill/g5-english-*.webp`
 - No text, no letters, no numbers, no Arabic, no logos, no watermarks inside any image.
 - No depiction of the Prophet or any religious figure; no faces of real people.
 
-The 28 lessons of units 1-3 are vocabulary, grammar, book club, culture, action,
-literacy and writing lessons, so every picture below is a summary picture.
+The 31 lessons of units 1-3 are vocabulary, grammar, book club, culture, project,
+action, literacy and writing lessons, so every picture below is a summary picture.
 Exam-page line art blocks will be added here when English papers exist for the grade.
 
 
