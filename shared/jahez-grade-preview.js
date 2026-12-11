@@ -39,41 +39,22 @@
  function hrefLesson(subject,unit,index){return './lesson.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&l='+index+'&term=1';}
  function render(ctx){
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName,Z=window.ZUNITS&&window.ZUNITS[grade]||{};
-  var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(s){return Z[s]&&Z[s].units&&Z[s].units.length;});
-  /* Grade-wide totals must include both terms and all subjects, not only the visible Term 1 cards. */
+  var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(subject){return Z[subject]&&Z[subject].units&&Z[subject].units.length;});
+  /* Keep the grade page intentionally short: show subjects only. Units and lessons live on their own URLs. */
   var termOne=LP.termTotals(grade,'1'),termTwo=LP.termTotals(grade,'2');
   var totalSubjects=LP.subjectCount(grade),totalUnits=termOne.units+termTwo.units,totalLessons=termOne.lessons+termTwo.lessons;
-  var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li class="active"><b>04</b><span>الوحدة</span></li><li class="active"><b>05</b><span>الدرس</span></li></ol></aside>';
+  var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li><b>02</b><span>الفصل</span></li><li><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
   o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>'+esc(LP,LP.termName('1'))+'</p></div><span class="concept-grade-seal">05</span></div>';
   o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+LP.ar(totalSubjects)+' مواد</span><span>'+LP.ar(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+LP.ar(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
-  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الفصل الأول — المعروض أدناه</span><div class="concept-preview-counts"><span>'+LP.ar(termOne.subjects)+' مواد</span><span>'+LP.ar(termOne.units)+' '+LP.units(termOne.units)+'</span><span>'+LP.ar(termOne.lessons)+' '+LP.lessons(termOne.lessons)+'</span></div></div>';
-  o+='<nav class="concept-term-switch" aria-label="اختيار الفصل"><span class="is-current" aria-current="page"><span>الفصل الأول<small>استعراض المواد والوحدات والدروس</small></span><b>✓</b></span><a href="./term.html?grade=5&amp;term=2"><span>الفصل الثاني<small>'+LP.ar(termTwo.subjects)+' مواد · '+LP.ar(termTwo.units)+' '+LP.units(termTwo.units)+' · '+LP.ar(termTwo.lessons)+' '+LP.lessons(termTwo.lessons)+'</small></span><b aria-hidden="true">←</b></a></nav>';
+  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الفصل الأول</span><div class="concept-preview-counts"><span>'+LP.ar(termOne.subjects)+' مواد</span><span>'+LP.ar(termOne.units)+' '+LP.units(termOne.units)+'</span><span>'+LP.ar(termOne.lessons)+' '+LP.lessons(termOne.lessons)+'</span></div></div>';
+  o+='<nav class="concept-term-switch" aria-label="اختيار الفصل"><span class="is-current" aria-current="page"><span>الفصل الأول<small>المواد المتاحة</small></span><b>✓</b></span><a href="./term.html?grade=5&amp;term=2"><span>الفصل الثاني<small>'+LP.ar(termTwo.subjects)+' مواد · '+LP.ar(termTwo.units)+' '+LP.units(termTwo.units)+' · '+LP.ar(termTwo.lessons)+' '+LP.lessons(termTwo.lessons)+'</small></span><b aria-hidden="true">←</b></a></nav>';
   o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+esc(LP,LP.termName('1'))+'</span><h2>المواد</h2></div><span>'+LP.ar(termSubjects.length)+' مواد</span></div>';
   o+='<div class="concept-subject-grid">';
-  termSubjects.forEach(function(subject,si){
+  termSubjects.forEach(function(subject){
    var units=LP.unitsOf(grade,subject,'1'),firstImage='';
    for(var x=0;x<units.length&&!firstImage;x++){var ls=lessonsFor(units[x]);for(var y=0;y<ls.length&&!firstImage;y++)firstImage=lessonImage(subject,units[x],ls[y]);}
-   var subjectLessons=0;units.forEach(function(u){subjectLessons+=lessonsFor(u).length;});
-   o+='<article class="concept-subject-card" id="subject-'+si+'"><header class="concept-subject-head">'+img(firstImage,'concept-subject-image')+'<div class="concept-subject-title"><a href="'+hrefSubject(subject)+'">'+esc(LP,subject)+'</a><small>'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(subjectLessons)+' '+LP.lessons(subjectLessons)+'</small></div><a class="concept-subject-open" href="'+hrefSubject(subject)+'" aria-label="'+esc(LP,subject)+'">↗</a></header>';
-   if(!units.length){o+='<div class="concept-empty">لم تُنشر وحدات هذه المادة بعد</div>';}
-   else{
-    o+='<div class="concept-unit-list">';
-    units.forEach(function(unit,ui){
-     var lessons=lessonsFor(unit),unitImg='';for(var k=0;k<lessons.length&&!unitImg;k++)unitImg=lessonImage(subject,unit,lessons[k]);
-     o+='<section class="concept-unit-card"><a class="concept-unit-head" href="'+hrefUnit(subject,unit)+'">'+img(unitImg,'concept-unit-image')+'<span class="concept-unit-name">'+esc(LP,unit.t||'')+'</span><span class="concept-unit-meta">'+LP.ar(lessons.length)+' '+LP.lessons(lessons.length)+' <i>↗</i></span></a>';
-     if(lessons.length){
-      o+='<div class="concept-lesson-grid">';
-      lessons.forEach(function(lesson){
-       var source=lessonImage(subject,unit,lesson);
-       o+='<a class="concept-lesson-card" href="'+hrefLesson(subject,unit,lesson.index)+'">'+img(source,'concept-lesson-image')+'<span class="concept-lesson-copy"><strong>'+esc(LP,lesson.title)+'</strong>'+(lesson.page?'<small>ص '+LP.ar(lesson.page)+'</small>':'')+'</span></a>';
-      });
-      o+='</div>';
-     }
-     o+='</section>';
-    });
-    o+='</div>';
-   }
-   o+='</article>';
+   var subjectLessons=0;units.forEach(function(unit){subjectLessons+=lessonsFor(unit).length;});
+   o+='<article class="concept-subject-card"><a class="concept-subject-head" href="'+hrefSubject(subject)+'">'+img(firstImage,'concept-subject-image')+'<span class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong><small>'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(subjectLessons)+' '+LP.lessons(subjectLessons)+'</small></span><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
   });
   o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;
