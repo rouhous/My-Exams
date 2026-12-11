@@ -70,6 +70,17 @@
     return {subjects: subs, units: units, lessons: lessons};
   }
 
+  /* Subjects that have units in at least one term: the header of the grade page must count
+     every subject the grade actually teaches, not just the ones in the first term. */
+  function subjectCount(g) {
+    var n = 0;
+    subjectsOf(g).forEach(function (s) {
+      var a = termObj(g, s, '1'), b = termObj(g, s, '2');
+      if ((a && a.units.length) || (b && b.units.length)) n++;
+    });
+    return n;
+  }
+
   function statusOf(g, subject, term) {
     var t = termObj(g, subject, term);
     if (!t || !t.units.length) return {k: 'soon', label: 'قيد الإعداد'};
@@ -151,7 +162,7 @@
 
   window.LP = {
     GN: GN, ar: ar, esc: esc, glyph: glyph, subjectsOf: subjectsOf, termObj: termObj,
-    unitsOf: unitsOf, lessonCount: lessonCount, termTotals: termTotals, statusOf: statusOf,
+    unitsOf: unitsOf, lessonCount: lessonCount, termTotals: termTotals, subjectCount: subjectCount, statusOf: statusOf,
     papers: papers, paperIds: paperIds, paperUrl: paperUrl,
     plural: plural, unitTitle: unitTitle, units: units, lessons: lessons, papersWord: papersWord,
     termName: function (t) { return String(t) === '2' ? 'الفصل الثاني' : 'الفصل الأول'; },

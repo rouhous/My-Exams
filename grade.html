@@ -32,7 +32,7 @@ function ladder(){
  var T1=LP.termTotals(g,'1'),T2=LP.termTotals(g,'2');
  var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i>'+LP.esc(GN[g])+'</div>';
  o+='<h1 class="lp-h1">'+LP.esc(GN[g])+'</h1>';
- o+='<p class="lp-sub">'+LP.ar(T1.subjects)+' مواد · '+LP.ar(T1.units+T2.units)+' '+LP.units(T1.units+T2.units)+' · '+LP.ar(T1.lessons+T2.lessons)+' '+LP.lessons(T1.lessons+T2.lessons)+' في الفصلين. ابدأ بالفصل.</p>';
+ o+='<p class="lp-sub">'+LP.ar(LP.subjectCount(g))+' مواد · '+LP.ar(T1.units+T2.units)+' '+LP.units(T1.units+T2.units)+' · '+LP.ar(T1.lessons+T2.lessons)+' '+LP.lessons(T1.lessons+T2.lessons)+' في الفصلين. ابدأ بالفصل.</p>';
  ['1','2'].forEach(function(t){
   var T=t==='1'?T1:T2;
   var badge=T.units?'':'<span class="lp-badge soon">قيد الإعداد</span>';
@@ -40,12 +40,14 @@ function ladder(){
   o+='<a class="lp-card" href="./term.html?grade='+g+'&term='+t+'"><div class="lp-ico">'+LP.ar(t)+'</div>'
     +'<div class="lp-txt"><h3>'+LP.termName(t)+badge+'</h3><p>'+sub+'</p></div><div class="lp-arrow">‹</div></a>';
  });
- o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده الستّ، ثم الوحدات والدروس.</p>';
+ o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده، ثم الوحدات والدروس.</p>';
  document.getElementById('app').innerHTML=o;
 }
 if(g===5||g===6){
  /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
- var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
+ /* Draw as soon as the page is usable, then draw again when every unit file has run:
+    a slow connection must never leave the counts short. */
+ var done=function(){ladder();};
  loadScripts(['./shared/papers-index.js','./shared/learn-path.js'],function(){
   window.addEventListener('zunits-ready',done);
   var z=document.createElement('script');z.src='./shared/zunits.js';document.head.appendChild(z);
