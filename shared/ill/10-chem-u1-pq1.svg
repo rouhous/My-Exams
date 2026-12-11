@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="sans-serif"><rect width="700" height="400" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- battery -->
+<rect x="60" y="170" width="86" height="60" rx="6"/>
+<line x1="86" y1="170" x2="86" y2="230"/>
+<line x1="120" y1="184" x2="120" y2="216"/>
+<!-- wire from battery top to bulb -->
+<path d="M103 170v-40h190"/>
+<!-- bulb holder -->
+<rect x="286" y="120" width="60" height="26" rx="4"/>
+<!-- bulb glass -->
+<path d="M296 120c0-34 14-52 20-52s20 18 20 52"/>
+<!-- filament -->
+<path d="M305 120v-14c0-6 4-8 6-2s4 4 6-2 4-4 6 2 4 4 6-2 4-4 6 2v14"/>
+<!-- rays -->
+<line x1="270" y1="88" x2="258" y2="74"/><line x1="316" y1="62" x2="316" y2="46"/><line x1="362" y1="88" x2="374" y2="74"/>
+<!-- wire from bulb to clip A -->
+<path d="M346 146h84"/>
+<!-- clip A -->
+<path d="M430 132h34v28h-34z"/><path d="M464 138l18-8"/><path d="M464 154l18 8"/>
+<!-- the test rod -->
+<rect x="482" y="128" width="150" height="34" rx="4"/>
+<line x1="482" y1="145" x2="632" y2="145"/>
+<!-- clip B -->
+<path d="M636 132h34v28h-34z"/><path d="M636 138l-18-8"/><path d="M636 154l-18 8"/>
+<!-- wire from clip B back to battery bottom -->
+<path d="M670 146h18v84H60v-30"/>
+</g><g font-size="26" font-weight="700" fill="#111111" text-anchor="middle">
+<g stroke="#111111" stroke-width="1.6"><line x1="103" y1="230" x2="103" y2="300"/></g><circle cx="103" cy="230" r="3.4" fill="#111111"/><text x="103" y="330">١</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="316" y1="120" x2="316" y2="96"/></g><text x="316" y="88" font-size="22">٢</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="557" y1="162" x2="557" y2="230"/></g><circle cx="557" cy="162" r="3.4" fill="#111111"/><text x="557" y="260">٣</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="430" y1="160" x2="404" y2="212"/></g><circle cx="430" cy="160" r="3.4" fill="#111111"/><text x="396" y="240">٤</text>
+</g></svg>
