@@ -3,7 +3,7 @@
 <polygon points="40,160 300,160 170,50" fill="none" stroke="#000" stroke-width="3"/>
 <path d="M 78,160 A 38,38 0 0 0 70,138" fill="none" stroke="#000" stroke-width="2"/>
 <path d="M 262,160 A 38,38 0 0 1 271,139" fill="none" stroke="#000" stroke-width="2"/>
-<text x="26" y="176" font-size="19" direction="rtl">(أ)</text>
-<text x="304" y="176" font-size="19" direction="rtl">(ب)</text>
+<text x="16" y="188" font-size="19" direction="rtl">(أ)</text>
+<text x="316" y="188" font-size="19" direction="rtl">(ب)</text>
 <text x="160" y="40" font-size="19" direction="rtl">(ج)</text>
 </svg>
