@@ -52,15 +52,10 @@ if(g===5||g===6){
  /* Draw once, and only when the grade's unit data is complete. */
  var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
  loadScripts(['./shared/papers-index.js','./shared/learn-path.js'].concat(g===5?['./shared/jahez-grade-preview.js']:[]),function(){
-  window.addEventListener('zunits-ready',done);
+  var parserLoading=document.readyState==='loading';
+  if(parserLoading)window.addEventListener('load',done);
+  else window.addEventListener('zunits-ready',done);
   var z=document.createElement('script');z.src='./shared/zunits.js';document.head.appendChild(z);
-  /* zunits.js writes its unit files with document.write while the page is still parsing, so the
-     event above never fires there. The counts must not be read until every one of those files has
-     run: a subject is registered by its first file while the rest of its units are still loading,
-     and counting then prints short numbers (the live page printed 57 units instead of 62).
-     The window load event waits for every parser-inserted script, so draw once from there. */
-  if(document.readyState==='complete'){done();}
-  else{window.addEventListener('load',done);setTimeout(done,10000);}
  });
 }
 else{
