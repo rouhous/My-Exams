@@ -1,0 +1,65 @@
+/* Homepage visual system for جاهز للاختبارات.
+   This file styles the existing homepage structure only; it does not add routes or content. */
+:root{
+  --jh-ink:#173d3b;--jh-deep:#104e4a;--jh-teal:#1d7770;--jh-mint:#dcefeb;
+  --jh-sand:#f5f0e4;--jh-paper:#fffdf8;--jh-gold:#d5a94d;--jh-coral:#d97760;
+  --jh-muted:#647b77;--jh-line:#dce7df;--jh-shadow:0 12px 30px rgba(16,78,74,.08);
+}
+html{scroll-behavior:smooth}
+body.om-shell.jz{background:var(--jh-sand);color:var(--jh-ink);font-family:"Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,system-ui,sans-serif}
+.om-top{direction:rtl;min-height:66px;background:linear-gradient(105deg,#103f3c,var(--jh-deep) 58%,#1d7169);border:0;border-bottom:3px solid var(--jh-gold);padding:10px max(18px,calc((100% - 1160px)/2))}
+.home-brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-size:clamp(18px,2.4vw,23px);font-weight:900;letter-spacing:-.3px}
+.home-brand img{width:39px;height:39px;border-radius:12px;object-fit:cover;background:#fff;border:2px solid #ffffff45;box-shadow:0 3px 10px #0002}
+.home-hero{width:min(calc(100% - 36px),1160px);margin:26px auto 0;min-height:270px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(25px,5vw,58px);border:1px solid #d8e5d9;border-radius:26px;background:linear-gradient(112deg,#e3f0e9 0%,#f9f4e8 54%,#e8f2eb 100%);box-shadow:var(--jh-shadow)}
+.home-hero:before,.home-hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.home-hero:before{width:310px;height:310px;left:-130px;top:-180px;border:1px solid #c5d9ca;box-shadow:0 0 0 25px #ffffff40,0 0 0 55px #ffffff25}
+.home-hero:after{width:170px;height:170px;left:25%;bottom:-125px;background:#d7e9dc80}
+.hero-copy{position:relative;z-index:1;max-width:720px}
+.hero-tag{display:inline-flex;align-items:center;gap:7px;background:#d7e9df;color:#17645a;border:1px solid #c1dacc;padding:6px 13px;border-radius:30px;font-size:12px;font-weight:850}
+.home-hero h1{color:var(--jh-deep);font-size:clamp(27px,4.4vw,46px);line-height:1.45;margin:15px 0 8px;font-weight:950;letter-spacing:-.8px}
+.home-hero p{font-size:14px;color:#526c65;margin:0;max-width:650px;line-height:2}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px}
+.hero-btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;border-radius:12px;padding:11px 18px;font-size:13px;font-weight:850;min-height:46px;transition:transform .16s,box-shadow .16s}
+.hero-btn:hover{transform:translateY(-2px)}
+.hero-btn.primary{background:var(--jh-teal);color:#fff;box-shadow:0 5px 14px #176b7328}
+.hero-btn.secondary{background:#fff;color:var(--jh-deep);border:1px solid #cbded2}
+.hero-art{position:relative;z-index:1;min-width:190px;text-align:center;font-size:78px;line-height:1.25;filter:drop-shadow(0 12px 10px #173b6420);transform:rotate(-5deg)}
+.home-main{width:min(100%,1160px);margin:0 auto;padding:0 20px 110px}
+.home-section{margin-top:31px;scroll-margin-top:18px}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 2px 14px}
+.section-title h2{font-size:20px;color:var(--jh-deep);margin:0;font-weight:900}
+.section-title p{font-size:12px;color:var(--jh-muted);margin:4px 0 0}
+.grade-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.grade-card{display:flex;align-items:center;gap:12px;min-height:78px;text-decoration:none;text-align:right;background:var(--jh-paper);border:1px solid var(--jh-line);border-radius:17px;padding:13px;transition:transform .16s,box-shadow .16s,border-color .16s;min-width:0;box-shadow:0 3px 10px #173b6408}
+.grade-card:hover{transform:translateY(-3px);border-color:#9fc8b5;box-shadow:0 10px 22px #173b6412}
+.grade-no{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:14px;background:var(--jh-mint);color:var(--jh-deep);font-size:22px;font-weight:950;border:1px solid #c9e2d5}
+.grade-card strong{display:block;color:var(--jh-deep);font-size:13px;font-weight:850}
+.grade-card small{display:block;color:var(--jh-muted);font-size:11px;margin-top:3px;line-height:1.5}
+.home-panel{background:var(--jh-paper);border:1px solid var(--jh-line);border-radius:20px;padding:clamp(16px,3vw,23px);box-shadow:var(--jh-shadow)}
+.home-panel h2{margin:0;color:var(--jh-deep);font-size:18px;font-weight:900}
+.home-panel>p{margin:5px 0 16px;color:var(--jh-muted);font-size:12px;line-height:1.8}
+.archive-form{display:grid;grid-template-columns:1fr 1fr auto;gap:11px;align-items:end}
+.archive-form label{font-size:12px;color:#425e55;font-weight:850}
+.archive-form select{width:100%;margin-top:6px;min-height:46px;border:1px solid #d3e1d8;border-radius:11px;background:#fff;color:var(--jh-ink);padding:8px 11px;font:inherit;font-size:13px}
+.archive-submit{border:0;border-radius:12px;background:var(--jh-teal);color:#fff;font:inherit;font-size:13px;font-weight:850;padding:12px 17px;min-height:46px;cursor:pointer}
+.archive-submit:disabled{opacity:.45;cursor:not-allowed}
+.archive-note{background:#fbf4e2;border:1px solid #eadbb6;color:#765d2a;border-radius:12px;padding:10px 13px;font-size:11px;line-height:1.9;margin-top:14px}
+.home-footer{margin-top:25px;background:#103f3c;color:#e5f0e9;text-align:center;padding:19px 12px;font-size:11px;border-top:3px solid var(--jh-gold)}
+.home-footer strong{color:#fff}
+:is(a,button,select):focus-visible{outline:3px solid var(--jh-gold);outline-offset:3px}
+@media(max-width:760px){
+ .om-top{min-height:58px;padding:9px 15px}.home-brand{font-size:18px}.home-brand img{width:33px;height:33px}
+ .home-hero{width:calc(100% - 26px);margin-top:14px;padding:25px 21px;min-height:0;border-radius:21px}
+ .hero-art{min-width:110px;font-size:58px}
+ .home-main{padding:0 13px 108px}
+ .grade-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .grade-card{padding:11px;gap:9px;min-height:70px}.grade-no{width:41px;height:41px}
+ .home-section{margin-top:24px}
+}
+@media(max-width:430px){
+ .home-brand{font-size:17px}.home-brand img{width:30px;height:30px}
+ .hero-art{display:none}.home-hero h1{font-size:28px}
+ .archive-form{grid-template-columns:1fr}
+ .section-title h2{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grade-card,.hero-btn{transition:none}.hero-btn:hover,.grade-card:hover{transform:none}}
