@@ -311,6 +311,38 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g10-maths-comp-t1 .cvmarks th,body.pid-g10-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
   body.pid-g10-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
   body.pid-g10-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g5-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g5-maths-comp-t1 .cvmarks th,body.pid-g5-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g5-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g5-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g5-science-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g5-science-comp-t1 .cvmarks th,body.pid-g5-science-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g5-science-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g5-science-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g6-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g6-maths-comp-t1 .cvmarks th,body.pid-g6-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g6-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g6-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-arabic-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-arabic-comp-t1 .cvmarks th,body.pid-g7-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-arabic-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-arabic-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-arabic-u5-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-arabic-u5-t1 .cvmarks th,body.pid-g7-arabic-u5-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-arabic-u5-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-arabic-u5-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-arabic-u6-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-arabic-u6-t1 .cvmarks th,body.pid-g7-arabic-u6-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-arabic-u6-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-arabic-u6-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-maths-comp-t1 .cvmarks th,body.pid-g7-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-science-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-science-comp-t1 .cvmarks th,body.pid-g7-science-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-science-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-science-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
 }
 
 /* نصوص الورقة: نص المطالعة، والنص الشعري، والنص النثري، وشواهد البلاغة */
