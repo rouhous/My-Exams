@@ -47,6 +47,7 @@ S.units.push(
   {
    "t": "3-1 القراءة: مستقبل الترفيه",
    "p": 38,
+   "s": "مقال The future of entertainment عن الذكاء الاصطناعي في الترفيه، ومهارة القراءة gapped text.",
    "b": [
     "المقال بعنوان The future of entertainment عن الذكاء الاصطناعي (AI) الذي يغيّر عالم الترفيه.",
     "اليوم نستخدم مكبر الصوت الذكي (smart speaker) لمعرفة وقت بدء فيلم أو موعد تصوير مسلسلنا المفضل، والمنصات الإلكترونية تستخدم AI بانتظام لاقتراح الأفلام حسب ما نحبه.",
@@ -66,11 +67,14 @@ S.units.push(
     "skim-reading",
     "digital characters",
     "lifelike"
-   ]
+   ],
+   "cm": "الخطأ: إدخال الجملة في أول فراغ تبدو مناسبة له. الصواب: قراءة ما قبل الفراغ وما بعده معًا، لأن الجملة يجب أن تصل الفكرتين لا أن تناسبهما وحدها.",
+   "fc": "شابة تشاهد فيلمًا تفاعليًا على شاشة كبيرة في غرفة مظلمة"
   },
   {
    "t": "3-2 القواعد: التعبير عن المستقبل",
    "p": 40,
+   "s": "صيغ التعبير عن المستقبل: will للتنبؤ والقرار اللحظي، be going to للخطط والدليل، والمضارع المستمر للترتيبات، والمضارع البسيط للجداول.",
    "b": [
     "will + المصدر للتنبؤات والقرارات اللحظية: In the future, AI technology will make entertainment even more exciting.",
     "be going to + المصدر للخطط والنوايا وللتنبؤ المبني على دليل: It’s clear that AI is going to take this further. / Or are you going to choose comedy films?",
@@ -88,11 +92,14 @@ S.units.push(
     "plans",
     "arrangements",
     "probably"
-   ]
+   ],
+   "cm": "الخطأ: Look at those clouds! It will rain. الصواب: It’s going to rain، لأن التنبؤ مبني على دليل تراه الآن.",
+   "fc": "عائلة تشاهد التلفاز معًا في غرفة معيشة مريحة"
   },
   {
    "t": "3-3 المفردات: التقنية في البيت",
    "p": 41,
+   "s": "أجهزة البيت والتقنية المنزلية، والأفعال المركبة: switch off، turn down، plug in، set up، go off.",
    "b": [
     "أجهزة البيت في الدرس: air conditioning, coffee maker, dishwasher, fridge-freezer, kettle, microwave, speaker, TV, washing machine.",
     "الأفعال المركبة (phrasal verbs) ومعانيها: switch off (إطفاء)، go off (انقطاع الكهرباء)، turn down (خفض الصوت)، switch on (تشغيل)، set up (تركيب وإعداد)، turn up (رفع الصوت)، plug in (توصيل بالكهرباء)، come on (إضاءة أو تشغيل جهاز).",
@@ -109,11 +116,14 @@ S.units.push(
     "plug in",
     "set up",
     "smart home"
-   ]
+   ],
+   "cm": "الخطأ: turn down بمعنى تشغيل. الصواب: turn down خفض الصوت أو الحرارة، أما التشغيل فهو switch on أو turn on.",
+   "fc": "مطبخ حديث فيه غلّاية وميكروويف وثلاجة وأجهزة ذكية"
   },
   {
    "t": "3-4 الاستماع: الاختيار من متعدد بالصور",
    "p": 42,
+   "s": "استماع للاختيار من متعدد بالصور، وتعبيرات النصيحة should وought to والاقتراح why don’t you وhow about وcould وshall.",
    "b": [
     "study tip للاختيار من متعدد بالصور: قبل الاستماع اقرأ الأسئلة، وحدد ما في الصور، وتوقع الكلمات التي قد تسمعها.",
     "نصوص الاستماع عن شراء جهاز، وعن جهاز تعطّل عند إحدى الشخصيات.",
@@ -131,11 +141,14 @@ S.units.push(
     "how about",
     "could",
     "shall"
-   ]
+   ],
+   "cm": "الخطأ: How about go for a pizza? الصواب: How about going for a pizza، فبعد how about يأتي اسم أو فعل بصيغة -ing.",
+   "fc": "شاب يشتري سماعة في متجر إلكترونيات ويستشير البائع"
   },
   {
    "t": "3-5 التحدث: إبداء الرأي",
    "p": 43,
+   "s": "التحدث وإبداء الرأي في مهمة تعاونية: تعبيرات الرأي والاتفاق والاختلاف، والردّ على الزميل قبل إضافة الأفكار.",
    "b": [
     "الدرس يبدأ بسؤال: لو كان لديك روبوت، ماذا تريد أن يفعل لك؟ وكيف يكون مساعد AI أفضل من الإنسان؟",
     "استماع إلى شخصين يتحدثان عن أنواع من روبوتات AI، وأيها أ useful ولماذا.",
@@ -150,11 +163,14 @@ S.units.push(
     "collaborative task",
     "AI robot",
     "what’s your view"
-   ]
+   ],
+   "cm": "الخطأ: إعطاء أفكارك فورًا دون الرد على الزميل. الصواب: علّق على ما قاله أولًا (That’s true, but...) ثم أضف فكرتك، فالمهارة تعاونية.",
+   "fc": "شابان يجلسان متقابلين ويتحدثان عن روبوت صغير على الطاولة"
   },
   {
    "t": "3-6 الكتابة: بريد إلكتروني للنصيحة",
    "p": 44,
+   "s": "كتابة بريد إلكتروني للنصيحة في مهمة Teen Tech help month: أربع نقاط مطلوبة، وبريد غير رسمي، وتنويع عبارات النصيحة.",
    "b": [
     "المهمة: إعلان Teen Tech help month يدعو المراهقين إلى مشاركة مهاراتهم التقنية مع الكبار: ورش لتعليم المهارات الأساسية، ومساعدة مشروع محلي على التحول الرقمي، وجمع الأجهزة القديمة لإعادة تدويرها.",
     "نموذج أروى التي تكتب إلى جود تعتذر عن تأخرها بسبب مرضها، وتسأل عن المشروع الأفضل وعن طريقة المساعدة.",
@@ -172,11 +188,14 @@ S.units.push(
     "Teen Tech help month",
     "recycling",
     "study tip"
-   ]
+   ],
+   "cm": "الخطأ: تكرار You should في كل سطر. الصواب: تنويع العبارات بين should وought to وwhy don’t you وhow about، كما تنصح نصيحة الدرس.",
+   "fc": "مراهقة تساعد رجلًا مسنًّا على استعمال لوح إلكتروني في مكتبة"
   },
   {
    "t": "3-7 فيديو: التقنية تساعد الجميع",
    "p": 46,
+   "s": "برنامج Switch On عن التقنية التي تساعد الناس، ومشروع تصميم تقنية جديدة تخدم الصحة.",
    "b": [
     "برنامج Switch On بعنوان Technology helps everyone، ومشروع تصميم تقنية جديدة للصحة.",
     "الدرس يربط مفردات التقنية بفائدتها للناس."
@@ -187,11 +206,14 @@ S.units.push(
     "health",
     "project",
     "video"
-   ]
+   ],
+   "cm": "الخطأ: الخلط بين تقنية للترفيه وتقنية للصحة. الصواب: حدّد وظيفة التقنية ومن تخدم قبل أن تصفها، فالمشروع يقيس الفائدة للناس.",
+   "fc": "فريق من الشباب يعرض نموذجًا أوليًا لجهاز صحي على طاولة"
   },
   {
    "t": "3-8 مراجعة الوحدة (Unit check)",
    "p": 47,
+   "s": "مراجعة الوحدة: مفردات التقنية والأفعال المركبة، وصيغ المستقبل، والنصيحة والاقتراح.",
    "b": [
     "قائمة مفردات الوحدة: التقنية في البيت والأفعال المركبة.",
     "مراجعة صيغ المستقبل والنصيحة والاقتراح في جمل ومواقف."
@@ -202,7 +224,9 @@ S.units.push(
     "review",
     "future forms",
     "advice"
-   ]
+   ],
+   "cm": "الخطأ: الخلط بين will وbe going to في التنبؤ المبني على دليل. الصواب: دليل مرئي الآن ← be going to، وتنبؤ عام بلا دليل ← will.",
+   "fc": "طالب يراجع مفردات التقنية على لوح إلكتروني"
   }
  ],
  "pts": [
@@ -249,306 +273,390 @@ S.units.push(
  ],
  "tq": [
   {
-   "q": "Choose the correct future form: In the future, AI technology ______ entertainment even more exciting.",
+   "q": "⁦According to the article, what can AI do to films in the future?⁩",
    "o": [
-    "will make",
-    "is making",
-    "made",
-    "makes"
+    "⁦Change entire movies according to your preferences⁩",
+    "⁦Stop people watching films⁩",
+    "⁦Make films shorter only⁩",
+    "⁦Remove actors from cinemas⁩"
    ],
    "a": 0,
-   "e": "تنبؤ عن المستقبل، فنستخدم will + المصدر."
+   "e": "المقال يقول إن AI سيغيّر أفلامًا كاملة حسب تفضيلاتك.",
+   "l": 0
   },
   {
-   "q": "Choose the correct form: I’m ______ my uncle for lunch tomorrow.",
+   "q": "⁦What is the best first step for a gapped text task?⁩",
    "o": [
-    "met",
-    "meeting",
-    "will meet",
-    "meet"
-   ],
-   "a": 1,
-   "e": "ترتيب مستقبلي مؤكد، فنستخدم المضارع المستمر: I’m meeting."
-  },
-  {
-   "q": "Which sentence gives advice?",
-   "o": [
-    "Why don’t you get a tablet?",
-    "We could make an omelette.",
-    "You should get that new fitness app.",
-    "Shall I ask him?"
-   ],
-   "a": 2,
-   "e": "النصيحة تكون بـ should + المصدر؛ أما البقية فاقتراحات وعروض."
-  },
-  {
-   "q": "Which sentence is an offer?",
-   "o": [
-    "You ought to look for it properly.",
-    "You should buy it.",
-    "How about making a toasted sandwich?",
-    "Shall I ask him?"
-   ],
-   "a": 3,
-   "e": "shall I/we + المصدر للعرض والاقتراح."
-  },
-  {
-   "q": "What does switch off mean?",
-   "o": [
-    "to stop a machine working",
-    "to make a machine start working",
-    "to connect to electricity",
-    "to make the sound louder"
+    "⁦Read the text quickly to understand what it is about⁩",
+    "⁦Count the paragraphs⁩",
+    "⁦Read every word slowly⁩",
+    "⁦Write the answers before reading⁩"
    ],
    "a": 0,
-   "e": "switch off يعني إيقاف تشغيل الجهاز أو إطفاء النور."
+   "e": "نصيحة الدرس: قراءة سريعة لفهم الموضوع قبل الإجابة.",
+   "l": 0
   },
   {
-   "q": "Complete: My dad asked me to help him ______ his new smart watch.",
+   "q": "⁦What does a smart speaker help the writer do?⁩",
    "o": [
-    "turn down",
-    "set up",
-    "go off",
-    "come on"
-   ],
-   "a": 1,
-   "e": "set up يعني تركيب الجهاز وإعداده."
-  },
-  {
-   "q": "What is the best first step for a gapped text task?",
-   "o": [
-    "Count the paragraphs",
-    "Read every word slowly",
-    "Read the text quickly to understand what it is about",
-    "Write the answers before reading"
-   ],
-   "a": 2,
-   "e": "نصيحة الدرس: اقرأ النص بسرعة لفهم موضوعه قبل المهمة."
-  },
-  {
-   "q": "According to the article, what can AI do to films in the future?",
-   "o": [
-    "Stop people watching films",
-    "Make films shorter only",
-    "Remove actors from cinemas",
-    "Change entire movies according to your preferences"
-   ],
-   "a": 3,
-   "e": "المقال: AI سيغيّر أفلامًا كاملة حسب تفضيلاتك، فنسختك قد تحوي مطاردات أكثر إن أحببت الحركة."
-  },
-  {
-   "q": "What does the study tip for multiple choice with pictures advise?",
-   "o": [
-    "To read the questions, identify what is in the pictures and predict words",
-    "To write long sentences",
-    "To answer before listening",
-    "To ignore the pictures"
+    "⁦Find out what time a movie starts⁩",
+    "⁦Repair the TV⁩",
+    "⁦Write the script⁩",
+    "⁦Book cinema tickets⁩"
    ],
    "a": 0,
-   "e": "النصيحة: اقرأ الأسئلة وحدد ما في الصور وتوقع الكلمات قبل الاستماع."
+   "e": "اليوم نستعمل مكبر الصوت الذكي لمعرفة وقت بدء فيلم أو تصوير مسلسل.",
+   "l": 0
   },
   {
-   "q": "In the collaborative speaking task, what should you do first?",
+   "q": "⁦What kind of content lets the viewer choose between different endings?⁩",
    "o": [
-    "Speak for a minute alone",
-    "Listen to your partner and respond before giving your ideas",
-    "Give your own ideas immediately",
-    "Change the topic"
+    "⁦interactive content⁩",
+    "⁦lifelike content⁩",
+    "⁦official content⁩",
+    "⁦digital content⁩"
+   ],
+   "a": 0,
+   "e": "المحتوى التفاعلي هو الذي يختار فيه المشاهد بين نهايات مختلفة.",
+   "l": 0
+  },
+  {
+   "q": "⁦Choose the correct future form: In the future, AI technology ______ entertainment even more exciting.⁩",
+   "o": [
+    "⁦will make⁩",
+    "⁦is making⁩",
+    "⁦made⁩",
+    "⁦makes⁩"
+   ],
+   "a": 0,
+   "e": "تنبؤ عن المستقبل، فنستعمل will make.",
+   "l": 1
+  },
+  {
+   "q": "⁦Choose the correct form: I’m ______ my uncle for lunch tomorrow.⁩",
+   "o": [
+    "⁦met⁩",
+    "⁦meeting⁩",
+    "⁦will meet⁩",
+    "⁦meet⁩"
    ],
    "a": 1,
-   "e": "study tip: استمع إلى زميلك وردّ عليه قبل أن تعطي أفكارك."
+   "e": "موعد مرتّب، فنستعمل المضارع المستمر am meeting.",
+   "l": 1
   },
   {
-   "q": "What does Jood have to include in her reply?",
+   "q": "⁦Which sentence is correct?⁩",
    "o": [
-    "Only an apology",
-    "Three questions",
-    "Four points: say sorry, say which project, suggest ideas, tell Arwa what she will do",
-    "A formal application"
-   ],
-   "a": 2,
-   "e": "ملاحظات جود تحدد النقاط الأربع التي يجب أن يغطيها الرد."
-  },
-  {
-   "q": "Which sentence is correct?",
-   "o": [
-    "Probably I’ll watch TV with my family.",
-    "I probably will watch TV with my family.",
-    "I’ll watch probably TV.",
-    "I’ll probably watch TV with my family."
+    "⁦Probably I’ll watch TV with my family.⁩",
+    "⁦I probably will watch TV with my family.⁩",
+    "⁦I’ll watch probably TV.⁩",
+    "⁦I’ll probably watch TV with my family.⁩"
    ],
    "a": 3,
-   "e": "الظرف probably يأتي بعد will وقبل المصدر: I’ll probably watch."
+   "e": "الظرف probably يأتي بعد will وقبل الفعل الأساسي.",
+   "l": 1
+  },
+  {
+   "q": "⁦We use the present simple for the future when we talk about ______.⁩",
+   "o": [
+    "⁦timetables and fixed schedules⁩",
+    "⁦decisions made now⁩",
+    "⁦past habits⁩",
+    "⁦predictions without evidence⁩"
+   ],
+   "a": 0,
+   "e": "المضارع البسيط للجداول والمواعيد الثابتة.",
+   "l": 1
+  },
+  {
+   "q": "⁦What does switch off mean?⁩",
+   "o": [
+    "⁦to stop a machine working⁩",
+    "⁦to make a machine start working⁩",
+    "⁦to connect to electricity⁩",
+    "⁦to make the sound louder⁩"
+   ],
+   "a": 0,
+   "e": "switch off أي إطفاء الجهاز.",
+   "l": 2
+  },
+  {
+   "q": "⁦Complete: My dad asked me to help him ______ his new smart watch.⁩",
+   "o": [
+    "⁦turn down⁩",
+    "⁦set up⁩",
+    "⁦go off⁩",
+    "⁦come on⁩"
+   ],
+   "a": 1,
+   "e": "set up أي تركيب الجهاز وإعداده.",
+   "l": 2
+  },
+  {
+   "q": "⁦What does turn down mean?⁩",
+   "o": [
+    "⁦to make the sound or heat lower⁩",
+    "⁦to switch on⁩",
+    "⁦to plug in⁩",
+    "⁦to repair⁩"
+   ],
+   "a": 0,
+   "e": "turn down أي خفض الصوت أو الحرارة.",
+   "l": 2
+  },
+  {
+   "q": "⁦Which appliance keeps food cold and frozen?⁩",
+   "o": [
+    "⁦fridge-freezer⁩",
+    "⁦kettle⁩",
+    "⁦dishwasher⁩",
+    "⁦microwave⁩"
+   ],
+   "a": 0,
+   "e": "fridge-freezer هي الثلاجة التي فيها قسم تجميد.",
+   "l": 2
+  },
+  {
+   "q": "⁦What does the study tip for multiple choice with pictures advise?⁩",
+   "o": [
+    "⁦To read the questions, identify what is in the pictures and predict words⁩",
+    "⁦To write long sentences⁩",
+    "⁦To answer before listening⁩",
+    "⁦To ignore the pictures⁩"
+   ],
+   "a": 0,
+   "e": "قبل الاستماع: اقرأ الأسئلة وحدّد ما في الصور وتوقّع الكلمات.",
+   "l": 3
+  },
+  {
+   "q": "⁦Which sentence gives advice?⁩",
+   "o": [
+    "⁦Why don’t you get a tablet?⁩",
+    "⁦We could make an omelette.⁩",
+    "⁦You should get that new fitness app.⁩",
+    "⁦Shall I ask him?⁩"
+   ],
+   "a": 2,
+   "e": "should تعطي نصيحة مباشرة، أما why don’t you وcould وshall فاقتراحات.",
+   "l": 3
+  },
+  {
+   "q": "⁦Which sentence is an offer?⁩",
+   "o": [
+    "⁦You ought to look for it properly.⁩",
+    "⁦You should buy it.⁩",
+    "⁦How about making a toasted sandwich?⁩",
+    "⁦Shall I ask him?⁩"
+   ],
+   "a": 3,
+   "e": "Shall I...? عرض لمساعدة الشخص.",
+   "l": 3
+  },
+  {
+   "q": "⁦Complete: How about ______ for a pizza?⁩",
+   "o": [
+    "⁦go⁩",
+    "⁦going⁩",
+    "⁦to go⁩",
+    "⁦went⁩"
+   ],
+   "a": 1,
+   "e": "بعد how about يأتي الفعل بصيغة -ing.",
+   "l": 3
+  },
+  {
+   "q": "⁦In the collaborative speaking task, what should you do first?⁩",
+   "o": [
+    "⁦Listen to your partner and respond before giving your ideas⁩",
+    "⁦Speak for a minute alone⁩",
+    "⁦Give your own ideas immediately⁩",
+    "⁦Change the topic⁩"
+   ],
+   "a": 0,
+   "e": "نصيحة الدرس: استمع لزميلك وردّ عليه قبل أفكارك.",
+   "l": 4
+  },
+  {
+   "q": "⁦Which phrase introduces your own opinion?⁩",
+   "o": [
+    "⁦In my opinion⁩",
+    "⁦That’s true, but⁩",
+    "⁦I agree⁩",
+    "⁦What’s your view on⁩"
+   ],
+   "a": 0,
+   "e": "In my opinion تبدأ بها رأيك.",
+   "l": 4
+  },
+  {
+   "q": "⁦Which phrase asks for your partner’s opinion?⁩",
+   "o": [
+    "⁦What’s your view on that?⁩",
+    "⁦In my opinion⁩",
+    "⁦I disagree⁩",
+    "⁦That’s a good point⁩"
+   ],
+   "a": 0,
+   "e": "What’s your view on...? سؤال عن رأي الطرف الآخر.",
+   "l": 4
+  },
+  {
+   "q": "⁦Which is a polite way to disagree?⁩",
+   "o": [
+    "⁦That’s true, but I think robots are better for heavy work.⁩",
+    "⁦You are wrong.⁩",
+    "⁦No, that is stupid.⁩",
+    "⁦I don’t care.⁩"
+   ],
+   "a": 0,
+   "e": "الاختلاف المهذّب يبدأ بتقدير رأي الآخر ثم الاختلاف.",
+   "l": 4
+  },
+  {
+   "q": "⁦What does Jood have to include in her reply?⁩",
+   "o": [
+    "⁦Four points: say sorry, say which project, suggest ideas, tell Arwa what she will do⁩",
+    "⁦Only an apology⁩",
+    "⁦Three questions⁩",
+    "⁦A formal application⁩"
+   ],
+   "a": 0,
+   "e": "ردّ جود يغطي النقاط الأربع المطلوبة في المهمة.",
+   "l": 5
+  },
+  {
+   "q": "⁦Why is the email informal?⁩",
+   "o": [
+    "⁦It uses first names and friendly phrases⁩",
+    "⁦It has no paragraphs⁩",
+    "⁦It is very long⁩",
+    "⁦It has a formal signature⁩"
+   ],
+   "a": 0,
+   "e": "الأسماء الأولى والعبارات الودّية دليل على أسلوب غير رسمي.",
+   "l": 5
+  },
+  {
+   "q": "⁦What is Teen Tech help month about?⁩",
+   "o": [
+    "⁦Teenagers sharing their tech skills with adults⁩",
+    "⁦Selling new computers⁩",
+    "⁦Teaching adults to cook⁩",
+    "⁦A school exam⁩"
+   ],
+   "a": 0,
+   "e": "الإعلان يدعو المراهقين لمشاركة مهاراتهم التقنية مع الكبار.",
+   "l": 5
+  },
+  {
+   "q": "⁦What does the study tip advise when you give advice in an email?⁩",
+   "o": [
+    "⁦Use a suitable variety of phrases and avoid repeating the same one⁩",
+    "⁦Use only one phrase many times⁩",
+    "⁦Write very long sentences⁩",
+    "⁦Avoid all suggestions⁩"
+   ],
+   "a": 0,
+   "e": "نصيحة الدرس: تنويع عبارات النصيحة والاقتراح.",
+   "l": 5
+  },
+  {
+   "q": "⁦What is the Switch On video in Lesson 7 about?⁩",
+   "o": [
+    "⁦Technology that helps everyone⁩",
+    "⁦Famous footballers⁩",
+    "⁦How to repair phones⁩",
+    "⁦School exams⁩"
+   ],
+   "a": 0,
+   "e": "عنوان الفيديو Technology helps everyone.",
+   "l": 6
+  },
+  {
+   "q": "⁦What kind of technology does the project in the video design?⁩",
+   "o": [
+    "⁦Technology for health⁩",
+    "⁦Technology for cooking⁩",
+    "⁦Technology for driving⁩",
+    "⁦Technology for farming⁩"
+   ],
+   "a": 0,
+   "e": "المشروع لتصميم تقنية جديدة للصحة.",
+   "l": 6
+  },
+  {
+   "q": "⁦Which word describes a machine that works by itself?⁩",
+   "o": [
+    "⁦automatic⁩",
+    "⁦crowded⁩",
+    "⁦formal⁩",
+    "⁦careful⁩"
+   ],
+   "a": 0,
+   "e": "automatic تعني يعمل تلقائيًا.",
+   "l": 6
+  },
+  {
+   "q": "⁦Which question asks about the benefit of a technology?⁩",
+   "o": [
+    "⁦How does this help people?⁩",
+    "⁦How much does it cost?⁩",
+    "⁦What colour is it?⁩",
+    "⁦Where was it made?⁩"
+   ],
+   "a": 0,
+   "e": "السؤال عن الفائدة يسأل كيف تساعد التقنية الناس.",
+   "l": 6
+  },
+  {
+   "q": "⁦Look at those dark clouds! It ______ rain.⁩",
+   "o": [
+    "⁦is going to⁩",
+    "⁦will⁩",
+    "⁦would⁩",
+    "⁦is raining⁩"
+   ],
+   "a": 0,
+   "e": "تنبؤ مبني على دليل مرئي، فنستعمل be going to.",
+   "l": 7
+  },
+  {
+   "q": "⁦Which sentence gives advice with ought to?⁩",
+   "o": [
+    "⁦You ought to look for it properly.⁩",
+    "⁦You ought looking for it.⁩",
+    "⁦You ought to looking it.⁩",
+    "⁦Ought you look for it?⁩"
+   ],
+   "a": 0,
+   "e": "ought to + المصدر: ought to look.",
+   "l": 7
+  },
+  {
+   "q": "⁦Which phrasal verb means to connect a machine to electricity?⁩",
+   "o": [
+    "⁦plug in⁩",
+    "⁦go off⁩",
+    "⁦come on⁩",
+    "⁦turn up⁩"
+   ],
+   "a": 0,
+   "e": "plug in أي توصيل الجهاز بالكهرباء.",
+   "l": 7
+  },
+  {
+   "q": "⁦Which sentence is a suggestion with could?⁩",
+   "o": [
+    "⁦We could make an omelette.⁩",
+    "⁦We could made an omelette.⁩",
+    "⁦We could to make an omelette.⁩",
+    "⁦Could we making an omelette?⁩"
+   ],
+   "a": 0,
+   "e": "could + المصدر: could make.",
+   "l": 7
   }
  ]
 }
 );
-S.comp=[
- {
-  "q": "Which tense is used for permanent states and habits?",
-  "o": [
-   "Present simple",
-   "Present continuous",
-   "Past continuous",
-   "Be going to"
-  ],
-  "a": 0,
-  "e": "المضارع البسيط للحالات الدائمة والعادات، مثل: I live in a village."
- },
- {
-  "q": "Choose the correct form: While I ______ with some local teenagers, I realised my French was useful.",
-  "o": [
-   "am chatting",
-   "was chatting",
-   "chatted",
-   "chat"
-  ],
-  "a": 1,
-  "e": "فعل جارٍ في الماضي يقطعه فعل بالماضي البسيط، فنستخدم الماضي المستمر."
- },
- {
-  "q": "Which verb is a stative verb?",
-  "o": [
-   "walk",
-   "chat",
-   "understand",
-   "play"
-  ],
-  "a": 2,
-  "e": "understand فعل حالة ولا يُستخدم عادةً في الصيغة المستمرة."
- },
- {
-  "q": "Which is correct?",
-  "o": [
-   "She explained to the rule me.",
-   "She explained the rule me.",
-   "She explained me the rule.",
-   "She explained the rule to me."
-  ],
-  "a": 3,
-  "e": "التركيب: explain something to someone."
- },
- {
-  "q": "Which is correct?",
-  "o": [
-   "He told us the story.",
-   "He talked us the story.",
-   "He said us the story.",
-   "He spoke us the story."
-  ],
-  "a": 0,
-  "e": "نقول tell someone something، أي He told us the story."
- },
- {
-  "q": "Complete: I’m very keen ______ sport.",
-  "o": [
-   "at",
-   "on",
-   "in",
-   "of"
-  ],
-  "a": 1,
-  "e": "التركيب keen on."
- },
- {
-  "q": "Complete: Frank’s brilliant ______ cooking.",
-  "o": [
-   "on",
-   "with",
-   "at",
-   "in"
-  ],
-  "a": 2,
-  "e": "good/brilliant تُتبع بـ at."
- },
- {
-  "q": "What is a megacity?",
-  "o": [
-   "A city with no technology",
-   "A city with two official languages",
-   "A very quiet village",
-   "A city with more than ten million people"
-  ],
-  "a": 3,
-  "e": "تعريف الدرس: مدينة يسكنها أكثر من عشرة ملايين نسمة."
- },
- {
-  "q": "What is the study tip for multiple matching?",
-  "o": [
-   "Match all the information, not just some of it",
-   "Match only the first sentence",
-   "Match the pictures",
-   "Match some of the information"
-  ],
-  "a": 0,
-  "e": "تأكد من مطابقة كل المعلومات لا بعضها فقط."
- },
- {
-  "q": "Which form do we use for arrangements in the future?",
-  "o": [
-   "Present perfect",
-   "Present continuous",
-   "Past simple",
-   "Past continuous"
-  ],
-  "a": 1,
-  "e": "المضارع المستمر للترتيبات المستقبلية: I’m meeting my uncle for lunch."
- },
- {
-  "q": "Which sentence gives a suggestion?",
-  "o": [
-   "I’m going to help with recycling.",
-   "You ought to look for it properly.",
-   "How about making a toasted sandwich?",
-   "I was in bed all weekend."
-  ],
-  "a": 2,
-  "e": "how about + -ing من صيغ الاقتراح."
- },
- {
-  "q": "What does set up mean?",
-  "o": [
-   "To connect to electricity",
-   "To make a machine start working",
-   "To make the sound quieter",
-   "To install and prepare something"
-  ],
-  "a": 3,
-  "e": "set up يعني تركيب الجهاز وإعداده، كما في set up his new smart watch."
- },
- {
-  "q": "In the article about the future of entertainment, what is already happening now?",
-  "o": [
-   "Interactive content where viewers choose endings",
-   "Films with no characters",
-   "Cinemas closing everywhere",
-   "AI changing entire films"
-  ],
-  "a": 0,
-  "e": "المقال: بعض الخدمات تقدّم محتوى تفاعليًا يختار فيه المشاهد نهايات مختلفة."
- },
- {
-  "q": "Why did the writer of the language article feel differently about French after his trip?",
-  "o": [
-   "Because he stopped learning English",
-   "Because he used it to communicate with new friends and understand their culture",
-   "Because he moved to Quebec",
-   "Because he failed an exam"
-  ],
-  "a": 1,
-  "e": "استخدام اللغة نفسها مع أصدقاء جدد جعله يفهم ثقافتهم ويرى أن اللغة انتماء إلى مجتمع."
- },
- {
-  "q": "What should you avoid when writing an email of advice?",
-  "o": [
-   "Giving extra information",
-   "Writing paragraphs",
-   "Repeating the same advice phrase",
-   "Using a variety of phrases"
-  ],
-  "a": 2,
-  "e": "study tip: استخدم تنوعًا من العبارات وتجنب تكرار العبارة نفسها."
- }
-];
-S.compTitle="اختبار شامل · اللغة الإنجليزية · الفصل الأول";
 })();
