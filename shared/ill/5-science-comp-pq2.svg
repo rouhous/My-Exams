@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520" width="620" height="520" font-family="sans-serif"><rect width="620" height="520" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M330 500V300"/>
+<path d="M330 420c-50-6-80-28-90-60 48-8 80 14 90 36"/>
+<path d="M330 450c50-6 80-28 90-60-48-8-80 14-90 36"/>
+<ellipse cx="330" cy="170" rx="46" ry="30"/>
+<ellipse cx="258" cy="240" rx="46" ry="30"/>
+<ellipse cx="402" cy="240" rx="46" ry="30"/>
+<ellipse cx="330" cy="305" rx="46" ry="30"/>
+<circle cx="330" cy="240" r="30"/>
+<circle cx="322" cy="248" r="5"/><circle cx="338" cy="248" r="5"/><circle cx="330" cy="232" r="5"/>
+<path d="M330 210V155"/><circle cx="330" cy="147" r="8"/>
+<path d="M312 240c-8-30-16-50-30-64"/><ellipse cx="278" cy="170" rx="14" ry="9" transform="rotate(-25 278 170)"/>
+<path d="M348 240c8-30 16-50 30-64"/><ellipse cx="382" cy="170" rx="14" ry="9" transform="rotate(25 382 170)"/>
+<path d="M286 300c14 10 30 14 44 14s30-4 44-14"/>
+</g><g font-size="22" font-weight="700" fill="#111111" text-anchor="middle"><line x1="300" y1="175" x2="140" y2="140" stroke="#111111" stroke-width="1.6"/><circle cx="300" cy="175" r="3.2" fill="#111111"/><text x="140" y="147">١</text><line x1="300" y1="308" x2="150" y2="360" stroke="#111111" stroke-width="1.6"/><circle cx="300" cy="308" r="3.2" fill="#111111"/><text x="150" y="367">٢</text><line x1="382" y1="170" x2="520" y2="120" stroke="#111111" stroke-width="1.6"/><circle cx="382" cy="170" r="3.2" fill="#111111"/><text x="520" y="127">٣</text><line x1="330" y1="240" x2="530" y2="270" stroke="#111111" stroke-width="1.6"/><circle cx="330" cy="240" r="3.2" fill="#111111"/><text x="530" y="277">٤</text></g></svg>
