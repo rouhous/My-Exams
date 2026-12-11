@@ -52,3 +52,12 @@ body.jz-concept-grade[data-jz-theme="energetic"] .concept-unit-meta i{color:#514
 .concept-preview-summary{margin:14px 0 30px}
 .concept-preview-summary-label{display:block;margin-bottom:8px;color:var(--jc-muted);font-size:11px;font-weight:900}
 .concept-preview-summary .concept-preview-counts{margin:0}
+
+
+/* Full-width preview: the shared .c wrapper is intentionally removed on grade.html. */
+.concept-term-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.concept-term-switch a,.concept-term-switch span{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:12px 14px;border:1px solid var(--jc-line);border-radius:13px;background:var(--jc-white);color:var(--jc-deep);text-decoration:none;font-size:12px;font-weight:950}
+.concept-term-switch .is-current{background:#edf3e8;border-color:#b9cdb8}
+.concept-term-switch small{display:block;color:var(--jc-muted);font-size:10px;font-weight:750}
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-term-switch .is-current{background:#eeebff;border-color:#c8c0f5}
+@media(max-width:420px){.concept-term-switch{grid-template-columns:1fr}}
