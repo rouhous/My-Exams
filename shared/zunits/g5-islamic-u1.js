@@ -224,3 +224,6 @@
   }
  ]
 });})();
+
+;(function(){var S=(ZUNITS["5"]||{})["التربية الإسلامية"];if(!S)return;var U=null,i;for(i=0;i<S.units.length;i++){if(S.units[i].u===1){U=S.units[i];break}}if(!U)return;
+})();
