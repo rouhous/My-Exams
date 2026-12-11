@@ -27,11 +27,11 @@
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
-<script src="./shared/learn-path.js?v=2"></script>
+<script src="./shared/learn-path.js?v=3"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return /الإنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
 /* ---------- grades 5 and 6: the subject shows the units of one term (صف ← فصل ← مواد ← وحدة) ---------- */
-if(g===5||g===6){
+if(g===5){
  document.body.classList.add('lp');
  var term=Q('term')==='2'?'2':'1';
  document.title=n+' · '+LP.termName(term)+' | جاهز للاختبارات';
@@ -52,8 +52,27 @@ if(g===5||g===6){
  }
  o+='<p class="lp-note">الوحدات فقط هنا. الدرس وملخّصه وأسئلته في صفحة الدرس.</p>';
  document.getElementById('app').innerHTML=o;
+}else if(g>=6&&g<=12&&ZUNITS[g]&&ZUNITS[g][n]&&(((ZUNITS[g][n].units||[]).length)||((ZUNITS[g][n].t2&&ZUNITS[g][n].t2.units)||[]).length)){
+ document.body.classList.add('lp');
+ var subjectData=ZUNITS[g][n],hasT1=!!((subjectData.units||[]).length),hasT2=!!((subjectData.t2&&subjectData.t2.units||[]).length);
+ var term=Q('term')==='2'&&hasT2?'2':(hasT1?'1':'2');
+ document.title=n+' · '+LP.termName(term)+' | جاهز للاختبارات';
+ var units=LP.unitsOf(g,n,term),lessons=LP.lessonCount({units:units});
+ var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i>'+LP.termName(term)+'</div>';
+ o+='<h1 class="lp-h1">'+esc(n)+'</h1>';
+ o+='<p class="lp-sub">'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)+' · '+LP.termName(term)+'</p>';
+ if(hasT1&&hasT2){
+  o+='<nav class="lp-term-switch" aria-label="اختيار الفصل"><a class="'+(term==='1'?'on':'')+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term=1">الفصل الأول</a><a class="'+(term==='2'?'on':'')+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term=2">الفصل الثاني</a></nav>';
+ }
+ o+='<div class="lp-list">';
+ units.forEach(function(u){
+  var ln=(u.sum||[]).length||(u.lessons||[]).length;
+  o+='<a class="lp-row" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+'&term='+term+'"><div class="t">'+esc(LP.unitTitle(u))+'</div><div class="p">'+LP.ar(ln)+' '+LP.lessons(ln)+(u.p?' · ص '+LP.ar(u.p):'')+'</div></a>';
+ });
+ o+='</div><p class="lp-note">الوحدات فقط هنا. الدرس وملخّصه وأسئلته في صفحة الدرس.</p>';
+ document.getElementById('app').innerHTML=o;
 }else{
-
+ 
 document.querySelector('.om-hero h1').textContent=n;document.querySelector('.om-hero p').textContent=GN[g]||'';document.title=n+' | جاهز للاختبارات';
 try{sessionStorage.setItem('jzRev','1')}catch(e){}
 var ZU=(typeof ZUNITS!=='undefined'&&ZUNITS[g]&&ZUNITS[g][n])||null;
