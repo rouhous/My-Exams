@@ -53,6 +53,7 @@ function render(){
  }else if(sec==='rev'){
   var units=(cur&&cur.units)||[];
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
+  if(units.some(function(x){return (x.sum||[]).some(function(s){return s.im})}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'📘','ملخصات الدروس بالصور','الوحدات '+units.length+' في صفحة واحدة');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
   if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
   if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
