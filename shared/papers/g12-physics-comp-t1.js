@@ -18,7 +18,7 @@ window.PAPERS['g12-physics-comp-t1'] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 8,
+ "pages": 9,
  "sections": [
   {
    "title": "أولاً: الأسئلة الموضوعية",
