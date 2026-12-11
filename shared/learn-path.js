@@ -6,7 +6,8 @@
   var GN = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
   var AR = '٠١٢٣٤٥٦٧٨٩';
   var routeName = (location.pathname.split('/').pop() || '').toLowerCase();
-  var latinInterface = new URLSearchParams(location.search).get('grade') === '5' &&
+  var interfaceGrade = +(new URLSearchParams(location.search).get('grade') || 0);
+  var latinInterface = interfaceGrade >= 5 && interfaceGrade <= 12 &&
     ['grade.html','subject.html','unit.html','lesson.html'].indexOf(routeName) >= 0;
   var ORDER = ['اللغة العربية','التربية الإسلامية','الدراسات الاجتماعية','الرياضيات','العلوم','اللغة الإنجليزية'];
   var GLYPH = {'اللغة العربية':'ع','التربية الإسلامية':'☾','الدراسات الاجتماعية':'▦','الرياضيات':'∑','العلوم':'⚗','اللغة الإنجليزية':'A'};
@@ -36,7 +37,7 @@
   }
   function units(n) { return plural(n, ['وحدة', 'وحدتان', 'وحدات', 'وحدة']); }
   function lessons(n) { return plural(n, ['درس', 'درسان', 'دروس', 'درسًا']); }
-  function papersWord(n) { return plural(n, ['ورقة', 'ورقتان', 'أوراق', 'ورقة']); }
+  function papersWord(n) { return plural(n, ['اختبار', 'اختباران', 'اختبارات', 'اختبار']); }
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function glyph(name) { return GLYPH[name] || '▤'; }
