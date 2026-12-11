@@ -177,3 +177,31 @@ Two moments of flight history in one friendly flat-cartoon scene: on the left an
 2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. A child reading about science: an Omani boy at a desk reading a big science book with pictures of planets and a rocket, a small telescope beside him pointing at a starry window, a model of the solar system on the shelf, pencils in a cup, a globe. Sense of curiosity.
 
 ---
+
+---
+
+# Grade 5 Arabic, module 4 — two pictures
+
+These two belong to `shared/zunits/g5-arabic-m4.js`. They are recorded here because this is the Arabic prompt file. Both files already exist on the site with generic clipart that has nothing to do with the lesson, and both are already wired into the unit file as `im` with an Arabic `cap`, so only the picture files change: same filename, same 900x675 webp q82, no edit to the unit file.
+
+## `g5-arabic-m4-l2`
+
+**Lesson:** g5 Arabic, module 4, lesson 2 — الدرس الثاني: الجملة الاسمية — ص111
+**Status:** replace (generic clipart: a boy writing at a desk with a star, teaches nothing about the lesson)
+**File:** `shared/ill/g5-arabic-m4-l2.webp`
+
+**What it must show:**
+
+2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours, firm outlines, plain background, Omani classroom. The lesson is the nominal sentence, a subject and a predicate that belong together. A female Omani teacher in an abaya and headscarf stands beside a large framed picture on the classroom wall of a tall palm tree with a small bird perched on one frond; two pupils at a desk each hold up a plain white card, one with a simple drawing of the tree and the other with a simple drawing of the bird; a third pupil raises a hand with a smile. The whiteboard behind them and every card are blank. No text, letters, numbers, signs or watermarks anywhere in the image.
+
+---
+
+## `g5-arabic-m4-l4`
+
+**Lesson:** g5 Arabic, module 4, lesson 4 — الدرس الأول: الفاعل وهمزة ابن — ص129
+**Status:** replace (generic clipart: a boy kicking a football, off-lesson)
+**File:** `shared/ill/g5-arabic-m4-l4.webp`
+
+**What it must show:**
+
+2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours, firm outlines, plain background. The lesson is the doer of the action (الفاعل) and its own example, a guest arriving in the village. A traveller with a small bag steps through the low gate of an Omani village while a villager in a white dishdasha and kuma steps forward to welcome him with an open hand and a warm smile; low mud-brick houses, palm trees and a round fort tower behind them; at the side of the lane a father stands with his hand on his young son's shoulder, both watching. Bright daylight, friendly mood. No text, letters, numbers or signs; any door plate or signboard stays blank.
