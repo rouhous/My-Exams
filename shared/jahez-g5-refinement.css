@@ -167,3 +167,29 @@ body.jz-g5-flow[data-jz-theme="energetic"] .sc{background:#30266f}
  body.jz-g5-flow .lp-row,body.jz-concept-grade .concept-subject-card{transition:none}
  body.jz-g5-flow .lp-row:hover,body.jz-concept-grade .concept-subject-card:hover{transform:none}
 }
+
+/* Explicit card-title link normalization.
+   Grade-page subject names are anchors; match the unit and lesson card title treatment. */
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a,
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:visited,
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:active{
+ color:#123f39;font-size:clamp(14px,1.25vw,16px);font-weight:950;line-height:1.8;
+ text-decoration:none
+}
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:hover,
+body.jz-concept-grade .concept-subject-card:hover .concept-subject-title > a{
+ color:#123f39;text-decoration:none
+}
+body.jz-concept-grade .concept-subject-card .concept-subject-head .concept-subject-title > a:focus-visible{
+ color:#123f39;text-decoration:none;outline:3px solid var(--jc-coral);outline-offset:3px;border-radius:3px
+}
+/* Title-pattern guardrails for every card on the three downstream levels. */
+body.jz-g5-flow .lp-list > a.lp-row .t{color:#123f39;font-weight:950;text-decoration:none}
+body.jz-concept-grade .concept-unit-head .concept-unit-name{color:#123f39;font-weight:950;text-decoration:none}
+body.jz-concept-grade .concept-lesson-card .concept-lesson-copy strong{color:var(--jc-ink);font-weight:850;text-decoration:none}
+body.jz-g5-flow .g5-flow-intro .lp-h1,
+body.jz-g5-flow .lz h3,
+body.jz-g5-flow .q .qt{text-decoration:none}
+body.jz-g5-flow[data-jz-theme="energetic"] .lp-list > a.lp-row .t,
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-subject-card .concept-subject-title > a,
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-unit-head .concept-unit-name{color:#30266f}
