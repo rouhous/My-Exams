@@ -1,0 +1,50 @@
+/* Compact illustrated card hierarchy for Grade 5 / Term 1 only. */
+body.jz-concept-grade .concept-grade-shell{grid-template-columns:190px minmax(0,1fr);gap:24px}
+body.jz-concept-grade .concept-grade-content{min-width:0}
+.concept-preview-counts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 30px}
+.concept-preview-counts span{padding:8px 12px;border:1px solid var(--jc-line);border-radius:30px;background:var(--jc-white);color:var(--jc-green);font-size:11px;font-weight:900}
+.concept-subject-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
+.concept-subject-card{min-width:0;overflow:hidden;border:1px solid var(--jc-line);border-radius:19px;background:var(--jc-white);box-shadow:0 8px 24px rgba(20,55,47,.055)}
+.concept-subject-head{display:flex;align-items:center;gap:12px;min-height:82px;padding:14px 15px;background:linear-gradient(110deg,#edf3e8,#fffefa);border-bottom:1px solid var(--jc-line)}
+.concept-subject-image{width:54px;height:54px;flex:none;object-fit:contain;padding:3px;border-radius:13px;background:#fff;border:1px solid #e3e9df}
+.concept-subject-title{min-width:0;display:flex;flex-direction:column;gap:5px}
+.concept-subject-title a{color:var(--jc-deep);font-size:15px;font-weight:1000;line-height:1.6;text-decoration:none}
+.concept-subject-title small{color:var(--jc-muted);font-size:10px;font-weight:800}
+.concept-subject-open{display:grid;place-items:center;flex:none;width:30px;height:30px;margin-inline-start:auto;border-radius:10px;background:#fff;color:var(--jc-green);text-decoration:none;font-size:17px}
+.concept-unit-list{display:grid;gap:10px;padding:11px}
+.concept-unit-card{overflow:hidden;border:1px solid #e7e9df;border-radius:14px;background:#fff}
+.concept-unit-head{display:flex;align-items:center;gap:10px;min-height:66px;padding:9px 11px;background:#f8f8f1;color:var(--jc-deep);text-decoration:none}
+.concept-unit-image{width:45px;height:45px;flex:none;object-fit:contain;padding:2px;border-radius:11px;background:#fff;border:1px solid #e7e9df}
+.concept-unit-name{min-width:0;flex:1;font-size:12px;font-weight:950;line-height:1.8}
+.concept-unit-meta{display:flex;align-items:center;gap:5px;flex:none;color:var(--jc-muted);font-size:9px;white-space:nowrap}
+.concept-unit-meta i{font-style:normal;color:var(--jc-green);font-size:14px}
+.concept-lesson-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:9px}
+.concept-lesson-card{display:flex;align-items:center;gap:8px;min-width:0;min-height:60px;padding:7px;border:1px solid #edf0e8;border-radius:11px;background:#fff;color:var(--jc-ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.concept-lesson-card:hover{border-color:#9fbea7;transform:translateY(-1px)}
+.concept-lesson-image{width:39px;height:39px;flex:none;object-fit:contain;padding:2px;border-radius:9px;background:#f7f8f2}
+.concept-lesson-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.concept-lesson-copy strong{font-size:10px;font-weight:850;line-height:1.7;overflow-wrap:anywhere}
+.concept-lesson-copy small{color:var(--jc-muted);font-size:9px}
+.concept-empty{padding:16px;color:var(--jc-muted);font-size:11px}
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-subject-head{background:linear-gradient(110deg,#eeebff,#fff)}
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-subject-title a,
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-unit-name{color:#30266f}
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-subject-open{color:#5141c8}
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-unit-head{background:#f7f5ff}
+body.jz-concept-grade[data-jz-theme="energetic"] .concept-unit-meta i{color:#5141c8}
+@media(max-width:1050px){
+ body.jz-concept-grade .concept-grade-shell{grid-template-columns:165px minmax(0,1fr);gap:16px}
+ .concept-subject-grid{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+ body.jz-concept-grade .concept-grade-shell{grid-template-columns:1fr}
+ body.jz-concept-grade .concept-grade-rail{position:relative;top:auto;padding:13px 15px}
+ body.jz-concept-grade .concept-grade-rail .concept-rail-title{margin:12px 0 8px}
+ body.jz-concept-grade .concept-grade-rail ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+ body.jz-concept-grade .concept-grade-rail ol:before{display:none}
+ body.jz-concept-grade .concept-grade-rail li{min-height:0;display:flex;flex-direction:column;gap:5px;text-align:center;font-size:9px}
+ body.jz-concept-grade .concept-grade-rail li b{width:27px;height:27px}
+ .concept-subject-grid{grid-template-columns:1fr}
+ .concept-lesson-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:390px){.concept-lesson-grid{grid-template-columns:1fr}}
