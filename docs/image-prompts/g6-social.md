@@ -12,7 +12,7 @@ Output: convert each to a 900px-wide webp (900x675) at the target path, then wir
 Already done and wired in commit 8843560, do not regenerate: `g6-social-u1-l1.webp`, `g6-social-u1-l2.webp`,
 `g6-social-u2-l1.webp`.
 
-Note on u3-l2: it currently points at `shared/ill/g6-social-u3-l2.svg`, a placeholder. The webp replaces that pointer.
+Note on u3-l2: it carried a text-and-box SVG placeholder, the style the user ruled out. That pointer is removed, so the lesson now shows no picture and the webp is what fills it.
 
 ## g6-social-u2-l2
 
