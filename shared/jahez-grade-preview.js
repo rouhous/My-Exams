@@ -108,11 +108,10 @@
  function verifiedExtra(src){
   var value=String(src||'').trim();
   if(!/\.(?:webp|png|jpe?g|svg)(?:[?#].*)?$/i.test(value))return '';
-  if(/^https:\/\/rouhous\.github\.io\/my-exams-ill\//i.test(value))return value;
-  var production='https://rouhous.github.io/My-Exams/';
-  if(value.indexOf(production)===0)value='./'+value.slice(production.length);
-  else if(value.indexOf('shared/ill/')===0)value='./'+value;
   var name=value.split(/[?#]/)[0].split('/').pop();
+  /* This source record points to an asset unavailable in the deployed local set. */
+  if(name==='g12-arabic-u2-l1.webp')return '';
+  /* Remote illustrations are accepted only when an identical local asset is verified. */
   return EXTRA_ASSETS[name]?'./shared/ill/'+name:'';
  }
  function lessonImageFor(grade,subject,unit,index){
@@ -165,8 +164,8 @@
   var totalUnits=T1.units+T2.units,totalLessons=T1.lessons+T2.lessons;
   var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
   o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>الفصلان الدراسيان</p></div><span class="concept-grade-seal">'+String(grade).padStart(2,'0')+'</span></div>';
-  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+LP.ar(subjects.length)+' مواد</span><span>'+LP.ar(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+LP.ar(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
-  o+='<div class="concept-term-heading"><div><span class="concept-kicker">الفصلان الدراسيان</span><h2>المواد</h2></div><span>'+LP.ar(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
+  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+String(subjects.length)+' مواد</span><span>'+String(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+String(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
+  o+='<div class="concept-term-heading"><div><span class="concept-kicker">الفصلان الدراسيان</span><h2>المواد</h2></div><span>'+String(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
   subjects.forEach(function(subject,si){
    var units1=LP.unitsOf(grade,subject,'1'),units2=LP.unitsOf(grade,subject,'2'),allUnits=units1.concat(units2);
    var lessonTotal=0;allUnits.forEach(function(u){lessonTotal+=lessonsFor(u).length;});
@@ -174,10 +173,10 @@
    var inOfficial=!!(window.ZSUBJ&&window.ZSUBJ[grade]&&window.ZSUBJ[grade].indexOf(subject)>=0);
    var skill=/إنجليزية/.test(subject),skillUrl=skill?(grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade):'';
    var href=(!inOfficial&&skillUrl)?skillUrl:'./subject.html?grade='+grade+'&subject='+encodeURIComponent(subject);
-   var label=hasUnits?(LP.ar(allUnits.length)+' '+LP.units(allUnits.length)+' · '+LP.ar(lessonTotal)+' '+LP.lessons(lessonTotal)):(skill?'تدريب · اختبارات سابقة':(hasPast?'اختبارات سابقة':'دروس ومراجعة'));
+   var label=(hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'';
    var src=subjectImageFor(grade,subject,allUnits);
    var visual=src?img(src,'concept-subject-image'):placeholder((subject||'').trim().charAt(0)||'•','concept-subject-image');
-   o+='<article class="concept-subject-card" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong><small>'+esc(LP,label)+'</small></div><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
+   o+='<article class="concept-subject-card" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
   });
   o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;
