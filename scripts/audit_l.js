@@ -32,6 +32,18 @@ function loadFile(file) {
   return global.ZUNITS || {};
 }
 
+function normStem(s) {
+  return String(s == null ? '' : s)
+    .replace(/[\u2066-\u2069\u200e\u200f]/g, '')
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+    .replace(/\u0649/g, '\u064a')
+    .replace(/\u0629/g, '\u0647')
+    .replace(/[^\p{L}\p{N}\u00d7\u00f7+*=\/<>%\-]+/gu, ' ')
+    .trim()
+    .toLowerCase();
+}
+
 function collect() {
   const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.js')).sort();
   const units = [];
@@ -66,6 +78,22 @@ function collect() {
               else { other += 1; }
             }
             const withIm = lessons.filter((x) => x && x.im).length;
+            const dupStems = [];
+            const stemByLesson = {};
+            tq.forEach((q, qi) => {
+              const li = q && q.l;
+              if (typeof li !== 'number') return;
+              const k = normStem(q.q);
+              if (!k) return;
+              const bucket = stemByLesson[li] || (stemByLesson[li] = {});
+              (bucket[k] || (bucket[k] = [])).push(qi);
+            });
+            for (const li of Object.keys(stemByLesson)) {
+              for (const k of Object.keys(stemByLesson[li])) {
+                const idx = stemByLesson[li][k];
+                if (idx.length > 1) dupStems.push({ lesson: +li, title: (lessons[+li] && lessons[+li].t) || '', questions: idx, stem: k.slice(0, 90) });
+              }
+            }
             const lset = [];
             for (let i = 0; i < counts.length; i++) if (counts[i] > 0) lset.push(i);
             const thin = [];
@@ -76,7 +104,7 @@ function collect() {
               file, grade, subject, term,
               unit: unit.u, unitTitle: unit.t || '',
               lessons: lessons.length, questions: tq.length,
-              withIm, withoutIm: lessons.length - withIm,
+              withIm, withoutIm: lessons.length - withIm, dupStems,
               numeric, stringL, outOfRange, other,
               perLesson: counts, thin,
               zeroTagged: tq.length > 0 && numeric === 0,
@@ -104,7 +132,7 @@ const opts = process.argv.slice(2);
 const json = opts.includes('--json');
 const showAll = opts.includes('--all');
 const broken = all.filter((u) => u.error);
-const faulty = all.filter((u) => !u.error && (u.zeroTagged || u.thin.length || u.stringL || u.outOfRange || u.shift));
+const faulty = all.filter((u) => !u.error && (u.zeroTagged || u.thin.length || u.stringL || u.outOfRange || u.shift || (u.dupStems && u.dupStems.length)));
 
 if (json) {
   process.stdout.write(JSON.stringify({
@@ -148,6 +176,15 @@ if (json) {
   if (thin.length) {
     out.push('', 'LESSONS WITH FEWER THAN ' + MINQ + ' QUESTIONS (grade / subject / unit / term / lessons,questions / lesson:count)');
     for (const u of thin) out.push('  ' + fmtRow(u));
+  }
+  const dup = all.filter((u) => !u.error && u.dupStems && u.dupStems.length);
+  if (dup.length) {
+    out.push('', 'TWO QUESTIONS WITH THE SAME STEM IN ONE LESSON (file / grade / subject / unit / term / lesson: title / question indices)');
+    for (const u of dup) {
+      for (const d of u.dupStems) {
+        out.push('  ' + u.file + '\t' + u.grade + '\t' + u.subject + '\tu' + u.unit + ' t' + u.term + '\tL' + d.lesson + ': ' + d.title.slice(0, 34) + '\tquestions ' + d.questions.join(' & ') + '\t' + d.stem.slice(0, 50));
+      }
+    }
   }
   const noim = all.filter((u) => !u.error && u.withoutIm > 0);
   if (noim.length) {
