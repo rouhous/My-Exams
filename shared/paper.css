@@ -307,6 +307,10 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g9-islamic-comp-t1 .cvmarks th,body.pid-g9-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
   body.pid-g9-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
   body.pid-g9-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g10-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g10-maths-comp-t1 .cvmarks th,body.pid-g10-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g10-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g10-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
 }
 
 /* نصوص الورقة: نص المطالعة، والنص الشعري، والنص النثري، وشواهد البلاغة */
