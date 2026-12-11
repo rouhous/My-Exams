@@ -47,7 +47,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u1-l4
 
-- lesson: Unit 1 Free-time fun, lesson 4, Book club, printed page 20
+- lesson: Unit 1 Free-time fun, lesson 4, Book club, printed page 21
 - file: shared/ill/g6-english-u1-l4.webp
 - style: colour cartoon
 - shows: A family at home on a rainy day: rain on the window, a tablet switched off on the table, one child looking bored, another drawing.
@@ -55,7 +55,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u1-l5
 
-- lesson: Unit 1 Free-time fun, lesson 5, Vocabulary and Grammar, printed page 22
+- lesson: Unit 1 Free-time fun, lesson 5, Vocabulary and Grammar, printed page 23
 - file: shared/ill/g6-english-u1-l5.webp
 - style: colour cartoon
 - shows: A table with a half-finished model ship, a camera, and an open board game, with two children working on them.
@@ -71,7 +71,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u1-l7
 
-- lesson: Unit 1 Free-time fun, lesson 7, English in action, printed page 26
+- lesson: Unit 1 Free-time fun, lesson 7, English in action, printed page 27
 - file: shared/ill/g6-english-u1-l7.webp
 - style: colour cartoon
 - shows: A boy at a club noticeboard looking unsure, a girl pointing at a poster and suggesting something to him.
@@ -121,7 +121,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u2-l4
 
-- lesson: Unit 2 Technology, lesson 4, Book club, printed page 46
+- lesson: Unit 2 Technology, lesson 4, Book club, printed page 47
 - file: shared/ill/g6-english-u2-l4.webp
 - style: colour cartoon
 - shows: A child holding a smartphone, four small picture bubbles around it showing a photo, a map, a video and a message.
@@ -129,7 +129,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u2-l5
 
-- lesson: Unit 2 Technology, lesson 5, Vocabulary and Grammar, printed page 48
+- lesson: Unit 2 Technology, lesson 5, Vocabulary and Grammar, printed page 49
 - file: shared/ill/g6-english-u2-l5.webp
 - style: colour cartoon
 - shows: A child at a laptop mid-task: a photo going up to a website, an app icon with a download arrow, a finger pressing an icon.
@@ -145,7 +145,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u2-l7
 
-- lesson: Unit 2 Technology, lesson 7, English in action, printed page 52
+- lesson: Unit 2 Technology, lesson 7, English in action, printed page 53
 - file: shared/ill/g6-english-u2-l7.webp
 - style: colour cartoon
 - shows: A girl at a printer holding out a page to her mother, who is busy at the kitchen counter, a laptop open beside them.
@@ -187,7 +187,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u3-l3
 
-- lesson: Unit 3 Places, lesson 3, Grammar, printed page 70
+- lesson: Unit 3 Places, lesson 3, Grammar, printed page 71
 - file: shared/ill/g6-english-u3-l3.webp
 - style: colour cartoon
 - shows: A doctor in a white coat coming out of a hospital door, a child recognising him and pointing, a stadium in the background.
@@ -195,7 +195,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u3-l4
 
-- lesson: Unit 3 Places, lesson 4, Grammar, printed page 71
+- lesson: Unit 3 Places, lesson 4, Grammar, printed page 72
 - file: shared/ill/g6-english-u3-l4.webp
 - style: colour cartoon
 - shows: A street corner with a cinema opposite a library, a bus stop near a cafe, a girl looking at a map on her phone.
@@ -203,7 +203,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u3-l5
 
-- lesson: Unit 3 Places, lesson 5, Book club, printed page 72
+- lesson: Unit 3 Places, lesson 5, Book club, printed page 73
 - file: shared/ill/g6-english-u3-l5.webp
 - style: colour cartoon
 - shows: Two children and a guide standing in the entrance hall of an old palace, tall doorway, stone floor, a staircase behind them.
@@ -211,7 +211,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u3-l6
 
-- lesson: Unit 3 Places, lesson 6, Vocabulary and Grammar, printed page 74
+- lesson: Unit 3 Places, lesson 6, Vocabulary and Grammar, printed page 75
 - file: shared/ill/g6-english-u3-l6.webp
 - style: colour cartoon
 - shows: A cutaway of a small building showing ceiling, floor, wall, roof, corridor, stairs, lift and exit door, with a child walking along the corridor.
@@ -227,7 +227,7 @@ Exam-page line art blocks will be added here when English papers exist for the g
 
 ### g6-english-u3-l8
 
-- lesson: Unit 3 Places, lesson 8, English in action, printed page 78
+- lesson: Unit 3 Places, lesson 8, English in action, printed page 79
 - file: shared/ill/g6-english-u3-l8.webp
 - style: colour cartoon
 - shows: A boy at a shopping mall information desk asking a smiling assistant, an escalator and shop fronts behind them.
@@ -248,3 +248,27 @@ Exam-page line art blocks will be added here when English papers exist for the g
 - style: colour cartoon
 - shows: Four small panels in one picture: a boy buying tickets at a stadium, him falling on the stairs, a hospital room, and a footballer visiting him with a gift.
 - caption_ar: أربعة مشاهد صغيرة: ولد يشتري تذاكر في ملعب، ثم يسقط على الدرج، ثم غرفة مستشفى، ثم لاعب كرة قدم يزوره بهدية.
+
+### g6-english-u1-l10
+
+- lesson: Unit 1 Free-time fun, project (Lesson 6 part 2), printed page 25
+- file: shared/ill/g6-english-u1-l10.webp
+- style: colour cartoon
+- shows: Three children at a classroom table folding A4 paper into little books, one writing on a cover titled by a small drawing of a bicycle, a finished mini-book open in front of them.
+- caption_ar: ثلاثة أطفال يصنعون كتباً مصغّرة عن أنشطة وقت الفراغ في عمان ويضعون لها أغلفة.
+
+### g6-english-u2-l10
+
+- lesson: Unit 2 Technology, project (Lesson 6 part 2), printed page 51
+- file: shared/ill/g6-english-u2-l10.webp
+- style: colour cartoon
+- shows: A wall poster with the word Technology in a centre circle and four devices drawn around it, a girl adding a picture of a tablet while a boy points at the smartphone circle.
+- caption_ar: طفلان يعدان ملصقاً بمخطط عنكبوتي عن التقنية والتعلّم، والأجهزة حول الكلمة في الوسط.
+
+### g6-english-u3-l11
+
+- lesson: Unit 3 Places, project (Lesson 6 part 2), printed page 77
+- file: shared/ill/g6-english-u3-l11.webp
+- style: colour cartoon
+- shows: Two children holding open a folded tourist brochure showing a drawing of an old stone city with columns, a small stack of paper notes and a glue stick on the desk.
+- caption_ar: طفلان يعدان كتيباً سياحياً عن مدينة قديمة، وفيه رسم لأعمدتها الحجرية.
