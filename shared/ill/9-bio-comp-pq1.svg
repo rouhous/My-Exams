@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" font-family="Segoe UI,Tahoma,Arial,sans-serif">
+<rect width="360" height="220" fill="#ffffff"/>
+<circle cx="70" cy="110" r="34" fill="#f2f2f2" stroke="#000" stroke-width="3"/>
+<circle cx="70" cy="110" r="11" fill="#999"/>
+<line x1="44" y1="86" x2="20" y2="58" stroke="#000" stroke-width="3"/>
+<line x1="44" y1="134" x2="20" y2="162" stroke="#000" stroke-width="3"/>
+<line x1="36" y1="110" x2="10" y2="110" stroke="#000" stroke-width="3"/>
+<line x1="96" y1="110" x2="268" y2="110" stroke="#000" stroke-width="4"/>
+<rect x="120" y="100" width="26" height="20" rx="8" fill="#e6e6e6" stroke="#000" stroke-width="2"/>
+<rect x="158" y="100" width="26" height="20" rx="8" fill="#e6e6e6" stroke="#000" stroke-width="2"/>
+<rect x="196" y="100" width="26" height="20" rx="8" fill="#e6e6e6" stroke="#000" stroke-width="2"/>
+<rect x="234" y="100" width="26" height="20" rx="8" fill="#e6e6e6" stroke="#000" stroke-width="2"/>
+<line x1="268" y1="110" x2="292" y2="92" stroke="#000" stroke-width="3"/>
+<line x1="268" y1="110" x2="292" y2="128" stroke="#000" stroke-width="3"/>
+<line x1="292" y1="92" x2="312" y2="80" stroke="#000" stroke-width="2"/>
+<line x1="292" y1="128" x2="312" y2="140" stroke="#000" stroke-width="2"/>
+<line x1="70" y1="76" x2="70" y2="40" stroke="#000" stroke-width="1.5"/>
+<circle cx="70" cy="30" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="70" y="36" font-size="15" text-anchor="middle" fill="#000">١</text>
+<line x1="190" y1="120" x2="190" y2="170" stroke="#000" stroke-width="1.5"/>
+<circle cx="190" cy="180" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="190" y="186" font-size="15" text-anchor="middle" fill="#000">٢</text>
+<line x1="209" y1="100" x2="209" y2="56" stroke="#000" stroke-width="1.5"/>
+<circle cx="209" cy="44" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="209" y="50" font-size="15" text-anchor="middle" fill="#000">٣</text>
+<line x1="312" y1="80" x2="330" y2="60" stroke="#000" stroke-width="1.5"/>
+<circle cx="338" cy="50" r="12" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="338" y="56" font-size="15" text-anchor="middle" fill="#000">٤</text>
+<circle cx="70" cy="76" r="3.5" fill="#000"/>
+<circle cx="190" cy="110" r="3.5" fill="#000"/>
+<circle cx="209" cy="100" r="3.5" fill="#000"/>
+<circle cx="313" cy="79" r="3.5" fill="#000"/>
+</svg>
