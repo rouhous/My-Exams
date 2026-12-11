@@ -143,6 +143,7 @@
    list.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar');});
    return list;
   }
+  if(window.ZSUBJ&&window.ZSUBJ[grade])return window.ZSUBJ[grade].slice();
   return LP.subjectsOf(grade);
  }
  function placeholder(label,className){
