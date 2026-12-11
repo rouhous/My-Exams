@@ -51,7 +51,7 @@ if(g===5||g===6){
  /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
  /* Draw once, and only when the grade's unit data is complete. */
  var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
- loadScripts(['./shared/papers-index.js','./shared/learn-path.js','./shared/jahez-grade-preview.js'],function(){
+ loadScripts(['./shared/papers-index.js','./shared/learn-path.js'].concat(g===5?['./shared/jahez-grade-preview.js']:[]),function(){
   window.addEventListener('zunits-ready',done);
   var z=document.createElement('script');z.src='./shared/zunits.js';document.head.appendChild(z);
   /* zunits.js writes its unit files with document.write while the page is still parsing, so the
