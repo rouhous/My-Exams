@@ -1,0 +1,61 @@
+/* Two optional visual themes for the redesigned homepage. Content and routes remain untouched. */
+.jz-theme-toggle{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;
+  min-height:40px;padding:8px 13px;border:1px solid #ffffff55;border-radius:999px;
+  background:#ffffff18;color:#fff;font:inherit;font-size:12px;font-weight:850;
+  cursor:pointer;transition:background .18s ease,transform .18s ease,border-color .18s ease;
+}
+.jz-theme-toggle:hover{background:#ffffff2b;transform:translateY(-1px)}
+.jz-theme-toggle:focus-visible{outline:3px solid #f5c45e;outline-offset:3px}
+.jz-theme-icon{font-size:15px;line-height:1}
+body.om-shell.jz[data-jz-theme="energetic"]{
+  --jh-ink:#202044;--jh-deep:#28245f;--jh-teal:#5b42d6;--jh-mint:#e8e5ff;
+  --jh-sand:#f4f2ff;--jh-paper:#fff;--jh-gold:#ffb84d;--jh-coral:#ff6b7d;
+  --jh-muted:#68658a;--jh-line:#e2def8;--jh-shadow:0 14px 34px rgba(67,49,160,.12);
+  background:var(--jh-sand);color:var(--jh-ink);
+}
+body.om-shell.jz[data-jz-theme="energetic"] .om-top{
+  background:linear-gradient(105deg,#28245f 0%,#4934b8 55%,#087fba 100%);
+  border-bottom-color:#ffb84d;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .home-hero{
+  background:linear-gradient(115deg,#e6e2ff 0%,#e0f5ff 55%,#fff0e8 100%);
+  border-color:#d8d0fb;box-shadow:var(--jh-shadow);
+}
+body.om-shell.jz[data-jz-theme="energetic"] .home-hero:before{border-color:#bdb2f4;box-shadow:0 0 0 25px #fff7,0 0 0 55px #fff4}
+body.om-shell.jz[data-jz-theme="energetic"] .home-hero:after{background:#f5c5d780}
+body.om-shell.jz[data-jz-theme="energetic"] .hero-tag{
+  background:#fff;color:#4934b8;border-color:#d7d0ff;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .home-hero p{color:#555477}
+body.om-shell.jz[data-jz-theme="energetic"] .hero-btn.primary,
+body.om-shell.jz[data-jz-theme="energetic"] .archive-submit{
+  background:linear-gradient(100deg,#5b42d6,#087fba);color:#fff;
+  box-shadow:0 6px 16px #4934b82b;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .hero-btn.secondary{
+  color:#392b9b;border-color:#d5cdfa;background:#fff;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .grade-card{
+  border-color:#e4defa;box-shadow:0 4px 13px #4934b810;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .grade-card:hover{border-color:#9e91ef;box-shadow:0 12px 24px #4934b81b}
+body.om-shell.jz[data-jz-theme="energetic"] .grade-no{
+  background:linear-gradient(145deg,#e8e5ff,#dff5ff);border-color:#d4ccff;color:#4934b8;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .archive-form label{color:#4d4a78}
+body.om-shell.jz[data-jz-theme="energetic"] .archive-form select{border-color:#ddd7f7;color:#25234f}
+body.om-shell.jz[data-jz-theme="energetic"] .archive-note{
+  background:#fff4df;border-color:#ffdf9d;color:#80501b;
+}
+body.om-shell.jz[data-jz-theme="energetic"] .home-footer{
+  background:linear-gradient(100deg,#28245f,#4934b8 65%,#087fba);border-top-color:#ffb84d;
+}
+body.om-shell.jz[data-jz-theme="energetic"] :is(a,button,select):focus-visible{outline-color:#ff9f43}
+@media(max-width:760px){
+  .jz-theme-toggle{min-height:36px;padding:7px 10px;font-size:11px;gap:6px}
+}
+@media(max-width:430px){
+  .jz-theme-toggle{padding:7px 9px}.jz-theme-label{max-width:88px}
+}
+@media(prefers-reduced-motion:reduce){.jz-theme-toggle{transition:none}.jz-theme-toggle:hover{transform:none}}
