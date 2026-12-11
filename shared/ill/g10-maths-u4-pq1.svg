@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240" width="380" height="240" font-family="sans-serif">
+<rect width="380" height="240" fill="#ffffff"/>
+<circle cx="190" cy="120" r="85" fill="none" stroke="#000" stroke-width="3"/>
+<line x1="135.4" y1="185.1" x2="244.6" y2="185.1" stroke="#000" stroke-width="2.5"/>
+<line x1="135.4" y1="185.1" x2="190" y2="35" stroke="#000" stroke-width="2"/>
+<line x1="244.6" y1="185.1" x2="190" y2="35" stroke="#000" stroke-width="2"/>
+<line x1="190" y1="120" x2="135.4" y2="185.1" stroke="#000" stroke-width="2"/>
+<line x1="190" y1="120" x2="244.6" y2="185.1" stroke="#000" stroke-width="2"/>
+<path d="M 172.5,176.5 A 20,20 0 0 0 207.5,176.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<circle cx="190" cy="120" r="3.5" fill="#000"/>
+<text x="190" y="160" font-size="17" text-anchor="middle" direction="rtl">٨٠°</text>
+<text x="118" y="204" font-size="19" text-anchor="middle" direction="rtl">أ</text>
+<text x="262" y="204" font-size="19" text-anchor="middle" direction="rtl">ب</text>
+<text x="190" y="24" font-size="19" text-anchor="middle" direction="rtl">ج</text>
+<text x="206" y="116" font-size="19" text-anchor="middle" direction="rtl">م</text>
+</svg>
