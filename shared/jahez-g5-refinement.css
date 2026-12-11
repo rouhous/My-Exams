@@ -271,3 +271,6 @@ body.jz-g5-flow button.om-back{
 body.jz-concept-grade .jz-theme-toggle{
  min-height:44px!important
 }
+body.jz-concept-grade .om-top a:not(.home-brand){
+ display:inline-flex;align-items:center;min-height:44px
+}
