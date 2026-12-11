@@ -37,6 +37,7 @@ var terms=[];if(hasT1)terms.push('1');if(hasT2)terms.push('2');
 function parse(){var h=location.hash.replace(/^#/,'').split('/');var t=h[0].replace('t','');var sec=h[1]||'';if(terms.length===1&&terms[0]!==t){t=terms[0]}
  if(!t&&Q('term')==='2'&&hasT2)t='2';if(!t&&terms.length<2)t=terms[0]||'1';if(!t&&Q('term')==='1'&&hasT1)t='1';return {t:t,sec:sec}}
 function go(t,sec){location.hash='t'+t+(sec?'/'+sec:'')}
+function paperHTML(units,term,paps){var h='';if(!window.PapersIndex)return h;units.forEach(function(u){var pid=PapersIndex.idFor(g,n,u.u,term);if(!pid)return;h+=row(PapersIndex.url(pid),u.u,'الوحدة '+u.u+' — ورقة بالشكل الوزاري','ورقة على نمط امتحان الوزارة، مع نموذج الإجابة').replace('<a class="row live"','<a data-paper="'+pid+'" style="display:none" class="row live"');paps.push(pid)});var cpid=PapersIndex.idFor(g,n,'comp',term);if(cpid){h+=row(PapersIndex.url(cpid),'📄','شامل — ورقة بالشكل الوزاري','ورقة على نمط امتحان الوزارة، مع نموذج الإجابة').replace('<a class="row live"','<a data-paper="'+cpid+'" style="display:none" class="row live"');paps.push(cpid)}return h}
 function render(){
  if(!ZU||(!hasT1&&!hasT2)){var e='<div class="cg">'+grp(esc(n))+'<div class="row" style="color:inherit"><div class="ic">◌</div><div><b>هذه المادة قيد الإعداد</b><small>لم تُنشر وحدات '+esc(n)+' للصف '+(GN[g]||'')+' بعد، وستظهر هنا فور جهوزها.</small></div></div>';if(te)e+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');e+=row('./grade.html?grade='+g,'↩','رجوع إلى مواد الصف','كل مواد '+(GN[g]||''));document.getElementById('app').innerHTML=e+'</div>';window.scrollTo(0,0);return}
  var st=parse(),term=st.t,sec=st.sec,cur=term==='2'?t2:t1;var paps=[];
@@ -49,6 +50,7 @@ function render(){
   var hasT=!!(cur&&((cur.comp&&cur.comp.length)||units.some(function(x){return x.tq&&x.tq.length})));
   if(smm||units.length)o+=row('#t'+term+'/rev','☰','مراجعة','ملخصات الوحدات ودروسها');
   if(te||hasT)o+=row('#t'+term+'/train','✎','تدريب','أسئلة قصيرة واختبارات حسب الوحدة');
+  if(window.PapersIndex&&PapersIndex.slug(n))o+=row('#t'+term+'/papers','📄','أوراق بالشكل الوزاري','أوراق الوحدات والشاملة، مع نموذج الإجابة');
   o+=row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات','اختبارات الوزارة بالاسم والدور');
  }else if(sec==='rev'){
   var units=(cur&&cur.units)||[];
@@ -65,10 +67,14 @@ function render(){
   if(hasT)o+=row('./cards.html?grade='+g+'&subject='+enc+tk,'▣','بطاقات الأسئلة','بطاقات من أسئلة المادة: وحدة أو مخصص');
   units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
   if(cur&&cur.comp&&cur.comp.length)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
-  if(window.PapersIndex){units.forEach(function(u){var pid=PapersIndex.idFor(g,n,u.u,term);if(!pid)return;o+=row(PapersIndex.url(pid),u.u,'الوحدة '+u.u+' — ورقة بالشكل الوزاري','ورقة على نمط امتحان الوزارة، مع نموذج الإجابة').replace('<a class="row live"','<a data-paper="'+pid+'" style="display:none" class="row live"');paps.push(pid)});var cpid=PapersIndex.idFor(g,n,'comp',term);if(cpid){o+=row(PapersIndex.url(cpid),'📄','شامل — ورقة بالشكل الوزاري','ورقة على نمط امتحان الوزارة، مع نموذج الإجابة').replace('<a class="row live"','<a data-paper="'+cpid+'" style="display:none" class="row live"');paps.push(cpid)}}
+  o+=paperHTML(units,term,paps);
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
+ }else if(sec==='papers'){
+  var units=(cur&&cur.units)||[];
+  o+=paperHTML(units,term,paps);
+  o+='<div id="pnone" style="display:none" class="row"><div class="ic">◌</div><div><b>لا توجد أوراق منشورة بعد</b><small>ستظهر هنا أوراق هذه المادة فور نشرها</small></div></div>';
  }
- document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);if(window.PapersIndex&&paps.length)paps.forEach(function(pid){PapersIndex.exists(pid,function(ok){var el=document.querySelector('[data-paper="'+pid+'"]');if(!el)return;if(ok){el.style.display=''}else if(el.parentNode){el.parentNode.removeChild(el)}})});
+ document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);if(window.PapersIndex&&paps.length){var shown=0,left=paps.length;paps.forEach(function(pid){PapersIndex.exists(pid,function(ok){var el=document.querySelector('[data-paper="'+pid+'"]');if(ok){if(el)el.style.display='';shown++}else if(el&&el.parentNode){el.parentNode.removeChild(el)}if(--left===0){var pn=document.getElementById('pnone');if(pn&&!shown)pn.style.display=''}})})}
 }
 window.addEventListener('hashchange',render);render();window.addEventListener('load',function(){render()});
 </script>
