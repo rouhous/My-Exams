@@ -91,7 +91,49 @@ ul.b li{margin-bottom:7px}
 .tab .ti{display:block;font-size:18px;line-height:1.25;margin-bottom:1px}
 .tab.on{color:var(--deep)}
 .tab.on .ti{color:var(--teal)}
-@media print{.top,.seg,.btns,.score,.crumb,.tabs{display:none}}
+.cards{display:grid;gap:10px;margin:0 12px 10px}
+.cards>.card{margin:0}
+.topnav{display:none}
+.lesson{margin:0}
+.papers{display:block}
+@media print{.top,.seg,.btns,.score,.crumb,.tabs,.topnav{display:none}}
+@media (min-width:900px){
+  .wrap{max-width:1120px;padding-bottom:44px}
+  .top{width:100vw;margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 560px + 28px);gap:14px}
+  .brand{font-size:21px}
+  .tag{font-size:11px;padding:4px 11px}
+  .topnav{display:flex;gap:6px;align-items:center}
+  .topnav a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:8px 15px;border-radius:100px;background:#ffffff1f}
+  .topnav a.on{background:#ffffff3d}
+  .tabs{display:none}
+  .crumb{padding:16px 28px 0;font-size:12.5px}
+  h1{font-size:25px;margin:8px 28px 4px}
+  .sub{margin:0 28px 18px;font-size:13.5px}
+  .note{margin:4px 28px 18px;font-size:12.5px;max-width:820px}
+  .two{grid-template-columns:repeat(4,1fr);margin:0 28px 14px;gap:12px}
+  .two>.card{padding:18px 16px}
+  .two>.card h3{font-size:16px}
+  .cards{margin:0 28px 14px;gap:12px}
+  .cards.g2{grid-template-columns:repeat(2,1fr)}
+  .cards.g3{grid-template-columns:repeat(3,1fr)}
+  .card{padding:16px 18px}
+  .door h3{font-size:16.5px}
+  .door p{font-size:12.5px}
+  .quick{max-width:420px;margin:0 28px 18px}
+  .sec-h{margin:22px 30px 10px;font-size:12.5px}
+  .lesson{display:grid;grid-template-columns:1.12fr .88fr;gap:0 20px;margin:0 28px;align-items:start}
+  .lesson .card{margin:0 0 12px}
+  .lesson .sec-h{margin:18px 2px 10px}
+  .lesson .sec-h:first-child{margin-top:6px}
+  .score{margin:6px 0 0}
+  .btns{margin:16px 28px 0;max-width:620px}
+  .papers{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}
+  .paper{padding:12px 2px}
+  .seg{max-width:420px;margin:0 28px 18px}
+  .row{padding:14px 2px}
+  .row .t{font-size:14px}
+  ul.b{font-size:13.6px}
+}
 </style>
 </head>
 <body>
@@ -99,6 +141,7 @@ ul.b li{margin-bottom:7px}
   <div class="top">
     <button class="back" id="back" aria-label="رجوع">→</button>
     <div class="brand">جاهز للاختبارات</div>
+    <nav class="topnav" id="topnav"></nav>
     <span class="tag">نموذج تصميم</span>
   </div>
   <div id="app"></div>
@@ -153,18 +196,18 @@ function vHome(){
 function vGrade(){
   const t1=TOTALS.t1, t2=TOTALS.t2;
   return head('الرئيسية › الصف الخامس','الصف الخامس','الفصل أولًا، ثم المواد الستّ داخل الفصل.')
-  + `<a class="card door" href="#/g5/t1">
+  + `<div class="cards g2"><a class="card door" href="#/g5/t1">
       <div class="ico">١</div>
       <div class="txt"><h3>الفصل الأول</h3><p>${ar(t1[0])} وحدة · ${ar(t1[1])} درسًا · ٦ مواد</p></div>
       <div class="arrow">‹</div></a>`
   + `<a class="card door" href="#/g5/t2">
       <div class="ico">٢</div>
       <div class="txt"><h3>الفصل الثاني</h3><p>${ar(t2[0])} وحدة · ${ar(t2[1])} درسًا · ٦ مواد</p></div>
-      <div class="arrow">‹</div></a>`
+      <div class="arrow">‹</div></a></div>`
   + `<p class="note">العدّ من بيانات الموقع نفسها: كل وحدة وكل درس مسجّل للصف الخامس.</p>`;
 }
 function subjCards(term){
-  return S5.map((sub,i)=>{
+  return `<div class="cards g3">`+S5.map((sub,i)=>{
     const c=CNT[term][sub]||[0,0];
     const on=c[0]>0;
     const pp=papersOf(sub,term==='t1'?1:2).length;
@@ -178,7 +221,7 @@ function subjCards(term){
       </div>
       <span class="badge ${on?'st':'soon'}">${on?'متاح':'قيد الإعداد'}</span>
     </div></div>`;
-  }).join('');
+  }).join('')+`</div>`;
 }
 function vTerm(shape){
   const seg=`<div class="seg">
@@ -187,27 +230,27 @@ function vTerm(shape){
       <button class="${shape==='c'?'on':''}" onclick="go('#/g5/${TERM}/c')">ج</button>
     </div>`;
   const subjH=`<div class="sec-h">مواد ${TERMNAME(TERM)}</div>`;
-  const doorsA=`<div class="sec-h">أبواب الفصل</div>
+  const doorsA=`<div class="sec-h">أبواب الفصل</div><div class="cards g3">
     <a class="card door" href="#/g5/t1/u"><div class="ico">☰</div><div class="txt"><h3>اقرا</h3><p>الوحدات والدروس · مثال: التربية الإسلامية</p></div><div class="arrow">‹</div></a>
     <a class="card door" href="#/g5/t1/practice"><div class="ico">✎</div><div class="txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل</p></div><div class="arrow">‹</div></a>
-    <a class="card door" href="#/g5/t1/papers"><div class="ico">▤</div><div class="txt"><h3>أوراق</h3><p>أوراق الفصل الوزارية</p></div><div class="arrow">‹</div></a>`;
+    <a class="card door" href="#/g5/t1/papers"><div class="ico">▤</div><div class="txt"><h3>أوراق</h3><p>أوراق الفصل الوزارية</p></div><div class="arrow">‹</div></a></div>`;
   if(shape==='a'){
     return head(CR(),TERMNAME(TERM),'المواد أولًا، وكل مادة تُفتح على وحداتها.')+seg+subjH+subjCards(TERM)+doorsA
     + `<p class="note">لا صفحة ملخّصات ولا صفحة مراجعة منفصلة: الملخّص داخل الدرس، والأسئلة داخل الدرس، والأوراق في بابها.</p>`;
   }
   if(shape==='b'){
     return head(CR(),TERMNAME(TERM),'مساران: اقرا وتدرّب، والملخّصات تُطبع من مكان واحد.')+seg
-    + `<div class="sec-h">المساران</div>`
+    + `<div class="sec-h">المساران</div><div class="cards g3">`
     + `<a class="card door" href="#/g5/t1/u"><div class="ico">☰</div><div class="txt"><h3>اقرا</h3><p>الوحدات والدروس · الملخّص والكلمات المفتاحية</p></div><div class="arrow">‹</div></a>`
     + `<a class="card door" href="#/g5/t1/practice"><div class="ico">✎</div><div class="txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل</p></div><div class="arrow">‹</div></a>`
-    + `<a class="card door" href="#/g5/t1/print"><div class="ico">⎙</div><div class="txt"><h3>طباعة الملخّصات</h3><p>ملخّصات الوحدة في صفحة واحدة</p></div><div class="arrow">‹</div></a>`
+    + `<a class="card door" href="#/g5/t1/print"><div class="ico">⎙</div><div class="txt"><h3>طباعة الملخّصات</h3><p>ملخّصات الوحدة في صفحة واحدة</p></div><div class="arrow">‹</div></a></div>`
     + subjH+subjCards(TERM)
     + `<p class="note">الفرق عن «أ»: المساران فوق، والمواد تحتهما.</p>`;
   }
-  return head(CR(),TERMNAME(TERM),'ثلاثة أبواب تعرفها، كل باب له وظيفة واحدة، والمواد تحتها.')+seg
+  return head(CR(),TERMNAME(TERM),'ثلاثة أبواب تعرفها، كل باب له وظيفة واحدة، والمواد تحتها.')+seg+`<div class="cards g3">`
   + `<a class="card door" href="#/g5/t1/print"><div class="ico">◱</div><div class="txt"><h3>المراجعة</h3><p>ملخّصات الوحدة وكلماتها فقط</p><div class="hubjob">وظيفة واحدة: تُقرأ وتُطبع</div></div><div class="arrow">‹</div></a>`
   + `<a class="card door" href="#/g5/t1/practice"><div class="ico">✎</div><div class="txt"><h3>التدريب</h3><p>أسئلة تُجاب وتُصحَّح فورًا فقط</p><div class="hubjob">وظيفة واحدة: تُحلّ الأسئلة</div></div><div class="arrow">‹</div></a>`
-  + `<a class="card door" href="#/g5/t1/papers"><div class="ico">▤</div><div class="txt"><h3>الأوراق الوزارية</h3><p>تحميل وطباعة فقط</p><div class="hubjob">وظيفة واحدة: تُنزَّل الورقة</div></div><div class="arrow">‹</div></a>`
+  + `<a class="card door" href="#/g5/t1/papers"><div class="ico">▤</div><div class="txt"><h3>الأوراق الوزارية</h3><p>تحميل وطباعة فقط</p><div class="hubjob">وظيفة واحدة: تُنزَّل الورقة</div></div><div class="arrow">‹</div></a></div>`
   + subjH+subjCards(TERM)
   + `<p class="note">لا تتكرّر المادة في بابين: الملخّص في المراجعة، والسؤال في التدريب، والورقة في الأوراق.</p>`;
 }
@@ -229,12 +272,15 @@ function vUnit(){
 function vLesson(n){
   const l=LESSONS[n-1];
   return head(CR()+` › التربية الإسلامية › الوحدة الأولى › الدرس ${ar(l.n)}`,l.t,`الكتاب ص ${ar(l.p)}`)
+  + `<div class="lesson"><div class="colA">`
   + `<div class="sec-h">الملخّص</div><div class="card"><ul class="b">${l.sum.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div>`
   + `<div class="sec-h">الكلمات المفتاحية</div><div class="card"><div class="chips">${l.sum.key.map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</div></div>`
   + `<div class="sec-h">خطأ شائع</div><div class="card"><span class="badge ph">نصّ تجريبي للمكان</span><p style="margin:8px 0 0;font-size:13.2px;line-height:1.8">هنا يُكتب الخطأ الشائع لهذا الدرس من دليل المعلّم، ثم التصحيح في سطر واحد.</p></div>`
   + `<div class="sec-h">صورة من الكتاب</div><div class="card"><div class="pic">مكان صورة الكتاب · ص ${ar(l.p)}</div></div>`
+  + `</div><div class="colB">`
   + `<div class="sec-h">أربعة أسئلة</div><div class="card" id="qs">${l.qs.map((q,qi)=>`<div class="q1"><p class="qh">${ar(qi+1)}) ${esc(q.q)}</p>${q.o.map((o,oi)=>`<button class="opt" data-q="${qi}" data-o="${oi}" onclick="pick(this,${q.a})">${esc(o)}</button>`).join('')}<div class="exp" hidden></div></div>`).join('')}</div>`
   + `<div class="score" id="score">٠ من ${ar(l.qs.length)}</div>`
+  + `</div></div>`
   + `<div class="btns">${n>1?`<a class="btn sec" href="#/g5/t1/u1/l${n-1}">الدرس السابق</a>`:''}${n<LESSONS.length?`<a class="btn pri" href="#/g5/t1/u1/l${n+1}">الدرس التالي</a>`:''}</div>`;
 }
 function vPractice(){
@@ -248,7 +294,7 @@ function vPapers(i,term){
   const s=S5[i]||'التربية الإسلامية';
   const list=papersOf(s,term);
   return head(`الرئيسية › الصف الخامس › ${TERMNAME(TERM)} › ${s} › الأوراق`,`الأوراق الوزارية · ${s}`,`${TERMNAME(TERM)} · ${ar(list.length)} أوراق`)
-  + `<div class="card">${list.map(p=>`<div class="paper"><div class="meta"><b>${p.r||'ورقة وزارية'}</b><span>${p.y}</span></div><a class="pdf" href="javascript:void 0">الورقة</a><a class="pdf" href="javascript:void 0">الإجابة</a></div>`).join('')}</div>`
+  + `<div class="card"><div class="papers">${list.map(p=>`<div class="paper"><div class="meta"><b>${p.r||'ورقة وزارية'}</b><span>${p.y}</span></div><a class="pdf" href="javascript:void 0">الورقة</a><a class="pdf" href="javascript:void 0">الإجابة</a></div>`).join('')}</div></div>`
   + `<p class="note">في النموذج الأزرار لا تُحمّل شيئًا. الأعداد حقيقية من فهرس الموقع.</p>`;
 }
 function vPrint(){
@@ -290,6 +336,7 @@ function renderTabs(p){
   const learn=p.includes('u')&&!exams;
   const T=[['#/','⌂','الرئيسية',home],['#/g5','▦','الصفوف',grades],['#/g5/p/1/t1','▤','الاختبارات',exams],['#/g5/t1/u','☰','التعلّم',learn]];
   document.getElementById('tabs').innerHTML=T.map(t=>`<a class="tab ${t[3]?'on':''}" href="${t[0]}"><span class="ti">${t[1]}</span>${t[2]}</a>`).join('');
+  document.getElementById('topnav').innerHTML=T.map(t=>`<a class="${t[3]?'on':''}" href="${t[0]}">${t[2]}</a>`).join('');
 }
 function render(){
   const h=location.hash.replace(/^#/,'')||'/';
