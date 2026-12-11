@@ -3,6 +3,7 @@
  'use strict';
  function esc(LP,s){return LP.esc(s==null?'':s);}
  var SLUG={'اللغة العربية':'arabic','التربية الإسلامية':'islamic','الدراسات الاجتماعية':'social','الرياضيات':'maths','العلوم':'science','اللغة الإنجليزية':'english'};
+ var ASSETS={"g5-arabic-m1-l1.webp":1,"g5-arabic-m1-l2.webp":1,"g5-arabic-m1-l3.webp":1,"g5-arabic-m2-l1.webp":1,"g5-arabic-m2-l2.webp":1,"g5-arabic-m2-l3.webp":1,"g5-arabic-m3-l1.webp":1,"g5-arabic-m3-l2.webp":1,"g5-arabic-m3-l3.webp":1,"g5-arabic-m4-l1.webp":1,"g5-arabic-m4-l2.webp":1,"g5-arabic-m4-l3.webp":1,"g5-arabic-m4-l4.webp":1,"g5-arabic-m4-l5.webp":1,"g5-arabic-m4-l6.webp":1,"g5-arabic-m4-l7.webp":1,"g5-arabic-m4-l8.webp":1,"g5-arabic-m4-l9.webp":1,"g5-english-u1-l1.webp":1,"g5-english-u1-l2.webp":1,"g5-english-u1-l3.webp":1,"g5-english-u1-l4.webp":1,"g5-english-u1-l5.webp":1,"g5-english-u1-l6.webp":1,"g5-english-u1-l7.webp":1,"g5-english-u1-l8.webp":1,"g5-english-u2-l1.webp":1,"g5-english-u2-l2.webp":1,"g5-english-u2-l3.webp":1,"g5-english-u2-l4.webp":1,"g5-english-u2-l5.webp":1,"g5-english-u2-l6.webp":1,"g5-english-u2-l7.webp":1,"g5-english-u2-l8.webp":1,"g5-english-u3-l1.webp":1,"g5-english-u3-l2.webp":1,"g5-english-u3-l3.webp":1,"g5-english-u3-l4.webp":1,"g5-english-u3-l5.webp":1,"g5-english-u3-l6.webp":1,"g5-english-u3-l7.webp":1,"g5-english-u3-l8.webp":1,"g5-english-u4-l1.webp":1,"g5-english-u4-l2.webp":1,"g5-english-u4-l3.webp":1,"g5-english-u4-l4.webp":1,"g5-english-u4-l5.webp":1,"g5-english-u4-l6.webp":1,"g5-english-u4-l7.webp":1,"g5-english-u4-l8.webp":1,"g5-islamic-u1-l1.webp":1,"g5-islamic-u1-l2.webp":1,"g5-islamic-u1-l3.webp":1,"g5-islamic-u1-l4.webp":1,"g5-islamic-u1-l5.webp":1,"g5-islamic-u1-l6.webp":1,"g5-islamic-u1-l7.webp":1,"g5-islamic-u2-l1.webp":1,"g5-islamic-u2-l2.webp":1,"g5-islamic-u2-l3.webp":1,"g5-islamic-u2-l4.webp":1,"g5-islamic-u2-l5.webp":1,"g5-islamic-u2-l6.webp":1,"g5-islamic-u2-l7.webp":1,"g5-islamic-u3-l1.webp":1,"g5-islamic-u3-l2.webp":1,"g5-islamic-u3-l3.webp":1,"g5-islamic-u3-l4.webp":1,"g5-islamic-u3-l5.webp":1,"g5-islamic-u3-l6.webp":1,"g5-islamic-u3-l7.webp":1,"g5-islamic-u4-l1.webp":1,"g5-islamic-u4-l2.webp":1,"g5-islamic-u4-l3.webp":1,"g5-islamic-u4-l4.webp":1,"g5-islamic-u4-l5.webp":1,"g5-islamic-u4-l6.webp":1,"g5-maths-u1-l1.webp":1,"g5-maths-u1-l2.webp":1,"g5-maths-u1-l3.webp":1,"g5-maths-u10-l1.webp":1,"g5-maths-u10-l2.webp":1,"g5-maths-u10-l3.webp":1,"g5-maths-u11-l1.webp":1,"g5-maths-u11-l2.webp":1,"g5-maths-u12-l1.webp":1,"g5-maths-u12-l2.webp":1,"g5-maths-u13-l1.webp":1,"g5-maths-u13-l2.webp":1,"g5-maths-u13-l3.webp":1,"g5-maths-u14-l1.webp":1,"g5-maths-u2-l1.webp":1,"g5-maths-u2-l2.webp":1,"g5-maths-u3-l1.webp":1,"g5-maths-u3-l2.webp":1,"g5-maths-u3-l3.webp":1,"g5-maths-u4-l1.webp":1,"g5-maths-u4-l2.webp":1,"g5-maths-u4-l3.webp":1,"g5-maths-u4-l4.webp":1,"g5-maths-u5-l1.webp":1,"g5-maths-u5-l2.webp":1,"g5-maths-u5-l3.webp":1,"g5-maths-u6-l1.webp":1,"g5-maths-u6-l2.webp":1,"g5-maths-u7-l1.webp":1,"g5-maths-u8-l1.webp":1,"g5-maths-u8-l2.webp":1,"g5-maths-u9-l1.webp":1,"g5-maths-u9-l2.webp":1,"g5-science-t2-u4-l1.webp":1,"g5-science-t2-u4-l2.webp":1,"g5-science-t2-u4-l5.webp":1,"g5-science-t2-u5-l1.webp":1,"g5-science-t2-u5-l4.webp":1,"g5-science-t2-u6-l1.webp":1,"g5-science-t2-u6-l3.webp":1,"g5-science-t2-u6-l5.webp":1,"g5-science-u1-l1-seeds.webp":1,"g5-science-u1-l2-germination.webp":1,"g5-science-u1-l3-germination-test.webp":1,"g5-science-u1-l4-plant-needs.webp":1,"g5-science-u1-l5-plant-light.webp":1,"g5-science-u1-l6-recap.webp":1,"g5-science-u2-l1-flowers.webp":1,"g5-science-u2-l2-dispersal-animals.webp":1,"g5-science-u2-l3-dispersal-wind.webp":1,"g5-science-u2-l4-flower-parts.webp":1,"g5-science-u2-l5-pollination.webp":1,"g5-science-u2-l6-pollination-investigation.webp":1,"g5-science-u2-l7-life-cycle.webp":1,"g5-science-u2-l8-recap.webp":1,"g5-science-u3-l1-particles.webp":1,"g5-science-u3-l10-recap.webp":1,"g5-science-u3-l2-evaporation-uses.webp":1,"g5-science-u3-l3-evaporation-investigation.webp":1,"g5-science-u3-l4-solution.webp":1,"g5-science-u3-l5-condensation.webp":1,"g5-science-u3-l6-water-cycle.webp":1,"g5-science-u3-l7-boiling.webp":1,"g5-science-u3-l8-melting.webp":1,"g5-science-u3-l9-thermometers.webp":1,"g5-social-u1-l1.webp":1,"g5-social-u1-l2.webp":1,"g5-social-u1-l3.webp":1,"g5-social-u2-l1.webp":1,"g5-social-u2-l2.webp":1,"g5-social-u2-l3.webp":1,"g5-social-u3-l1.webp":1,"g5-social-u3-l2.webp":1};
  function raster(src){return src&&/\.(?:webp|png|jpe?g)(?:[?#].*)?$/i.test(String(src))?String(src):'';}
  function lessonsFor(unit){
   if(unit&&unit.sum&&unit.sum.length)return unit.sum.map(function(s,i){return {title:s.t||'',page:s.p||0,index:i,raw:s};});
@@ -12,14 +13,13 @@
   var raw=lesson.raw&&raster(lesson.raw.im);if(raw)return raw;
   var slug=SLUG[subject];if(!slug)return '';
   var unitCode=subject==='اللغة العربية'?'m'+unit.u:'u'+unit.u;
-  var candidate='./shared/ill/g5-'+slug+'-'+unitCode+'-l'+(lesson.index+1)+'.webp';
-  /* The Islamic lesson illustrations already exist as raster assets, although their summaries
-     are populated by a separate existing data script. */
-  if(subject==='التربية الإسلامية')return candidate;
-  if(subject==='اللغة العربية')return candidate;
-  if(subject==='الدراسات الاجتماعية')return candidate;
-  if(subject==='اللغة الإنجليزية')return candidate;
-  if(subject==='الرياضيات')return candidate;
+  var candidate='g5-'+slug+'-'+unitCode+'-l'+(lesson.index+1)+'.webp';
+  if(ASSETS[candidate])return './shared/ill/'+candidate;
+  /* Science illustrations carry descriptive suffixes in the existing asset filenames. */
+  if(subject==='العلوم'){
+   var prefix='g5-science-u'+unit.u+'-l'+(lesson.index+1)+'-';
+   for(var name in ASSETS)if(name.indexOf(prefix)===0)return './shared/ill/'+name;
+  }
   return '';
  }
  function img(src,className){
