@@ -14,7 +14,7 @@ window.PAPERS['g6-social-comp-t1'] = {
   totalMarks: 40,
   timeMinutes: 90,
   timeAr: 'ساعة ونصف',
-  pages: 6,
+  pages: 7,
   sections: [
     {
       title: 'أولاً: الأسئلة الموضوعية',
