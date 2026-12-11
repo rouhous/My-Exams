@@ -24,13 +24,13 @@ Target: `shared/ill/g6-arabic-<unit>-l<lesson>.webp`, 900x675, webp q82. Wire ea
 
 ## `g6-arabic-u1-l2`
 
-**Lesson:** u1 l1 التحدث: قراءة شعر — ص20  
+**Lesson:** u1 l1 التحدث: قراءة شعار — ص20  
 **Status:** new  
 **File:** `shared/ill/g6-arabic-u1-l2.webp`
 
 **What it must show:**
 
-2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours, Omani school setting. A poetry recitation lesson: a confident Omani boy standing in front of his class with an open book in one hand, one arm raised in a graceful reciting gesture, mouth open in clear speech, classmates seated and listening attentively, a female teacher in an abaya and headscarf smiling beside a blackboard (blank, with no writing). Warm classroom light.
+2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours, Omani school setting. A lesson on reading a logo: an Omani boy standing beside a large round emblem mounted on the classroom wall, pointing at its centre while three classmates at desks look at it and talk, and a female teacher in an abaya and headscarf listening nearby. The emblem is a plain green ring with a simple gold shape of a map in the middle and open palm fronds around it; the board behind is blank. Nothing in the picture carries text, letters or numbers.
 
 ---
 
