@@ -1,0 +1,102 @@
+/* Optional theme layer for the Grades 5–6 learning path only.
+   Shares the homepage preference key; never styles Grades 7–12 legacy pages. */
+body.om-shell.jz.lp[data-jz-theme="energetic"]{
+  --jl-ink:#242247;--jl-deep:#30266f;--jl-teal:#5943d6;--jl-mint:#e8e5ff;
+  --jl-sand:#f4f2ff;--jl-paper:#fff;--jl-gold:#ffb84d;--jl-coral:#ff7185;
+  --jl-muted:#68658a;--jl-line:#e3def9;--jl-shadow:0 12px 28px rgba(67,49,160,.11);
+  background:var(--jl-sand);color:var(--jl-ink);
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .om-top{
+  background:linear-gradient(105deg,#28245f 0%,#4934b8 58%,#087fba 100%);
+  border-bottom-color:#ffb84d;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .om-footer{
+  background:linear-gradient(100deg,#28245f,#4934b8 65%,#087fba);
+  border-top-color:#ffb84d;color:#f2efff;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-crumb{
+  background:#ebe8ff;border-color:#d8d1ff;color:#625d91;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-crumb a,
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-papers{color:#5540c9}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-h1:after{
+  background:linear-gradient(90deg,#ff7185,#ffb84d);
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-card,
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-list{
+  background:#fff;border-color:#e4defa;box-shadow:0 4px 13px #4934b810;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-card:hover{
+  border-color:#a99cf1;box-shadow:0 12px 24px #4934b81b;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-card:active,
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-row:hover{background:#f4f1ff}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-card .lp-ico,
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-row .n{
+  background:linear-gradient(145deg,#e8e5ff,#dff5ff);border-color:#d4ccff;color:#4934b8;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-card .lp-arrow{
+  background:#eeebff;color:#5943d6;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-badge{background:#e4f7ed;color:#17633f}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-badge.part{background:#fff0d9;color:#87510d}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-badge.soon{background:#f0eff7;color:#68617e}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-row{border-color:#eeeafb}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-row .t{color:#29264f}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-note{
+  background:#fff3df;border-color:#ffdfa3;color:#80501b;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-btn.pri,
+body.om-shell.jz.lp[data-jz-theme="energetic"] .om-btn:not(.gold){
+  background:linear-gradient(100deg,#5b42d6,#087fba);color:#fff;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .lp-btn.sec{
+  background:#fff;border-color:#d8d0fa;color:#4934b8;
+}
+/* Existing unit/lesson components: recolor surfaces without touching their content. */
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(.zu,.lz,.lcard,.q,.ugrid a,.res){
+  background:#fff;border-color:#e3def8;box-shadow:0 5px 16px #4934b80d;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(.zu h3,.lz h3,.zq b,.q .qt,.res .big){color:#30266f}
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(.zgs,.zq,.exp){
+  background:#f0edff;border-color:#ddd5ff;color:#34305f;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(.lcard .lh,.sc){
+  background:linear-gradient(100deg,#30266f,#5943d6 65%,#087fba);color:#fff;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(.lcard .lb,.zb li,.zpt li){color:#34314f}
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(.lcard .lb a.open,.zles span.p,.zq summary){color:#5540c9}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .zles{border-color:#eeeafb}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .zles span.p{color:#5540c9}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .zpt li:before,
+body.om-shell.jz.lp[data-jz-theme="energetic"] .zb li:before{color:#ff9b58}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .kw{
+  background:#eeebff;border-color:#d8d0ff;color:#4934b8;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .cm{
+  background:#fff3df;border-color:#ffdfa3;border-inline-start-color:#ff9b43;color:#694516;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .cm b{color:#85520e}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .opt{
+  background:#f7f6ff;border-color:#e3defa;color:#302d53;
+}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .opt.ok{background:#e8f7ee;border-color:#8bcba2;color:#185c36}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .opt.no{background:#fff0f0;border-color:#e8a4a4;color:#922f38}
+body.om-shell.jz.lp[data-jz-theme="energetic"] .om-btn.gold{background:#e6a52c;color:#292047}
+body.om-shell.jz.lp[data-jz-theme="energetic"] :is(a,button,select):focus-visible{
+  outline:3px solid #ff9b43;outline-offset:3px;
+}
+.jz-learning-theme-toggle{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;
+  min-height:38px;margin-inline-start:auto;padding:7px 12px;border:1px solid #ffffff55;
+  border-radius:999px;background:#ffffff18;color:#fff;font:inherit;font-size:11px;
+  font-weight:850;cursor:pointer;transition:background .18s ease,transform .18s ease;
+}
+.jz-learning-theme-toggle:hover{background:#ffffff2b;transform:translateY(-1px)}
+.jz-learning-theme-toggle:focus-visible{outline:3px solid #ffb84d;outline-offset:3px}
+body:not(.lp) .jz-learning-theme-toggle{display:none}
+@media(max-width:760px){
+  body.lp .om-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .jz-learning-theme-toggle{min-height:35px;padding:6px 9px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.jz-learning-theme-toggle{transition:none}.jz-learning-theme-toggle:hover{transform:none}}
