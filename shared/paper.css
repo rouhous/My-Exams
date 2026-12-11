@@ -162,3 +162,21 @@ body.pp{background:#e8eeec;margin:0}
   .cvmarks{break-inside:avoid}
   .cover{break-after:page}
 }
+
+/* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}
+  body.pid-g5-science-comp-t1 .pq{padding:4px 0}
+  body.pid-g5-science-comp-t1 .pstem{font-size:10.5pt;line-height:1.55;margin:0 0 4px}
+  body.pid-g5-science-comp-t1 .popts{gap:2px;margin-top:4px}
+  body.pid-g5-science-comp-t1 .popt{padding:2px 6px;line-height:1.45;font-size:10.5pt;border-radius:6px}
+  body.pid-g5-science-comp-t1 .pfig{margin:3px 0 4px}
+  body.pid-g5-science-comp-t1 .pfig img{max-width:185px!important}
+  body.pid-g5-science-comp-t1 .pfig figcaption{font-size:9pt;margin-top:2px}
+  body.pid-g5-science-comp-t1 .part{margin:0 0 5px}
+  body.pid-g5-science-comp-t1 .part .plabel{font-size:10.5pt;line-height:1.5;margin:0 0 2px}
+  body.pid-g5-science-comp-t1 .wr textarea{font-size:10.5pt}
+  body.pid-g5-science-comp-t1 .sect{margin:8px 0 0}
+  body.pid-g5-science-comp-t1 .sect>h2{font-size:13pt;padding-bottom:2px;margin-bottom:2px}
+  body.pid-g5-science-comp-t1 .sect>.ins{margin:2px 0 6px}
+}

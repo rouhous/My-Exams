@@ -33,6 +33,7 @@
   document.head.appendChild(sc);
 
   function boot(P) {
+    document.body.classList.add('pid-' + pid);
     var SKEY = 'myexams-paper-v1:' + pid;
     var state = { c: {}, t: {}, k: {}, done: false, key: /[?&]key=1\b/.test(location.search) };
     try { var raw = localStorage.getItem(SKEY); if (raw) { var o = JSON.parse(raw); for (var k in o) state[k] = o[k]; } } catch (e) { }
