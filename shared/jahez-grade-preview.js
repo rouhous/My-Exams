@@ -150,6 +150,7 @@
  }
  function renderExpanded(ctx){
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName;
+  document.body.setAttribute('data-grade',String(grade));
   document.body.classList.add('jz-concept-grade');
   var top=document.querySelector('.om-top');
   if(top){top.className='concept-header';top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';}
