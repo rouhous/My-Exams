@@ -3,7 +3,7 @@
  'use strict';
  function esc(LP,s){return LP.esc(s==null?'':s);}
  var SLUG={'اللغة العربية':'arabic','التربية الإسلامية':'islamic','الدراسات الاجتماعية':'social','الرياضيات':'maths','العلوم':'science','اللغة الإنجليزية':'english'};
- function raster(src){return src&&/\\.(?:webp|png|jpe?g)(?:[?#].*)?$/i.test(String(src))?String(src):'';}
+ function raster(src){return src&&/\.(?:webp|png|jpe?g)(?:[?#].*)?$/i.test(String(src))?String(src):'';}
  function lessonsFor(unit){
   if(unit&&unit.sum&&unit.sum.length)return unit.sum.map(function(s,i){return {title:s.t||'',page:s.p||0,index:i,raw:s};});
   return (unit&&unit.lessons||[]).map(function(l,i){return {title:l[0]||'',page:l[1]||0,index:i,raw:null};});
