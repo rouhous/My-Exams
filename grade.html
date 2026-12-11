@@ -21,7 +21,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zaw.js"></script>
 <script src="./shared/zsubjects.js"></script>
-<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return /الإنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
+<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';var M={5:'./grades5-6/index.html',6:'./grades5-6/index.html',7:'./grades7-8/index.html',8:'./grades7-8/index.html',9:'./grade9/index.html',10:'./grade10/index.html',11:'./grade-skills.html?grade=11',12:'./grade12-skills.html'};return M[g]||''}
 var g=+Q('grade');if(!GN[g])location.replace('./index.html');
 
 /* ---------- grades 5 and 6: the ladder starts at the term (صف ← فصل ← مواد ← وحدة ← درس) ---------- */
@@ -40,6 +40,7 @@ function ladder(){
   o+='<a class="lp-card" href="./term.html?grade='+g+'&term='+t+'"><div class="lp-ico">'+LP.ar(t)+'</div>'
     +'<div class="lp-txt"><h3>'+LP.termName(t)+badge+'</h3><p>'+sub+'</p></div><div class="lp-arrow">‹</div></a>';
  });
+ o+='<a class="lp-card" href="./grades5-6/index.html"><div class="lp-ico">▤</div><div class="lp-txt"><h3>اللغة الإنجليزية</h3><p>تدريب · اختبارات سابقة</p></div><div class="lp-arrow">‹</div></a>';
  o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده، ثم الوحدات والدروس.</p>';
  document.getElementById('app').innerHTML=o;
 }
