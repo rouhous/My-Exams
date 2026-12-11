@@ -69,7 +69,7 @@ function render(){
  }
  document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);
 }
-window.addEventListener('hashchange',render);render();
+window.addEventListener('hashchange',render);render();window.addEventListener('load',function(){render()});
 </script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>
