@@ -18,7 +18,7 @@ window.PAPERS['g12-biology-comp-t1'] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 7,
+ "pages": 8,
  "sections": [
   {
    "title": "أولاً: الأسئلة الموضوعية",
