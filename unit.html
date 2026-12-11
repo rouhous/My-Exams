@@ -136,7 +136,7 @@ if(g===5||g===6){
    if(!ok)return;
    var box=document.getElementById('lpbtns');if(!box)return;
    box.className='lp-btns';
-   var a=document.createElement('a');a.className='lp-btn sec';a.href=PapersIndex.url(pid);a.textContent='ورقة الوحدة';
+   var a=document.createElement('a');a.className='lp-btn sec';a.href=PapersIndex.url(pid);a.textContent=g===5?'اختبار الوحدة':'ورقة الوحدة';
    box.appendChild(a);
   });
  }
