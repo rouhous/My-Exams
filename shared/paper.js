@@ -100,6 +100,9 @@
             body += '<label class="popt" data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span><span class="ol">' + LETTERS[oi] + '.</span><span>' + esc(t) + '</span></label>';
           });
           body += '</div><div class="fb" data-fb="' + key + '"></div>';
+          if (it.a != null && it.o && it.o[it.a] != null) {
+            body += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + toAr(m) + ']</small></h4><ul><li><span class="mp">' + LETTERS[it.a] + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li></ul></div>';
+          }
         } else if (kind === 'table') {
           body += '<table class="ptab"><thead><tr>' + it.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>';
           it.rows.forEach(function (row, ri) {
