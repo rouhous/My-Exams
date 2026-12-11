@@ -60,7 +60,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/journey-results.js"></script>
-<script src="./shared/learn-path.js"></script>
+<script src="./shared/learn-path.js?v=2"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -85,8 +85,8 @@ var h='';
 if(LP6){
  var tu=encodeURIComponent(n);
  h+='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a><i>›</i><a href="./subject.html?grade='+g+'&subject='+tu+'&term='+term+'">'+esc(n)+'</a><i>›</i><a href="./unit.html?grade='+g+'&subject='+tu+'&unit='+unit.u+'&term='+term+'">'+esc(LP.unitTitle(unit))+'</a></div>';
- h+='<h1 class="lp-h1">'+esc(les.t)+'</h1>';
- h+='<p class="lp-sub">'+(les.p?'الكتاب ص '+LP.ar(les.p)+' · ':'')+esc(n)+' · '+esc(unit.t||('الوحدة '+unit.u))+'</p>';
+ h+='<h1 class="lp-h1">'+esc(LP.ui(les.t))+'</h1>';
+ h+='<p class="lp-sub">'+(les.p?'الكتاب ص '+LP.ar(les.p)+' · ':'')+esc(n)+' · '+esc(LP.ui(unit.t||('الوحدة '+unit.u)))+'</p>';
 }
 h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
 if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
@@ -155,7 +155,7 @@ function finish(){
 }
 }
 </script>
-<script src="./shared/jahez-grade-preview.js"></script>
+<script src="./shared/jahez-grade-preview.js?v=2"></script>
 <script src="./shared/jahez-g5-pages.js"></script>
 <script src="./shared/jahez-nav.js"></script>
 </body></html>
