@@ -14,7 +14,7 @@ window.PAPERS['g12-arabic-comp-t1'] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 13,
+ "pages": 10,
  "sections": [
   {
    "title": "أولاً: المطالعة (السؤال الأول)",
