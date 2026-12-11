@@ -109,8 +109,6 @@
   var value=String(src||'').trim();
   if(!/\.(?:webp|png|jpe?g|svg)(?:[?#].*)?$/i.test(value))return '';
   var name=value.split(/[?#]/)[0].split('/').pop();
-  /* This source record points to an asset unavailable in the deployed local set. */
-  if(name==='g12-arabic-u2-l1.webp')return '';
   /* Remote illustrations are accepted only when an identical local asset is verified. */
   return EXTRA_ASSETS[name]?'./shared/ill/'+name:'';
  }
