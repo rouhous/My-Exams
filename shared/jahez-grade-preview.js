@@ -107,6 +107,7 @@
  };
  function verifiedExtra(src){
   var value=raster(src);if(!value)return '';
+  if(/^https:\/\/rouhous\.github\.io\/my-exams-ill\//i.test(value))return value;
   var name=value.split(/[?#]/)[0].split('/').pop();
   return EXTRA_ASSETS[name]?'./shared/ill/'+name:'';
  }
