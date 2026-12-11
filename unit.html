@@ -85,6 +85,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
+<script src="./shared/papers-index.js"></script>
 <script src="./shared/book-pages.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
@@ -154,6 +155,16 @@ h+=NOBOOK?'<div class="zu"><h3>📖 دروس الوحدة في الكتاب</h3>
 var _tq=(unit.tq&&unit.tq.length)||(subj.comp&&subj.comp.length);h+='<div class="zu"><h3>✏️ تدريب</h3><p class="hint">'+(_tq?'أسئلة على الوحدة مع تصحيح فوري.':'أسئلة الكتاب على دروس هذه الوحدة.')+'</p><a class="om-btn gold" href="'+(_tq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'')):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+unit.u+(term==='2'?'&term=2':'')))+'">تدريب الوحدة</a></div>';
 
 document.getElementById('app').innerHTML=h;
+if(window.PapersIndex){
+ var pid=PapersIndex.idFor(g,n,unit.u,term);
+ PapersIndex.exists(pid,function(ok){
+  if(!ok)return;
+  var app=document.getElementById('app');if(!app)return;
+  var d=document.createElement('div');d.className='zu';
+  d.innerHTML='<h3>\uD83D\uDCC4 ورقة الوحدة بالشكل الوزاري</h3><p class="hint">ورقة كاملة على نمط امتحان الوزارة، تُحل على الشاشة أو تُطبع، مع نموذج الإجابة.</p><a class="om-btn gold" href="'+PapersIndex.url(pid)+'">افتح الورقة</a>';
+  app.appendChild(d);
+ });
+}
 }
 </script>
 <script src="./shared/jahez-nav.js"></script>

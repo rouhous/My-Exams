@@ -20,6 +20,7 @@
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ</footer>
 <script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
+<script src="./shared/papers-index.js"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){return /الإنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):''}
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
 document.querySelector('.om-hero h1').textContent=n;document.querySelector('.om-hero p').textContent=GN[g]||'';document.title=n+' | جاهز للاختبار';
@@ -62,6 +63,7 @@ function render(){
   if(hasT)o+=row('./cards.html?grade='+g+'&subject='+enc+tk,'▣','بطاقات الأسئلة','بطاقات من أسئلة المادة: وحدة أو مخصص');
   units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
   if(cur&&cur.comp&&cur.comp.length)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
+  if(window.PapersIndex){var cpid=PapersIndex.idFor(g,n,'comp',term);PapersIndex.exists(cpid,function(ok){if(!ok)return;var box=document.querySelector('#app .cg');if(!box||box.querySelector('[data-paper="'+cpid+'"]'))return;var tmp=document.createElement('div');tmp.innerHTML=row(PapersIndex.url(cpid),'📄','شامل — ورقة بالشكل الوزاري','ورقة شاملة على نمط امتحان الوزارة، مع نموذج الإجابة');var el=tmp.firstChild;if(el){el.setAttribute('data-paper',cpid);box.appendChild(el)}});}
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
  }
  document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);

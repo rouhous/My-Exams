@@ -1,0 +1,57 @@
+/* ============================================================
+   Paper index helper (My Exams).
+
+   A subject paper lives in shared/papers/<id>.js and is rendered by
+   paper.html?paper=<id>. Paper ids follow one convention, so a page can
+   offer the paper that actually exists without keeping a list of them:
+
+     <subject-slug>-u<unit>-t<term>    a unit paper
+     <subject-slug>-comp-t<term>       the comprehensive paper
+
+   exists() probes the file, so a page only shows the link once someone
+   has published that paper. Adding a paper for any grade or subject is
+   enough for the link to appear.
+   ============================================================ */
+(function () {
+  'use strict';
+  var SLUG = {
+    'الدراسات الاجتماعية': 'social',
+    'التربية الإسلامية': 'islamic',
+    'اللغة العربية': 'arabic',
+    'الرياضيات': 'maths',
+    'العلوم': 'science',
+    'اللغة الإنجليزية': 'english'
+  };
+
+  function slug(subject) {
+    return SLUG[String(subject == null ? '' : subject).trim()] || '';
+  }
+
+  function idFor(grade, subject, unit, term) {
+    var s = slug(subject);
+    if (!s) return '';
+    var t = (String(term) === '2') ? '2' : '1';
+    if (unit === 'comp' || unit === 'c') return s + '-comp-t' + t;
+    var u = parseInt(unit, 10);
+    if (!u) return '';
+    return s + '-u' + u + '-t' + t;
+  }
+
+  function exists(id, cb) {
+    if (!id) { cb(false); return; }
+    var done = false;
+    function fin(ok) { if (done) return; done = true; cb(!!ok); }
+    var timer = setTimeout(function () { fin(false); }, 8000);
+    try {
+      fetch('./shared/papers/' + id + '.js', { method: 'HEAD', cache: 'no-store' })
+        .then(function (r) { clearTimeout(timer); fin(r && r.ok); })
+        .catch(function () { clearTimeout(timer); fin(false); });
+    } catch (e) { clearTimeout(timer); fin(false); }
+  }
+
+  function url(id) {
+    return './paper.html?paper=' + encodeURIComponent(id);
+  }
+
+  window.PapersIndex = { slug: slug, idFor: idFor, exists: exists, url: url };
+})();
