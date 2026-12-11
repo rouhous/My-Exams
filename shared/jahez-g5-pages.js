@@ -9,12 +9,12 @@
  var subject=params.get('subject')||'',term=params.get('term')==='2'?'2':'1',unitNo=+(params.get('unit')||0);
  var body=document.body,app=document.getElementById('app'),LP=window.LP,Preview=window.JahezGradePreview;
  if(!app||!LP||!Preview)return;
- body.classList.add('jz-concept-grade','jz-g5-flow','lp');
+ body.classList.add('jz-concept-grade','jz-g5-flow','g5-flow-page','lp');
  body.classList.add(page==='subject.html'?'g5-flow-subject':page==='unit.html'?'g5-flow-unit':'g5-flow-lesson');
 
  var top=document.querySelector('.om-top');
  if(top){
-  top.className='concept-header';
+  top.className='om-top concept-header';
   top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a>'
    +'<nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./grade.html?grade=5">الصف الخامس</a></nav>'
    +'<button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';
