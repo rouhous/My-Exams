@@ -65,6 +65,7 @@ function collect() {
               else if (v === undefined || v === null) { /* untagged */ }
               else { other += 1; }
             }
+            const withIm = lessons.filter((x) => x && x.im).length;
             const lset = [];
             for (let i = 0; i < counts.length; i++) if (counts[i] > 0) lset.push(i);
             const thin = [];
@@ -75,6 +76,7 @@ function collect() {
               file, grade, subject, term,
               unit: unit.u, unitTitle: unit.t || '',
               lessons: lessons.length, questions: tq.length,
+              withIm, withoutIm: lessons.length - withIm,
               numeric, stringL, outOfRange, other,
               perLesson: counts, thin,
               zeroTagged: tq.length > 0 && numeric === 0,
@@ -92,7 +94,7 @@ function collect() {
 function fmtRow(u) {
   return [
     u.grade, u.subject, 'u' + u.unit, 't' + u.term,
-    u.lessons + 'L/' + u.questions + 'Q',
+    u.lessons + 'L/' + u.questions + 'Q', 'im ' + u.withIm + '/' + u.lessons,
     u.thin.map((x) => 'L' + x.lesson + ':' + x.count).join(' '),
   ].join('\t');
 }
@@ -146,6 +148,13 @@ if (json) {
   if (thin.length) {
     out.push('', 'LESSONS WITH FEWER THAN ' + MINQ + ' QUESTIONS (grade / subject / unit / term / lessons,questions / lesson:count)');
     for (const u of thin) out.push('  ' + fmtRow(u));
+  }
+  const noim = all.filter((u) => !u.error && u.withoutIm > 0);
+  if (noim.length) {
+    out.push('', 'LESSONS WITH NO PICTURE (file / grade / subject / unit / term / lessons,questions / im present)');
+    for (const u of noim) {
+      out.push('  ' + u.file + '\t' + u.grade + '\t' + u.subject + '\tu' + u.unit + ' t' + u.term + '\t' + u.lessons + 'L/' + u.questions + 'Q\tim ' + u.withIm + '/' + u.lessons + '\tmissing ' + u.withoutIm);
+    }
   }
   if (showAll) {
     out.push('', 'ALL UNITS');
