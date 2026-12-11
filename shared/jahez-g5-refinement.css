@@ -231,3 +231,43 @@ body.jz-concept-grade:not(.jz-g5-flow) .concept-term-heading > span{
 body.jz-concept-grade:not(.jz-g5-flow) .concept-subject-title small{
  font-size:11px;color:#17685d;line-height:1.7
 }
+
+/* Four-level legibility and touch-target pass: visual properties only. */
+/* Unit practice CTA: dark foreground on gold for WCAG AA text contrast. */
+body.jz-g5-flow .lp-btn.pri{
+ color:#15362a
+}
+/* Grade learning rail: make every step readable while preserving active-state emphasis. */
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li{
+ color:#52665c;font-size:11px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li b{
+ color:#52665c;font-size:11px
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li.active{
+ color:var(--jc-deep)
+}
+body.jz-concept-grade:not(.jz-g5-flow) .concept-grade-rail li.active b{
+ color:var(--jc-deep)
+}
+/* Metadata/count lines on the subject and unit learning-path pages. */
+body.jz-g5-flow .lp-row .p{
+ font-size:11px
+}
+/* Keep every breadcrumb link and back action comfortably tappable. */
+body.jz-g5-flow .lp-crumb a{
+ display:inline-flex;align-items:center;min-height:44px;padding:8px 3px
+}
+body.jz-concept-grade .concept-back{
+ display:inline-flex;align-items:center;min-height:44px;padding:5px 2px
+}
+body.jz-g5-flow .btn.ghost,
+body.jz-g5-flow a.lp-back,
+body.jz-g5-flow a.om-back,
+body.jz-g5-flow button.om-back{
+ min-height:44px;display:flex;align-items:center;justify-content:center
+}
+/* Theme switch: 44px minimum touch height on desktop and mobile. */
+body.jz-concept-grade .jz-theme-toggle{
+ min-height:44px!important
+}
