@@ -32,7 +32,38 @@
   sc.onerror = function () { fail('لم أجد هذه الورقة: ' + pid); };
   document.head.appendChild(sc);
 
+  // ترتيب الخيارات: ترتيب ثابت يُشتق من نص السؤال، فيتبدّل موضع الخيار الصحيح معه.
+  // الدرجات المذكورة هنا فقط تُبدَّل، حتى تُضاف كل درجة في التزامها المستقل.
+  var SHUFFLE_GRADES = { 11: true };
+  function hashStr(s) {
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function shuffleOptions(P) {
+    if (!SHUFFLE_GRADES[P.grade]) return;
+    (P.sections || []).forEach(function (sec) {
+      (sec.items || []).forEach(function (it) {
+        if (!it.o || it.o.length !== 4 || it.a == null) return;
+        var h = hashStr(String(it.q || ''));
+        var target = h % 4;                       // موضع الخيار الصحيح في الترتيب الجديد
+        var rest = [];
+        for (var i = 0; i < 4; i++) if (i !== it.a) rest.push(i);
+        var seed = h >>> 8;
+        for (var j = rest.length - 1; j > 0; j--) {   // ترتيب ثابت للخيارات المشتِّتة
+          seed = (Math.imul(seed, 1103515245) + 12345) >>> 0;
+          var k = seed % (j + 1);
+          var t = rest[j]; rest[j] = rest[k]; rest[k] = t;
+        }
+        var out = [], r = 0;
+        for (var pos = 0; pos < 4; pos++) out.push(pos === target ? it.o[it.a] : it.o[rest[r++]]);
+        it.o = out;
+        it.a = target;
+      });
+    });
+  }
   function boot(P) {
+    shuffleOptions(P);
     document.body.classList.add('pid-' + pid);
     var SKEY = 'myexams-paper-v1:' + pid;
     var state = { c: {}, t: {}, k: {}, done: false, key: /[?&]key=1\b/.test(location.search) };
