@@ -16,7 +16,7 @@ window.PAPERS['g11-islamic-comp-t1'] = {
  "totalMarks": 60,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 8,
+ "pages": 9,
  "sections": [
   {
    "title": "السؤال الأول: القرآن الكريم والحديث الشريف",
