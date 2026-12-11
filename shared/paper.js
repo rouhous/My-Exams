@@ -45,6 +45,17 @@
       return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cap || 'شكل') + '" style="display:block;max-width:340px;width:100%;height:auto"></span>' +
         '<figcaption>الشكل (' + toAr(n) + ')' + (cap ? ': ' + esc(cap) : '') + '</figcaption></figure>';
     }
+    function textHtml(t) {
+      var h = '<div class="ptext">';
+      if (t.title) h += '<h3 class="ptt">' + esc(t.title) + '</h3>';
+      (t.body || []).forEach(function (p) {
+        if (Array.isArray(p)) h += '<p class="pverse"><span>' + esc(p[0]) + '</span><span>' + esc(p[1]) + '</span></p>';
+        else h += '<p class="ppara">' + esc(p) + '</p>';
+      });
+      if (t.source) h += '<p class="psrc">' + esc(t.source) + '</p>';
+      if (t.note) h += '<p class="ptn">' + esc(t.note) + '</p>';
+      return h + '</div>';
+    }
     function marks(it) { return it.parts ? it.parts.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
     function areaHtml(k, lines) {
       var n = Math.max(2, lines);
@@ -84,6 +95,7 @@
       secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
       body += '<div class="sect"><h2><span>' + esc(sec.title) + '</span><span class="sm">' + toAr(secM) + ' درجة</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
+      if (sec.text) body += textHtml(sec.text);
       sec.items.forEach(function (it) {
         num++;
         allItems.push(it);
