@@ -10,7 +10,7 @@
  var body=document.body,app=document.getElementById('app'),LP=window.LP,Preview=window.JahezGradePreview;
  if(!app||!LP||!Preview)return;
  var unitsForPage=LP.unitsOf(grade,subject,term);
- if(page==='subject.html'&&grade!==5&&!unitsForPage.length&&!LP.unitsOf(grade,subject,term==='1'?'2':'1').length)return;
+ var noUnitSubject=page==='subject.html'&&grade!==5&&!unitsForPage.length&&!LP.unitsOf(grade,subject,term==='1'?'2':'1').length;
 
  /* Each Back action returns exactly one level, including direct URL entry. */
  var parentHref=page==='subject.html'?'grade.html?grade='+grade:
@@ -23,6 +23,7 @@
   if(!link||!/^‹?\s*رجوع/.test((link.textContent||'').trim()))return;
   event.preventDefault();event.stopImmediatePropagation();location.assign('./'+parentHref);
  },true);
+ if(noUnitSubject)return;
 
  body.classList.add('jz-concept-grade','jz-g5-flow','g5-flow-page','lp');
  body.classList.add(page==='subject.html'?'g5-flow-subject':page==='unit.html'?'g5-flow-unit':'g5-flow-lesson');
