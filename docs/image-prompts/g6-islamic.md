@@ -3,6 +3,10 @@
 One block per lesson illustration that is still missing. Grade 6 Islamic term 1 has 27 lessons; 4 already carry a
 picture (g6-islamic-u1-l1, u2-l5, u3-l1, u4-l1), so 23 are listed below.
 
+**Replacement blocks at the end of this file (4).** The four pictures that already exist are text cards, words in
+boxes and letters in circles, not drawings, and they carry text inside the image, so they fail both rules below.
+Those four lessons are listed again at the end as replacement blocks and must be regenerated as cartoon scenes.
+
 ## Rules for the whole batch
 
 - Output: 900x675 webp (4:3, the same shape as the other subjects), quality about 82, white or very light background, no frame or border.
@@ -176,3 +180,37 @@ picture (g6-islamic-u1-l1, u2-l5, u3-l1, u4-l1), so 23 are listed below.
 - page: lesson summary (revision) → colour cartoon scene
 - show: A study circle in a mosque courtyard: an older man with a white beard sits on a cushion speaking, young men and boys sit around him on the floor listening closely, one of them holding a small wooden tablet with nothing written on it.
 - caption (`fc`): رسم توضيحي لدرس الصحابي عبدُالله بن عُمر
+
+## Replacement blocks (the four lessons whose current picture is a text card)
+
+### g6-islamic-u1-l1 — مخارج الحروف
+
+- file: `shared/ill/g6-islamic-u1-l1.webp` (replace the existing file)
+- page: lesson summary (revision) → colour cartoon scene
+- show: A bright Omani primary classroom. A girl in school uniform stands at the front, one hand near her mouth, mouth open in the middle of a sound; the teacher beside her smiles and points first to her own throat, then to her lips; three classmates at low desks listen, one boy with a hand cupped behind his ear; the wall board behind them is blank, a palm tree shows through the window.
+- caption (`fc`): رسم توضيحي لدرس مخارج الحروف
+- replaces: the current text card (boxes for الحلق واللسان والشفتان والجوف والخيشوم, with letters inside)
+
+### g6-islamic-u2-l5 — زكاة الفِطر
+
+- file: `shared/ill/g6-islamic-u2-l5.webp` (replace the existing file)
+- page: lesson summary (revision) → colour cartoon scene
+- show: Eid morning in an Omani neighbourhood. A father and his small son carry a woven basket and a sack of grain up the two steps of a modest house; an elderly man at the door receives it with both hands and a warm smile; a girl in a new Eid dress holds a plate of dates; the sun sits low and warm over the rooftops.
+- caption (`fc`): رسم توضيحي لدرس زكاة الفطر
+- replaces: the current text card (boxes for سببها، من تُعطى، وقتها، وحكمها)
+
+### g6-islamic-u3-l1 — الإظهار الحَلْقي في النون الساكنة والتنوين
+
+- file: `shared/ill/g6-islamic-u3-l1.webp` (replace the existing file)
+- page: lesson summary (revision) → colour cartoon scene
+- show: A quiet room in a mosque. A boy sits cross-legged on a green carpet reciting from an open Quran on a low wooden stand, mouth clearly shaping a word; an older man with a white beard sits facing him, listening closely with one hand raised gently; two younger children sit further back on the same carpet; soft light from an arched window.
+- caption (`fc`): رسم توضيحي لدرس الإظهار الحلقي
+- replaces: the current text card (six letters in circles with a rule written under them)
+
+### g6-islamic-u4-l1 — الإدغام في النون الساكنة والتنوين
+
+- file: `shared/ill/g6-islamic-u4-l1.webp` (replace the existing file)
+- page: lesson summary (revision) → colour cartoon scene
+- show: A small halaqa circle of four children in a mosque, one boy standing and reciting with his hands together in front of him, the others seated on the carpet listening with heads tilted, a wooden Quran stand beside them, light falling through arched windows onto the carpet.
+- caption (`fc`): رسم توضيحي لدرس الإدغام في النون الساكنة والتنوين
+- replaces: the current text card (six letters in circles with the definition written under them)
