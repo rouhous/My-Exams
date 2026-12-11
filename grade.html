@@ -42,7 +42,7 @@ function ladder(){
  document.title=GN[g]+' · '+LP.termName('1')+' | جاهز للاختبارات';
  var header=document.querySelector('.om-top');
  header.className='concept-header';
- header.innerHTML='<a class="home-brand" href="./index.html">'+header.querySelector('.om-brand').innerHTML.replace(/<svg[\\s\\S]*?<\\/svg>/,'<span class="concept-brand-mark" aria-hidden="true">ج</span>')+'</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';
+ header.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';
  document.querySelector('.om-hero').remove();
  window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});
  return;
