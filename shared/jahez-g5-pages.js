@@ -7,6 +7,13 @@
  var page=(location.pathname.split('/').pop()||'').toLowerCase();
  if(['subject.html','unit.html','lesson.html'].indexOf(page)<0)return;
  var subject=params.get('subject')||'',term=params.get('term')==='2'?'2':'1',unitNo=+(params.get('unit')||0);
+ /* Back uses browser history when available; this parent URL is the safe fallback for direct links. */
+ var parentHref=page==='subject.html'?'grade.html?grade=5':
+  page==='unit.html'?'subject.html?grade=5&subject='+encodeURIComponent(subject)+'&term='+term:
+  'unit.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+unitNo+'&term='+term;
+ bodyBack();
+ function bodyBack(){document.body.setAttribute('data-back',parentHref);}
+
  var body=document.body,app=document.getElementById('app'),LP=window.LP,Preview=window.JahezGradePreview;
  if(!app||!LP||!Preview)return;
  body.classList.add('jz-concept-grade','jz-g5-flow','g5-flow-page','lp');
