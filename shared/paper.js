@@ -29,7 +29,7 @@
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
     boot(P);
   };
-  sc.onerror = function () { fail('لم أجد هذه الورقة: ' + pid); };
+  sc.onerror = function () { fail('لم أجد هذا الاختبار: ' + pid); };
   document.head.appendChild(sc);
 
   function boot(P) {
