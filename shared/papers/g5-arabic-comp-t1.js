@@ -8,7 +8,7 @@ window.PAPERS['g5-arabic-comp-t1'] = {
   term: 1, termAr: 'الفصل الدراسي الأول',
   h1: 'امتحان مادة اللغة العربية للصف الخامس',
   scope: 'شامل الوحدات (١ – ٤)',
-  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 6,
+  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 8,
   sections: [
     {
       title: 'أولاً: النصوص القرائية',

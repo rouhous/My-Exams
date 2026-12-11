@@ -8,7 +8,7 @@ window.PAPERS['g6-arabic-comp-t1'] = {
   term: 1, termAr: 'الفصل الدراسي الأول',
   h1: 'امتحان مادة اللغة العربية للصف السادس',
   scope: 'شامل الوحدات (١ – ٣)',
-  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 6,
+  totalMarks: 40, timeMinutes: 120, timeAr: 'ساعتان', pages: 7,
   sections: [
     {
       title: 'أولاً: النصوص القرائية',

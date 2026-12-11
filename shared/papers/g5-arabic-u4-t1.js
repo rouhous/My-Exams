@@ -9,7 +9,7 @@ window.PAPERS['g5-arabic-u4-t1'] = {
   paperLabel: 'اختبار الوحدة الرابعة',
   h1: 'امتحان مادة اللغة العربية للصف الخامس',
   scope: 'الوحدة الرابعة: مهاراتي في الكتابة',
-  totalMarks: 30, timeMinutes: 90, timeAr: 'ساعة ونصف', pages: 4,
+  totalMarks: 30, timeMinutes: 90, timeAr: 'ساعة ونصف', pages: 5,
   sections: [
     {
       title: 'أولاً: النصوص القرائية',

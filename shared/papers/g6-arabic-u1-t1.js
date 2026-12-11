@@ -9,7 +9,7 @@ window.PAPERS['g6-arabic-u1-t1'] = {
   paperLabel: 'اختبار الوحدة الأولى',
   h1: 'امتحان مادة اللغة العربية للصف السادس',
   scope: 'الوحدة الأولى: الأسرة والمجتمع',
-  totalMarks: 30, timeMinutes: 90, timeAr: 'ساعة ونصف', pages: 4,
+  totalMarks: 30, timeMinutes: 90, timeAr: 'ساعة ونصف', pages: 5,
   sections: [
     {
       title: 'أولاً: النصوص القرائية',

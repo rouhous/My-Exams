@@ -9,7 +9,7 @@ window.PAPERS['g5-arabic-u2-t1'] = {
   paperLabel: 'اختبار الوحدة الثانية',
   h1: 'امتحان مادة اللغة العربية للصف الخامس',
   scope: 'الوحدة الثانية: عُمان وطني',
-  totalMarks: 30, timeMinutes: 90, timeAr: 'ساعة ونصف', pages: 4,
+  totalMarks: 30, timeMinutes: 90, timeAr: 'ساعة ونصف', pages: 5,
   sections: [
     {
       title: 'أولاً: النصوص القرائية',
