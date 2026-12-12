@@ -74,10 +74,12 @@
       <div class="days" id="days"></div>
     </div>
 
+    <div class="card"><h2><i></i>حسب الموقع</h2><div id="sites"></div></div>
     <div class="card"><h2><i></i>حسب الصف</h2><div id="grades"></div></div>
     <div class="card"><h2><i></i>حسب المادة</h2><div id="subjects"></div></div>
     <div class="card"><h2><i></i>حسب التبويب</h2><div id="tabs"></div></div>
     <div class="card"><h2><i></i>أكثر الصفحات</h2><div id="pages"></div></div>
+    <div class="card"><h2><i></i>من صفحة إلى صفحة</h2><div id="moves"></div></div>
 
     <button class="ghost" id="out" type="button">خروج من هذا الجهاز</button>
     <p class="foot" id="stamp"></p>
@@ -90,6 +92,7 @@
   var KEY = 'mx-visit-pass';
   var $ = function (id) { return document.getElementById(id); };
   var GRADES = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+  var SITES = {myexams:'جاهز للاختبارات', main:'الموقع الرئيسي', daftar:'جاهز للدفتر', extension:'جاهز لِنُور (الإضافة)', english:'رحلة الإنجليزية', beehive:'Beehive', notebook:'دفتر المعلم'};
   var TABS = {'t1':'الفصل الأول','t2':'الفصل الثاني','t1-train':'تدريب ف١','t2-train':'تدريب ف٢','t1-rev':'مراجعة ف١','t2-rev':'مراجعة ف٢','t1-papers':'أوراق ف١','t2-papers':'أوراق ف٢','train':'تدريب','revision':'مراجعة','papers':'أوراق وزارية','past':'اختبارات سابقة','paper':'ورقة اختبار','lesson':'درس','unit':'وحدة','subject':'مادة','term':'فصل','grade':'صف','ztest':'اختبار وحدة','home':'الرئيسية','practice':'تدريب','index':'الرئيسية','results':'النتائج','grade-skills':'مهارات','page':'صفحة','analytics':'الزيارات'};
   function ar(n){ try { return Number(n).toLocaleString('ar-EG'); } catch(e){ return String(n); } }
   function pageLabel(p) {
@@ -167,6 +170,13 @@
       $('ktoday').textContent = ar(d.today || 0);
       $('ktotal').textContent = ar(d.total || 0);
       daysChart(d.days);
+      if (d.sites) bars($('sites'), d.sites, function (x) { return SITES[x.site] || x.site || 'غير محدد'; });
+      else $('sites').innerHTML = '<p class="muted" style="margin:6px 0">حدّث دالة visit_stats لتظهر المواقع.</p>';
+      var mv = (d.moves || []).map(function (x) {
+        return { label: pageLabel(x.ref) + ' ← ' + pageLabel(x.path), visits: x.visits || 0 };
+      });
+      if (mv.length) bars($('moves'), mv, function (x) { return x.label; });
+      else $('moves').innerHTML = '<p class="muted" style="margin:6px 0">لا انتقالات بين صفحاتنا بعد.</p>';
       bars($('grades'), d.grades, function (x) { return GRADES[x.grade] || ('الصف ' + x.grade); });
       bars($('subjects'), d.subjects, function (x) { return x.subject; });
       bars($('tabs'), d.tabs, function (x) { return TABS[x.tab] || x.tab; });

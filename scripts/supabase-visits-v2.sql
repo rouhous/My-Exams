@@ -20,7 +20,7 @@ as $$
 declare
   expected text := 'PASTE-YOUR-EXISTING-SHA256-HERE';
 begin
-  if pass is null or encode(digest(pass, 'sha256'), 'hex') <> expected then
+  if pass is null or encode(sha256(coalesce(pass,'')::bytea), 'hex') <> expected then
     raise exception 'unauthorized' using errcode = '28000';
   end if;
   return jsonb_build_object(

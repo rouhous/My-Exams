@@ -11,7 +11,7 @@
 --
 -- To change the passphrase later: compute its hash and replace the value in
 -- the function, then re-run only the create-or-replace statement below:
---   select encode(digest('THE-NEW-PASSPHRASE', 'sha256'), 'hex');
+--   select encode(sha256('THE-NEW-PASSPHRASE'::bytea), 'hex');
 
 create table if not exists public.visits (
   id bigserial primary key,
@@ -49,7 +49,7 @@ declare
   -- sha256 of the dashboard passphrase; replace with your own hash (see top).
   expected text := 'REPLACE-WITH-SHA256-OF-YOUR-PASSPHRASE';
 begin
-  if pass is null or encode(digest(pass, 'sha256'), 'hex') <> expected then
+  if pass is null or encode(sha256(coalesce(pass,'')::bytea), 'hex') <> expected then
     raise exception 'unauthorized' using errcode = '28000';
   end if;
   return jsonb_build_object(
