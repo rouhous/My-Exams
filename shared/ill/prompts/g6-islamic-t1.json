@@ -1,0 +1,165 @@
+{
+ "grade": 6,
+ "subject": "التربية الإسلامية",
+ "term": 1,
+ "prefix": "g6-islamic",
+ "note": "Term 1 cartoon illustrations still needed for التربية الإسلامية, grade 6: 13 lessons. 12 carry a ready prompt taken from the existing prompt notes or the lesson caption; 1 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 13,
+ "ready": 12,
+ "review": 1,
+ "items": [
+  {
+   "lesson": "g6-islamic-u1-l1",
+   "title": "الدرس الأول: مخارج الحروف",
+   "unit": 1,
+   "target": "shared/ill/g6-islamic-u1-l1.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-islamic-u1-l1.webp",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A bright Omani primary classroom. A girl in school uniform stands at the front, one hand near her mouth, mouth open in the middle of a sound; the teacher beside her smiles and points first to her own throat, then to her lips; three classmates at low desks listen, one boy with a hand cupped behind his ear; the wall board behind them is blank, a palm tree shows through the window.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g6-islamic-u2-l5",
+   "title": "الدرس الخامس: زكاة الفِطر",
+   "unit": 2,
+   "target": "shared/ill/g6-islamic-u2-l5.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-islamic-u2-l5.webp",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Eid morning in an Omani neighbourhood. A father and his small son carry a woven basket and a sack of grain up the two steps of a modest house; an elderly man at the door receives it with both hands and a warm smile; a girl in a new Eid dress holds a plate of dates; the sun sits low and warm over the rooftops.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g6-islamic-u3-l1",
+   "title": "الدرس الأول: الإظهار الحَلْقي في النون الساكنة والتنوين",
+   "unit": 3,
+   "target": "shared/ill/g6-islamic-u3-l1.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-islamic-u3-l1.webp",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A quiet room in a mosque. A boy sits cross-legged on a green carpet reciting from an open Quran on a low wooden stand, mouth clearly shaping a word; an older man with a white beard sits facing him, listening closely with one hand raised gently; two younger children sit further back on the same carpet; soft light from an arched window.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g6-islamic-u3-l4",
+   "title": "الدرس الرابع: الله الحَليم",
+   "unit": 3,
+   "target": "shared/ill/g6-islamic-u3-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A father sits calmly on a cushion with his hand on his son's shoulder while the boy explains, head slightly bowed, a broken flowerpot and scattered soil on the floor between them; the father's face is patient, not angry.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u3-l5",
+   "title": "الدرس الخامس: من أحكام صلاة الجُمُعة",
+   "unit": 3,
+   "target": "shared/ill/g6-islamic-u3-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: The courtyard of a mosque on Friday: men walk toward the open door, a boy carries a rolled prayer mat under his arm, and through the doorway the minbar and the rows of worshippers are visible.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u3-l6",
+   "title": "الدرس السادس: بناءُ المَسجِد",
+   "unit": 3,
+   "target": "shared/ill/g6-islamic-u3-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: An open sandy plot where men carry mud bricks and palm trunks, a kneeling camel rests beside a pile of stones, and a simple mosque with a flat roof rises in the middle; a boy carries a small brick with both hands.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u3-l7",
+   "title": "الدرس السابع: ألتزمُ الحقّ",
+   "unit": 3,
+   "target": "shared/ill/g6-islamic-u3-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A classroom: a boy stands straight and points at a broken window while a second boy beside him looks down at his shoes; the teacher listens with an open, serious face, a third pupil watches from a desk.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u4-l1",
+   "title": "الدرس الأول: الإدغام في النون الساكنة والتنوين",
+   "unit": 4,
+   "target": "shared/ill/g6-islamic-u4-l1.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-islamic-u4-l1.webp",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A small halaqa circle of four children in a mosque, one boy standing and reciting with his hands together in front of him, the others seated on the carpet listening with heads tilted, a wooden Quran stand beside them, light falling through arched windows onto the carpet.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g6-islamic-u4-l2",
+   "title": "الدرس الثاني: سورة المُزَّمِّل الآية (20)",
+   "unit": 4,
+   "target": "shared/ill/g6-islamic-u4-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: الدرس الثاني: سورة المُزَّمِّل الآية (20)؛ يشمل: المزمل، قيام الليل، الزكاة، التيسير. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u4-l3",
+   "title": "الدرس الثالث: هِجْرُ المسلم حرام",
+   "unit": 4,
+   "target": "shared/ill/g6-islamic-u4-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A school corridor: two boys stand far apart with their backs turned to each other, arms crossed; between them a third boy walks forward with his hand already extended in greeting, looking at one of the two.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u4-l4",
+   "title": "الدرس الرابع: القرآن الكريم مُعجزة خالدة",
+   "unit": 4,
+   "target": "shared/ill/g6-islamic-u4-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A closed book rests on a carved wooden stand in a mosque courtyard, warm light gathering around it; a group of children sit in a semicircle on the floor facing it, quiet and attentive. The book is closed so no writing shows.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u4-l5",
+   "title": "الدرس الخامس: الاستدراك في الصلاة",
+   "unit": 4,
+   "target": "shared/ill/g6-islamic-u4-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Inside a mosque: a boy hurries in and joins the back of a row of praying men who are bowing, his hands raised at the start of the movement; the imam stands ahead of the rows, and a second boy already in the row glances back with a small encouraging nod.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-islamic-u4-l6",
+   "title": "الدرس السادس: الصحابي عبدُالله بن عُمر",
+   "unit": 4,
+   "target": "shared/ill/g6-islamic-u4-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A study circle in a mosque courtyard: an older man with a white beard sits on a cushion speaking, young men and boys sit around him on the floor listening closely, one of them holding a small wooden tablet with nothing written on it.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  }
+ ]
+}
