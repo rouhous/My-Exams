@@ -2,97 +2,275 @@
  "grade": 6,
  "subject": "العلوم",
  "term": 1,
- "note": "Cartoon colour illustrations for lesson summaries. One per lesson that has no illustration yet. No text inside any image.",
+ "prefix": "g6-science",
+ "note": "Term 1 cartoon illustrations still needed for العلوم, grade 6: 23 lessons. 23 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 23,
+ "ready": 23,
+ "review": 0,
  "items": [
   {
    "lesson": "g6-science-u1-l1",
+   "title": "1-1 أعضاء الجسم",
+   "unit": 1,
    "target": "shared/ill/g6-science-u1-l1.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: an Omani natural habitat with a date palm, a small desert fox, a lizard and grass"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: an Omani natural habitat with a date palm, a small desert fox, a lizard and grass",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u1-l2",
+   "title": "1-2 القلب",
+   "unit": 1,
    "target": "shared/ill/g6-science-u1-l2.webp",
-   "prompt": "Educational science illustration for a children's revision page about the human heart (grade 6 science). A single human heart, front view, semi-realistic clean rendering with soft shading and bold clean outlines, on a plain white background. Show the two sides of the heart clearly: the right side of the heart in blue (oxygen-poor blood) and the left side in red (oxygen-rich blood). One blue arrow leaves the heart and curves toward the lungs; one red arrow leaves the heart and curves outward to the rest of the body. Bright friendly colours, simple and readable for 10-year-olds. No text, no letters, no numbers, no labels, no captions, no words anywhere in the image."
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-science-u1-l2.webp",
+   "prompt": "Educational science illustration for a children's revision page about the human heart (grade 6 science). A single human heart, front view, semi-realistic clean rendering with soft shading and bold clean outlines, on a plain white background. Show the two sides of the heart clearly: the right side of the heart in blue (oxygen-poor blood) and the left side in red (oxygen-rich blood). One blue arrow leaves the heart and curves toward the lungs; one red arrow leaves the heart and curves outward to the rest of the body. Bright friendly colours, simple and readable for 10-year-olds. No text, no letters, no numbers, no labels, no captions, no words anywhere in the image.",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": true
   },
   {
    "lesson": "g6-science-u1-l3",
+   "title": "1-3 دقات القلب والنبض",
+   "unit": 1,
    "target": "shared/ill/g6-science-u1-l3.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a cartoon heart with two fingers on a wrist pulse point and small heart symbols"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a cartoon heart with two fingers on a wrist pulse point and small heart symbols",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u1-l4",
+   "title": "1-4 الرئتان والتنفس",
+   "unit": 1,
    "target": "shared/ill/g6-science-u1-l4.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a pair of healthy cartoon lungs with the windpipe above and arrows showing air in and air out"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a pair of healthy cartoon lungs with the windpipe above and arrows showing air in and air out",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-science-u1-l5",
+   "title": "1-5 الجهاز الهضمي",
+   "unit": 1,
+   "target": "shared/ill/g6-science-u1-l5.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-science-u1-l5.webp",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: the journey of food: a mouth with a piece of bread, then a stomach, then a long coiled intestine, then small dots leaving the intestine into a red blood vessel, joined by small arrows",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
   },
   {
    "lesson": "g6-science-u1-l6",
+   "title": "1-6 ما وظيفة الكُليتين؟",
+   "unit": 1,
    "target": "shared/ill/g6-science-u1-l6.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two bean-shaped cartoon kidneys with red and blue blood vessels and a droplet below"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two bean-shaped cartoon kidneys with red and blue blood vessels and a droplet below",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u1-l7",
+   "title": "1-7 ما وظيفة الدماغ؟",
+   "unit": 1,
    "target": "shared/ill/g6-science-u1-l7.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a cartoon brain inside a simple head outline with thin nerve lines running to a hand and a foot"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a cartoon brain inside a simple head outline with thin nerve lines running to a hand and a foot",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u2-l1",
+   "title": "2-1 السلاسل الغذائية في الموطن الطبيعي المحلي",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l1.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: an Omani habitat with grass, a rabbit, a fox and a hawk linked by simple curved arrows"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: an Omani habitat with grass, a rabbit, a fox and a hawk linked by simple curved arrows",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-science-u2-l2",
+   "title": "2-2 السلاسل الغذائية تبدأ بالنباتات",
+   "unit": 2,
+   "target": "shared/ill/g6-science-u2-l2.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-science-u2-l2.webp",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a food chain: the sun above a green leafy plant, an arrow to a grasshopper, an arrow to a small bird, an arrow to a fox",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
   },
   {
    "lesson": "g6-science-u2-l3",
+   "title": "2-3 الكائنات الحية المُستهلكة في السلاسل الغذائية",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l3.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a cartoon fox chasing a rabbit across grass, with a spider and a frog nearby"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a cartoon fox chasing a rabbit across grass, with a spider and a frog nearby",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u2-l4",
+   "title": "2-4 السلاسل الغذائية في المواطن الطبيعية المختلفة",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l4.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two habitats side by side: an ocean with plankton, small fish and a big fish, and a savanna with grass, a zebra and a lion"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two habitats side by side: an ocean with plankton, small fish and a big fish, and a savanna with grass, a zebra and a lion",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u2-l5",
+   "title": "2-5 إزالة الغابات",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l5.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a hillside where many trees have been cut, with tree stumps, one standing tree and a sad small animal"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a hillside where many trees have been cut, with tree stumps, one standing tree and a sad small animal",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u2-l6",
+   "title": "2-6 تلوث الهواء",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l6.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a factory with smoke rising over a small town, with a child wearing a mask nearby"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a factory with smoke rising over a small town, with a child wearing a mask nearby",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u2-l7",
+   "title": "2-7 الأمطار الحمضية",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l7.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a rain cloud raining on trees with drooping damaged leaves and on old stone buildings"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a rain cloud raining on trees with drooping damaged leaves and on old stone buildings",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-science-u2-l8",
+   "title": "2-8 إعادة التدوير",
+   "unit": 2,
+   "target": "shared/ill/g6-science-u2-l8.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-science-u2-l8.webp",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: three coloured recycling bins, with a sheet of paper, a plastic bottle and a crushed can being dropped into them, and a circular recycling arrow above the bins",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
   },
   {
    "lesson": "g6-science-u2-l9",
+   "title": "2-9 الاعتناء بالبيئة",
+   "unit": 2,
    "target": "shared/ill/g6-science-u2-l9.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: three recycling bins in different colours with paper, glass and plastic items beside them"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: three recycling bins in different colours with paper, glass and plastic items beside them",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u3-l1",
+   "title": "3-1 التغيرات القابلة للعكس والتغيرات غير القابلة للعكس",
+   "unit": 3,
    "target": "shared/ill/g6-science-u3-l1.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two panels: an ice cube melting into water, and a burnt match with ash and smoke"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two panels: an ice cube melting into water, and a burnt match with ash and smoke",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-science-u3-l2",
+   "title": "3-2 خلط المواد الصلبة وفصلها",
+   "unit": 3,
+   "target": "shared/ill/g6-science-u3-l2.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g6-science-u3-l2.webp",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a hand pouring a mixture of sand and small stones into a sieve, the sand falling through into a bowl below and the stones left on the mesh",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
   },
   {
    "lesson": "g6-science-u3-l3",
+   "title": "3-3 المواد القابلة للذوبان والمواد غير القابلة للذوبان",
+   "unit": 3,
    "target": "shared/ill/g6-science-u3-l3.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two glasses of water, one with sugar cubes dissolving and one with sand settling at the bottom"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two glasses of water, one with sugar cubes dissolving and one with sand settling at the bottom",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u3-l4",
+   "title": "3-4 فصل المواد غير القابلة للذوبان",
+   "unit": 3,
    "target": "shared/ill/g6-science-u3-l4.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a filter funnel with folded filter paper holding sand while clear water drips into a beaker"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a filter funnel with folded filter paper holding sand while clear water drips into a beaker",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u3-l5",
+   "title": "3-5 المحاليل",
+   "unit": 3,
    "target": "shared/ill/g6-science-u3-l5.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a glass of water with a spoon of sugar stirred in, no grains visible, and a small arrow showing evaporation from the surface"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: a glass of water with a spoon of sugar stirred in, no grains visible, and a small arrow showing evaporation from the surface",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
   },
   {
    "lesson": "g6-science-u3-l6",
+   "title": "3-6 كيف نجعل المواد الصلبة تذوب أسرع؟",
+   "unit": 3,
    "target": "shared/ill/g6-science-u3-l6.webp",
-   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: three glasses of water side by side: one being stirred, one with steam above warm water, one with crushed sugar poured in"
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: three glasses of water side by side: one being stirred, one with steam above warm water, one with crushed sugar poured in",
+   "source": "existing-json",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-science-u3-l7",
+   "title": "3-7 كيف يؤثر حجم الحبيبات على الذوبان؟",
+   "unit": 3,
+   "target": "shared/ill/g6-science-u3-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: two glasses side by side, one with a large sugar lump dissolving slowly and one with fine sugar grains dissolving quickly, with small arrows showing the difference",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": false
   }
  ]
 }
