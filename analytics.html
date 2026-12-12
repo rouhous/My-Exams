@@ -126,7 +126,13 @@
         core = AP[name] || NAME[name] || name || 'صفحة';
       }
       var out = ctx.concat(core ? [core] : []);
-      return out.length ? out.join(' · ') : 'الصفحة الرئيسية';
+      var label = out.length ? out.join(' · ') : 'الصفحة الرئيسية';
+      /* the main site's home and My Exams' home are different pages with
+         the same name, so say which site a label belongs to. */
+      if (!/^\/My-Exams\//.test(path) && !/^\/apps\//.test(path) && !/^\/English-Foundation\//.test(path)) {
+        label = 'الموقع الرئيسي · ' + label;
+      }
+      return label;
     } catch (e) { return String(p || ''); }
   }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
