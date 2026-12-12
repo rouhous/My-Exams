@@ -185,13 +185,15 @@
   var hero=document.querySelector('.om-hero');if(hero)hero.remove();
   var _term=(new URLSearchParams(location.search)).get('term')==='2'?'2':'1';
   var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,_term);return u1.length>0||sub==='اللغة الإنجليزية';});
+  var EXTRA_SUBJECTS={12:['اللغة الفرنسية']};
+  var _extraSubs=(EXTRA_SUBJECTS[grade]||[]).filter(function(s){return Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===grade&&r[3]===s&&String(r[2])===_term;});});
  var T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
   var totalUnits=0,totalLessons=0;subjects.forEach(function(sub){['1','2'].forEach(function(t){var us=LP.unitsOf(grade,sub,t);totalUnits+=us.length;us.forEach(function(u){totalLessons+=lessonsFor(u).length;});});});
   var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
   o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>الفصلان الدراسيان</p></div><span class="concept-grade-seal">'+String(grade).padStart(2,'0')+'</span></div>';
-  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+String(subjects.length)+' مواد</span><span>'+String(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+String(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
+  o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+String(subjects.length+_extraSubs.length)+' مواد</span><span>'+String(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+String(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
 
-  o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+LP.termName(_term)+'</span><h2>المواد</h2></div><span>'+String(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
+  o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+LP.termName(_term)+'</span><h2>المواد</h2></div><span>'+String(subjects.length+_extraSubs.length)+' مواد</span></div><div class="concept-subject-grid">';
   subjects.forEach(function(subject,si){
    var units1=LP.unitsOf(grade,subject,'1'),units2=LP.unitsOf(grade,subject,'2'),allUnits=units1.concat(units2);
    var lessonTotal=0;allUnits.forEach(function(u){lessonTotal+=lessonsFor(u).length;});
@@ -208,6 +210,13 @@
     var rev=(grade>=5&&grade<=12)?('./revision/g'+grade+'.html?s='+encodeURIComponent(subject)+'&t='+_term):'';
     chips='<div class="en-chips"><a href="'+tr+'">تدريب</a>'+(rev?'<a href="'+rev+'">مراجعة</a>':'<span class="soon">مراجعة · قيد الإعداد</span>')+'<a href="./past-exams.html#p/'+grade+'///'+encodeURIComponent(subject)+'">اختبارات سابقة</a></div>';}
    o+='<article class="concept-subject-card'+(chips?' has-chips':'')+'" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a>'+chips+'</article>';
+  });
+  _extraSubs.forEach(function(subject,ei){
+   var n=window.ZAW.filter(function(r){return +r[0]===grade&&r[3]===subject&&String(r[2])===_term;}).length;
+   var lab=LP.ar(n)+((n>=3&&n<=10)?' اختبارات سابقة':' اختبارًا سابقًا');
+   var href='./past-exams.html#p/'+grade+'//'+_term+'/'+encodeURIComponent(subject);
+   var visual=placeholder((subject||'').trim().charAt(0)||'•','concept-subject-image');
+   o+='<article class="concept-subject-card" id="subject-x'+ei+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong><small>'+esc(LP,lab)+'</small></div><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
   });
   o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;
