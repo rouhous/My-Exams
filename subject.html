@@ -61,7 +61,7 @@ if(g===5&&!/إنجليزية/.test(n)){
  }else{
   o+='<div class="lp-list">';
   units.forEach(function(u){
-   var ln=((u.sum||[]).length||(u.lessons||[]).length);
+   var ln=(u.sumN||(u.sum||[]).length||(u.lessons||[]).length);
    o+='<a class="lp-row" href="./unit.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+u.u+'&term='+term+'"><div class="t">'+esc(LP.unitTitle(u))+'</div><div class="p">'+LP.ar(ln)+' '+LP.lessons(ln)+(u.p?' · ص '+LP.ar(u.p):'')+'</div></a>';
   });
   o+='</div>';
@@ -129,8 +129,8 @@ if(!ZU||(!hasT1&&!hasT2)){var e='<div class="cg">'+grp(esc(n))+'<div class="row"
  }else if(sec==='rev'){
   var units=(cur&&cur.units)||[];
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
-  var anyIm=units.some(function(x){return (x.sum||[]).some(function(s){return s.im})});
-  if(units.some(function(x){return (x.sum||[]).length}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'📘',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
+  var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
+  if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'📘',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
   if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
   if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');

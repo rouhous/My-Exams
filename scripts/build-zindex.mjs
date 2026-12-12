@@ -23,6 +23,7 @@ for (const f of files) {
     for (const subj of Object.keys(Z[g])) {
       const s = Z[g][subj];
       const rec = grades[g][subj] = grades[g][subj] || { units: [], term: s.term || '', files: [] };
+      if (!rec.t2 && s.t2) rec.t2 = { units: [] };
       if (s.book) rec.book = s.book;
       if (s.pdf) rec.pdf = s.pdf;
       if (s.off) rec.off = s.off;
@@ -40,7 +41,14 @@ for (const f of files) {
         rec.units.push(item);
       };
       (s.units || []).forEach(u => add(u, s.term));
-      if (s.t2) { (s.t2.units || []).forEach(u => add(u, '2')); rec.hasT2 = 1; }
+      if (s.t2) {
+        rec.t2 = rec.t2 || { units: [] };
+        (s.t2.units || []).forEach(u => {
+          if (!u || typeof u.u === 'undefined') return;
+          const sum = u.sum || [];
+          rec.t2.units.push({ u: u.u, t: u.t || '', p: u.p || 0, lessons: (u.lessons || []).map(l => [l[0], l[1]]), sumN: sum.length, anyIm: sum.some(x => x && x.im) ? 1 : 0 });
+        });
+      }
     }
   }
 }

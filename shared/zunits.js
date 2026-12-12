@@ -24,6 +24,12 @@ var ZUNITS = {};
     if (el) return String(el);
     return "";
   }
+  if (document.querySelector('script[data-zidx]')) {
+    /* Titles-only mode: one small index file for the whole grade, so the page can draw its
+       subject and unit lists without fetching every unit file. Unit files load on demand. */
+    var lg = pageGrade();
+    if (lg) { document.write('<script src="' + base + 'zidx/g' + lg + '.js"><\/script>'); return; }
+  }
   var g = pageGrade(), list = [];
   if (g) {
     for (var k = 0; k < files.length; k++) {
