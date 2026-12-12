@@ -24,16 +24,19 @@
 <script src="./shared/learn-path.js?v=3"></script>
 <script>
 var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1';
-if(g!==5&&g!==6){location.replace('./grade.html?grade='+(g||5));}
+if(!(g>=5&&g<=12)){location.replace('./grade.html?grade='+(g||5));}
 else{
 document.title=LP.termName(t)+' · '+LP.GN[g]+' | جاهز للاختبارات';
 var T=LP.termTotals(g,t),subs=LP.subjectsOf(g);
 var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+LP.esc(LP.GN[g])+'</a><i>›</i>'+LP.termName(t)+'</div>';
+o+='<div class="lp-terms" style="display:flex;gap:10px;margin:10px 2px 6px">'+[['1','الفصل الأول'],['2','الفصل الثاني']].map(function(x){var on=x[0]===t;return '<a href="./term.html?grade='+g+'&term='+x[0]+'" '+(on?'aria-current="page" ':'')+'style="flex:1;text-align:center;text-decoration:none;padding:12px 8px;border-radius:12px;font-weight:800;border:1px solid '+(on?'#0f4c55':'#dfe6e6')+';background:'+(on?'#0f4c55':'#fff')+';color:'+(on?'#fff':'#0f4c55')+'">'+x[1]+'</a>'}).join('')+'</div>';
 o+='<h1 class="lp-h1">'+LP.termName(t)+'</h1>';
 o+='<p class="lp-sub">'+LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' وحدة · '+LP.ar(T.lessons)+' درسًا</p>';
 var total={n:0,left:subs.length};
 subs.forEach(function(s,i){
- var st=LP.statusOf(g,s,t),u=LP.unitsOf(g,s,t),lessons=LP.lessonCount({units:u});
+ var u=LP.unitsOf(g,s,t),lessons=LP.lessonCount({units:u});
+ var _ws=u.filter(function(x){return (x.sumN||(x.sum||[]).length)>0}).length;
+ var st={k:u.length?(_ws>0?'ok':'part'):'none'};
  var badge=/إنجليزية/.test(s)?'':(st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>'));
  var sub=u.length?(LP.ar(u.length)+' '+LP.units(u.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)):(/إنجليزية/.test(s)?'تدريب · اختبارات سابقة · أوراق وزارية':'لم تُنشر وحدات هذه المادة بعد');
  o+='<a class="lp-card" data-sub="'+i+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(s)+'&term='+t+'">'
