@@ -170,7 +170,15 @@
       bars($('grades'), d.grades, function (x) { return GRADES[x.grade] || ('الصف ' + x.grade); });
       bars($('subjects'), d.subjects, function (x) { return x.subject; });
       bars($('tabs'), d.tabs, function (x) { return TABS[x.tab] || x.tab; });
-      bars($('pages'), d.pages, function (x) { return pageLabel(x.path); });
+      /* merge paths that mean the same page (/index and / on the main site) */
+      var pm = {}, pl = [];
+      (d.pages || []).forEach(function (x) {
+        var k = pageLabel(x.path);
+        if (pm[k] == null) { pm[k] = pl.length; pl.push({ label: k, visits: 0 }); }
+        pl[pm[k]].visits += (x.visits || 0);
+      });
+      pl.sort(function (a, b) { return b.visits - a.visits; });
+      bars($('pages'), pl, function (x) { return x.label; });
       $('stamp').textContent = 'آخر تحديث ' + new Date().toLocaleString('ar-EG');
     }).catch(function (e) { fail(e.message || 'خطأ غير معروف'); });
   }
