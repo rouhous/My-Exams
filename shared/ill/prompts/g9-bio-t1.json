@@ -1,0 +1,95 @@
+{
+ "grade": 9,
+ "subject": "الأحياء",
+ "term": 1,
+ "prefix": "g9-bio",
+ "note": "Term 1 cartoon illustrations still needed for الأحياء, grade 9: 7 lessons. 7 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 7,
+ "ready": 7,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g9-bio-u1-l1",
+   "title": "1-1 خصائص الكائنات الحية",
+   "unit": 1,
+   "target": "shared/ill/g9-bio-u1-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a potted green plant with leaves leaning toward the sun in the corner, and beside it a rock and a stone with nothing growing on them",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-bio-u1-l2",
+   "title": "2-1 الخلايا",
+   "unit": 1,
+   "target": "shared/ill/g9-bio-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: an animal cell seen under a light microscope: a round cell with a thin outer membrane, grainy cytoplasm, one small clear vacuole and one dark round nucleus in the middle",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-bio-u1-l3",
+   "title": "3-1 الخلايا والكائنات الحية",
+   "unit": 1,
+   "target": "shared/ill/g9-bio-u1-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: three specialised cells side by side: a root hair cell with long thin extensions, a rectangular striped muscle cell, and a nerve cell with long branching arms",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-bio-u2-l1",
+   "title": "1-2 الانتشار",
+   "unit": 2,
+   "target": "shared/ill/g9-bio-u2-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a glass of clear water with a drop of ink falling into it, a dark cloud spreading in the middle and lighter streaks spreading through the water",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-bio-u2-l2",
+   "title": "2-2 الأسموزية",
+   "unit": 2,
+   "target": "shared/ill/g9-bio-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a Visking tubing bag full of cloudy starch solution hanging inside a beaker of amber iodine solution, small water and iodine particles passing through the tubing wall while large starch chains are stopped outside it",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-bio-u3-l1",
+   "title": "1-3 ممّ يتكون جسمك؟",
+   "unit": 3,
+   "target": "shared/ill/g9-bio-u3-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a cut-away of cell cytoplasm drawn as a watery solution with small food and salt particles floating in it, next to a blood vessel whose pale plasma carries sugar particles toward a cell",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-bio-u3-l2",
+   "title": "2-3 الكربوهيدرات",
+   "unit": 3,
+   "target": "shared/ill/g9-bio-u3-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: three test tubes in a row: one with a brick-red precipitate at the bottom, one still clear blue, one filled with blue-black liquid, with a dropper and a warm water bath beside them",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  }
+ ]
+}
