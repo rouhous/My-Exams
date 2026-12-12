@@ -1,0 +1,29 @@
+{
+ "grade": 11,
+ "subject": "التربية الإسلامية",
+ "term": 1,
+ "prefix": "g11-islamic",
+ "note": "Term 1 cartoon illustrations still needed for التربية الإسلامية, grade 11: 1 lessons. 1 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 1,
+ "ready": 1,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g11-islamic-u1-l5",
+   "title": "1-5 من القيم الشخصية",
+   "unit": 1,
+   "target": "shared/ill/g11-islamic-u1-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Three scenes in one street: a boy helping an old man carry a sack, a girl in a school corridor standing calmly while a classmate points at her, and a group of students raising the Omani flag in a school yard.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  }
+ ]
+}
