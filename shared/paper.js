@@ -21,15 +21,15 @@
   function fail(msg) {
     if (app) app.innerHTML = '<div class="sheet"><p style="padding:24px;text-align:center;color:#8e1c1c;font-size:15px">' + esc(msg) + '</p></div>';
   }
-  if (!/^[a-z0-9\-]{3,64}$/i.test(pid)) { fail('لم يتم تحديد ورقة. افتح هذه الصفحة من رابط الورقة.'); return; }
+  if (!/^[a-z0-9\-]{3,64}$/i.test(pid)) { fail('لم يتم تحديد اختبار. افتح هذه الصفحة من رابط الاختبار.'); return; }
   var sc = document.createElement('script');
   sc.src = './shared/papers/' + pid + '.js';
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
-    if (!P) { fail('لم أجد هذه الورقة: ' + pid); return; }
+    if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
     boot(P);
   };
-  sc.onerror = function () { fail('لم أجد هذه الورقة: ' + pid); };
+  sc.onerror = function () { fail('لم أجد هذا الاختبار: ' + pid); };
   document.head.appendChild(sc);
 
   // ترتيب الخيارات: ترتيب ثابت يُشتق من نص السؤال، فيتبدّل موضع الخيار الصحيح معه.
@@ -199,7 +199,7 @@
       '<ul class="cvbul">' +
       '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(Math.max(1, P.pages - 1)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
-      '<li>الإجابة في هذه الورقة نفسها</li>' +
+      '<li>الإجابة في هذا الاختبار نفسه</li>' +
       '<li>الدرجة الكلية للامتحان: ' + toAr(total) + ' درجة</li>' +
       '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
       '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
@@ -212,7 +212,7 @@
     var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + ' - الدور الأول - العام الدراسي ' + year + 'م';
     app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div>' +
       '<div class="pfoot" aria-hidden="true">' + esc(footLine) + '</div></div>' +
-      '<p class="pnote noprint">ورقة بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
+      '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
 
     if (P.totalMarks && P.totalMarks !== total) console.warn('paper total mismatch', P.totalMarks, total);
 

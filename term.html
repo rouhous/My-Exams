@@ -44,15 +44,15 @@ subs.forEach(function(s,i){
 });
 o+='<h2 class="lp-sec">أدوات الفصل</h2>';
 o+='<a class="lp-card" href="./practice.html?grade='+g+'&term='+t+'"><div class="lp-ico">✎</div><div class="lp-txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل على الفصل</p></div><div class="lp-arrow">‹</div></a>';
-o+='<a class="lp-card" href="./papers.html?grade='+g+'&term='+t+'"><div class="lp-ico">▤</div><div class="lp-txt"><h3>أوراق الفصل الوزارية</h3><p data-ptotal>أوراق الوحدات والشاملة، بالشكل الوزاري</p></div><div class="lp-arrow">‹</div></a>';
+o+='<a class="lp-card" href="./papers.html?grade='+g+'&term='+t+'"><div class="lp-ico">▤</div><div class="lp-txt"><h3>'+(g===5?'اختبارات الفصل':'أوراق الفصل الوزارية')+'</h3><p data-ptotal>'+(g===5?'اختبارات الوحدات والشاملة، بالشكل الوزاري':'أوراق الوحدات والشاملة، بالشكل الوزاري')+'</p></div><div class="lp-arrow">‹</div></a>';
 o+='<p class="lp-note">كل مادة تفتح على وحداتها في هذا الفصل، وكل وحدة على دروسها. الملخّص والأسئلة داخل صفحة الدرس.</p>';
 document.getElementById('app').innerHTML=o;
 subs.forEach(function(s,i){
  LP.papers(g,s,t,function(n){
   var el=document.querySelector('[data-papers="'+i+'"]');
-  if(el)el.textContent='▤ '+LP.ar(n)+' '+LP.papersWord(n)+' وزارية';
+  if(el)el.textContent=g===5?'▤ '+String(n)+' اختبار':'▤ '+LP.ar(n)+' '+LP.papersWord(n)+' وزارية';
   total.n+=n;total.left--;
-  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=LP.ar(total.n)+' ورقة للفصل، بالشكل الوزاري';}
+  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=g===5?String(total.n)+' اختبارًا للفصل، بالشكل الوزاري':LP.ar(total.n)+' ورقة للفصل، بالشكل الوزاري';}
  });
 });
 }
