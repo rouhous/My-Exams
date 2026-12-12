@@ -51,7 +51,7 @@
 <script src="./shared/journey-results.js"></script>
 <script>
 var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1',n=LP.Q('subject'),mode=LP.Q('mode'),uu=LP.Q('unit'),li=LP.Q('l');
-if(g!==5&&g!==6){location.replace('./ztest.html?grade='+(g||5)+(n?'&subject='+encodeURIComponent(n):'')+(uu?'&unit='+encodeURIComponent(uu):'')+(t==='2'?'&term=2':''));}
+if(g!==5&&g!==6){location.replace(/إنجليزية/.test(n)?(g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g):('./ztest.html?grade='+(g||5)+(n?'&subject='+encodeURIComponent(n):'')+(uu?'&unit='+encodeURIComponent(uu):'')+(t==='2'?'&term=2':'')));}
 else{
 var esc=LP.esc,ar=LP.ar;
 var tq=encodeURIComponent;

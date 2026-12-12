@@ -24,7 +24,7 @@
 <script src="./shared/learn-path.js?v=3"></script>
 <script>
 var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1';
-if(g!==5&&g!==6){location.replace('./grade.html?grade='+(g||5));}
+if(!g||g<5||g>12){location.replace('./grade.html?grade='+(g||5));}
 else{
 var esc=LP.esc,ar=LP.ar,subs=LP.subjectsOf(g),total=0,left=subs.length,gradeFive=g>=5&&g<=12;
 document.title=(gradeFive?'اختبارات ':'اختبارات ')+LP.termName(t)+' | جاهز للاختبارات';
