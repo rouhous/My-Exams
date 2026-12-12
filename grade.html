@@ -8,14 +8,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
 <link rel="icon" href="./favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
-<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة وأوراق وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة واختبارات وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <title>الصف | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
 <link rel="stylesheet" href="./shared/learn-path.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-grade-preview.css?v=1">
-<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=7">
+<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=9">
 </head>
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
@@ -33,23 +33,8 @@ function ladder(){
  document.body.classList.add('lp');
  document.title=GN[g]+' | جاهز للاختبارات';
  var T1=LP.termTotals(g,'1'),T2=LP.termTotals(g,'2');
- if(g!==5){
- var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i>'+LP.esc(GN[g])+'</div>';
- o+='<h1 class="lp-h1">'+LP.esc(GN[g])+'</h1>';
- o+='<p class="lp-sub">'+LP.ar(LP.subjectCount(g))+' مواد · '+LP.ar(T1.units+T2.units)+' '+LP.units(T1.units+T2.units)+' · '+LP.ar(T1.lessons+T2.lessons)+' '+LP.lessons(T1.lessons+T2.lessons)+' في الفصلين. ابدأ بالفصل.</p>';
- ['1','2'].forEach(function(t){
-  var T=t==='1'?T1:T2;
-  var badge=T.units?'':'<span class="lp-badge soon">قيد الإعداد</span>';
-  var sub=T.units?(LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' '+LP.units(T.units)+' · '+LP.ar(T.lessons)+' '+LP.lessons(T.lessons)):'لم تُنشر وحدات هذا الفصل بعد';
-  o+='<a class="lp-card" href="./term.html?grade='+g+'&term='+t+'"><div class="lp-ico">'+LP.ar(t)+'</div>'
-    +'<div class="lp-txt"><h3>'+LP.termName(t)+badge+'</h3><p>'+sub+'</p></div><div class="lp-arrow">‹</div></a>';
- });
- o+='<a class="lp-card" href="./term.html?grade='+g+'&term=1"><div class="lp-ico">▤</div><div class="lp-txt"><h3>اللغة الإنجليزية</h3><p>تدريب · اختبارات سابقة</p></div><div class="lp-arrow">‹</div></a>';
- o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده، ثم الوحدات والدروس.</p>';
-  document.getElementById('app').innerHTML=o;return;
- }
-  o+='<p class="lp-note">الفصل هو البوابة: تختار الفصل، تلقى مواده، ثم الوحدات والدروس.</p>';document.getElementById('app').innerHTML=o;return;
- }
+ if(g!==5){window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});return;}
+
  document.body.classList.add('jz-concept-grade');
  document.title=GN[g]+' · '+LP.termName('1')+' | جاهز للاختبارات';
  var header=document.querySelector('.om-top');
@@ -59,11 +44,11 @@ function ladder(){
  window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});
  return;
 }
-if(g===5||g===6){
+if(g>=5&&g<=12){
  /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
  /* Draw once, and only when the grade's unit data is complete. */
  var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
- loadScripts(['./shared/papers-index.js','./shared/learn-path.js?v=2'].concat(g===5?['./shared/jahez-grade-preview.js?v=2']:[]),function(){
+ loadScripts(['./shared/papers-index.js','./shared/learn-path.js?v=3','./shared/jahez-grade-preview.js?v=4'],function(){
   var parserLoading=document.readyState==='loading';
   if(parserLoading)window.addEventListener('load',done);
   else window.addEventListener('zunits-ready',done);
