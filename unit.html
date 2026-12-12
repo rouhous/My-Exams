@@ -132,7 +132,7 @@ if(g>=5&&g<=12){
  o+='<div class="lp-btns one" id="lpbtns"><a class="lp-btn pri" href="./practice.html?grade='+g+'&term='+term+'&subject='+encodeURIComponent(n)+'&mode=unit&unit='+lunit.u+'">تدرّب على الوحدة</a></div>';
  o+='<p class="lp-note">هذه الصفحة قائمة دروس وأرقام صفحات فقط. الملخّص والكلمات والخطأ الشائع والأسئلة مكانها صفحة الدرس.</p>';
  document.getElementById('app').innerHTML=o;
- if(window.PapersIndex && g <= 7){
+ if(window.PapersIndex){
   var pid=PapersIndex.idFor(g,n,lunit.u,term);
   PapersIndex.exists(pid,function(ok){
    if(!ok)return;
