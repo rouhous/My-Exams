@@ -4,7 +4,7 @@
 (function (w, d) {
   'use strict';
   var KEY = 'MEX_CONSENT_V1';
-  var PRIVACY = 'https://rouhous.github.io/privacy.html';
+  var PRIVACY = (function () { try { var s = d.currentScript && d.currentScript.src; if (s) return new URL('../privacy.html', s).href; } catch (e) {} return 'https://rouhous.github.io/My-Exams/privacy.html'; })();
   var TXT = {
     title: 'قبل أن تبدأ',
     ai: 'أوافق على تصحيح إجاباتي الكتابية بالذكاء الاصطناعي',
