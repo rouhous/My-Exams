@@ -24,11 +24,17 @@ var ZUNITS = {};
     if (el) return String(el);
     return "";
   }
-  if (document.querySelector('script[data-zidx]')) {
+  if (window.MX_ZIDX || document.querySelector('script[data-zidx]')) {
     /* Titles-only mode: one small index file for the whole grade, so the page can draw its
        subject and unit lists without fetching every unit file. Unit files load on demand. */
     var lg = pageGrade();
-    if (lg) { document.write('<script src="' + base + 'zidx/g' + lg + '.js"><\/script>'); return; }
+    if (lg) {
+      if (document.readyState === 'loading') { document.write('<script src="' + base + 'zidx/g' + lg + '.js"><\/script>'); }
+      else { var zl = document.createElement('script'); zl.src = base + 'zidx/g' + lg + '.js';
+        zl.onload = zl.onerror = function () { try { window.dispatchEvent(new Event('zunits-ready')); } catch (e) {} };
+        document.head.appendChild(zl); }
+      return;
+    }
   }
   var g = pageGrade(), list = [];
   if (g) {

@@ -20,7 +20,7 @@
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
-<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"><div id="grade-first" style="padding:14px 4px;color:#0f4c55"><div style="display:grid;gap:10px;grid-template-columns:1fr 1fr"><a class="lp-row" id="gt1" href="./index.html" style="display:block;text-align:center;text-decoration:none;padding:16px 10px;background:#fff;border:1px solid #dfe6e6;border-radius:14px;font-weight:800;color:#0f4c55">الفصل الأول</a><a class="lp-row" id="gt2" href="./index.html" style="display:block;text-align:center;text-decoration:none;padding:16px 10px;background:#fff;border:1px solid #dfe6e6;border-radius:14px;font-weight:800;color:#0f4c55">الفصل الثاني</a></div><p style="margin:12px 2px 0;font-size:14px;color:#5a6b6e">جارٍ تحميل المواد…</p></div></div></div></main><script>(function(){var g=+((new URLSearchParams(location.search)).get("grade"))||0;if(!g)return;var a=document.getElementById("gt1"),b=document.getElementById("gt2");if(a)a.href="./term.html?grade="+g+"&term=1";if(b)b.href="./term.html?grade="+g+"&term=2"})();</script>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zaw.js"></script>
 <script src="./shared/zsubjects.js"></script>
@@ -49,9 +49,9 @@ if(g>=5&&g<=12){
  /* Draw once, and only when the grade's unit data is complete. */
  var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
  loadScripts(['./shared/papers-index.js','./shared/learn-path.js?v=3','./shared/jahez-grade-preview.js?v=8'],function(){
-  var parserLoading=document.readyState==='loading';
-  if(parserLoading)window.addEventListener('load',done);
-  else window.addEventListener('zunits-ready',done);
+  window.addEventListener('zunits-ready',done);
+  var waited=0;var iv=setInterval(function(){waited+=120;if((typeof ZUNITS!=='undefined'&&ZUNITS&&Object.keys(ZUNITS).length)||waited>20000){clearInterval(iv);done()}},120);
+  window.MX_ZIDX=1;
   var z=document.createElement('script');z.src='./shared/zunits.js';document.head.appendChild(z);
  });
 }
