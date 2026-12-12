@@ -25,7 +25,7 @@
   .card h2{margin:0 0 10px;font-size:15px;color:var(--c);display:flex;align-items:center;gap:8px}
   .card h2 i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
   .brow{display:flex;align-items:center;gap:10px;margin:7px 0}
-  .bl{flex:0 0 96px;font-size:13.5px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bl{flex:0 0 132px;font-size:13px;line-height:1.35;color:var(--ink);white-space:normal;word-break:break-word}
   .bt{flex:1;background:#eef2f3;border-radius:9px;height:22px;overflow:hidden;position:relative}
   .bf{height:100%;border-radius:9px;background:linear-gradient(90deg,var(--bar),#2f9aa3);min-width:3px;transition:width .4s ease}
   .bn{flex:0 0 52px;text-align:left;font-size:13px;font-weight:700;color:var(--c);font-variant-numeric:tabular-nums}
@@ -90,8 +90,37 @@
   var KEY = 'mx-visit-pass';
   var $ = function (id) { return document.getElementById(id); };
   var GRADES = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
-  var TABS = {'t1':'الفصل الأول','t2':'الفصل الثاني','t1-train':'تدريب ف١','t2-train':'تدريب ف٢','t1-rev':'مراجعة ف١','t2-rev':'مراجعة ف٢','t1-papers':'أوراق ف١','t2-papers':'أوراق ف٢','train':'تدريب','revision':'مراجعة','papers':'أوراق وزارية','past':'اختبارات سابقة','paper':'ورقة اختبار','lesson':'درس','unit':'وحدة','subject':'مادة','term':'فصل','grade':'صف','ztest':'اختبار وحدة','home':'الرئيسية','practice':'تدريب','index':'الرئيسية','results':'النتائج','grade-skills':'مهارات'};
+  var TABS = {'t1':'الفصل الأول','t2':'الفصل الثاني','t1-train':'تدريب ف١','t2-train':'تدريب ف٢','t1-rev':'مراجعة ف١','t2-rev':'مراجعة ف٢','t1-papers':'أوراق ف١','t2-papers':'أوراق ف٢','train':'تدريب','revision':'مراجعة','papers':'أوراق وزارية','past':'اختبارات سابقة','paper':'ورقة اختبار','lesson':'درس','unit':'وحدة','subject':'مادة','term':'فصل','grade':'صف','ztest':'اختبار وحدة','home':'الرئيسية','practice':'تدريب','index':'الرئيسية','results':'النتائج','grade-skills':'مهارات','page':'صفحة','analytics':'الزيارات'};
   function ar(n){ try { return Number(n).toLocaleString('ar-EG'); } catch(e){ return String(n); } }
+  function pageLabel(p) {
+    try {
+      var u = new URL(String(p || '/'), location.origin);
+      var path = u.pathname, q = u.searchParams;
+      var ctx = [];
+      var g = q.get('grade'); if (g) ctx.push('الصف ' + ar(g));
+      var t = q.get('term'); if (t) ctx.push('الفصل ' + (t === '2' ? 'الثاني' : 'الأول'));
+      var s = q.get('subject'); if (s) ctx.push('مادة ' + s);
+      var name = path.replace(/^.*\//, '').replace(/\.html$/, '');
+      var core = '';
+      if (name === '' || name === 'index' || /^\/?$/.test(path)) {
+        core = ctx.length ? '' : 'الصفحة الرئيسية';
+      } else if (name === 'lesson') {
+        var l = q.get('l'); core = 'درس' + (l !== null && l !== '' ? ' ' + ar(Number(l) + 1) : '');
+      } else if (name === 'unit') {
+        var un = q.get('unit'); core = 'وحدة' + (un ? ' ' + ar(un) : '');
+      } else {
+        var AP = {'jahez-lildaftar':'جاهز للدفتر','jahez-linoor':'جاهز لِنُور','jahez-exams':'جاهز للاختبارات','my-english-journey':'رحلة الإنجليزية'};
+        var NAME = {grade:'صفحة الصف',term:'صفحة الفصل',subject:'صفحة المادة',unit:'صفحة الوحدة',
+                    practice:'تدريب',ztest:'اختبار وحدة',train:'تدريب',results:'النتائج',
+                    papers:'أوراق وزارية','past-exams':'اختبارات سابقة',paper:'ورقة اختبار',
+                    revision:'مراجعة',analytics:'الزيارات',counter:'العداد',home:'الرئيسية',
+                    about:'عن الموقع',contact:'تواصل',privacy:'الخصوصية',terms:'الشروط'};
+        core = AP[name] || NAME[name] || name || 'صفحة';
+      }
+      var out = ctx.concat(core ? [core] : []);
+      return out.length ? out.join(' · ') : 'الصفحة الرئيسية';
+    } catch (e) { return String(p || ''); }
+  }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
   function bars(el, list, label) {
     if (!list || !list.length) { el.innerHTML = '<p class="muted" style="margin:6px 0 10px">لا بيانات بعد</p>'; return; }
@@ -141,7 +170,7 @@
       bars($('grades'), d.grades, function (x) { return GRADES[x.grade] || ('الصف ' + x.grade); });
       bars($('subjects'), d.subjects, function (x) { return x.subject; });
       bars($('tabs'), d.tabs, function (x) { return TABS[x.tab] || x.tab; });
-      bars($('pages'), d.pages, function (x) { return (x.path || '').replace(/^\/My-Exams\//, '/').replace(/\.html/, ''); });
+      bars($('pages'), d.pages, function (x) { return pageLabel(x.path); });
       $('stamp').textContent = 'آخر تحديث ' + new Date().toLocaleString('ar-EG');
     }).catch(function (e) { fail(e.message || 'خطأ غير معروف'); });
   }
