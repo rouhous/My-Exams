@@ -58,4 +58,5 @@ function render(){
 function check(){if(submitted)return;submitted=true;let correct=0;for(const {id,question:q} of items){const sel=document.querySelector('input[name="'+id+'"]:checked'),ok=sel&&Number(sel.value)===q.answer;if(ok)correct++;let p=document.querySelector('[data-feedback="'+id+'"]');p.className='answer '+(ok?'ok':'no');p.textContent=(ok?'Correct. ':'Review: ')+'Answer '+String.fromCharCode(65+q.answer)+'. '+q.options[q.answer]+'.'+(q.explanation?' '+q.explanation:'');}el('score').textContent=correct+' / '+items.length+' objective answers correct. Writing requires teacher feedback.';el('check').disabled=true}
 async function init(){try{const r=await fetch('./units.json');if(!r.ok)throw Error('unit data unavailable');bank=await r.json();focus();el('unit').onchange=()=>{focus();el('tasks').innerHTML=''};el('start').onclick=()=>{active=bank.units.find(x=>x.number===Number(el('unit').value));render()}}catch(e){el('tasks').textContent='Unable to load unit activities: '+e.message}}
 init();
-</script></body></html>
+</script><script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
