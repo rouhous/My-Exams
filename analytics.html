@@ -90,7 +90,7 @@
   var KEY = 'mx-visit-pass';
   var $ = function (id) { return document.getElementById(id); };
   var GRADES = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
-  var TABS = {'t1':'الفصل الأول','t2':'الفصل الثاني','t1-train':'تدريب ف١','t2-train':'تدريب ف٢','t1-rev':'مراجعة ف١','t2-rev':'مراجعة ف٢','t1-papers':'أوراق ف١','t2-papers':'أوراق ف٢','train':'تدريب','revision':'مراجعة','papers':'أوراق وزارية','past':'اختبارات سابقة','paper':'ورقة اختبار','lesson':'درس','unit':'وحدة','subject':'مادة','term':'فصل','grade':'صف','ztest':'اختبار وحدة','home':'الرئيسية'};
+  var TABS = {'t1':'الفصل الأول','t2':'الفصل الثاني','t1-train':'تدريب ف١','t2-train':'تدريب ف٢','t1-rev':'مراجعة ف١','t2-rev':'مراجعة ف٢','t1-papers':'أوراق ف١','t2-papers':'أوراق ف٢','train':'تدريب','revision':'مراجعة','papers':'أوراق وزارية','past':'اختبارات سابقة','paper':'ورقة اختبار','lesson':'درس','unit':'وحدة','subject':'مادة','term':'فصل','grade':'صف','ztest':'اختبار وحدة','home':'الرئيسية','practice':'تدريب','index':'الرئيسية','results':'النتائج','grade-skills':'مهارات'};
   function ar(n){ try { return Number(n).toLocaleString('ar-EG'); } catch(e){ return String(n); } }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
   function bars(el, list, label) {
