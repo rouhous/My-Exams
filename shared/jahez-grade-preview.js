@@ -40,7 +40,7 @@
  function render(ctx){
   if(ctx.grade!==5){renderExpanded(ctx);return;}
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName,Z=window.ZUNITS&&window.ZUNITS[grade]||{};
-  var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(subject){return Z[subject]&&Z[subject].units&&Z[subject].units.length;});
+  var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(subject){return (Z[subject]&&Z[subject].units&&Z[subject].units.length)||/إنجليزية/.test(subject);});
   /* Keep the grade page intentionally short: show subjects only. Units and lessons live on their own URLs. */
   var termOne=LP.termTotals(grade,'1'),termTwo=LP.termTotals(grade,'2');
   var totalSubjects=LP.subjectCount(grade),totalUnits=termOne.units+termTwo.units,totalLessons=termOne.lessons+termTwo.lessons;
@@ -51,11 +51,12 @@
   o+='<nav class="concept-term-switch" aria-label="اختيار الفصل"><span class="is-current" aria-current="page"><span>الفصل الأول<small>المواد المتاحة</small></span><b>✓</b></span><a href="./term.html?grade=5&amp;term=2"><span>الفصل الثاني<small>'+LP.ar(termTwo.subjects)+' مواد · '+LP.ar(termTwo.units)+' '+LP.units(termTwo.units)+' · '+LP.ar(termTwo.lessons)+' '+LP.lessons(termTwo.lessons)+'</small></span><b aria-hidden="true">←</b></a></nav>';
   o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+esc(LP,LP.termName('1'))+'</span><h2>المواد</h2></div><span>'+LP.ar(termSubjects.length)+' مواد</span></div>';
   o+='<div class="concept-subject-grid">';
-  termSubjects.forEach(function(subject){
+  termSubjects.forEach(function(subject,si){
    var units=LP.unitsOf(grade,subject,'1'),firstImage='';
    for(var x=0;x<units.length&&!firstImage;x++){var ls=lessonsFor(units[x]);for(var y=0;y<ls.length&&!firstImage;y++)firstImage=lessonImage(subject,units[x],ls[y]);}
    var subjectLessons=0;units.forEach(function(u){subjectLessons+=lessonsFor(u).length;});
-   o+='<article class="concept-subject-card" id="subject-'+si+'"><header class="concept-subject-head">'+img(firstImage,'concept-subject-image')+'<div class="concept-subject-title"><a href="'+hrefSubject(subject)+'">'+esc(LP,subject)+'</a><small>'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(subjectLessons)+' '+LP.lessons(subjectLessons)+'</small></div><a class="concept-subject-open" href="'+hrefSubject(subject)+'" aria-label="'+esc(LP,subject)+'">↗</a></header>';
+   var meta=units.length?(LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(subjectLessons)+' '+LP.lessons(subjectLessons)):'تدريب · اختبارات سابقة · أوراق وزارية';
+   o+='<article class="concept-subject-card" id="subject-'+si+'"><header class="concept-subject-head">'+img(firstImage,'concept-subject-image')+'<div class="concept-subject-title"><a href="'+hrefSubject(subject)+'">'+esc(LP,subject)+'</a><small>'+meta+'</small></div><a class="concept-subject-open" href="'+hrefSubject(subject)+'" aria-label="'+esc(LP,subject)+'">↗</a></header>';
    if(!units.length){o+='<div class="concept-empty">لم تُنشر وحدات هذه المادة بعد</div>';}
    else{
     o+='<div class="concept-unit-list">';

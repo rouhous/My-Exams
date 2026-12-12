@@ -32,7 +32,7 @@
 
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
 /* ---------- grades 5 and 6: the subject shows the units of one term (صف ← فصل ← مواد ← وحدة) ---------- */
-if(g===5){
+if(g===5&&!/إنجليزية/.test(n)){
  document.body.classList.add('lp');
  var term=Q('term')==='2'?'2':'1';
  document.title=n+' · '+LP.termName(term)+' | جاهز للاختبارات';

@@ -33,7 +33,7 @@ function ladder(){
  document.body.classList.add('lp');
  document.title=GN[g]+' | جاهز للاختبارات';
  var T1=LP.termTotals(g,'1'),T2=LP.termTotals(g,'2');
- if(g!==5){window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});return;}
+ window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});return;
 
  document.body.classList.add('jz-concept-grade');
  document.title=GN[g]+' · '+LP.termName('1')+' | جاهز للاختبارات';
