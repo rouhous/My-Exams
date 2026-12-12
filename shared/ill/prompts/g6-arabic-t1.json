@@ -1,0 +1,139 @@
+{
+ "grade": 6,
+ "subject": "اللغة العربية",
+ "term": 1,
+ "prefix": "g6-arabic",
+ "note": "Term 1 cartoon illustrations still needed for اللغة العربية, grade 6: 11 lessons. 11 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 11,
+ "ready": 11,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g6-arabic-u1-l1",
+   "title": "الاستماع: قسمة إيثار",
+   "unit": 1,
+   "target": "shared/ill/g6-arabic-u1-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours, Omani school setting. A classroom listening lesson about altruism: a kind Omani boy in a white dishdasha and kuma handing his own plate of dates to a classmate who has none, other children watching with warm smiles, a teacher seated at the front, simple desks and a window with palm trees outside. Warm friendly mood.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u1-l2",
+   "title": "التحدث: قراءة شعار",
+   "unit": 1,
+   "target": "shared/ill/g6-arabic-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours, Omani school setting. A lesson on reading a logo: an Omani boy standing beside a large round emblem mounted on the classroom wall, pointing at its centre while three classmates at desks look at it and talk, and a female teacher in an abaya and headscarf listening nearby. The emblem is a plain green ring with a simple gold shape of a map in the middle and open palm fronds around it; the board behind is blank. Nothing in the picture carries text, letters or numbers.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u1-l4",
+   "title": "الدرس الثاني: مدرستي الأولى",
+   "unit": 1,
+   "target": "shared/ill/g6-arabic-u1-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. An Omani family's first home-school: a two-storey Omani house with a ground-floor guest majlis, simple clean courtyard, a big cart loaded with furniture being unloaded by the family, wooden bookcases full of colourful blank-spined books, a father and his two children carrying books into a room lined with shelves. Palm tree and blue sky.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u1-l5",
+   "title": "الدرس الثالث: مدرسة الأخلاق",
+   "unit": 1,
+   "target": "shared/ill/g6-arabic-u1-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. A mother as the school of good manners: an Omani mother in a modest dress and headscarf kneeling beside her young son and daughter, gently guiding them to share and be kind, a young green plant growing from a pot beside them with a small watering can, warm home interior with a window, soft light.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u1-l6",
+   "title": "القراءة الحرة",
+   "unit": 1,
+   "target": "shared/ill/g6-arabic-u1-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. Free reading at home: a happy Omani girl sitting cross-legged on a floor cushion in a cosy corner, absorbed in a big open storybook, a small bookshelf of colourful blank-spined books behind her, a cat asleep beside her, a window with warm afternoon light and a palm tree outside.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u2-l2",
+   "title": "الدرس الثاني: جنّة عُمان",
+   "unit": 2,
+   "target": "shared/ill/g6-arabic-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. The green paradise of Oman (Dhofar and Salalah): lush green mountains in the background, tall coconut palms, a clear spring of water running over stones, flowering trees, frankincense trees on a hillside, small white houses, misty monsoon clouds over the green slopes. Rich, joyful landscape, no people.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u2-l3",
+   "title": "الدرس الثالث: في انتظار «شانتي»",
+   "unit": 2,
+   "target": "shared/ill/g6-arabic-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. Building a traditional Omani wooden dhow on the beach: a large wooden sailing ship under construction on the sand, an Omani shipwright in a white dishdasha and kuma tying thick coconut-fibre ropes around the hull, planks and tools beside him, a small girl watching proudly, the sea and a port town with dhows in the distance, seagulls overhead.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u2-l4",
+   "title": "القراءة الحرة",
+   "unit": 2,
+   "target": "shared/ill/g6-arabic-u2-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. Free reading at home: a happy Omani girl sitting cross-legged on a floor cushion in a cosy corner, absorbed in a big open storybook, a small bookshelf of colourful blank-spined books behind her, a cat asleep beside her, a window with warm afternoon light and a palm tree outside.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u3-l2",
+   "title": "الدرس الثاني: النقرات الثلاث",
+   "unit": 3,
+   "target": "shared/ill/g6-arabic-u3-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. An inventor of the early 1900s at a radio telegraph set: a young man in a waistcoat with rolled sleeves leaning over a brass and wood wireless apparatus with a spark gap, wires, coils and an antenna, curved radio waves arcing from his aerial across a small globe or over an ocean to a distant coast, ships below, a wooden workshop room with tools. Sense of wonder and determination.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u3-l3",
+   "title": "الدرس الثالث: قريب... غريب",
+   "unit": 3,
+   "target": "shared/ill/g6-arabic-u3-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. A friendly robot dog at home: two Omani children, a boy and a girl, kneeling on a living-room carpet laughing as a small white and blue robot dog with floppy ears and glowing eyes plays with them, the father standing behind with a warm smile, a sofa, a plant, a window with daylight. Cheerful, cosy.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-arabic-u3-l4",
+   "title": "القراءة الحرة",
+   "unit": 3,
+   "target": "shared/ill/g6-arabic-u3-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D cartoon illustration for a children's Arabic textbook, flat vector style, bright colours. Free reading at home: a happy Omani girl sitting cross-legged on a floor cushion in a cosy corner, absorbed in a big open storybook, a small bookshelf of colourful blank-spined books behind her, a cat asleep beside her, a window with warm afternoon light and a palm tree outside.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": false
+  }
+ ]
+}
