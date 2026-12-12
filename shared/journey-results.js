@@ -15,7 +15,7 @@
       if (!Number.isFinite(earned) || !Number.isFinite(possible)) return;
       const keep = new URLSearchParams(); ['grade', 'track', 'unit'].forEach(k => { if (params.get(k)) keep.set(k, params.get(k)); });
       const rows = readLog();
-      rows.unshift({ts: Date.now(), grade, grades: gm ? gm[0] : '', track, title: (document.title || '').replace(/\s*[·|-]\s*(Ministry|My Exams).*$/i, '').slice(0, 90), skill: String(o.skill || ''), model: String(o.model || ''), earned, possible, writingPending: !!o.writingPending, href: location.pathname + (keep.toString() ? '?' + keep : '')});
+      rows.unshift({ts: Date.now(), grade, grades: gm ? gm[0] : '', track, title: (document.title || '').replace(/\s*[·|-]\s*(Ministry|My Exams).*$/i, '').replace(/\s*[·|]\s*جاهز للاختبارات.*$/, '').trim().slice(0, 90), skill: String(o.skill || ''), model: String(o.model || ''), earned, possible, writingPending: !!o.writingPending, href: location.pathname + (keep.toString() ? '?' + keep : '')});
       localStorage.setItem(LOGKEY, JSON.stringify(rows.slice(0, 300)));
     } catch {}
   }
