@@ -13,6 +13,9 @@
         : String(Date.now()) + '-' + Math.random().toString(36).slice(2);
       try { localStorage.setItem(LS, vid); } catch (e) {}
     }
+    /* Never count the dashboard itself, nor the throwaway probe paths. */
+    var pp = location.pathname;
+    if (/\/analytics\.html$/.test(pp) || /\/(selftest|probe-js)$/.test(pp)) return;
     var q = new URLSearchParams(location.search);
     function tab() {
       var b = document.body ? document.body.getAttribute('data-tab') : '';
