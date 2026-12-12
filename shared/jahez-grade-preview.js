@@ -83,6 +83,7 @@
   function applyTheme(theme,save){
    document.body.setAttribute('data-jz-theme',theme);
    var b=document.getElementById('jz-theme-toggle'),energetic=theme==='energetic';
+   if(!b)return;
    b.setAttribute('aria-pressed',energetic?'true':'false');
    b.setAttribute('aria-label',energetic?'التبديل إلى النمط الأكاديمي':'التبديل إلى النمط الحيوي');
    b.querySelector('.jz-theme-label').textContent=energetic?'النمط الأكاديمي':'النمط الحيوي';

@@ -89,11 +89,11 @@ if(LP_DESIGN){
  h+='<h1 class="lp-h1">'+esc(LP.ui(les.t))+'</h1>';
  h+='<p class="lp-sub">'+(les.p?'الكتاب ص '+LP.ar(les.p)+' · ':'')+esc(n)+' · '+esc(LP.ui(unit.t||('الوحدة '+unit.u)))+'</p>';
 }
-var hasLessonBody=!!(les.s||(les.b||[]).length||(les.key||[]).length||les.cm||(g===5&&les.im));
+var hasLessonBody=!!(les.s||(les.b||[]).length||(les.key||[]).length||les.cm||(les.im));
 if(g===5||hasLessonBody){
  h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
  if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
- if(g===5&&les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
+ if(les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
  h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
  if(les.key&&les.key.length){h+='<div class="kwrow"><b>كلمات للحفظ</b>'+les.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>'}
  h+='</div>';
