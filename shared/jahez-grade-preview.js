@@ -203,7 +203,7 @@
    if(isEn){var tr=grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade;
     var rev=(grade>=5&&grade<=12)?('./revision/g'+grade+'.html?s='+encodeURIComponent(subject)+'&t='+_term):'';
     chips='<div class="en-chips"><a href="'+tr+'">تدريب</a>'+(rev?'<a href="'+rev+'">مراجعة</a>':'<span class="soon">مراجعة · قيد الإعداد</span>')+'<a href="./past-exams.html#p/'+grade+'///'+encodeURIComponent(subject)+'">اختبارات سابقة</a></div>';}
-   o+='<article class="concept-subject-card" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a>'+chips+'</article>';
+   o+='<article class="concept-subject-card'+(chips?' has-chips':'')+'" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a>'+chips+'</article>';
   });
   o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;

@@ -420,3 +420,9 @@ body.jz-grade-page .concept-subject-card .concept-subject-open{color:#17685d;fon
 body.jz-grade-page .concept-subject-card .concept-subject-title small{font-size:12.5px!important;color:#26403a!important;font-weight:800!important}
 body.jz-grade-page .concept-subject-card .concept-subject-title strong{font-size:17px!important;color:#0a2f2b!important}
 body.jz-grade-page .concept-subject-card{background:#fff!important;border:1.5px solid #a9bfae!important}
+
+/* The English card carries its three buttons (تدريب / مراجعة / اختبارات سابقة) under the head:
+   let the head size to its own content so the buttons stay inside the card instead of being clipped. */
+body.jz-concept-grade .concept-subject-card.has-chips{overflow:visible}
+body.jz-concept-grade .concept-subject-card.has-chips .concept-subject-head{height:auto}
+body.jz-concept-grade .concept-subject-card.has-chips .en-chips{padding:0 14px 12px}
