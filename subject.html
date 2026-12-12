@@ -92,7 +92,7 @@ function paperHTML(units,term,paps){var h='';if(!window.PapersIndex)return h;uni
 function render(){
  if(!ZU&&/إنجليزية/.test(n)){document.body.classList.add('jz-en-page');var e2='<div class="cg">'+grp(esc(n));
  if(te)e2+=row(te,'✎','تدريب','اختبارات تدريبية على نمط الوزارة، مع اختبار شامل');
- var rev=(g>=5&&g<=12)?'./revision/g'+g+'.html':'';
+ var _tq=Q('term')||'1';var rev=(g>=5&&g<=12)?'./revision/g'+g+'.html?s='+enc+'&t='+_tq:'';
  if(rev)e2+=row(rev,'↻','مراجعة','المراجعة الذكية للصف على نمط الوزارة');
  else e2+='<div class="row" style="color:inherit"><div class="ic">↻</div><div><b>مراجعة</b><small>قيد الإعداد — لا توجد صفحة مراجعة إنجليزية لهذا الصف بعد</small></div></div>';
  e2+=row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات سابقة','اختبارات الوزارة بالاسم والدور');

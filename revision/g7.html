@@ -16,7 +16,7 @@ h2.sec-t{font-size:1em;color:#0f4c55;margin:4px 2px 10px}
 .ulist a .go{color:#1f7a80}
 .back2{display:inline-block;margin:0 0 10px;color:#1f7a80;text-decoration:none;font-size:.9em}
 .empty{background:#fff;border:1px dashed #dfe6e5;border-radius:14px;padding:14px;color:#7a8b8a;font-size:.92em;text-align:center}
-</style><style>.topbar.jz-banner{background:#0f4c55;color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:0 0 14px 14px}.topbar.jz-banner .back{background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:6px 12px;text-decoration:none;font-size:13px}.topbar.jz-banner .ttl{margin-inline-start:auto;color:#fff;font-weight:800;font-size:14px}</style></head><body><div class="wrap idx" style="padding:0"><div class="topbar jz-banner"><a class="back" href="../grade-skills.html?grade=7">‹ رجوع</a><span class="ttl">📚 الصف السابع</span></div>
+</style><style>.topbar.jz-banner{background:#0f4c55;color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:0 0 14px 14px}.topbar.jz-banner .back{background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:6px 12px;text-decoration:none;font-size:13px}.topbar.jz-banner .ttl{margin-inline-start:auto;color:#fff;font-weight:800;font-size:14px}</style></head><body><div class="wrap idx" style="padding:0"><div class="topbar jz-banner"><a class="back" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0){history.back();return false}" href="../grade-skills.html?grade=7">‹ رجوع</a><span class="ttl">📚 الصف السابع</span></div>
 <div class="wrapx"><div id="view"></div></div>
 <div class="foot">المراجعة الذكية · جاهز للاختبارات</div></div>
 <script src="../shared/zunits.js"></script>
@@ -40,6 +40,7 @@ function unitsOf(s,t){
 }
 function draw(){
  var q=qs(),v=document.getElementById('view'),h='';
+ if(q.s&&q.t&&SUBJ[q.s]){var _tm=(SUBJ[q.s].terms||[]).filter(function(x){return String(x.t)===String(q.t)})[0];if(_tm&&_tm.href){location.replace(_tm.href);return}}
  if(!q.s){
   h+='<h2 class="sec-t">المواد</h2><div class="sgrid">';
   for(var k in SUBJ){h+='<a href="?s='+encodeURIComponent(k)+'"><span class="ic">'+SUBJ[k].icon+'</span><b>'+k+'</b><small>'+SUBJ[k].sub+'</small></a>'}
@@ -54,7 +55,7 @@ function draw(){
   h+='</div>';
  } else {
   var us=unitsOf(q.s,q.t);
-  h+='<a class="back2" href="?s='+encodeURIComponent(q.s)+'">‹ الفصلان</a><h2 class="sec-t">'+q.s+' · الفصل '+(q.t==='1'?'الأول':'الثاني')+'</h2>';
+  h+='<h2 class="sec-t">'+q.s+' · الفصل '+(q.t==='1'?'الأول':'الثاني')+'</h2>';
   if(us.length){
    h+='<div class="ulist">'+us.map(function(x){return '<a href="../unit.html?grade='+G+'&subject='+encodeURIComponent(q.s)+'&unit='+x.u+'"><span>الوحدة '+x.u+': '+esc(x.t)+'</span><span class="go">›</span></a>'}).join('')+'</div>';
   } else {
