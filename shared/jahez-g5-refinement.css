@@ -404,3 +404,19 @@ body.jz-grade-page .concept-term-big.soon{opacity:.65}
  body.jz-grade-page .concept-term-pick.small .concept-term-big{min-height:56px;padding:11px 12px}
  body.jz-grade-page .concept-term-pick.small .concept-term-big b{font-size:14px}
 }
+
+/* subject cards: readable contrast for the name and the count line */
+body.jz-grade-page .concept-subject-title strong{color:#0f3b36;font-weight:1000}
+body.jz-grade-page .concept-subject-title small{color:#41564c;font-weight:800;opacity:1}
+body.jz-grade-page .concept-subject-card{background:#fff;border-color:#cfdcd1}
+body.jz-grade-page .concept-subject-head{color:#0f3b36}
+
+/* stronger subject cards: darker border, darker count line, larger type */
+body.jz-grade-page .concept-subject-card{border:1.5px solid #b9cbbd;box-shadow:0 4px 14px #173b6414}
+body.jz-grade-page .concept-subject-card .concept-subject-title strong{color:#0c332f;font-size:clamp(14px,1.15vw,17px);font-weight:1000}
+body.jz-grade-page .concept-subject-card .concept-subject-title small{color:#2f4a40;font-size:12px;font-weight:800;line-height:1.7}
+body.jz-grade-page .concept-subject-card .concept-subject-open{color:#17685d;font-weight:900}
+
+body.jz-grade-page .concept-subject-card .concept-subject-title small{font-size:12.5px!important;color:#26403a!important;font-weight:800!important}
+body.jz-grade-page .concept-subject-card .concept-subject-title strong{font-size:17px!important;color:#0a2f2b!important}
+body.jz-grade-page .concept-subject-card{background:#fff!important;border:1.5px solid #a9bfae!important}

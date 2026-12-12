@@ -186,7 +186,7 @@
   var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
   o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>الفصلان الدراسيان</p></div><span class="concept-grade-seal">'+String(grade).padStart(2,'0')+'</span></div>';
   o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+String(subjects.length)+' مواد</span><span>'+String(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+String(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
-  o+='<div class="concept-term-pick small"><a class="concept-term-big'+(_term==='1'?' on':'')+'" href="./grade.html?grade='+grade+'&term=1"><b>'+LP.termName('1')+'</b></a><a class="concept-term-big'+(_term==='2'?' on':'')+'" href="./grade.html?grade='+grade+'&term=2"><b>'+LP.termName('2')+'</b></a></div>';
+
   o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+LP.termName(_term)+'</span><h2>المواد</h2></div><span>'+String(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
   subjects.forEach(function(subject,si){
    var units1=LP.unitsOf(grade,subject,'1'),units2=LP.unitsOf(grade,subject,'2'),allUnits=units1.concat(units2);

@@ -61,8 +61,7 @@
    var _bk=[].slice.call(document.querySelectorAll('.om-top a, .jz-top a')).filter(function(a){return /رجوع/.test(a.textContent||'')}).pop();
    if(_bk)_bk.setAttribute('href','./grade.html?grade='+grade);}catch(e){}
   if (isUpper) {
-    $('trackBack').href = gradeUrl;
-    $('trackBack').hidden = false;
+    var _tb=$('trackBack'); if(_tb){_tb.href = gradeUrl; _tb.hidden = false;}
     $('enTitle').textContent += track === 'core' ? ' · Core' : ' · Elective';
   }
 
