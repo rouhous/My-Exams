@@ -33,6 +33,9 @@ function build() {
     const subs = Object.keys(Z[g] || {}).filter((n) => n && n !== 'book');
     if (!subs.length) continue;
     subs.sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+    /* English has no unit data in shared/zunits/ but is a taught subject with its own
+       practice, papers and past exams; it belongs in the same grade -> term -> subject path. */
+    if (!subs.includes('اللغة الإنجليزية')) subs.push('اللغة الإنجليزية');
     map[String(g)] = subs;
   }
   return { map, files: files.length, failed };

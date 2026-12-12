@@ -34,8 +34,8 @@ o+='<p class="lp-sub">'+LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' وح�
 var total={n:0,left:subs.length};
 subs.forEach(function(s,i){
  var st=LP.statusOf(g,s,t),u=LP.unitsOf(g,s,t),lessons=LP.lessonCount({units:u});
- var badge=st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>');
- var sub=u.length?(LP.ar(u.length)+' '+LP.units(u.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)):'لم تُنشر وحدات هذه المادة بعد';
+ var badge=/إنجليزية/.test(s)?'':(st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>'));
+ var sub=u.length?(LP.ar(u.length)+' '+LP.units(u.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)):(/إنجليزية/.test(s)?'تدريب · اختبارات سابقة · أوراق وزارية':'لم تُنشر وحدات هذه المادة بعد');
  o+='<a class="lp-card" data-sub="'+i+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(s)+'&term='+t+'">'
    +'<div class="lp-ico">'+LP.glyph(s)+'</div>'
    +'<div class="lp-txt"><h3>'+LP.esc(s)+badge+'</h3><p>'+sub+'</p>'
