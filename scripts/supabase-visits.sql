@@ -1,6 +1,17 @@
--- Internal visit counter for My Exams.
--- Run this once in the Supabase SQL editor of project xboracsbzikojobumcke,
--- then set the dashboard passphrase at the bottom and give the site the anon key.
+-- Internal visit counter for My Exams (project xboracsbzikojobumcke).
+-- This file matches what is actually deployed. Re-running it is safe.
+--
+-- How access works:
+--   * The anon (public) key may INSERT into public.visits and read nothing.
+--   * Reads go through visit_stats(pass), a SECURITY DEFINER function that
+--     compares sha256(pass) with a hash kept inside the function body.
+--     The passphrase itself is never stored in the database, the repo or a page.
+--   * A database-level setting (alter database ... set app.visit_pass) is NOT
+--     allowed on this project, which is why the hash lives in the body.
+--
+-- To change the passphrase later: compute its hash and replace the value in
+-- the function, then re-run only the create-or-replace statement below:
+--   select encode(digest('THE-NEW-PASSPHRASE', 'sha256'), 'hex');
 
 create table if not exists public.visits (
   id bigserial primary key,
@@ -34,9 +45,11 @@ language plpgsql
 security definer
 set search_path = public
 as $$
-declare secret text := current_setting('app.visit_pass', true);
+declare
+  -- sha256 of the dashboard passphrase; replace with your own hash (see top).
+  expected text := 'REPLACE-WITH-SHA256-OF-YOUR-PASSPHRASE';
 begin
-  if secret is null or secret = '' or pass is distinct from secret then
+  if pass is null or encode(digest(pass, 'sha256'), 'hex') <> expected then
     raise exception 'unauthorized' using errcode = '28000';
   end if;
   return jsonb_build_object(
@@ -70,5 +83,3 @@ end $$;
 revoke all on function public.visit_stats(text) from public;
 grant execute on function public.visit_stats(text) to anon;
 
--- Choose a long passphrase for the dashboard (run this line once, edited):
--- alter database postgres set app.visit_pass = 'PUT-A-LONG-PASSPHRASE-HERE';
