@@ -37,10 +37,27 @@
  function hrefSubject(subject){return './subject.html?grade=5&subject='+encodeURIComponent(subject)+'&term=1';}
  function hrefUnit(subject,unit){return './unit.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&term=1';}
  function hrefLesson(subject,unit,index){return './lesson.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&l='+index+'&term=1';}
+ function renderTermPick(ctx){
+  var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName;
+  document.body.setAttribute('data-grade',String(grade));
+  document.body.classList.add('jz-concept-grade','jz-grade-page');
+  var top=document.querySelector('.om-top');
+  if(top){top.className='concept-header';top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف</a></nav>';}
+  var hero=document.querySelector('.om-hero');if(hero)hero.remove();
+  var T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
+  var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
+  o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>اختر الفصل الدراسي أولًا، ثم تظهر مواده ووحداته.</p></div></div>';
+  o+='<div class="concept-term-pick">';
+  ['1','2'].forEach(function(t){var T=t==='1'?T1:T2;var meta=T.units?(LP.ar(T.subjects)+' مواد · '+LP.ar(T.units)+' '+LP.units(T.units)+' · '+LP.ar(T.lessons)+' '+LP.lessons(T.lessons)):'لم تُنشر وحدات هذا الفصل بعد';o+='<a class="concept-term-big'+(T.units?'':' soon')+'" href="./grade.html?grade='+grade+'&term='+t+'"><b>'+LP.termName(t)+'</b><small>'+meta+'</small></a>';});
+  o+='</div></section></div>';
+  document.getElementById('app').innerHTML=o;
+ }
  function render(ctx){
   document.body.classList.add('jz-grade-page');
   document.body.setAttribute('data-grade',String(ctx.grade));
-  if(ctx.grade!==5){renderExpanded(ctx);return;}
+  var _t=(new URLSearchParams(location.search)).get('term');
+  if(_t!=='1'&&_t!=='2'){renderTermPick(ctx);return;}
+  if(true){renderExpanded(ctx);return;}
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName,Z=window.ZUNITS&&window.ZUNITS[grade]||{};
   var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(subject){return (Z[subject]&&Z[subject].units&&Z[subject].units.length)||/إنجليزية/.test(subject);});
   /* Keep the grade page intentionally short: show subjects only. Units and lessons live on their own URLs. */
@@ -162,20 +179,22 @@
   var top=document.querySelector('.om-top');
   if(top){top.className='concept-header';top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';}
   var hero=document.querySelector('.om-hero');if(hero)hero.remove();
-  var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,'1');return u1.length>0||sub==='اللغة الإنجليزية';});
+  var _term=(new URLSearchParams(location.search)).get('term')==='2'?'2':'1';
+  var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,_term);return u1.length>0||sub==='اللغة الإنجليزية';});
  var T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
   var totalUnits=0,totalLessons=0;subjects.forEach(function(sub){['1','2'].forEach(function(t){var us=LP.unitsOf(grade,sub,t);totalUnits+=us.length;us.forEach(function(u){totalLessons+=lessonsFor(u).length;});});});
   var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
   o+='<section class="concept-grade-content"><div class="concept-grade-heading"><div><span class="concept-kicker">مسارك الدراسي</span><h1>'+esc(LP,gradeName)+'</h1><p>الفصلان الدراسيان</p></div><span class="concept-grade-seal">'+String(grade).padStart(2,'0')+'</span></div>';
   o+='<div class="concept-preview-summary"><span class="concept-preview-summary-label">إجمالي الصف — الفصلان معًا</span><div class="concept-preview-counts"><span>'+String(subjects.length)+' مواد</span><span>'+String(totalUnits)+' '+LP.units(totalUnits)+'</span><span>'+String(totalLessons)+' '+LP.lessons(totalLessons)+'</span></div></div>';
-  o+='<div class="concept-term-heading"><div><span class="concept-kicker">الفصلان الدراسيان</span><h2>المواد</h2></div><span>'+String(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
+  o+='<div class="concept-term-pick small"><a class="concept-term-big'+(_term==='1'?' on':'')+'" href="./grade.html?grade='+grade+'&term=1"><b>'+LP.termName('1')+'</b></a><a class="concept-term-big'+(_term==='2'?' on':'')+'" href="./grade.html?grade='+grade+'&term=2"><b>'+LP.termName('2')+'</b></a></div>';
+  o+='<div class="concept-term-heading"><div><span class="concept-kicker">'+LP.termName(_term)+'</span><h2>المواد</h2></div><span>'+String(subjects.length)+' مواد</span></div><div class="concept-subject-grid">';
   subjects.forEach(function(subject,si){
    var units1=LP.unitsOf(grade,subject,'1'),units2=LP.unitsOf(grade,subject,'2'),allUnits=units1.concat(units2);
    var lessonTotal=0;allUnits.forEach(function(u){lessonTotal+=lessonsFor(u).length;});
    var hasUnits=allUnits.length>0,hasPast=Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===grade&&r[3]===subject;});
    var inOfficial=!!(window.ZSUBJ&&window.ZSUBJ[grade]&&window.ZSUBJ[grade].indexOf(subject)>=0);
    var skill=/إنجليزية/.test(subject),skillUrl=skill?(grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade):'';
-   var href=(!inOfficial&&skillUrl)?skillUrl:'./subject.html?grade='+grade+'&subject='+encodeURIComponent(subject);
+   var href=(!inOfficial&&skillUrl)?skillUrl:'./subject.html?grade='+grade+'&subject='+encodeURIComponent(subject)+'&term='+_term;
    var isEn=subject==='اللغة الإنجليزية';
    var label=isEn?'تدريب · مراجعة · اختبارات سابقة':((hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'');
    var src=subjectImageFor(grade,subject,allUnits);

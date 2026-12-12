@@ -63,7 +63,7 @@ if(g===5&&!/إنجليزية/.test(n)){
  o+='<h1 class="lp-h1">'+esc(n)+'</h1>';
  o+='<p class="lp-sub">'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)+' · '+LP.termName(term)+'</p>';
  if(hasT1&&hasT2){
-  o+='<nav class="lp-term-switch" aria-label="اختيار الفصل"><a class="'+(term==='1'?'on':'')+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term=1">الفصل الأول</a><a class="'+(term==='2'?'on':'')+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term=2">الفصل الثاني</a></nav>';
+ 
  }
  o+='<div class="lp-list">';
  units.forEach(function(u){

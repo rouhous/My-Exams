@@ -384,3 +384,23 @@ body.jz-grade-page .en-chips a:hover{background:#e3efe3}
 body.jz-en-page .cg{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:900px){body.jz-en-page .cg{grid-template-columns:repeat(4,minmax(0,1fr))}}
 body.jz-grade-page .en-chips .soon{font-size:10.5px;font-weight:850;color:#9aa59d;background:#f4f6f3;border:1px dashed #d7ddd6;border-radius:999px;padding:4px 9px}
+
+/* term first: the student picks the term on the grade page, then sees only that term's subjects */
+body.jz-grade-page .concept-term-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 6px}
+body.jz-grade-page .concept-term-pick.small{gap:10px;margin:0 0 14px}
+body.jz-grade-page .concept-term-big{display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:132px;padding:22px 20px;border-radius:20px;border:2px solid #cfdcd1;background:#fff;text-decoration:none;color:#123f3a;box-shadow:0 6px 18px #173b640f}
+body.jz-grade-page .concept-term-big b{font-size:22px;font-weight:1000;line-height:1.4}
+body.jz-grade-page .concept-term-big small{font-size:12.5px;color:#5d6f66;line-height:1.7}
+body.jz-grade-page .concept-term-big:hover{border-color:#8fbf9f;transform:translateY(-2px)}
+body.jz-grade-page .concept-term-big.on{border-color:#17685d;background:#eef4ee}
+body.jz-grade-page .concept-term-pick.small .concept-term-big{min-height:64px;padding:14px 18px;border-width:1.5px}
+body.jz-grade-page .concept-term-pick.small .concept-term-big b{font-size:17px}
+body.jz-grade-page .concept-term-big.soon{opacity:.65}
+@media(max-width:760px){
+ body.jz-grade-page .concept-term-pick{gap:10px}
+ body.jz-grade-page .concept-term-big{min-height:118px;padding:16px 14px;border-radius:16px}
+ body.jz-grade-page .concept-term-big b{font-size:17px}
+ body.jz-grade-page .concept-term-big small{font-size:10.5px}
+ body.jz-grade-page .concept-term-pick.small .concept-term-big{min-height:56px;padding:11px 12px}
+ body.jz-grade-page .concept-term-pick.small .concept-term-big b{font-size:14px}
+}
