@@ -1,0 +1,233 @@
+{
+ "grade": 9,
+ "subject": "التربية الإسلامية",
+ "term": 1,
+ "prefix": "g9-islamic",
+ "note": "Term 1 cartoon illustrations still needed for التربية الإسلامية, grade 9: 19 lessons. 19 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 19,
+ "ready": 19,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g9-islamic-u1-l1",
+   "title": "1-1 المكّي والمدني / علوم القرآن",
+   "unit": 1,
+   "target": "shared/ill/g9-islamic-u1-l1.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g9-islamic-u1-l1.webp",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: An Omani teacher stands beside a large wall map with two winding roads drawn on it, holding two plain blank cards, one green and one blue; a boy at the map points at the longer road while a second boy watches from his desk.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u1-l5",
+   "title": "1-5 صلح الحديبية / سيرة",
+   "unit": 1,
+   "target": "shared/ill/g9-islamic-u1-l5.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g9-islamic-u1-l5.webp",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Two groups of men in traditional Arabian dress meeting in a desert valley, one man pouring water for another, a kneeling camel and a low table between them holding a plain unmarked sheet of paper.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u2-l1",
+   "title": "2-1 التقاء الساكنين (١) / تجويد",
+   "unit": 2,
+   "target": "shared/ill/g9-islamic-u2-l1.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g9-islamic-u2-l1.webp",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A Quran teacher sits beside a boy holding an open plain book, the teacher's hand raised in a stopping gesture as the boy repeats after him; the chart on the wall shows only faint blank shapes.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u2-l3",
+   "title": "2-3 شعب الإيمان / حديث شريف",
+   "unit": 2,
+   "target": "shared/ill/g9-islamic-u2-l3.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g9-islamic-u2-l3.webp",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: رسم توضيحي لدرس شعب الإيمان",
+   "source": "lesson-fc",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u2-l4",
+   "title": "2-4 دعوة نوح عليه السلام / عقيدة",
+   "unit": 2,
+   "target": "shared/ill/g9-islamic-u2-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A wooden boat under construction on dry land, an elderly man with a long white beard shaping a plank with a hand tool, a few helpers carrying timber up a ramp behind him.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u2-l5",
+   "title": "2-5 من مصادر التشريع الإسلامي (١) / فقه",
+   "unit": 2,
+   "target": "shared/ill/g9-islamic-u2-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A scholar at a low desk with two closed plain books stacked before him, one larger and one smaller, pointing to them while two students sit and listen attentively.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u2-l6",
+   "title": "2-6 سمت أهل عمان / قيم وأخلاق",
+   "unit": 2,
+   "target": "shared/ill/g9-islamic-u2-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Three Omani men in clean white dishdasha and kuma walking together along a tidy lane, one of them shaking hands warmly with a schoolboy, a cat sitting by a low wall.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u3-l1",
+   "title": "3-1 التقاء الساكنين (٢) / تجويد",
+   "unit": 3,
+   "target": "shared/ill/g9-islamic-u3-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A circle of students reciting with their teacher in a bright classroom, the teacher's hand raised in a different gesture from the previous lesson, a blank chart on the wall.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u3-l2",
+   "title": "3-2 سورة الحجر (٨٧-٩٩) / تفسير",
+   "unit": 3,
+   "target": "shared/ill/g9-islamic-u3-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A boy holding a lantern walking past ancient stone ruins in a desert valley at dusk, a closed plain book under his arm, the first stars appearing.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u3-l3",
+   "title": "3-3 أكبر الكبائر / حديث شريف",
+   "unit": 3,
+   "target": "shared/ill/g9-islamic-u3-l3.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g9-islamic-u3-l3.webp",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A gathering of men seated in a circle on the floor of a simple room listening intently to a speaker who has risen from leaning on a cushion, every face serious and attentive.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u3-l4",
+   "title": "3-4 من مصادر التشريع الإسلامي (٢) / فقه",
+   "unit": 3,
+   "target": "shared/ill/g9-islamic-u3-l4.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g9-islamic-u3-l4.webp",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Four scholars seated around a low round table with blank sheets, one of them holding up a small balance scale with two plain tokens in its pans, the others leaning in to look.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u3-l5",
+   "title": "3-5 المجلس النبوي / سيرة",
+   "unit": 3,
+   "target": "shared/ill/g9-islamic-u3-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A shaded mosque courtyard where men and a boy sit on the ground in a circle, one man speaking with an open hand, another listening with his hand on his chin, no cushions or raised seats.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u3-l6",
+   "title": "3-6 سماحة المؤمن / قيم وأخلاق",
+   "unit": 3,
+   "target": "shared/ill/g9-islamic-u3-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Two men who had disagreed shaking hands warmly, one offering the other a small plate of dates, a boy watching from the side with a relieved smile.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u4-l1",
+   "title": "4-1 سورة يوسف (٩٤-١٠١) / تفسير",
+   "unit": 4,
+   "target": "shared/ill/g9-islamic-u4-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: An elderly man receiving a folded shirt from a traveller, his face lighting up with hope, a caravan of laden camels behind them on a desert road.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u4-l2",
+   "title": "4-2 المستظلون بظل الله / حديث شريف",
+   "unit": 4,
+   "target": "shared/ill/g9-islamic-u4-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: Seven figures of different ages standing together in the shade of one large tree, bright sunlight on the sand beyond the edge of the shade, a boy among them holding a small water jug.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u4-l3",
+   "title": "4-3 دعوة إبراهيم / عقيدة",
+   "unit": 4,
+   "target": "shared/ill/g9-islamic-u4-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A young man gesturing calmly with an open hand toward a row of plain stone shapes in a dusty courtyard, an older man turning away angrily with his cloak pulled tight.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u4-l4",
+   "title": "4-4 الأيمان / فقه",
+   "unit": 4,
+   "target": "shared/ill/g9-islamic-u4-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A man raising his right hand in a solemn oath before two seated witnesses in a plain room, a judge's low table and a sealed plain envelope in front of him.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u4-l5",
+   "title": "4-5 القعقاع بن عمرو / سيرة",
+   "unit": 4,
+   "target": "shared/ill/g9-islamic-u4-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: An Arab horseman in simple armour at the head of a column of riders on a desert plain, a plain banner with no writing held high behind him, dust rising from the hooves.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-islamic-u4-l6",
+   "title": "4-6 النزاهة / قيم وأخلاق",
+   "unit": 4,
+   "target": "shared/ill/g9-islamic-u4-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school Islamic studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Nothing religiously ambiguous: no depiction of a prophet, of God, or of anything being worshipped, and no sacred text visible; show the setting or the idea only. Scene: A clerk at a desk handing a small purse of coins back to its owner, a sealed plain envelope and a balance scale beside him, his expression honest and steady.",
+   "source": "doc-scene",
+   "review": false,
+   "fc_present": true
+  }
+ ]
+}
