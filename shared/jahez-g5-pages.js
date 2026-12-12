@@ -52,6 +52,22 @@
  if(page==='subject.html'){
   var units=LP.unitsOf(5,subject,term),rows=app.querySelectorAll('.lp-list .lp-row');
   Array.prototype.forEach.call(rows,function(row,i){if(units[i])addImage(row,Preview.firstImage(subject,units[i]));});
+  function addPastExamsEntry(){
+   var hasPastExams=Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===5&&r[3]===subject;});
+   var archive=document.createElement(hasPastExams?'a':'div');
+   archive.className='lp-row g5-past-exams-entry';
+   if(hasPastExams)archive.href='./past-exams.html#p/5///'+encodeURIComponent(subject);
+   archive.innerHTML='<span class="g5-past-exams-icon" aria-hidden="true">▤</span><span class="g5-past-exams-copy"><span class="t">الاختبارات السابقة</span><span class="p">'+(hasPastExams?'السنة والفصل والنماذج المتاحة':'لا توجد اختبارات سابقة لهذه المادة بعد')+'</span></span>';
+   var list=app.querySelector('.lp-list');
+   if(list&&list.parentNode)list.parentNode.insertBefore(archive,list.nextSibling);
+  }
+  if(Array.isArray(window.ZAW))addPastExamsEntry();
+  else{
+   var archiveIndex=document.createElement('script');
+   archiveIndex.src='./shared/zaw.js';
+   archiveIndex.onload=addPastExamsEntry;
+   document.head.appendChild(archiveIndex);
+  }
  }
  if(page==='unit.html'){
   var units=LP.unitsOf(5,subject,term),unit=units.filter(function(x){return +x.u===unitNo;})[0]||units[0];
