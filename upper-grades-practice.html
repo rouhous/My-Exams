@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174d3b">
+<title>Upper Grades · Exam Practice | جاهز للاختبارات</title>
+<style>
+:root{--green:#184d3c;--gold:#ac893d;--bg:#f3f6f2;--ink:#18342d;--line:#d6dfd9}
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);margin:0}
+header{background:linear-gradient(120deg,#184d3c,#236f52);color:#fff;padding:20px max(15px,calc((100% - 1000px)/2))}
+header a{color:#ffedb1}h1{font-size:clamp(24px,4vw,33px);margin:8px 0}
+main{max-width:1000px;margin:auto;padding:16px 14px 60px}
+.box,.part{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;margin:15px 0}
+.warning{border-left:5px solid var(--gold);background:#fffbef}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;align-items:end}
+label{display:block;font-weight:650}select,input[type=text],textarea,button{font:inherit}
+select,input[type=text],textarea{width:100%;border:1px solid #afc8bc;border-radius:9px;padding:9px;margin-top:4px}
+button{border:0;border-radius:10px;padding:11px 17px;cursor:pointer;background:var(--green);color:white;font-weight:700}
+button.secondary{background:#e9f0e9;color:var(--green);border:1px solid #cadacc}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+small,.meta{color:#5d736b}.red{color:#8b361e}
+#timer{font-variant-numeric:tabular-nums;font-weight:bold}
+#paper{display:none}#paper.active{display:block}
+.part h2{border-bottom:2px solid #d6bd7d;padding-bottom:8px;margin:0 0 6px}
+.passage{white-space:pre-wrap;line-height:1.75;background:#f7faf7;border:1px solid #e0e8e1;border-radius:10px;padding:14px;margin:12px 0}
+.question{border-top:1px solid #e6ece8;padding:12px 0}.question label{font-weight:400;padding:4px 8px;border-radius:6px}
+.question input[type=radio]{margin-right:7px}.qstem{font-weight:650}
+textarea{min-height:160px;resize:vertical}summary{color:#185d47;cursor:pointer}
+.chart{width:100%;border-collapse:collapse;margin:12px 0}.chart td,.chart th{border:1px solid #d5e2da;padding:7px;text-align:left}
+#result{background:#f6f9ed;border-radius:10px;padding:14px;display:none}
+@media print{header,.controls,.actions,.warning,#result,.script,button{display:none!important}body{background:white}.box,.part{border:0;padding:4px;break-inside:avoid}.passage{border:0}}
+</style>
+<link rel="stylesheet" href="./shared/exam-tools.css?v=3"><script src="./shared/short-answer-marking.js"></script><script id="short-answer-critical">
+/* English short answer marking for My Exams.
+   Accept the expected answer as a complete contiguous phrase, with up to four
+   words above the question's stated maximum. This checks text, not meaning. */
+(function(g){
+"use strict";
+var NUM={zero:[0,"u"],one:[1,"u"],two:[2,"u"],three:[3,"u"],four:[4,"u"],five:[5,"u"],six:[6,"u"],seven:[7,"u"],eight:[8,"u"],nine:[9,"u"],ten:[10,"u"],eleven:[11,"u"],twelve:[12,"u"],thirteen:[13,"u"],fourteen:[14,"u"],fifteen:[15,"u"],sixteen:[16,"u"],seventeen:[17,"u"],eighteen:[18,"u"],nineteen:[19,"u"],twenty:[20,"t"],thirty:[30,"t"],forty:[40,"t"],fifty:[50,"t"],sixty:[60,"t"],seventy:[70,"t"],eighty:[80,"t"],ninety:[90,"t"],hundred:[100,"h"],thousand:[1000,"k"]};
+/* Number words become digits (thirty-three -> 33, two thousand -> 2000) so "eight" and "8" match. */
+function numbers(tokens){
+ const out=[];let total=0,cur=0,last="",on=false;
+ const flush=()=>{if(on)out.push(String(total+cur));total=0;cur=0;last="";on=false;};
+ for(const t of tokens){
+  const n=NUM[t];
+  if(!n){flush();out.push(t);continue;}
+  const v=n[0],k=n[1];
+  const ok=!on||(k==="u"&&(last==="t"||last==="h"||last==="k"))||(k==="t"&&(last==="h"||last==="k"))||(k==="h"&&(last==="u"||last==="t"))||(k==="k"&&last!=="k");
+  if(!ok)flush();
+  if(k==="u"||k==="t")cur+=v;
+  else if(k==="h")cur=(cur||1)*100;
+  else{total+=(cur||1)*1000;cur=0;}
+  last=k;on=true;
+ }
+ flush();return out;
+}
+function rawWords(value){
+ return String(value==null?"":value)
+ .normalize("NFKC").toLowerCase().replace(/[\u2019\u2018]/g,"'")
+ .replace(/(\d),(?=\d{3}\b)/g,"$1")
+ .replace(/\b(\d+)\s*[-\u2013]\s*(\d+)\b/g,"$1 $2")
+ .replace(/[^\p{L}\p{N}]+/gu," ").trim().split(/\s+/).filter(Boolean);
+}
+function words(value){return numbers(rawWords(value));}
+/* Sound-based spelling tolerance: a typed word is read as the expected word when it sounds like it
+   (same consonant skeleton, similar number of vowel groups) or is a simple slip (swapped or doubled letters).
+   The expected word must have 4+ letters. Real words that appear elsewhere in the question or text are not changed. */
+function phon(w,thS,gS){
+ let s=String(w).toLowerCase().replace(/[^a-z]/g,"");
+ if(!s)return "";
+ s=s.replace(/^sch(?=[aeiou])/,"sk").replace(/^kn/,"n").replace(/^wr/,"r").replace(/^wh/,"w").replace(/^ps/,"s");
+ s=s.replace(/ng$/,"n").replace(/mb$/,"m").replace(/ture$/,"cher").replace(/[st]ion/g,"shon").replace(/([a-z])dge$|([a-z])ge$/,"$1$2j");
+ if(s.length>3)s=s.replace(/([^aeiouy])e$/,"$1");
+  s=s.replace(/tsh|tch|sh|ch/g,"1").replace(/ph/g,"f").replace(/th/g,thS?"s":"t").replace(/ck/g,"k").replace(/gh/g,"").replace(/qu/g,"kw").replace(/x/g,"ks").replace(/c(?=[eiy])/g,"s").replace(/g(?=[eiy])/g,gS?"s":"g").replace(/j/g,"1");
+ const M={"1":"S",s:"S",z:"S",p:"P",b:"P",t:"T",d:"T",k:"K",g:"K",c:"K",q:"K",f:"P",v:"P",m:"M",n:"N",l:"L",r:"R"};
+ let out="";
+ for(let i=0;i<s.length;i++){
+  const c=s[i];let k;
+  if(M[c])k=M[c];
+  else if(c==="h")k=i===0?"H":"";
+  else if(c==="w")k=(i===0&&/[aeiouy]/.test(s[i+1]||""))?"W":"V";
+  else k="V";
+  if(k&&out[out.length-1]!==k)out+=k;
+ }
+ return out;
+}
+function keys(u){
+ const out=[phon(u)];
+ if(/th/.test(u))out.push(phon(u,true,false));
+ if(/g[eiy]/.test(u)){out.push(phon(u,false,true));if(/th/.test(u))out.push(phon(u,true,true));}
+ return out;
+}
+var BLK={};[["steam","stream"],["fiend","friend"],["pitcher","picture"],["hostel","hospital"],["mounting","mountain"]].forEach(function(p){BLK[p[0]+"|"+p[1]]=1;BLK[p[1]+"|"+p[0]]=1;});
+function soundsLike(t,u){
+ if(t===u)return true;
+ if(BLK[t+"|"+u])return false;
+ if(t.length<2||u.length<3||!/^[a-z]+$/.test(t)||!/^[a-z]+$/.test(u))return false;
+ const sq=x=>x.replace(/(.)\1+/g,"$1");
+ if(u.length>=4){
+  if(sq(t)===sq(u))return true;
+  if(t.length===u.length&&t.split("").sort().join("")===u.split("").sort().join("")){let d=0;for(let i=0;i<t.length;i++)if(t[i]!==u[i])d++;if(d<=2)return true;}
+ }
+ const a=phon(t),ca=a.replace(/V/g,""),va=(a.match(/V/g)||[]).length;
+ /* Consonants decide, vowels are flexible: the same consonants in the same order count as the same word,
+    even when the vowels are wrong, missing, or the word is written with consonants only. */
+ for(const b of keys(u)){
+  const cb=b.replace(/V/g,"");
+  if(ca&&ca===cb){
+   if(ca.length>1)return true;
+   if(t.length>=3&&va===(b.match(/V/g)||[]).length)return true;
+  }
+  /* Long word (6+ letters): one consonant may be missing when it sits next to another consonant (libary, febuary, ficher). */
+  if(u.length>=6&&t.length>=4&&cb.length>=4&&ca.length===cb.length-1){
+   for(let i=0;i<b.length;i++){
+    if(b[i]==="V")continue;
+    if(!((i>0&&b[i-1]!=="V")||(i<b.length-1&&b[i+1]!=="V")))continue;
+    if((b.slice(0,i)+b.slice(i+1)).replace(/V/g,"")===ca)return true;
+   }
+  }
+ }
+ return false;
+}
+const DIG={0:"zero",1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight",9:"nine",10:"ten",11:"eleven",12:"twelve",13:"thirteen",14:"fourteen",15:"fifteen",16:"sixteen",17:"seventeen",18:"eighteen",19:"nineteen",20:"twenty",30:"thirty",40:"forty",50:"fifty",60:"sixty",70:"seventy",80:"eighty",90:"ninety",100:"hundred",1000:"thousand"};
+function contextWords(q){
+ const set=new Set(),add=x=>{if(typeof x==="string")rawWords(x).forEach(w=>set.add(w));else if(Array.isArray(x))x.forEach(add);};
+ if(q){add(q.stem);add(q.options);add(q.choices);add(q.script);add(q.transcript);add(q.passage);if(q.source){add(q.source.passage);add(q.source.script);add(q.source.transcript);}}
+ return set;
+}
+function repair(typedRaw,targetRaw,ctx){
+ const names=targetRaw.map(u=>/^\d+$/.test(u)&&DIG[Number(u)]?DIG[Number(u)]:u);
+ return typedRaw.map(t=>{
+  if(names.includes(t)||targetRaw.includes(t))return t;
+  for(const u of names){
+   /* A word that is in the item text counts as a different word, unless the expected word is in the text too (the text supports the answer). */
+   if(ctx.has(t)&&!ctx.has(u))continue;
+   if(soundsLike(t,u))return u;
+  }
+  return t;
+ });
+}
+function evaluate(value,question){
+ const typedRaw=rawWords(value),typed=numbers(typedRaw),limit=Number(question&&question.maxWords);
+ const maxWords=Number.isFinite(limit)&&limit>0?Math.floor(limit):4;
+ /* A typed answer is accepted when it contains the expected answer and has at most 8 words in total. */
+ const permitted=Math.max(8,maxWords+4);
+ const variants=[...(Array.isArray(question&&question.answers)?question.answers:[]),question&&question.answer]
+   .filter(x=>typeof x==="string"&&x.trim()).flatMap(x=>x.split(/\s+(?:\/|\bor\b)\s+/i));
+ const reference=variants.length?variants[0]:"";
+ if(!typed.length)return {correct:false,reason:"empty",wordCount:0,maxWords,permitted,reference};
+ if(typed.length>permitted)return {correct:false,reason:"too-long",wordCount:typed.length,maxWords,permitted,reference};
+ const ctx=contextWords(question);
+ for(const v of variants){
+  const targetRaw=rawWords(v),target=numbers(targetRaw);
+  if(!target.length)continue;
+  const t2=numbers(repair(typedRaw,targetRaw,ctx));
+  for(let i=0;i<=t2.length-target.length;i++){
+   if(target.every((word,j)=>t2[i+j]===word)){
+    return {correct:true,reason:"matched",wordCount:typed.length,maxWords,permitted,reference};
+   }
+  }
+ }
+ return {correct:false,reason:variants.length?"no-match":"manual",wordCount:typed.length,maxWords,permitted,reference};
+}
+g.MyExamsShortAnswers={evaluate,words};
+})(window);
+
+</script><script src="./shared/data-charts.js?v=1"></script><script src="shared/learning-feedback.js?v=8"></script><link rel="stylesheet" href="shared/assessment-theme.css?v=30"><script src="./shared/mixed-exam-links.js" data-exam-source="upper" defer></script><link rel="stylesheet" href="shared/reading-split.css?v=5"><link rel="stylesheet" href="shared/exam-pages.css?v=3"><script defer src="shared/reading-split.js?v=3"></script><script defer src="shared/exam-pages.js?v=4" data-host="questions" data-reset="reset"></script></head>
+<body data-study-tools="compact">
+<header><a href="./index.html">← جاهز للاختبارات</a><h1>Grades 11–12 · English Skills & Exams</h1><div>Full exams · random exams · individual skills</div></header>
+<main>
+
+<section class="box" id="setup">
+<div class="controls">
+<label>Track<select id="track"><option value="11-elective">Grade 11 Elective</option><option value="12-core">Grade 12 Core</option><option value="12-elective" selected>Grade 12 Elective</option></select></label>
+<label>Mode<select id="mode"><option value="full">Fixed full exam · timed</option><option value="random">Comprehensive random · timed</option><option value="skill">Single skill · untimed</option></select></label>
+<label id="modelWrap">الاختبار<select id="model"></select></label>
+<label id="skillWrap" hidden>Skill<select id="skill"></select></label>
+</div><p class="meta" id="scope"></p><div class="row actions"><button id="start" disabled>Start practice</button><span class="meta" id="loadState" role="status">Loading exams…</span></div>
+</section>
+<section id="paper">
+<div class="box"><div class="row"><div><h2 id="paperTitle"></h2><p class="meta" id="paperMeta"></p></div><div id="timer" aria-live="polite"></div></div></div>
+<div id="questions"></div><div class="box actions row"><button id="submit">Finish & review objective answers</button><button id="print" class="secondary" type="button">Print</button><button id="reset" class="secondary" type="button">New paper</button></div>
+<div id="result" aria-live="polite"></div>
+</section>
+</main>
+<script>
+(function(){
+'use strict';
+var bank=null,verifiedAudio={},active=[],started=0,seconds=0,timerId=0,submitted=false;
+var $=function(id){return document.getElementById(id)};
+var keys=['11-elective','12-core','12-elective'];
+var deepLink=new URLSearchParams(location.search);
+var requestedTrack=deepLink.get('track'),requestedMode=deepLink.get('mode'),requestedSkill=deepLink.get('skill'),requestedModel=deepLink.get('model');
+if(keys.includes(requestedTrack)){
+ $('track').value=requestedTrack;
+ $('track').closest('label').hidden=true;
+ const back=document.querySelector('header a');
+ back.href=requestedTrack.startsWith('11')?'./grade-skills.html?grade=11&track=elective':'./grade12-skills.html?track='+requestedTrack;
+ back.textContent='← اختبارات المسار';
+}
+if(['skill','full','random'].includes(requestedMode))$('mode').value=requestedMode;
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}return a}
+function title(k){return {'lst1':'Listening 1','lst2':'Listening 2','grammar':'Grammar','vocabulary':'Vocabulary','grm':'Grammar','vcb':'Vocabulary','rdg1':'Reading 1','rdg2':'Reading 2','rdg3':'Reading 3','wrt1':'Writing 1','wrt2':'Writing 2'}[k]||k}
+function sourceModels(){return (bank[$('track').value]||[])}
+function sourcePart(model,key){return (model.parts||[]).find(function(p){return p.key===key})}
+function examName(model) {
+ return {E:'اختبار شامل',F:'اختبار شامل إضافي'}[model.id] || model.theme || 'مراجعة عامة';
+}
+function rebuild(){
+if(!bank)return;
+var m=sourceModels(),mode=$('mode').value,old=$('model').value,oldSkill=$('skill').value;
+$('model').innerHTML=m.map(function(x){return '<option value="'+esc(x.id)+'">'+esc(examName(x))+'</option>'}).join('');
+if(m.some(function(x){return x.id===old}))$('model').value=old;
+$('skill').innerHTML=(m[0].parts||[]).map(function(p){return '<option value="'+esc(p.key)+'">'+esc(title(p.key))+'</option>'}).join('');
+if((m[0].parts||[]).some(function(p){return p.key===oldSkill}))$('skill').value=oldSkill;
+$('modelWrap').hidden=(mode==='random');$('skillWrap').hidden=(mode!=='skill');
+var t=$('track').value;var n=t.startsWith('11')?150:180,marks=t==='12-core'?70:(t==='12-elective'?70:60);
+$('scope').textContent='Semester 1 · '+n+' minutes / '+marks+' paper marks · Models A–D are themed. E–F are mixed practice.';
+}
+function addQuestion(q,i){
+var out='<div class="question" data-question="'+i+'"><div class="qstem">'+(i+1)+'. '+esc(q.stem||'')+'</div>';
+if(Array.isArray(q.options)){
+out+=q.options.map(function(opt,j){return '<label><input type="radio" name="answer'+i+'" value="'+j+'"> '+esc(opt)+'</label>'}).join('');
+}else out+='<input type="text" name="answer'+i+'" autocomplete="off" aria-label="'+esc(q.stem||'Short answer')+'">';
+return out+'</div>';
+}
+function build(){
+if(!bank)return;
+clearInterval(timerId);submitted=false;active=[];
+var tr=$('track').value,mode=$('mode').value,m=sourceModels(),pick=m.find(function(x){return x.id===$('model').value})||m[0],parts=pick.parts||[];
+if(mode==='random'){
+var base=m.filter(function(x){return 'ABCD'.includes(x.id)}),ids=shuffle(base);
+parts=(base[0].parts||[]).map(function(p,i){var sm=ids[i%ids.length],sp=sourcePart(sm,p.key);return {part:sp,model:sm}})
+}else if(mode==='skill'){
+var k=$('skill').value;parts=[{part:sourcePart(pick,k),model:pick}];
+}else parts=parts.map(function(p){return {part:p,model:pick}});
+var qindex=0,out='';
+parts.forEach(function(item){
+var p=item.part,src=item.model;if(!p)return;
+var teacher=/^lst/.test(p.key);
+out+='<section class="part"'+(p.key.startsWith('rdg')?' data-reading':'')+'><h2>'+esc(title(p.key))+' · '+esc(p.marks)+' marks</h2>';
+out+='<p class="meta">Topic: '+esc(src.theme||'mixed')+' · '+esc(p.title||'')+'</p>';
+if(teacher){var url=verifiedAudio[tr+'|'+src.id+'|'+p.key];out+='<p class="red">'+(url?'Listen to the recording. The passage is played twice.':'Audio unavailable. For supervised practice, ask your teacher to read the script twice.')+'</p>'+(url?'<audio controls preload="metadata" src="'+esc(url)+'"></audio>':'')+'<details class="script"><summary>Teacher listening script (open only for supervised practice)</summary><div class="passage">'+esc((typeof p.script==='string'?p.script:p.passage)||'Script not available')+'</div></details>';}
+else if(p.passage)out+='<div class="passage">'+esc(p.passage)+'</div>';
+if(p.chart&&window.MyExamsCharts)out+=window.MyExamsCharts.render(p.chart);
+if(p.prompt)out+='<p class="qstem">'+esc(p.prompt)+'</p>';
+if(p.questions&&p.questions.length){
+p.questions.forEach(function(q){active.push({part:p,model:src,q:q,index:qindex});out+=addQuestion(q,qindex++);});
+}else if(/^wrt/.test(p.key))out+='<label>Write your response<textarea data-writing="'+esc(p.key)+'" placeholder="Write your response here."></textarea></label>';
+out+='</section>';
+});
+$('questions').innerHTML=out;
+$('paperTitle').textContent=mode==='random'?'Comprehensive randomized paper':mode==='skill'?'Individual skill practice':examName(pick);
+var markSum=parts.reduce(function(s,x){return s+(x.part?Number(x.part.marks):0)},0);
+$('paperMeta').textContent=tr+' · '+(mode==='skill'?'Untimed':(tr.startsWith('11')?'150':'180')+' minutes')+' · '+markSum+' total paper marks';
+$('setup').hidden=true;$('paper').className='active';$('result').style.display='none';$('start').disabled=true;['track','mode','model','skill'].forEach(function(id){$(id).disabled=true});
+seconds=mode==='skill'?0:(tr.startsWith('11')?150:180)*60;started=Date.now();
+if(seconds){tick();timerId=setInterval(tick,1000)}else $('timer').textContent='No time limit';
+$('paper').scrollIntoView({behavior:'smooth'});
+}
+function tick(){
+if(submitted)return;var left=Math.max(0,seconds-Math.floor((Date.now()-started)/1000));$('timer').textContent='Time left '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+if(left===0){clearInterval(timerId);grade(true)}
+}
+function grade(expired){
+if(submitted)return;submitted=true;clearInterval(timerId);$('submit').disabled=true;
+var auto=0,correct=0,unanswered=0,manual=0,details=[];
+active.forEach(function(a){var q=a.q,inp=document.querySelector('input[name="answer'+a.index+'"]:checked')||document.querySelector('input[type=text][name="answer'+a.index+'"]');var val=inp?inp.value.trim():'';if(!val)unanswered++;
+if(Array.isArray(q.options)&&Number.isInteger(q.answer)){
+auto++;if(val!==''&&Number(val)===q.answer){correct++}
+else details.push(title(a.part.key)+' Q'+(a.index+1)+': '+esc(q.options[q.answer]||'Reference required'));
+}else{
+ var result=window.MyExamsShortAnswers.evaluate(val,q);
+ if(result.reason==='manual'){manual++;details.push(title(a.part.key)+' Q'+(a.index+1)+': teacher review required')}
+ else{auto++;if(result.correct)correct++;details.push((result.correct?'✓ Correct: ':'✗ Incorrect: ')+title(a.part.key)+' Q'+(a.index+1)+(result.correct?'':'; expected: '+esc(result.reference))+(result.reason==='too-long'?'; maximum '+result.permitted+' words':''))}
+}
+ const card=document.querySelector('#questions .question[data-question="'+a.index+'"]');
+ if(card){
+   const isChoice=Array.isArray(q.options)&&Number.isInteger(q.answer);
+   const passed=isChoice?(val!==''&&Number(val)===q.answer):window.MyExamsShortAnswers.evaluate(val,q).correct;
+   card.querySelectorAll('.mex-fb').forEach(el=>el.remove());
+   if($('mode').value==='skill'&&window.MyExamsLearning)card.insertAdjacentHTML('beforeend',window.MyExamsLearning.feedback(q,{skill:a.part.key,passage:a.part.passage,script:a.part.script},passed));
+ }
+});
+var writing=document.querySelectorAll('textarea[data-writing]').length;
+var box=$('result');box.style.display='block';box.innerHTML=$('mode').value==='skill'?'<h2>Practice review</h2><p><strong>'+correct+' / '+auto+'</strong> objective answers correct.</p><details><summary>Review answers</summary><ul>'+details.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></details>':'<h2>Result</h2><p><strong>'+correct+' / '+auto+'</strong></p>';
+box.scrollIntoView({behavior:'smooth'});
+}
+$('track').addEventListener('change',rebuild);$('mode').addEventListener('change',rebuild);
+$('start').addEventListener('click',function(){$('submit').disabled=false;build()});
+$('submit').addEventListener('click',function(){grade(false)});
+$('print').addEventListener('click',function(){window.print()});
+$('reset').addEventListener('click',function(){clearInterval(timerId);$('setup').hidden=false;$('paper').className='';$('start').disabled=false;['track','mode','model','skill'].forEach(function(id){$(id).disabled=false});rebuild();window.scrollTo({top:0,behavior:'smooth'})});
+Promise.all([
+ fetch('./higher_grades_corrected.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error('bank HTTP '+r.status);return r.json()}),
+ ...keys.map(function(k){return fetch('./upper-audio/'+k+'/manifest.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})})
+]).then(async function(got){
+ bank=got[0];keys.forEach(function(k){if(!Array.isArray(bank[k])||bank[k].length<4)throw Error('Missing models for '+k)});
+ if(crypto.subtle)for(var t=0;t<keys.length;t++){
+   var track=keys[t],manifest=got[t+1];if(!manifest)continue;
+   for(const m of bank[track])for(const part of m.parts){
+     if(!/^lst/.test(part.key))continue;
+     var entry=manifest[m.id+'-'+part.key],txt=((typeof part.script==='string'?part.script:part.passage)||'').trim();
+     if(!entry||!/^[a-f]\d*-(?:lst1|lst2)\.mp3$/.test(entry.mp3))continue;
+     var h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt)))).map(function(b){return b.toString(16).padStart(2,'0')}).join('');
+     if(entry.passageSha256===h)verifiedAudio[track+'|'+m.id+'|'+part.key]='./upper-audio/'+track+'/'+entry.mp3;
+   }
+ }
+ rebuild();
+ if((sourceModels()[0]?.parts||[]).some(p=>p.key===requestedSkill))$('skill').value=requestedSkill;
+ if(sourceModels().some(m=>m.id===requestedModel))$('model').value=requestedModel;
+ rebuild();
+ $('loadState').textContent='Choose a model and start.';
+ $('start').disabled=false;
+ if(deepLink.get('open')==='1'&&keys.includes(requestedTrack)&&(
+   ['full','random'].includes(requestedMode)||requestedMode==='skill'&&[...$('skill').options].some(option=>option.value===requestedSkill)
+ ))$('start').click();
+}).catch(function(e){$('loadState').textContent='Bank unavailable: '+e.message;$('start').disabled=true});
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(function(){});
+})();
+</script>
+<script defer src="./shared/exam-tools.js?v=3"></script><footer style="text-align:center;background:#06442f;color:white;padding:12px;font:13px system-ui,Tahoma,sans-serif;margin-top:30px">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer></body></html>
