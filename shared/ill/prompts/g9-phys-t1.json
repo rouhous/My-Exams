@@ -1,0 +1,260 @@
+{
+ "grade": 9,
+ "subject": "الفيزياء",
+ "term": 1,
+ "prefix": "g9-phys",
+ "note": "Term 1 cartoon illustrations still needed for الفيزياء, grade 9: 22 lessons. 22 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 22,
+ "ready": 22,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g9-phys-u1-l1",
+   "title": "1-1 أهميّة القياس",
+   "unit": 1,
+   "target": "shared/ill/g9-phys-u1-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a satellite in orbit above the Earth sending radio waves down to a hand holding a phone that shows a location pin on a map, with an atomic clock standing on a lab bench beside the hand",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u1-l2",
+   "title": "1-2 قياس الطول والحجم",
+   "unit": 1,
+   "target": "shared/ill/g9-phys-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a metric ruler laid along a straight piece of wire, and beside it a tall graduated cylinder half filled with water where a small stone is being lowered on a string and the water level has risen",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u1-l3",
+   "title": "1-3 قياس الزمن",
+   "unit": 1,
+   "target": "shared/ill/g9-phys-u1-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a pendulum hanging from a stand, drawn twice at its two extreme positions with a curved arrow between them, and a digital stopwatch beside the stand",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u2-l1",
+   "title": "1-2 فهم السرعة",
+   "unit": 2,
+   "target": "shared/ill/g9-phys-u2-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a cyclist riding along a straight road between a start post and a finish post, with a stopwatch hanging above the road",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u2-l2",
+   "title": "2-2 التمثيل البياني (المسافة/الزمن)",
+   "unit": 2,
+   "target": "shared/ill/g9-phys-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a distance-time graph on a grid: one straight sloped line rising across the grid with a right-angled slope triangle drawn under it, one dotted horizontal line, and axes without any labels",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u2-l3",
+   "title": "3-2 فهم التسارع",
+   "unit": 2,
+   "target": "shared/ill/g9-phys-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a speed-time graph on a grid: a straight line climbing from the origin then flattening into a horizontal line, with the area under the line shaded in a light colour",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u2-l4",
+   "title": "4-2 حساب السرعة والتسارع",
+   "unit": 2,
+   "target": "shared/ill/g9-phys-u2-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a passenger airplane speeding along a runway with two arrows over it, one short arrow at the front of the runway and one long arrow near the nose of the plane",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u3-l1",
+   "title": "1-3 الكتلة والوزن والجاذبية",
+   "unit": 3,
+   "target": "shared/ill/g9-phys-u3-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a balance scale on Earth holding a stone on one pan, and the same balance scale on the Moon drawn smaller with the same stone but the pan tilted less",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u4-l1",
+   "title": "1-4 الكثافة",
+   "unit": 4,
+   "target": "shared/ill/g9-phys-u4-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: two cubes of exactly the same size on the two pans of a balance, the left cube drawn as wood grain and the right cube as heavy metal, the metal side lower, and a graduated cylinder beside the balance with a stone sunk in the water",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u5-l1",
+   "title": "1-5 حالات المادة",
+   "unit": 5,
+   "target": "shared/ill/g9-phys-u5-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: three containers side by side: an ice cube on a saucer, water in a glass, and a kettle with steam rising from its spout, with a small flame under the kettle",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u5-l2",
+   "title": "2-5 نموذج الحركة الجزيئية البسيطة للمادة",
+   "unit": 5,
+   "target": "shared/ill/g9-phys-u5-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: three square panels side by side: tightly packed particles in neat rows, particles touching but sliding past each other, and sparse particles spread far apart with motion arrows",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u5-l3",
+   "title": "3-5 القوى والنظرية الحركية الجزيئية البسيطة للمادة",
+   "unit": 5,
+   "target": "shared/ill/g9-phys-u5-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a drop of water seen under a magnifying glass with large pollen grains inside it and small water particles bouncing into them, with random zig-zag arrows showing the pollen paths",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u5-l4",
+   "title": "4-5 المواد الغازية ونموذج الحركة الجزيئية البسيطة للمادة",
+   "unit": 5,
+   "target": "shared/ill/g9-phys-u5-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a closed round container filled with gas particles drawn as small balls, several of them hitting the walls with short impact arrows",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u6-l1",
+   "title": "1-6 التمدد الحراري",
+   "unit": 6,
+   "target": "shared/ill/g9-phys-u6-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a metal rod held over a flame with a lengthening arrow at its free end, and beside it a two-layer metal strip bending away from the flame",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u7-l1",
+   "title": "1-7 درجة الحرارة وموازين الحرارة",
+   "unit": 7,
+   "target": "shared/ill/g9-phys-u7-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a glass thermometer standing in a hot cup with the liquid column risen high, and a hand holding a clinical thermometer with a magnified scale",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u7-l2",
+   "title": "2-7 تصميم ميزان حرارة",
+   "unit": 7,
+   "target": "shared/ill/g9-phys-u7-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a glass thermometer lying against a ruler whose marks are evenly spaced, with two fixed marks highlighted at the two ends of the scale",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u8-l1",
+   "title": "1-8 التغيّرات في الطاقة",
+   "unit": 8,
+   "target": "shared/ill/g9-phys-u8-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: one scene with five energy sources arranged around a circle: a ball rolling, a compressed spring, a battery, a bright sun, and water held behind a dam",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u8-l2",
+   "title": "2-8 تطبيقات على تغيّرات الطاقة",
+   "unit": 8,
+   "target": "shared/ill/g9-phys-u8-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a battery connected by a wire to a glowing lamp with an energy arrow passing through, and beside it the sun sending rays down to a small house on the Earth",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u8-l3",
+   "title": "3-8 حفظ الطاقة",
+   "unit": 8,
+   "target": "shared/ill/g9-phys-u8-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a balance with a ball at the top of a curved ramp on one side and the same ball at the bottom on the other side with small motion and heat marks",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u8-l4",
+   "title": "4-8 حسابات الطاقة",
+   "unit": 8,
+   "target": "shared/ill/g9-phys-u8-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: a heavy box being lifted from the floor onto a high shelf, and beside it a truck moving along a road with speed marks behind it",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u8-l5",
+   "title": "5-8 القدرة",
+   "unit": 8,
+   "target": "shared/ill/g9-phys-u8-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: two people lifting the same heavy box, one lifting it quickly and one slowly, with a stopwatch drawn above each of them",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g9-phys-u8-l6",
+   "title": "6-8 حساب القدرة",
+   "unit": 8,
+   "target": "shared/ill/g9-phys-u8-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school physics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 14-year-olds. Scene: the back label of a household appliance with three blank round dials, and beside it an electricity meter with a spinning disc",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  }
+ ]
+}
