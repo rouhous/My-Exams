@@ -46,7 +46,7 @@ function draw(){
   h+='</div>';
  } else if(!q.t){
   var S=SUBJ[q.s];
-  h+='<a class="back2" href="?">‹ كل المواد</a><h2 class="sec-t">'+q.s+' · الفصلان</h2><div class="cgrid">';
+  h+='<h2 class="sec-t">'+q.s+' · الفصلان</h2><div class="cgrid">';
   (S?S.terms:[]).forEach(function(t){
    var href=t.href?t.href:('?s='+encodeURIComponent(q.s)+'&t='+t.t);
    h+='<a href="'+href+'"><img loading="lazy" src="'+t.cover+'" alt="غلاف الكتاب"><b>الفصل '+(t.t===1?'الأول':'الثاني')+'</b></a>';
