@@ -209,25 +209,25 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g12-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
 
-/* ===== g12-biology-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+/* ===== g12-bio-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
 @media print{
-  body.pid-g12-biology-comp-t1 .cvmarks th,body.pid-g12-biology-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
-  body.pid-g12-biology-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
-  body.pid-g12-biology-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g12-bio-comp-t1 .cvmarks th,body.pid-g12-bio-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-bio-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-bio-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
 
-/* ===== g12-chemistry-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+/* ===== g12-chem-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
 @media print{
-  body.pid-g12-chemistry-comp-t1 .cvmarks th,body.pid-g12-chemistry-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
-  body.pid-g12-chemistry-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
-  body.pid-g12-chemistry-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g12-chem-comp-t1 .cvmarks th,body.pid-g12-chem-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-chem-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-chem-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
 
-/* ===== g12-physics-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+/* ===== g12-phys-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
 @media print{
-  body.pid-g12-physics-comp-t1 .cvmarks th,body.pid-g12-physics-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
-  body.pid-g12-physics-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
-  body.pid-g12-physics-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g12-phys-comp-t1 .cvmarks th,body.pid-g12-phys-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-phys-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-phys-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
 
 /* ===== g12-mathadv-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
@@ -237,11 +237,11 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g12-mathadv-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
 
-/* ===== g12-mathbasic-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+/* ===== g12-math-basic-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
 @media print{
-  body.pid-g12-mathbasic-comp-t1 .cvmarks th,body.pid-g12-mathbasic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
-  body.pid-g12-mathbasic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
-  body.pid-g12-mathbasic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g12-math-basic-comp-t1 .cvmarks th,body.pid-g12-math-basic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-math-basic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-math-basic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
 }
 
 /* ===== Arabic comprehensive papers: keep the cover marks table inside page one (scoped to each paper only) ===== */
