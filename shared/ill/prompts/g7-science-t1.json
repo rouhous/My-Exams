@@ -1,0 +1,229 @@
+{
+ "grade": 7,
+ "subject": "العلوم",
+ "term": 1,
+ "prefix": "g7-science",
+ "note": "Term 1 cartoon illustrations still needed for العلوم, grade 7: 19 lessons. 19 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 19,
+ "ready": 19,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g7-science-u1-l2",
+   "title": "1-2 الأزهار",
+   "unit": 1,
+   "target": "shared/ill/g7-science-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a large cut-away flower standing upright, showing petals, sepals, stamens with anthers on filaments, and the carpel with stigma, style and ovary",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u1-l6",
+   "title": "1-6 أجهزة جسم الإنسان",
+   "unit": 1,
+   "target": "shared/ill/g7-science-u1-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a friendly cartoon child with a see-through body showing four colour-coded systems: digestive tube, blood vessels with heart, lungs and windpipe, and brain with nerves",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u1-l7",
+   "title": "1-7 الهيكل العظمي للإنسان",
+   "unit": 1,
+   "target": "shared/ill/g7-science-u1-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a friendly cartoon human skeleton standing, with skull, spine, rib cage, arm and leg bones clearly drawn",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u1-l10",
+   "title": "1-10 دراسة جسم الإنسان",
+   "unit": 1,
+   "target": "shared/ill/g7-science-u1-l10.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g7-science-u1-l10.webp",
+   "prompt": "2D flat cartoon illustration for a school science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: عالم أعصاب يشاهد نشاط الدماغ على الشاشة، وعالم تشريح يدرس نموذجًا للدماغ",
+   "source": "lesson-fc",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l1",
+   "title": "2-1 المواد الصلبة والسائلة والغازية",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: three containers side by side: a block of ice on a plate, water poured into a glass, and steam rising from a boiling kettle",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l2",
+   "title": "2-2 نظرية الجزيئات",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: three panels comparing particle arrangement: tightly packed rows inside a solid block, particles touching but sliding past each other in a liquid, and sparse particles spread far apart inside a gas box",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l3",
+   "title": "2-3 تغيّر الحالة",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a circular diagram of water changing state: ice melting into water, water evaporating into vapour, vapour condensing back into water, water freezing into ice, joined by curved arrows",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l4",
+   "title": "2-4 تفسير تغيّرات الحالة",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a block of ice on a hot plate with its particles inside vibrating hard and pushing apart, and the melted puddle beside it with the same particles sliding freely",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l5",
+   "title": "2-5 الانتشار",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a glass of clear water with a drop of red food colouring falling in and red streaks spreading through the water",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l6",
+   "title": "2-6 استقصاء الانتشار",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: two identical glasses of water on a table with a thermometer in each, a child's hand dropping food colouring into both, and a stopwatch beside them",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u2-l7",
+   "title": "2-7 ضغط الغاز",
+   "unit": 2,
+   "target": "shared/ill/g7-science-u2-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a sealed glass container full of fast-moving gas particles bouncing off its walls, with small arrows pushing outward on every wall",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u3-l5",
+   "title": "3-5 الطاقة الحرارية",
+   "unit": 3,
+   "target": "shared/ill/g7-science-u3-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a large stone heated in a fire being dropped into a pot of water, with wavy heat lines passing from the stone into the water",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u4-l6",
+   "title": "4-6 الخلايا النباتية",
+   "unit": 4,
+   "target": "shared/ill/g7-science-u4-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a plant cell in cross-section with a thick cell wall, green chloroplasts, a large central vacuole and a nucleus",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u4-l7",
+   "title": "4-7 الخلايا الحيوانية",
+   "unit": 4,
+   "target": "shared/ill/g7-science-u4-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: an animal cell in cross-section with a thin membrane, a nucleus and small organelles, drawn beside a plant cell for comparison",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u5-l1",
+   "title": "5-1 الصخور والمعادن",
+   "unit": 5,
+   "target": "shared/ill/g7-science-u5-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a rocky outcrop with several different rocks beside it and a hand lens held over one shiny mineral",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u5-l8",
+   "title": "5-8 بنية الأرض وعمرها",
+   "unit": 5,
+   "target": "shared/ill/g7-science-u5-l8.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: the Earth shown as a cut-away ball with crust, mantle, outer core and inner core in separate colours",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u5-l9",
+   "title": "5-9 المقياس الزمني الجيولوجي",
+   "unit": 5,
+   "target": "shared/ill/g7-science-u5-l9.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g7-science-u5-l9.webp",
+   "prompt": "2D flat cartoon illustration for a school science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: مقياس زمني جيولوجي: حقب وعصور متتابعة على خط طويل",
+   "source": "lesson-fc",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u6-l2",
+   "title": "6-2 السماء ذات النجوم",
+   "unit": 6,
+   "target": "shared/ill/g7-science-u6-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: a clear night sky full of stars of different sizes over a dark desert horizon, with one bright star group picked out",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  },
+  {
+   "lesson": "g7-science-u6-l5",
+   "title": "6-5 ثورة في علم الفلك",
+   "unit": 6,
+   "target": "shared/ill/g7-science-u6-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's science revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 12-year-olds. Scene: an old astronomer at a desk with a telescope pointed at the sky, a model of the Sun and planets on the desk beside him",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  }
+ ]
+}
