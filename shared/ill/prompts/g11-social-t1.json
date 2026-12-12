@@ -1,0 +1,51 @@
+{
+ "grade": 11,
+ "subject": "الدراسات الاجتماعية",
+ "term": 1,
+ "prefix": "g11-social",
+ "note": "Term 1 cartoon illustrations still needed for الدراسات الاجتماعية, grade 11: 3 lessons. 3 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 3,
+ "ready": 3,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g11-social-u2-l1",
+   "title": "الدرس الأول: المجتمع العُماني",
+   "unit": 2,
+   "target": "shared/ill/g11-social-u2-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright flat colours, firm clean outlines, plain white background, wide 4:3 composition, no text, no letters, no numbers, no words anywhere in the image. Scene: an Omani family and neighbours working together in a village courtyard: a grandfather and a boy repairing a falaj channel, two women carrying baskets of dates, a young man handing a box of supplies to an elderly neighbour, and a small mosque with a dome behind them",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g11-social-u2-l2",
+   "title": "الدرس الثاني: المؤسسات الثقافية العُمانية بين الماضي والحاضر",
+   "unit": 2,
+   "target": "shared/ill/g11-social-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright flat colours, firm clean outlines, plain white background, wide 4:3 composition, no text, no letters, no numbers, no words anywhere in the image. Scene: a split scene: on the left children sitting in a circle on a mat under a shady tree with wooden tablets in their hands and a teacher standing beside them; on the right a bright modern library room with shelves of old manuscripts, a boy and a girl reading at a table, and a man carefully restoring a worn book with a brush",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": false
+  },
+  {
+   "lesson": "g11-social-u2-l3",
+   "title": "الدرس الثالث: الإسهامات الثقافية والحضارية العُمانية",
+   "unit": 2,
+   "target": "shared/ill/g11-social-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright flat colours, firm clean outlines, plain white background, wide 4:3 composition, no text, no letters, no numbers, no words anywhere in the image. Scene: an Omani fort courtyard where a mason mixes pale mortar in a wooden trough and lays stones while an apprentice carries a bundle of palm trunks; beside them an astronomer with a brass instrument and a scholar writing with a reed pen at a low desk, and a tall round tower of the fort rising behind",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": false
+  }
+ ]
+}
