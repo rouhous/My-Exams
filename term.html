@@ -21,6 +21,7 @@
 <script src="./shared/zsubjects.js"></script>
 <script data-zidx="1" src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
+<script src="./shared/zpast.js"></script>
 <script src="./shared/learn-path.js?v=3"></script>
 <script>
 var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1';
@@ -38,7 +39,7 @@ subs.forEach(function(s,i){
  var _ws=u.filter(function(x){return (x.sumN||(x.sum||[]).length)>0}).length;
  var st={k:u.length?(_ws>0?'ok':'part'):'none'};
  var badge=/إنجليزية/.test(s)?'':(st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>'));
- var sub=u.length?(LP.ar(u.length)+' '+LP.units(u.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)):(/إنجليزية/.test(s)?'تدريب · اختبارات سابقة · أوراق وزارية':'لم تُنشر وحدات هذه المادة بعد');
+ var sub=u.length?(LP.ar(u.length)+' '+LP.units(u.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)):(/إنجليزية/.test(s)?'تدريب · اختبارات سابقة':'لم تُنشر وحدات هذه المادة بعد');
  o+='<a class="lp-card" data-sub="'+i+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(s)+'&term='+t+'">'
    +'<div class="lp-ico">'+LP.glyph(s)+'</div>'
    +'<div class="lp-txt"><h3>'+LP.esc(s)+badge+'</h3><p>'+sub+'</p>'
@@ -54,9 +55,16 @@ document.getElementById('app').innerHTML=o;
 subs.forEach(function(s,i){
  LP.papers(g,s,t,function(n){
   var el=document.querySelector('[data-papers="'+i+'"]');
-  if(el)el.textContent=g>=5&&g<=12?'▤ '+String(n)+' اختبار':'▤ '+LP.ar(n)+' '+LP.papersWord(n)+' وزارية';
+  var past=(window.ZPAST&&window.ZPAST[g]&&window.ZPAST[g][s])?window.ZPAST[g][s]:null;
+   var pn=past?(past[t]||0):0, pt=past?past.total:0;
+   var label;
+   if(n>0){label='▤ '+LP.ar(n)+' ورقة وزارية'+(pn>0?' · '+LP.ar(pn)+' اختبار سابق':'')}
+   else if(pn>0){label='▤ '+LP.ar(pn)+' اختبار سابق'}
+   else if(pt>0){label='▤ '+LP.ar(pt)+' اختبار سابق'}
+   else {label='▤ لا أوراق وزارية بعد'}
+   if(el)el.textContent=label;
   total.n+=n;total.left--;
-  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=g>=5&&g<=12?String(total.n)+' اختبارًا للفصل، بالشكل الوزاري':LP.ar(total.n)+' اختبار للفصل، بالشكل الوزاري';}
+  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=(total.n>0?LP.ar(total.n)+' ورقة وزارية':'لا أوراق وزارية')+' للفصل، بالشكل الوزاري';}
 
  });
 });

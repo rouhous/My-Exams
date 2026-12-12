@@ -36,6 +36,27 @@ var ZUNITS = {};
       return;
     }
   }
+  if (document.querySelector('script[data-zsubj]')) {
+    /* One subject's full unit data only: the page names the subject in its URL. */
+    var sg = pageGrade();
+    var sm = /[?&]subject=([^&]*)/.exec(location.search);
+    var subj = sm ? decodeURIComponent(sm[1].replace(/\+/g, ' ')) : '';
+    if (sg && subj) {
+      document.write('<script src="' + base + 'zsubjfiles.js"><\/script>');
+      var map = (window.ZSUBJFILES || {})[sg] || {};
+      var pick = map[subj] || null;
+      if (!pick) { for (var kk in map) { if (kk.indexOf(subj) >= 0 || subj.indexOf(kk) >= 0) { pick = map[kk]; break; } } }
+      if (pick && pick.length) {
+        var hh = '', bb = '';
+        for (var q = 0; q < pick.length; q++) {
+          hh += '<link rel="preload" as="script" href="' + base + 'zunits/' + pick[q] + '.js">';
+          bb += '<script src="' + base + 'zunits/' + pick[q] + '.js"><\/script>';
+        }
+        document.write(hh + bb);
+        return;
+      }
+    }
+  }
   var g = pageGrade(), list = [];
   if (g) {
     for (var k = 0; k < files.length; k++) {
