@@ -1,10 +1,17 @@
 /* Internal visit counter: one row per page view, sent after the page is idle.
    No cookies, no third-party request, and it never blocks or slows the page:
-   every failure is swallowed, and the request is fire-and-forget. */
+   every failure is swallowed, and the request is fire-and-forget.
+   Shared by every site in the family (My Exams, the main site and its app
+   pages, the English Journey site). `site` is derived from the path so one
+   copy of this file serves them all; `ref` records when a visit came from
+   another page of ours. */
 (function () {
   try {
     var C = window.MX_VISITS;
     if (!C || !C.enabled || !C.key) return;
+    var pp = location.pathname;
+    /* Never count the dashboard itself, nor the throwaway probe paths. */
+    if (/\/analytics\.html$/.test(pp) || /\/(selftest|probe-js)$/.test(pp)) return;
     var LS = 'mx-vid';
     var vid;
     try { vid = localStorage.getItem(LS); } catch (e) {}
@@ -13,10 +20,33 @@
         : String(Date.now()) + '-' + Math.random().toString(36).slice(2);
       try { localStorage.setItem(LS, vid); } catch (e) {}
     }
-    /* Never count the dashboard itself, nor the throwaway probe paths. */
-    var pp = location.pathname;
-    if (/\/analytics\.html$/.test(pp) || /\/(selftest|probe-js)$/.test(pp)) return;
     var q = new URLSearchParams(location.search);
+
+    function site() {
+      if (C.site) return C.site;
+      if (/^\/My-Exams\//.test(pp)) return 'myexams';
+      if (/^\/English-Foundation\//.test(pp)) return 'english';
+      if (/^\/beehive\//.test(pp)) return 'beehive';
+      if (/^\/School-Teacher-Notebook-App\//.test(pp)) return 'notebook';
+      if (/\/apps\/jahez-lildaftar\.html$/.test(pp)) return 'daftar';
+      if (/\/apps\/jahez-linoor\.html$/.test(pp)) return 'extension';
+      if (/\/apps\/my-english-journey\.html$/.test(pp)) return 'english';
+      return 'main';
+    }
+
+    /* A referrer from our own host means the visitor moved between our pages. */
+    function ref() {
+      var r = document.referrer || '';
+      if (!r) return null;
+      try {
+        var u = new URL(r);
+        if (u.origin !== location.origin) return null;
+        var p = u.pathname + u.search;
+        if (p === location.pathname + location.search) return null;
+        return p.slice(0, 300);
+      } catch (e) { return null; }
+    }
+
     function tab() {
       var b = document.body ? document.body.getAttribute('data-tab') : '';
       if (b) return b;
@@ -40,23 +70,40 @@
       if (/grade\.html$/.test(p)) return 'grade';
       if (/ztest\.html$/.test(p)) return 'ztest';
       if (/train\.html$/.test(p)) return 'train';
-      return p.replace(/^.*\//, '').replace(/\.html$/, '') || 'home';
+      if (/analytics\.html$/.test(p)) return 'analytics';
+      if (/^\/My-Exams\/(index\.html)?$/.test(p)) return 'home';
+      return 'page';
     }
+
     var row = {
-      path: location.pathname + location.search,
+      path: pp + location.search,
       grade: Number(q.get('grade')) || (document.body && Number(document.body.getAttribute('data-grade'))) || null,
       subject: q.get('subject') || (document.body && document.body.getAttribute('data-subject')) || null,
       tab: tab(),
       device: vid
     };
-    var body = JSON.stringify(row);
+    var rowFull = {};
+    for (var k in row) rowFull[k] = row[k];
+    rowFull.site = site();
+    var rf = ref();
+    if (rf) rowFull.ref = rf;
+
     var headers = { 'Content-Type': 'application/json', apikey: C.key, Authorization: 'Bearer ' + C.key, Prefer: 'return=minimal' };
-    var url = C.url.replace(/\/$/, '') + '/rest/v1/' + C.table;
-    function send() {
-      /* fetch with keepalive, not sendBeacon: the request needs the apikey and
-         content-type headers, and a beacon cannot carry headers. */
-      try { fetch(url, { method: 'POST', headers: headers, body: body, keepalive: true }).catch(function () {}); } catch (e) {}
+    var url = C.url.replace(/\/$/, '') + '/rest/v1/' + (C.table || 'visits');
+
+    /* Until the extra columns exist in the table, PostgREST rejects the row;
+       fall back to the base columns so no visit is lost. */
+    function post(payload, retry) {
+      try {
+        fetch(url, { method: 'POST', headers: headers, body: JSON.stringify(payload), keepalive: true })
+          .then(function (r) {
+            if (!r.ok && retry && (r.status === 400 || r.status === 404 || r.status === 409)) post(row, false);
+          })
+          .catch(function () { if (retry) post(row, false); });
+      } catch (e) { if (retry) post(row, false); }
     }
+    function send() { post(rowFull, true); }
+
     if ('requestIdleCallback' in window) requestIdleCallback(send, { timeout: 3000 });
     else setTimeout(send, 1200);
   } catch (e) {}
