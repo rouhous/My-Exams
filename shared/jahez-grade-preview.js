@@ -72,5 +72,14 @@
   applyTheme(saved,false);
   document.getElementById('jz-theme-toggle').addEventListener('click',function(){applyTheme(document.body.getAttribute('data-jz-theme')==='energetic'?'modern':'energetic',true);});
  }
- window.JahezGradePreview={render:render};
+ function imageFor(subject,unit,index){
+  var rows=lessonsFor(unit),lesson=rows[index];
+  return lesson?lessonImage(subject,unit,lesson):'';
+ }
+ function firstImage(subject,unit){
+  var rows=lessonsFor(unit);
+  for(var i=0;i<rows.length;i++){var src=lessonImage(subject,unit,rows[i]);if(src)return src;}
+  return '';
+ }
+ window.JahezGradePreview={render:render,imageFor:imageFor,firstImage:firstImage};
 })();
