@@ -3,106 +3,152 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>زيارات الموقع · لوحة داخلية | جاهز للاختبارات</title>
+<title>زيارات الموقع | جاهز للاختبارات</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0f4c55">
 <style>
-  :root{--c:#0f4c55;--c2:#1f7a80;--bg:#f2f6fa;--ink:#12242a;--muted:#5b7280;--line:#dbe6ec}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-  header{background:var(--c);color:#fff;padding:16px 18px;border-radius:0 0 14px 14px}
-  header h1{margin:0;font-size:19px}
-  header p{margin:4px 0 0;font-size:13px;opacity:.85}
-  main{max-width:900px;margin:16px auto 40px;padding:0 14px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
-  .row{display:flex;gap:12px;flex-wrap:wrap}
-  .kpi{flex:1 1 150px;background:#f4fafb;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
-  .kpi b{display:block;font-size:28px;color:var(--c)}
-  .kpi span{font-size:13px;color:var(--muted)}
-  h2{font-size:16px;margin:0 0 10px;color:var(--c)}
-  table{width:100%;border-collapse:collapse;font-size:14px}
-  th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right}
-  th{color:var(--muted);font-weight:600;font-size:13px}
-  td.n{font-weight:700;color:var(--c)}
-  input,button{font:inherit}
-  input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
-  button{margin-top:10px;background:var(--c);color:#fff;border:0;border-radius:10px;padding:11px 18px;cursor:pointer}
+  :root{--c:#0f4c55;--c2:#1f7a80;--gold:#b98a2e;--bg:#f5f1e8;--card:#fff;--ink:#14232a;--muted:#6b7f88;--line:#e3ddd0;--bar:#1f7a80;--bar2:#b98a2e}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+  .wrap{max-width:640px;margin:0 auto;padding:0 12px 40px}
+  header{background:linear-gradient(160deg,#0f4c55,#17707a);color:#fff;padding:18px 16px 22px;border-radius:0 0 20px 20px;box-shadow:0 6px 18px rgba(15,76,85,.18)}
+  header .k{font-size:12px;letter-spacing:.4px;opacity:.8}
+  header h1{margin:2px 0 0;font-size:20px;font-weight:800}
+  header p{margin:6px 0 0;font-size:13px;opacity:.85}
+  .kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-14px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;box-shadow:0 4px 14px rgba(20,35,42,.06);text-align:center}
+  .kpi.wide{grid-column:1 / -1}
+  .kpi b{display:block;font-size:30px;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums}
+  .kpi.wide b{font-size:40px;color:var(--gold)}
+  .kpi span{display:block;margin-top:4px;font-size:12.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 14px 10px;margin-top:12px;box-shadow:0 3px 12px rgba(20,35,42,.05)}
+  .card h2{margin:0 0 10px;font-size:15px;color:var(--c);display:flex;align-items:center;gap:8px}
+  .card h2 i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
+  .brow{display:flex;align-items:center;gap:10px;margin:7px 0}
+  .bl{flex:0 0 96px;font-size:13.5px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bt{flex:1;background:#eef2f3;border-radius:9px;height:22px;overflow:hidden;position:relative}
+  .bf{height:100%;border-radius:9px;background:linear-gradient(90deg,var(--bar),#2f9aa3);min-width:3px;transition:width .4s ease}
+  .bn{flex:0 0 52px;text-align:left;font-size:13px;font-weight:700;color:var(--c);font-variant-numeric:tabular-nums}
+  .days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:120px;margin:6px 2px 0}
+  .day{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:6px}
+  .day .bar{width:100%;background:linear-gradient(180deg,#2f9aa3,var(--bar));border-radius:8px 8px 4px 4px;min-height:4px}
+  .day .v{font-size:11.5px;font-weight:700;color:var(--c)}
+  .day .d{font-size:10.5px;color:var(--muted)}
   .muted{color:var(--muted);font-size:13px}
-  .err{color:#a4262c;font-size:14px;margin-top:8px}
+  .gate{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:16px;box-shadow:0 4px 14px rgba(20,35,42,.06)}
+  .gate h2{margin:0 0 6px;font-size:16px;color:var(--c)}
+  input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fbfaf7}
+  button{margin-top:10px;width:100%;background:var(--c);color:#fff;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;cursor:pointer}
+  button.ghost{background:#eef2f3;color:var(--c);font-weight:600;margin-top:14px}
+  .err{color:#a4262c;font-size:13.5px;margin-top:8px}
   .hide{display:none}
+  .foot{text-align:center;color:var(--muted);font-size:12px;margin-top:18px}
 </style>
 </head>
 <body>
 <header>
-  <h1>زيارات الموقع — لوحة داخلية</h1>
-  <p>تُقرأ من قاعدة بيانات الموقع نفسها. الدخول بكلمة المرور التي وضعتها في Supabase.</p>
+  <div class="wrap" style="padding:0">
+    <div class="k">جاهز للاختبارات</div>
+    <h1>زيارات الموقع</h1>
+    <p>إحصاءات مجهولة: بلا أسماء وبلا ملفات تعريف ارتباط</p>
+  </div>
 </header>
-<main>
-  <section class="card" id="gate">
+<div class="wrap">
+  <section class="gate" id="gate">
     <h2>الدخول</h2>
-    <p class="muted">كلمة المرور تُحفظ على هذا الجهاز فقط، وتُتحقق داخل قاعدة البيانات.</p>
-    <input id="pass" type="password" placeholder="كلمة المرور" autocomplete="current-password">
+    <p class="muted" style="margin:0 0 10px">كلمة المرور تبقى على هذا الجهاز، وتُتحقق داخل قاعدة البيانات.</p>
+    <input id="pass" type="password" placeholder="كلمة المرور" autocomplete="current-password" inputmode="text">
     <button id="go" type="button">اعرض الزيارات</button>
     <div class="err hide" id="err"></div>
   </section>
 
   <section id="dash" class="hide">
-    <div class="card">
-      <div class="row" id="kpis"></div>
-      <p class="muted" id="stamp" style="margin:10px 0 0"></p>
+    <div class="kpis">
+      <div class="kpi wide"><b id="k7">—</b><span>زيارة في آخر ٧ أيام</span></div>
+      <div class="kpi"><b id="ktoday">—</b><span>اليوم</span></div>
+      <div class="kpi"><b id="ktotal">—</b><span>كل الزيارات</span></div>
     </div>
-    <div class="card"><h2>آخر سبعة أيام</h2><table><thead><tr><th>اليوم</th><th>زيارات</th><th>أجهزة</th></tr></thead><tbody id="days"></tbody></table></div>
-    <div class="card"><h2>حسب الصف</h2><table><thead><tr><th>الصف</th><th>زيارات</th></tr></thead><tbody id="grades"></tbody></table></div>
-    <div class="card"><h2>حسب المادة</h2><table><thead><tr><th>المادة</th><th>زيارات</th></tr></thead><tbody id="subjects"></tbody></table></div>
-    <div class="card"><h2>حسب التبويب</h2><table><thead><tr><th>التبويب</th><th>زيارات</th></tr></thead><tbody id="tabs"></tbody></table></div>
-    <div class="card"><h2>أكثر الصفحات</h2><table><thead><tr><th>الصفحة</th><th>زيارات</th></tr></thead><tbody id="pages"></tbody></table></div>
-    <p><button id="out" type="button">خروج من هذا الجهاز</button></p>
+
+    <div class="card">
+      <h2><i></i>آخر سبعة أيام</h2>
+      <div class="days" id="days"></div>
+    </div>
+
+    <div class="card"><h2><i></i>حسب الصف</h2><div id="grades"></div></div>
+    <div class="card"><h2><i></i>حسب المادة</h2><div id="subjects"></div></div>
+    <div class="card"><h2><i></i>حسب التبويب</h2><div id="tabs"></div></div>
+    <div class="card"><h2><i></i>أكثر الصفحات</h2><div id="pages"></div></div>
+
+    <button class="ghost" id="out" type="button">خروج من هذا الجهاز</button>
+    <p class="foot" id="stamp"></p>
   </section>
-</main>
+</div>
 <script src="./shared/visits-config.js"></script>
 <script>
 (function () {
   var C = window.MX_VISITS || {};
   var KEY = 'mx-visit-pass';
   var $ = function (id) { return document.getElementById(id); };
-  function ar(n) { return (typeof n === 'number') ? n.toLocaleString('ar-EG') : (n == null ? '—' : String(n)); }
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function rows(el, list, cols) {
-    el.innerHTML = (list && list.length) ? list.map(function (r) {
-      return '<tr>' + cols.map(function (c, i) { return '<td' + (i ? ' class="n"' : '') + '>' + esc(c === 'n' ? ar(r.n) : r[c]) + '</td>'; }).join('') + '</tr>';
-    }).join('') : '<tr><td colspan="' + cols.length + '" class="muted">لا بيانات بعد</td></tr>';
+  var GRADES = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+  var TABS = {'t1':'الفصل الأول','t2':'الفصل الثاني','t1-train':'تدريب ف١','t2-train':'تدريب ف٢','t1-rev':'مراجعة ف١','t2-rev':'مراجعة ف٢','t1-papers':'أوراق ف١','t2-papers':'أوراق ف٢','train':'تدريب','revision':'مراجعة','papers':'أوراق وزارية','past':'اختبارات سابقة','paper':'ورقة اختبار','lesson':'درس','unit':'وحدة','subject':'مادة','term':'فصل','grade':'صف','ztest':'اختبار وحدة','home':'الرئيسية'};
+  function ar(n){ try { return Number(n).toLocaleString('ar-EG'); } catch(e){ return String(n); } }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
+  function bars(el, list, label) {
+    if (!list || !list.length) { el.innerHTML = '<p class="muted" style="margin:6px 0 10px">لا بيانات بعد</p>'; return; }
+    var max = list.reduce(function (a, x) { return Math.max(a, x.visits || 0); }, 1);
+    el.innerHTML = list.slice(0, 10).map(function (x) {
+      var name = label(x) || '—';
+      var pct = Math.max(2, Math.round(((x.visits || 0) / max) * 100));
+      return '<div class="brow"><div class="bl" title="' + esc(name) + '">' + esc(name) + '</div>' +
+             '<div class="bt"><div class="bf" style="width:' + pct + '%"></div></div>' +
+             '<div class="bn">' + ar(x.visits || 0) + '</div></div>';
+    }).join('');
   }
-  function fail(msg) { var e = $('err'); e.textContent = msg; e.classList.remove('hide'); }
+  function daysChart(list) {
+    var el = $('days');
+    if (!list || !list.length) { el.innerHTML = '<p class="muted">لا بيانات بعد</p>'; return; }
+    var rows = list.slice(0, 7).reverse();
+    var max = rows.reduce(function (a, x) { return Math.max(a, x.visits || 0); }, 1);
+    var WD = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+    el.innerHTML = rows.map(function (x) {
+      var d = new Date((x.day || '') + 'T00:00:00');
+      var h = Math.max(6, Math.round(((x.visits || 0) / max) * 96));
+      return '<div class="day"><div class="v">' + ar(x.visits || 0) + '</div>' +
+             '<div class="bar" style="height:' + h + 'px"></div>' +
+             '<div class="d">' + (isNaN(d) ? '' : WD[d.getDay()]) + '</div></div>';
+    }).join('');
+  }
+  function fail(msg){ var e=$('err'); e.textContent=msg; e.classList.remove('hide'); }
   function load(pass) {
-    if (!C.url || !C.key) { fail('لم يُضبط اتصال قاعدة البيانات بعد (المفتاح العام مفقود في shared/visits-config.js).'); return; }
+    if (!C.url || !C.key) { fail('لم يُضبط الاتصال بقاعدة البيانات بعد. المفتاح العام مفقود في shared/visits-config.js.'); return; }
     $('err').classList.add('hide');
     fetch(C.url.replace(/\/$/, '') + '/rest/v1/rpc/visit_stats', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', apikey: C.key, Authorization: 'Bearer ' + C.key },
       body: JSON.stringify({ pass: pass })
     }).then(function (r) {
-      if (r.status === 401 || r.status === 403) throw new Error('كلمة المرور غير صحيحة');
+      if (r.status === 400 || r.status === 401 || r.status === 403) throw new Error('كلمة المرور غير صحيحة');
       if (!r.ok) throw new Error('تعذّر قراءة البيانات (' + r.status + ')');
       return r.json();
     }).then(function (d) {
       try { localStorage.setItem(KEY, pass); } catch (e) {}
       $('gate').classList.add('hide'); $('dash').classList.remove('hide');
-      $('kpis').innerHTML =
-        '<div class="kpi"><b>' + ar(d.today) + '</b><span>زيارات اليوم</span></div>' +
-        '<div class="kpi"><b>' + ar(d.devices_today) + '</b><span>أجهزة اليوم</span></div>' +
-        '<div class="kpi"><b>' + ar(d.total) + '</b><span>كل الزيارات</span></div>';
-      $('stamp').textContent = 'آخر تحديث: ' + new Date().toLocaleString('ar-EG');
-      rows($('days'), d.days, ['day', 'visits', 'devices']);
-      rows($('grades'), d.grades, ['grade', 'visits']);
-      rows($('subjects'), d.subjects, ['subject', 'visits']);
-      rows($('tabs'), d.tabs, ['tab', 'visits']);
-      rows($('pages'), d.pages, ['path', 'visits']);
+      var seven = (d.days || []).reduce(function (a, x) { return a + (x.visits || 0); }, 0);
+      $('k7').textContent = ar(seven);
+      $('ktoday').textContent = ar(d.today || 0);
+      $('ktotal').textContent = ar(d.total || 0);
+      daysChart(d.days);
+      bars($('grades'), d.grades, function (x) { return GRADES[x.grade] || ('الصف ' + x.grade); });
+      bars($('subjects'), d.subjects, function (x) { return x.subject; });
+      bars($('tabs'), d.tabs, function (x) { return TABS[x.tab] || x.tab; });
+      bars($('pages'), d.pages, function (x) { return (x.path || '').replace(/^\/My-Exams\//, '/').replace(/\.html/, ''); });
+      $('stamp').textContent = 'آخر تحديث ' + new Date().toLocaleString('ar-EG');
     }).catch(function (e) { fail(e.message || 'خطأ غير معروف'); });
   }
-  $('go').addEventListener('click', function () { load($('pass').value); });
-  $('pass').addEventListener('keydown', function (e) { if (e.key === 'Enter') load($('pass').value); });
-  $('out').addEventListener('click', function () { try { localStorage.removeItem(KEY); } catch (e) {} location.reload(); });
-  var saved = ''; try { saved = localStorage.getItem(KEY) || ''; } catch (e) {}
+  $('go').addEventListener('click', function(){ load($('pass').value); });
+  $('pass').addEventListener('keydown', function(e){ if (e.key === 'Enter') load($('pass').value); });
+  $('out').addEventListener('click', function(){ try{ localStorage.removeItem(KEY);}catch(e){} location.reload(); });
+  var saved=''; try { saved = localStorage.getItem(KEY) || ''; } catch(e){}
   if (saved) load(saved);
 })();
 </script>
