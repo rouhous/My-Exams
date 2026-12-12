@@ -53,8 +53,27 @@
   termSubjects.forEach(function(subject){
    var units=LP.unitsOf(grade,subject,'1'),firstImage='';
    for(var x=0;x<units.length&&!firstImage;x++){var ls=lessonsFor(units[x]);for(var y=0;y<ls.length&&!firstImage;y++)firstImage=lessonImage(subject,units[x],ls[y]);}
-   var subjectLessons=0;units.forEach(function(unit){subjectLessons+=lessonsFor(unit).length;});
-   o+='<article class="concept-subject-card"><a class="concept-subject-head" href="'+hrefSubject(subject)+'">'+img(firstImage,'concept-subject-image')+'<span class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong><small>'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(subjectLessons)+' '+LP.lessons(subjectLessons)+'</small></span><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
+   var subjectLessons=0;units.forEach(function(u){subjectLessons+=lessonsFor(u).length;});
+   o+='<article class="concept-subject-card" id="subject-'+si+'"><header class="concept-subject-head">'+img(firstImage,'concept-subject-image')+'<div class="concept-subject-title"><a href="'+hrefSubject(subject)+'">'+esc(LP,subject)+'</a><small>'+LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(subjectLessons)+' '+LP.lessons(subjectLessons)+'</small></div><a class="concept-subject-open" href="'+hrefSubject(subject)+'" aria-label="'+esc(LP,subject)+'">↗</a></header>';
+   if(!units.length){o+='<div class="concept-empty">لم تُنشر وحدات هذه المادة بعد</div>';}
+   else{
+    o+='<div class="concept-unit-list">';
+    units.forEach(function(unit,ui){
+     var lessons=lessonsFor(unit),unitImg='';for(var k=0;k<lessons.length&&!unitImg;k++)unitImg=lessonImage(subject,unit,lessons[k]);
+     o+='<section class="concept-unit-card"><a class="concept-unit-head" href="'+hrefUnit(subject,unit)+'">'+img(unitImg,'concept-unit-image')+'<span class="concept-unit-name">'+esc(LP,LP.ui(unit.t||''))+'</span><span class="concept-unit-meta">'+LP.ar(lessons.length)+' '+LP.lessons(lessons.length)+' <i>↗</i></span></a>';
+     if(lessons.length){
+      o+='<div class="concept-lesson-grid">';
+      lessons.forEach(function(lesson){
+       var source=lessonImage(subject,unit,lesson);
+       o+='<a class="concept-lesson-card" href="'+hrefLesson(subject,unit,lesson.index)+'">'+img(source,'concept-lesson-image')+'<span class="concept-lesson-copy"><strong>'+esc(LP,LP.ui(lesson.title))+'</strong>'+(lesson.page?'<small>ص '+LP.ar(lesson.page)+'</small>':'')+'</span></a>';
+      });
+      o+='</div>';
+     }
+     o+='</section>';
+    });
+    o+='</div>';
+   }
+   o+='</article>';
   });
   o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;

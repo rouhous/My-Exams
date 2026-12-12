@@ -5,10 +5,21 @@
   'use strict';
   var GN = {5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
   var AR = '٠١٢٣٤٥٦٧٨٩';
+  var routeName = (location.pathname.split('/').pop() || '').toLowerCase();
+  var latinInterface = new URLSearchParams(location.search).get('grade') === '5' &&
+    ['grade.html','subject.html','unit.html','lesson.html'].indexOf(routeName) >= 0;
   var ORDER = ['اللغة العربية','التربية الإسلامية','الدراسات الاجتماعية','الرياضيات','العلوم','اللغة الإنجليزية'];
   var GLYPH = {'اللغة العربية':'ع','التربية الإسلامية':'☾','الدراسات الاجتماعية':'▦','الرياضيات':'∑','العلوم':'⚗','اللغة الإنجليزية':'A'};
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function ar(n) {
+    var value = String(n);
+    return latinInterface ? value : value.replace(/[0-9]/g, function (d) { return AR[+d]; });
+  }
+  /* Interface titles may contain authored numerals; format the displayed title only, never its source data. */
+  function ui(s) {
+    var value = String(s == null ? '' : s);
+    return latinInterface ? value.replace(/[٠-٩]/g, function (d) { return String(AR.indexOf(d)); }) : value;
+  }
   /* Arabic counting: 1 / 2 / 3–10 / 11+ each take a different form. */
   function plural(n, forms) {
     n = +n;
@@ -20,8 +31,8 @@
   /* Some unit titles already start with «الوحدة …» / «المحور …»; the rest get the number in front. */
   function unitTitle(u) {
     var t = String((u && u.t) || '');
-    if (/^(الوحدة|المحور|الدرس)/.test(t)) return t;
-    return 'الوحدة ' + ar(u && u.u) + ' — ' + t;
+    if (/^(الوحدة|المحور|الدرس)/.test(t)) return ui(t);
+    return 'الوحدة ' + ar(u && u.u) + ' — ' + ui(t);
   }
   function units(n) { return plural(n, ['وحدة', 'وحدتان', 'وحدات', 'وحدة']); }
   function lessons(n) { return plural(n, ['درس', 'درسان', 'دروس', 'درسًا']); }
@@ -161,7 +172,7 @@
   function paperUrl(id) { return './paper.html?paper=' + encodeURIComponent(id); }
 
   window.LP = {
-    GN: GN, ar: ar, esc: esc, glyph: glyph, subjectsOf: subjectsOf, termObj: termObj,
+    GN: GN, ar: ar, ui: ui, esc: esc, glyph: glyph, subjectsOf: subjectsOf, termObj: termObj,
     unitsOf: unitsOf, lessonCount: lessonCount, termTotals: termTotals, subjectCount: subjectCount, statusOf: statusOf,
     papers: papers, paperIds: paperIds, paperUrl: paperUrl,
     plural: plural, unitTitle: unitTitle, units: units, lessons: lessons, papersWord: papersWord,
