@@ -129,7 +129,9 @@ if(g>=5&&g<=12){
   o+='<a class="lp-row" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+'&l='+r.i+'&term='+term+'"><div class="t">'+esc(LP.ui(r.t))+'</div><div class="p">'+(r.p?'ص '+LP.ar(r.p):'')+'</div></a>';
  });
  o+='</div>';
- o+='<div class="lp-btns one" id="lpbtns"><a class="lp-btn pri" href="./practice.html?grade='+g+'&term='+term+'&subject='+encodeURIComponent(n)+'&mode=unit&unit='+lunit.u+'">تدرّب على الوحدة</a></div>';
+ var _ptq=(lunit.tq&&lunit.tq.length);
+ var _phr=(g<=6)?('./practice.html?grade='+g+'&term='+term+'&subject='+encodeURIComponent(n)+'&mode=unit&unit='+lunit.u):(_ptq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+(term==='2'?'&term=2':'')):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+(term==='2'?'&term=2':'')));
+ o+='<div class="lp-btns one" id="lpbtns"><a class="lp-btn pri" href="'+_phr+'">تدرّب على الوحدة</a></div>';
  o+='<p class="lp-note">هذه الصفحة قائمة دروس وأرقام صفحات فقط. الملخّص والكلمات والخطأ الشائع والأسئلة مكانها صفحة الدرس.</p>';
  document.getElementById('app').innerHTML=o;
  if(window.PapersIndex){
