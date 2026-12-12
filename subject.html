@@ -10,7 +10,7 @@
 <link rel="icon" href="./favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
 <title>المادة | جاهز للاختبارات</title>
-<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<link rel="stylesheet" href="./shared/oman-theme.css?v=31">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
 <link rel="stylesheet" href="./shared/learn-path.css?v=1">
 <style>.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}</style>
@@ -28,7 +28,7 @@
 <script src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
 <script src="./shared/learn-path.js?v=3"></script>
-<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';var M={5:'./grades5-6/index.html',6:'./grades5-6/index.html',7:'./grades7-8/index.html',8:'./grades7-8/index.html',9:'./grade9/index.html',10:'./grade10/index.html',11:'./grade-skills.html?grade=11',12:'./grade12-skills.html'};return M[g]||''}
+<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';return g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g}
 
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
 /* ---------- grades 5 and 6: the subject shows the units of one term (صف ← فصل ← مواد ← وحدة) ---------- */
@@ -90,9 +90,11 @@ function parse(){var h=location.hash.replace(/^#/,'').split('/');var t=h[0].repl
 function go(t,sec){location.hash='t'+t+(sec?'/'+sec:'')}
 function paperHTML(units,term,paps){var h='';if(!window.PapersIndex)return h;units.forEach(function(u){var pid=PapersIndex.idFor(g,n,u.u,term);if(!pid)return;h+=row(PapersIndex.url(pid),u.u,'الوحدة '+u.u+' — اختبار بالشكل الوزاري','اختبار على نمط امتحان الوزارة، مع نموذج الإجابة').replace('<a class="row live"','<a data-paper="'+pid+'" style="display:none" class="row live"');paps.push(pid)});var cpid=PapersIndex.idFor(g,n,'comp',term);if(cpid){h+=row(PapersIndex.url(cpid),'📄','شامل — اختبار بالشكل الوزاري','اختبار على نمط امتحان الوزارة، مع نموذج الإجابة').replace('<a class="row live"','<a data-paper="'+cpid+'" style="display:none" class="row live"');paps.push(cpid)}return h}
 function render(){
- if(!ZU&&/إنجليزية/.test(n)){var e2='<div class="cg">'+grp(esc(n));
+ if(!ZU&&/إنجليزية/.test(n)){document.body.classList.add('jz-en-page');var e2='<div class="cg">'+grp(esc(n));
  if(te)e2+=row(te,'✎','تدريب','اختبارات تدريبية على نمط الوزارة، مع اختبار شامل');
- e2+='<div class="row" style="color:inherit"><div class="ic">📄</div><div><b>أوراق بالشكل الوزاري</b><small>قيد الإعداد — لم تُنشر أوراق إنجليزية بعد</small></div></div>';
+ var rev=(g>=5&&g<=12)?'./revision/g'+g+'.html':'';
+ if(rev)e2+=row(rev,'↻','مراجعة','المراجعة الذكية للصف على نمط الوزارة');
+ else e2+='<div class="row" style="color:inherit"><div class="ic">↻</div><div><b>مراجعة</b><small>قيد الإعداد — لا توجد صفحة مراجعة إنجليزية لهذا الصف بعد</small></div></div>';
  e2+=row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات سابقة','اختبارات الوزارة بالاسم والدور');
  e2+=row('./grade.html?grade='+g,'↩','رجوع إلى مواد الصف','كل مواد '+(GN[g]||''));
  document.getElementById('app').innerHTML=e2+'</div>';window.scrollTo(0,0);return}

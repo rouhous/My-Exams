@@ -38,6 +38,8 @@
  function hrefUnit(subject,unit){return './unit.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&term=1';}
  function hrefLesson(subject,unit,index){return './lesson.html?grade=5&subject='+encodeURIComponent(subject)+'&unit='+encodeURIComponent(unit.u)+'&l='+index+'&term=1';}
  function render(ctx){
+  document.body.classList.add('jz-grade-page');
+  document.body.setAttribute('data-grade',String(ctx.grade));
   if(ctx.grade!==5){renderExpanded(ctx);return;}
   var LP=ctx.LP,grade=ctx.grade,gradeName=ctx.gradeName,Z=window.ZUNITS&&window.ZUNITS[grade]||{};
   var subjects=LP.subjectsOf(grade),termSubjects=subjects.filter(function(subject){return (Z[subject]&&Z[subject].units&&Z[subject].units.length)||/إنجليزية/.test(subject);});
@@ -160,7 +162,7 @@
   var top=document.querySelector('.om-top');
   if(top){top.className='concept-header';top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';}
   var hero=document.querySelector('.om-hero');if(hero)hero.remove();
-  var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,'1');return u1.length>0||/إنجليزية/.test(sub);});
+  var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,'1');return u1.length>0||sub==='اللغة الإنجليزية';});
  var T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
   var totalUnits=0,totalLessons=0;subjects.forEach(function(sub){['1','2'].forEach(function(t){var us=LP.unitsOf(grade,sub,t);totalUnits+=us.length;us.forEach(function(u){totalLessons+=lessonsFor(u).length;});});});
   var o='<div class="concept-grade-shell"><aside class="concept-grade-rail"><a class="concept-back" href="./index.html">← العودة إلى الرئيسية</a><div class="concept-rail-title">مسار التعلّم</div><ol><li class="active"><b>01</b><span>الصف</span></li><li class="active"><b>02</b><span>الفصل</span></li><li class="active"><b>03</b><span>المادة</span></li><li><b>04</b><span>الوحدة</span></li><li><b>05</b><span>الدرس</span></li></ol></aside>';
@@ -174,10 +176,15 @@
    var inOfficial=!!(window.ZSUBJ&&window.ZSUBJ[grade]&&window.ZSUBJ[grade].indexOf(subject)>=0);
    var skill=/إنجليزية/.test(subject),skillUrl=skill?(grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade):'';
    var href=(!inOfficial&&skillUrl)?skillUrl:'./subject.html?grade='+grade+'&subject='+encodeURIComponent(subject);
-   var label=(hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'';
+   var isEn=subject==='اللغة الإنجليزية';
+   var label=isEn?'تدريب · مراجعة · اختبارات سابقة':((hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'');
    var src=subjectImageFor(grade,subject,allUnits);
    var visual=src?img(src,'concept-subject-image'):placeholder((subject||'').trim().charAt(0)||'•','concept-subject-image');
-   o+='<article class="concept-subject-card" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a></article>';
+   var chips='';
+   if(isEn){var tr=grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade;
+    var rev=(grade>=5&&grade<=12)?('./revision/g'+grade+'.html'):'';
+    chips='<div class="en-chips"><a href="'+tr+'">تدريب</a>'+(rev?'<a href="'+rev+'">مراجعة</a>':'<span class="soon">مراجعة · قيد الإعداد</span>')+'<a href="./past-exams.html#p/'+grade+'///'+encodeURIComponent(subject)+'">اختبارات سابقة</a></div>';}
+   o+='<article class="concept-subject-card" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a>'+chips+'</article>';
   });
   o+='</div></section></div>';
   document.getElementById('app').innerHTML=o;

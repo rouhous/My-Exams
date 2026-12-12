@@ -348,3 +348,39 @@ body.jz-g5-flow[data-jz-theme="energetic"] .g5-past-exams-icon{background:linear
   grid-area:open;justify-self:center;align-self:start;width:27px;height:27px;border-radius:9px
  }
 }
+
+/* desktop: the grade page must use the full width, and lesson rows must read as normal lines */
+@media(min-width:900px){
+ body.jz-grade-page .om-content>.c{max-width:none;width:100%}
+ body.jz-grade-page .concept-grade-shell{gap:clamp(18px,2.2vw,30px)}
+ body.jz-grade-page .concept-subject-grid{gap:clamp(14px,1.6vw,22px)}
+ body.jz-grade-page .concept-lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ body.jz-grade-page .concept-lesson-card{min-width:0}
+ body.jz-grade-page .concept-lesson-copy strong{display:block;overflow-wrap:anywhere;word-break:normal;line-height:1.6}
+}
+
+/* even subject grid: three equal cards per row on desktop, no shrunken leftover card */
+@media(min-width:900px){
+ body.jz-grade-page .concept-subject-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px}
+ body.jz-grade-page[data-grade="5"] .concept-subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body.jz-grade-page .concept-subject-grid>*{grid-column:auto!important;justify-self:stretch!important;width:auto!important}
+ body.jz-grade-page .concept-subject-card{min-width:0}
+}
+/* the English card and any subject without artwork: a tile the same size and shape as the pictures */
+body.jz-grade-page .concept-subject-image.g5-flow-art-placeholder,
+body.jz-grade-page .concept-subject-image{
+ width:44px;height:44px;min-width:44px;flex:none;display:grid;place-items:center;
+ border-radius:12px;background:#fff;border:1px solid #e3e9df;
+ font-size:16px;font-weight:900;color:#17685d;line-height:1;padding:0
+}
+
+body.jz-grade-page .concept-subject-image[src]{width:44px;height:44px;object-fit:contain;padding:2px}
+
+/* English card: the three entries it really has, as chips under the title */
+body.jz-grade-page .en-chips{display:flex;flex-wrap:wrap;gap:6px;margin:9px 2px 2px}
+body.jz-grade-page .en-chips a{font-size:10.5px;font-weight:850;color:#17685d;background:#eef4ee;border:1px solid #d7e3d7;border-radius:999px;padding:4px 9px;text-decoration:none}
+body.jz-grade-page .en-chips a:hover{background:#e3efe3}
+/* English subject page: four entries, an even 2x2 on phones and one row of four on desktop */
+body.jz-en-page .cg{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){body.jz-en-page .cg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+body.jz-grade-page .en-chips .soon{font-size:10.5px;font-weight:850;color:#9aa59d;background:#f4f6f3;border:1px dashed #d7ddd6;border-radius:999px;padding:4px 9px}

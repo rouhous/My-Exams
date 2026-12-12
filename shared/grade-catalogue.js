@@ -57,6 +57,9 @@
     $('chooseTrack').hidden = false;
     return;
   }
+  try{document.body.setAttribute('data-back','./grade.html?grade='+grade);
+   var _bk=[].slice.call(document.querySelectorAll('.om-top a, .jz-top a')).filter(function(a){return /رجوع/.test(a.textContent||'')}).pop();
+   if(_bk)_bk.setAttribute('href','./grade.html?grade='+grade);}catch(e){}
   if (isUpper) {
     $('trackBack').href = gradeUrl;
     $('trackBack').hidden = false;
