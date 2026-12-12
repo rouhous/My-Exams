@@ -24,6 +24,22 @@
       ph.innerHTML = '<img src="' + ID.photo + '" alt="' + ID.cardName + '">';
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint);
-  else paint();
+
+  /* The header bar is rebuilt by the page shell, so the link to the official
+     site is added here, after the shell has run, and re-added if it is wiped. */
+  function addSiteLink() {
+    var host = document.querySelector('.om-top') || document.querySelector('.concept-nav');
+    if (!host || document.querySelector('.om-site-link')) return;
+    var a = document.createElement('a');
+    a.className = 'om-site-link';
+    a.href = 'https://rouhous.github.io/';
+    a.textContent = 'الموقع الرسمي';
+    host.appendChild(a);
+  }
+  function boot() { paint(); addSiteLink(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+  window.addEventListener('load', addSiteLink);
+  setTimeout(addSiteLink, 900);
+  setTimeout(addSiteLink, 2500);
 })();
