@@ -126,3 +126,15 @@ svg.ch{width:100%;height:auto;direction:ltr;font-family:Arial,sans-serif}
 .wsec>.rb>.sec{margin:0;padding:0;box-shadow:none;background:none}
 
 .box ol li{margin-bottom:14px;line-height:1.7}.box ol li .ar{display:block;direction:rtl;text-align:right}.box ol li .en{display:block;direction:ltr;text-align:left;font-weight:600;color:#0f4c55;margin:3px 0 0;unicode-bidi:isolate}
+
+/* Mixed Arabic/English inside the revision boxes: every line keeps its own direction
+   and wraps inside its own box, so nothing is clipped at the edge. */
+.rule div,.rule td,.rule th,.rule li,.rule p{unicode-bidi:plaintext;overflow-wrap:anywhere;max-width:100%}
+.rule [dir="ltr"],.rule [style*="direction:ltr"]{unicode-bidi:isolate;overflow-wrap:anywhere;max-width:100%;min-width:0}
+.rule table{width:100%;max-width:100%;border-collapse:collapse;table-layout:fixed}
+.rule th,.rule td{padding:5px 8px;border:1px solid #b5d6d2;font-size:.95em;vertical-align:top}
+.rule th{background:#eef7f6;font-weight:700}
+.rule .en-cell{direction:ltr;text-align:left;unicode-bidi:isolate}
+.rule .ar-cell{direction:rtl;text-align:right}
+.rule table.t2 th:first-child,.rule table.t2 td:first-child{width:38%}
+.rule table.t2 td{font-size:.92em}
