@@ -50,12 +50,8 @@
     var headers = { 'Content-Type': 'application/json', apikey: C.key, Authorization: 'Bearer ' + C.key, Prefer: 'return=minimal' };
     var url = C.url.replace(/\/$/, '') + '/rest/v1/' + C.table;
     function send() {
-      try {
-        if (navigator.sendBeacon) {
-          var blob = new Blob([body], { type: 'application/json' });
-          if (navigator.sendBeacon(url + '?apikey=' + encodeURIComponent(C.key), blob)) return;
-        }
-      } catch (e) {}
+      /* fetch with keepalive, not sendBeacon: the request needs the apikey and
+         content-type headers, and a beacon cannot carry headers. */
       try { fetch(url, { method: 'POST', headers: headers, body: body, keepalive: true }).catch(function () {}); } catch (e) {}
     }
     if ('requestIdleCallback' in window) requestIdleCallback(send, { timeout: 3000 });
