@@ -68,7 +68,7 @@
   var units=unitsForPage,rows=app.querySelectorAll('.lp-list .lp-row');
   Array.prototype.forEach.call(rows,function(row,i){
    if(!units[i])return;
-   var src=grade===5?Preview.firstImage(subject,units[i]):Preview.firstImageFor(grade,subject,units[i]);
+   var src=grade===5?Preview.firstImage(subject,units[i],term):Preview.firstImageFor(grade,subject,units[i],term);
    if(src)addImage(row,src);
    else if(grade>=6)addPlaceholder(row,units[i].u);
   });
@@ -82,9 +82,9 @@
   var rows=app.querySelectorAll('.lp-list .lp-row');
   Array.prototype.forEach.call(rows,function(row,i){
    if(!unit)return;
-   if(grade===5){addImage(row,Preview.imageFor(subject,unit,i));return;}
+   if(grade===5){addImage(row,Preview.imageFor(subject,unit,i,term));return;}
    if(grade>=6&&grade<=8){
-    var src=Preview.lessonImageFor(grade,subject,unit,i);
+    var src=Preview.lessonImageFor(grade,subject,unit,i,term);
     if(src)addImage(row,src);else addPlaceholder(row,unit.u);
    }else if(grade>=9){
     var titleNode=row.querySelector('.t');
@@ -97,7 +97,7 @@
  }
  if(page==='lesson.html'){
   var unit=unitsForPage.filter(function(x){return +x.u===unitNo;})[0]||unitsForPage[0],lessonIndex=+(params.get('l')||0);
-  var source=grade===5?(unit?Preview.imageFor(subject,unit,lessonIndex):''):(grade<=8&&unit?Preview.lessonImageFor(grade,subject,unit,lessonIndex):'');
+  var source=grade===5?(unit?Preview.imageFor(subject,unit,lessonIndex,term):''):(grade<=8&&unit?Preview.lessonImageFor(grade,subject,unit,lessonIndex,term):'');
   var first=app.querySelector('.lz'),heading=first&&first.querySelector('h3');
   var isSummary=heading&&/ملخص الدرس/.test(heading.textContent||'');
   var existing=isSummary&&first.querySelector('.lesson-summary-figure img');
