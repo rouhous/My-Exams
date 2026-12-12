@@ -22,12 +22,12 @@
 <body class="om-shell jz" data-back="index.html">
 <div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
-<main class="om-content"><div class="c" style="padding:0"><div id="app"><div id="app-loading" style="padding:26px 16px;text-align:center;color:#0f4c55"><div style="width:34px;height:34px;margin:0 auto 12px;border:3px solid rgba(15,76,85,.18);border-top-color:#0f4c55;border-radius:50%;animation:mxs 900ms linear infinite"></div><p style="margin:0;font-weight:700">جارٍ تحميل المواد…</p><p style="margin:6px 0 0;font-size:13px;color:#5a6b6e">يحتاج التحميل مرة واحدة، ثم تعمل الصفحة بلا إنترنت.</p></div></div></div></main><style>@keyframes mxs{to{transform:rotate(360deg)}}#app-err{padding:22px 16px;text-align:center;color:#7a2f22}#app-err button{margin-top:10px;padding:10px 18px;border:0;border-radius:10px;background:#0f4c55;color:#fff;font-weight:700;font-size:15px}</style>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
-<script defer src="./shared/zsum.js"></script>
+<script src="./shared/zsum.js"></script>
 <script src="./shared/zunits.js"></script>
-<script defer src="./shared/papers-index.js"></script>
-<script defer src="./shared/learn-path.js?v=3"></script>
+<script src="./shared/papers-index.js"></script>
+<script src="./shared/learn-path.js?v=3"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';return g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g}
 
 var g=+Q('grade'),n=Q('subject');if(!GN[g]||!n)location.replace('./index.html');
@@ -135,20 +135,11 @@ if(!ZU||(!hasT1&&!hasT2)){var e='<div class="cg">'+grp(esc(n))+'<div class="row"
  }
  document.getElementById('app').innerHTML=o+'</div>';window.scrollTo(0,0);if(window.PapersIndex&&paps.length){var shown=0,left=paps.length;paps.forEach(function(pid){PapersIndex.exists(pid,function(ok){var el=document.querySelector('[data-paper="'+pid+'"]');if(ok){if(el)el.style.display='';shown++}else if(el&&el.parentNode){el.parentNode.removeChild(el)}if(--left===0){var pn=document.getElementById('pnone');if(pn&&!shown)pn.style.display=''}})})}
 }
-window.addEventListener('hashchange',render);
-function mxClearLoad(){var l=document.getElementById('app-loading');if(l&&l.parentNode)l.parentNode.removeChild(l)}
-function mxFail(){var a=document.getElementById('app');if(!a)return;a.innerHTML='<div id="app-err"><p style="font-weight:800;margin:0 0 6px">تعذّر تحميل المواد</p><p style="margin:0;font-size:14px">تحقّق من الاتصال بالإنترنت ثم أعد المحاولة. بعد أول تحميل ناجح تعمل الصفحة بلا إنترنت.</p><button type="button" onclick="location.reload()">إعادة المحاولة</button></div>'}
-function mxBoot(){try{render();mxClearLoad()}catch(e){mxFail()}}
-function mxReady(){return (typeof ZUNITS!=='undefined')&&ZUNITS&&Object.keys(ZUNITS).length>0}
-if(mxReady()){mxBoot()}else{var mxDone=false;var mxGo=function(){if(mxDone)return;mxDone=true;mxBoot()};
-window.addEventListener('zunits-ready',mxGo);
-var mxT=setInterval(function(){if(mxReady()){clearInterval(mxT);mxGo()}},150);
-setTimeout(function(){clearInterval(mxT);if(!mxDone){mxDone=true;if(mxReady()){mxBoot()}else{mxFail()}}},20000)}
-window.addEventListener('load',function(){if(mxReady()){try{render();mxClearLoad()}catch(e){}}});
+window.addEventListener('hashchange',render);render();window.addEventListener('load',function(){render()});
 }
 </script>
-<script defer src="./shared/jahez-grade-preview.js?v=8"></script>
-<script defer src="./shared/jahez-g5-pages.js?v=4"></script>
-<script defer src="./shared/jahez-nav.js"></script>
-<script defer src="./shared/bidi.js"></script>
+<script src="./shared/jahez-grade-preview.js?v=8"></script>
+<script src="./shared/jahez-g5-pages.js?v=4"></script>
+<script src="./shared/jahez-nav.js"></script>
+<script src="./shared/bidi.js"></script>
 </body></html>

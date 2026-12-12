@@ -3,12 +3,6 @@
   'use strict';
   const cs = document.currentScript;
   const root = cs ? new URL('../', cs.src).href : './';
-  /* Offline: register the site service worker from every page that loads this script. */
-  try {
-    if ('serviceWorker' in navigator && location.protocol === 'https:') {
-      navigator.serviceWorker.register(root + 'sw.js', { scope: root, updateViaCache: 'none' }).catch(function () {});
-    }
-  } catch (e) {}
   const here = location.pathname.replace(/^.*\//, '') || 'index.html';
   const icon = {
     home: '<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
