@@ -59,4 +59,5 @@ function check(){if(submitted)return;submitted=true;let correct=0;for(const {id,
 async function init(){try{const r=await fetch('./units.json');if(!r.ok)throw Error('unit data unavailable');bank=await r.json();focus();el('unit').onchange=()=>{focus();el('tasks').innerHTML=''};el('start').onclick=()=>{active=bank.units.find(x=>x.number===Number(el('unit').value));render()}}catch(e){el('tasks').textContent='Unable to load unit activities: '+e.message}}
 init();
 </script><script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="../../shared/visits-config.js"></script><script src="../../shared/visits.js"></script>
 </body></html>
