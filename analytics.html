@@ -16,6 +16,8 @@
   header h1{margin:2px 0 0;font-size:20px;font-weight:800}
   header p{margin:6px 0 0;font-size:13px;opacity:.85}
   .kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-14px}
+  .kpi i{display:block;font-style:normal;font-size:11px;color:var(--muted);margin-top:2px}
+  .explain{font-size:12.5px;line-height:1.6;color:var(--muted);margin:10px 2px 16px}
   .kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;box-shadow:0 4px 14px rgba(20,35,42,.06);text-align:center}
   .kpi.wide{grid-column:1 / -1}
   .kpi b{display:block;font-size:30px;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums}
@@ -23,6 +25,7 @@
   .kpi span{display:block;margin-top:4px;font-size:12.5px;color:var(--muted)}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 14px 10px;margin-top:12px;box-shadow:0 3px 12px rgba(20,35,42,.05)}
   .card h2{margin:0 0 10px;font-size:15px;color:var(--c);display:flex;align-items:center;gap:8px}
+  .card .cap{font-size:11.5px;color:var(--muted);margin:-2px 0 8px}
   .card h2 i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
   .brow{display:flex;align-items:center;gap:10px;margin:7px 0}
   .bl{flex:0 0 132px;font-size:13px;line-height:1.35;color:var(--ink);white-space:normal;word-break:break-word}
@@ -64,22 +67,24 @@
 
   <section id="dash" class="hide">
     <div class="kpis">
-      <div class="kpi wide"><b id="k7">—</b><span>زيارة في آخر ٧ أيام</span></div>
-      <div class="kpi"><b id="ktoday">—</b><span>اليوم</span></div>
-      <div class="kpi"><b id="ktotal">—</b><span>كل الزيارات</span></div>
+      <div class="kpi"><b id="kvis_today">—</b><span>زوار اليوم</span><i>أجهزة مختلفة</i></div>
+      <div class="kpi"><b id="kpv_today">—</b><span>زيارات اليوم</span><i>صفحات فُتحت</i></div>
+      <div class="kpi"><b id="kvis_total">—</b><span>زوار منذ البداية</span><i>أجهزة مختلفة</i></div>
+      <div class="kpi"><b id="kpv_total">—</b><span>زيارات منذ البداية</span><i>صفحات فُتحت</i></div>
     </div>
+    <p class="explain">الزائر جهاز واحد يُحسب مرة واحدة في اليوم، والزيارة فتح صفحة واحدة. الأرقام تبدأ من <span id="since">١٢ ديسمبر ٢٠٢٦</span>.</p>
 
     <div class="card">
       <h2><i></i>آخر سبعة أيام</h2>
       <div class="days" id="days"></div>
     </div>
 
-    <div class="card"><h2><i></i>حسب الموقع</h2><div id="sites"></div></div>
-    <div class="card"><h2><i></i>حسب الصف</h2><div id="grades"></div></div>
-    <div class="card"><h2><i></i>حسب المادة</h2><div id="subjects"></div></div>
-    <div class="card"><h2><i></i>حسب التبويب</h2><div id="tabs"></div></div>
-    <div class="card"><h2><i></i>أكثر الصفحات</h2><div id="pages"></div></div>
-    <div class="card"><h2><i></i>من صفحة إلى صفحة</h2><div id="moves"></div></div>
+    <div class="card"><h2><i></i>حسب الموقع</h2><p class="cap">زيارات: كل فتح صفحة</p><div id="sites"></div></div>
+    <div class="card"><h2><i></i>حسب الصف</h2><p class="cap">زيارات: كل فتح صفحة</p><div id="grades"></div></div>
+    <div class="card"><h2><i></i>حسب المادة</h2><p class="cap">زيارات: كل فتح صفحة</p><div id="subjects"></div></div>
+    <div class="card"><h2><i></i>حسب التبويب</h2><p class="cap">زيارات: كل فتح صفحة</p><div id="tabs"></div></div>
+    <div class="card"><h2><i></i>أكثر الصفحات</h2><p class="cap">زيارات: كل فتح صفحة</p><div id="pages"></div></div>
+    <div class="card"><h2><i></i>من صفحة إلى صفحة</h2><p class="cap">زيارات: كل فتح صفحة وصل من صفحة أخرى عندنا</p><div id="moves"></div></div>
 
     <button class="ghost" id="out" type="button">خروج من هذا الجهاز</button>
     <p class="foot" id="stamp"></p>
@@ -165,10 +170,17 @@
     }).then(function (d) {
       try { localStorage.setItem(KEY, pass); } catch (e) {}
       $('gate').classList.add('hide'); $('dash').classList.remove('hide');
-      var seven = (d.days || []).reduce(function (a, x) { return a + (x.visits || 0); }, 0);
-      $('k7').textContent = ar(seven);
-      $('ktoday').textContent = ar(d.today || 0);
-      $('ktotal').textContent = ar(d.total || 0);
+      $('kvis_today').textContent = ar(d.devices_today || 0);
+      $('kpv_today').textContent = ar(d.today || 0);
+      /* distinct devices for the whole period comes from the function; show a
+         dash rather than a wrong number until it is deployed. */
+      $('kvis_total').textContent = (d.devices_total == null) ? '—' : ar(d.devices_total);
+      $('kpv_total').textContent = ar(d.total || 0);
+      if (d.since) {
+        try {
+          $('since').textContent = new Date(d.since).toLocaleDateString('ar-EG', {day:'numeric', month:'long', year:'numeric'});
+        } catch (e) {}
+      }
       daysChart(d.days);
       if (d.sites) bars($('sites'), d.sites, function (x) { return SITES[x.site] || x.site || 'غير محدد'; });
       else $('sites').innerHTML = '<p class="muted" style="margin:6px 0">حدّث دالة visit_stats لتظهر المواقع.</p>';

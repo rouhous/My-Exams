@@ -27,6 +27,8 @@ begin
     'today', (select count(*) from visits where ts >= date_trunc('day', now())),
     'devices_today', (select count(distinct device) from visits where ts >= date_trunc('day', now())),
     'total', (select count(*) from visits),
+    'devices_total', (select count(distinct device) from visits),
+    'since', (select min(ts) from visits),
     'days', (select coalesce(jsonb_agg(x), '[]'::jsonb) from (
         select to_char(date_trunc('day', ts), 'YYYY-MM-DD') as day,
                count(*) as visits, count(distinct device) as devices
