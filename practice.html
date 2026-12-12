@@ -32,6 +32,12 @@
 .pz.on{display:block}
 .pbtn{display:block;width:100%;padding:13px;border:0;border-radius:12px;background:#c9a227;color:#fff;font:inherit;font-weight:800;font-size:15px;cursor:pointer;margin:6px 0 10px}
 .pbtn.alt{background:#fffdf6;color:#0f4c55;border:1px solid #b5d6d2}
+.pz-score{font-weight:800;font-size:1.05em}
+.pz-wrong{margin-top:8px;font-weight:400;font-size:.95em;line-height:1.9}
+.pz-wrong ol{margin:6px 18px 0 0;padding:0}
+.pz-wrong li{margin:0 0 6px}
+.pz-wrong .ok-a{display:block;color:#0f4c55;font-weight:700}
+.pz-wrong.good{color:#0f4c55;font-weight:700}
 </style>
 </head>
 <body class="om-shell jz lp" data-back="index.html">
@@ -41,6 +47,7 @@
 <script src="./shared/zsubjects.js"></script>
 <script src="./shared/zunits.js"></script>
 <script src="./shared/learn-path.js"></script>
+<script src="./shared/journey-results.js"></script>
 <script>
 var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1',n=LP.Q('subject'),mode=LP.Q('mode'),uu=LP.Q('unit'),li=LP.Q('l');
 if(g!==5&&g!==6){location.replace('./grade.html?grade='+(g||5));}
@@ -107,20 +114,26 @@ function mountQuiz(){
   });
  });
  document.getElementById('pgo').onclick=function(){
-  var right=0;
+  var right=0,wrong=[];
   QS.forEach(function(q,i){
    document.querySelectorAll('.opt[data-q="'+i+'"]').forEach(function(o){
     var j=+o.dataset.j;
     if(j===q.a)o.classList.add('ok');
     if(chosen[i]===j&&j!==q.a)o.classList.add('bad');
    });
-   var ok=chosen[i]===q.a;if(ok)right++;
+   var ok=chosen[i]===q.a;if(ok)right++;else wrong.push(q);
    var fb=document.getElementById('fb'+i);
    fb.className='fb on '+(ok?'good':'bad');
    fb.innerHTML=(ok?'✔ إجابة صحيحة. ':'✘ الإجابة الصحيحة: '+esc(q.o[q.a])+'. ')+(q.e?'<br>'+esc(q.e):'');
   });
   var pz=document.getElementById('pz');pz.className='pz on';
-  pz.textContent='نتيجتك: '+ar(right)+' من '+ar(QS.length)+' ('+ar(Math.round(right*100/QS.length))+'%)';
+  var wrongHTML=wrong.length?('<div class="pz-wrong"><b>الأسئلة التي أخطأت فيها ('+ar(wrong.length)+'):</b><ol>'+wrong.map(function(q){return '<li>'+esc(q.q)+'<span class="ok-a">الإجابة الصحيحة: '+esc(q.o[q.a])+'</span></li>'}).join('')+'</ol></div>'):'<div class="pz-wrong good">كل الإجابات صحيحة ✔</div>';
+  pz.innerHTML='<div class="pz-score">نتيجتك: '+ar(right)+' من '+ar(QS.length)+' ('+ar(Math.round(right*100/QS.length))+'%)</div>'+wrongHTML;
+  if(!window.__jzLogged){window.__jzLogged=1;
+   var payload={grade:g,track:'',model:'تدريب',skill:(document.querySelector('.lp-h1')?document.querySelector('.lp-h1').textContent:''),earned:right,possible:QS.length};
+   if(window.MyExamsJourney&&window.MyExamsJourney.report)window.MyExamsJourney.report(payload);
+   else if(window.MyExamsLocalResults)window.MyExamsLocalResults.log(payload);
+  }
   this.disabled=true;this.style.opacity=.6;document.getElementById('prs').style.display='block';
   window.scrollTo({top:0,behavior:'smooth'});
  };

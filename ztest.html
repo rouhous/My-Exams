@@ -39,6 +39,10 @@
 .score.on{display:block}
 .zbtn{display:block;width:100%;padding:12px;border:0;border-radius:12px;background:#c9a227;color:#fff;font:inherit;font-weight:700;font-size:1em;cursor:pointer;margin:6px 0 14px}
 .zbtn.alt{background:#0f4c55}
+.pz-wrong{font-weight:400}
+.pz-wrong ol{margin:6px 18px 0 0;padding:0}
+.pz-wrong li{margin:0 0 6px}
+.pz-wrong .ok-a{display:block;color:#0f4c55;font-weight:700}
 </style>
 </head>
 <body class="om-shell jz" data-back="index.html">
@@ -47,6 +51,7 @@
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
 <footer class="om-footer">© Houssem Rouatbi — جميع الحقوق محفوظة للأستاذ · جاهز للاختبارات</footer>
 <script src="./shared/zunits.js"></script>
+<script src="./shared/journey-results.js"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -68,7 +73,7 @@ h+=units.map(function(x){return '<a class="'+(u!=='comp'&&String(x.u)===String(c
 h+='<a class="'+(u==='comp'?'on':'')+'" href="./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit=comp'+(term==='2'?'&term=2':'')+'">شامل</a></div>';
 if(!qs.length){h+='<div class="zt"><p class="hint">أسئلة هذا الاختبار قيد الإعداد.</p></div>';document.getElementById('app').innerHTML=h;}
 else{
-h+='<div class="score" id="sc"></div>';
+h+='<div class="score" id="sc"></div><div class="pz" id="scsum"></div>';
 h+='<div class="zt"><h3>'+(u==='comp'?esc(subj.compTitle||'اختبار شامل'):'اختبار الوحدة '+cur.u+' · '+esc(cur.t))+'</h3><p class="hint" style="margin:0 0 6px">'+qs.length+' سؤالًا · اختر إجابة واحدة لكل سؤال ثم اضغط «صحّح». التصحيح فوري مع تفسير الإجابة.</p>';
 h+=qs.map(function(q,i){
  var opts=q.o.map(function(t,j){return '<label class="opt" data-q="'+i+'" data-j="'+j+'"><input type="radio" name="q'+i+'" value="'+j+'"><span class="bub"></span><span>'+esc(t)+'</span></label>'}).join('');
@@ -88,7 +93,7 @@ document.querySelectorAll('.opt').forEach(function(el){
  });
 });
 document.getElementById('go').onclick=function(){
- var right=0;
+ var right=0,wrong=[];
  qs.forEach(function(q,i){
   var fb=document.getElementById('fb'+i);
   document.querySelectorAll('.opt[data-q="'+i+'"]').forEach(function(o){
@@ -97,7 +102,7 @@ document.getElementById('go').onclick=function(){
    if(chosen[i]===j&&j!==q.a)o.classList.add('bad');
   });
   var ok=chosen[i]===q.a;
-  if(ok)right++;
+  if(ok)right++;else wrong.push(q);
   fb.className='fb on '+(ok?'good':'bad');
   fb.innerHTML=(ok?'✔ إجابة صحيحة. ':'✘ الإجابة الصحيحة: '+esc(q.o[q.a])+'. ')+(q.e?'<br>'+esc(q.e):'');
  });
@@ -105,6 +110,13 @@ document.getElementById('go').onclick=function(){
  var sc=document.getElementById('sc');
  sc.className='score on';
  sc.textContent='نتيجتك: '+right+' من '+qs.length+' ('+pct+'%)';
+ var sum=document.getElementById('scsum');
+ if(sum){sum.className='pz on';sum.innerHTML=wrong.length?('<b>الأسئلة التي أخطأت فيها ('+wrong.length+'):</b><ol>'+wrong.map(function(q){return '<li>'+esc(q.q)+'<span class="ok-a">الإجابة الصحيحة: '+esc(q.o[q.a])+'</span></li>'}).join('')+'</ol>'):'<b>كل الإجابات صحيحة ✔</b>';}
+ if(!window.__jzLogged){window.__jzLogged=1;
+  var payload={grade:g,track:'',model:(u==='comp'?'اختبار شامل':'اختبار الوحدة'),skill:n,earned:right,possible:qs.length};
+  if(window.MyExamsJourney&&window.MyExamsJourney.report)window.MyExamsJourney.report(payload);
+  else if(window.MyExamsLocalResults)window.MyExamsLocalResults.log(payload);
+ }
  this.disabled=true;this.style.opacity=.6;
  document.getElementById('rs').style.display='block';
  window.scrollTo({top:0,behavior:'smooth'});
