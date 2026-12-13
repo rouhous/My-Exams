@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="400" viewBox="0 0 620 400" role="img" aria-label="تركيز الأوزون في أربع مناطق">
+  <rect width="620" height="400" fill="#fff"/>
+  <line x1="100" y1="40" x2="100" y2="300" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="100" y1="40" x2="100" y2="26" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="100,26 95.0,37.0 105.0,37.0" fill="#111" stroke="#111" stroke-width="1"/>
+  <line x1="100" y1="300" x2="560" y2="300" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="560" y1="300" x2="574" y2="300" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="574,300 563.0,295.0 563.0,305.0" fill="#111" stroke="#111" stroke-width="1"/>
+  <line x1="94" y1="300.0" x2="100" y2="300.0" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="305.0" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">0</text>
+  <line x1="100" y1="300.0" x2="560" y2="300.0" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="262.8571428571429" x2="100" y2="262.8571428571429" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="267.8571428571429" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">50</text>
+  <line x1="100" y1="262.8571428571429" x2="560" y2="262.8571428571429" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="225.71428571428572" x2="100" y2="225.71428571428572" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="230.71428571428572" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">100</text>
+  <line x1="100" y1="225.71428571428572" x2="560" y2="225.71428571428572" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="188.57142857142858" x2="100" y2="188.57142857142858" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="193.57142857142858" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">150</text>
+  <line x1="100" y1="188.57142857142858" x2="560" y2="188.57142857142858" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="151.42857142857144" x2="100" y2="151.42857142857144" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="156.42857142857144" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">200</text>
+  <line x1="100" y1="151.42857142857144" x2="560" y2="151.42857142857144" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="114.28571428571428" x2="100" y2="114.28571428571428" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="119.28571428571428" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">250</text>
+  <line x1="100" y1="114.28571428571428" x2="560" y2="114.28571428571428" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="77.14285714285717" x2="100" y2="77.14285714285717" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="82.14285714285717" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">300</text>
+  <line x1="100" y1="77.14285714285717" x2="560" y2="77.14285714285717" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="94" y1="40.0" x2="100" y2="40.0" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="88" y="45.0" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="20.2" font-weight="normal" text-anchor="end" fill="#111">350</text>
+  <line x1="100" y1="40.0" x2="560" y2="40.0" stroke="#e2e2e2" fill="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="157.0" y="236.85714285714286" width="46" height="63.14285714285714" stroke="#111" fill="#666" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="180" y="324" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="24.8" font-weight="bold" text-anchor="middle" fill="#111">C</text>
+  <rect x="262.0" y="114.28571428571428" width="46" height="185.71428571428572" stroke="#111" fill="#666" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="285" y="324" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="24.8" font-weight="bold" text-anchor="middle" fill="#111">G</text>
+  <rect x="367.0" y="77.14285714285717" width="46" height="222.85714285714283" stroke="#111" fill="#666" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="390" y="324" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="24.8" font-weight="bold" text-anchor="middle" fill="#111">H</text>
+  <rect x="472.0" y="140.28571428571428" width="46" height="159.71428571428572" stroke="#111" fill="#666" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="495" y="324" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="24.8" font-weight="bold" text-anchor="middle" fill="#111">Y</text>
+  <text x="330.0" y="352" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="23.2" font-weight="bold" text-anchor="middle" fill="#111">المناطق</text>
+  <text x="34" y="170.0" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="21.7" font-weight="bold" text-anchor="middle" fill="#111" transform="rotate(-90 34 170.0)">تركيز الأوزون / دوبسون</text>
+  <text x="320" y="380" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="24.8" font-weight="bold" text-anchor="middle" fill="#111">الشكل ١-٢٠</text>
+</svg>
