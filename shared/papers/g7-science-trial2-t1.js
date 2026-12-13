@@ -425,29 +425,30 @@ window.PAPERS["g7-science-trial2-t1"] = {
      ]
     },
     {
-     "m": 2,
+     "m": 1,
      "f": "shared/ill/7-science-t2-stem.svg",
      "fc": "نبات وُضع ساقه في ماء ملوّن، والفتحة (X) في الورقة",
-     "q": "يوضّح الشكل المقابل نباتًا وُضع ساقه في ماء ملوّن، وقد ظهر اللون في أوراقه بعد فترة.",
+     "q": "يوضّح الشكل المقابل نباتًا وُضع ساقه في ماء ملوّن، وقد ظهر اللون في أوراقه بعد فترة. كيف وصل الماء الملوّن من الساق إلى الأوراق؟",
      "pg": 96,
      "lv": "تطبيق",
-     "parts": [
-      {
-       "t": "(أ) كيف وصل الماء الملوّن من الساق إلى الأوراق؟",
-       "m": 1,
-       "lines": 1
-      },
-      {
-       "t": "(ب) اذكر عاملًا واحدًا يزيد من فقد الماء من الأوراق عبر التركيب (X).",
-       "m": 1,
-       "lines": 1
-      }
+     "o": [
+      "عبر أنابيب ناقلة في الساق",
+      "عبر الفتحة (X) في الورقة",
+      "عبر الجذور مباشرة إلى الأوراق",
+      "عبر الأزهار"
      ],
+     "a": 0,
+     "e": "ينتقل الماء والأملاح المعدنية في أوعية (أنابيب) ناقلة في الساق، ثم من خلية إلى خلية حتى يصل إلى الأوراق."
+    },
+    {
+     "m": 1,
+     "f": "shared/ill/7-science-t2-stem.svg",
+     "fc": "نبات وُضع ساقه في ماء ملوّن، والفتحة (X) في الورقة",
+     "q": "بالرجوع إلى الشكل المقابل: اذكر عاملًا واحدًا يزيد من فقد الماء من الأوراق عبر التركيب (X).",
+     "pg": 96,
+     "lv": "تطبيق",
+     "lines": 1,
      "points": [
-      {
-       "m": 1,
-       "t": "ينتقل الماء في أنابيب (أوعية) ناقلة في الساق إلى الأوراق، ثم ينتقل من خلية إلى خلية حتى يصل إليها."
-      },
       {
        "m": 1,
        "t": "ارتفاع درجة الحرارة، أو زيادة سرعة الرياح، أو جفاف الهواء — يكتفى بعامل واحد."
@@ -518,33 +519,41 @@ window.PAPERS["g7-science-trial2-t1"] = {
      "e": "عند التسخين تكتسب الجزيئات طاقة حرارية فتزداد سرعتها وتتباعد المسافات بينها."
     },
     {
-     "m": 3,
+     "m": 1,
      "f": "shared/ill/7-science-t2-rocktable.svg",
      "fc": "خصائص ثلاثة أنواع من الصخور (A - B - C)",
-     "q": "يوضّح الجدول الآتي مجموعة من خصائص ثلاثة أنواع من الصخور (A - B - C).",
+     "q": "يوضّح الجدول الآتي خصائص ثلاثة أنواع من الصخور (A - B - C). أي الصخور تكوّن من تبريد الحمم بسرعة على سطح الأرض؟",
      "pg": 108,
      "lv": "تطبيق",
-     "parts": [
-      {
-       "t": "(أ) اكتب رمز الصخر الذي: — تكوّن من تبريد الحمم بسرعة على سطح الأرض .......... — تكوّن بتعرّض صخر آخر للحرارة والضغط ..........",
-       "m": 2,
-       "lines": 1
-      },
-      {
-       "t": "(ب) فسّر: تتكوّن حفر وتجاويف في سطح الصخر الجيري عند تعرّضه لمياه الأمطار.",
-       "m": 1,
-       "lines": 1
-      }
+     "o": [
+      "الصخر A",
+      "الصخر B",
+      "الصخر C",
+      "الصخور الثلاثة"
      ],
+     "a": 0,
+     "e": "الصخر A هو البازلت: صخر ناري تكوّن من تبريد الحمم بسرعة على سطح الأرض، فبلوراته دقيقة وليس فيه مسامات ولا أحافير."
+    },
+    {
+     "m": 1,
+     "q": "بالرجوع إلى الجدول في السؤال (٣١): اكتب رمز الصخر الذي تكوّن بتعرّض صخر آخر للحرارة والضغط.",
+     "pg": 108,
+     "lv": "تطبيق",
+     "lines": 1,
      "points": [
       {
        "m": 1,
-       "t": "الصخر A (البازلت)"
-      },
-      {
-       "m": 1,
-       "t": "الصخر C (الرخام)"
-      },
+       "t": "الصخر C (الرخام)، وهو صخر متحوّل."
+      }
+     ]
+    },
+    {
+     "m": 1,
+     "q": "بالرجوع إلى الجدول في السؤال (٣١): فسّر لماذا تتكوّن حفر وتجاويف في سطح الصخر الجيري عند تعرّضه لمياه الأمطار.",
+     "pg": 108,
+     "lv": "استدلال",
+     "lines": 1,
+     "points": [
       {
        "m": 1,
        "t": "لأن مياه الأمطار حمضية قليلًا فتذيب بعض معادن الصخر الجيري مع الزمن، فتتكوّن فيه تجاويف وحفر."
@@ -673,4 +682,4 @@ window.PAPERS["g7-science-trial2-t1"] = {
 };
 
 /* تنسيق طباعة خاص بهذه الورقة (على نمط تنسيقات الأوراق الأخرى في الموقع) */
-(function(){try{var st=document.createElement('style');st.setAttribute('data-paper',"g7-science-trial2-t1");st.textContent="@media print{body.pid-g7-science-trial2-t1 .cvmarks{font-size:9pt}body.pid-g7-science-trial2-t1 .cvmarks th,body.pid-g7-science-trial2-t1 .cvmarks td{padding:1px 4px;line-height:1.28}body.pid-g7-science-trial2-t1 .cover{padding-bottom:8px;margin-bottom:10px}body.pid-g7-science-trial2-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}body.pid-g7-science-trial2-t1 .pfig{margin:5px 0 7px}body.pid-g7-science-trial2-t1 .pfig img{max-width:210px!important}body.pid-g7-science-trial2-t1 .pq{padding:4px 0 12px}body.pid-g7-science-trial2-t1 .pstem{line-height:1.62}}";document.head.appendChild(st);}catch(e){}})();
+(function(){try{var st=document.createElement('style');st.setAttribute('data-paper',"g7-science-trial2-t1");st.textContent="@media print{body.pid-g7-science-trial2-t1 .sheet{zoom:0.96;width:104.2%}body.pid-g7-science-trial2-t1 .cvmarks{font-size:8.5pt}body.pid-g7-science-trial2-t1 .cvmarks th,body.pid-g7-science-trial2-t1 .cvmarks td{padding:0 3px;line-height:1.18}body.pid-g7-science-trial2-t1 .cover{padding-bottom:4px;margin-bottom:6px}body.pid-g7-science-trial2-t1 .cvbul{margin:4px 0 5px;padding:4px 8px}body.pid-g7-science-trial2-t1 .pfig{margin:3px 0 4px}body.pid-g7-science-trial2-t1 .pfig img{max-width:190px!important}body.pid-g7-science-trial2-t1 .pq{padding:1px 0 5px}body.pid-g7-science-trial2-t1 .pstem{line-height:1.52}}";document.head.appendChild(st);}catch(e){}})();
