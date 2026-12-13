@@ -419,3 +419,6 @@ body.pp{background:#e8eeec;margin:0}
 .popts[dir="ltr"]{direction:ltr}
 
 .pacc{margin:4px 0 0;font-size:.92em;color:#333}
+
+/* underline markers inside a question must stay readable at print size */
+u{text-decoration:underline 2px;text-underline-offset:3px}
