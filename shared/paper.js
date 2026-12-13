@@ -270,18 +270,29 @@
 
     if (P.closingLine || P.closingText) body += '<p class="ins" style="text-align:center">' + esc(P.closingLine || P.closingText) + '</p>';
 
+    /* صفوف جدول الغلاف: coverRows إن أرسلتها الورقة (صف لكل سطر في غلاف الوزارة)،
+       وإلا صف لكل مفردة في الأوراق القصيرة، وصف لكل قسم في الأوراق الطويلة حتى يبقى الجدول في الصفحة الأولى. */
     var cvRows = '';
-    secMeta.forEach(function (s) {
-      if (s.allMcq) {
+    if (P.coverRows && P.coverRows.length) {
+      P.coverRows.forEach(function (r) {
+        var branchLine = (r.branches || []).map(function (b) {
+          return esc(b.label || '') + (b.max != null ? ' ' + dg(b.max) : '');
+        }).join(' · ');
+        cvRows += '<tr class="sec"><td>' + esc(r.label || '') + (branchLine ? ' <span class="cr">' + branchLine + '</span>' : '') + '</td>'
+          + '<td>' + dg(r.total != null ? r.total : (r.branches || []).reduce(function (a, b) { return a + (+b.max || 0); }, 0)) + '</td><td></td><td></td><td></td></tr>';
+      });
+    } else {
+      var cvGrouped = allItems.length > 20;
+      secMeta.forEach(function (s) {
         var rng = /[0-9\u0660-\u0669]/.test(s.title) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
         cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
-      } else {
-        cvRows += '<tr class="sec"><td>' + esc(s.title) + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
-        for (var n = s.first; n <= s.last; n++) {
-          cvRows += '<tr><td>' + dg(n) + '</td><td>' + dg(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
+        if (!cvGrouped && !s.allMcq) {
+          for (var n = s.first; n <= s.last; n++) {
+            cvRows += '<tr><td>' + dg(n) + '</td><td>' + dg(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
+          }
         }
-      }
-    });
+      });
+    }
     if (P.archiveCover) {
       cvRows = P.archiveCover.map(function (label, i) {
         return '<tr><td>' + dg(i + 1) + '</td><td>' + esc(label) + '</td><td></td><td></td><td></td><td></td></tr>';
