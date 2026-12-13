@@ -256,6 +256,8 @@
           body += lh;
         }
         body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + qno + (qno === '' ? '' : ')') + '</span>' + under(qt) + '</p>';
+        /* ملاحظة صغيرة أسفل نص المفردة (اختيارية): تُطبع رمادية صغيرة، ولا تُغيّر نص الورقة. */
+        if (it.note) body += '<p class="pitemnote">' + esc(it.note) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.imgWidth); }
 
         if (kind === 'map') {

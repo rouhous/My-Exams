@@ -422,3 +422,7 @@ body.pp{background:#e8eeec;margin:0}
 
 /* underline markers inside a question must stay readable at print size */
 u{text-decoration:underline 2px;text-underline-offset:3px}
+
+/* ملاحظة صغيرة أسفل المفردة */
+.pitemnote{margin:2px 0 0;font-size:11px;line-height:1.7;color:#6b6b6b}
+@media print{.pitemnote{font-size:9.5px;color:#555}}
