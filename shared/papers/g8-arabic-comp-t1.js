@@ -599,5 +599,5 @@ window.PAPERS["g8-arabic-comp-t1"] = {
    ]
   }
  ],
- "badge": "ورقة وزارة سابقة"
+ "badge": "شامل"
 };
