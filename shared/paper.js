@@ -29,6 +29,7 @@
     if (P && P.grade) return './grade.html?grade=' + encodeURIComponent(P.grade);
     return './index.html';
   }
+  function numText(sample, n) { return isLatinText(sample) ? String(n) : toAr(n); }
   function isLatinText(t) { return !/[\u0600-\u06FF]/.test(String(t || '')); }
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -165,8 +166,8 @@
         var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
         total += m;
         var rec = { key: key, kind: kind, m: m, a: it.a, si: si, points: [] };
-        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + toAr(m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
-        body += '<p class="pstem"' + (isLatinText(it.q) ? ' dir="ltr"' : '') + '><span class="qno">' + toAr(num) + ')</span>' + esc(it.q) + '</p>';
+        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
+        body += '<p class="pstem"' + (isLatinText(it.q) ? ' dir="ltr"' : '') + '><span class="qno">' + numText(it.q, num) + ')</span>' + esc(it.q) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc); }
 
         if (kind === 'map') {
@@ -183,7 +184,7 @@
           });
           body += '</div><div class="fb" data-fb="' + key + '"></div>';
           if (it.a != null && it.o && it.o[it.a] != null) {
-            body += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + toAr(m) + ']</small></h4><ul><li><span class="mp">' + letterAt(P, it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li></ul></div>';
+            body += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + letterAt(P, it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li></ul></div>';
           }
         } else if (kind === 'table') {
           body += '<table class="ptab"><thead><tr>' + it.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>';
