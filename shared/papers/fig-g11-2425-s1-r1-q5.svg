@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 160" width="760" height="160" font-family="Noto Naskh Arabic, Amiri, serif" direction="rtl">
+<style>text{fill:#000} .ln{fill:none;stroke:#000;stroke-width:2.2} .th{fill:#fff;stroke:#000;stroke-width:2.6}</style>
+<rect x="1" y="1" width="758" height="158" fill="#fff" stroke="none"/>
+<rect class="th" x="540" y="52" width="200" height="76" rx="14" ry="14"/>
+<text x="640" y="98" font-size="23" text-anchor="middle">الانفتاح الفكري</text>
+<rect class="th" x="280" y="52" width="200" height="76" rx="14" ry="14"/>
+<text x="380" y="98" font-size="23" text-anchor="middle">الشباب</text>
+<rect class="th" x="20" y="52" width="200" height="76" rx="14" ry="14"/>
+<text x="120" y="98" font-size="23" text-anchor="middle">أفكار جديدة</text>
+<line class="ln" x1="540" y1="90" x2="500" y2="90"/>
+<path d="M481,90 l17,-8.5 l0,17 z" fill="#000"/>
+<text x="510" y="40" font-size="18" text-anchor="middle">التأثير</text>
+<line class="ln" x1="280" y1="90" x2="240" y2="90"/>
+<path d="M221,90 l17,-8.5 l0,17 z" fill="#000"/>
+<text x="250" y="40" font-size="18" text-anchor="middle">النتيجة</text>
+</svg>
