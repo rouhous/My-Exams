@@ -139,9 +139,12 @@ if(g>=5&&g<=12){
  if(MK.length){
   o+='<div class="zu mkw"><h3>⚠️ الأخطاء الشائعة</h3><p class="hint">أخطاء يقع فيها الطلبة في دروس هذه الوحدة، والصواب أمام كل واحد منها.</p>';
   MK.forEach(function(x){
-   var parts=x.m.split('الصحيح أن');
-   var wrong=(parts[0]||'').replace(/^\s*ظنّ أن\s*/,'').replace(/^\s*ظن أن\s*/,'').trim();
-   var right=parts.length>1?('الصحيح أن'+parts.slice(1).join('الصحيح أن')).trim():'';
+   /* The mistake text carries its own correction after one of these phrases. Split there, and let the
+      «الخطأ:» / «الصواب:» labels carry the meaning without repeating the phrase itself. */
+   var sep='',idx=-1;
+   ['الصحيح','والصواب','الصواب'].forEach(function(k){var j=x.m.indexOf(k);if(idx<0&&j>0){sep=k;idx=j}});
+   var wrong=(idx>0?x.m.slice(0,idx):x.m).replace(/^\s*ظنّ أن\s*/,'').replace(/^\s*ظن أن\s*/,'').replace(/[،؛]\s*$/,'').trim();
+   var right=idx>0?x.m.slice(idx+sep.length).trim():'';
    o+='<div class="mkitem"><div class="mkl">'+esc(x.l)+'</div><div class="mkbad"><b>الخطأ:</b> '+esc(wrong)+'</div>'+(right?'<div class="mkgood"><b>الصواب:</b> '+esc(right)+'</div>':'')+'</div>';
   });
   o+='</div>';

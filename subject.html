@@ -31,6 +31,7 @@
 <script src="./shared/papers-manifest.js?v=1"></script>
 <script src="./shared/zpast.js"></script>
 <script src="./shared/subjimg.js?v=1"></script>
+<script src="./shared/mistakes-index.js?v=1"></script>
 <script src="./shared/learn-path.js?v=4"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';return g===12?'./grade12-skills.html':'./grade-skills.html?grade='+g}
 
@@ -105,7 +106,10 @@ function groupsHTML(term,opt){
  var pInt=mf?(+mf[term]||0):0;
  var past=(window.ZPAST&&window.ZPAST[g]&&window.ZPAST[g][n])?window.ZPAST[g][n]:null;
  var pPast=past?(+past[term]||0):0;
- var hasMistake=!!opt.mistake;
+ /* a subject's own common-mistake page wins; the English revision page is the fallback it always had */
+ var _mkey='g'+g+'-'+(window.PapersIndex&&PapersIndex.slug?PapersIndex.slug(n):'')+'-t'+term;
+ var hasOwnMistake=!!(window.MISTAKES_INDEX&&MISTAKES_INDEX.indexOf(_mkey)>=0);
+ var hasMistake=hasOwnMistake||!!opt.mistake;
  var o='';
  o+=grp('تدريب');
  o+=units.length?row('#t'+term+'/train','✎','وحدات','أسئلة قصيرة على كل وحدة من وحدات '+esc(n)):pend('✎','وحدات','لم تُنشر وحدات هذه المادة بعد');
@@ -113,7 +117,7 @@ function groupsHTML(term,opt){
  o+=grp('مراجعة');
  o+=units.length?row('#t'+term+'/rev','↻','وحدات','ملخص كل وحدة ودروسها'):pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
  o+=units.length?row('./summaries.html?grade='+g+'&subject='+enc,'📘','دروس','ملخصات الدروس في صفحة واحدة'):pend('📘','دروس','لا ملخصات دروس منشورة بعد');
- o+=hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد');
+ o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));
  o+=grp('اختبارات وزارية');
  o+=pPast?row('./past-exams.html#p/'+g+'///'+enc,'▤','مباشر','اختبارات الوزارة كما نزلت، بالاسم والدور'):pend('▤','مباشر','لا اختبارات وزارية سابقة لهذه المادة في هذا الفصل');
  o+=pInt?row('#t'+term+'/papers','◈','تفاعلي','اختبارات بالشكل الوزاري تُحل على الشاشة مع نموذج الإجابة'):pend('◈','تفاعلي','لا اختبار تفاعلي بالشكل الوزاري لهذه المادة بعد');
