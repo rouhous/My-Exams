@@ -47,7 +47,8 @@
   // off the published list until they are finished.
   var isDraft = new URLSearchParams(location.search).get('draft') === '1';
   var sc = document.createElement('script');
-  sc.src = './shared/' + (isDraft ? 'papers-draft/' : 'papers/') + pid + '.js';
+  /* كل تحميل يحمل بصمة وقت: تصحيح ورقة يجب أن يصل فورًا، لا بعد انتهاء مدة التخزين المؤقت. */
+  sc.src = './shared/' + (isDraft ? 'papers-draft/' : 'papers/') + pid + '.js?v=' + Date.now();
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
@@ -218,6 +219,16 @@
         }
         /* paperNumber: رقم مطبوع من الورقة نفسها، و0 يخفي الرقم (نموذج الوزارة في الإنجليزية). */
         var qno = (it.paperNumber == null) ? numText(qt, num) : (Number(it.paperNumber) === 0 ? '' : dg(it.paperNumber));
+        /* سطور شعر داخل المفردة: lines = [[صدر, عجز], ...] تُطبع قبل نص السؤال */
+        if (Array.isArray(it.lines) && it.lines.length) {
+          var lh = '<div class="ptext"><div class="pverse-wrap">';
+          it.lines.forEach(function (pr) {
+            if (!Array.isArray(pr)) return;
+            lh += '<p class="pverse"><span>' + esc(pr[0] == null ? '' : pr[0]) + '</span><span>' + esc(pr[1] == null ? '' : pr[1]) + '</span></p>';
+          });
+          lh += '</div></div>';
+          body += lh;
+        }
         body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + qno + (qno === '' ? '' : ')') + '</span>' + esc(qt) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.imgWidth); }
 

@@ -12,8 +12,8 @@ window.PAPERS["g9-phys-trial1-t1"] = {
   "h1": "امتحان مادة الفيزياء للصف التاسع",
   "scope": "شامل الوحدات (١ – ١٠)، اختبار تجريبي (١)",
   "totalMarks": 40,
-  "timeMinutes": 120,
-  "timeAr": "ساعتان",
+  "timeMinutes": 90,
+  "timeAr": "ساعة ونصف",
   "pages": 11,
   "sections": [
     {
@@ -32,35 +32,30 @@ window.PAPERS["g9-phys-trial1-t1"] = {
           "paperNumber": 1
         },
         {
-          "q": "يمثّل الشكل مخبارًا مدرّجًا قبل غمر جسم وبعد غمره تمامًا.",
-          "m": 2,
-          "fc": "قراءة قاع السطح المقعّر عند مستوى العين",
-          "f": "shared/ill/g9-phys-trial1-t1-displacement.svg",
-          "subItems": [
+          "m": 1,
+          "q": "يمثّل الشكل مخبارًا مدرّجًا قبل غمر جسم وبعد غمره تمامًا. ما حجم الماء في المخبار أ؟",
+          "points": [
             {
               "m": 1,
-              "t": "(أ) ما حجم الماء في المخبار أ؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "٤٠ مل."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(ب) احسب حجم الجسم بوحدة سم³.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "٦٠ − ٤٠ = ٢٠ سم³."
-                }
-              ],
-              "lines": 1
+              "t": "٤٠ مل."
             }
           ],
+          "lines": 1,
+          "fc": "قراءة قاع السطح المقعّر عند مستوى العين",
+          "f": "shared/ill/g9-phys-trial1-t1-displacement.svg",
           "paperNumber": 2
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، احسب حجم الجسم بوحدة سم³.",
+          "points": [
+            {
+              "m": 1,
+              "t": "٦٠ − ٤٠ = ٢٠ سم³."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 3
         },
         {
           "q": "يبين المنحنى سرعة درّاجة خلال رحلة قصيرة.",
@@ -110,7 +105,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
               "lines": 1
             }
           ],
-          "paperNumber": 3,
+          "paperNumber": 4,
           "pageBreakBefore": true
         },
         {
@@ -129,7 +124,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
           "lines": 2,
           "fc": "ضع العلامات ثم صف ميل المستقيم",
           "f": "shared/ill/g9-phys-trial1-t1-distance_grid.svg",
-          "paperNumber": 4,
+          "paperNumber": 5,
           "pageBreakBefore": true
         },
         {
@@ -144,7 +139,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
           "a": 3,
           "fc": "ميزان رقمي",
           "f": "shared/ill/g9-phys-trial1-t1-balance.svg",
-          "paperNumber": 5,
+          "paperNumber": 6,
           "pageBreakBefore": true
         },
         {
@@ -161,7 +156,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 6
+          "paperNumber": 7
         },
         {
           "m": 1,
@@ -173,7 +168,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             "الحجم بالضرورة"
           ],
           "a": 0,
-          "paperNumber": 7
+          "paperNumber": 8
         },
         {
           "m": 1,
@@ -187,7 +182,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
           "a": 2,
           "fc": "متوازي مستطيلات",
           "f": "shared/ill/g9-phys-trial1-t1-block.svg",
-          "paperNumber": 8,
+          "paperNumber": 9,
           "pageBreakBefore": true
         },
         {
@@ -204,43 +199,38 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 9
+          "paperNumber": 10
         },
         {
-          "q": "يمثل الشكل منحنى تسخين مادة نقية.",
-          "m": 3,
-          "fc": "تغيّر درجة الحرارة خلال التسخين",
-          "f": "shared/ill/g9-phys-trial1-t1-melting.svg",
-          "subItems": [
+          "m": 1,
+          "q": "يمثل الشكل منحنى تسخين مادة نقية. ما درجة انصهارها؟",
+          "points": [
             {
               "m": 1,
-              "t": "(أ) ما درجة انصهارها؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "٢٠ °س."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 2,
-              "t": "(ب) فسّر ثبات الحرارة من الدقيقة الثانية إلى الرابعة.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "المادة في طور الانصهار."
-                },
-                {
-                  "m": 1,
-                  "t": "تُستخدم الطاقة لتجاوز قوى التجاذب بين الجسيمات بدل زيادة متوسط طاقتها الحركية."
-                }
-              ],
-              "lines": 1
+              "t": "٢٠ °س."
             }
           ],
-          "paperNumber": 10,
+          "lines": 1,
+          "fc": "تغيّر درجة الحرارة خلال التسخين",
+          "f": "shared/ill/g9-phys-trial1-t1-melting.svg",
+          "paperNumber": 11,
           "pageBreakBefore": true
+        },
+        {
+          "m": 2,
+          "q": "بالرجوع إلى الشكل أعلاه، فسّر ثبات الحرارة من الدقيقة الثانية إلى الرابعة.",
+          "points": [
+            {
+              "m": 1,
+              "t": "المادة في طور الانصهار."
+            },
+            {
+              "m": 1,
+              "t": "تُستخدم الطاقة لتجاوز قوى التجاذب بين الجسيمات بدل زيادة متوسط طاقتها الحركية."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 12
         },
         {
           "m": 1,
@@ -254,7 +244,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
           "a": 2,
           "fc": "قضيب صلب ومصدر حرارة",
           "f": "shared/ill/g9-phys-trial1-t1-rod.svg",
-          "paperNumber": 11,
+          "paperNumber": 13,
           "pageBreakBefore": true
         },
         {
@@ -271,61 +261,58 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 12
+          "paperNumber": 14
         },
         {
-          "q": "يعرض الجدول قياسات تمدّد قضبان من المعدن نفسه تحت ظروف متشابهة.",
-          "m": 4,
-          "fc": "بيانات تجربة التمدد الحراري",
-          "f": "shared/ill/g9-phys-trial1-t1-expansion.svg",
-          "subItems": [
+          "m": 1,
+          "q": "يعرض الجدول قياسات تمدّد قضبان من المعدن نفسه تحت ظروف متشابهة. ما المتغير المستقل؟",
+          "points": [
             {
               "m": 1,
-              "t": "(أ) ما المتغير المستقل؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الطول الأصلي للقضيب."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(ب) ما المتغير التابع؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الزيادة في الطول."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(ج) اذكر عاملاً واحدًا يجب تثبيته.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "نوع المعدن، أو ارتفاع درجة الحرارة، أو سمك القضيب."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(د) استنتج العلاقة التي تدعمها البيانات.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الزيادة في الطول تتناسب طرديًا مع الطول الأصلي في ظروف التجربة."
-                }
-              ],
-              "lines": 1
+              "t": "الطول الأصلي للقضيب."
             }
           ],
-          "paperNumber": 13,
+          "lines": 1,
+          "fc": "بيانات تجربة التمدد الحراري",
+          "f": "shared/ill/g9-phys-trial1-t1-expansion.svg",
+          "paperNumber": 15,
           "pageBreakBefore": true
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، ما المتغير التابع؟",
+          "points": [
+            {
+              "m": 1,
+              "t": "الزيادة في الطول."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 16
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، اذكر عاملاً واحدًا يجب تثبيته.",
+          "points": [
+            {
+              "m": 1,
+              "t": "نوع المعدن، أو ارتفاع درجة الحرارة، أو سمك القضيب."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 17
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، استنتج العلاقة التي تدعمها البيانات.",
+          "points": [
+            {
+              "m": 1,
+              "t": "الزيادة في الطول تتناسب طرديًا مع الطول الأصلي في ظروف التجربة."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 18
         },
         {
           "m": 1,
@@ -337,47 +324,42 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             "البارومتر"
           ],
           "a": 0,
-          "paperNumber": 14
+          "paperNumber": 19
         },
         {
-          "q": "رفع طالب حقيبة كتلتها ٤ كجم مسافة رأسية ١٫٥ م في ٣ ثوانٍ. (شدة مجال الجاذبية = ١٠ نيوتن/كجم).",
-          "m": 4,
-          "fc": "السهم يوضح الإزاحة الرأسية",
-          "f": "shared/ill/g9-phys-trial1-t1-lift.svg",
-          "subItems": [
+          "m": 2,
+          "q": "رفع طالب حقيبة كتلتها ٤ كجم مسافة رأسية ١٫٥ م في ٣ ثوانٍ. (شدة مجال الجاذبية = ١٠ نيوتن/كجم). احسب الشغل المبذول ضد الجاذبية.",
+          "points": [
             {
-              "m": 2,
-              "t": "(أ) احسب الشغل المبذول ضد الجاذبية.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الوزن = ٤٠ نيوتن."
-                },
-                {
-                  "m": 1,
-                  "t": "الشغل = ٤٠ × ١٫٥ = ٦٠ جول."
-                }
-              ],
-              "lines": 1
+              "m": 1,
+              "t": "الوزن = ٤٠ نيوتن."
             },
             {
-              "m": 2,
-              "t": "(ب) احسب القدرة المتوسطة.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "القدرة = الشغل ÷ الزمن."
-                },
-                {
-                  "m": 1,
-                  "t": "٦٠ ÷ ٣ = ٢٠ واط."
-                }
-              ],
-              "lines": 1
+              "m": 1,
+              "t": "الشغل = ٤٠ × ١٫٥ = ٦٠ جول."
             }
           ],
-          "paperNumber": 15,
+          "lines": 1,
+          "fc": "السهم يوضح الإزاحة الرأسية",
+          "f": "shared/ill/g9-phys-trial1-t1-lift.svg",
+          "paperNumber": 20,
           "pageBreakBefore": true
+        },
+        {
+          "m": 2,
+          "q": "بالرجوع إلى الشكل أعلاه، احسب القدرة المتوسطة.",
+          "points": [
+            {
+              "m": 1,
+              "t": "القدرة = الشغل ÷ الزمن."
+            },
+            {
+              "m": 1,
+              "t": "٦٠ ÷ ٣ = ٢٠ واط."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 21
         },
         {
           "m": 1,
@@ -389,7 +371,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             "إنجاز الشغل في زمن أقل"
           ],
           "a": 3,
-          "paperNumber": 16
+          "paperNumber": 22
         },
         {
           "m": 4,
@@ -415,7 +397,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
           "lines": 3,
           "fc": "النقاط تمثّل جسيمات الغاز",
           "f": "shared/ill/g9-phys-trial1-t1-gas.svg",
-          "paperNumber": 17,
+          "paperNumber": 23,
           "pageBreakBefore": true
         },
         {
@@ -432,7 +414,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 18,
+          "paperNumber": 24,
           "pageBreakBefore": true
         },
         {
@@ -445,7 +427,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
             "الانتشار الجزيئي"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 25
         }
       ]
     }
@@ -453,67 +435,67 @@ window.PAPERS["g9-phys-trial1-t1"] = {
   "coverRows": [
     {
       "label": "صفحة ١",
-      "itemRange": "١–٢",
+      "itemRange": "١–٣",
       "branches": [],
       "total": 3
     },
     {
       "label": "صفحة ٢",
-      "itemRange": "٣",
+      "itemRange": "٤",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ٣",
-      "itemRange": "٤",
+      "itemRange": "٥",
       "branches": [],
       "total": 2
     },
     {
       "label": "صفحة ٤",
-      "itemRange": "٥–٧",
+      "itemRange": "٦–٨",
       "branches": [],
       "total": 4
     },
     {
       "label": "صفحة ٥",
-      "itemRange": "٨–٩",
+      "itemRange": "٩–١٠",
       "branches": [],
       "total": 3
     },
     {
       "label": "صفحة ٦",
-      "itemRange": "١٠",
-      "branches": [],
-      "total": 3
-    },
-    {
-      "label": "صفحة ٧",
       "itemRange": "١١–١٢",
       "branches": [],
       "total": 3
     },
     {
-      "label": "صفحة ٨",
+      "label": "صفحة ٧",
       "itemRange": "١٣–١٤",
+      "branches": [],
+      "total": 3
+    },
+    {
+      "label": "صفحة ٨",
+      "itemRange": "١٥–١٩",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ٩",
-      "itemRange": "١٥–١٦",
+      "itemRange": "٢٠–٢٢",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ١٠",
-      "itemRange": "١٧",
+      "itemRange": "٢٣",
       "branches": [],
       "total": 4
     },
     {
       "label": "صفحة ١١",
-      "itemRange": "١٨–١٩",
+      "itemRange": "٢٤–٢٥",
       "branches": [],
       "total": 3
     }

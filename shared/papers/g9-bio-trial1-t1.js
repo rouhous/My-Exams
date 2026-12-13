@@ -12,8 +12,8 @@ window.PAPERS["g9-bio-trial1-t1"] = {
   "h1": "امتحان مادة الأحياء للصف التاسع",
   "scope": "شامل الوحدات (١ – ٦)، اختبار تجريبي (١)",
   "totalMarks": 40,
-  "timeMinutes": 120,
-  "timeAr": "ساعتان",
+  "timeMinutes": 90,
+  "timeAr": "ساعة ونصف",
   "pages": 10,
   "sections": [
     {
@@ -32,46 +32,42 @@ window.PAPERS["g9-bio-trial1-t1"] = {
           "paperNumber": 1
         },
         {
-          "q": "يمثّل الشكل خلية نباتية. اقرأ المؤشرات ثم أجب.",
-          "m": 3,
-          "fc": "مقطع تخطيطي لخلية نباتية",
-          "f": "shared/ill/g9-bio-trial1-t1-cell.svg",
-          "subItems": [
+          "m": 1,
+          "q": "يمثّل الشكل خلية نباتية. اقرأ المؤشرات ثم أجب. سمّ التركيب (أ).",
+          "points": [
             {
               "m": 1,
-              "t": "(أ) سمّ التركيب (أ).",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "النواة."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(ب) سمّ التركيب (ج).",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الميتوكوندريا."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(ج) ما وظيفة التركيب (ب) الذي يقع ملاصقًا للجدار من الداخل؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الغشاء البلازمي ينظّم مرور المواد من الخلية وإليها."
-                }
-              ],
-              "lines": 1
+              "t": "النواة."
             }
           ],
+          "lines": 1,
+          "fc": "مقطع تخطيطي لخلية نباتية",
+          "f": "shared/ill/g9-bio-trial1-t1-cell.svg",
           "paperNumber": 2
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، سمّ التركيب (ج).",
+          "points": [
+            {
+              "m": 1,
+              "t": "الميتوكوندريا."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 3
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، ما وظيفة التركيب (ب) الذي يقع ملاصقًا للجدار من الداخل؟",
+          "points": [
+            {
+              "m": 1,
+              "t": "الغشاء البلازمي ينظّم مرور المواد من الخلية وإليها."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 4
         },
         {
           "m": 1,
@@ -83,39 +79,34 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             "الأسموزية"
           ],
           "a": 3,
-          "paperNumber": 3,
+          "paperNumber": 5,
           "pageBreakBefore": true
         },
         {
-          "q": "أمامك نتائج قياس كتلة شرائح بطاطس قبل وضعها في ثلاثة محاليل وبعده.",
-          "m": 2,
-          "fc": "تجربة على شرائح البطاطس",
-          "f": "shared/ill/g9-bio-trial1-t1-potato.svg",
-          "subItems": [
+          "m": 1,
+          "q": "أمامك نتائج قياس كتلة شرائح بطاطس قبل وضعها في ثلاثة محاليل وبعده. في أي محلول بقيت الكتلة ثابتة؟",
+          "points": [
             {
               "m": 1,
-              "t": "(أ) في أي محلول بقيت الكتلة ثابتة؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "ب."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 1,
-              "t": "(ب) ما اتجاه انتقال الماء الصافي في المحلول ج؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "من الشريحة إلى المحلول."
-                }
-              ],
-              "lines": 1
+              "t": "ب."
             }
           ],
-          "paperNumber": 4
+          "lines": 1,
+          "fc": "تجربة على شرائح البطاطس",
+          "f": "shared/ill/g9-bio-trial1-t1-potato.svg",
+          "paperNumber": 6
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، ما اتجاه انتقال الماء الصافي في المحلول ج؟",
+          "points": [
+            {
+              "m": 1,
+              "t": "من الشريحة إلى المحلول."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 7
         },
         {
           "q": "يبيّن الشكل غشاءً يسمح بمرور الماء ولا يسمح بمرور السكر.",
@@ -161,7 +152,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
               "lines": 1
             }
           ],
-          "paperNumber": 5,
+          "paperNumber": 8,
           "pageBreakBefore": true
         },
         {
@@ -174,7 +165,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             "اليود والماء"
           ],
           "a": 0,
-          "paperNumber": 6
+          "paperNumber": 9
         },
         {
           "m": 1,
@@ -188,7 +179,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
           "a": 2,
           "fc": "يمثل التظليل شدة اللون",
           "f": "shared/ill/g9-bio-trial1-t1-reagent.svg",
-          "paperNumber": 7,
+          "paperNumber": 10,
           "pageBreakBefore": true
         },
         {
@@ -205,43 +196,38 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 8
+          "paperNumber": 11
         },
         {
-          "q": "تحقق من أثر درجة الحرارة في نشاط الإنزيم من الرسم.",
-          "m": 3,
-          "fc": "علاقة درجة الحرارة بالنشاط",
-          "f": "shared/ill/g9-bio-trial1-t1-enzyme.svg",
-          "subItems": [
+          "m": 1,
+          "q": "تحقق من أثر درجة الحرارة في نشاط الإنزيم من الرسم. ما درجة الحرارة التي سُجّل عندها أعلى نشاط؟",
+          "points": [
             {
               "m": 1,
-              "t": "(أ) ما درجة الحرارة التي سُجّل عندها أعلى نشاط؟",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "٤٠ °س."
-                }
-              ],
-              "lines": 1
-            },
-            {
-              "m": 2,
-              "t": "(ب) صف التغيّر بعد درجة الذروة وفسّره.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "ينخفض النشاط."
-                },
-                {
-                  "m": 1,
-                  "t": "الحرارة المرتفعة تغيّر شكل الموقع النشط."
-                }
-              ],
-              "lines": 1
+              "t": "٤٠ °س."
             }
           ],
-          "paperNumber": 9,
+          "lines": 1,
+          "fc": "علاقة درجة الحرارة بالنشاط",
+          "f": "shared/ill/g9-bio-trial1-t1-enzyme.svg",
+          "paperNumber": 12,
           "pageBreakBefore": true
+        },
+        {
+          "m": 2,
+          "q": "بالرجوع إلى الشكل أعلاه، صف التغيّر بعد درجة الذروة وفسّره.",
+          "points": [
+            {
+              "m": 1,
+              "t": "ينخفض النشاط."
+            },
+            {
+              "m": 1,
+              "t": "الحرارة المرتفعة تغيّر شكل الموقع النشط."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 13
         },
         {
           "m": 1,
@@ -253,43 +239,38 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             "الماء"
           ],
           "a": 2,
-          "paperNumber": 10
+          "paperNumber": 14
         },
         {
-          "q": "يبين المخطط المواد الداخلة والناتجة في التنفس الهوائي.",
-          "m": 3,
-          "fc": "مخطط التنفس الهوائي",
-          "f": "shared/ill/g9-bio-trial1-t1-resp.svg",
-          "subItems": [
+          "m": 2,
+          "q": "يبين المخطط المواد الداخلة والناتجة في التنفس الهوائي. اكتب (١) و(٢).",
+          "points": [
             {
-              "m": 2,
-              "t": "(أ) اكتب (١) و(٢).",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "١: الجلوكوز."
-                },
-                {
-                  "m": 1,
-                  "t": "٢: ثاني أكسيد الكربون."
-                }
-              ],
-              "lines": 1
+              "m": 1,
+              "t": "١: الجلوكوز."
             },
             {
               "m": 1,
-              "t": "(ب) سمّ العضية التي يجري فيها معظم التنفس الهوائي.",
-              "points": [
-                {
-                  "m": 1,
-                  "t": "الميتوكوندريا."
-                }
-              ],
-              "lines": 1
+              "t": "٢: ثاني أكسيد الكربون."
             }
           ],
-          "paperNumber": 11,
+          "lines": 1,
+          "fc": "مخطط التنفس الهوائي",
+          "f": "shared/ill/g9-bio-trial1-t1-resp.svg",
+          "paperNumber": 15,
           "pageBreakBefore": true
+        },
+        {
+          "m": 1,
+          "q": "بالرجوع إلى الشكل أعلاه، سمّ العضية التي يجري فيها معظم التنفس الهوائي.",
+          "points": [
+            {
+              "m": 1,
+              "t": "الميتوكوندريا."
+            }
+          ],
+          "lines": 1,
+          "paperNumber": 16
         },
         {
           "m": 2,
@@ -305,7 +286,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 12
+          "paperNumber": 17
         },
         {
           "m": 1,
@@ -319,7 +300,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
           "a": 0,
           "fc": "مقطع تخطيطي في العين",
           "f": "shared/ill/g9-bio-trial1-t1-eye.svg",
-          "paperNumber": 13,
+          "paperNumber": 18,
           "pageBreakBefore": true
         },
         {
@@ -336,7 +317,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 14
+          "paperNumber": 19
         },
         {
           "m": 2,
@@ -352,7 +333,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 15
+          "paperNumber": 20
         },
         {
           "q": "يوضح المخطط قوسًا انعكاسيةً عند لمس جسم ساخن.",
@@ -391,7 +372,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
               "lines": 1
             }
           ],
-          "paperNumber": 16,
+          "paperNumber": 21,
           "pageBreakBefore": true
         },
         {
@@ -404,7 +385,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             "فعل منعكس"
           ],
           "a": 3,
-          "paperNumber": 17
+          "paperNumber": 22
         },
         {
           "m": 1,
@@ -416,7 +397,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             "الميلاتونين"
           ],
           "a": 1,
-          "paperNumber": 18,
+          "paperNumber": 23,
           "pageBreakBefore": true
         },
         {
@@ -429,7 +410,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
             }
           ],
           "lines": 2,
-          "paperNumber": 19
+          "paperNumber": 24
         },
         {
           "q": "حلّل منحنى تركيز الجلوكوز في الدم بعد وجبة.",
@@ -475,7 +456,7 @@ window.PAPERS["g9-bio-trial1-t1"] = {
               "lines": 1
             }
           ],
-          "paperNumber": 20,
+          "paperNumber": 25,
           "pageBreakBefore": true
         }
       ]
@@ -484,61 +465,61 @@ window.PAPERS["g9-bio-trial1-t1"] = {
   "coverRows": [
     {
       "label": "صفحة ١",
-      "itemRange": "١–٢",
+      "itemRange": "١–٤",
       "branches": [],
       "total": 4
     },
     {
       "label": "صفحة ٢",
-      "itemRange": "٣–٤",
+      "itemRange": "٥–٧",
       "branches": [],
       "total": 3
     },
     {
       "label": "صفحة ٣",
-      "itemRange": "٥–٦",
+      "itemRange": "٨–٩",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ٤",
-      "itemRange": "٧–٨",
+      "itemRange": "١٠–١١",
       "branches": [],
       "total": 3
     },
     {
       "label": "صفحة ٥",
-      "itemRange": "٩–١٠",
+      "itemRange": "١٢–١٤",
       "branches": [],
       "total": 4
     },
     {
       "label": "صفحة ٦",
-      "itemRange": "١١–١٢",
+      "itemRange": "١٥–١٧",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ٧",
-      "itemRange": "١٣–١٥",
+      "itemRange": "١٨–٢٠",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ٨",
-      "itemRange": "١٦–١٧",
+      "itemRange": "٢١–٢٢",
       "branches": [],
       "total": 5
     },
     {
       "label": "صفحة ٩",
-      "itemRange": "١٨–١٩",
+      "itemRange": "٢٣–٢٤",
       "branches": [],
       "total": 2
     },
     {
       "label": "صفحة ١٠",
-      "itemRange": "٢٠",
+      "itemRange": "٢٥",
       "branches": [],
       "total": 4
     }
