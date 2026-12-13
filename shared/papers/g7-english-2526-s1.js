@@ -29,11 +29,11 @@ window.PAPERS['g7-english-2526-s1'] = {
    "instruction": "You are going to hear five people speaking about animals. Listen, and for each question, shade in the bubble next to the correct answer.",
    "audio": { "src": "shared/audio/past/g7-english-2526-s1-listening.mp3", "label": "التسجيل الرسمي للوزارة — الاستماع ١ و٢ (٨ دقائق)" },
    "items": [
-    { "m": 1, "q": "1. Where do bears usually live?", "f": "shared/ill/moe-g7-english-2526-s1-l1q1.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 1, "e": "الدببة تعيش في الغابة → الصورة الوسطى (B)." },
-    { "m": 1, "q": "2. Which one is the kiwi bird?", "f": "shared/ill/moe-g7-english-2526-s1-l1q2.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 2, "e": "طائر الكيوي بمنقاره الطويل → الصورة اليمنى (C)." },
-    { "m": 1, "q": "3. How many legs does a bee have?", "f": "shared/ill/moe-g7-english-2526-s1-l1q3.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 1, "e": "للنحلة ستّ أرجل → (B)." },
-    { "m": 1, "q": "4. How long can turtles grow?", "f": "shared/ill/moe-g7-english-2526-s1-l1q4.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 0, "e": "طول السلحفاة ٤٥ سم → (A)." },
-    { "m": 1, "q": "5. What do giraffes eat?", "f": "shared/ill/moe-g7-english-2526-s1-l1q5.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 2, "e": "الزرافة تأكل أوراق الشجر → الصورة اليمنى (C)." }
+    { "m": 1, "q": "Where do bears usually live?", "f": "shared/ill/moe-g7-english-2526-s1-l1q1.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 1, "e": "الدببة تعيش في الغابة → الصورة الوسطى (B)." },
+    { "m": 1, "q": "Which one is the kiwi bird?", "f": "shared/ill/moe-g7-english-2526-s1-l1q2.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 2, "e": "طائر الكيوي بمنقاره الطويل → الصورة اليمنى (C)." },
+    { "m": 1, "q": "How many legs does a bee have?", "f": "shared/ill/moe-g7-english-2526-s1-l1q3.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 1, "e": "للنحلة ستّ أرجل → (B)." },
+    { "m": 1, "q": "How long can turtles grow?", "f": "shared/ill/moe-g7-english-2526-s1-l1q4.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 0, "e": "طول السلحفاة ٤٥ سم → (A)." },
+    { "m": 1, "q": "What do giraffes eat?", "f": "shared/ill/moe-g7-english-2526-s1-l1q5.png", "fc": "Options A – C", "o": ["A", "B", "C"], "a": 2, "e": "الزرافة تأكل أوراق الشجر → الصورة اليمنى (C)." }
    ]
   },
   {
@@ -41,11 +41,11 @@ window.PAPERS['g7-english-2526-s1'] = {
    "instruction": "You are going to hear a dialogue between Majeed and Layla. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
    "audio": { "src": "shared/audio/past/g7-english-2526-s1-listening.mp3", "label": "التسجيل الرسمي للوزارة — الاستماع ١ و٢ (٨ دقائق)" },
    "items": [
-    { "m": 1, "q": "6. Majeed saw a performer do a game with balls.", "o": ["True", "False"], "a": 0, "e": "حسب التسجيل → True." },
-    { "m": 1, "q": "7. A stunt performer jumped high on the stage.", "o": ["True", "False"], "a": 0, "e": "حسب التسجيل → True." },
-    { "m": 1, "q": "8. The clowns had blue noses and funny clothes.", "o": ["True", "False"], "a": 1, "e": "حسب التسجيل → False." },
-    { "m": 1, "q": "9. The music was loud at the end.", "o": ["True", "False"], "a": 0, "e": "حسب التسجيل → True." },
-    { "m": 1, "q": "10. Layla wants to see Majeed next month.", "o": ["True", "False"], "a": 1, "e": "حسب التسجيل → False." }
+    { "m": 1, "q": "Majeed saw a performer do a game with balls.", "o": ["True", "False"], "a": 0, "e": "حسب التسجيل → True." },
+    { "m": 1, "q": "A stunt performer jumped high on the stage.", "o": ["True", "False"], "a": 0, "e": "حسب التسجيل → True." },
+    { "m": 1, "q": "The clowns had blue noses and funny clothes.", "o": ["True", "False"], "a": 1, "e": "حسب التسجيل → False." },
+    { "m": 1, "q": "The music was loud at the end.", "o": ["True", "False"], "a": 0, "e": "حسب التسجيل → True." },
+    { "m": 1, "q": "Layla wants to see Majeed next month.", "o": ["True", "False"], "a": 1, "e": "حسب التسجيل → False." }
    ]
   },
   {
@@ -57,16 +57,16 @@ window.PAPERS['g7-english-2526-s1'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "1. Sara ______ for Nature for Children.", "o": ["works", "work", "working"], "a": 0, "e": "she → works." },
-    { "m": 1, "q": "2. Nature for Children ______.", "o": ["train", "magazine", "shop"], "a": 1, "e": "مجلة → magazine." },
-    { "m": 1, "q": "3. She writes stories about ______.", "o": ["plants", "animals", "people"], "a": 1, "e": "أسود وقطط وكلاب وجمال → animals." },
-    { "m": 1, "q": "4. … such as lions, cats, dogs and ______.", "o": ["pencils", "rivers", "camels"], "a": 2, "e": "من الحيوانات → camels." },
-    { "m": 1, "q": "5. Now, Sara is ______ to the mountains.", "o": ["go", "going", "went"], "a": 1, "e": "is + going." },
-    { "m": 1, "q": "6. She says, \"It ______ be very cold today!\"", "o": ["has", "had", "might"], "a": 2, "e": "الاحتمال → might." },
-    { "m": 1, "q": "7. India, a ______ in Asia.", "o": ["city", "town", "country"], "a": 2, "e": "الهند دولة → country." },
-    { "m": 1, "q": "8. \"If the weather ______ better, we can travel.\"", "o": ["is", "were", "are"], "a": 0, "e": "المضارع مع it → is." },
-    { "m": 1, "q": "9. She always packs ______ bag.", "o": ["his", "her", "your"], "a": 1, "e": "سارة أنثى → her." },
-    { "m": 1, "q": "10. … before every ______.", "o": ["trip", "map", "museum"], "a": 0, "e": "قبل كل رحلة → trip." }
+    { "m": 1, "q": "Sara ______ for Nature for Children.", "o": ["works", "work", "working"], "a": 0, "e": "she → works." },
+    { "m": 1, "q": "Nature for Children ______.", "o": ["train", "magazine", "shop"], "a": 1, "e": "مجلة → magazine." },
+    { "m": 1, "q": "She writes stories about ______.", "o": ["plants", "animals", "people"], "a": 1, "e": "أسود وقطط وكلاب وجمال → animals." },
+    { "m": 1, "q": "… such as lions, cats, dogs and ______.", "o": ["pencils", "rivers", "camels"], "a": 2, "e": "من الحيوانات → camels." },
+    { "m": 1, "q": "Now, Sara is ______ to the mountains.", "o": ["go", "going", "went"], "a": 1, "e": "is + going." },
+    { "m": 1, "q": "She says, \"It ______ be very cold today!\"", "o": ["has", "had", "might"], "a": 2, "e": "الاحتمال → might." },
+    { "m": 1, "q": "India, a ______ in Asia.", "o": ["city", "town", "country"], "a": 2, "e": "الهند دولة → country." },
+    { "m": 1, "q": "\"If the weather ______ better, we can travel.\"", "o": ["is", "were", "are"], "a": 0, "e": "المضارع مع it → is." },
+    { "m": 1, "q": "She always packs ______ bag.", "o": ["his", "her", "your"], "a": 1, "e": "سارة أنثى → her." },
+    { "m": 1, "q": "… before every ______.", "o": ["trip", "map", "museum"], "a": 0, "e": "قبل كل رحلة → trip." }
    ]
   },
   {
@@ -83,11 +83,11 @@ window.PAPERS['g7-english-2526-s1'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "1. Ahlam loves acting and wants to join her school's entertainment club. She has performed in two shows already, but she would like to try something new this year.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "تريد شيئاً جديداً: العزف والغناء على المسرح → F." },
-    { "m": 1, "q": "2. Omar and his friends enjoy watching shows. They have tickets for a performance tonight, but they aren't sure what time it starts.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "موعد العرض ٧ أو ٨ → E." },
-    { "m": 1, "q": "3. Fatma is interested in technology. She has used a camera for two years and now she wants to film her school's next talent show.", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "تصوير العرض ونشره → D." },
-    { "m": 1, "q": "4. Hamed enjoys making people laugh. He has told jokes since he was eight years old and now his friends think he is funny.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "الكوميديا → C." },
-    { "m": 1, "q": "5. Aysha and her cousin want to learn more about different entertainment jobs. So, they visited some websites to find information about them.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "معلومات عن وظائف الترفيه → B." }
+    { "m": 1, "q": "Ahlam loves acting and wants to join her school's entertainment club. She has performed in two shows already, but she would like to try something new this year.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "تريد شيئاً جديداً: العزف والغناء على المسرح → F." },
+    { "m": 1, "q": "Omar and his friends enjoy watching shows. They have tickets for a performance tonight, but they aren't sure what time it starts.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "موعد العرض ٧ أو ٨ → E." },
+    { "m": 1, "q": "Fatma is interested in technology. She has used a camera for two years and now she wants to film her school's next talent show.", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "تصوير العرض ونشره → D." },
+    { "m": 1, "q": "Hamed enjoys making people laugh. He has told jokes since he was eight years old and now his friends think he is funny.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "الكوميديا → C." },
+    { "m": 1, "q": "Aysha and her cousin want to learn more about different entertainment jobs. So, they visited some websites to find information about them.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "معلومات عن وظائف الترفيه → B." }
    ]
   },
   {
@@ -101,11 +101,11 @@ window.PAPERS['g7-english-2526-s1'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "6. Where did the family go for their trip?", "lines": 2, "points": [{ "m": 1, "t": "The desert / desert" }] },
-    { "m": 1, "q": "7. Which animals were walking across the desert?", "lines": 2, "points": [{ "m": 1, "t": "Camels" }] },
-    { "m": 1, "q": "8. Who did they play football with?", "lines": 2, "points": [{ "m": 1, "t": "new friends" }] },
-    { "m": 1, "q": "9. What did they drink when the sun went down?", "lines": 2, "points": [{ "m": 1, "t": "hot tea" }] },
-    { "m": 1, "q": "10. How did the family feel when they returned home?", "lines": 2, "points": [{ "m": 1, "t": "Happy" }] }
+    { "m": 1, "q": "Where did the family go for their trip?", "lines": 2, "points": [{ "m": 1, "t": "The desert / desert" }] },
+    { "m": 1, "q": "Which animals were walking across the desert?", "lines": 2, "points": [{ "m": 1, "t": "Camels" }] },
+    { "m": 1, "q": "Who did they play football with?", "lines": 2, "points": [{ "m": 1, "t": "new friends" }] },
+    { "m": 1, "q": "What did they drink when the sun went down?", "lines": 2, "points": [{ "m": 1, "t": "hot tea" }] },
+    { "m": 1, "q": "How did the family feel when they returned home?", "lines": 2, "points": [{ "m": 1, "t": "Happy" }] }
    ]
   },
   {
