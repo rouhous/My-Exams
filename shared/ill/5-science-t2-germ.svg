@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 210" width="330" height="210" font-family="'Segoe UI',Tahoma,sans-serif"><style>text{stroke:none;fill:#111111}</style><rect width="330" height="210" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 190h250" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <ellipse cx="150" cy="176" rx="30" ry="22" fill="#ffffff"/>
+    <path d="M150 176v34M150 200c-6 8-14 12-22 12M150 196c6 8 14 12 22 12" stroke-width="1.8"/>
+    <path d="M150 154v-40" stroke-width="2"/>
+    <path d="M150 120c-14-4-22-14-24-26 14-2 24 6 26 18" fill="#ffffff" stroke-width="1.4"/>
+    <path d="M150 108c14-4 22-14 24-26-14-2-24 6-26 18" fill="#ffffff" stroke-width="1.4"/>
+  </g></svg>
