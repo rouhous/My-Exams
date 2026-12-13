@@ -1,8 +1,9 @@
-/* اختبار تجريبي (١) — اللغة الإنجليزية — الصف السادس — الفصل الدراسي الأول
-   بالشكل الوزاري: ١٠ أقسام، ٤٣ مفردة، الدرجة الكلية ٤٠.
-   أنواع الأسئلة والدرجات مأخوذة من أوراق الوزارة ٢٠٢٣/٢٠٢٤ و٢٠٢٤/٢٠٢٥ و٢٠٢٥/٢٠٢٦، والنصوص والأسئلة جديدة.
-   الصور في أقسام الاستماع ١ والمفردات والقراءة ١ والكتابة ٢ رسوم خطية بسيطة من إعدادنا على نمط صور الوزارة (أبيض وأسود).
-   قسمَا الاستماع: النصّ من كتابتنا لهذا الاختبار، وسُجِّل بصوتنا، والملاحظة تحت المشغّل تنصّ على ذلك. */
+/* اختبار تجريبي — اللغة الإنجليزية، الصف السادس، الفصل الدراسي الأول، ٢٠٢٦/٢٠٢٧
+   مبني على مواصفات دليل التقويم للصفوف ٥–١٠ (صفحة ٤٣): ثمانية أقسام، ٤٠ درجة، ٩٠ دقيقة.
+   الاستماع ١: خمسة نصوص قصيرة مع عبارة صح/خطأ. الاستماع ٢: نص معلوماتي مع خمسة أسئلة بثلاثة خيارات.
+   المفردات: خمس جمل من ثماني كلمات. القواعد: حوار بخمسة فراغات لكل فراغ خياران.
+   القراءة ١: خمسة نصوص قصيرة تُطابق ست صور. القراءة ٢: نص سردي مع خمس عبارات صح/خطأ.
+   الكتابة: مهمتان كل واحدة ٦٠ كلمة على الأقل. التسجيلات بصوتنا، ومكتوب على الصفحة أنها ليست تسجيل الوزارة. */
 window.PAPERS['g6-english-trial1-t1'] = {
  "id": "g6-english-trial1-t1",
  "grade": 6,
@@ -10,153 +11,580 @@ window.PAPERS['g6-english-trial1-t1'] = {
  "subject": "اللغة الإنجليزية",
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
- "unit": null,
- "paperLabel": "اختبار تجريبي (١)",
+ "paperLabel": "اختبار تجريبي — الفصل الدراسي الأول",
  "badge": "(تجريبي)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE SIX",
- "scope": "Semester One — Trial Exam 1",
+ "scope": "محتوى الفصل الدراسي الأول — ثمانية أقسام على مواصفات دليل التقويم",
  "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 18,
+ "pages": 8,
  "lang": "en",
- "letters": "ABCDEFGH",
- "coverRows": [{"label":"LISTENING","branches":[{"label":"L1","max":5},{"label":"L2","max":5}],"total":10},{"label":"GRM/VCB","branches":[{"label":"VOC","max":2.5},{"label":"GRM","max":2.5},{"label":"GRM/VCB","max":5}],"total":10},{"label":"READING","branches":[{"label":"R1","max":5},{"label":"R2","max":5}],"total":10},{"label":"WRITING","branches":[{"label":"W1","max":2},{"label":"W2","max":3},{"label":"W3","max":5}],"total":10}],
+ "letters": "ABCDEF",
+ "revision": 2,
+ "coverRows": [
+  {
+   "label": "LISTENING",
+   "branches": [
+    {
+     "label": "L1",
+     "max": 5
+    },
+    {
+     "label": "L2",
+     "max": 5
+    }
+   ],
+   "total": 10
+  },
+  {
+   "label": "GRM/VCB",
+   "branches": [
+    {
+     "label": "VCB",
+     "max": 5
+    },
+    {
+     "label": "GRM",
+     "max": 5
+    }
+   ],
+   "total": 10
+  },
+  {
+   "label": "READING",
+   "branches": [
+    {
+     "label": "R1",
+     "max": 5
+    },
+    {
+     "label": "R2",
+     "max": 5
+    }
+   ],
+   "total": 10
+  },
+  {
+   "label": "WRITING",
+   "branches": [
+    {
+     "label": "W1",
+     "max": 5
+    },
+    {
+     "label": "W2",
+     "max": 5
+    }
+   ],
+   "total": 10
+  }
+ ],
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",
-   "instruction": "You are going to hear five short texts. For each text, shade in the bubble next to the correct answer.",
-   "audio": { "src": "shared/audio/past/g6-english-trial1-t1-listening1.mp3", "label": "Listening 1 — five short texts", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
+   "instruction": "You are going to hear five short texts. Listen, and for each text shade in the bubble under TRUE or FALSE.",
+   "audio": {
+    "src": "shared/audio/past/g6-english-trial1-t1-listening1.mp3",
+    "label": "Listening 1 — five short texts",
+    "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الذي كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة."
+   },
    "items": [
-    { "paperNumber": 1, "m": 1, "q": "Text 1 — Which picture matches the first text?", "f": "shared/ill/g6-english-trial1-t1-pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "«Every Friday morning I go to the beach with my father» → الشاطئ (A)." },
-    { "paperNumber": 2, "m": 1, "q": "Text 2 — Which picture matches the second text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "«Her favourite subject is science… experiments» → أدوات المختبر (B)." },
-    { "paperNumber": 3, "m": 1, "q": "Text 3 — Which picture matches the third text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "«My father is a bus driver» → الحافلة (C)." },
-    { "paperNumber": 4, "m": 1, "q": "Text 4 — Which picture matches the fourth text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "«hot and sunny… cool in the mountains» → الشمس والجبال (D)." },
-    { "paperNumber": 5, "m": 1, "q": "Text 5 — Which picture matches the fifth text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "«The shop sells bags, scarves and shoes» → المتجر (E)." }
+    {
+     "m": 1,
+     "paperNumber": 1,
+     "q": "Salim walks to school with his brother.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "سليم يقول إنه يمشي إلى المدرسة مع أخيه → صح."
+    },
+    {
+     "m": 1,
+     "paperNumber": 2,
+     "q": "Aisha wants to be an artist.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "عائشة تقول إنها تريد أن تصبح فنانة → صح."
+    },
+    {
+     "m": 1,
+     "paperNumber": 3,
+     "q": "The family came home in the morning.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 1,
+     "e": "عادوا إلى البيت في المساء لا في الصباح → خطأ."
+    },
+    {
+     "m": 1,
+     "paperNumber": 4,
+     "q": "Khalid sells fruit and vegetables in his shop.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "خالد يبيع الفواكه والخضار في دكانه → صح."
+    },
+    {
+     "m": 1,
+     "paperNumber": 5,
+     "q": "Fatma's sister works in a school.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 1,
+     "e": "أختها ممرضة في مستشفى في مسقط، لا في مدرسة → خطأ."
+    }
    ]
   },
   {
    "title": "LISTENING 2 (Items 6–10)",
-   "instruction": "You are going to hear Yousuf talking about what he likes and doesn't like doing in his free time. Listen and complete the table with (√) for what he likes and (X) for what he doesn't like.",
-   "audio": { "src": "shared/audio/past/g6-english-trial1-t1-listening2.mp3", "label": "Listening 2 — Yousuf's free time", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
+   "instruction": "You are going to hear one text about dhows in Oman. Listen, and for each question shade in the bubble under the correct answer.",
+   "audio": {
+    "src": "shared/audio/past/g6-english-trial1-t1-listening2.mp3",
+    "label": "Listening 2 — dhows in Oman",
+    "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الذي كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة."
+   },
    "items": [
-    { "paperNumber": 6, "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2a.png", "fc": "Picture 6", "q": "(6) Reading stories", "o": ["√", "X"], "a": 0, "e": "«I like reading stories» → (√)." },
-    { "paperNumber": 7, "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2b.png", "fc": "Picture 7", "q": "(7) Playing tennis", "o": ["√", "X"], "a": 1, "e": "«I don't like playing tennis» → (X)." },
-    { "paperNumber": 8, "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2c.png", "fc": "Picture 8", "q": "(8) Drawing pictures", "o": ["√", "X"], "a": 0, "e": "«…and drawing pictures» → (√)." },
-    { "paperNumber": 9, "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2d.png", "fc": "Picture 9", "q": "(9) Cooking", "o": ["√", "X"], "a": 0, "e": "«I like cooking with my mother» → (√)." },
-    { "paperNumber": 10, "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2e.png", "fc": "Picture 10", "q": "(10) Swimming in the sea", "o": ["√", "X"], "a": 1, "e": "«I don't like swimming in the sea» → (X)." }
+    {
+     "m": 1,
+     "paperNumber": 6,
+     "q": "What did the Omani sailors take with them?",
+     "o": [
+      "Spices and wood",
+      "Dates, fish and cloth",
+      "Cars and machines"
+     ],
+     "a": 1,
+     "e": "النص: أخذ البحّارة التمر والسمك والقماش."
+    },
+    {
+     "m": 1,
+     "paperNumber": 7,
+     "q": "Where did the dhows travel?",
+     "o": [
+      "India, Zanzibar and China",
+      "Egypt and Turkey",
+      "America and France"
+     ],
+     "a": 0,
+     "e": "النص: سافروا إلى الهند وزنجبار والصين."
+    },
+    {
+     "m": 1,
+     "paperNumber": 8,
+     "q": "What does a dhow have?",
+     "o": [
+      "Three engines",
+      "One or two large sails",
+      "Four small rooms"
+     ],
+     "a": 1,
+     "e": "النص: للداو شراع كبير أو شراعان وسطح خشبي طويل."
+    },
+    {
+     "m": 1,
+     "paperNumber": 9,
+     "q": "Where is the festival?",
+     "o": [
+      "In Salalah",
+      "In Nizwa",
+      "In Sur"
+     ],
+     "a": 2,
+     "e": "النص: المهرجان في صور كل سنة."
+    },
+    {
+     "m": 1,
+     "paperNumber": 10,
+     "q": "What do people do at the festival?",
+     "o": [
+      "They sail old dhows and sing songs",
+      "They build new ships",
+      "They sell fruit and vegetables"
+     ],
+     "a": 0,
+     "e": "النص: يُبحرون بالدوّ القديم ويغنّون أغاني البحر."
+    }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "Complete each sentence with ONE word from the box. For each item, shade in the bubble under the correct option.",
    "items": [
-    { "paperNumber": 1, "m": 0.5, "q": "1. We buy fruit and vegetables from the ______.", "f": "shared/ill/g6-english-trial1-t1-v1.png", "fc": "Picture 1", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 0, "e": "السوق → market." },
-    { "paperNumber": 2, "m": 0.5, "q": "2. It is ______ today, so take your umbrella.", "f": "shared/ill/g6-english-trial1-t1-v2.png", "fc": "Picture 2", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 5, "e": "الجو ممطر → rainy." },
-    { "paperNumber": 3, "m": 0.5, "q": "3. My father climbs the ______ to fix the roof.", "f": "shared/ill/g6-english-trial1-t1-v3.png", "fc": "Picture 3", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 3, "e": "السلّم → ladder." },
-    { "paperNumber": 4, "m": 0.5, "q": "4. You can borrow books from the ______.", "f": "shared/ill/g6-english-trial1-t1-v4.png", "fc": "Picture 4", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 1, "e": "المكتبة → library." },
-    { "paperNumber": 5, "m": 0.5, "q": "5. The ______ looks after our teeth.", "f": "shared/ill/g6-english-trial1-t1-v5.png", "fc": "Picture 5", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 2, "e": "طبيب الأسنان → dentist." }
+    {
+     "paperNumber": 1,
+     "m": 1,
+     "q": "We buy fruit and vegetables from the ______.",
+     "o": [
+      "market",
+      "library",
+      "dentist",
+      "ladder",
+      "umbrella",
+      "rainy",
+      "scissors",
+      "brave"
+     ],
+     "a": 0,
+     "e": "السوق → market."
+    },
+    {
+     "paperNumber": 2,
+     "m": 1,
+     "q": "It is ______ today, so take your umbrella.",
+     "o": [
+      "market",
+      "library",
+      "dentist",
+      "ladder",
+      "umbrella",
+      "rainy",
+      "scissors",
+      "brave"
+     ],
+     "a": 5,
+     "e": "الجو ممطر → rainy."
+    },
+    {
+     "paperNumber": 3,
+     "m": 1,
+     "q": "My father climbs the ______ to fix the roof.",
+     "o": [
+      "market",
+      "library",
+      "dentist",
+      "ladder",
+      "umbrella",
+      "rainy",
+      "scissors",
+      "brave"
+     ],
+     "a": 3,
+     "e": "السلّم → ladder."
+    },
+    {
+     "paperNumber": 4,
+     "m": 1,
+     "q": "You can borrow books from the ______.",
+     "o": [
+      "market",
+      "library",
+      "dentist",
+      "ladder",
+      "umbrella",
+      "rainy",
+      "scissors",
+      "brave"
+     ],
+     "a": 1,
+     "e": "المكتبة → library."
+    },
+    {
+     "paperNumber": 5,
+     "m": 1,
+     "q": "The ______ looks after our teeth.",
+     "o": [
+      "market",
+      "library",
+      "dentist",
+      "ladder",
+      "umbrella",
+      "rainy",
+      "scissors",
+      "brave"
+     ],
+     "a": 2,
+     "e": "طبيب الأسنان → dentist."
+    }
    ]
   },
   {
    "title": "GRAMMAR (Items 6–10)",
-   "instruction": "Complete each sentence with ONE word only.",
+   "instruction": "Read the dialogue. For each gap, shade in the bubble under the correct option.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "There ______ two cats under the table.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "I have lived in Muscat ______ 2015.", "lines": 2, "points": [{ "m": 0.5, "t": "since" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "She is very good ______ drawing.", "lines": 2, "points": [{ "m": 0.5, "t": "at" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "______ do you like to drink? Milk, please.", "lines": 2, "points": [{ "m": 0.5, "t": "What" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "Ali is the ______ boy in the class. (tall)", "lines": 2, "points": [{ "m": 0.5, "t": "tallest" }] }
-   ]
-  },
-  {
-   "title": "GRAMMAR/VOCABULARY (Items 11–20)",
-   "instruction": "For each item, shade in the bubble next to the correct option.",
-   "text": {
-    "body": [
-     "Last week, our class went (11) ______ a trip to Nizwa. We travelled (12) ______ bus. First, we visited the old fort. It is very (13) ______. Our teacher told us (14) ______ stories about the past. Then we walked (15) ______ the market. I bought a small (16) ______ for my sister. It was made (17) ______ silver. We (18) ______ our lunch under a big tree. We went (19) ______ home at five o'clock. It (20) ______ a wonderful day."
-    ]
-   },
-   "items": [
-    { "paperNumber": 11, "m": 0.5, "q": "11. Our class went ______ a trip to Nizwa.", "o": ["on", "in", "for", "at"], "a": 0, "e": "go on a trip." },
-    { "paperNumber": 12, "m": 0.5, "q": "12. We travelled ______ bus.", "o": ["by", "in", "with", "on"], "a": 0, "e": "by bus = بالحافلة." },
-    { "paperNumber": 13, "m": 0.5, "q": "13. The old fort is very ______.", "o": ["old", "small", "short", "young"], "a": 0, "e": "الحصن القديم → old." },
-    { "paperNumber": 14, "m": 0.5, "q": "14. Our teacher told us ______ stories about the past.", "o": ["some", "any", "a", "an"], "a": 0, "e": "في الإثبات مع الجمع → some." },
-    { "paperNumber": 15, "m": 0.5, "q": "15. Then we walked ______ the market.", "o": ["around", "under", "between", "behind"], "a": 0, "e": "تجوّلنا في السوق → around." },
-    { "paperNumber": 16, "m": 0.5, "q": "16. I bought a small ______ for my sister. It was made of silver.", "o": ["bracelet", "bread", "pencil", "football"], "a": 0, "e": "شيء من الفضّة → bracelet." },
-    { "paperNumber": 17, "m": 0.5, "q": "17. It was made ______ silver.", "o": ["of", "from", "in", "with"], "a": 0, "e": "made of = مصنوع من." },
-    { "paperNumber": 18, "m": 0.5, "q": "18. We ______ our lunch under a big tree.", "o": ["ate", "eat", "eating", "eats"], "a": 0, "e": "الماضي → ate." },
-    { "paperNumber": 19, "m": 0.5, "q": "19. We went ______ home at five o'clock.", "o": ["back", "again", "away", "out"], "a": 0, "e": "go back home = نعود إلى البيت." },
-    { "paperNumber": 20, "m": 0.5, "q": "20. It ______ a wonderful day.", "o": ["was", "were", "is", "be"], "a": 0, "e": "الماضي المفرد → was." }
+    {
+     "m": 1,
+     "paperNumber": 6,
+     "q": "Ali: Where ______ you go last Friday?",
+     "o": [
+      "do",
+      "did"
+     ],
+     "a": 1,
+     "e": "السؤال عن الماضي: did."
+    },
+    {
+     "m": 1,
+     "paperNumber": 7,
+     "q": "Sami: I ______ to the beach with my father.",
+     "o": [
+      "go",
+      "went"
+     ],
+     "a": 0,
+     "e": "الماضي من go هو went."
+    },
+    {
+     "m": 1,
+     "paperNumber": 8,
+     "q": "Ali: ______ you swim there?",
+     "o": [
+      "Do",
+      "Did"
+     ],
+     "a": 1,
+     "e": "سؤال في الماضي: Did you swim…?"
+    },
+    {
+     "m": 1,
+     "paperNumber": 9,
+     "q": "Sami: Yes, I did. The water ______ warm.",
+     "o": [
+      "was",
+      "were"
+     ],
+     "a": 0,
+     "e": "الماء مفرد: was."
+    },
+    {
+     "m": 1,
+     "paperNumber": 10,
+     "q": "Ali: I like swimming. I ______ go next Friday.",
+     "o": [
+      "will",
+      "was"
+     ],
+     "a": 0,
+     "e": "المستقبل: will go."
+    }
    ]
   },
   {
    "title": "READING 1 (Items 1–5)",
-   "instruction": "For each picture, shade in the bubble next to the correct option.",
+   "instruction": "Read the five short texts. Match each text with the correct picture. For each text, shade in the bubble under the correct option. One picture does not match any text.",
    "items": [
-    { "paperNumber": 1, "m": 1, "q": "Picture 1 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r1.png", "fc": "Picture 1", "o": ["He is planting a flower.", "He is cutting the grass.", "He is watering the tree."], "a": 0, "e": "الولد يغرس زهرة في أصيص → He is planting a flower." },
-    { "paperNumber": 2, "m": 1, "q": "Picture 2 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r2.png", "fc": "Picture 2", "o": ["She is writing a letter.", "She is reading a book.", "She is drawing a picture."], "a": 1, "e": "البنت تقرأ كتاباً مفتوحاً → She is reading a book." },
-    { "paperNumber": 3, "m": 1, "q": "Picture 3 — What does the sign mean?", "f": "shared/ill/g6-english-trial1-t1-r3.png", "fc": "Picture 3", "o": ["Don't turn right.", "You can't take photos.", "Look out! Children crossing."], "a": 2, "e": "مثلّث التحذير مع طفلين → Look out! Children crossing." },
-    { "paperNumber": 4, "m": 1, "q": "Picture 4 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r4.png", "fc": "Picture 4", "o": ["She is cooking food.", "She is washing the dishes.", "She is buying fruit."], "a": 0, "e": "امرأة تطبخ على الموقد → She is cooking food." },
-    { "paperNumber": 5, "m": 1, "q": "Picture 5 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r5.png", "fc": "Picture 5", "o": ["He is riding a bicycle.", "He is driving a car.", "He is fixing a bicycle."], "a": 0, "e": "ولد يركب دراجة → He is riding a bicycle." }
+    {
+     "m": 1,
+     "paperNumber": 1,
+     "q": "Fahad rides his bicycle to school every morning. He puts his books in the basket in front of him.",
+     "f": "shared/ill/g6-english-trial1-t1-r1pics6.png",
+     "fc": "Pictures A – F",
+     "imgWidth": 720,
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 2,
+     "e": "الدراجة → الصورة C."
+    },
+    {
+     "m": 1,
+     "paperNumber": 2,
+     "q": "Every afternoon, Mariam waters the small plants in her garden. She likes the red flowers near the wall.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 4,
+     "e": "سقي النباتات → الصورة E."
+    },
+    {
+     "m": 1,
+     "paperNumber": 3,
+     "q": "On Friday, Ahmed and his family sat under a tree in the park and ate rice, fruit and cake together.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 5,
+     "e": "نزهة العائلة تحت الشجرة → الصورة F."
+    },
+    {
+     "m": 1,
+     "paperNumber": 4,
+     "q": "Nasser holds a long string and runs in the wind. His kite goes up into the blue sky.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 0,
+     "e": "الطائرة الورقية → الصورة A."
+    },
+    {
+     "m": 1,
+     "paperNumber": 5,
+     "q": "Salim and his grandfather sit at a small table. They move the white and black pieces and think a lot.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 3,
+     "e": "الشطرنج → الصورة D. الصورة B (غسل السيارة) لا يطابقها أي نص."
+    }
    ]
   },
   {
    "title": "READING 2 (Items 6–10)",
-   "instruction": "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option.",
+   "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
     "body": [
-     "Salma is twelve years old and she lives in Sohar. She has two brothers. Salma loves reading. Every evening, she reads for one hour before she sleeps. Her favourite books are stories about animals and travel. Last month, she finished a book about camels in the desert. Salma also likes writing short stories. She writes them in a small notebook and reads them to her brothers. In the future, Salma wants to be a writer. Her teacher says her stories are interesting and funny. Salma's father bought her a new dictionary last week because she asked him for one."
+     "Salma is twelve years old and she lives in Sohar with her parents and her two brothers. She goes to a big school near her house and she walks there every morning with her friends. Salma loves reading. Every evening, she reads for one hour before she sleeps, and she always takes a book with her when the family travels. Her favourite books are stories about animals and travel. Last month, she finished a book about camels in the desert and she told her brothers about it. Salma also likes writing short stories. She writes them in a small notebook with a blue cover, and on Fridays she reads them to her brothers in the garden. In the future, Salma wants to be a writer. Her teacher says her stories are interesting and funny. Salma’s father bought her a new dictionary last week because she asked him for one, and she uses it every day to look up new words."
     ]
    },
    "items": [
-    { "paperNumber": 6, "m": 1, "q": "6. Salma lives in Sohar.", "o": ["True", "False"], "a": 0, "e": "«she lives in Sohar»." },
-    { "paperNumber": 7, "m": 1, "q": "7. Salma reads in the morning.", "o": ["True", "False"], "a": 1, "e": "«Every evening, she reads for one hour»." },
-    { "paperNumber": 8, "m": 1, "q": "8. Her favourite books are about animals and travel.", "o": ["True", "False"], "a": 0, "e": "«Her favourite books are stories about animals and travel»." },
-    { "paperNumber": 9, "m": 1, "q": "9. Salma writes her stories in a big book.", "o": ["True", "False"], "a": 1, "e": "«She writes them in a small notebook»." },
-    { "paperNumber": 10, "m": 1, "q": "10. Salma's father bought her a dictionary.", "o": ["True", "False"], "a": 0, "e": "«Salma's father bought her a new dictionary last week»." }
+    {
+     "m": 1,
+     "paperNumber": 6,
+     "q": "Salma lives in Sohar.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "النص: تعيش في صحار."
+    },
+    {
+     "m": 1,
+     "paperNumber": 7,
+     "q": "Salma reads in the morning.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 1,
+     "e": "النص: تقرأ كل مساء قبل النوم → خطأ."
+    },
+    {
+     "m": 1,
+     "paperNumber": 8,
+     "q": "Her favourite books are about animals and travel.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "النص يذكر ذلك → صح."
+    },
+    {
+     "m": 1,
+     "paperNumber": 9,
+     "q": "Salma writes her stories in a big book.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 1,
+     "e": "النص: دفتر صغير بغلاف أزرق → خطأ."
+    },
+    {
+     "m": 1,
+     "paperNumber": 10,
+     "q": "Salma's father bought her a dictionary.",
+     "o": [
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "النص يذكر ذلك → صح."
+    }
    ]
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write these two sentences correctly. Put in capital letters and punctuation marks.",
+   "instruction": "Write an informative text of at least 60 words.",
    "items": [
     {
-     "m": 2,
+     "m": 5,
      "paperNumber": 0,
-     "q": "Rewrite each sentence with the correct capital letters and punctuation.",
-     "parts": [
-      { "t": "A. my sister and i went to the park on friday", "m": 1, "lines": 2, "points": [{ "m": 1, "t": "My sister and I went to the park on Friday." }] },
-      { "t": "B. what is your favourite colour", "m": 1, "lines": 2, "points": [{ "m": 1, "t": "What is your favourite colour?" }] }
+     "q": "Write about your school (at least 60 words). Say where it is, what you do there, which subject you like best and why.",
+     "lines": 14,
+     "points": [
+      {
+       "m": 1,
+       "t": "Writes at least 60 words about the school."
+      },
+      {
+       "m": 1,
+       "t": "Says where the school is and what the student does there."
+      },
+      {
+       "m": 1,
+       "t": "Names the favourite subject and gives a reason."
+      },
+      {
+       "m": 1,
+       "t": "Grammar and vocabulary are mostly correct and appropriate."
+      },
+      {
+       "m": 1,
+       "t": "Spelling and punctuation are mostly correct and the meaning is clear."
+      }
      ]
     }
    ]
   },
   {
    "title": "WRITING 2",
-   "instruction": "Look at the pictures. Then complete each sentence.",
-   "items": [
-    { "paperNumber": 0, "m": 1, "q": "A. He ______", "f": "shared/ill/g6-english-trial1-t1-w1.png", "fc": "Picture A", "lines": 2, "points": [{ "m": 1, "t": "He is running." }] },
-    { "paperNumber": 0, "m": 1, "q": "B. She ______", "f": "shared/ill/g6-english-trial1-t1-w2.png", "fc": "Picture B", "lines": 2, "points": [{ "m": 1, "t": "She is singing." }] },
-    { "paperNumber": 0, "m": 1, "q": "C. They ______", "f": "shared/ill/g6-english-trial1-t1-w3.png", "fc": "Picture C", "lines": 2, "points": [{ "m": 1, "t": "They are playing football." }] }
-   ]
-  },
-  {
-   "title": "WRITING 3",
-   "instruction": "Complete the following task. Write at least 40 words. Situation: Your friend wants to start a new hobby. Write an e-mail to your friend telling him / her about your favourite hobby: what it is, when you do it, why you like it, and what you learn from it. Your writing should be clear and interesting.",
+   "instruction": "Write an e-mail of at least 60 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to your friend about your favourite hobby (at least 40 words).",
-     "lines": 12,
+     "q": "Write an e-mail to your friend about a place you visited last holiday (at least 60 words). Say where you went, who was with you, what you did and what you liked best. Start with Dear … and finish with your name.",
+     "lines": 14,
      "points": [
-      { "m": 1, "t": "Writes at least 40 words in the form of an e-mail (greeting and closing)." },
-      { "m": 1, "t": "Names the hobby and says when he / she does it." },
-      { "m": 1, "t": "Gives reasons why he / she likes it and what he / she learns from it." },
-      { "m": 1, "t": "Grammar and vocabulary are mostly correct and appropriate." },
-      { "m": 1, "t": "Spelling and punctuation are mostly correct and the meaning is clear." }
+      {
+       "m": 1,
+       "t": "Writes at least 60 words in the form of an e-mail (greeting and closing)."
+      },
+      {
+       "m": 1,
+       "t": "Says where he or she went and who was there."
+      },
+      {
+       "m": 1,
+       "t": "Describes what they did and what he or she liked best."
+      },
+      {
+       "m": 1,
+       "t": "Grammar and vocabulary are mostly correct and appropriate."
+      },
+      {
+       "m": 1,
+       "t": "Spelling and punctuation are mostly correct and the meaning is clear."
+      }
      ]
     }
    ]
