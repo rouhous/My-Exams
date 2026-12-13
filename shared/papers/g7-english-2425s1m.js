@@ -24,6 +24,7 @@ window.PAPERS['g7-english-2425s1m'] = {
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g07-2425-s1-ca382d6b.pdf",
+ "coverRows": [{"label":"LISTENING","branches":[{"label":"L1","max":5},{"label":"L2","max":5}],"total":10},{"label":"GRM/VCB","total":10},{"label":"READING","branches":[{"label":"R1","max":4},{"label":"R2","max":6}],"total":10},{"label":"WRITING","branches":[{"label":"W1","max":5},{"label":"W2","max":5}],"total":10}],
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",

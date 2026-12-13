@@ -23,6 +23,7 @@ window.PAPERS['g6-english-2526-s1'] = {
  "lang": "en",
  "letters": "ABCDEF",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g06-2526-s1-239b77fe.pdf",
+ "coverRows": [{"label":"LISTENING","branches":[{"label":"L1","max":5},{"label":"L2","max":5}],"total":10},{"label":"GRM/VCB","branches":[{"label":"VOC","max":5},{"label":"GRM","max":5}],"total":10},{"label":"READING","branches":[{"label":"R1","max":5},{"label":"R2","max":5}],"total":10},{"label":"WRITING","branches":[{"label":"W1","max":5},{"label":"W2","max":5}],"total":10}],
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",
