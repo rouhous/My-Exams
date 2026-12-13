@@ -146,6 +146,7 @@ if(!ZU||(!hasT1&&!hasT2)){
  }else if(!sec){
   var units=(cur&&cur.units)||[];
   o+=groupsHTML(term,{cur:cur,mistake:te});
+  var _rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';if(_rvp)paps.push(_rvp);
   if(terms.length>1){var other=term==='2'?'1':'2',ob=other==='2'?t2:t1;
    o+=row('#t'+other,'⇄','الفصل '+(other==='2'?'الثاني':'الأول'),((ob&&ob.units||[]).length)+' وحدة')}
  }else if(sec==='rev'){
