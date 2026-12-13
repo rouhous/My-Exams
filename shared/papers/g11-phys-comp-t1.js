@@ -1,5 +1,4 @@
-window.PAPERS = window.PAPERS || {};
-window.PAPERS['g11-phys-comp-t1'] = {
+window.PAPERS["g11-phys-comp-t1"] = {
  "grade": 11,
  "gradeAr": "الصف الحادي عشر",
  "subject": "الفيزياء",
@@ -36,7 +35,7 @@ window.PAPERS['g11-phys-comp-t1'] = {
      "m": 4,
      "n": 11,
      "pg": 27,
-     "lv": "AO1",
+     "lv": "AO2",
      "q": "اشرح ما يأتي:\nأ) الفرق بين الدقّة والضبط.\nب) سببين للخطأ المنهجيّ وكيف يُقلَّل كل منهما.\nج) لماذا لا تُكتب نتيجة القياس دون عدم يقين؟",
      "lines": 4,
      "points": [
