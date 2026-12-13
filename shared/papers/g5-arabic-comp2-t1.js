@@ -13,7 +13,7 @@ window.PAPERS["g5-arabic-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  pages: 6,
+  "pages": 6,
  "sections": [
   {
    "title": "الوحدة 1 — المحور الأول: قيمي الإنسانية",
@@ -497,3 +497,4 @@ window.PAPERS["g5-arabic-comp2-t1"] = {
   }
  ]
 };
+
