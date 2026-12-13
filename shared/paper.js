@@ -112,8 +112,10 @@
     function audioHtml(a) {
       var src = typeof a === 'string' ? a : a.src;
       var label = (typeof a === 'object' && a.label) || 'تسجيل الاستماع';
+      var note = (typeof a === 'object' && a.note) || '';
       return '<div class="paudio noprint"><audio controls preload="metadata" src="./' + esc(src) + '"></audio>' +
-        '<span class="palab">' + esc(label) + '</span></div>';
+        '<span class="palab">' + esc(label) + '</span>' +
+        (note ? '<span class="panote">' + esc(note) + '</span>' : '') + '</div>';
     }
     function marks(it) { return it.parts ? it.parts.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
     function areaHtml(k, lines) {

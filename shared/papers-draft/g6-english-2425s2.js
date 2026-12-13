@@ -27,6 +27,7 @@ window.PAPERS['g6-english-2425s2'] = {
   {
    "title": "LISTENING 1 (Items 1–5)",
    "instruction": "You are going to hear five short dialogues about free-time activities. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option.",
+   "audio": { "src": "shared/audio/past/g6-english-2425s2-listening1.mp3", "label": "Listening 1", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الرسمي المطبوع في ورقة الوزارة، وليس تسجيل الوزارة الأصلي." },
    "items": [
     {
      "m": 1,
@@ -73,6 +74,7 @@ window.PAPERS['g6-english-2425s2'] = {
   {
    "title": "LISTENING 2 (Items 6–10)",
    "instruction": "You are going to hear an interview between Sultan and Ameera. Listen, and shade in the bubble next to the correct option.",
+   "audio": { "src": "shared/audio/past/g6-english-2425s2-listening2.mp3", "label": "Listening 2", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الرسمي المطبوع في ورقة الوزارة، وليس تسجيل الوزارة الأصلي." },
    "items": [
     {
      "m": 1,

@@ -392,3 +392,4 @@ body.pp{background:#e8eeec;margin:0}
   .popts{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;row-gap:6px;align-items:start}
   .popts > .popt{height:100%}
 }
+.pp .panote{flex:0 0 100%;font-size:12.5px;line-height:1.5;color:#7a3b12;text-align:center}

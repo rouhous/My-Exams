@@ -2,8 +2,8 @@
    المصدر: مكتبة زاويتي، وزارة التعليم — https://home.moe.gov.om/files/zawity/zw-g06-2425-s1-05f004fd.pdf
    (الملف يحتوي ثلاث أوراق: الصباحية ص١–١٦، المسائية ص١٧–٣٢، الدور الثاني ص٣٣–٤٨.)
    نص الأسئلة والخيارات والدرجات من الورقة الرسمية، والإجابات من دليل التصحيح الرسمي (ص١٣–١٦ من الملف).
-   الصور مقتطعة من الورقة الأصلية. الاستماع: نص الاستماع الرسمي موجود في الملف (ص١١–١٢) ولم يُسجَّل بعد،
-   فقسمَا الاستماع بدون تسجيل حتى الآن. الورقة كاملة: ٨ أقسام، ٤٠ درجة. */
+   الصور مقتطعة من الورقة الأصلية. الاستماع: نص الاستماع الرسمي موجود في الملف (ص١١–١٢) وسُجِّل بصوتنا قراءةً له،
+   والتسجيل مُعلَّم على الصفحة بأنه صوتنا لا تسجيل الوزارة. الورقة كاملة: ٨ أقسام، ٤٠ درجة. */
 window.PAPERS['g6-english-2425s1m'] = {
  "id": "g6-english-2425s1m",
  "grade": 6,
@@ -27,6 +27,7 @@ window.PAPERS['g6-english-2425s1m'] = {
   {
    "title": "LISTENING 1 (Items 1–5)",
    "instruction": "You are going to hear five short dialogues about technology. Match the pictures with the dialogues. For each text, shade in the bubble under the correct option.",
+   "audio": { "src": "shared/audio/past/g6-english-2425s1m-listening1.mp3", "label": "Listening 1 — five short dialogues about technology", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الرسمي المطبوع في ورقة الوزارة، وليس تسجيل الوزارة الأصلي." },
    "items": [
     {
      "m": 1,
@@ -73,6 +74,7 @@ window.PAPERS['g6-english-2425s1m'] = {
   {
    "title": "LISTENING 2 (Items 6–10)",
    "instruction": "You are going to hear an interview between Ali and Sara. Listen, and shade in the bubble next to the correct option.",
+   "audio": { "src": "shared/audio/past/g6-english-2425s1m-listening2.mp3", "label": "Listening 2 — an interview between Ali and Sara", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الرسمي المطبوع في ورقة الوزارة، وليس تسجيل الوزارة الأصلي." },
    "items": [
     {
      "m": 1,
