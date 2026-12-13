@@ -43,6 +43,7 @@
 <script data-zidx="1" src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
 <script src="./shared/zpast.js"></script>
+<script src="./shared/papers-manifest.js?v=1"></script>
 <script src="./shared/learn-path.js?v=4"></script>
 <script>
 var g=+LP.Q('grade'),t=LP.Q('term')==='2'?'2':'1';
@@ -74,7 +75,7 @@ o+='<a class="lp-card" href="./papers.html?grade='+g+'&term='+t+'"><div class="l
 o+='<p class="lp-note">كل مادة تفتح على وحداتها في هذا الفصل، وكل وحدة على دروسها. الملخّص والأسئلة داخل صفحة الدرس.</p>';
 document.getElementById('app').innerHTML=o;
 subs.forEach(function(s,i){
- LP.papers(g,s,t,function(n){
+ function paint(n){
   var el=document.querySelector('[data-papers="'+i+'"]');
   var past=(window.ZPAST&&window.ZPAST[g]&&window.ZPAST[g][s])?window.ZPAST[g][s]:null;
    var pn=past?(past[t]||0):0, pt=past?past.total:0;
@@ -87,7 +88,9 @@ subs.forEach(function(s,i){
   total.n+=n;total.left--;
   if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=(total.n>0?LP.ar(total.n)+' ورقة وزارية':'لا أوراق وزارية')+' للفصل، بالشكل الوزاري';}
 
- });
+ }
+ var mf=window.PAPERS_MANIFEST&&window.PAPERS_MANIFEST[g]&&window.PAPERS_MANIFEST[g][s];
+ if(mf&&mf[t]){paint(mf[t]);}else{LP.papers(g,s,t,paint);}
 });
 }
 </script>
