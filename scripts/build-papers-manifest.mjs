@@ -8,9 +8,10 @@ const out = {};
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js'));
 for (const f of files) {
   const s = fs.readFileSync(path.join(dir, f), 'utf8');
-  const g = (s.match(/"grade":\s*(\d+)/) || [])[1];
-  const sub = (s.match(/"subject":\s*"([^"]+)"/) || [])[1];
-  const t = (s.match(/"term":\s*(\d+)/) || [])[1];
+  /* bare keys ("grade: 12") and quoted keys ("grade": 12) both occur in shared/papers/. */
+  const g = (s.match(/"?\bgrade"?\s*:\s*(\d+)/) || [])[1];
+  const sub = (s.match(/"?\bsubject"?\s*:\s*["']([^"']+)["']/) || [])[1];
+  const t = (s.match(/"?\bterm"?\s*:\s*(\d+)/) || [])[1];
   if (!g || !sub || !t) continue;
   out[g] = out[g] || {};
   out[g][sub] = out[g][sub] || {};
