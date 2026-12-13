@@ -1,5 +1,4 @@
-/* اختبار شامل (٢) — جميع الوحدات — الدراسات الاجتماعية — الصف السابع
-   جُمع من أسئلة أوراق الوحدات نفسها (scripts/build-comp2.mjs). */
+/* g7-social-comp2-t1 — comprehensive training bank, labelled تدريب. */
 window.PAPERS["g7-social-comp2-t1"] = {
  "id": "g7-social-comp2-t1",
  "grade": 7,
@@ -8,12 +7,12 @@ window.PAPERS["g7-social-comp2-t1"] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع الوحدات",
- "h1": "امتحان مادة الدراسات الاجتماعية للصف السابع",
+ "h1": "تدريب مادة الدراسات الاجتماعية للصف السابع",
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  pages: 8,
+ "pages": 8,
  "sections": [
   {
    "title": "الوحدة 1 —",
@@ -561,5 +560,6 @@ window.PAPERS["g7-social-comp2-t1"] = {
     }
    ]
   }
- ]
+ ],
+ "badge": "(تدريب شامل)"
 };

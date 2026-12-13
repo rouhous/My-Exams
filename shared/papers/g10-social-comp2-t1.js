@@ -1,5 +1,4 @@
-/* اختبار شامل (٢) — جميع الوحدات — الدراسات الاجتماعية — الصف العاشر
-   جُمع من أسئلة أوراق الوحدات نفسها (scripts/build-comp2.mjs). */
+/* g10-social-comp2-t1 — comprehensive training bank, labelled تدريب. */
 window.PAPERS["g10-social-comp2-t1"] = {
  "id": "g10-social-comp2-t1",
  "grade": 10,
@@ -8,12 +7,12 @@ window.PAPERS["g10-social-comp2-t1"] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع الوحدات",
- "h1": "امتحان مادة الدراسات الاجتماعية للصف العاشر",
+ "h1": "تدريب مادة الدراسات الاجتماعية للصف العاشر",
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
-  pages: 10,
+ "pages": 10,
  "sections": [
   {
    "title": "الوحدة 1 —",
@@ -825,5 +824,6 @@ window.PAPERS["g10-social-comp2-t1"] = {
     }
    ]
   }
- ]
+ ],
+ "badge": "(تدريب شامل)"
 };

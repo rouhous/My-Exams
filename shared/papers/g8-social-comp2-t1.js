@@ -1,5 +1,4 @@
-/* اختبار شامل (٢) — جميع الوحدات — الدراسات الاجتماعية — الصف الثامن
-   جُمع من أسئلة أوراق الوحدات نفسها (scripts/build-comp2.mjs). */
+/* g8-social-comp2-t1 — comprehensive training bank, labelled تدريب. */
 window.PAPERS["g8-social-comp2-t1"] = {
  "id": "g8-social-comp2-t1",
  "grade": 8,
@@ -8,12 +7,12 @@ window.PAPERS["g8-social-comp2-t1"] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع الوحدات",
- "h1": "امتحان مادة الدراسات الاجتماعية للصف الثامن",
+ "h1": "تدريب مادة الدراسات الاجتماعية للصف الثامن",
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  pages: 8,
+ "pages": 8,
  "sections": [
   {
    "title": "الوحدة 1 —",
@@ -564,5 +563,6 @@ window.PAPERS["g8-social-comp2-t1"] = {
     }
    ]
   }
- ]
+ ],
+ "badge": "(تدريب شامل)"
 };

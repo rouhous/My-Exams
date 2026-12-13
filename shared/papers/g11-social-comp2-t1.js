@@ -1,5 +1,4 @@
-/* اختبار شامل (٢) — جميع الوحدات — الدراسات الاجتماعية — الصف الحادي عشر
-   جُمع من أسئلة أوراق الوحدات نفسها (scripts/build-comp2.mjs). */
+/* g11-social-comp2-t1 — comprehensive training bank, labelled تدريب. */
 window.PAPERS["g11-social-comp2-t1"] = {
  "id": "g11-social-comp2-t1",
  "grade": 11,
@@ -8,12 +7,12 @@ window.PAPERS["g11-social-comp2-t1"] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع الوحدات",
- "h1": "امتحان مادة الدراسات الاجتماعية للصف الحادي عشر",
+ "h1": "تدريب مادة الدراسات الاجتماعية للصف الحادي عشر",
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
-  pages: 9,
+ "pages": 9,
  "sections": [
   {
    "title": "الوحدة 1 —",
@@ -647,5 +646,6 @@ window.PAPERS["g11-social-comp2-t1"] = {
     }
    ]
   }
- ]
+ ],
+ "badge": "(تدريب شامل)"
 };
