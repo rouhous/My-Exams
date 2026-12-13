@@ -233,11 +233,15 @@
         }
       }
     });
+    var scTxt = String(P.scope || '');
+    var rnd = (scTxt.match(/الدور (?:الأول|الثاني)/) || [''])[0];
+    var per = (scTxt.match(/الفترة (?:الصباحية|المسائية)/) || [''])[0];
+    var coverSession = P.session || [rnd, per].filter(Boolean).join(' — ');
     var year = P.year || '٢٠٢٦/٢٠٢٧';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
-      '<p class="cvline">' + esc(P.termAr || '') + ' – الدور الأول</p>' +
+      '<p class="cvline">' + esc(P.termAr || '') + (coverSession ? ' — ' + esc(coverSession) : '') + '</p>' +
       '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
       (P.scope ? '<p class="cvscope">' + esc(P.scope) + '</p>' : '') +
       '<ul class="cvbul">' +
