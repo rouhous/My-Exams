@@ -338,7 +338,7 @@
     var scopeExtra = stripSaid(P.scope, saidParts);
     /* كثافة جدول الغلاف بحسب عدد صفوفه، حتى يبقى الجدول في الصفحة الأولى. */
     var cvN = (cvRows.match(/<tr/g) || []).length + 2;
-    var cvCls = cvN > 40 ? ' cv-d3' : cvN > 28 ? ' cv-d2' : cvN > 18 ? ' cv-d1' : '';
+    var cvCls = cvN > 34 ? ' cv-d3' : cvN > 24 ? ' cv-d2' : cvN > 14 ? ' cv-d1' : '';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
