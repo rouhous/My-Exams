@@ -34,11 +34,11 @@ window.PAPERS['g7-english-2324s1m2'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "Where did the first speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 2, "e": "حسب التسجيل → festival." },
-    { "m": 1, "q": "Where did the second speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 3, "e": "حسب التسجيل → theatre." },
-    { "m": 1, "q": "Where did the third speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 0, "e": "حسب التسجيل → funfair." },
-    { "m": 1, "q": "Where did the fourth speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 5, "e": "حسب التسجيل → cinema." },
-    { "m": 1, "q": "Where did the fifth speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 4, "e": "حسب التسجيل → watching the match." }
+    { "paperNumber": 1, "m": 1, "q": "Where did the first speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 2, "e": "حسب التسجيل → festival." },
+    { "paperNumber": 2, "m": 1, "q": "Where did the second speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 3, "e": "حسب التسجيل → theatre." },
+    { "paperNumber": 3, "m": 1, "q": "Where did the third speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 0, "e": "حسب التسجيل → funfair." },
+    { "paperNumber": 4, "m": 1, "q": "Where did the fourth speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 5, "e": "حسب التسجيل → cinema." },
+    { "paperNumber": 5, "m": 1, "q": "Where did the fifth speaker go?", "o": ["funfair", "concert", "festival", "theatre", "watching the match", "cinema"], "a": 4, "e": "حسب التسجيل → watching the match." }
    ]
   },
   {
@@ -50,22 +50,22 @@ window.PAPERS['g7-english-2324s1m2'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "6. Where did Sami go for shopping last week?", "lines": 2, "points": [{ "m": 1, "t": "The mall" }] },
-    { "m": 1, "q": "7. What did he buy firstly?", "lines": 2, "points": [{ "m": 1, "t": "bread / some bread" }] },
-    { "m": 1, "q": "8. What time did Sami buy the teddy bear?", "lines": 2, "points": [{ "m": 1, "t": "10 o'clock" }] },
-    { "m": 1, "q": "9. Who did he buy the cough syrup for?", "lines": 2, "points": [{ "m": 1, "t": "Sara / his daughter" }] },
-    { "m": 1, "q": "10. How did he feel when he finished shopping?", "lines": 2, "points": [{ "m": 1, "t": "hungry" }] }
+    { "paperNumber": 6, "m": 1, "q": "6. Where did Sami go for shopping last week?", "lines": 2, "points": [{ "m": 1, "t": "The mall" }] },
+    { "paperNumber": 7, "m": 1, "q": "7. What did he buy firstly?", "lines": 2, "points": [{ "m": 1, "t": "bread / some bread" }] },
+    { "paperNumber": 8, "m": 1, "q": "8. What time did Sami buy the teddy bear?", "lines": 2, "points": [{ "m": 1, "t": "10 o'clock" }] },
+    { "paperNumber": 9, "m": 1, "q": "9. Who did he buy the cough syrup for?", "lines": 2, "points": [{ "m": 1, "t": "Sara / his daughter" }] },
+    { "paperNumber": 10, "m": 1, "q": "10. How did he feel when he finished shopping?", "lines": 2, "points": [{ "m": 1, "t": "hungry" }] }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kitchen. [½ mark each]",
    "items": [
-    { "m": 0.5, "q": "1. (adjective) feeling you need to take rest. e.g. She was ti _ _ _ after a long day at the school.", "lines": 1, "points": [{ "m": 0.5, "t": "tired" }] },
-    { "m": 0.5, "q": "2. (verb) to be in the same place for a period of time. e.g. I prefer to st _ _ at home to watch T.V in the evening.", "lines": 1, "points": [{ "m": 0.5, "t": "stay" }] },
-    { "m": 0.5, "q": "3. (noun) a form of entertainment which has funny clowns and wild animals' acts. e.g. Did you go to the cir _ _ _ to watch the lion show?", "lines": 1, "points": [{ "m": 0.5, "t": "circus" }] },
-    { "m": 0.5, "q": "4. (verb) to dislike something or someone. e.g. I ha _ _ reading horror stories.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }] },
-    { "m": 0.5, "q": "5. (adverb) not quickly / not fast. e.g. Fatma walked sl _ _ _ _ because she injured her leg yesterday.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) feeling you need to take rest. e.g. She was ti _ _ _ after a long day at the school.", "lines": 1, "points": [{ "m": 0.5, "t": "tired" }] },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) to be in the same place for a period of time. e.g. I prefer to st _ _ at home to watch T.V in the evening.", "lines": 1, "points": [{ "m": 0.5, "t": "stay" }] },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (noun) a form of entertainment which has funny clowns and wild animals' acts. e.g. Did you go to the cir _ _ _ to watch the lion show?", "lines": 1, "points": [{ "m": 0.5, "t": "circus" }] },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (verb) to dislike something or someone. e.g. I ha _ _ reading horror stories.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }] },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) not quickly / not fast. e.g. Fatma walked sl _ _ _ _ because she injured her leg yesterday.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] }
    ]
   },
   {
@@ -77,11 +77,11 @@ window.PAPERS['g7-english-2324s1m2'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "6. It was snowing ______ he arrived there", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 8, "e": "ظرف زمن → when." },
-    { "m": 0.5, "q": "7. The weather ______ very cold", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 6, "e": "مفرد ماضٍ → was." },
-    { "m": 0.5, "q": "8. he ate some cake ______ drank some coffee", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 0, "e": "عطف → and." },
-    { "m": 0.5, "q": "9. Some children were ______", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 3, "e": "بعد were → skating." },
-    { "m": 0.5, "q": "10. It was ______ happiest day", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 5, "e": "the happiest." }
+    { "paperNumber": 6, "m": 0.5, "q": "6. It was snowing ______ he arrived there", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 8, "e": "ظرف زمن → when." },
+    { "paperNumber": 7, "m": 0.5, "q": "7. The weather ______ very cold", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 6, "e": "مفرد ماضٍ → was." },
+    { "paperNumber": 8, "m": 0.5, "q": "8. he ate some cake ______ drank some coffee", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 0, "e": "عطف → and." },
+    { "paperNumber": 9, "m": 0.5, "q": "9. Some children were ______", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 3, "e": "بعد were → skating." },
+    { "paperNumber": 10, "m": 0.5, "q": "10. It was ______ happiest day", "o": ["and", "but", "skate", "skating", "than", "the", "was", "were", "when", "why"], "a": 5, "e": "the happiest." }
    ]
   },
   {
@@ -93,26 +93,26 @@ window.PAPERS['g7-english-2324s1m2'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. Rainforests ______ hot and wet", "o": ["are", "is", "be", "was"], "a": 0, "e": "جمع → are." },
-    { "m": 0.5, "q": "12. They are ______ the equator", "o": ["of", "that", "any", "near"], "a": 3, "e": "قريب من → near." },
-    { "m": 0.5, "q": "13. ______ biggest rainforest", "o": ["Than", "Then", "The", "This"], "a": 2, "e": "التفضيل → The." },
-    { "m": 0.5, "q": "14. Different ______ live there like tigers and lions", "o": ["birds", "trees", "animals", "flowers"], "a": 2, "e": "نمار وسباع → animals." },
-    { "m": 0.5, "q": "15. it ______ insects", "o": ["wears", "makes", "plays", "eats"], "a": 3, "e": "تأكل الحشرات → eats." },
-    { "m": 0.5, "q": "16. I was ______ that nobody lives in rainforests", "o": ["think", "thinking", "thought", "thinks"], "a": 1, "e": "was thinking." },
-    { "m": 0.5, "q": "17. there are many ______ live in the rainforests", "o": ["toys", "clothes", "people", "houses"], "a": 2, "e": "ناس → people." },
-    { "m": 0.5, "q": "18. They grow nuts and ______ like bananas", "o": ["seeds", "fruits", "leaves", "roots"], "a": 1, "e": "فواكه → fruits." },
-    { "m": 0.5, "q": "19. Oman ______ not have any rainforests", "o": ["do", "was", "does", "were"], "a": 2, "e": "مفرد مضارع → does." },
-    { "m": 0.5, "q": "20. I ______ reading about this exciting environment", "o": ["enjoy", "travel", "wrap", "drive"], "a": 0, "e": "أستمتع → enjoy." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. Rainforests ______ hot and wet", "o": ["are", "is", "be", "was"], "a": 0, "e": "جمع → are." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. They are ______ the equator", "o": ["of", "that", "any", "near"], "a": 3, "e": "قريب من → near." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. ______ biggest rainforest", "o": ["Than", "Then", "The", "This"], "a": 2, "e": "التفضيل → The." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. Different ______ live there like tigers and lions", "o": ["birds", "trees", "animals", "flowers"], "a": 2, "e": "نمار وسباع → animals." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. it ______ insects", "o": ["wears", "makes", "plays", "eats"], "a": 3, "e": "تأكل الحشرات → eats." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. I was ______ that nobody lives in rainforests", "o": ["think", "thinking", "thought", "thinks"], "a": 1, "e": "was thinking." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. there are many ______ live in the rainforests", "o": ["toys", "clothes", "people", "houses"], "a": 2, "e": "ناس → people." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. They grow nuts and ______ like bananas", "o": ["seeds", "fruits", "leaves", "roots"], "a": 1, "e": "فواكه → fruits." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. Oman ______ not have any rainforests", "o": ["do", "was", "does", "were"], "a": 2, "e": "مفرد مضارع → does." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. I ______ reading about this exciting environment", "o": ["enjoy", "travel", "wrap", "drive"], "a": 0, "e": "أستمتع → enjoy." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "1. In my holiday, I visited Jibreen Castle in Bahla. It was a great place. I took many photos with my new camera.", "f": "shared/ill/moe-g7-english-2324s1m2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "زيارة قلعة → صورة القلعة (B)." },
-    { "m": 1, "q": "2. Talal and his family went to a famous Indian restaurant. They ate Indian food. The food was hot and spicy.", "f": "shared/ill/moe-g7-english-2324s1m2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "مطعم وأكل → الصورة C." },
-    { "m": 1, "q": "3. Last summer holiday, my grandmother planted some flowers. They were very beautiful and colourful. I helped her to water them daily.", "f": "shared/ill/moe-g7-english-2324s1m2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "جدّة تزرع أزهارًا → الصورة A." },
-    { "m": 1, "q": "4. Khalid had a lot of fun in his holiday. He went to Nizwa. He visited Nizwa fort, and he rode his bike between old houses.", "f": "shared/ill/moe-g7-english-2324s1m2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "يركب دراجته → الصورة F." }
+    { "paperNumber": 1, "m": 1, "q": "1. In my holiday, I visited Jibreen Castle in Bahla. It was a great place. I took many photos with my new camera.", "f": "shared/ill/moe-g7-english-2324s1m2-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "زيارة قلعة → صورة القلعة (B)." },
+    { "paperNumber": 2, "m": 1, "q": "2. Talal and his family went to a famous Indian restaurant. They ate Indian food. The food was hot and spicy.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "مطعم وأكل → الصورة C." },
+    { "paperNumber": 3, "m": 1, "q": "3. Last summer holiday, my grandmother planted some flowers. They were very beautiful and colourful. I helped her to water them daily.", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "جدّة تزرع أزهارًا → الصورة A." },
+    { "paperNumber": 4, "m": 1, "q": "4. Khalid had a lot of fun in his holiday. He went to Nizwa. He visited Nizwa fort, and he rode his bike between old houses.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "يركب دراجته → الصورة F." }
    ]
   },
   {
@@ -127,12 +127,12 @@ window.PAPERS['g7-english-2324s1m2'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "5. Most people watch online videos for ______ and to have fun.", "o": ["education", "medicine", "instruction"], "a": 0, "e": "تعليم → education." },
-    { "m": 1, "q": "6. According to the writer, parents like watching news and ______ videos.", "o": ["cartoon", "sport", "comedy"], "a": 2, "e": "كوميديا → comedy." },
-    { "m": 1, "q": "7. Online videos help people to know the news ______.", "o": ["suddenly", "immediately", "lately"], "a": 1, "e": "فورًا → immediately." },
-    { "m": 1, "q": "8. Eating junk food while watching videos may cause ______.", "o": ["heart disease", "cancer", "obesity"], "a": 2, "e": "البدانة → obesity." },
-    { "m": 1, "q": "9. Watching videos for a long time can make ______ forget doing their homework.", "o": ["friends", "students", "parents"], "a": 1, "e": "الطلبة → students." },
-    { "m": 1, "q": "10. Parents should not allow children to watch online videos more than two hours per ______.", "o": ["day", "week", "month"], "a": 0, "e": "في اليوم → day." }
+    { "paperNumber": 5, "m": 1, "q": "5. Most people watch online videos for ______ and to have fun.", "o": ["education", "medicine", "instruction"], "a": 0, "e": "تعليم → education." },
+    { "paperNumber": 6, "m": 1, "q": "6. According to the writer, parents like watching news and ______ videos.", "o": ["cartoon", "sport", "comedy"], "a": 2, "e": "كوميديا → comedy." },
+    { "paperNumber": 7, "m": 1, "q": "7. Online videos help people to know the news ______.", "o": ["suddenly", "immediately", "lately"], "a": 1, "e": "فورًا → immediately." },
+    { "paperNumber": 8, "m": 1, "q": "8. Eating junk food while watching videos may cause ______.", "o": ["heart disease", "cancer", "obesity"], "a": 2, "e": "البدانة → obesity." },
+    { "paperNumber": 9, "m": 1, "q": "9. Watching videos for a long time can make ______ forget doing their homework.", "o": ["friends", "students", "parents"], "a": 1, "e": "الطلبة → students." },
+    { "paperNumber": 10, "m": 1, "q": "10. Parents should not allow children to watch online videos more than two hours per ______.", "o": ["day", "week", "month"], "a": 0, "e": "في اليوم → day." }
    ]
   },
   {
@@ -141,6 +141,7 @@ window.PAPERS['g7-english-2324s1m2'] = {
    "items": [
     {
      "m": 4,
+     "paperNumber": 0,
      "q": "Write a paragraph about Jokha Al Harthi using all the information in the box.",
      "lines": 10,
      "points": [
@@ -158,6 +159,7 @@ window.PAPERS['g7-english-2324s1m2'] = {
    "items": [
     {
      "m": 6,
+     "paperNumber": 0,
      "q": "Write an email to Majid / Marwa about your last summer holiday in Oman (at least 60 words).",
      "lines": 14,
      "points": [

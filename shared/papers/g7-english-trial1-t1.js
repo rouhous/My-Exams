@@ -28,11 +28,11 @@ window.PAPERS['g7-english-trial1-t1'] = {
    "instruction": "You are going to hear five people speaking. What did they do at the weekend? Listen, and for each item choose the correct picture.",
    "audio": { "src": "shared/audio/past/g7-english-trial1-t1-listening1.mp3", "label": "تسجيل الاستماع ١", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "Item 1 — What did the first speaker do at the weekend?", "f": "shared/ill/g7-english-trial1-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "زيارة الجدة والغداء معها → الصورة E." },
-    { "m": 1, "q": "Item 2 — What did the second speaker do at the weekend?", "f": "shared/ill/g7-english-trial1-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "قرأ قصة في البيت → الصورة D." },
-    { "m": 1, "q": "Item 3 — What did the third speaker do at the weekend?", "f": "shared/ill/g7-english-trial1-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "مباراة في الحديقة → الصورة A." },
-    { "m": 1, "q": "Item 4 — What did the fourth speaker do at the weekend?", "f": "shared/ill/g7-english-trial1-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "كيكة في المطبخ → الصورة B." },
-    { "m": 1, "q": "Item 5 — What did the fifth speaker do at the weekend?", "f": "shared/ill/g7-english-trial1-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "تنظيف الغرفة وغسل السيارة → الصورة F." }
+    { "paperNumber": 1, "m": 1, "q": "Item 1 — What did the first speaker do at the weekend?", "f": "shared/ill/g7-english-trial1-t1-l1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "زيارة الجدة والغداء معها → الصورة E." },
+    { "paperNumber": 2, "m": 1, "q": "Item 2 — What did the second speaker do at the weekend?", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "قرأ قصة في البيت → الصورة D." },
+    { "paperNumber": 3, "m": 1, "q": "Item 3 — What did the third speaker do at the weekend?", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "مباراة في الحديقة → الصورة A." },
+    { "paperNumber": 4, "m": 1, "q": "Item 4 — What did the fourth speaker do at the weekend?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "كيكة في المطبخ → الصورة B." },
+    { "paperNumber": 5, "m": 1, "q": "Item 5 — What did the fifth speaker do at the weekend?", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "تنظيف الغرفة وغسل السيارة → الصورة F." }
    ]
   },
   {
@@ -40,22 +40,22 @@ window.PAPERS['g7-english-trial1-t1'] = {
    "instruction": "You are going to hear Maryam talking about her visit to Salalah. Listen, and for each item write a short answer (not more than FOUR WORDS).",
    "audio": { "src": "shared/audio/past/g7-english-trial1-t1-listening2.mp3", "label": "تسجيل الاستماع ٢", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "6. When did Maryam go to Salalah?", "lines": 2, "points": [{ "m": 1, "t": "last month" }] },
-    { "m": 1, "q": "7. Who did she go with?", "lines": 2, "points": [{ "m": 1, "t": "her aunt and her two brothers / her aunt" }] },
-    { "m": 1, "q": "8. How did they travel to Salalah?", "lines": 2, "points": [{ "m": 1, "t": "by car" }] },
-    { "m": 1, "q": "9. What did she buy in the old market?", "lines": 2, "points": [{ "m": 1, "t": "some frankincense / frankincense" }] },
-    { "m": 1, "q": "10. Why was Wadi Darbat her favourite place? Because ______", "lines": 2, "points": [{ "m": 1, "t": "they saw camels and small waterfalls / she saw camels and waterfalls" }] }
+    { "paperNumber": 6, "m": 1, "q": "6. When did Maryam go to Salalah?", "lines": 2, "points": [{ "m": 1, "t": "last month" }] },
+    { "paperNumber": 7, "m": 1, "q": "7. Who did she go with?", "lines": 2, "points": [{ "m": 1, "t": "her aunt and her two brothers / her aunt" }] },
+    { "paperNumber": 8, "m": 1, "q": "8. How did they travel to Salalah?", "lines": 2, "points": [{ "m": 1, "t": "by car" }] },
+    { "paperNumber": 9, "m": 1, "q": "9. What did she buy in the old market?", "lines": 2, "points": [{ "m": 1, "t": "some frankincense / frankincense" }] },
+    { "paperNumber": 10, "m": 1, "q": "10. Why was Wadi Darbat her favourite place? Because ______", "lines": 2, "points": [{ "m": 1, "t": "they saw camels and small waterfalls / she saw camels and waterfalls" }] }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
    "items": [
-    { "m": 0.5, "q": "1. (noun) a place with a lot of books that you can borrow. e.g. I take two stories every week from the lib _ _ _ _ _ near our school.", "lines": 1, "points": [{ "m": 0.5, "t": "library" }] },
-    { "m": 0.5, "q": "2. (adjective) very good to eat. e.g. The fish was del _ _ _ _ _ _ _, so I ate all of it.", "lines": 1, "points": [{ "m": 0.5, "t": "delicious" }] },
-    { "m": 0.5, "q": "3. (verb) to go from one place to another. e.g. We tr _ _ _ _ to Salalah by car last summer.", "lines": 1, "points": [{ "m": 0.5, "t": "travel" }] },
-    { "m": 0.5, "q": "4. (noun) a person who flies a plane. e.g. My uncle is a p _ _ _ _, and he works for Oman Air.", "lines": 1, "points": [{ "m": 0.5, "t": "pilot" }] },
-    { "m": 0.5, "q": "5. (adverb) with a lot of noise. e.g. The children played lou _ _ _ _ in the garden.", "lines": 1, "points": [{ "m": 0.5, "t": "loudly" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (noun) a place with a lot of books that you can borrow. e.g. I take two stories every week from the lib _ _ _ _ _ near our school.", "lines": 1, "points": [{ "m": 0.5, "t": "library" }] },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (adjective) very good to eat. e.g. The fish was del _ _ _ _ _ _ _, so I ate all of it.", "lines": 1, "points": [{ "m": 0.5, "t": "delicious" }] },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (verb) to go from one place to another. e.g. We tr _ _ _ _ to Salalah by car last summer.", "lines": 1, "points": [{ "m": 0.5, "t": "travel" }] },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (noun) a person who flies a plane. e.g. My uncle is a p _ _ _ _, and he works for Oman Air.", "lines": 1, "points": [{ "m": 0.5, "t": "pilot" }] },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) with a lot of noise. e.g. The children played lou _ _ _ _ in the garden.", "lines": 1, "points": [{ "m": 0.5, "t": "loudly" }] }
    ]
   },
   {
@@ -67,11 +67,11 @@ window.PAPERS['g7-english-trial1-t1'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "6. my brother ______ I went to the beach", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 0, "e": "عطف → and." },
-    { "m": 0.5, "q": "7. The water ______ very cold", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 7, "e": "مفرد ماضٍ → was." },
-    { "m": 0.5, "q": "8. We stayed there ______ four o'clock", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 6, "e": "حتى → until." },
-    { "m": 0.5, "q": "9. My brother asked me ______ I wanted to swim", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 3, "e": "سؤال غير مباشر → if." },
-    { "m": 0.5, "q": "10. I said no ______ I was tired", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 1, "e": "السبب → because." }
+    { "paperNumber": 6, "m": 0.5, "q": "6. my brother ______ I went to the beach", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 0, "e": "عطف → and." },
+    { "paperNumber": 7, "m": 0.5, "q": "7. The water ______ very cold", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 7, "e": "مفرد ماضٍ → was." },
+    { "paperNumber": 8, "m": 0.5, "q": "8. We stayed there ______ four o'clock", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 6, "e": "حتى → until." },
+    { "paperNumber": 9, "m": 0.5, "q": "9. My brother asked me ______ I wanted to swim", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 3, "e": "سؤال غير مباشر → if." },
+    { "paperNumber": 10, "m": 0.5, "q": "10. I said no ______ I was tired", "o": ["and", "because", "how", "if", "the", "than", "until", "was", "were", "when"], "a": 1, "e": "السبب → because." }
    ]
   },
   {
@@ -83,26 +83,26 @@ window.PAPERS['g7-english-trial1-t1'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. Oman is a country ______ many mountains and deserts", "o": ["with", "of", "at", "for"], "a": 0, "e": "with many → with." },
-    { "m": 0.5, "q": "12. The falcon is ______ beautiful bird", "o": ["a", "an", "the", "some"], "a": 0, "e": "قبل حرف ساكن → a." },
-    { "m": 0.5, "q": "13. It ______ fast", "o": ["fly", "flies", "flying", "flew"], "a": 1, "e": "مفرد مضارع → flies." },
-    { "m": 0.5, "q": "14. People ______ falcons for hunting in the past", "o": ["use", "uses", "using", "used"], "a": 3, "e": "في الماضي → used." },
-    { "m": 0.5, "q": "15. Today, there ______ many falcon centres in Oman", "o": ["is", "are", "was", "be"], "a": 1, "e": "جمع → are." },
-    { "m": 0.5, "q": "16. A falcon does not eat ______, it eats meat", "o": ["plants", "meat", "water", "grass"], "a": 0, "e": "لا يأكل النباتات → plants." },
-    { "m": 0.5, "q": "17. It can see small animals ______ the sky", "o": ["from", "in", "at", "on"], "a": 1, "e": "في السماء → in." },
-    { "m": 0.5, "q": "18. Falcons are ______ than other birds", "o": ["fast", "faster", "fastest", "more fast"], "a": 1, "e": "مقارنة → faster." },
-    { "m": 0.5, "q": "19. ______ people love this bird", "o": ["Much", "Many", "A", "Any"], "a": 1, "e": "مع جمع → Many." },
-    { "m": 0.5, "q": "20. I ______ reading about falcons", "o": ["enjoy", "enjoys", "enjoying", "enjoyed"], "a": 0, "e": "بعد I → enjoy." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. Oman is a country ______ many mountains and deserts", "o": ["with", "of", "at", "for"], "a": 0, "e": "with many → with." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. The falcon is ______ beautiful bird", "o": ["a", "an", "the", "some"], "a": 0, "e": "قبل حرف ساكن → a." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. It ______ fast", "o": ["fly", "flies", "flying", "flew"], "a": 1, "e": "مفرد مضارع → flies." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. People ______ falcons for hunting in the past", "o": ["use", "uses", "using", "used"], "a": 3, "e": "في الماضي → used." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. Today, there ______ many falcon centres in Oman", "o": ["is", "are", "was", "be"], "a": 1, "e": "جمع → are." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. A falcon does not eat ______, it eats meat", "o": ["plants", "meat", "water", "grass"], "a": 0, "e": "لا يأكل النباتات → plants." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. It can see small animals ______ the sky", "o": ["from", "in", "at", "on"], "a": 1, "e": "في السماء → in." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. Falcons are ______ than other birds", "o": ["fast", "faster", "fastest", "more fast"], "a": 1, "e": "مقارنة → faster." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. ______ people love this bird", "o": ["Much", "Many", "A", "Any"], "a": 1, "e": "مع جمع → Many." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. I ______ reading about falcons", "o": ["enjoy", "enjoys", "enjoying", "enjoyed"], "a": 0, "e": "بعد I → enjoy." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "1. Last Friday, Salim and his father went to the sea early in the morning. They sat on the rocks and waited. After two hours Salim caught a big fish.", "f": "shared/ill/g7-english-trial1-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "صيد السمك → الصورة A." },
-    { "m": 1, "q": "2. Our school started a new club this year. Every Tuesday, the students of the club go to the school garden and put small trees in the ground.", "f": "shared/ill/g7-english-trial1-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "زراعة الأشجار → الصورة B." },
-    { "m": 1, "q": "3. Fatma loves animals. Every weekend she goes to her uncle's farm in Al Khoudh and rides her favourite animal there.", "f": "shared/ill/g7-english-trial1-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "ركوب الحصان → الصورة C." },
-    { "m": 1, "q": "4. Aisha helped her mother in the kitchen. They made bread and a chocolate cake for the family.", "f": "shared/ill/g7-english-trial1-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "الخبز والكيك في المطبخ → الصورة F." }
+    { "paperNumber": 1, "m": 1, "q": "1. Last Friday, Salim and his father went to the sea early in the morning. They sat on the rocks and waited. After two hours Salim caught a big fish.", "f": "shared/ill/g7-english-trial1-t1-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "صيد السمك → الصورة A." },
+    { "paperNumber": 2, "m": 1, "q": "2. Our school started a new club this year. Every Tuesday, the students of the club go to the school garden and put small trees in the ground.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "زراعة الأشجار → الصورة B." },
+    { "paperNumber": 3, "m": 1, "q": "3. Fatma loves animals. Every weekend she goes to her uncle's farm in Al Khoudh and rides her favourite animal there.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "ركوب الحصان → الصورة C." },
+    { "paperNumber": 4, "m": 1, "q": "4. Aisha helped her mother in the kitchen. They made bread and a chocolate cake for the family.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "الخبز والكيك في المطبخ → الصورة F." }
    ]
   },
   {
@@ -119,12 +119,12 @@ window.PAPERS['g7-english-trial1-t1'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "5. A diary is a small book where you write about ______.", "o": ["your day", "your school", "your family"], "a": 0, "e": "عن يومك → your day." },
-    { "m": 1, "q": "6. Writing about a trip helps you to ______ the good things.", "o": ["forget", "remember", "change"], "a": 1, "e": "تتذكّر → remember." },
-    { "m": 1, "q": "7. Writing every day makes your ______ better.", "o": ["English", "drawing", "sport"], "a": 0, "e": "الإنجليزية → English." },
-    { "m": 1, "q": "8. A diary helps you to organize your ______.", "o": ["books", "ideas", "clothes"], "a": 1, "e": "أفكارك → ideas." },
-    { "m": 1, "q": "9. Writing about a problem makes you feel ______.", "o": ["angry", "calm", "tired"], "a": 1, "e": "هادئًا → calm." },
-    { "m": 1, "q": "10. You need about ______ minutes a day to write a diary.", "o": ["ten", "twenty", "thirty"], "a": 0, "e": "عشر دقائق → ten." }
+    { "paperNumber": 5, "m": 1, "q": "5. A diary is a small book where you write about ______.", "o": ["your day", "your school", "your family"], "a": 0, "e": "عن يومك → your day." },
+    { "paperNumber": 6, "m": 1, "q": "6. Writing about a trip helps you to ______ the good things.", "o": ["forget", "remember", "change"], "a": 1, "e": "تتذكّر → remember." },
+    { "paperNumber": 7, "m": 1, "q": "7. Writing every day makes your ______ better.", "o": ["English", "drawing", "sport"], "a": 0, "e": "الإنجليزية → English." },
+    { "paperNumber": 8, "m": 1, "q": "8. A diary helps you to organize your ______.", "o": ["books", "ideas", "clothes"], "a": 1, "e": "أفكارك → ideas." },
+    { "paperNumber": 9, "m": 1, "q": "9. Writing about a problem makes you feel ______.", "o": ["angry", "calm", "tired"], "a": 1, "e": "هادئًا → calm." },
+    { "paperNumber": 10, "m": 1, "q": "10. You need about ______ minutes a day to write a diary.", "o": ["ten", "twenty", "thirty"], "a": 0, "e": "عشر دقائق → ten." }
    ]
   },
   {
@@ -133,6 +133,7 @@ window.PAPERS['g7-english-trial1-t1'] = {
    "items": [
     {
      "m": 4,
+     "paperNumber": 0,
      "q": "Write a paragraph about Ibn Battuta using all the information in the box.",
      "lines": 10,
      "points": [
@@ -150,6 +151,7 @@ window.PAPERS['g7-english-trial1-t1'] = {
    "items": [
     {
      "m": 6,
+     "paperNumber": 0,
      "q": "Write an email to Emma / Tom about your school day (at least 60 words). You are Nasser / Noora.",
      "lines": 14,
      "points": [

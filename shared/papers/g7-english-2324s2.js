@@ -33,11 +33,11 @@ window.PAPERS['g7-english-2324s2'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "Item 1 — Where did the first speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 5, "e": "سجاد وخيام وألعاب نارية → festival." },
-    { "m": 1, "q": "Item 2 — Where did the second speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 0, "e": "فيلم وشاشة كبيرة → cinema." },
-    { "m": 1, "q": "Item 3 — Where did the third speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 4, "e": "موسيقى وغنّاء → concert." },
-    { "m": 1, "q": "Item 4 — Where did the fourth speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 3, "e": "مسرحية هاملت → theatre." },
-    { "m": 1, "q": "Item 5 — Where did the fifth speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 2, "e": "مهرّج وحيوانات مدرّبة → circus." }
+    { "paperNumber": 1, "m": 1, "q": "Item 1 — Where did the first speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 5, "e": "سجاد وخيام وألعاب نارية → festival." },
+    { "paperNumber": 2, "m": 1, "q": "Item 2 — Where did the second speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 0, "e": "فيلم وشاشة كبيرة → cinema." },
+    { "paperNumber": 3, "m": 1, "q": "Item 3 — Where did the third speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 4, "e": "موسيقى وغنّاء → concert." },
+    { "paperNumber": 4, "m": 1, "q": "Item 4 — Where did the fourth speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 3, "e": "مسرحية هاملت → theatre." },
+    { "paperNumber": 5, "m": 1, "q": "Item 5 — Where did the fifth speaker go last week?", "o": ["cinema", "funfair", "circus", "theatre", "concert", "festival"], "a": 2, "e": "مهرّج وحيوانات مدرّبة → circus." }
    ]
   },
   {
@@ -49,22 +49,22 @@ window.PAPERS['g7-english-2324s2'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "6. When did he go to Nizwa?", "lines": 2, "points": [{ "m": 1, "t": "Last Sunday / Sunday" }] },
-    { "m": 1, "q": "7. Who went with Ahmed?", "lines": 2, "points": [{ "m": 1, "t": "his father / father" }] },
-    { "m": 1, "q": "8. What did he buy from Nizwa Souq?", "lines": 2, "points": [{ "m": 1, "t": "a dishdasha / an Omani dishdasha / dishdasha" }] },
-    { "m": 1, "q": "9. Where did they go to drink coffee?", "lines": 2, "points": [{ "m": 1, "t": "Anat Café / café / Anat" }] },
-    { "m": 1, "q": "10. Why is the souq closed earlier at 11:00 am on Fridays? Because ______", "lines": 2, "points": [{ "m": 1, "t": "people go to Friday prayer / pray / prayer" }] }
+    { "paperNumber": 6, "m": 1, "q": "6. When did he go to Nizwa?", "lines": 2, "points": [{ "m": 1, "t": "Last Sunday / Sunday" }] },
+    { "paperNumber": 7, "m": 1, "q": "7. Who went with Ahmed?", "lines": 2, "points": [{ "m": 1, "t": "his father / father" }] },
+    { "paperNumber": 8, "m": 1, "q": "8. What did he buy from Nizwa Souq?", "lines": 2, "points": [{ "m": 1, "t": "a dishdasha / an Omani dishdasha / dishdasha" }] },
+    { "paperNumber": 9, "m": 1, "q": "9. Where did they go to drink coffee?", "lines": 2, "points": [{ "m": 1, "t": "Anat Café / café / Anat" }] },
+    { "paperNumber": 10, "m": 1, "q": "10. Why is the souq closed earlier at 11:00 am on Fridays? Because ______", "lines": 2, "points": [{ "m": 1, "t": "people go to Friday prayer / pray / prayer" }] }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
    "items": [
-    { "m": 0.5, "q": "1. (adjective) not wet. e.g. The weather in the deserts is almost d _ _ and very hot.", "lines": 1, "points": [{ "m": 0.5, "t": "dry" }] },
-    { "m": 0.5, "q": "2. (noun) silver and gold jewellery women wear in their fingers. e.g. This is the r _ _ _ my father gave me on my last birthday.", "lines": 1, "points": [{ "m": 0.5, "t": "ring" }] },
-    { "m": 0.5, "q": "3. (adjective) something makes you laugh. e.g. I watched a comedy movie about Joha, it was fu _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "funny" }] },
-    { "m": 0.5, "q": "4. (adverb) not quickly. e.g. The rabbit runs fast, but the turtle moves sl _ _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] },
-    { "m": 0.5, "q": "5. (verb) to make things for the first time. e.g. Edison was the first one to in _ _ _ _ the electric light.", "lines": 1, "points": [{ "m": 0.5, "t": "invent" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) not wet. e.g. The weather in the deserts is almost d _ _ and very hot.", "lines": 1, "points": [{ "m": 0.5, "t": "dry" }] },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (noun) silver and gold jewellery women wear in their fingers. e.g. This is the r _ _ _ my father gave me on my last birthday.", "lines": 1, "points": [{ "m": 0.5, "t": "ring" }] },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) something makes you laugh. e.g. I watched a comedy movie about Joha, it was fu _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "funny" }] },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (adverb) not quickly. e.g. The rabbit runs fast, but the turtle moves sl _ _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (verb) to make things for the first time. e.g. Edison was the first one to in _ _ _ _ the electric light.", "lines": 1, "points": [{ "m": 0.5, "t": "invent" }] }
    ]
   },
   {
@@ -76,11 +76,11 @@ window.PAPERS['g7-english-2324s2'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "6. my mother ______ I went to the shopping mall", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 0, "e": "عطف → and." },
-    { "m": 0.5, "q": "7. I ______ very happy", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 6, "e": "مفرد ماضٍ → was." },
-    { "m": 0.5, "q": "8. I was walking to the clothes shop ______ my mother went to the toy shop", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 8, "e": "ظرف زمن → when." },
-    { "m": 0.5, "q": "9. How ______ is the dress?", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 3, "e": "how much للسعر." },
-    { "m": 0.5, "q": "10. my mother bought ______ biggest teddy bear", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 5, "e": "the biggest → the." }
+    { "paperNumber": 6, "m": 0.5, "q": "6. my mother ______ I went to the shopping mall", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 0, "e": "عطف → and." },
+    { "paperNumber": 7, "m": 0.5, "q": "7. I ______ very happy", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 6, "e": "مفرد ماضٍ → was." },
+    { "paperNumber": 8, "m": 0.5, "q": "8. I was walking to the clothes shop ______ my mother went to the toy shop", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 8, "e": "ظرف زمن → when." },
+    { "paperNumber": 9, "m": 0.5, "q": "9. How ______ is the dress?", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 3, "e": "how much للسعر." },
+    { "paperNumber": 10, "m": 0.5, "q": "10. my mother bought ______ biggest teddy bear", "o": ["and", "but", "many", "much", "than", "the", "was", "were", "when", "where"], "a": 5, "e": "the biggest → the." }
    ]
   },
   {
@@ -92,26 +92,26 @@ window.PAPERS['g7-english-2324s2'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. A desert is a very ______ land", "o": ["tall", "big", "heavy", "little"], "a": 1, "e": "واسعة → big." },
-    { "m": 0.5, "q": "12. It has lots of ______ and stones", "o": ["sand", "water", "food", "ice"], "a": 0, "e": "رمل → sand." },
-    { "m": 0.5, "q": "13. There is so little ______", "o": ["rocks", "oceans", "rain", "mountains"], "a": 2, "e": "مطر قليل → rain." },
-    { "m": 0.5, "q": "14. It can be very hot during the day but very ______ at night", "o": ["sunny", "rainy", "cold", "snowy"], "a": 2, "e": "بارد ليلًا → cold." },
-    { "m": 0.5, "q": "15. There ______ not many plants in a desert", "o": ["is", "be", "was", "are"], "a": 3, "e": "جمع → are." },
-    { "m": 0.5, "q": "16. plants need water ______ grow", "o": ["than", "at", "to", "the"], "a": 2, "e": "للغرض → to." },
-    { "m": 0.5, "q": "17. Some plants like cactus ______ live there", "o": ["can", "but", "and", "so"], "a": 0, "e": "القدرة → can." },
-    { "m": 0.5, "q": "18. inside their roots ______ stems", "o": ["are", "in", "when", "or"], "a": 3, "e": "أو → or." },
-    { "m": 0.5, "q": "19. camels, snakes, and ______ also live in the desert", "o": ["sharks", "lizards", "whales", "fish"], "a": 1, "e": "سحالي → lizards." },
-    { "m": 0.5, "q": "20. The Sahara desert is ______ largest desert", "o": ["there", "the", "then", "than"], "a": 1, "e": "the largest → the." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. A desert is a very ______ land", "o": ["tall", "big", "heavy", "little"], "a": 1, "e": "واسعة → big." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. It has lots of ______ and stones", "o": ["sand", "water", "food", "ice"], "a": 0, "e": "رمل → sand." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. There is so little ______", "o": ["rocks", "oceans", "rain", "mountains"], "a": 2, "e": "مطر قليل → rain." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. It can be very hot during the day but very ______ at night", "o": ["sunny", "rainy", "cold", "snowy"], "a": 2, "e": "بارد ليلًا → cold." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. There ______ not many plants in a desert", "o": ["is", "be", "was", "are"], "a": 3, "e": "جمع → are." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. plants need water ______ grow", "o": ["than", "at", "to", "the"], "a": 2, "e": "للغرض → to." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. Some plants like cactus ______ live there", "o": ["can", "but", "and", "so"], "a": 0, "e": "القدرة → can." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. inside their roots ______ stems", "o": ["are", "in", "when", "or"], "a": 3, "e": "أو → or." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. camels, snakes, and ______ also live in the desert", "o": ["sharks", "lizards", "whales", "fish"], "a": 1, "e": "سحالي → lizards." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. The Sahara desert is ______ largest desert", "o": ["there", "the", "then", "than"], "a": 1, "e": "the largest → the." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "1. Laila is a little photographer. She always takes photos of the good events and special celebrations using her own camera.", "f": "shared/ill/moe-g7-english-2324s2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "بنت بكاميرا → الصورة C." },
-    { "m": 1, "q": "2. Adil and Qasim are friends. They have same hobbies. Every Friday, they sat together in Adil's house to play computer games.", "f": "shared/ill/moe-g7-english-2324s2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "ألعاب الحاسوب → الصورة D." },
-    { "m": 1, "q": "3. Last summer holiday, my family and I went to Egypt. We visited many places. One of the amazing places is the three Pyramids.", "f": "shared/ill/moe-g7-english-2324s2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "الأهرامات → الصورة A." },
-    { "m": 1, "q": "4. Maha is a good girl. She always helps her mother. She feels happy when she helps her washing the dishes.", "f": "shared/ill/moe-g7-english-2324s2-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "غسل الأطباق → الصورة F." }
+    { "paperNumber": 1, "m": 1, "q": "1. Laila is a little photographer. She always takes photos of the good events and special celebrations using her own camera.", "f": "shared/ill/moe-g7-english-2324s2-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "بنت بكاميرا → الصورة C." },
+    { "paperNumber": 2, "m": 1, "q": "2. Adil and Qasim are friends. They have same hobbies. Every Friday, they sat together in Adil's house to play computer games.", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "ألعاب الحاسوب → الصورة D." },
+    { "paperNumber": 3, "m": 1, "q": "3. Last summer holiday, my family and I went to Egypt. We visited many places. One of the amazing places is the three Pyramids.", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "الأهرامات → الصورة A." },
+    { "paperNumber": 4, "m": 1, "q": "4. Maha is a good girl. She always helps her mother. She feels happy when she helps her washing the dishes.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "غسل الأطباق → الصورة F." }
    ]
   },
   {
@@ -126,12 +126,12 @@ window.PAPERS['g7-english-2324s2'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "5. Cartoon shows are ______ for all people.", "o": ["enjoyable", "boring", "dangerous"], "a": 0, "e": "ممتعة → enjoyable." },
-    { "m": 1, "q": "6. Cartoon shows help children to know ______ things like helping others.", "o": ["negative", "bad", "good"], "a": 2, "e": "أشياء جيدة → good." },
-    { "m": 1, "q": "7. Children can learn new ______ in Arabic or English.", "o": ["pictures", "words", "colours"], "a": 1, "e": "كلمات → words." },
-    { "m": 1, "q": "8. Watching cartoon for long hours can cause ______ problems like eye pain.", "o": ["health", "educational", "social"], "a": 0, "e": "صحية → health." },
-    { "m": 1, "q": "9. The writer advises parents to ______ the best cartoon shows for their children.", "o": ["read", "choose", "move"], "a": 1, "e": "يختاروا → choose." },
-    { "m": 1, "q": "10. Children can watch ______ cartoon shows a week.", "o": ["3", "13", "30"], "a": 0, "e": "ثلاثة → 3." }
+    { "paperNumber": 5, "m": 1, "q": "5. Cartoon shows are ______ for all people.", "o": ["enjoyable", "boring", "dangerous"], "a": 0, "e": "ممتعة → enjoyable." },
+    { "paperNumber": 6, "m": 1, "q": "6. Cartoon shows help children to know ______ things like helping others.", "o": ["negative", "bad", "good"], "a": 2, "e": "أشياء جيدة → good." },
+    { "paperNumber": 7, "m": 1, "q": "7. Children can learn new ______ in Arabic or English.", "o": ["pictures", "words", "colours"], "a": 1, "e": "كلمات → words." },
+    { "paperNumber": 8, "m": 1, "q": "8. Watching cartoon for long hours can cause ______ problems like eye pain.", "o": ["health", "educational", "social"], "a": 0, "e": "صحية → health." },
+    { "paperNumber": 9, "m": 1, "q": "9. The writer advises parents to ______ the best cartoon shows for their children.", "o": ["read", "choose", "move"], "a": 1, "e": "يختاروا → choose." },
+    { "paperNumber": 10, "m": 1, "q": "10. Children can watch ______ cartoon shows a week.", "o": ["3", "13", "30"], "a": 0, "e": "ثلاثة → 3." }
    ]
   },
   {
@@ -140,6 +140,7 @@ window.PAPERS['g7-english-2324s2'] = {
    "items": [
     {
      "m": 4,
+     "paperNumber": 0,
      "q": "Write a paragraph about Sinan bin Abdul Manan using all the information in the box.",
      "lines": 10,
      "points": [
@@ -157,6 +158,7 @@ window.PAPERS['g7-english-2324s2'] = {
    "items": [
     {
      "m": 6,
+     "paperNumber": 0,
      "q": "Write a letter or email to Aysha / Mustafa about your last summer holiday (at least 60 words). You are Sara / Salim.",
      "lines": 14,
      "points": [

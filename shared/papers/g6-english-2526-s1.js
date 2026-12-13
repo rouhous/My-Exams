@@ -31,45 +31,43 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "Text 1 — Which picture matches the first dialogue?",
      "f": "shared/ill/moe-g6-english-2526-s1-pics.png",
      "fc": "Pictures A – F",
+     "imgWidth": 720,
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 4,
      "e": "الحوار الأول: سليم يخطط للذهاب للتزلج على الجليد مع والده → الصورة E."
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "Text 2 — Which picture matches the second dialogue?",
-     "f": "shared/ill/moe-g6-english-2526-s1-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 3,
      "e": "الحوار الثاني: المتحدثة تكتب مذكرة يومية (diary) كل يوم قبل النوم → الصورة D."
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "Text 3 — Which picture matches the third dialogue?",
-     "f": "shared/ill/moe-g6-english-2526-s1-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 0,
      "e": "الحوار الثالث: المتحدثان يتفقان على الذهاب إلى السينما (cinema) → الصورة A."
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Text 4 — Which picture matches the fourth dialogue?",
-     "f": "shared/ill/moe-g6-english-2526-s1-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 5,
      "e": "الحوار الرابع: هوايته البستنة (gardening) ويساعد جدّه في زراعة الأشجار والزهور → الصورة F."
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Text 5 — Which picture matches the fifth dialogue?",
-     "f": "shared/ill/moe-g6-english-2526-s1-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 2,
      "e": "الحوار الخامس: ميرا تذهب إلى المدرسة بالسكوتر (scooter) → الصورة C."
@@ -83,6 +81,7 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "Reem and Nada visited the Sky Tower __________.",
      "o": ["yesterday", "last week", "last month"],
      "a": 1,
@@ -90,6 +89,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "The Sky Tower is the ________ building in their city.",
      "o": ["tallest", "oldest", "newest"],
      "a": 0,
@@ -97,6 +97,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "The Sky Tower has ________ floors.",
      "o": ["80", "75", "30"],
      "a": 0,
@@ -104,6 +105,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "The Sky Tower has a glass ________.",
      "o": ["ceiling", "lift", "corridor"],
      "a": 1,
@@ -111,6 +113,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "Nada enjoyed drinking _______ at the café.",
      "o": ["tea", "juice", "hot chocolate"],
      "a": 2,
@@ -124,6 +127,7 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "Picture 1 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v1.png",
      "fc": "Picture 1",
@@ -132,6 +136,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "Picture 2 — write the word (4 letters): _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v2.png",
      "fc": "Picture 2",
@@ -140,6 +145,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "Picture 3 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v3.png",
      "fc": "Picture 3",
@@ -148,6 +154,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Picture 4 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v4.png",
      "fc": "Picture 4",
@@ -156,6 +163,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Picture 5 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v5.png",
      "fc": "Picture 5",
@@ -170,6 +178,7 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "In my free time I enjoy ______ volleyball.",
      "o": ["play", "playing"],
      "a": 1,
@@ -177,6 +186,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "My sister was sick. She ______ go to the hospital.",
      "o": ["have to", "had to"],
      "a": 1,
@@ -184,6 +194,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "I ______ cycling every Monday.",
      "o": ["go", "goes"],
      "a": 0,
@@ -191,6 +202,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "Sami can finish his homework more ______ than Ahmed.",
      "o": ["quick", "quickly"],
      "a": 1,
@@ -198,6 +210,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "This is my teacher ______ teaches me Arabic.",
      "o": ["who", "where"],
      "a": 0,
@@ -218,6 +231,7 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "My teacher uses this device in the listening tasks to make the sound clear.",
      "o": ["A", "B", "C"],
      "a": 1,
@@ -225,6 +239,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "It helps us to buy things without leaving our houses.",
      "o": ["A", "B", "C"],
      "a": 0,
@@ -232,6 +247,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "People use it to learn and find information online.",
      "o": ["A", "B", "C"],
      "a": 0,
@@ -239,6 +255,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Today we have a party. We need to make the music sound loud.",
      "o": ["A", "B", "C"],
      "a": 1,
@@ -246,6 +263,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "You need to buy ink and paper to use it.",
      "o": ["A", "B", "C"],
      "a": 2,
@@ -270,6 +288,7 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "The sports center is a small building.",
      "o": ["True", "False"],
      "a": 1,
@@ -277,6 +296,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "Saleh goes swimming every Thursday.",
      "o": ["True", "False"],
      "a": 0,
@@ -284,6 +304,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "The sports center has one room for karate.",
      "o": ["True", "False"],
      "a": 1,
@@ -291,6 +312,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "The café is next to the skating area.",
      "o": ["True", "False"],
      "a": 0,
@@ -298,6 +320,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "The sports center helps people stay healthy.",
      "o": ["True", "False"],
      "a": 0,
@@ -311,9 +334,11 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Word box: visited – Paris – train – Eiffel Tower – pizza. Write your story (at least 50 words).",
      "f": "shared/ill/moe-g6-english-2526-s1-w1.png",
      "fc": "Pictures 1 – 3",
+     "imgWidth": 720,
      "lines": 12,
      "points": [
       { "m": 1, "t": "Writes at least 50 words about the three pictures." },
@@ -331,6 +356,7 @@ window.PAPERS['g6-english-2526-s1'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write a review about a game you like (at least 50 words). Say what the game is, how you play it, and why you like it.",
      "lines": 12,
      "points": [

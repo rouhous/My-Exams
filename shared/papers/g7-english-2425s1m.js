@@ -34,11 +34,11 @@ window.PAPERS['g7-english-2425s1m'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "Where is the first speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 2, "e": "أدوية للصداع والتهاب الحلق → pharmacy." },
-    { "m": 1, "q": "Where is the second speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 3, "e": "كتاب علمي بسيط للمدرسة → bookshop." },
-    { "m": 1, "q": "Where is the third speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 4, "e": "عقد هدية لأخته → jeweller's." },
-    { "m": 1, "q": "Where is the fourth speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 5, "e": "طاولة صغيرة وكرسيان للمطبخ → furniture shop." },
-    { "m": 1, "q": "Where is the fifth speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 0, "e": "حذاء جري وكرة قدم → sports shop." }
+    { "paperNumber": 1, "m": 1, "q": "Where is the first speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 2, "e": "أدوية للصداع والتهاب الحلق → pharmacy." },
+    { "paperNumber": 2, "m": 1, "q": "Where is the second speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 3, "e": "كتاب علمي بسيط للمدرسة → bookshop." },
+    { "paperNumber": 3, "m": 1, "q": "Where is the third speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 4, "e": "عقد هدية لأخته → jeweller's." },
+    { "paperNumber": 4, "m": 1, "q": "Where is the fourth speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 5, "e": "طاولة صغيرة وكرسيان للمطبخ → furniture shop." },
+    { "paperNumber": 5, "m": 1, "q": "Where is the fifth speaker shopping?", "o": ["sports shop", "baker's", "pharmacy", "bookshop", "jeweller's", "furniture shop"], "a": 0, "e": "حذاء جري وكرة قدم → sports shop." }
    ]
   },
   {
@@ -50,11 +50,11 @@ window.PAPERS['g7-english-2425s1m'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "Where did Majid and his family stay?", "lines": 2, "points": [{ "m": 1, "t": "In a hotel" }] },
-    { "m": 1, "q": "What was the first place they visited?", "lines": 2, "points": [{ "m": 1, "t": "Sultan Ahmed Mosque / Blue Mosque" }] },
-    { "m": 1, "q": "Where is the Grand Bazaar?", "lines": 2, "points": [{ "m": 1, "t": "In Istanbul" }] },
-    { "m": 1, "q": "Who bought some silver jewelry?", "lines": 2, "points": [{ "m": 1, "t": "his mother" }] },
-    { "m": 1, "q": "What did they have for dessert?", "lines": 2, "points": [{ "m": 1, "t": "Ice cream" }] }
+    { "paperNumber": 6, "m": 1, "q": "Where did Majid and his family stay?", "lines": 2, "points": [{ "m": 1, "t": "In a hotel" }] },
+    { "paperNumber": 7, "m": 1, "q": "What was the first place they visited?", "lines": 2, "points": [{ "m": 1, "t": "Sultan Ahmed Mosque / Blue Mosque" }] },
+    { "paperNumber": 8, "m": 1, "q": "Where is the Grand Bazaar?", "lines": 2, "points": [{ "m": 1, "t": "In Istanbul" }] },
+    { "paperNumber": 9, "m": 1, "q": "Who bought some silver jewelry?", "lines": 2, "points": [{ "m": 1, "t": "his mother" }] },
+    { "paperNumber": 10, "m": 1, "q": "What did they have for dessert?", "lines": 2, "points": [{ "m": 1, "t": "Ice cream" }] }
    ]
   },
   {
@@ -66,26 +66,26 @@ window.PAPERS['g7-english-2425s1m'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "one of the most ______ Omani explorers", "o": ["famous", "lost", "discovered"], "a": 0, "e": "most famous." },
-    { "m": 1, "q": "Omani explorers ______ navigators", "o": ["but", "because", "and"], "a": 2, "e": "عطف → and." },
-    { "m": 1, "q": "in the 15th ______", "o": ["country", "century", "centre"], "a": 1, "e": "القرن → century." },
-    { "m": 1, "q": "Ahmed ______ a deep interest", "o": ["showed", "showing", "show"], "a": 0, "e": "الماضي → showed." },
-    { "m": 1, "q": "he liked ______", "o": ["navigate", "navigation", "navigated"], "a": 1, "e": "بعد liked اسم → navigation." },
-    { "m": 1, "q": "He ______ many guides", "o": ["wrote", "borrowed", "fought"], "a": 0, "e": "كتب أدلة → wrote." },
-    { "m": 1, "q": "In ______ lifetime", "o": ["their", "her", "his"], "a": 2, "e": "أحمد مذكر → his." },
-    { "m": 1, "q": "his ______ of the Indian Ocean", "o": ["medicine", "knowledge", "guiding"], "a": 1, "e": "معرفته → knowledge." },
-    { "m": 1, "q": "He died ______ 1500", "o": ["of", "on", "in"], "a": 2, "e": "مع السنة → in." },
-    { "m": 1, "q": "one of ______ greatest legacies", "o": ["more", "the", "than"], "a": 1, "e": "التفضيل → the." }
+    { "paperNumber": 1, "m": 1, "q": "one of the most ______ Omani explorers", "o": ["famous", "lost", "discovered"], "a": 0, "e": "most famous." },
+    { "paperNumber": 2, "m": 1, "q": "Omani explorers ______ navigators", "o": ["but", "because", "and"], "a": 2, "e": "عطف → and." },
+    { "paperNumber": 3, "m": 1, "q": "in the 15th ______", "o": ["country", "century", "centre"], "a": 1, "e": "القرن → century." },
+    { "paperNumber": 4, "m": 1, "q": "Ahmed ______ a deep interest", "o": ["showed", "showing", "show"], "a": 0, "e": "الماضي → showed." },
+    { "paperNumber": 5, "m": 1, "q": "he liked ______", "o": ["navigate", "navigation", "navigated"], "a": 1, "e": "بعد liked اسم → navigation." },
+    { "paperNumber": 6, "m": 1, "q": "He ______ many guides", "o": ["wrote", "borrowed", "fought"], "a": 0, "e": "كتب أدلة → wrote." },
+    { "paperNumber": 7, "m": 1, "q": "In ______ lifetime", "o": ["their", "her", "his"], "a": 2, "e": "أحمد مذكر → his." },
+    { "paperNumber": 8, "m": 1, "q": "his ______ of the Indian Ocean", "o": ["medicine", "knowledge", "guiding"], "a": 1, "e": "معرفته → knowledge." },
+    { "paperNumber": 9, "m": 1, "q": "He died ______ 1500", "o": ["of", "on", "in"], "a": 2, "e": "مع السنة → in." },
+    { "paperNumber": 10, "m": 1, "q": "one of ______ greatest legacies", "o": ["more", "the", "than"], "a": 1, "e": "التفضيل → the." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "There is golden sand everywhere. The sun is hot all day, and it is very dry. Few plants grow here.", "f": "shared/ill/moe-g7-english-2425s1m-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "رمل ذهبي وجفاف → الصحراء (B)." },
-    { "m": 1, "q": "Water surrounds everything. Different types and species live here. Different kinds of birds and fishes can be found in this environment.", "f": "shared/ill/moe-g7-english-2425s1m-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "ماء وطيور وأسماك → البحر (F)." },
-    { "m": 1, "q": "The ground is rough and hard to climb. The air is cool, and it gets harder to breathe as you go higher up.", "f": "shared/ill/moe-g7-english-2425s1m-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "صعود وهواء بارد → الجبال (C)." },
-    { "m": 1, "q": "It is very dark. You can see stars and planets. It is very far and you float because there's no gravity here.", "f": "shared/ill/moe-g7-english-2425s1m-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "نجوم وكواكب → الفضاء (E)." }
+    { "paperNumber": 1, "m": 1, "q": "There is golden sand everywhere. The sun is hot all day, and it is very dry. Few plants grow here.", "f": "shared/ill/moe-g7-english-2425s1m-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "رمل ذهبي وجفاف → الصحراء (B)." },
+    { "paperNumber": 2, "m": 1, "q": "Water surrounds everything. Different types and species live here. Different kinds of birds and fishes can be found in this environment.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "ماء وطيور وأسماك → البحر (F)." },
+    { "paperNumber": 3, "m": 1, "q": "The ground is rough and hard to climb. The air is cool, and it gets harder to breathe as you go higher up.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "صعود وهواء بارد → الجبال (C)." },
+    { "paperNumber": 4, "m": 1, "q": "It is very dark. You can see stars and planets. It is very far and you float because there's no gravity here.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "نجوم وكواكب → الفضاء (E)." }
    ]
   },
   {
@@ -100,12 +100,12 @@ window.PAPERS['g7-english-2425s1m'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "Social media allows people to ______.", "o": ["ignore their friends", "stay in touch with friends", "avoid news"], "a": 1, "e": "يتواصلون مع الأصدقاء." },
-    { "m": 1, "q": "One advantage of social media is that it helps people stay ______.", "o": ["disconnected", "confused", "informed"], "a": 2, "e": "يبقون مطّلعين → informed." },
-    { "m": 1, "q": "A good use of social media is to share ______.", "o": ["personal problems", "photos and updates", "negative comments"], "a": 1, "e": "صور وتحديثات." },
-    { "m": 1, "q": "Spending too much time on social media can lead to ______.", "o": ["addiction or loneliness", "happiness and joy", "learning new things"], "a": 0, "e": "إدمان أو وحدة." },
-    { "m": 1, "q": "Some people feel pressured to post ______.", "o": ["negative comments", "only positive things", "their failures"], "a": 1, "e": "أشياء إيجابية فقط." },
-    { "m": 1, "q": "People need to be ______ when using social media.", "o": ["reckless", "lazy", "wise"], "a": 2, "e": "حكماء → wise." }
+    { "paperNumber": 5, "m": 1, "q": "Social media allows people to ______.", "o": ["ignore their friends", "stay in touch with friends", "avoid news"], "a": 1, "e": "يتواصلون مع الأصدقاء." },
+    { "paperNumber": 6, "m": 1, "q": "One advantage of social media is that it helps people stay ______.", "o": ["disconnected", "confused", "informed"], "a": 2, "e": "يبقون مطّلعين → informed." },
+    { "paperNumber": 7, "m": 1, "q": "A good use of social media is to share ______.", "o": ["personal problems", "photos and updates", "negative comments"], "a": 1, "e": "صور وتحديثات." },
+    { "paperNumber": 8, "m": 1, "q": "Spending too much time on social media can lead to ______.", "o": ["addiction or loneliness", "happiness and joy", "learning new things"], "a": 0, "e": "إدمان أو وحدة." },
+    { "paperNumber": 9, "m": 1, "q": "Some people feel pressured to post ______.", "o": ["negative comments", "only positive things", "their failures"], "a": 1, "e": "أشياء إيجابية فقط." },
+    { "paperNumber": 10, "m": 1, "q": "People need to be ______ when using social media.", "o": ["reckless", "lazy", "wise"], "a": 2, "e": "حكماء → wise." }
    ]
   },
   {
@@ -114,6 +114,7 @@ window.PAPERS['g7-english-2425s1m'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write a paragraph about Abu Muslim al-Bahlani using all the information in the box.",
      "lines": 10,
      "points": [
@@ -132,6 +133,7 @@ window.PAPERS['g7-english-2425s1m'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an email to Nasser / Nasra telling him / her how to make his / her parents happy and proud (at least 60 words).",
      "lines": 12,
      "points": [

@@ -30,11 +30,11 @@ window.PAPERS['g6-english-2324rs'] = {
    "instruction": "You are going to hear five short texts about symbols. Match the pictures with the texts. For each text, shade in the bubble under the correct option.",
    "audio": { "src": "shared/audio/past/g6-english-2324rs-listening1.mp3", "label": "Listening 1 — five short texts about symbols", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الرسمي المطبوع في ورقة الوزارة، وليس تسجيل الوزارة الأصلي." },
    "items": [
-    { "m": 1, "q": "Text 1 — Which picture matches the first text?", "f": "shared/ill/moe-g6-english-2324rs-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "«it is not allowed to turn left» → إشارة منع الانعطاف يساراً (F)." },
-    { "m": 1, "q": "Text 2 — Which picture matches the second text?", "f": "shared/ill/moe-g6-english-2324rs-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "«taking photos is not allowed» → إشارة منع التصوير (C)." },
-    { "m": 1, "q": "Text 3 — Which picture matches the third text?", "f": "shared/ill/moe-g6-english-2324rs-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "«Throw rubbish in baskets» → رمي النفايات في السلة (B)." },
-    { "m": 1, "q": "Text 4 — Which picture matches the fourth text?", "f": "shared/ill/moe-g6-english-2324rs-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "«it is not allowed to turn right» → إشارة منع الانعطاف يميناً (A)." },
-    { "m": 1, "q": "Text 5 — Which picture matches the fifth text?", "f": "shared/ill/moe-g6-english-2324rs-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "«Look out children crossing» → إشارة عبور الأطفال (E)." }
+    { "paperNumber": 1, "m": 1, "q": "Text 1 — Which picture matches the first text?", "f": "shared/ill/moe-g6-english-2324rs-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "«it is not allowed to turn left» → إشارة منع الانعطاف يساراً (F)." },
+    { "paperNumber": 2, "m": 1, "q": "Text 2 — Which picture matches the second text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "«taking photos is not allowed» → إشارة منع التصوير (C)." },
+    { "paperNumber": 3, "m": 1, "q": "Text 3 — Which picture matches the third text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "«Throw rubbish in baskets» → رمي النفايات في السلة (B)." },
+    { "paperNumber": 4, "m": 1, "q": "Text 4 — Which picture matches the fourth text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "«it is not allowed to turn right» → إشارة منع الانعطاف يميناً (A)." },
+    { "paperNumber": 5, "m": 1, "q": "Text 5 — Which picture matches the fifth text?", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "«Look out children crossing» → إشارة عبور الأطفال (E)." }
    ]
   },
   {
@@ -42,33 +42,33 @@ window.PAPERS['g6-english-2324rs'] = {
    "instruction": "You are going to hear a text about what Omar likes and doesn't like. Listen and complete the table with (√) for what he likes and (X) for what he doesn't like.",
    "audio": { "src": "shared/audio/past/g6-english-2324rs-listening2.mp3", "label": "Listening 2 — Omar's likes and dislikes", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ الاستماع الرسمي المطبوع في ورقة الوزارة، وليس تسجيل الوزارة الأصلي." },
    "items": [
-    { "m": 1, "q": "(6) Playing tennis", "f": "shared/ill/moe-g6-english-2324rs-l2.png", "fc": "Table", "o": ["√", "X"], "a": 0, "e": "«I like playing tennis with my father» → (√)." },
-    { "m": 1, "q": "(7) Cycling", "f": "shared/ill/moe-g6-english-2324rs-l2.png", "fc": "Table", "o": ["√", "X"], "a": 0, "e": "«I love cycling… It is my favourite outdoor activity» → (√)." },
-    { "m": 1, "q": "(8) Playing cricket", "f": "shared/ill/moe-g6-english-2324rs-l2.png", "fc": "Table", "o": ["√", "X"], "a": 1, "e": "«I really hate playing cricket» → (X)." },
-    { "m": 1, "q": "(9) Playing basketball", "f": "shared/ill/moe-g6-english-2324rs-l2.png", "fc": "Table", "o": ["√", "X"], "a": 0, "e": "«I also like playing basketball with my friends» → (√)." },
-    { "m": 1, "q": "(10) Swimming", "f": "shared/ill/moe-g6-english-2324rs-l2.png", "fc": "Table", "o": ["√", "X"], "a": 1, "e": "«I don't like swimming… I can't swim yet» → (X)." }
+    { "paperNumber": 6, "m": 1, "q": "(6) Playing tennis", "f": "shared/ill/moe-g6-english-2324rs-l2.png", "fc": "Table", "o": ["√", "X"], "a": 0, "e": "«I like playing tennis with my father» → (√)." },
+    { "paperNumber": 7, "m": 1, "q": "(7) Cycling", "o": ["√", "X"], "a": 0, "e": "«I love cycling… It is my favourite outdoor activity» → (√)." },
+    { "paperNumber": 8, "m": 1, "q": "(8) Playing cricket", "o": ["√", "X"], "a": 1, "e": "«I really hate playing cricket» → (X)." },
+    { "paperNumber": 9, "m": 1, "q": "(9) Playing basketball", "o": ["√", "X"], "a": 0, "e": "«I also like playing basketball with my friends» → (√)." },
+    { "paperNumber": 10, "m": 1, "q": "(10) Swimming", "o": ["√", "X"], "a": 1, "e": "«I don't like swimming… I can't swim yet» → (X)." }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "Match the pictures with the words. For each picture, shade in the bubble under the correct option.",
    "items": [
-    { "m": 0.5, "q": "Picture 1 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v1.png", "fc": "Picture 1", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 2, "e": "الصورة قدم → foot." },
-    { "m": 0.5, "q": "Picture 2 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v2.png", "fc": "Picture 2", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 4, "e": "الصورة فأس → axe." },
-    { "m": 0.5, "q": "Picture 3 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v3.png", "fc": "Picture 3", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 6, "e": "الصورة إبهام مرفوع → thumb." },
-    { "m": 0.5, "q": "Picture 4 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v4.png", "fc": "Picture 4", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 1, "e": "رفع الأثقال → strong." },
-    { "m": 0.5, "q": "Picture 5 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v5.png", "fc": "Picture 5", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 0, "e": "الولد غاضب → angry." }
+    { "paperNumber": 1, "m": 0.5, "q": "Picture 1 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v1.png", "fc": "Picture 1", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 2, "e": "الصورة قدم → foot." },
+    { "paperNumber": 2, "m": 0.5, "q": "Picture 2 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v2.png", "fc": "Picture 2", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 4, "e": "الصورة فأس → axe." },
+    { "paperNumber": 3, "m": 0.5, "q": "Picture 3 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v3.png", "fc": "Picture 3", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 6, "e": "الصورة إبهام مرفوع → thumb." },
+    { "paperNumber": 4, "m": 0.5, "q": "Picture 4 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v4.png", "fc": "Picture 4", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 1, "e": "رفع الأثقال → strong." },
+    { "paperNumber": 5, "m": 0.5, "q": "Picture 5 — Which word matches?", "f": "shared/ill/moe-g6-english-2324rs-v5.png", "fc": "Picture 5", "o": ["angry", "strong", "foot", "earring", "axe", "bored", "thumb", "arm"], "a": 0, "e": "الولد غاضب → angry." }
    ]
   },
   {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "m": 0.5, "q": "How old ______ you? Twelve.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }] },
-    { "m": 0.5, "q": "There is ______ apple in the fridge.", "lines": 2, "points": [{ "m": 0.5, "t": "an" }] },
-    { "m": 0.5, "q": "She likes cooking, but she ______ like music.", "lines": 2, "points": [{ "m": 0.5, "t": "doesn't" }] },
-    { "m": 0.5, "q": "Ali is taller ______ Ahmed.", "lines": 2, "points": [{ "m": 0.5, "t": "than" }] },
-    { "m": 0.5, "q": "______ is that boy? Omar.", "lines": 2, "points": [{ "m": 0.5, "t": "who" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "How old ______ you? Twelve.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }] },
+    { "paperNumber": 7, "m": 0.5, "q": "There is ______ apple in the fridge.", "lines": 2, "points": [{ "m": 0.5, "t": "an" }] },
+    { "paperNumber": 8, "m": 0.5, "q": "She likes cooking, but she ______ like music.", "lines": 2, "points": [{ "m": 0.5, "t": "doesn't" }] },
+    { "paperNumber": 9, "m": 0.5, "q": "Ali is taller ______ Ahmed.", "lines": 2, "points": [{ "m": 0.5, "t": "than" }] },
+    { "paperNumber": 10, "m": 0.5, "q": "______ is that boy? Omar.", "lines": 2, "points": [{ "m": 0.5, "t": "who" }] }
    ]
   },
   {
@@ -80,27 +80,27 @@ window.PAPERS['g6-english-2324rs'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. Hani ______ twelve years old.", "o": ["Is", "are", "am", "were"], "a": 0, "e": "Hani مفرد → is." },
-    { "m": 0.5, "q": "12. He lives with ______ father and mother.", "o": ["her", "his", "mine", "him"], "a": 1, "e": "للمذكّر → his." },
-    { "m": 0.5, "q": "13. He is a kind ______.", "o": ["girl", "woman", "boy", "men"], "a": 2, "e": "هاني ولد → boy." },
-    { "m": 0.5, "q": "14. He always helps his father ______ the garden.", "o": ["on", "under", "of", "in"], "a": 3, "e": "in the garden." },
-    { "m": 0.5, "q": "15. He likes watching TV ______ playing football.", "o": ["and", "but", "also", "so"], "a": 0, "e": "ربط إضافتين → and." },
-    { "m": 0.5, "q": "16. But Hani ______ like using computer.", "o": ["does", "doesn't", "do", "did"], "a": 1, "e": "نفي المضارع مع he → doesn't." },
-    { "m": 0.5, "q": "17. Hani is ______ active student.", "o": ["are", "a", "an", "the"], "a": 2, "e": "قبل حرف متحرك → an." },
-    { "m": 0.5, "q": "18. His favourite subjects ______ English and Science.", "o": ["was", "am", "is", "are"], "a": 3, "e": "جمع → are." },
-    { "m": 0.5, "q": "19. Hani doesn't know to paint ______ he doesn't like Art.", "o": ["because", "but", "since", "these"], "a": 0, "e": "سبب → because." },
-    { "m": 0.5, "q": "20. He goes to the beach to fly his ______ and collect seashells.", "o": ["tent", "kite", "torch", "compass"], "a": 1, "e": "يطيّر طائرة ورقية → kite." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. Hani ______ twelve years old.", "o": ["Is", "are", "am", "were"], "a": 0, "e": "Hani مفرد → is." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. He lives with ______ father and mother.", "o": ["her", "his", "mine", "him"], "a": 1, "e": "للمذكّر → his." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. He is a kind ______.", "o": ["girl", "woman", "boy", "men"], "a": 2, "e": "هاني ولد → boy." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. He always helps his father ______ the garden.", "o": ["on", "under", "of", "in"], "a": 3, "e": "in the garden." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. He likes watching TV ______ playing football.", "o": ["and", "but", "also", "so"], "a": 0, "e": "ربط إضافتين → and." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. But Hani ______ like using computer.", "o": ["does", "doesn't", "do", "did"], "a": 1, "e": "نفي المضارع مع he → doesn't." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. Hani is ______ active student.", "o": ["are", "a", "an", "the"], "a": 2, "e": "قبل حرف متحرك → an." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. His favourite subjects ______ English and Science.", "o": ["was", "am", "is", "are"], "a": 3, "e": "جمع → are." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. Hani doesn't know to paint ______ he doesn't like Art.", "o": ["because", "but", "since", "these"], "a": 0, "e": "سبب → because." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. He goes to the beach to fly his ______ and collect seashells.", "o": ["tent", "kite", "torch", "compass"], "a": 1, "e": "يطيّر طائرة ورقية → kite." }
    ]
   },
   {
    "title": "READING 1 (Items 1–5)",
    "instruction": "For each picture, shade in the bubble next to the correct option.",
    "items": [
-    { "m": 1, "q": "Picture 1 — Which sentence is correct?", "f": "shared/ill/moe-g6-english-2324rs-r1.png", "fc": "Picture 1", "o": ["Matryoshka dolls are made of wood.", "Iranian rugs are made of wool.", "Origami birds are made of paper."], "a": 0, "e": "الصورة دمى ماتريوشكا → Matryoshka dolls are made of wood." },
-    { "m": 1, "q": "Picture 2 — Which sentence is correct?", "f": "shared/ill/moe-g6-english-2324rs-r2.png", "fc": "Picture 2", "o": ["These are Omani silver necklaces.", "These are Omani silver bracelets.", "These are Omani silver rings."], "a": 1, "e": "الصورة أساور → bracelets." },
-    { "m": 1, "q": "Picture 3 — What does he like?", "f": "shared/ill/moe-g6-english-2324rs-r3.png", "fc": "Picture 3", "o": ["He likes playing basketball.", "He likes playing volleyball.", "He likes playing football."], "a": 2, "e": "يلعب كرة القدم → playing football." },
-    { "m": 1, "q": "Picture 4 — Which sentence is correct?", "f": "shared/ill/moe-g6-english-2324rs-r4.png", "fc": "Picture 4", "o": ["My friend is an artist.", "My friend is an actor.", "My friend is a pilot."], "a": 0, "e": "يرسم على لوحة → artist." },
-    { "m": 1, "q": "Picture 5 — What is the person doing?", "f": "shared/ill/moe-g6-english-2324rs-r5.png", "fc": "Picture 5", "o": ["Bend to the right side.", "Bend backwards.", "Bend to the left side."], "a": 1, "e": "يميل إلى الخلف → Bend backwards." }
+    { "paperNumber": 1, "m": 1, "q": "Picture 1 — Which sentence is correct?", "f": "shared/ill/moe-g6-english-2324rs-r1.png", "fc": "Picture 1", "o": ["Matryoshka dolls are made of wood.", "Iranian rugs are made of wool.", "Origami birds are made of paper."], "a": 0, "e": "الصورة دمى ماتريوشكا → Matryoshka dolls are made of wood." },
+    { "paperNumber": 2, "m": 1, "q": "Picture 2 — Which sentence is correct?", "f": "shared/ill/moe-g6-english-2324rs-r2.png", "fc": "Picture 2", "o": ["These are Omani silver necklaces.", "These are Omani silver bracelets.", "These are Omani silver rings."], "a": 1, "e": "الصورة أساور → bracelets." },
+    { "paperNumber": 3, "m": 1, "q": "Picture 3 — What does he like?", "f": "shared/ill/moe-g6-english-2324rs-r3.png", "fc": "Picture 3", "o": ["He likes playing basketball.", "He likes playing volleyball.", "He likes playing football."], "a": 2, "e": "يلعب كرة القدم → playing football." },
+    { "paperNumber": 4, "m": 1, "q": "Picture 4 — Which sentence is correct?", "f": "shared/ill/moe-g6-english-2324rs-r4.png", "fc": "Picture 4", "o": ["My friend is an artist.", "My friend is an actor.", "My friend is a pilot."], "a": 0, "e": "يرسم على لوحة → artist." },
+    { "paperNumber": 5, "m": 1, "q": "Picture 5 — What is the person doing?", "f": "shared/ill/moe-g6-english-2324rs-r5.png", "fc": "Picture 5", "o": ["Bend to the right side.", "Bend backwards.", "Bend to the left side."], "a": 1, "e": "يميل إلى الخلف → Bend backwards." }
    ]
   },
   {
@@ -112,11 +112,11 @@ window.PAPERS['g6-english-2324rs'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "6. Mustafa is a football player.", "o": ["True", "False"], "a": 0, "e": "«he loved football more» ولاعب في أندية → True." },
-    { "m": 1, "q": "7. He was born in Cairo.", "o": ["True", "False"], "a": 1, "e": "وُلد في أسيوط → False." },
-    { "m": 1, "q": "8. At the age of twenty-four, he joined Al Ahly Club.", "o": ["True", "False"], "a": 0, "e": "وُلد ١٩٩٠ وانضم ٢٠١٤ → عمره ٢٤ → True." },
-    { "m": 1, "q": "9. Mustafa scored two goals in his second match.", "o": ["True", "False"], "a": 1, "e": "سجّل هدفين في مباراته الأولى → False." },
-    { "m": 1, "q": "10. He joined Fanja Club in 2017.", "o": ["True", "False"], "a": 0, "e": "«After three years» من ٢٠١٤ → ٢٠١٧ → True." }
+    { "paperNumber": 6, "m": 1, "q": "6. Mustafa is a football player.", "o": ["True", "False"], "a": 0, "e": "«he loved football more» ولاعب في أندية → True." },
+    { "paperNumber": 7, "m": 1, "q": "7. He was born in Cairo.", "o": ["True", "False"], "a": 1, "e": "وُلد في أسيوط → False." },
+    { "paperNumber": 8, "m": 1, "q": "8. At the age of twenty-four, he joined Al Ahly Club.", "o": ["True", "False"], "a": 0, "e": "وُلد ١٩٩٠ وانضم ٢٠١٤ → عمره ٢٤ → True." },
+    { "paperNumber": 9, "m": 1, "q": "9. Mustafa scored two goals in his second match.", "o": ["True", "False"], "a": 1, "e": "سجّل هدفين في مباراته الأولى → False." },
+    { "paperNumber": 10, "m": 1, "q": "10. He joined Fanja Club in 2017.", "o": ["True", "False"], "a": 0, "e": "«After three years» من ٢٠١٤ → ٢٠١٧ → True." }
    ]
   },
   {
@@ -125,6 +125,7 @@ window.PAPERS['g6-english-2324rs'] = {
    "items": [
     {
      "m": 2,
+     "paperNumber": 0,
      "q": "Rewrite each sentence with the correct capital letters and punctuation.",
      "parts": [
       { "t": "A. where did you go last tuesday?", "m": 1, "lines": 2, "points": [{ "m": 1, "t": "Where did you go last Tuesday?" }] },
@@ -139,6 +140,7 @@ window.PAPERS['g6-english-2324rs'] = {
    "items": [
     {
      "m": 3,
+     "paperNumber": 0,
      "q": "Complete each sentence so that it describes its picture.",
      "f": "shared/ill/moe-g6-english-2324rs-w1.png",
      "fc": "Pictures A – C",
@@ -156,6 +158,7 @@ window.PAPERS['g6-english-2324rs'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an e-mail to your friend Nasir / Nasra about your last National Day holiday (at least 40 words).",
      "lines": 12,
      "points": [

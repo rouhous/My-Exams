@@ -33,11 +33,11 @@ window.PAPERS['g7-english-2324s1e'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "Item 1 — What was the first speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 1, "e": "فيلم في السينما → watching a film." },
-    { "m": 1, "q": "Item 2 — What was the second speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 3, "e": "رمي الكرات في الهواء → learning to juggle." },
-    { "m": 1, "q": "Item 3 — What was the third speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 2, "e": "قصة مصورة → reading a comic." },
-    { "m": 1, "q": "Item 4 — What was the fourth speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 4, "e": "مباراة كرة → watching a match." },
-    { "m": 1, "q": "Item 5 — What was the fifth speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 0, "e": "حفل موسيقي سيئ → listening to a concert." }
+    { "paperNumber": 1, "m": 1, "q": "Item 1 — What was the first speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 1, "e": "فيلم في السينما → watching a film." },
+    { "paperNumber": 2, "m": 1, "q": "Item 2 — What was the second speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 3, "e": "رمي الكرات في الهواء → learning to juggle." },
+    { "paperNumber": 3, "m": 1, "q": "Item 3 — What was the third speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 2, "e": "قصة مصورة → reading a comic." },
+    { "paperNumber": 4, "m": 1, "q": "Item 4 — What was the fourth speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 4, "e": "مباراة كرة → watching a match." },
+    { "paperNumber": 5, "m": 1, "q": "Item 5 — What was the fifth speaker doing last Friday?", "o": ["listening to a concert", "watching a film", "reading a comic", "learning to juggle", "watching a match", "dancing in a festival"], "a": 0, "e": "حفل موسيقي سيئ → listening to a concert." }
    ]
   },
   {
@@ -49,22 +49,22 @@ window.PAPERS['g7-english-2324s1e'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "6. Where did Huda go for shopping?", "lines": 2, "points": [{ "m": 1, "t": "The Mall of Oman / the shopping mall / the mall" }] },
-    { "m": 1, "q": "7. Why did she want to buy a dress? Because of ______", "lines": 2, "points": [{ "m": 1, "t": "her sister's birthday / birthday" }] },
-    { "m": 1, "q": "8. What was the colour of the dress?", "lines": 2, "points": [{ "m": 1, "t": "red" }] },
-    { "m": 1, "q": "9. Who bought the pair of shoes?", "lines": 2, "points": [{ "m": 1, "t": "her mother / mother" }] },
-    { "m": 1, "q": "10. How many hours did they spend in Snow Oman?", "lines": 2, "points": [{ "m": 1, "t": "three (hours) / 3" }] }
+    { "paperNumber": 6, "m": 1, "q": "6. Where did Huda go for shopping?", "lines": 2, "points": [{ "m": 1, "t": "The Mall of Oman / the shopping mall / the mall" }] },
+    { "paperNumber": 7, "m": 1, "q": "7. Why did she want to buy a dress? Because of ______", "lines": 2, "points": [{ "m": 1, "t": "her sister's birthday / birthday" }] },
+    { "paperNumber": 8, "m": 1, "q": "8. What was the colour of the dress?", "lines": 2, "points": [{ "m": 1, "t": "red" }] },
+    { "paperNumber": 9, "m": 1, "q": "9. Who bought the pair of shoes?", "lines": 2, "points": [{ "m": 1, "t": "her mother / mother" }] },
+    { "paperNumber": 10, "m": 1, "q": "10. How many hours did they spend in Snow Oman?", "lines": 2, "points": [{ "m": 1, "t": "three (hours) / 3" }] }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
    "items": [
-    { "m": 0.5, "q": "1. (noun) a piece of paper with a picture and a message. e.g. Yesterday, I got a post _ _ _ _ from my friend who is having a holiday in Australia.", "lines": 1, "points": [{ "m": 0.5, "t": "postcard" }] },
-    { "m": 0.5, "q": "2. (verb) dislike someone or something a lot. e.g. I ha _ _ snakes because they are dangerous.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }] },
-    { "m": 0.5, "q": "3. (adverb) not quickly / not fast. e.g. The father walked sl _ _ _ _ so the child could follow him.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] },
-    { "m": 0.5, "q": "4. (adjective) not good and very bad. e.g. The rafflesia smells horr _ _ _ _. It smells like rotting meat.", "lines": 1, "points": [{ "m": 0.5, "t": "horrible" }] },
-    { "m": 0.5, "q": "5. (noun) a type of film, story or book that is funny. e.g. Hasan's favorite kind of story is com _ _ _. It always makes him laugh.", "lines": 1, "points": [{ "m": 0.5, "t": "comedy" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (noun) a piece of paper with a picture and a message. e.g. Yesterday, I got a post _ _ _ _ from my friend who is having a holiday in Australia.", "lines": 1, "points": [{ "m": 0.5, "t": "postcard" }] },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) dislike someone or something a lot. e.g. I ha _ _ snakes because they are dangerous.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }] },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adverb) not quickly / not fast. e.g. The father walked sl _ _ _ _ so the child could follow him.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (adjective) not good and very bad. e.g. The rafflesia smells horr _ _ _ _. It smells like rotting meat.", "lines": 1, "points": [{ "m": 0.5, "t": "horrible" }] },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (noun) a type of film, story or book that is funny. e.g. Hasan's favorite kind of story is com _ _ _. It always makes him laugh.", "lines": 1, "points": [{ "m": 0.5, "t": "comedy" }] }
    ]
   },
   {
@@ -76,11 +76,11 @@ window.PAPERS['g7-english-2324s1e'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "6. Rashid ______ his father went to the shopping center", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 1, "e": "عطف بين شخصين → and." },
-    { "m": 0.5, "q": "7. He ______ walking to the sports shop", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 7, "e": "ماضٍ مستمر → was walking." },
-    { "m": 0.5, "q": "8. if he had ______ football", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 0, "e": "أداة نكرة → a." },
-    { "m": 0.5, "q": "9. he asked ______ much it was", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 2, "e": "how much للسؤال عن الثمن." },
-    { "m": 0.5, "q": "10. his father bought ______ biggest watermelon", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 6, "e": "the biggest → the." }
+    { "paperNumber": 6, "m": 0.5, "q": "6. Rashid ______ his father went to the shopping center", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 1, "e": "عطف بين شخصين → and." },
+    { "paperNumber": 7, "m": 0.5, "q": "7. He ______ walking to the sports shop", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 7, "e": "ماضٍ مستمر → was walking." },
+    { "paperNumber": 8, "m": 0.5, "q": "8. if he had ______ football", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 0, "e": "أداة نكرة → a." },
+    { "paperNumber": 9, "m": 0.5, "q": "9. he asked ______ much it was", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 2, "e": "how much للسؤال عن الثمن." },
+    { "paperNumber": 10, "m": 0.5, "q": "10. his father bought ______ biggest watermelon", "o": ["a", "and", "how", "for", "of", "than", "the", "was", "were", "when"], "a": 6, "e": "the biggest → the." }
    ]
   },
   {
@@ -92,26 +92,26 @@ window.PAPERS['g7-english-2324s1e'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. A cactus ______ a plant that grows in hot and dry places", "o": ["are", "is", "be", "were"], "a": 1, "e": "مفرد → is." },
-    { "m": 0.5, "q": "12. You can ______ it in deserts", "o": ["find", "make", "smell", "talk"], "a": 0, "e": "تجده → find." },
-    { "m": 0.5, "q": "13. People can grow it as ______ indoor plant", "o": ["a", "an", "am", "them"], "a": 1, "e": "قبل حرف متحرك → an." },
-    { "m": 0.5, "q": "14. It is very thick and it ______ sharp points", "o": ["having", "had", "has", "have"], "a": 2, "e": "مفرد مضارع → has." },
-    { "m": 0.5, "q": "15. It does not have ______", "o": ["roots", "stems", "flowers", "leaves"], "a": 3, "e": "الصبار بلا أوراق → leaves." },
-    { "m": 0.5, "q": "16. it stores ______ inside it", "o": ["food", "water", "clothes", "books"], "a": 1, "e": "يخزن الماء → water." },
-    { "m": 0.5, "q": "17. The sharp points give shade to the ______", "o": ["plant", "car", "road", "mountain"], "a": 0, "e": "للنبات نفسه → plant." },
-    { "m": 0.5, "q": "18. they ______ the animals away from it", "o": ["look", "go", "keep", "ask"], "a": 2, "e": "keep away → keep." },
-    { "m": 0.5, "q": "19. People use the cactus ______ make medicine", "o": ["to", "in", "at", "of"], "a": 0, "e": "للغرض → to." },
-    { "m": 0.5, "q": "20. There ______ nearly 2,000 species of cactus", "o": ["is", "was", "be", "are"], "a": 3, "e": "جمع → are." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. A cactus ______ a plant that grows in hot and dry places", "o": ["are", "is", "be", "were"], "a": 1, "e": "مفرد → is." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. You can ______ it in deserts", "o": ["find", "make", "smell", "talk"], "a": 0, "e": "تجده → find." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. People can grow it as ______ indoor plant", "o": ["a", "an", "am", "them"], "a": 1, "e": "قبل حرف متحرك → an." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. It is very thick and it ______ sharp points", "o": ["having", "had", "has", "have"], "a": 2, "e": "مفرد مضارع → has." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. It does not have ______", "o": ["roots", "stems", "flowers", "leaves"], "a": 3, "e": "الصبار بلا أوراق → leaves." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. it stores ______ inside it", "o": ["food", "water", "clothes", "books"], "a": 1, "e": "يخزن الماء → water." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. The sharp points give shade to the ______", "o": ["plant", "car", "road", "mountain"], "a": 0, "e": "للنبات نفسه → plant." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. they ______ the animals away from it", "o": ["look", "go", "keep", "ask"], "a": 2, "e": "keep away → keep." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. People use the cactus ______ make medicine", "o": ["to", "in", "at", "of"], "a": 0, "e": "للغرض → to." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. There ______ nearly 2,000 species of cactus", "o": ["is", "was", "be", "are"], "a": 3, "e": "جمع → are." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "1. I am back from my holiday. I had a great time with my family. I took many photographs with my new camera.", "f": "shared/ill/moe-g7-english-2324s1e-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "كاميرا وصور → الصورة F." },
-    { "m": 1, "q": "2. Salim went to Jordan. He stayed with his friend Talal. He visited Petra. He had a wonderful time.", "f": "shared/ill/moe-g7-english-2324s1e-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "البتراء → الصورة D." },
-    { "m": 1, "q": "3. Hamed and his friends visited the funfair in Al-Qurm. It was amazing. They played many games. They ate ice cream and popcorn.", "f": "shared/ill/moe-g7-english-2324s1e-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "مدينة الألعاب → الصورة C." },
-    { "m": 1, "q": "4. Noor went to visit her grandmother in the holiday. She took a beautiful gift for her grandmother. She was happy.", "f": "shared/ill/moe-g7-english-2324s1e-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "هدية للجدة → الصورة B." }
+    { "paperNumber": 1, "m": 1, "q": "1. I am back from my holiday. I had a great time with my family. I took many photographs with my new camera.", "f": "shared/ill/moe-g7-english-2324s1e-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "كاميرا وصور → الصورة F." },
+    { "paperNumber": 2, "m": 1, "q": "2. Salim went to Jordan. He stayed with his friend Talal. He visited Petra. He had a wonderful time.", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "البتراء → الصورة D." },
+    { "paperNumber": 3, "m": 1, "q": "3. Hamed and his friends visited the funfair in Al-Qurm. It was amazing. They played many games. They ate ice cream and popcorn.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "مدينة الألعاب → الصورة C." },
+    { "paperNumber": 4, "m": 1, "q": "4. Noor went to visit her grandmother in the holiday. She took a beautiful gift for her grandmother. She was happy.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "هدية للجدة → الصورة B." }
    ]
   },
   {
@@ -127,12 +127,12 @@ window.PAPERS['g7-english-2324s1e'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "5. Reading stories is a ______ habit.", "o": ["strange", "great", "bad"], "a": 1, "e": "عادة رائعة → great." },
-    { "m": 1, "q": "6. There are ______ kinds of stories.", "o": ["usual", "same", "different"], "a": 2, "e": "أنواع مختلفة → different." },
-    { "m": 1, "q": "7. A story about people living in ______ is a science fiction story.", "o": ["desert", "ocean", "space"], "a": 2, "e": "الفضاء → space." },
-    { "m": 1, "q": "8. Agatha Christie wrote ______ stories.", "o": ["detective", "comedy", "science fiction"], "a": 0, "e": "قصص بوليسية → detective." },
-    { "m": 1, "q": "9. Reading stories helps you to learn many language ______.", "o": ["pictures", "words", "opinions"], "a": 1, "e": "كلمات → words." },
-    { "m": 1, "q": "10. You should sit at least ______ to read each day.", "o": ["half an hour", "quarter of an hour", "an hour"], "a": 0, "e": "٣٠ دقيقة → half an hour." }
+    { "paperNumber": 5, "m": 1, "q": "5. Reading stories is a ______ habit.", "o": ["strange", "great", "bad"], "a": 1, "e": "عادة رائعة → great." },
+    { "paperNumber": 6, "m": 1, "q": "6. There are ______ kinds of stories.", "o": ["usual", "same", "different"], "a": 2, "e": "أنواع مختلفة → different." },
+    { "paperNumber": 7, "m": 1, "q": "7. A story about people living in ______ is a science fiction story.", "o": ["desert", "ocean", "space"], "a": 2, "e": "الفضاء → space." },
+    { "paperNumber": 8, "m": 1, "q": "8. Agatha Christie wrote ______ stories.", "o": ["detective", "comedy", "science fiction"], "a": 0, "e": "قصص بوليسية → detective." },
+    { "paperNumber": 9, "m": 1, "q": "9. Reading stories helps you to learn many language ______.", "o": ["pictures", "words", "opinions"], "a": 1, "e": "كلمات → words." },
+    { "paperNumber": 10, "m": 1, "q": "10. You should sit at least ______ to read each day.", "o": ["half an hour", "quarter of an hour", "an hour"], "a": 0, "e": "٣٠ دقيقة → half an hour." }
    ]
   },
   {
@@ -141,6 +141,7 @@ window.PAPERS['g7-english-2324s1e'] = {
    "items": [
     {
      "m": 4,
+     "paperNumber": 0,
      "q": "Write a paragraph about Ibn Khaldun using all the information in the box.",
      "lines": 10,
      "points": [
@@ -158,6 +159,7 @@ window.PAPERS['g7-english-2324s1e'] = {
    "items": [
     {
      "m": 6,
+     "paperNumber": 0,
      "q": "Write an email to Ali / Alya about your last summer holiday (at least 60 words). Your name is Salim / Salma.",
      "lines": 14,
      "points": [

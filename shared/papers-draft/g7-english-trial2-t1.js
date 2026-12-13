@@ -28,11 +28,11 @@ window.PAPERS['g7-english-trial2-t1'] = {
    "instruction": "You are going to hear five people speaking. Where did they go yesterday? Listen, and for each item choose the correct picture.",
    "audio": { "src": "shared/audio/past/g7-english-trial2-t1-listening1.mp3", "label": "تسجيل الاستماع ١", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "Item 1 — Where did the first speaker go yesterday?", "f": "shared/ill/g7-english-trial2-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "استعار كتبًا من المكتبة → الصورة A." },
-    { "m": 1, "q": "Item 2 — Where did the second speaker go yesterday?", "f": "shared/ill/g7-english-trial2-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "اشتروا أرزًا وحليبًا وفاكهة → السوبرماركت (D)." },
-    { "m": 1, "q": "Item 3 — Where did the third speaker go yesterday?", "f": "shared/ill/g7-english-trial2-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "استقبل العم القادم من الهند → المطار (E)." },
-    { "m": 1, "q": "Item 4 — Where did the fourth speaker go yesterday?", "f": "shared/ill/g7-english-trial2-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "ألم في السن وزيارة الطبيب → المستشفى (B)." },
-    { "m": 1, "q": "Item 5 — Where did the fifth speaker go yesterday?", "f": "shared/ill/g7-english-trial2-t1-l1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "صلاة الجمعة مع الجد → المسجد (F)." }
+    { "paperNumber": 1, "m": 1, "q": "Item 1 — Where did the first speaker go yesterday?", "f": "shared/ill/g7-english-trial2-t1-l1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "استعار كتبًا من المكتبة → الصورة A." },
+    { "paperNumber": 2, "m": 1, "q": "Item 2 — Where did the second speaker go yesterday?", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "اشتروا أرزًا وحليبًا وفاكهة → السوبرماركت (D)." },
+    { "paperNumber": 3, "m": 1, "q": "Item 3 — Where did the third speaker go yesterday?", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "استقبل العم القادم من الهند → المطار (E)." },
+    { "paperNumber": 4, "m": 1, "q": "Item 4 — Where did the fourth speaker go yesterday?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "ألم في السن وزيارة الطبيب → المستشفى (B)." },
+    { "paperNumber": 5, "m": 1, "q": "Item 5 — Where did the fifth speaker go yesterday?", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "صلاة الجمعة مع الجد → المسجد (F)." }
    ]
   },
   {
@@ -40,22 +40,22 @@ window.PAPERS['g7-english-trial2-t1'] = {
    "instruction": "You are going to hear Khalid talking about his new bicycle. Listen, and for each item write a short answer (not more than FOUR WORDS).",
    "audio": { "src": "shared/audio/past/g7-english-trial2-t1-listening2.mp3", "label": "تسجيل الاستماع ٢", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "6. When did Khalid get the bicycle?", "lines": 2, "points": [{ "m": 1, "t": "last week / on his birthday" }] },
-    { "m": 1, "q": "7. What colour is the bicycle?", "lines": 2, "points": [{ "m": 1, "t": "blue" }] },
-    { "m": 1, "q": "8. How long does the journey to school take?", "lines": 2, "points": [{ "m": 1, "t": "ten minutes / 10 minutes" }] },
-    { "m": 1, "q": "9. Who does he ride with on Fridays?", "lines": 2, "points": [{ "m": 1, "t": "his friend Ali / Ali" }] },
-    { "m": 1, "q": "10. What happened to him last Friday?", "lines": 2, "points": [{ "m": 1, "t": "he fell off the bike / he fell off" }] }
+    { "paperNumber": 6, "m": 1, "q": "6. When did Khalid get the bicycle?", "lines": 2, "points": [{ "m": 1, "t": "last week / on his birthday" }] },
+    { "paperNumber": 7, "m": 1, "q": "7. What colour is the bicycle?", "lines": 2, "points": [{ "m": 1, "t": "blue" }] },
+    { "paperNumber": 8, "m": 1, "q": "8. How long does the journey to school take?", "lines": 2, "points": [{ "m": 1, "t": "ten minutes / 10 minutes" }] },
+    { "paperNumber": 9, "m": 1, "q": "9. Who does he ride with on Fridays?", "lines": 2, "points": [{ "m": 1, "t": "his friend Ali / Ali" }] },
+    { "paperNumber": 10, "m": 1, "q": "10. What happened to him last Friday?", "lines": 2, "points": [{ "m": 1, "t": "he fell off the bike / he fell off" }] }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
    "items": [
-    { "m": 0.5, "q": "1. (noun) a place where planes land and take off. e.g. My uncle works at the air _ _ _ _ in Muscat.", "lines": 1, "points": [{ "m": 0.5, "t": "airport" }] },
-    { "m": 0.5, "q": "2. (verb) to give money for something. e.g. You must p _ _ the money before you take the food.", "lines": 1, "points": [{ "m": 0.5, "t": "pay" }] },
-    { "m": 0.5, "q": "3. (adjective) having a lot of money. e.g. My grandfather was a r _ _ _ man, but he lived in a small house.", "lines": 1, "points": [{ "m": 0.5, "t": "rich" }] },
-    { "m": 0.5, "q": "4. (noun) a person who teaches you at school. e.g. Our English t _ _ _ _ _ _ is from Sohar.", "lines": 1, "points": [{ "m": 0.5, "t": "teacher" }] },
-    { "m": 0.5, "q": "5. (adverb) at a great speed. e.g. The boys finished their work qu _ _ _ _ _ _ and went out.", "lines": 1, "points": [{ "m": 0.5, "t": "quickly" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (noun) a place where planes land and take off. e.g. My uncle works at the air _ _ _ _ in Muscat.", "lines": 1, "points": [{ "m": 0.5, "t": "airport" }] },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) to give money for something. e.g. You must p _ _ the money before you take the food.", "lines": 1, "points": [{ "m": 0.5, "t": "pay" }] },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) having a lot of money. e.g. My grandfather was a r _ _ _ man, but he lived in a small house.", "lines": 1, "points": [{ "m": 0.5, "t": "rich" }] },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (noun) a person who teaches you at school. e.g. Our English t _ _ _ _ _ _ is from Sohar.", "lines": 1, "points": [{ "m": 0.5, "t": "teacher" }] },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) at a great speed. e.g. The boys finished their work qu _ _ _ _ _ _ and went out.", "lines": 1, "points": [{ "m": 0.5, "t": "quickly" }] }
    ]
   },
   {
@@ -67,11 +67,11 @@ window.PAPERS['g7-english-trial2-t1'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "6. My sister ______ I visited our uncle in Sohar", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 0, "e": "عطف → and." },
-    { "m": 0.5, "q": "7. His house is near the sea, ______ we went fishing every morning", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 3, "e": "النتيجة → so." },
-    { "m": 0.5, "q": "8. The fish ______ very small", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 7, "e": "جمع ماضٍ → were." },
-    { "m": 0.5, "q": "9. My uncle asked ______ we wanted to stay one more day", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 2, "e": "سؤال غير مباشر → if." },
-    { "m": 0.5, "q": "10. We said yes ______ we were very happy there", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 1, "e": "السبب → because." }
+    { "paperNumber": 6, "m": 0.5, "q": "6. My sister ______ I visited our uncle in Sohar", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 0, "e": "عطف → and." },
+    { "paperNumber": 7, "m": 0.5, "q": "7. His house is near the sea, ______ we went fishing every morning", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 3, "e": "النتيجة → so." },
+    { "paperNumber": 8, "m": 0.5, "q": "8. The fish ______ very small", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 7, "e": "جمع ماضٍ → were." },
+    { "paperNumber": 9, "m": 0.5, "q": "9. My uncle asked ______ we wanted to stay one more day", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 2, "e": "سؤال غير مباشر → if." },
+    { "paperNumber": 10, "m": 0.5, "q": "10. We said yes ______ we were very happy there", "o": ["and", "because", "if", "so", "than", "the", "was", "were", "when", "where"], "a": 1, "e": "السبب → because." }
    ]
   },
   {
@@ -83,26 +83,26 @@ window.PAPERS['g7-english-trial2-t1'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. Muscat is the capital ______ Oman", "o": ["of", "in", "at", "on"], "a": 0, "e": "the capital of → of." },
-    { "m": 0.5, "q": "12. a beautiful city ______ has sea and mountains", "o": ["which", "who", "where", "when"], "a": 0, "e": "لغير العاقل → which." },
-    { "m": 0.5, "q": "13. Many people ______ in Muscat", "o": ["live", "lives", "living", "lived"], "a": 0, "e": "جمع مضارع → live." },
-    { "m": 0.5, "q": "14. In the past, people ______ small houses near the sea", "o": ["build", "builds", "built", "building"], "a": 2, "e": "ماضٍ → built." },
-    { "m": 0.5, "q": "15. Today there ______ big buildings and long roads", "o": ["is", "are", "was", "be"], "a": 1, "e": "جمع → are." },
-    { "m": 0.5, "q": "16. Tourists like ______ visit the old forts", "o": ["to", "for", "of", "at"], "a": 0, "e": "like to → to." },
-    { "m": 0.5, "q": "17. They can buy Omani halwa ______ frankincense there", "o": ["but", "and", "or", "so"], "a": 1, "e": "عطف → and." },
-    { "m": 0.5, "q": "18. The weather in summer is very ______", "o": ["cold", "hot", "cool", "warm"], "a": 1, "e": "الصيف حار → hot." },
-    { "m": 0.5, "q": "19. Winter is the ______ time to visit Muscat", "o": ["good", "better", "best", "well"], "a": 2, "e": "the best → best." },
-    { "m": 0.5, "q": "20. I ______ this city very much", "o": ["like", "likes", "liking", "liked"], "a": 0, "e": "بعد I → like." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. Muscat is the capital ______ Oman", "o": ["of", "in", "at", "on"], "a": 0, "e": "the capital of → of." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. a beautiful city ______ has sea and mountains", "o": ["which", "who", "where", "when"], "a": 0, "e": "لغير العاقل → which." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. Many people ______ in Muscat", "o": ["live", "lives", "living", "lived"], "a": 0, "e": "جمع مضارع → live." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. In the past, people ______ small houses near the sea", "o": ["build", "builds", "built", "building"], "a": 2, "e": "ماضٍ → built." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. Today there ______ big buildings and long roads", "o": ["is", "are", "was", "be"], "a": 1, "e": "جمع → are." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. Tourists like ______ visit the old forts", "o": ["to", "for", "of", "at"], "a": 0, "e": "like to → to." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. They can buy Omani halwa ______ frankincense there", "o": ["but", "and", "or", "so"], "a": 1, "e": "عطف → and." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. The weather in summer is very ______", "o": ["cold", "hot", "cool", "warm"], "a": 1, "e": "الصيف حار → hot." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. Winter is the ______ time to visit Muscat", "o": ["good", "better", "best", "well"], "a": 2, "e": "the best → best." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. I ______ this city very much", "o": ["like", "likes", "liking", "liked"], "a": 0, "e": "بعد I → like." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "1. Every afternoon, Hamad sits at his desk and does his homework before he plays. He likes maths most.", "f": "shared/ill/g7-english-trial2-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "الواجب على المكتب → الصورة A." },
-    { "m": 1, "q": "2. My mother asked me to look after the small plants in our garden. I give them water every morning.", "f": "shared/ill/g7-english-trial2-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "سقي النباتات → الصورة B." },
-    { "m": 1, "q": "3. Last Friday we took a big basket, some sandwiches and a mat, and we sat under the trees near the beach.", "f": "shared/ill/g7-english-trial2-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "سلة وفرشة وأكل في الخارج → الصورة C." },
-    { "m": 1, "q": "4. Said and his brother put the small pieces on the table and played for one hour. Said won the game.", "f": "shared/ill/g7-english-trial2-t1-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "لعبة القطع على الطاولة (شطرنج) → الصورة E." }
+    { "paperNumber": 1, "m": 1, "q": "1. Every afternoon, Hamad sits at his desk and does his homework before he plays. He likes maths most.", "f": "shared/ill/g7-english-trial2-t1-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "الواجب على المكتب → الصورة A." },
+    { "paperNumber": 2, "m": 1, "q": "2. My mother asked me to look after the small plants in our garden. I give them water every morning.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "سقي النباتات → الصورة B." },
+    { "paperNumber": 3, "m": 1, "q": "3. Last Friday we took a big basket, some sandwiches and a mat, and we sat under the trees near the beach.", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "سلة وفرشة وأكل في الخارج → الصورة C." },
+    { "paperNumber": 4, "m": 1, "q": "4. Said and his brother put the small pieces on the table and played for one hour. Said won the game.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "لعبة القطع على الطاولة (شطرنج) → الصورة E." }
    ]
   },
   {
@@ -118,12 +118,12 @@ window.PAPERS['g7-english-trial2-t1'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "5. We use water for drinking, cooking, washing and ______.", "o": ["cleaning", "playing", "reading"], "a": 0, "e": "التنظيف → cleaning." },
-    { "m": 1, "q": "6. Every home ______ for the water that comes to its taps.", "o": ["waits", "pays", "looks"], "a": 1, "e": "تدفع → pays." },
-    { "m": 1, "q": "7. Oman has little ______, so we must save every drop.", "o": ["rain", "sand", "oil"], "a": 0, "e": "مطر قليل → rain." },
-    { "m": 1, "q": "8. A broken tap can ______ many litres in one day.", "o": ["save", "waste", "drink"], "a": 1, "e": "يهدر → waste." },
-    { "m": 1, "q": "9. You should wash the car with a ______, not with a long hose.", "o": ["bowl", "bucket", "bottle"], "a": 1, "e": "دلو → bucket." },
-    { "m": 1, "q": "10. Water is a gift and it is not ______.", "o": ["unlimited", "important", "clean"], "a": 0, "e": "غير محدود → unlimited." }
+    { "paperNumber": 5, "m": 1, "q": "5. We use water for drinking, cooking, washing and ______.", "o": ["cleaning", "playing", "reading"], "a": 0, "e": "التنظيف → cleaning." },
+    { "paperNumber": 6, "m": 1, "q": "6. Every home ______ for the water that comes to its taps.", "o": ["waits", "pays", "looks"], "a": 1, "e": "تدفع → pays." },
+    { "paperNumber": 7, "m": 1, "q": "7. Oman has little ______, so we must save every drop.", "o": ["rain", "sand", "oil"], "a": 0, "e": "مطر قليل → rain." },
+    { "paperNumber": 8, "m": 1, "q": "8. A broken tap can ______ many litres in one day.", "o": ["save", "waste", "drink"], "a": 1, "e": "يهدر → waste." },
+    { "paperNumber": 9, "m": 1, "q": "9. You should wash the car with a ______, not with a long hose.", "o": ["bowl", "bucket", "bottle"], "a": 1, "e": "دلو → bucket." },
+    { "paperNumber": 10, "m": 1, "q": "10. Water is a gift and it is not ______.", "o": ["unlimited", "important", "clean"], "a": 0, "e": "غير محدود → unlimited." }
    ]
   },
   {
@@ -132,6 +132,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
    "items": [
     {
      "m": 4,
+     "paperNumber": 0,
      "q": "Write a paragraph about Marco Polo using all the information in the box.",
      "lines": 10,
      "points": [
@@ -149,6 +150,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
    "items": [
     {
      "m": 6,
+     "paperNumber": 0,
      "q": "Write an email to Chris / Lily about food in Oman (at least 60 words). You are Amal / Ali.",
      "lines": 14,
      "points": [

@@ -31,41 +31,39 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "Text 1 — Which picture matches the first dialogue?",
      "f": "shared/ill/moe-g6-english-2425s1m-pics.png",
      "fc": "Pictures A – F",
+     "imgWidth": 720,
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 3
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "Text 2 — Which picture matches the second dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s1m-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 0
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "Text 3 — Which picture matches the third dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s1m-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 2
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Text 4 — Which picture matches the fourth dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s1m-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 1
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Text 5 — Which picture matches the fifth dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s1m-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 5
     }
@@ -78,30 +76,35 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "Sara likes to ________ in her free time.",
      "o": ["play football", "read books", "watch cartoons"],
      "a": 1
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "Ali usually ________ with my friends after school.",
      "o": ["plays hockey", "reads comics", "plays football"],
      "a": 2
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "Ali plays football ________ a week.",
      "o": ["once", "twice", "three times"],
      "a": 2
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "Sara likes reading ________ books.",
      "o": ["mystery", "cartoon", "adventure"],
      "a": 0
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "Ali and Sara plan to ________ together.",
      "o": ["go swimming", "play football", "read books"],
      "a": 1
@@ -114,6 +117,7 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "Picture 1 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v1.png",
      "fc": "Picture 1",
@@ -122,6 +126,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "Picture 2 — write the word (5 letters): _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v2.png",
      "fc": "Picture 2",
@@ -130,6 +135,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "Picture 3 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v3.png",
      "fc": "Picture 3",
@@ -138,6 +144,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Picture 4 — write the word (4 letters): _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v4.png",
      "fc": "Picture 4",
@@ -146,6 +153,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Picture 5 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v5.png",
      "fc": "Picture 5",
@@ -160,6 +168,7 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "______ they play hockey every day?",
      "o": ["Do", "Does"],
      "a": 0,
@@ -167,6 +176,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "He ______ sleep well yesterday.",
      "o": ["can’t", "couldn’t"],
      "a": 1,
@@ -174,6 +184,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "Ali speaks more ______ than Saif.",
      "o": ["clearly", "clear"],
      "a": 0,
@@ -181,6 +192,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "This is the pen ______ I am looking for.",
      "o": ["that", "who"],
      "a": 0,
@@ -188,6 +200,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "I am ______ an English story now.",
      "o": ["read", "reading"],
      "a": 1,
@@ -208,6 +221,7 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "I was very sick for a long time.",
      "o": ["A", "B", "C"],
      "a": 1,
@@ -215,6 +229,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "It is the right place to play many outdoor sports.",
      "o": ["A", "B", "C"],
      "a": 2,
@@ -222,6 +237,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "You can buy a present for your mother from one of the shops.",
      "o": ["A", "B", "C"],
      "a": 0,
@@ -229,6 +245,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "I missed my friends when I was there.",
      "o": ["A", "B", "C"],
      "a": 1,
@@ -236,6 +253,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "It is the best place to practise swimming skills.",
      "o": ["A", "B", "C"],
      "a": 2,
@@ -260,6 +278,7 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "Ali is sad with his new smartphone.",
      "o": ["True", "False"],
      "a": 1,
@@ -267,6 +286,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "Noor likes the camera of the new smartphone.",
      "o": ["True", "False"],
      "a": 1,
@@ -274,6 +294,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "Ali plays games on the new smartphone easily because of its big screen.",
      "o": ["True", "False"],
      "a": 0,
@@ -281,6 +302,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "Ali got new headphones with his new smartphone.",
      "o": ["True", "False"],
      "a": 0,
@@ -288,6 +310,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "Ali is thinking of getting a new digital camera.",
      "o": ["True", "False"],
      "a": 1,
@@ -301,9 +324,11 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Word box: book – table tennis – cartoons – afternoon – friends. Write your story (at least 50 words).",
      "f": "shared/ill/moe-g6-english-2425s1m-w1.png",
      "fc": "Pictures 1 – 3",
+     "imgWidth": 720,
      "lines": 12,
      "points": [
       { "m": 1, "t": "Writes at least 50 words about the three pictures." },
@@ -321,6 +346,7 @@ window.PAPERS['g6-english-2425s1m'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write a review about a game you use (at least 50 words). Say what the game is, how you play it, and why you like it.",
      "lines": 12,
      "points": [

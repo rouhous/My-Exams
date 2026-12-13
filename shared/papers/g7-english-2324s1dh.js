@@ -34,11 +34,11 @@ window.PAPERS['g7-english-2324s1dh'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "Where is the first speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 4, "e": "يسأل أمه ماذا تطبخ للغداء → kitchen." },
-    { "m": 1, "q": "Where is the second speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 5, "e": "يخاطب المعلم ويطلب تأجيل الاختبار → school." },
-    { "m": 1, "q": "Where is the third speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 3, "e": "يشتري معكرونة وعصيرًا → supermarket." },
-    { "m": 1, "q": "Where is the fourth speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 2, "e": "يخاطب الطبيب عن حرارة ابنه → hospital." },
-    { "m": 1, "q": "Where is the fifth speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 1, "e": "يريد إرسال نقود لابنه → bank." }
+    { "paperNumber": 1, "m": 1, "q": "Where is the first speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 4, "e": "يسأل أمه ماذا تطبخ للغداء → kitchen." },
+    { "paperNumber": 2, "m": 1, "q": "Where is the second speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 5, "e": "يخاطب المعلم ويطلب تأجيل الاختبار → school." },
+    { "paperNumber": 3, "m": 1, "q": "Where is the third speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 3, "e": "يشتري معكرونة وعصيرًا → supermarket." },
+    { "paperNumber": 4, "m": 1, "q": "Where is the fourth speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 2, "e": "يخاطب الطبيب عن حرارة ابنه → hospital." },
+    { "paperNumber": 5, "m": 1, "q": "Where is the fifth speaker?", "o": ["police station", "bank", "hospital", "supermarket", "kitchen", "school"], "a": 1, "e": "يريد إرسال نقود لابنه → bank." }
    ]
   },
   {
@@ -50,22 +50,22 @@ window.PAPERS['g7-english-2324s1dh'] = {
     "note": "هذا التسجيل بصوتنا نحن، يقرأ نص الاستماع الرسمي للوزارة. ليس تسجيل الوزارة الأصلي."
    },
    "items": [
-    { "m": 1, "q": "6. Where did John go during his summer holiday?", "lines": 2, "points": [{ "m": 1, "t": "England" }] },
-    { "m": 1, "q": "7. Who went with John?", "lines": 2, "points": [{ "m": 1, "t": "His wife Maria" }] },
-    { "m": 1, "q": "8. What happened to John?", "lines": 2, "points": [{ "m": 1, "t": "Shark attacked him" }] },
-    { "m": 1, "q": "9. Who helped John to escape from the shark?", "lines": 2, "points": [{ "m": 1, "t": "Two fishermen" }] },
-    { "m": 1, "q": "10. How did he go to the hospital?", "lines": 2, "points": [{ "m": 1, "t": "By car" }] }
+    { "paperNumber": 6, "m": 1, "q": "6. Where did John go during his summer holiday?", "lines": 2, "points": [{ "m": 1, "t": "England" }] },
+    { "paperNumber": 7, "m": 1, "q": "7. Who went with John?", "lines": 2, "points": [{ "m": 1, "t": "His wife Maria" }] },
+    { "paperNumber": 8, "m": 1, "q": "8. What happened to John?", "lines": 2, "points": [{ "m": 1, "t": "Shark attacked him" }] },
+    { "paperNumber": 9, "m": 1, "q": "9. Who helped John to escape from the shark?", "lines": 2, "points": [{ "m": 1, "t": "Two fishermen" }] },
+    { "paperNumber": 10, "m": 1, "q": "10. How did he go to the hospital?", "lines": 2, "points": [{ "m": 1, "t": "By car" }] }
    ]
   },
   {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kitchen. [½ mark each]",
    "items": [
-    { "m": 0.5, "q": "1. (adjective) opposite of sad. e.g. Nada feels h _ _ _ _ because she helped her mother in the kitchen.", "lines": 1, "points": [{ "m": 0.5, "t": "happy" }] },
-    { "m": 0.5, "q": "2. (noun) a hot and dry place covered with sand and rocks. e.g. Camels, lizards and oryx live in the d _ _ _ _ _ .", "lines": 1, "points": [{ "m": 0.5, "t": "desert" }] },
-    { "m": 0.5, "q": "3. (adjective) can't see. e.g. Helen Keller was a deaf and a b _ _ _ _ writer.", "lines": 1, "points": [{ "m": 0.5, "t": "blind" }] },
-    { "m": 0.5, "q": "4. (verb) to go from one place to another. e.g. Waleed wants to tr _ _ _ _ to Australia to complete his study.", "lines": 1, "points": [{ "m": 0.5, "t": "travel" }] },
-    { "m": 0.5, "q": "5. (adverb) at a fast speed. e.g. Salma ran qu _ _ _ _ _ to help an old man crossing the road.", "lines": 1, "points": [{ "m": 0.5, "t": "quickly" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) opposite of sad. e.g. Nada feels h _ _ _ _ because she helped her mother in the kitchen.", "lines": 1, "points": [{ "m": 0.5, "t": "happy" }] },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (noun) a hot and dry place covered with sand and rocks. e.g. Camels, lizards and oryx live in the d _ _ _ _ _ .", "lines": 1, "points": [{ "m": 0.5, "t": "desert" }] },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) can't see. e.g. Helen Keller was a deaf and a b _ _ _ _ writer.", "lines": 1, "points": [{ "m": 0.5, "t": "blind" }] },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (verb) to go from one place to another. e.g. Waleed wants to tr _ _ _ _ to Australia to complete his study.", "lines": 1, "points": [{ "m": 0.5, "t": "travel" }] },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) at a fast speed. e.g. Salma ran qu _ _ _ _ _ to help an old man crossing the road.", "lines": 1, "points": [{ "m": 0.5, "t": "quickly" }] }
    ]
   },
   {
@@ -77,11 +77,11 @@ window.PAPERS['g7-english-2324s1dh'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "6. Ali ______ to Nizwa", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 3, "e": "الماضي → went." },
-    { "m": 0.5, "q": "7. They decided to stay ______ two days", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 0, "e": "مدة زمنية → for." },
-    { "m": 0.5, "q": "8. they visited Nizwa Fort ______ saw many amazing things", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 4, "e": "ربط جملتين → and." },
-    { "m": 0.5, "q": "9. his little brother Rashid ______ sleeping in the car", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 1, "e": "مفرد ماضٍ مستمر → was." },
-    { "m": 0.5, "q": "10. Finally, ______ returned home", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 9, "e": "فاعل جمع → they." }
+    { "paperNumber": 6, "m": 0.5, "q": "6. Ali ______ to Nizwa", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 3, "e": "الماضي → went." },
+    { "paperNumber": 7, "m": 0.5, "q": "7. They decided to stay ______ two days", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 0, "e": "مدة زمنية → for." },
+    { "paperNumber": 8, "m": 0.5, "q": "8. they visited Nizwa Fort ______ saw many amazing things", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 4, "e": "ربط جملتين → and." },
+    { "paperNumber": 9, "m": 0.5, "q": "9. his little brother Rashid ______ sleeping in the car", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 1, "e": "مفرد ماضٍ مستمر → was." },
+    { "paperNumber": 10, "m": 0.5, "q": "10. Finally, ______ returned home", "o": ["for", "was", "were", "went", "and", "saw", "she", "go", "in", "they"], "a": 9, "e": "فاعل جمع → they." }
    ]
   },
   {
@@ -93,26 +93,26 @@ window.PAPERS['g7-english-2324s1dh'] = {
     ]
    },
    "items": [
-    { "m": 0.5, "q": "11. Penguins ______ birds", "o": ["is", "are", "was", "were"], "a": 1, "e": "جمع → are." },
-    { "m": 0.5, "q": "12. They ______ in New Zealand, Australia and Antarctica", "o": ["go", "travel", "live", "sleep"], "a": 2, "e": "تعيش → live." },
-    { "m": 0.5, "q": "13. around ______ world", "o": ["the", "a", "an", "on"], "a": 0, "e": "the world." },
-    { "m": 0.5, "q": "14. they ______ swim and dive", "o": ["should", "have", "will", "can"], "a": 3, "e": "القدرة → can." },
-    { "m": 0.5, "q": "15. dive in the ______", "o": ["land", "water", "air", "sand"], "a": 1, "e": "تغوص في الماء → water." },
-    { "m": 0.5, "q": "16. large heads, ______ necks, and short tails", "o": ["short", "tired", "kind", "excited"], "a": 0, "e": "تقابل short tails → short." },
-    { "m": 0.5, "q": "17. They ______ up to 45 inches tall", "o": ["sleep", "live", "grow", "climb"], "a": 2, "e": "ينمو → grow." },
-    { "m": 0.5, "q": "18. the ______ type of all penguins", "o": ["smaller", "smallest", "big", "bigger"], "a": 1, "e": "التفضيل → smallest." },
-    { "m": 0.5, "q": "19. Penguins ______ small fish", "o": ["ride", "swim", "help", "eat"], "a": 3, "e": "تأكل → eat." },
-    { "m": 0.5, "q": "20. small fish ______ squids", "o": ["and", "but", "so", "because"], "a": 0, "e": "عطف → and." }
+    { "paperNumber": 11, "m": 0.5, "q": "11. Penguins ______ birds", "o": ["is", "are", "was", "were"], "a": 1, "e": "جمع → are." },
+    { "paperNumber": 12, "m": 0.5, "q": "12. They ______ in New Zealand, Australia and Antarctica", "o": ["go", "travel", "live", "sleep"], "a": 2, "e": "تعيش → live." },
+    { "paperNumber": 13, "m": 0.5, "q": "13. around ______ world", "o": ["the", "a", "an", "on"], "a": 0, "e": "the world." },
+    { "paperNumber": 14, "m": 0.5, "q": "14. they ______ swim and dive", "o": ["should", "have", "will", "can"], "a": 3, "e": "القدرة → can." },
+    { "paperNumber": 15, "m": 0.5, "q": "15. dive in the ______", "o": ["land", "water", "air", "sand"], "a": 1, "e": "تغوص في الماء → water." },
+    { "paperNumber": 16, "m": 0.5, "q": "16. large heads, ______ necks, and short tails", "o": ["short", "tired", "kind", "excited"], "a": 0, "e": "تقابل short tails → short." },
+    { "paperNumber": 17, "m": 0.5, "q": "17. They ______ up to 45 inches tall", "o": ["sleep", "live", "grow", "climb"], "a": 2, "e": "ينمو → grow." },
+    { "paperNumber": 18, "m": 0.5, "q": "18. the ______ type of all penguins", "o": ["smaller", "smallest", "big", "bigger"], "a": 1, "e": "التفضيل → smallest." },
+    { "paperNumber": 19, "m": 0.5, "q": "19. Penguins ______ small fish", "o": ["ride", "swim", "help", "eat"], "a": 3, "e": "تأكل → eat." },
+    { "paperNumber": 20, "m": 0.5, "q": "20. small fish ______ squids", "o": ["and", "but", "so", "because"], "a": 0, "e": "عطف → and." }
    ]
   },
   {
    "title": "READING 1 (Items 1–4)",
    "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
    "items": [
-    { "m": 1, "q": "1. Rana usually helps her mother. She washes the dishes after each meal. She enjoys it and she believes it's her duty.", "f": "shared/ill/moe-g7-english-2324s1dh-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "غسل الأطباق → الصورة F." },
-    { "m": 1, "q": "2. Hamed and Laila have a small garden. They enjoy planting trees and watching them grow. Every day, they water their plants.", "f": "shared/ill/moe-g7-english-2324s1dh-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "زراعة وسقاية → الصورة A." },
-    { "m": 1, "q": "3. Mohammed is a student in grade 7. He likes reading in his free time. He reads different stories and comics.", "f": "shared/ill/moe-g7-english-2324s1dh-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "القراءة → الصورة E." },
-    { "m": 1, "q": "4. Salwa likes to go camping with her family. She likes to prepare barbecue food with her sister and tell stories.", "f": "shared/ill/moe-g7-english-2324s1dh-r1pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "التخييم والشواء → الصورة B." }
+    { "paperNumber": 1, "m": 1, "q": "1. Rana usually helps her mother. She washes the dishes after each meal. She enjoys it and she believes it's her duty.", "f": "shared/ill/moe-g7-english-2324s1dh-r1pics.png", "fc": "Pictures A – F", "imgWidth": 720, "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "e": "غسل الأطباق → الصورة F." },
+    { "paperNumber": 2, "m": 1, "q": "2. Hamed and Laila have a small garden. They enjoy planting trees and watching them grow. Every day, they water their plants.", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "زراعة وسقاية → الصورة A." },
+    { "paperNumber": 3, "m": 1, "q": "3. Mohammed is a student in grade 7. He likes reading in his free time. He reads different stories and comics.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "القراءة → الصورة E." },
+    { "paperNumber": 4, "m": 1, "q": "4. Salwa likes to go camping with her family. She likes to prepare barbecue food with her sister and tell stories.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "التخييم والشواء → الصورة B." }
    ]
   },
   {
@@ -128,12 +128,12 @@ window.PAPERS['g7-english-2324s1dh'] = {
     ]
    },
    "items": [
-    { "m": 1, "q": "5. People must ______ fast food such as pizza and burger.", "o": ["eat", "avoid", "make"], "a": 1, "e": "يتجنّبون → avoid." },
-    { "m": 1, "q": "6. Fast food has a lot of fat, sugar and ______.", "o": ["carbohydrates", "proteins", "vitamins"], "a": 0, "e": "كربوهيدرات." },
-    { "m": 1, "q": "7. After eating fast food, people feel ______ and hungry.", "o": ["happy", "angry", "lazy"], "a": 2, "e": "كسلاء → lazy." },
-    { "m": 1, "q": "8. Obesity means being ______.", "o": ["hungry", "fat", "healthy"], "a": 1, "e": "البدانة → fat." },
-    { "m": 1, "q": "9. Fast food is known to ______ heart diseases and health problems.", "o": ["cause", "stop", "end"], "a": 0, "e": "يسبّب → cause." },
-    { "m": 1, "q": "10. The writer advises the people to ______.", "o": ["eat healthy food", "eat fast food", "stop eating healthy food"], "a": 0, "e": "يأكلون طعامًا صحيًا." }
+    { "paperNumber": 5, "m": 1, "q": "5. People must ______ fast food such as pizza and burger.", "o": ["eat", "avoid", "make"], "a": 1, "e": "يتجنّبون → avoid." },
+    { "paperNumber": 6, "m": 1, "q": "6. Fast food has a lot of fat, sugar and ______.", "o": ["carbohydrates", "proteins", "vitamins"], "a": 0, "e": "كربوهيدرات." },
+    { "paperNumber": 7, "m": 1, "q": "7. After eating fast food, people feel ______ and hungry.", "o": ["happy", "angry", "lazy"], "a": 2, "e": "كسلاء → lazy." },
+    { "paperNumber": 8, "m": 1, "q": "8. Obesity means being ______.", "o": ["hungry", "fat", "healthy"], "a": 1, "e": "البدانة → fat." },
+    { "paperNumber": 9, "m": 1, "q": "9. Fast food is known to ______ heart diseases and health problems.", "o": ["cause", "stop", "end"], "a": 0, "e": "يسبّب → cause." },
+    { "paperNumber": 10, "m": 1, "q": "10. The writer advises the people to ______.", "o": ["eat healthy food", "eat fast food", "stop eating healthy food"], "a": 0, "e": "يأكلون طعامًا صحيًا." }
    ]
   },
   {
@@ -142,6 +142,7 @@ window.PAPERS['g7-english-2324s1dh'] = {
    "items": [
     {
      "m": 4,
+     "paperNumber": 0,
      "q": "Write a paragraph about Graham Bell using all the information in the box.",
      "lines": 10,
      "points": [
@@ -159,6 +160,7 @@ window.PAPERS['g7-english-2324s1dh'] = {
    "items": [
     {
      "m": 6,
+     "paperNumber": 0,
      "q": "Write a letter or email to Ahmed / Amira about your holiday in Salalah (at least 60 words).",
      "lines": 14,
      "points": [

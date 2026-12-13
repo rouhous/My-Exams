@@ -31,41 +31,39 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "Text 1 — Which picture matches the first dialogue?",
      "f": "shared/ill/moe-g6-english-2425s2-pics.png",
      "fc": "Pictures A – F",
+     "imgWidth": 720,
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 1
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "Text 2 — Which picture matches the second dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s2-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 2
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "Text 3 — Which picture matches the third dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s2-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 5
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Text 4 — Which picture matches the fourth dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s2-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 3
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Text 5 — Which picture matches the fifth dialogue?",
-     "f": "shared/ill/moe-g6-english-2425s2-pics.png",
-     "fc": "Pictures A – F",
      "o": ["A", "B", "C", "D", "E", "F"],
      "a": 4
     }
@@ -78,30 +76,35 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "Qalhat is on the ______ coast of the Sultanate of Oman.",
      "o": ["northern", "eastern", "western"],
      "a": 1
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "It is ______ kilometres from Sur.",
      "o": ["12", "21", "20"],
      "a": 2
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "People used its port to sell ________ to India.",
      "o": ["lemon and dates", "horses and dates", "horses and lemon"],
      "a": 1
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "People stopped living in Qalhat because of the war between Oman and ________.",
      "o": ["China", "India", "Portugal"],
      "a": 2
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "Rashid is going to have ________ with his friends near the old buildings of Qalhat.",
      "o": ["dinner", "lunch", "breakfast"],
      "a": 1
@@ -114,6 +117,7 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "Picture 1 — write the word (5 letters): _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v1.png",
      "fc": "Picture 1",
@@ -122,6 +126,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "Picture 2 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v2.png",
      "fc": "Picture 2",
@@ -130,6 +135,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "Picture 3 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v3.png",
      "fc": "Picture 3",
@@ -138,6 +144,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "Picture 4 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v4.png",
      "fc": "Picture 4",
@@ -146,6 +153,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Picture 5 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v5.png",
      "fc": "Picture 5",
@@ -160,6 +168,7 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "Ali ______ two books every day.",
      "o": ["read", "reads"],
      "a": 1,
@@ -167,6 +176,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "She is ______ food now.",
      "o": ["cook", "cooking"],
      "a": 1,
@@ -174,6 +184,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "Yesterday, I ______ a big bird near my house.",
      "o": ["saw", "see"],
      "a": 0,
@@ -181,6 +192,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "The hospital is the place ______ you can see the doctor.",
      "o": ["when", "where"],
      "a": 1,
@@ -188,6 +200,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "Nasser ______ talking loudly when the teacher came.",
      "o": ["is", "was"],
      "a": 1,
@@ -208,6 +221,7 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 1,
      "q": "I really would like to enjoy sports such as snowboarding and ice hockey.",
      "o": ["A", "B", "C"],
      "a": 1,
@@ -215,6 +229,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 2,
      "q": "This sport helps my friends to be healthy and safe.",
      "o": ["A", "B", "C"],
      "a": 2,
@@ -222,6 +237,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 3,
      "q": "I really want to go snorkeling, so I can see fish in the sea.",
      "o": ["A", "B", "C"],
      "a": 0,
@@ -229,6 +245,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 4,
      "q": "This country is very good to do skiing.",
      "o": ["A", "B", "C"],
      "a": 1,
@@ -236,6 +253,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 5,
      "q": "Every Friday, my friends have classes to learn this sport.",
      "o": ["A", "B", "C"],
      "a": 2,
@@ -260,6 +278,7 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 1,
+     "paperNumber": 6,
      "q": "The writer of the email is Amani.",
      "o": ["True", "False"],
      "a": 1,
@@ -267,6 +286,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 7,
      "q": "The game is about finding a treasure.",
      "o": ["True", "False"],
      "a": 1,
@@ -274,6 +294,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 8,
      "q": "In the game, the player travels around the world.",
      "o": ["True", "False"],
      "a": 0,
@@ -281,6 +302,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 9,
      "q": "It gets easier as you go through this game.",
      "o": ["True", "False"],
      "a": 1,
@@ -288,6 +310,7 @@ window.PAPERS['g6-english-2425s2'] = {
     },
     {
      "m": 1,
+     "paperNumber": 10,
      "q": "She likes her score in this game.",
      "o": ["True", "False"],
      "a": 0,
@@ -301,6 +324,7 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Word box: trip – cow – food – angry – ate. Write your story (at least 50 words).",
      "f": "shared/ill/moe-g6-english-2425s2-w1.png",
      "fc": "Pictures 1 – 3",
@@ -321,6 +345,7 @@ window.PAPERS['g6-english-2425s2'] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write a review about a mobile app you like (at least 50 words). Say what the app is, what you use it for, and why you like it.",
      "lines": 12,
      "points": [
