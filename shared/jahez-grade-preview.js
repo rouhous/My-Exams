@@ -185,7 +185,7 @@
   var hero=document.querySelector('.om-hero');if(hero)hero.remove();
   var _term=(new URLSearchParams(location.search)).get('term')==='2'?'2':'1';
   var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,_term);return u1.length>0||sub==='اللغة الإنجليزية';});
-  var EXTRA_SUBJECTS={12:['اللغة الفرنسية']};
+  var EXTRA_SUBJECTS={12:['اللغة الفرنسية','الفنون التشكيلية','المهارات الموسيقية','الرياضة المدرسية (ذكور)']};
   var _extraSubs=(EXTRA_SUBJECTS[grade]||[]).filter(function(s){return Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===grade&&r[3]===s&&String(r[2])===_term;});});
  var T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
   var totalUnits=0,totalLessons=0;subjects.forEach(function(sub){['1','2'].forEach(function(t){var us=LP.unitsOf(grade,sub,t);totalUnits+=us.length;us.forEach(function(u){totalLessons+=lessonsFor(u).length;});});});
