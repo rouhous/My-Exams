@@ -199,7 +199,7 @@
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
       secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
       var secEn = isLatinText(sec.title);
-      body += '<div class="sect"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
+      body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);

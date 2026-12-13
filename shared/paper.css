@@ -113,6 +113,7 @@ body.pp{background:#e8eeec;margin:0}
   .sheet{box-shadow:none;border-radius:0;margin:0;max-width:none;padding:0;overflow:visible}
   .pwatermark{position:fixed;top:45%}
   .sect{break-inside:auto}
+  .sbrk{break-before:page}
   .pq{break-inside:avoid;padding:6px 0}
   .pqw{break-inside:avoid}
   .sect>h2,.sect>.ins{break-after:avoid}
