@@ -9,7 +9,7 @@ window.PAPERS["g10-social-drill-u1-t1"] = {
  "h1": "تدريب مادة الدراسات الاجتماعية للصف العاشر",
  "badge": "(تدريب)",
  "scope": "الوحدة الأولى: نشأة الأرض وتكوينها — بنك أسئلة إضافي",
- "totalMarks": 16,
+ "totalMarks": 21,
  "timeMinutes": 45,
  "timeAr": "خمس وأربعون دقيقة",
  "pages": 4,
