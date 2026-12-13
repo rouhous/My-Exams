@@ -114,7 +114,7 @@ function groupsHTML(term,opt){
  o+=grp('تدريب');
  o+=units.length?row('#t'+term+'/train','✎','وحدات','أسئلة قصيرة على كل وحدة من وحدات '+esc(n)):pend('✎','وحدات','لم تُنشر وحدات هذه المادة بعد');
  o+=(hasComp||hasT)?row(zbase+'&unit=comp','∑','شاملة','أسئلة شاملة على الفصل كاملًا'):pend('∑','شاملة','لا توجد أسئلة شاملة منشورة لهذا الفصل بعد');
- o+=grp('مراجعة');var rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';if(rvp){o+=row(PapersIndex.url(rvp),'\uD83D\uDCC4','\u0645\u0631\u0627\u062c\u0639\u0629 \u2014 \u0648\u0631\u0642\u0629 \u0628\u0627\u0644\u0634\u0643\u0644 \u0627\u0644\u0648\u0632\u0627\u0631\u064A','\u0645\u0631\u0627\u062c\u0639\u0629 \u0634\u0627\u0645\u0644\u0629 \u0628\u0646\u0645\u0637 \u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0645\u0639 \u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0625\u062c\u0627\u0628\u0629').replace('<a class="row live"','<a data-paper="'+rvp+'" style="display:none" class="row live"');paps.push(rvp)}
+ o+=grp('مراجعة');var rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';if(rvp){o+=row(PapersIndex.url(rvp),'\uD83D\uDCC4','\u0645\u0631\u0627\u062c\u0639\u0629 \u2014 \u0648\u0631\u0642\u0629 \u0628\u0627\u0644\u0634\u0643\u0644 \u0627\u0644\u0648\u0632\u0627\u0631\u064A','\u0645\u0631\u0627\u062c\u0639\u0629 \u0634\u0627\u0645\u0644\u0629 \u0628\u0646\u0645\u0637 \u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0645\u0639 \u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0625\u062c\u0627\u0628\u0629').replace('<a class="row live"','<a data-paper="'+rvp+'" style="display:none" class="row live"')}
  o+=units.length?row('#t'+term+'/rev','↻','وحدات','ملخص كل وحدة ودروسها'):pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
  o+=units.length?row('./summaries.html?grade='+g+'&subject='+enc,'📘','دروس','ملخصات الدروس في صفحة واحدة'):pend('📘','دروس','لا ملخصات دروس منشورة بعد');
  o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));
@@ -135,7 +135,9 @@ if(!ZU||(!hasT1&&!hasT2)){
  var _t1=Q('term')==='2'?'2':'1';
  var e='<div class="cg">'+grp(esc(n))+'<div class="row" style="color:inherit"><div class="ic">◌</div><div><b>هذه المادة قيد الإعداد <span class="lp-badge soon">قيد الإعداد</span></b><small>لم تُنشر وحدات '+esc(n)+' للصف '+(GN[g]||'')+' بعد؛ البطاقات أدناه تبيّن ما هو جاهز وما لم يُنشر.</small></div></div>';
  e+=groupsHTML(_t1,{mistake:false});
- document.getElementById('app').innerHTML=e+'</div>';window.scrollTo(0,0);return}
+ document.getElementById('app').innerHTML=e+'</div>';window.scrollTo(0,0);
+ if(window.PapersIndex&&PapersIndex.revIdFor){var _rv=PapersIndex.revIdFor(g,n,_t1);if(_rv){PapersIndex.exists(_rv,function(ok){var el=document.querySelector('[data-paper="'+_rv+'"]');if(el&&ok)el.style.display='';});}}
+ return}
  var st=parse(),term=st.t,sec=st.sec,cur=term==='2'?t2:t1;var paps=[];
  var tk=term==='2'?'&term=2':'';var zbase='./ztest.html?grade='+g+'&subject='+enc+tk;
  var o='<div class="cg">';
