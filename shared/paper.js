@@ -105,9 +105,17 @@
 
     var figs = {}, figN = 0, num = 0, meta = [], total = 0, allItems = [];
 
+    /* بعض الأوراق تكتب «الشكل (٣): …» في تعليق الصورة، والمحرّك يضيف البادئة بنفسه:
+       نحذف البادئة من التعليق فقط إن كانت موجودة، ويبقى المحرّك هو من يطبعها دائمًا. */
+    function stripFigCap(cap) {
+      return String(cap == null ? '' : cap)
+        .replace(/^\s*(?:الشكل|شكل|Figure|Fig\.?)\s*\(?\s*[٠-٩0-9]+\s*\)?\s*[:\-–—.]?\s*/, '')
+        .trim();
+    }
     function figHtml(path, n, cap, w) {
-      return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cap || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
-        '<figcaption>الشكل (' + toAr(n) + ')' + (cap ? ': ' + esc(cap) : '') + '</figcaption></figure>';
+      var cc = stripFigCap(cap);
+      return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
+        '<figcaption>الشكل (' + toAr(n) + ')' + (cc ? ': ' + esc(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
