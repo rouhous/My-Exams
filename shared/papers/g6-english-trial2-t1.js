@@ -40,11 +40,11 @@ window.PAPERS['g6-english-trial2-t1'] = {
    "instruction": "You are going to hear Fatma talking about her school subjects. Listen and complete the table with (√) for the subjects she likes and (X) for the subjects she doesn't like.",
    "audio": { "src": "shared/audio/past/g6-english-trial2-t1-listening2.mp3", "label": "Listening 2 — Fatma's school subjects", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "(6) English", "o": ["√", "X"], "a": 0, "e": "«I like English» → (√)." },
-    { "m": 1, "q": "(7) Maths", "o": ["√", "X"], "a": 1, "e": "«I don't like maths» → (X)." },
-    { "m": 1, "q": "(8) Art", "o": ["√", "X"], "a": 0, "e": "«I like art very much» → (√)." },
-    { "m": 1, "q": "(9) Sport", "o": ["√", "X"], "a": 0, "e": "«and I like sport too» → (√)." },
-    { "m": 1, "q": "(10) Science", "o": ["√", "X"], "a": 1, "e": "«I don't like science» → (X)." }
+    { "m": 1, "f": "shared/ill/g6-english-trial2-t1-l2a.png", "fc": "Picture 6", "q": "(6) English", "o": ["√", "X"], "a": 0, "e": "«I like English» → (√)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial2-t1-l2b.png", "fc": "Picture 7", "q": "(7) Maths", "o": ["√", "X"], "a": 1, "e": "«I don't like maths» → (X)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial2-t1-l2c.png", "fc": "Picture 8", "q": "(8) Art", "o": ["√", "X"], "a": 0, "e": "«I like art very much» → (√)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial2-t1-l2d.png", "fc": "Picture 9", "q": "(9) Sport", "o": ["√", "X"], "a": 0, "e": "«and I like sport too» → (√)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial2-t1-l2e.png", "fc": "Picture 10", "q": "(10) Science", "o": ["√", "X"], "a": 1, "e": "«I don't like science» → (X)." }
    ]
   },
   {
@@ -92,22 +92,13 @@ window.PAPERS['g6-english-trial2-t1'] = {
   },
   {
    "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the notice. For each item, shade in the bubble next to the correct answer.",
-   "text": {
-    "body": [
-     "SCHOOL GARDEN CLUB",
-     "Do you like plants? Join our garden club!",
-     "We meet every Sunday after school from 2:00 to 3:30 in the school garden. We plant vegetables and flowers and learn how to look after them.",
-     "Please bring a hat and a bottle of water.",
-     "The club starts on 5 October. Ask Miss Fatma in room 12 for more information."
-    ]
-   },
+   "instruction": "For each picture, shade in the bubble next to the correct option.",
    "items": [
-    { "m": 1, "q": "1. When does the club meet?", "o": ["Every Sunday.", "Every Monday.", "Every Friday."], "a": 0, "e": "«We meet every Sunday after school»." },
-    { "m": 1, "q": "2. What time does the club finish?", "o": ["At 2:00.", "At 3:30.", "At 5:00."], "a": 1, "e": "«from 2:00 to 3:30»." },
-    { "m": 1, "q": "3. What do the students do in the club?", "o": ["They plant vegetables and flowers.", "They cook food.", "They play football."], "a": 0, "e": "«We plant vegetables and flowers»." },
-    { "m": 1, "q": "4. What should the students bring?", "o": ["A hat and a bottle of water.", "A book and a pen.", "Some money."], "a": 0, "e": "«Please bring a hat and a bottle of water»." },
-    { "m": 1, "q": "5. Who can you ask for more information?", "o": ["Miss Fatma.", "The head teacher.", "Salim."], "a": 0, "e": "«Ask Miss Fatma in room 12»." }
+    { "m": 1, "q": "Picture 1 — Which sentence is correct?", "f": "shared/ill/g6-english-trial2-t1-r1.png", "fc": "Picture 1", "o": ["He is washing the bicycle.", "He is riding a bicycle.", "He is fixing the bicycle."], "a": 1, "e": "الولد يركب الدراجة → He is riding a bicycle." },
+    { "m": 1, "q": "Picture 2 — Which sentence is correct?", "f": "shared/ill/g6-english-trial2-t1-r2.png", "fc": "Picture 2", "o": ["She is reading a book.", "She is writing a letter.", "She is drawing a picture."], "a": 0, "e": "بنت تقرأ كتابًا تحت الشجرة → She is reading a book." },
+    { "m": 1, "q": "Picture 3 — Where are they?", "f": "shared/ill/g6-english-trial2-t1-r3.png", "fc": "Picture 3", "o": ["They are at school.", "They are in a shop.", "They are in a restaurant."], "a": 2, "e": "طاولة وأطباق وأشخاص → في مطعم." },
+    { "m": 1, "q": "Picture 4 — What is he doing?", "f": "shared/ill/g6-english-trial2-t1-r4.png", "fc": "Picture 4", "o": ["He is running.", "He is swimming.", "He is sleeping."], "a": 1, "e": "في المسبح → He is swimming." },
+    { "m": 1, "q": "Picture 5 — Which sentence is correct?", "f": "shared/ill/g6-english-trial2-t1-r5.png", "fc": "Picture 5", "o": ["She is planting trees.", "She is picking flowers.", "She is watering the flowers."], "a": 2, "e": "بنت تسقي الأزهار → She is watering the flowers." }
    ]
   },
   {

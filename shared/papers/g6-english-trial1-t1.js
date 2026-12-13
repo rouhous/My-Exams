@@ -40,11 +40,11 @@ window.PAPERS['g6-english-trial1-t1'] = {
    "instruction": "You are going to hear Yousuf talking about what he likes and doesn't like doing in his free time. Listen and complete the table with (√) for what he likes and (X) for what he doesn't like.",
    "audio": { "src": "shared/audio/past/g6-english-trial1-t1-listening2.mp3", "label": "Listening 2 — Yousuf's free time", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "(6) Reading stories", "o": ["√", "X"], "a": 0, "e": "«I like reading stories» → (√)." },
-    { "m": 1, "q": "(7) Playing tennis", "o": ["√", "X"], "a": 1, "e": "«I don't like playing tennis» → (X)." },
-    { "m": 1, "q": "(8) Drawing pictures", "o": ["√", "X"], "a": 0, "e": "«…and drawing pictures» → (√)." },
-    { "m": 1, "q": "(9) Cooking", "o": ["√", "X"], "a": 0, "e": "«I like cooking with my mother» → (√)." },
-    { "m": 1, "q": "(10) Swimming in the sea", "o": ["√", "X"], "a": 1, "e": "«I don't like swimming in the sea» → (X)." }
+    { "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2a.png", "fc": "Picture 6", "q": "(6) Reading stories", "o": ["√", "X"], "a": 0, "e": "«I like reading stories» → (√)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2b.png", "fc": "Picture 7", "q": "(7) Playing tennis", "o": ["√", "X"], "a": 1, "e": "«I don't like playing tennis» → (X)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2c.png", "fc": "Picture 8", "q": "(8) Drawing pictures", "o": ["√", "X"], "a": 0, "e": "«…and drawing pictures» → (√)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2d.png", "fc": "Picture 9", "q": "(9) Cooking", "o": ["√", "X"], "a": 0, "e": "«I like cooking with my mother» → (√)." },
+    { "m": 1, "f": "shared/ill/g6-english-trial1-t1-l2e.png", "fc": "Picture 10", "q": "(10) Swimming in the sea", "o": ["√", "X"], "a": 1, "e": "«I don't like swimming in the sea» → (X)." }
    ]
   },
   {
