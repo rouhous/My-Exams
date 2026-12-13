@@ -46,15 +46,20 @@ function pastHTML(h) {
     var aud = /\.mp3$/i.test(p);
     return '<span class="fg"><span class="fb' + (pri ? ' pri' : '') + '" onclick="fopen(\'' + p + '\',\'view\'' + (pg ? ',' + pg + ',' + (pe || 0) + ',\'' + String(ti || '').replace(/'/g, '') + '\'' : '') + ')">' + (aud ? '▶ ' : '👁 ') + lab + '</span><span class="fb dl" onclick="fopen(\'' + p + '\',\'save\')" title="تحميل">⬇</span></span>';
   }
-  function inter(f) {
+  var PERIODS = ['الصباحية', 'المسائية', 'الدور الثاني', 'الدور الأول'];
+  function inter(f, ctx) {
     var v = PAST_INTERACTIVE[f];
     if (!v) return '';
     var arr = typeof v === 'string' ? [{ id: v, label: '' }] : v;
     if (!arr.length) return '';
-    return arr.map(function (x) {
+    ctx = ctx || '';
+    var out = '';
+    arr.forEach(function (x) {
+      if (x.label && ctx && ctx.indexOf(x.label) < 0 && PERIODS.some(function (o) { return ctx.indexOf(o) >= 0; })) return;
       var lab = (arr.length > 1 && x.label) ? 'حل تفاعلي · ' + x.label : 'حل تفاعلي';
-      return '<a class="fb pri" style="text-decoration:none" href="./paper.html?paper=' + encodeURIComponent(x.id) + '">✎ ' + lab + '</a>';
-    }).join('');
+      out += '<a class="fb pri" style="text-decoration:none" href="./paper.html?paper=' + encodeURIComponent(x.id) + '">✎ ' + lab + '</a>';
+    });
+    return out;
   }
   function card(icon, title, sub2, btns) {
     return '<div class="row2"><div class="rt"><div class="ic">' + icon + '</div><div><b>' + esc(title) + '</b><small>' + sub2 + '</small></div></div><div class="fr">' + btns + '</div></div>';
@@ -64,7 +69,7 @@ function pastHTML(h) {
     if (r[7] === 'l') return;
     var S = seg[r[5]];
     if (!S) {
-      cards += card('▤', r[4] || 'الامتحان', 'زاويتي · وزارة التعليم', btn(r[5], 'الأسئلة', 1) + btn(r[6], 'الإجابة', 0) + inter(r[5]));
+      cards += card('▤', r[4] || 'الامتحان', 'زاويتي · وزارة التعليم', btn(r[5], 'الأسئلة', 1) + btn(r[6], 'الإجابة', 0) + inter(r[5], r[4]));
       return;
     }
     S.forEach(function (d) {
@@ -76,7 +81,7 @@ function pastHTML(h) {
       if (d.g) b += btn(r[5], 'التصحيح', 0, d.g, d.ge || d.e, t + ' · التصحيح');
       else if (r[6]) b += d.gs ? btn(r[6], 'التصحيح', 0, d.gs, d.ge, t + ' · التصحيح') : btn(r[6], 'التصحيح', 0);
       else b += '<span class="fb off">التصحيح · غير متوفر</span>';
-      cards += card('▤', t, 'ص ' + d.s + '–' + qend + ' · زاويتي · وزارة التعليم', b + inter(r[5]));
+      cards += card('▤', t, 'ص ' + d.s + '–' + qend + ' · زاويتي · وزارة التعليم', b + inter(r[5], t));
     });
   });
   var cnt = {}, seen = {};
