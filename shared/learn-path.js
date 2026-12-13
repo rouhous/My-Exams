@@ -47,7 +47,19 @@
     if (typeof ZSUBJ !== 'undefined' && ZSUBJ[g]) list = ZSUBJ[g].slice();
     var out = ORDER.filter(function (s) { return list.indexOf(s) >= 0; });
     list.forEach(function (s) { if (out.indexOf(s) < 0) out.push(s); });
+    /* Ministry subjects with no unit row yet still get a card, marked «قيد الإعداد» on its face.
+       The list is generated from the ministry index, so a card is never invented for a name the
+       ministry list does not carry. */
+    if (typeof ZSUBJ_EXTRA !== 'undefined' && ZSUBJ_EXTRA[g]) {
+      ZSUBJ_EXTRA[g].forEach(function (s) { if (out.indexOf(s) < 0) out.push(s); });
+    }
     return out;
+  }
+  /* true when the subject has no unit row at all: the card must say «قيد الإعداد». */
+  function pendingSubject(g, s) {
+    var S = (typeof ZUNITS !== 'undefined' && ZUNITS[g]) ? ZUNITS[g][s] : null;
+    if (!S) return true;
+    return !((S.units || []).length || (S.t2 && (S.t2.units || []).length));
   }
 
   function termObj(g, subject, term) {
@@ -185,7 +197,7 @@
   function paperUrl(id) { return './paper.html?paper=' + encodeURIComponent(id); }
 
   window.LP = {
-    GN: GN, ar: ar, ui: ui, esc: esc, glyph: glyph, subjectsOf: subjectsOf, termObj: termObj,
+    GN: GN, ar: ar, ui: ui, esc: esc, glyph: glyph, subjectsOf: subjectsOf, pendingSubject: pendingSubject, termObj: termObj,
     unitsOf: unitsOf, lessonCount: lessonCount, termTotals: termTotals, subjectCount: subjectCount, statusOf: statusOf,
     papers: papers, paperIds: paperIds, paperUrl: paperUrl,
     plural: plural, unitTitle: unitTitle, units: units, lessons: lessons, papersWord: papersWord,
