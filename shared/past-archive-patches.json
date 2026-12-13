@@ -1,78 +1,82 @@
 {
-  "zw-g08-2526-s1-4d938ae8.pdf": [
-    {
-      "id": "g8-maths-moe-2526-s1-m",
-      "label": "الصباحية"
-    }
-  ],
-  "zw-g11-2526-s1-4031b9bb.pdf": [
-    {
-      "id": "g11-arabic-moe-2526-s1-r1",
-      "label": "الدور الأول"
-    },
-    {
-      "id": "g11-arabic-moe-2526-s1-r2",
-      "label": "الدور الثاني"
-    },
-    {
-      "id": "g11-arabic-moe-2526-s1-r2-sh",
-      "label": "الدور الثاني: الامتحان الشامل"
-    }
-  ],
-  "zw-g10-2526-s1-a0ff13c4.pdf": [
-    {
-      "id": "g10-arabic-moe-2526-s1-r1",
-      "label": "الدور الأول"
-    }
-  ],
-  "zw-g12-2526-s1-92b2f2ee.pdf": [
-    {
-      "id": "g12-music-moe-2526-s1",
-      "label": "نموذج ٣"
-    }
-  ],
-  "zw-g12-2526-s1-e55c207d.pdf": [
-    {
-      "id": "g12-env-moe-2526-s1",
-      "label": "الدور الأول"
-    }
-  ],
-  "zw-g12-2526-s1-cab82377.pdf": [
-    {
-      "id": "g12-art-moe-2526-s1",
-      "label": "الدور الأول"
-    }
-  ],
-  "zw-g12-2526-s1-07175f05.pdf": [
-    {
-      "id": "g12-sport-moe-2526-s1",
-      "label": "الدور الأول"
-    }
-  ],
-  "zw-g12-2526-s1-42fdeae2.pdf": [
-    {
-      "id": "g12-env-sped-moe-2526-s1",
-      "label": "الدور الأول"
-    }
-  ],
-  "zw-g05-2526-s1-2f00ef38.pdf": [
-    {
-      "id": "g5-arabic-moe-2526-s1-r1",
-      "label": "الدور الأول"
-    }
-  ],
-  "zw-g05-2425-s1-fab39f4b.pdf": [
-    {
-      "id": "g5-arabic-moe-2425-s1-r1",
-      "label": "الدور الأول"
-    },
-    {
-      "id": "g5-arabic-moe-2425-s1-r1m",
-      "label": "الدور الأول - الفترة المسائية"
-    },
-    {
-      "id": "g5-arabic-moe-2425-s1-r2",
-      "label": "الدور الثاني"
-    }
-  ]
+ "zw-g08-2526-s1-4d938ae8.pdf": [
+  {
+   "id": "g8-maths-moe-2526-s1-m",
+   "label": "الصباحية"
+  }
+ ],
+ "zw-g11-2526-s1-4031b9bb.pdf": [
+  {
+   "id": "g11-arabic-moe-2526-s1-r1",
+   "label": "الدور الأول"
+  },
+  {
+   "id": "g11-arabic-moe-2526-s1-r2",
+   "label": "الدور الثاني"
+  },
+  {
+   "id": "g11-arabic-moe-2526-s1-r2-sh",
+   "label": "الدور الثاني: الامتحان الشامل"
+  }
+ ],
+ "zw-g10-2526-s1-a0ff13c4.pdf": [
+  {
+   "id": "g10-arabic-moe-2526-s1-r1",
+   "label": "الدور الأول"
+  }
+ ],
+ "zw-g12-2526-s1-92b2f2ee.pdf": [
+  {
+   "id": "g12-music-moe-2526-s1",
+   "label": "نموذج ٣"
+  }
+ ],
+ "zw-g12-2526-s1-e55c207d.pdf": [
+  {
+   "id": "g12-env-moe-2526-s1",
+   "label": "الدور الأول"
+  }
+ ],
+ "zw-g12-2526-s1-cab82377.pdf": [
+  {
+   "id": "g12-art-moe-2526-s1",
+   "label": "الدور الأول"
+  }
+ ],
+ "zw-g12-2526-s1-07175f05.pdf": [
+  {
+   "id": "g12-sport-moe-2526-s1",
+   "label": "الدور الأول"
+  }
+ ],
+ "zw-g12-2526-s1-42fdeae2.pdf": [
+  {
+   "id": "g12-env-sped-moe-2526-s1",
+   "label": "الدور الأول"
+  }
+ ],
+ "zw-g05-2526-s1-2f00ef38.pdf": [
+  {
+   "id": "g5-arabic-moe-2526-s1-r1",
+   "label": "الدور الأول"
+  },
+  {
+   "id": "g5-arabic-moe-2526-s1-r1m",
+   "label": "الدور الأول - الفترة المسائية"
+  }
+ ],
+ "zw-g05-2425-s1-fab39f4b.pdf": [
+  {
+   "id": "g5-arabic-moe-2425-s1-r1",
+   "label": "الدور الأول"
+  },
+  {
+   "id": "g5-arabic-moe-2425-s1-r1m",
+   "label": "الدور الأول - الفترة المسائية"
+  },
+  {
+   "id": "g5-arabic-moe-2425-s1-r2",
+   "label": "الدور الثاني"
+  }
+ ]
 }
