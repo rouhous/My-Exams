@@ -16,6 +16,11 @@
 .mkw .mkbad{color:#8e1c1c;font-size:.95em;line-height:1.7}
 .mkw .mkgood{color:#0f4c55;font-size:.95em;line-height:1.7;margin-top:6px;padding-top:6px;border-top:1px dashed #e6eceb}
 .mkw .mkbad b,.mkw .mkgood b{font-weight:700}
+.mkpage{display:block}
+.mkpage .row{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid #b5d6d2;border-radius:14px;background:#fffdf6;margin:10px 0;text-decoration:none;color:inherit}
+.mkpage .row .ic{width:38px;height:38px;border-radius:11px;background:#e6f2ef;color:#0f4c55;display:grid;place-items:center;font-size:17px;flex:none}
+.mkpage .row small{display:block;color:#5f7a7c;font-size:12px;margin-top:2px}
+.mkpage .tree-h{display:block;margin:16px 2px 4px;padding:10px 4px 4px}
 </style>
 </head>
 <body class="om-shell jz" data-back="index.html"><div class="site-credit">إعداد الأستاذ حسام الرواتبي — جميع الحقوق محفوظة ٢٠٢٦ / ٢٠٢٧</div>
@@ -23,7 +28,7 @@
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script src="./shared/papers-index.js?v=4"></script>
-<script src="./shared/mistakes-index.js?v=1"></script>
+<script src="./shared/mistakes-index.js?v=2"></script>
 <script>
 /* صفحة الأخطاء الشائعة لمادة واحدة: تقرأ ملف المادة من shared/mistakes/ وتعرض أخطاءها مصنّفة بالوحدة. */
 (function(){
@@ -42,18 +47,18 @@ var key='g'+g+'-'+slug+'-t'+t;
 var has=!!(window.MISTAKES_INDEX&&MISTAKES_INDEX.indexOf(key)>=0);
 document.title='الأخطاء الشائعة · '+n+' | جاهز للاختبارات';
 if(!has){
- app.innerHTML='<div class="cg">'+head()+'<div class="row" style="color:inherit"><div class="ic">⚠</div><div><b>قيد الإعداد</b><small>لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد.</small></div></div></div>';
+ app.innerHTML='<div class="mkpage">'+head()+'<div class="row" style="color:inherit"><div class="ic">⚠</div><div><b>قيد الإعداد</b><small>لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد.</small></div></div></div>';
  return;
 }
 var s=document.createElement('script');
-s.src='./shared/mistakes/'+key+'.js?v=1';
+s.src='./shared/mistakes/'+key+'.js?v=2';
 s.onload=function(){
  var d=window.MISTAKES_DATA&&window.MISTAKES_DATA[key];
  if(!d||!d.lessons||!d.lessons.length){
-  app.innerHTML='<div class="cg">'+head()+'<div class="row" style="color:inherit"><div class="ic">⚠</div><div><b>قيد الإعداد</b><small>الملف موجود لكن لا أخطاء فيه بعد.</small></div></div></div>';return;
+  app.innerHTML='<div class="mkpage">'+head()+'<div class="row" style="color:inherit"><div class="ic">⚠</div><div><b>قيد الإعداد</b><small>الملف موجود لكن لا أخطاء فيه بعد.</small></div></div></div>';return;
  }
  var byUnit={};d.lessons.forEach(function(x){var u=x.u||0;(byUnit[u]=byUnit[u]||[]).push(x)});
- var o='<div class="cg">'+head()+'<p class="lp-sub">'+esc(d.lessons.length)+' خطأ شائعًا، والصواب أمام كل واحد منها.</p>';
+ var o='<div class="mkpage">'+head()+'<p class="lp-sub">'+esc(d.lessons.length)+' خطأ شائعًا، والصواب أمام كل واحد منها.</p>';
  Object.keys(byUnit).sort(function(a,b){return a-b}).forEach(function(u){
   o+='<div class="tree-h">'+(u>0?'الوحدة '+u:'أخطاء عامة')+'</div><div class="mkw">';
   byUnit[u].forEach(function(x){
@@ -66,7 +71,7 @@ s.onload=function(){
  o+='<a class="row live" style="text-decoration:none;color:inherit" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+t+'"><div class="ic">↩</div><div><b>رجوع إلى المادة</b><small>'+esc(n)+'</small></div></a></div>';
  app.innerHTML=o;
 };
-s.onerror=function(){app.innerHTML='<div class="cg">'+head()+'<div class="row" style="color:inherit"><div class="ic">⚠</div><div><b>قيد الإعداد</b><small>تعذّر تحميل الملف.</small></div></div></div>'};
+s.onerror=function(){app.innerHTML='<div class="mkpage">'+head()+'<div class="row" style="color:inherit"><div class="ic">⚠</div><div><b>قيد الإعداد</b><small>تعذّر تحميل الملف.</small></div></div></div>'};
 document.head.appendChild(s);
 })();
 </script>
