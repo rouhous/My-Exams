@@ -46,6 +46,7 @@
     var pre = 'g' + gr + '-' + s;
     var t = (String(term) === '2') ? '2' : '1';
     if (unit === 'comp' || unit === 'c') return pre + '-comp-t' + t;
+    if (unit === 'comp2' || unit === 'c2') return pre + '-comp2-t' + t;
     var u = parseInt(unit, 10);
     if (!u) return '';
     return pre + '-u' + u + '-t' + t;
