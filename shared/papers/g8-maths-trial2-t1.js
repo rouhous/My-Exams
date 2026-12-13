@@ -12,6 +12,7 @@ window.PAPERS["g8-maths-trial2-t1"] = {
  "h1": "اختبار مادة الرياضيات للصف الثامن",
  "scope": "اختبار تجريبي (٢)",
  "totalMarks": 40,
+ "pages": 9,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "sections": [

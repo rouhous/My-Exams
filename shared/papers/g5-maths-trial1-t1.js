@@ -12,6 +12,7 @@ window.PAPERS["g5-maths-trial1-t1"] = {
  "h1": "اختبار مادة الرياضيات للصف الخامس",
  "scope": "اختبار تجريبي (١)",
  "totalMarks": 40,
+ "pages": 11,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "sections": [
