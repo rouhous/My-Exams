@@ -48,9 +48,9 @@ subs.forEach(function(s,i){
  });
  for(var n=1;n<=4;n++){var tid=PapersIndex.trialId(g,s,n,t);if(tid)labels[tid]={t:'اختبار تجريبي '+ar(n),p:0,u:0,trial:n};}
  var cid=PapersIndex.idFor(g,s,'comp',t);
- if(cid)labels[cid]={t:gradeFive?'اختبار تجريبي':'شامل · اختبار الفصل',p:0,u:0,comp:1};
+ if(cid)labels[cid]={t:'شامل · اختبار الفصل',p:0,u:0,comp:1};
  var c2id=PapersIndex.idFor(g,s,'comp2',t);
- if(c2id)labels[c2id]={t:gradeFive?'اختبار تجريبي ٢':'شامل (٢) · اختبار الفصل',p:0,u:0,comp:2};
+ if(c2id)labels[c2id]={t:'شامل (٢) · اختبار الفصل',p:0,u:0,comp:2};
 
  LP.papers(g,s,t,function(count,ids){
   if(ids&&ids.length){
