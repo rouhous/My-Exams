@@ -285,7 +285,18 @@
       var cvGrouped = allItems.length > 20;
       secMeta.forEach(function (s) {
         var rng = /[0-9\u0660-\u0669]/.test(s.title) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
-        cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
+        if (cvGrouped && secMeta.length === 1) {
+          /* قسم واحد طويل: نجمّع صفوفه في مجموعات صغيرة ليبقى الجدول مفيدًا للتصحيح وأيضًا داخل الصفحة الأولى. */
+          var per = Math.ceil((s.last - s.first + 1) / 8), from = s.first;
+          while (from <= s.last) {
+            var to = Math.min(s.last, from + per - 1), gm = 0;
+            for (var k = from; k <= to; k++) gm += marks(allItems[k - 1]);
+            cvRows += '<tr class="sec"><td>' + esc(s.title) + ' <span class="cr">(' + dg(from) + (EN ? '–' : ' ـ ') + dg(to) + ')</span></td><td>' + dg(gm) + '</td><td></td><td></td><td></td></tr>';
+            from = to + 1;
+          }
+        } else {
+          cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
+        }
         if (!cvGrouped && !s.allMcq) {
           for (var n = s.first; n <= s.last; n++) {
             cvRows += '<tr><td>' + dg(n) + '</td><td>' + dg(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
@@ -326,7 +337,7 @@
       .filter(function (x) { return x && String(x).trim().length > 1; });
     var scopeExtra = stripSaid(P.scope, saidParts);
     /* كثافة جدول الغلاف بحسب عدد صفوفه، حتى يبقى الجدول في الصفحة الأولى. */
-    var cvN = (cvRows.match(/<tr/g) || []).length;
+    var cvN = (cvRows.match(/<tr/g) || []).length + 2;
     var cvCls = cvN > 40 ? ' cv-d3' : cvN > 28 ? ' cv-d2' : cvN > 18 ? ' cv-d1' : '';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
