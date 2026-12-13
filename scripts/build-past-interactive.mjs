@@ -20,7 +20,11 @@ for (const f of files) {
   const id = (s.match(/"id":\s*"([^"]+)"/) || [])[1];
   if (!id) continue;
   const head = s.split('\n').slice(0, 16).join('\n');
-  const pdfs = head.match(/zw-g\d{2}-[0-9a-z-]+\.pdf/g) || [];
+  /* ملف الورقة نفسها فقط: السطر الذي يبدأ بـ«المصدر»، لا دليل التصحيح ولا نص الاستماع */
+  const srcLine = head.split('\n').find((l) => /المصدر/.test(l)) || '';
+  const pdfs = srcLine
+    ? (srcLine.match(/zw-g\d{2}-[0-9a-z-]+\.pdf/g) || [])
+    : (head.match(/zw-g\d{2}-[0-9a-z-]+\.pdf/g) || []);
   if (!pdfs.length) continue;
   const lab = label(head);
   for (const p of pdfs) {
