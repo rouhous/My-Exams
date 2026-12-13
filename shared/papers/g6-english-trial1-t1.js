@@ -1,6 +1,7 @@
 /* اختبار تجريبي (١) — اللغة الإنجليزية — الصف السادس — الفصل الدراسي الأول
    بالشكل الوزاري: ١٠ أقسام، ٤٣ مفردة، الدرجة الكلية ٤٠.
    أنواع الأسئلة والدرجات مأخوذة من أوراق الوزارة ٢٠٢٣/٢٠٢٤ و٢٠٢٤/٢٠٢٥ و٢٠٢٥/٢٠٢٦، والنصوص والأسئلة جديدة.
+   الصور في أقسام الاستماع ١ والمفردات والقراءة ١ والكتابة ٢ رسوم خطية بسيطة من إعدادنا على نمط صور الوزارة (أبيض وأسود).
    قسمَا الاستماع: النصّ من كتابتنا لهذا الاختبار، وسُجِّل بصوتنا، والملاحظة تحت المشغّل تنصّ على ذلك. */
 window.PAPERS['g6-english-trial1-t1'] = {
  "id": "g6-english-trial1-t1",
@@ -27,11 +28,11 @@ window.PAPERS['g6-english-trial1-t1'] = {
    "instruction": "You are going to hear five short texts. For each text, shade in the bubble next to the correct answer.",
    "audio": { "src": "shared/audio/past/g6-english-trial1-t1-listening1.mp3", "label": "Listening 1 — five short texts", "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة." },
    "items": [
-    { "m": 1, "q": "1. What does Salim do on Friday morning?", "o": ["He goes to the beach.", "He plays football.", "He visits his uncle."], "a": 0, "e": "«Every Friday morning I go to the beach with my father»." },
-    { "m": 1, "q": "2. What is Maha's favourite subject?", "o": ["English", "Science", "Maths"], "a": 1, "e": "«Her favourite subject is science»." },
-    { "m": 1, "q": "3. When does the father finish work?", "o": ["At two o'clock.", "At six o'clock.", "At eight o'clock."], "a": 0, "e": "«finishes at two o'clock in the afternoon»." },
-    { "m": 1, "q": "4. What will the weather be like in Muscat tomorrow?", "o": ["Hot and sunny.", "Cold and rainy.", "Windy."], "a": 0, "e": "«Tomorrow is going to be hot and sunny in Muscat»." },
-    { "m": 1, "q": "5. What does the shop sell?", "o": ["Bags, scarves and shoes.", "Books and pens.", "Fruit and vegetables."], "a": 0, "e": "«The shop in the market sells bags, scarves and shoes»." }
+    { "m": 1, "q": "Text 1 — Which picture matches the first text?", "f": "shared/ill/g6-english-trial1-t1-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "e": "«Every Friday morning I go to the beach with my father» → الشاطئ (A)." },
+    { "m": 1, "q": "Text 2 — Which picture matches the second text?", "f": "shared/ill/g6-english-trial1-t1-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "e": "«Her favourite subject is science… experiments» → أدوات المختبر (B)." },
+    { "m": 1, "q": "Text 3 — Which picture matches the third text?", "f": "shared/ill/g6-english-trial1-t1-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "e": "«My father is a bus driver» → الحافلة (C)." },
+    { "m": 1, "q": "Text 4 — Which picture matches the fourth text?", "f": "shared/ill/g6-english-trial1-t1-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "e": "«hot and sunny… cool in the mountains» → الشمس والجبال (D)." },
+    { "m": 1, "q": "Text 5 — Which picture matches the fifth text?", "f": "shared/ill/g6-english-trial1-t1-pics.png", "fc": "Pictures A – F", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "e": "«The shop sells bags, scarves and shoes» → المتجر (E)." }
    ]
   },
   {
@@ -50,11 +51,11 @@ window.PAPERS['g6-english-trial1-t1'] = {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "Complete each sentence with ONE word from the box. For each item, shade in the bubble under the correct option.",
    "items": [
-    { "m": 0.5, "q": "1. We buy fruit and vegetables from the ______.", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 0, "e": "السوق → market." },
-    { "m": 0.5, "q": "2. It is ______ today, so take your umbrella.", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 5, "e": "الجو ممطر → rainy." },
-    { "m": 0.5, "q": "3. My father climbs the ______ to fix the roof.", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 3, "e": "السلّم → ladder." },
-    { "m": 0.5, "q": "4. You can borrow books from the ______.", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 1, "e": "المكتبة → library." },
-    { "m": 0.5, "q": "5. The ______ looks after our teeth.", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 2, "e": "طبيب الأسنان → dentist." }
+    { "m": 0.5, "q": "1. We buy fruit and vegetables from the ______.", "f": "shared/ill/g6-english-trial1-t1-v1.png", "fc": "Picture 1", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 0, "e": "السوق → market." },
+    { "m": 0.5, "q": "2. It is ______ today, so take your umbrella.", "f": "shared/ill/g6-english-trial1-t1-v2.png", "fc": "Picture 2", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 5, "e": "الجو ممطر → rainy." },
+    { "m": 0.5, "q": "3. My father climbs the ______ to fix the roof.", "f": "shared/ill/g6-english-trial1-t1-v3.png", "fc": "Picture 3", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 3, "e": "السلّم → ladder." },
+    { "m": 0.5, "q": "4. You can borrow books from the ______.", "f": "shared/ill/g6-english-trial1-t1-v4.png", "fc": "Picture 4", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 1, "e": "المكتبة → library." },
+    { "m": 0.5, "q": "5. The ______ looks after our teeth.", "f": "shared/ill/g6-english-trial1-t1-v5.png", "fc": "Picture 5", "o": ["market", "library", "dentist", "ladder", "umbrella", "rainy", "scissors", "brave"], "a": 2, "e": "طبيب الأسنان → dentist." }
    ]
   },
   {
@@ -91,22 +92,13 @@ window.PAPERS['g6-english-trial1-t1'] = {
   },
   {
    "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the notice. For each item, shade in the bubble next to the correct answer.",
-   "text": {
-    "body": [
-     "SCHOOL GARDEN CLUB",
-     "Do you like plants? Join our garden club!",
-     "We meet every Sunday after school from 2:00 to 3:30 in the school garden. We plant vegetables and flowers and learn how to look after them.",
-     "Please bring a hat and a bottle of water.",
-     "The club starts on 5 October. Ask Miss Fatma in room 12 for more information."
-    ]
-   },
+   "instruction": "For each picture, shade in the bubble next to the correct option.",
    "items": [
-    { "m": 1, "q": "1. When does the club meet?", "o": ["Every Sunday.", "Every Monday.", "Every Friday."], "a": 0, "e": "«We meet every Sunday after school»." },
-    { "m": 1, "q": "2. What time does the club finish?", "o": ["At 2:00.", "At 3:30.", "At 5:00."], "a": 1, "e": "«from 2:00 to 3:30»." },
-    { "m": 1, "q": "3. What do the students do in the club?", "o": ["They plant vegetables and flowers.", "They cook food.", "They play football."], "a": 0, "e": "«We plant vegetables and flowers»." },
-    { "m": 1, "q": "4. What should the students bring?", "o": ["A hat and a bottle of water.", "A book and a pen.", "Some money."], "a": 0, "e": "«Please bring a hat and a bottle of water»." },
-    { "m": 1, "q": "5. Who can you ask for more information?", "o": ["Miss Fatma.", "The head teacher.", "Salim."], "a": 0, "e": "«Ask Miss Fatma in room 12»." }
+    { "m": 1, "q": "Picture 1 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r1.png", "fc": "Picture 1", "o": ["He is planting a flower.", "He is cutting the grass.", "He is watering the tree."], "a": 0, "e": "الولد يغرس زهرة في أصيص → He is planting a flower." },
+    { "m": 1, "q": "Picture 2 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r2.png", "fc": "Picture 2", "o": ["She is writing a letter.", "She is reading a book.", "She is drawing a picture."], "a": 1, "e": "البنت تقرأ كتاباً مفتوحاً → She is reading a book." },
+    { "m": 1, "q": "Picture 3 — What does the sign mean?", "f": "shared/ill/g6-english-trial1-t1-r3.png", "fc": "Picture 3", "o": ["Don't turn right.", "You can't take photos.", "Look out! Children crossing."], "a": 2, "e": "مثلّث التحذير مع طفلين → Look out! Children crossing." },
+    { "m": 1, "q": "Picture 4 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r4.png", "fc": "Picture 4", "o": ["She is cooking food.", "She is washing the dishes.", "She is buying fruit."], "a": 0, "e": "امرأة تطبخ على الموقد → She is cooking food." },
+    { "m": 1, "q": "Picture 5 — Which sentence is correct?", "f": "shared/ill/g6-english-trial1-t1-r5.png", "fc": "Picture 5", "o": ["He is riding a bicycle.", "He is driving a car.", "He is fixing a bicycle."], "a": 0, "e": "ولد يركب دراجة → He is riding a bicycle." }
    ]
   },
   {
@@ -141,17 +133,11 @@ window.PAPERS['g6-english-trial1-t1'] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete each sentence about yourself. Write a full sentence.",
+   "instruction": "Look at the pictures. Then complete each sentence.",
    "items": [
-    {
-     "m": 3,
-     "q": "Complete each sentence with a full sentence of your own.",
-     "parts": [
-      { "t": "A. Every weekend, I ______", "m": 1, "lines": 2, "points": [{ "m": 1, "t": "جملة كاملة صحيحة تصف نشاطاً يفعله في نهاية الأسبوع (مثال: Every weekend, I play football with my friends.)" }] },
-      { "t": "B. Last summer, I ______", "m": 1, "lines": 2, "points": [{ "m": 1, "t": "جملة كاملة في الماضي (مثال: Last summer, I visited my grandparents in Salalah.)" }] },
-      { "t": "C. Next year, I want to ______", "m": 1, "lines": 2, "points": [{ "m": 1, "t": "جملة كاملة صحيحة بعد want to (مثال: Next year, I want to learn swimming.)" }] }
-     ]
-    }
+    { "m": 1, "q": "A. He ______", "f": "shared/ill/g6-english-trial1-t1-w1.png", "fc": "Picture A", "lines": 2, "points": [{ "m": 1, "t": "He is running." }] },
+    { "m": 1, "q": "B. She ______", "f": "shared/ill/g6-english-trial1-t1-w2.png", "fc": "Picture B", "lines": 2, "points": [{ "m": 1, "t": "She is singing." }] },
+    { "m": 1, "q": "C. They ______", "f": "shared/ill/g6-english-trial1-t1-w3.png", "fc": "Picture C", "lines": 2, "points": [{ "m": 1, "t": "They are playing football." }] }
    ]
   },
   {
