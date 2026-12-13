@@ -182,13 +182,13 @@
     }
     function tableHtml(it, key) {
       var out = '';
-      out += '<table class="ptab">' + (it.head.length ? '<thead><tr>' + it.head.map(function (h) { return typeof h === 'string' ? '<th>' + esc(h) + '</th>' : '<th colspan="' + (+h.span || 1) + '">' + esc(h.t) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>';
+      out += '<table class="ptab">' + (it.head.length ? '<thead><tr>' + it.head.map(function (h) { return typeof h === 'string' ? '<th>' + under(h) + '</th>' : '<th colspan="' + (+h.span || 1) + '">' + under(h.t) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>';
       it.rows.forEach(function (row, ri) {
         out += '<tr>';
         row.forEach(function (cell, ci) {
-          if (typeof cell === 'string') { out += '<td class="lbl">' + esc(cell) + '</td>'; return; }
+          if (typeof cell === 'string') { out += '<td class="lbl">' + under(cell) + '</td>'; return; }
           var ck = key + '.r' + ri + '.c' + ci;
-          out += '<td' + (cell.span ? ' colspan="' + cell.span + '"' : '') + '>' + (cell.label ? '<span>' + esc(cell.label) + '</span>' : '') + '<textarea rows="2" data-cell="' + ck + '" aria-label="فراغ"></textarea></td>';
+          out += '<td' + (cell.span ? ' colspan="' + cell.span + '"' : '') + '>' + (cell.label ? '<span>' + under(cell.label) + '</span>' : '') + '<textarea rows="2" data-cell="' + ck + '" aria-label="فراغ"></textarea></td>';
         });
         out += '</tr>';
       });
