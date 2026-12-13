@@ -76,6 +76,17 @@
     return 'g' + gr + '-' + alt + '-u' + u + '-t' + t;
   }
 
+  /* الشامل بالاسم الطويل (chemistry/physics): <grade>-<الاسم الطويل>-comp-t<term>. */
+  function shortCompIdFor(grade, subject, term) {
+    var s = slug(subject);
+    var alt = ALT[s];
+    if (!alt) return '';
+    var gr = parseInt(grade, 10);
+    if (!gr) return '';
+    var t = (String(term) === '2') ? '2' : '1';
+    return 'g' + gr + '-' + alt + '-comp-t' + t;
+  }
+
   function trialId(grade, subject, n, term) {
     var s = slug(subject);
     if (!s) return '';
@@ -115,5 +126,5 @@
     return './paper.html?paper=' + encodeURIComponent(id);
   }
 
-  window.PapersIndex = { slug: slug, idFor: idFor, shortIdFor: shortIdFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
+  window.PapersIndex = { slug: slug, idFor: idFor, shortIdFor: shortIdFor, shortCompIdFor: shortCompIdFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
 })();
