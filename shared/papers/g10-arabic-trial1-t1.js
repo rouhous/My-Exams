@@ -16,7 +16,7 @@ window.PAPERS["g10-arabic-trial1-t1"] = {
  "totalMarks": 60,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 9,
+ "pages": 10,
  "sections": [
   {
    "title": "أولاً: المطالعة",
