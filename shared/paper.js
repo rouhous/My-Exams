@@ -96,7 +96,8 @@
   function boot(P) {
     shuffleOptions(P);
     document.body.classList.add('pid-' + pid);
-    var SKEY = 'myexams-paper-v1:' + pid;
+    /* revision: إصدار الورقة داخل مفتاح التخزين، حتى تبدأ النسخة المعاد بناؤها نظيفة دون مسح محاولات الأوراق القديمة. */
+    var SKEY = 'myexams-paper-v1:' + pid + (P.revision && Number(P.revision) !== 1 ? ':r' + P.revision : '');
     var state = { c: {}, t: {}, k: {}, m: {}, done: false, key: /[?&]key=1\b/.test(location.search) };
     try { var raw = localStorage.getItem(SKEY); if (raw) { var o = JSON.parse(raw); for (var k in o) state[k] = o[k]; } } catch (e) { }
     function save() { try { localStorage.setItem(SKEY, JSON.stringify(state)); } catch (e) { } }
@@ -267,7 +268,7 @@
       body += '</div>';
     });
 
-    if (P.closingText) body += '<p class="ins" style="text-align:center">' + esc(P.closingText) + '</p>';
+    if (P.closingLine || P.closingText) body += '<p class="ins" style="text-align:center">' + esc(P.closingLine || P.closingText) + '</p>';
 
     var cvRows = '';
     secMeta.forEach(function (s) {

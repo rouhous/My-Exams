@@ -162,7 +162,10 @@ body.pp{background:#e8eeec;margin:0}
 .pfoot{display:none}
 @media print{
   .pfoot{display:block;position:fixed;left:0;right:0;bottom:0;border-top:1px solid #111;padding-top:2px;font-size:8.5pt;text-align:center;background:#fff}
-  .cvmarks{break-inside:avoid}
+  /* جدول الغلاف يبدأ دائمًا في الصفحة الأولى ويكمل على الثانية إن طال. */
+  .cvmarks{break-inside:auto}
+  .cvmarks thead{display:table-header-group}
+  .cvmarks tr{break-inside:avoid}
   /* كثافة صفوف جدول الغلاف: تُفعّل وحدها عند طول الجدول. */
   .cvmarks.cv-d1 th,.cvmarks.cv-d1 td{padding:2px 3px;line-height:1.3}
   .cvmarks.cv-d2{font-size:9pt}
