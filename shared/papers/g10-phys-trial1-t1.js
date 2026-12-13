@@ -18,7 +18,7 @@ window.PAPERS["g10-phys-trial1-t1"] = {
  "totalMarks": 60,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 13,
+ "pages": 12,
  "sections": [
   {
    "title": "أجب عن جميع الأسئلة الآتية:",
