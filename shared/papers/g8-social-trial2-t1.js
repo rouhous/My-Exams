@@ -1,7 +1,5 @@
-/* الدراسات الاجتماعية - الصف الثامن - الفصل الدراسي الأول - اختبار تجريبي
-   شكل الورقة من امتحان الوزارة undefined (الفصل الدراسي الأول، الدور الأول) لنفس المادة والصف.
-   كل الأشكال داخلها رسوم خطية أبيض وأسود في shared/ill. */
-window.PAPERS["g8-social-trial2-t1"] = {
+window.PAPERS=window.PAPERS||{};
+window.PAPERS["g8-social-trial2-t1"]={
  "id": "g8-social-trial2-t1",
  "grade": 8,
  "gradeAr": "الصف الثامن",
@@ -18,8 +16,7 @@ window.PAPERS["g8-social-trial2-t1"] = {
  "pages": 7,
  "sections": [
   {
-   "title": "أولاً: أسئلة متنوعة",
-   "instruction": "أجب عن الأسئلة الآتية:",
+   "title": "أولاً: الأسئلة الموضوعية",
    "items": [
     {
      "m": 1,
@@ -196,7 +193,12 @@ window.PAPERS["g8-social-trial2-t1"] = {
      "pg": 96,
      "lv": "تذكّر وفهم",
      "e": "قانون حماية المستهلك ومنع الاحتكار ينظّم السوق ويحمي المستهلك."
-    },
+    }
+   ]
+  },
+  {
+   "title": "ثانياً: الأسئلة المقالية",
+   "items": [
     {
      "m": 7,
      "q": "اكتب المصطلح المناسب في المكان المناسب:",
@@ -240,7 +242,8 @@ window.PAPERS["g8-social-trial2-t1"] = {
       }
      ],
      "f": "shared/ill/8-social-t2-q13table.svg",
-     "fc": "جدول المفاهيم والمصطلحات"
+     "fc": "جدول المفاهيم والمصطلحات",
+     "paperNumber": 13
     },
     {
      "m": 7,
@@ -297,7 +300,8 @@ window.PAPERS["g8-social-trial2-t1"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 14
     },
     {
      "m": 7,
@@ -354,7 +358,8 @@ window.PAPERS["g8-social-trial2-t1"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 15
     },
     {
      "m": 7,
@@ -406,9 +411,39 @@ window.PAPERS["g8-social-trial2-t1"] = {
       }
      ],
      "f": "shared/ill/8-social-t2-protect.svg",
-     "fc": "مخطط جهود سلطنة عُمان في حماية المستهلك وتنظيم السوق"
+     "fc": "مخطط جهود سلطنة عُمان في حماية المستهلك وتنظيم السوق",
+     "paperNumber": 16
     }
    ]
+  }
+ ],
+ "coverRows": [
+  {
+   "label": "أولاً: الأسئلة الموضوعية",
+   "branches": [],
+   "total": 12
+  },
+  {
+   "label": "ثانياً: الأسئلة المقالية",
+   "branches": [
+    {
+     "label": "13",
+     "max": 7
+    },
+    {
+     "label": "14",
+     "max": 7
+    },
+    {
+     "label": "15",
+     "max": 7
+    },
+    {
+     "label": "16",
+     "max": 7
+    }
+   ],
+   "total": 28
   }
  ]
 };
