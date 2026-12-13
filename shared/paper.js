@@ -376,7 +376,9 @@
     /* الدور في التذييل من الورقة نفسها: P.round أو ما استُخرج من النطاق، لا قيمة ثابتة. */
     var footRound = P.round || rnd || '';
     var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + (footRound ? ' - ' + footRound : '') + ' - العام الدراسي ' + year + 'م';
-    app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div>' +
+    /* تنبيه على مستوى الورقة أعلى نموذج الإجابة: P.keyBanner */
+    var keyBanner = P.keyBanner ? '<div class="kbn" style="border:2px solid #b00020;background:#fff5f5;color:#7a0016;padding:10px 12px;margin:10px 0 14px;border-radius:8px;font-weight:700;line-height:1.8">' + esc(P.keyBanner) + '</div>' : '';
+    app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + keyBanner + body + '<div class="psum" id="psum"></div>' +
       '<div class="pfoot" aria-hidden="true">' + esc(footLine) + '</div></div>' +
       '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
 
