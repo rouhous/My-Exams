@@ -80,13 +80,13 @@ subs.forEach(function(s,i){
   var past=(window.ZPAST&&window.ZPAST[g]&&window.ZPAST[g][s])?window.ZPAST[g][s]:null;
    var pn=past?(past[t]||0):0, pt=past?past.total:0;
    var label;
-   if(n>0){label='▤ '+LP.ar(n)+' ورقة وزارية'+(pn>0?' · '+LP.ar(pn)+' اختبار سابق':'')}
+   if(n>0){label='▤ '+LP.ar(n)+(n===1?' اختبار وزاري':' اختبارات وزارية')+(pn>0?' · '+LP.ar(pn)+' اختبار سابق':'')}
    else if(pn>0){label='▤ '+LP.ar(pn)+' اختبار سابق'}
    else if(pt>0){label='▤ '+LP.ar(pt)+' اختبار سابق'}
-   else {label='▤ لا أوراق وزارية بعد'}
+   else {label='▤ لا اختبارات وزارية بعد'}
    if(el)el.textContent=label;
   total.n+=n;total.left--;
-  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=(total.n>0?LP.ar(total.n)+' ورقة وزارية':'لا أوراق وزارية')+' للفصل، بالشكل الوزاري';}
+  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=(total.n>0?LP.ar(total.n)+(total.n===1?' اختبار وزاري':' اختبارات وزارية'):'لا اختبارات وزارية')+' للفصل، بالشكل الوزاري';}
 
  }
  var mf=window.PAPERS_MANIFEST&&window.PAPERS_MANIFEST[g]&&window.PAPERS_MANIFEST[g][s];

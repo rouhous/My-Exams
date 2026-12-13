@@ -415,7 +415,7 @@
           if (!window.__paperLogged) {
             window.__paperLogged = 1;
             try {
-              var _pl = { grade: +(P && P.grade) || 0, track: '', model: 'ورقة وزارية', skill: (P && P.subject) || '', earned: earned, possible: total };
+              var _pl = { grade: +(P && P.grade) || 0, track: '', model: 'اختبار وزاري', skill: (P && P.subject) || '', earned: earned, possible: total };
               if (window.MyExamsJourney && window.MyExamsJourney.report) window.MyExamsJourney.report(_pl);
               else if (window.MyExamsLocalResults) window.MyExamsLocalResults.log(_pl);
             } catch (e) {}
