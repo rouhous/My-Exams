@@ -171,6 +171,11 @@ body.pp{background:#e8eeec;margin:0}
   .cvmarks.cv-d1 th,.cvmarks.cv-d1 td{padding:2px 3px;line-height:1.3}
   .cvmarks.cv-d2{font-size:9pt}
   .cvmarks.cv-d2 th,.cvmarks.cv-d2 td{padding:1px 3px;line-height:1.2}
+  .cvwrap-2col{column-count:2;column-gap:6px}
+  .cvwrap-2col .cvmarks{font-size:7pt}
+  .cvmarks.cv-d4{font-size:7.5pt}
+  .cvmarks.cv-d4 th,.cvmarks.cv-d4 td{padding:0 2px;line-height:1.05}
+  .cvmarks.cv-d4 .cr{font-size:.9em}
   .cvmarks.cv-d3{font-size:8pt}
   .cvmarks.cv-d3 th,.cvmarks.cv-d3 td{padding:0 3px;line-height:1.12}
   .pq.pbrk{break-before:page;page-break-before:always}

@@ -216,6 +216,7 @@
     var EN = isLatinText(P.h1 || '') || /الإنجليزية/.test(P.subject || '');
     function dg(n) { return EN ? String(n) : toAr(n); }
     var body = '';
+    var cvFlat = false;
     var secMeta = [];
     P.sections.forEach(function (sec, si) {
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
@@ -314,6 +315,7 @@
           + '<td>' + dg(r.total != null ? r.total : (r.branches || []).reduce(function (a, b) { return a + (+b.max || 0); }, 0)) + '</td><td></td><td></td><td></td></tr>';
       });
     } else if (P.coverFlat || String(P.grade) === '12') {
+      cvFlat = true;
       /* جدول غلاف مسطّح كما في أوراق الصف الثاني عشر الوزارية: صفّ لكل جزء مُدرَّج، بلا صفوف عناوين للأسئلة. */
       allItems.forEach(function (it, i) {
         var n = i + 1, ps = it.subItems || it.parts;
@@ -382,7 +384,7 @@
     var scopeExtra = stripSaid(P.scope, saidParts);
     /* كثافة جدول الغلاف بحسب عدد صفوفه، حتى يبقى الجدول في الصفحة الأولى. */
     var cvN = (cvRows.match(/<tr/g) || []).length + 2;
-    var cvCls = cvN > 34 ? ' cv-d3' : cvN > 24 ? ' cv-d2' : cvN > 14 ? ' cv-d1' : '';
+    var cvCls = cvN > 44 ? ' cv-d4' : cvN > 34 ? ' cv-d3' : cvN > 24 ? ' cv-d2' : cvN > 14 ? ' cv-d1' : '';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
@@ -396,7 +398,7 @@
       '<li>الدرجة الكلية للامتحان: ' + toAr(total) + ' درجة</li>' +
       '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
       '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
-      '<table class="cvmarks' + cvCls + '"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
+      '<div class="' + ((cvFlat && cvN > 34) ? 'cvwrap-2col' : '') + '"><table class="cvmarks' + cvCls + '"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
         ? '<th rowspan="2">Question</th><th rowspan="2">Marks<br>in figures</th><th rowspan="2">In words</th><th colspan="2">Signature</th></tr><tr><th>Examiner</th><th>Reviewer</th>'
         : P.archiveCover ? '<th rowspan="2">السؤال</th><th rowspan="2">الفرع</th><th colspan="2">الدرجة</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>بالأرقام</th><th>بالحروف</th><th>المصحح الأول</th><th>المصحح الثاني</th>'
         : '<th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>اسم المصحح</th><th>اسم المراجع</th>') + '</tr></thead><tbody>' + cvRows +
@@ -404,7 +406,7 @@
         '<tr class="sum"><td></td><td>المجموع الكلي</td><td>' + dg(total) + '</td><td></td><td></td></tr>' :
       '<tr class="sum"><td>' + (EN ? 'Check total' : 'مراجعة الجمع') + '</td><td></td><td></td><td colspan="2"></td></tr>' +
       '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total) + '</td><td></td><td colspan="2"></td></tr>') +
-      '</tbody></table></div>';
+      '</tbody></table></div></div>';
 
     /* الدور في التذييل من الورقة نفسها: P.round أو ما استُخرج من النطاق، لا قيمة ثابتة. */
     var footRound = P.round || rnd || '';
