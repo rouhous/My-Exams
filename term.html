@@ -20,6 +20,26 @@
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script src="./shared/zsubjects.js"></script>
+<script>
+/* بطاقات المواد تظهر فورًا من قائمة المواد المحمّلة، والأعداد تُملأ بعد ذلك */
+(function(){
+  var q=new URLSearchParams(location.search),g=+q.get('grade'),t=q.get('term')==='2'?'2':'1';
+  if(!(g>=5&&g<=12))return;
+  var app=document.getElementById('app');if(!app)return;
+  var subs=(window.ZSUBJ&&ZSUBJ[g])?ZSUBJ[g].slice():[];
+  if(Array.isArray(window.ZAW))ZAW.forEach(function(r){if(+r[0]===g&&subs.indexOf(r[3])<0)subs.push(r[3]);});
+  if(!subs.length)return;
+  var esc=function(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  var h='<h1 class="lp-h1">'+(t==='2'?'الفصل الدراسي الثاني':'الفصل الدراسي الأول')+'</h1><div class="lp-list">';
+  subs.forEach(function(s,i){
+    h+='<a class="lp-card" data-sub="'+i+'" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(s)+'&term='+t+'">'
+      +'<div class="lp-ico">▤</div>'
+      +'<div class="lp-txt"><h3>'+esc(s)+'</h3><p>…</p><span class="lp-papers" data-papers="'+i+'">▤ …</span></div>'
+      +'<div class="lp-arrow">‹</div></a>';
+  });
+  app.innerHTML=h+'</div>';
+})();
+</script>
 <script data-zidx="1" src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js"></script>
 <script src="./shared/zpast.js"></script>
