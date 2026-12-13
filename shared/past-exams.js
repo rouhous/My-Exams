@@ -1,7 +1,7 @@
 /* Past ministry exams (index only). Files open directly from home.moe.gov.om (Zawiyati); nothing is copied.
    pastHTML(hashParts) returns the page markup. The host page supplies nav(hash), fopen(file, mode) and toast(msg). Needs zaw.js. */
 /* أوارق وزارية صارت تفاعلية: اسم ملف زاويتي ← معرّف الورقة في shared/papers */
-var PAST_INTERACTIVE = { 'zw-g06-2324-s2-edecfc40.pdf': 'g6-social-moe-2324-s2' };
+var PAST_INTERACTIVE = window.PAST_INTERACTIVE || {};
 function pastHTML(h) {
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   var G = [5, 6, 7, 8, 9, 10, 11, 12], gr = +h[1] || 5, yr = h[2], sm = +h[3] || 0, sub = h[4] ? decodeURIComponent(h[4]) : '';
@@ -47,8 +47,14 @@ function pastHTML(h) {
     return '<span class="fg"><span class="fb' + (pri ? ' pri' : '') + '" onclick="fopen(\'' + p + '\',\'view\'' + (pg ? ',' + pg + ',' + (pe || 0) + ',\'' + String(ti || '').replace(/'/g, '') + '\'' : '') + ')">' + (aud ? '▶ ' : '👁 ') + lab + '</span><span class="fb dl" onclick="fopen(\'' + p + '\',\'save\')" title="تحميل">⬇</span></span>';
   }
   function inter(f) {
-    var id = PAST_INTERACTIVE[f];
-    return id ? '<a class="fb pri" style="text-decoration:none" href="./paper.html?paper=' + encodeURIComponent(id) + '">✎ حل تفاعلي</a>' : '';
+    var v = PAST_INTERACTIVE[f];
+    if (!v) return '';
+    var arr = typeof v === 'string' ? [{ id: v, label: '' }] : v;
+    if (!arr.length) return '';
+    return arr.map(function (x) {
+      var lab = (arr.length > 1 && x.label) ? 'حل تفاعلي · ' + x.label : 'حل تفاعلي';
+      return '<a class="fb pri" style="text-decoration:none" href="./paper.html?paper=' + encodeURIComponent(x.id) + '">✎ ' + lab + '</a>';
+    }).join('');
   }
   function card(icon, title, sub2, btns) {
     return '<div class="row2"><div class="rt"><div class="ic">' + icon + '</div><div><b>' + esc(title) + '</b><small>' + sub2 + '</small></div></div><div class="fr">' + btns + '</div></div>';

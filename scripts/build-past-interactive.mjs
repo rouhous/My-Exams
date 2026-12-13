@@ -1,0 +1,39 @@
+/* يبني shared/past-interactive.js: خريطة من ملف زاويتي (pdf) إلى أوراق الحل التفاعلي الموجودة في shared/papers/.
+   يُشغَّل بعد إضافة أي ورقة وزارية: node scripts/build-past-interactive.mjs */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const dir = 'shared/papers';
+const map = {};
+const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js'));
+
+function label(head) {
+  if (/الفترة المسائية/.test(head)) return 'المسائية';
+  if (/الفترة الصباحية/.test(head)) return 'الصباحية';
+  if (/الدور الثاني/.test(head)) return 'الدور الثاني';
+  if (/الدور الأول/.test(head)) return 'الدور الأول';
+  return '';
+}
+
+for (const f of files) {
+  const s = fs.readFileSync(path.join(dir, f), 'utf8');
+  const id = (s.match(/"id":\s*"([^"]+)"/) || [])[1];
+  if (!id) continue;
+  const head = s.split('\n').slice(0, 16).join('\n');
+  const pdfs = head.match(/zw-g\d{2}-[0-9a-z-]+\.pdf/g) || [];
+  if (!pdfs.length) continue;
+  const lab = label(head);
+  for (const p of pdfs) {
+    map[p] = map[p] || [];
+    if (!map[p].some((x) => x.id === id)) map[p].push({ id, label: lab });
+  }
+}
+
+for (const p of Object.keys(map)) {
+  map[p].sort((a, b) => (a.label === '' ? -1 : b.label === '' ? 1 : a.label.localeCompare(b.label, 'ar')));
+}
+
+const out = '/* مُولَّد آليًا — scripts/build-past-interactive.mjs. لا تُحرّره يدويًا. */\n'
+  + 'window.PAST_INTERACTIVE = ' + JSON.stringify(map, null, 0) + ';\n';
+fs.writeFileSync('shared/past-interactive.js', out);
+console.log('pdfs:', Object.keys(map).length, 'papers:', Object.values(map).reduce((n, a) => n + a.length, 0));
