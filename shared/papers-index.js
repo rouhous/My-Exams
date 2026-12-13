@@ -52,6 +52,18 @@
     return pre + '-u' + u + '-t' + t;
   }
 
+
+  function trialId(grade, subject, n, term) {
+    var s = slug(subject);
+    if (!s) return '';
+    var gr = parseInt(grade, 10);
+    if (!gr) return '';
+    var k = parseInt(n, 10);
+    if (!k || k < 1) return '';
+    var t = (String(term) === '2') ? '2' : '1';
+    return 'g' + gr + '-' + s + '-trial' + k + '-t' + t;
+  }
+
   function exists(id, cb) {
     if (!id) { cb(false); return; }
     var done = false;
@@ -68,5 +80,5 @@
     return './paper.html?paper=' + encodeURIComponent(id);
   }
 
-  window.PapersIndex = { slug: slug, idFor: idFor, exists: exists, url: url };
+  window.PapersIndex = { slug: slug, idFor: idFor, trialId: trialId, exists: exists, url: url };
 })();

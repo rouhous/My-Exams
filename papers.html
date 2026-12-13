@@ -46,12 +46,15 @@ subs.forEach(function(s,i){
   var id=PapersIndex.idFor(g,s,u.u,t);
   if(id)labels[id]={t:LP.unitTitle(u),p:u.p,u:u.u};
  });
+ for(var n=1;n<=4;n++){var tid=PapersIndex.trialId(g,s,n,t);if(tid)labels[tid]={t:'اختبار تجريبي '+ar(n),p:0,u:0,trial:n};}
  var cid=PapersIndex.idFor(g,s,'comp',t);
  if(cid)labels[cid]={t:gradeFive?'اختبار تجريبي':'شامل · اختبار الفصل',p:0,u:0,comp:1};
+ var c2id=PapersIndex.idFor(g,s,'comp2',t);
+ if(c2id)labels[c2id]={t:gradeFive?'اختبار تجريبي ٢':'شامل (٢) · اختبار الفصل',p:0,u:0,comp:2};
 
  LP.papers(g,s,t,function(count,ids){
   if(ids&&ids.length){
-   ids.sort(function(a,b){var A=labels[a]||{},B=labels[b]||{};return (A.comp?1:0)-(B.comp?1:0)||(A.u||0)-(B.u||0)});
+   ids.sort(function(a,b){var A=labels[a]||{},B=labels[b]||{},ra=A.trial?1:(A.comp?2:0),rb=B.trial?1:(B.comp?2:0);return ra-rb||(A.trial||0)-(B.trial||0)||(A.comp||0)-(B.comp||0)||(A.u||0)-(B.u||0)});
    box.innerHTML='<h2 class="lp-sec">'+esc(s)+' — '+(gradeFive?String(ids.length)+' اختبارًا':ar(ids.length)+' '+LP.papersWord(ids.length))+'</h2><div class="lp-list">'+ids.map(function(id){
     var L=labels[id]||{};
     return '<a class="lp-row" href="'+LP.paperUrl(id)+'"><div class="t">'+esc(L.t||id)+'</div><div class="p">'+(L.p?'ص '+ar(L.p):(gradeFive?'اختبار كامل':'اختبار كاملة'))+'</div></a>';

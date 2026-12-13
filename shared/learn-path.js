@@ -117,8 +117,14 @@
       var id = PapersIndex.idFor(g, subject, u.u, term);
       if (id) ids.push(id);
     });
+    for (var n = 1; n <= 4; n++) {
+      var tr = PapersIndex.trialId(g, subject, n, term);
+      if (tr) ids.push(tr);
+    }
     var c = PapersIndex.idFor(g, subject, 'comp', term);
     if (c) ids.push(c);
+    var c2 = PapersIndex.idFor(g, subject, 'comp2', term);
+    if (c2) ids.push(c2);
     return ids;
   }
 
