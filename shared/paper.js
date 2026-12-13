@@ -109,15 +109,19 @@
       return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cap || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
         '<figcaption>الشكل (' + toAr(n) + ')' + (cap ? ': ' + esc(cap) : '') + '</figcaption></figure>';
     }
+    /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
+    function under(s) {
+      return esc(s).replace(/__([^_]+)__/g, '<u>$1</u>');
+    }
     function textHtml(t) {
       var h = '<div class="ptext">';
       if (t.title) h += '<h3 class="ptt">' + esc(t.title) + '</h3>';
       (t.body || []).forEach(function (p) {
-        if (Array.isArray(p)) h += '<p class="pverse"><span>' + esc(p[0]) + '</span><span>' + esc(p[1]) + '</span></p>';
-        else h += '<p class="ppara">' + esc(p) + '</p>';
+        if (Array.isArray(p)) h += '<p class="pverse"><span>' + under(p[0]) + '</span><span>' + under(p[1]) + '</span></p>';
+        else h += '<p class="ppara">' + under(p) + '</p>';
       });
-      if (t.source) h += '<p class="psrc">' + esc(t.source) + '</p>';
-      if (t.note) h += '<p class="ptn">' + esc(t.note) + '</p>';
+      if (t.source) h += '<p class="psrc">' + under(t.source) + '</p>';
+      if (t.note) h += '<p class="ptn">' + under(t.note) + '</p>';
       if (t.wordBox) h += '<div class="ptn" style="border:1px solid;padding:8px"><b>' + esc(t.wordBox.title) + '</b><p>' + esc(t.wordBox.text) + '</p></div>';
       return h + '</div>';
     }
@@ -166,7 +170,7 @@
       function optionLabel(i) { return it.optionLabels && it.optionLabels[i] != null ? esc(it.optionLabels[i]) : letterAt(P, i); }
       out += '<div class="popts"' + (isLatinText(it.o[0]) ? ' dir="ltr"' : '') + '>';
       it.o.forEach(function (t, oi) {
-        out += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span>' + esc(t) + '</span></label>';
+        out += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span>' + under(t) + '</span></label>';
       });
       out += '</div><div class="fb" data-fb="' + key + '"></div>';
       if (it.a != null && it.o && it.o[it.a] != null) {
@@ -229,7 +233,7 @@
           lh += '</div></div>';
           body += lh;
         }
-        body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + qno + (qno === '' ? '' : ')') + '</span>' + esc(qt) + '</p>';
+        body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + qno + (qno === '' ? '' : ')') + '</span>' + under(qt) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.imgWidth); }
 
         if (kind === 'map') {
