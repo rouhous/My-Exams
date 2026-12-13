@@ -43,7 +43,7 @@ def clean(s):
 
 def split_parts(text):
     text = clean(text)
-    idx = [m.start() for m in re.finditer(r'Listening Script\s*[12]', text, re.I)]
+    idx = [m.start() for m in re.finditer(r'(?m)^[ \t]*Listening\s+(?:Script\s*)?[12]\b', text, re.I)]
     if len(idx) < 2:
         raise SystemExit('expected two listening scripts in the text')
     return text[idx[0]:idx[1]], text[idx[1]:]
@@ -51,7 +51,7 @@ def split_parts(text):
 
 def body_of(part):
     """Drop the 'Listening Script n' label, whether or not it ends with a colon."""
-    return re.sub(r'^\s*Listening Script\s*\d\s*:?\s*', '', part, count=1, flags=re.I)
+    return re.sub(r'^[ \t]*Listening\s+(?:Script\s*)?\d\s*:?[ \t]*', '', part, count=1, flags=re.I)
 
 
 def instruction_of(part):
@@ -116,8 +116,13 @@ def sequence(part, first):
     if ins:
         seq.append(('say', VOICES['narrator'], ins))
     if first:
-        for _num, utt in numbered_dialogues(part):
+        rot = ['female', 'male', 'female2', 'male2', 'female']
+        for di, (_num, utt) in enumerate(numbered_dialogues(part)):
             vm = voice_map([s for s, _ in utt])
+            if utt and all(sp == 'Narrator' for sp, _ in utt):
+                # one speaker per numbered text: rotate the voices so the texts
+                # sound like different people, as in the ministry recording
+                vm = {'Narrator': VOICES[rot[di % len(rot)]]}
             for rep in (1, 2):
                 for sp, tx in utt:
                     seq += [('say', vm[sp], tx), ('pause', None, 0.5)]
