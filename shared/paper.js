@@ -29,6 +29,7 @@
     if (P && P.grade) return './grade.html?grade=' + encodeURIComponent(P.grade);
     return './index.html';
   }
+  function isLatinText(t) { return !/[\u0600-\u06FF]/.test(String(t || '')); }
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -165,7 +166,7 @@
         total += m;
         var rec = { key: key, kind: kind, m: m, a: it.a, si: si, points: [] };
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + toAr(m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
-        body += '<p class="pstem"><span class="qno">' + toAr(num) + ')</span>' + esc(it.q) + '</p>';
+        body += '<p class="pstem"' + (isLatinText(it.q) ? ' dir="ltr"' : '') + '><span class="qno">' + toAr(num) + ')</span>' + esc(it.q) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc); }
 
         if (kind === 'map') {

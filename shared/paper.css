@@ -393,3 +393,7 @@ body.pp{background:#e8eeec;margin:0}
   .popts > .popt{height:100%}
 }
 .pp .panote{flex:0 0 100%;font-size:12.5px;line-height:1.5;color:#7a3b12;text-align:center}
+
+/* سؤال إنجليزي: يبقى الرقم في بداية السطر */
+.pstem[dir="ltr"]{text-align:left}
+.pstem[dir="ltr"] .qno{margin-inline-end:6px}
