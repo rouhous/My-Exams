@@ -12,7 +12,6 @@ window.PAPERS["g6-maths-trial2-t1"] = {
  "h1": "اختبار مادة الرياضيات للصف السادس",
  "scope": "اختبار تجريبي (٢)",
  "totalMarks": 40,
- "pages": 11,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "sections": [
