@@ -177,9 +177,9 @@
             + '<p class="mphint">اضغط على الخريطة لتحديد الموقع.</p>';
           body += modelHtml(key, m, it.points, rec, it);
         } else if (kind === 'mcq') {
-          body += '<div class="popts">';
+          body += '<div class="popts"' + (isLatinText(it.o[0]) ? ' dir="ltr"' : '') + '>';
           it.o.forEach(function (t, oi) {
-            body += '<label class="popt" data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span><span class="ol">' + letterAt(P, oi) + '.</span><span>' + esc(t) + '</span></label>';
+            body += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(letterAt(P, oi)).trim().toUpperCase() ? '' : '<span class="ol">' + letterAt(P, oi) + '.</span>') + '<span>' + esc(t) + '</span></label>';
           });
           body += '</div><div class="fb" data-fb="' + key + '"></div>';
           if (it.a != null && it.o && it.o[it.a] != null) {

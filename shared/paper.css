@@ -397,3 +397,7 @@ body.pp{background:#e8eeec;margin:0}
 /* سؤال إنجليزي: يبقى الرقم في بداية السطر */
 .pstem[dir="ltr"]{text-align:left}
 .pstem[dir="ltr"] .qno{margin-inline-end:6px}
+
+/* خيار إنجليزي: الدائرة والحرف في أول السطر */
+.popt[dir="ltr"]{direction:ltr;text-align:left}
+.popts[dir="ltr"]{direction:ltr}
