@@ -254,7 +254,7 @@
             body += '<div class="parts">';
             it.subItems.forEach(function (p, pi) {
               var pk = key + '.q' + pi;
-              body += '<div class="part"><p class="plabel">' + esc(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
+              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
               if (p.o) {
                 rec.choices.push({ key: pk, a: p.a, m: p.m, it: p });
                 body += mcqHtml(p, pk, p.m);
@@ -268,7 +268,7 @@
           } else if (it.parts) {
             body += '<div class="parts">';
             it.parts.forEach(function (p, pi) {
-              body += '<div class="part"><p class="plabel">' + esc(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>' + areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
+              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>' + areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
               (p.points || []).forEach(function (pt, idx) { rec.points.push({ key: key + '.q' + pi + '.p' + idx, m: pt.m }); });
             });
             body += '</div>' + modelHtmlParts(key, m, it.parts, it);
