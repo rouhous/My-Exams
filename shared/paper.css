@@ -371,3 +371,13 @@ body.pp{background:#e8eeec;margin:0}
   .ptext .pverse{page-break-inside:avoid}
   .ptext .pverse span{white-space:normal}
 }
+
+/* خريطة يحدد عليها الطالب موضعاً (نوع map في paper.js) */
+.pp .pmap{position:relative;display:block;margin:10px auto 4px;max-width:520px;border:1px solid #d8e2e0;border-radius:10px;overflow:hidden;background:#fff;cursor:crosshair}
+.pp .pmap img{display:block;width:100%;height:auto}
+.pp .mppin{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#b3261e;border:2px solid #fff;box-shadow:0 0 0 2px rgba(179,38,30,.5);display:none}
+.pp .mpbox{position:absolute;display:none;border:2px dashed #1f7a80;background:rgba(31,122,128,.14);border-radius:4px}
+.pp .mpbox.ok{border-color:#1e7b34;background:rgba(30,123,52,.16)}
+.pp .mpbox.bad{border-color:#b3261e;background:rgba(179,38,30,.12)}
+.pp .mphint{text-align:center;color:#6b7f7e;font-size:.9em;margin:2px 0 8px}
+@media print{.pp .mphint{display:none}.pp .mppin{border-color:#000}}

@@ -81,7 +81,7 @@
     shuffleOptions(P);
     document.body.classList.add('pid-' + pid);
     var SKEY = 'myexams-paper-v1:' + pid;
-    var state = { c: {}, t: {}, k: {}, done: false, key: /[?&]key=1\b/.test(location.search) };
+    var state = { c: {}, t: {}, k: {}, m: {}, done: false, key: /[?&]key=1\b/.test(location.search) };
     try { var raw = localStorage.getItem(SKEY); if (raw) { var o = JSON.parse(raw); for (var k in o) state[k] = o[k]; } } catch (e) { }
     function save() { try { localStorage.setItem(SKEY, JSON.stringify(state)); } catch (e) { } }
 
@@ -145,14 +145,21 @@
       sec.items.forEach(function (it) {
         num++;
         allItems.push(it);
-        var key = 'i' + num, m = marks(it), kind = it.kind || (it.o ? 'mcq' : (it.rows ? 'table' : 'written'));
+        var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
         total += m;
         var rec = { key: key, kind: kind, m: m, a: it.a, si: si, points: [] };
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + toAr(m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         body += '<p class="pstem"><span class="qno">' + toAr(num) + ')</span>' + esc(it.q) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc); }
 
-        if (kind === 'mcq') {
+        if (kind === 'map') {
+          var bx = (it.map && it.map.box) || [0, 0, 100, 100];
+          body += '<div class="pmap" data-map="' + key + '"><img src="./' + esc(it.f) + '" alt="' + esc(it.fc || 'خريطة') + '">'
+            + '<span class="mppin" data-pin="' + key + '"></span>'
+            + '<span class="mpbox" data-box="' + key + '" style="left:' + bx[0] + '%;top:' + bx[1] + '%;width:' + (bx[2] - bx[0]) + '%;height:' + (bx[3] - bx[1]) + '%"></span></div>'
+            + '<p class="mphint">اضغط على الخريطة لتحديد الموقع.</p>';
+          body += modelHtml(key, m, it.points, rec, it);
+        } else if (kind === 'mcq') {
           body += '<div class="popts">';
           it.o.forEach(function (t, oi) {
             body += '<label class="popt" data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span><span class="ol">' + LETTERS[oi] + '.</span><span>' + esc(t) + '</span></label>';
@@ -244,6 +251,13 @@
 
     function earnedOf(rec) {
       if (rec.kind === 'mcq') return state.c[rec.key] === rec.a ? rec.m : 0;
+      if (rec.kind === 'map') {
+        var pt = state.m && state.m[rec.key];
+        var it = allItems[+rec.key.slice(1) - 1];
+        if (!pt || !it || !it.map) return 0;
+        var b = it.map.box || [0, 0, 100, 100];
+        return pt.x >= b[0] && pt.x <= b[2] && pt.y >= b[1] && pt.y <= b[3] ? rec.m : 0;
+      }
       return rec.points.reduce(function (a, p) { return a + (state.k[p.key] ? p.m : 0); }, 0);
     }
     function paintScore() {
@@ -283,6 +297,7 @@
         }
       }
       meta.forEach(function (rec) {
+        if (rec.kind === 'map') paintMap(rec);
         var cell = document.querySelector('[data-mk="' + rec.key + '"]');
         if (!cell) return;
         if (!state.done) { cell.textContent = ''; return; }
@@ -307,6 +322,15 @@
       fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + esc(it.o[rec.a]) + '.') + (it.e ? '<br>' + esc(it.e) : '');
     }
 
+    function paintMap(rec) {
+      var pin = document.querySelector('[data-pin="' + rec.key + '"]');
+      var box = document.querySelector('[data-box="' + rec.key + '"]');
+      var pt = state.m && state.m[rec.key];
+      if (pin && pt) { pin.style.display = 'block'; pin.style.left = pt.x + '%'; pin.style.top = pt.y + '%'; }
+      if (!box) return;
+      if (state.done) { box.style.display = 'block'; box.className = 'mpbox on' + (earnedOf(rec) ? ' ok' : ' bad'); }
+      else box.style.display = 'none';
+    }
     /* restore saved answers */
     document.querySelectorAll('[data-area]').forEach(function (el) {
       var k = el.getAttribute('data-area');
@@ -334,6 +358,19 @@
       state.c[key] = oi;
       document.querySelectorAll('.popt[data-item="' + key + '"]').forEach(function (o) { o.classList.remove('sel'); });
       lab.classList.add('sel');
+      save(); paintScore();
+    });
+    app.addEventListener('click', function (ev) {
+      var box = ev.target.closest ? ev.target.closest('.pmap') : null;
+      if (!box) return;
+      if (state.done) return;
+      var r = box.getBoundingClientRect();
+      var x = ((ev.clientX - r.left) / r.width) * 100, y = ((ev.clientY - r.top) / r.height) * 100;
+      if (x < 0 || x > 100 || y < 0 || y > 100) return;
+      var k = box.getAttribute('data-map');
+      state.m[k] = { x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10 };
+      var pin = document.querySelector('[data-pin="' + k + '"]');
+      if (pin) { pin.style.display = 'block'; pin.style.left = state.m[k].x + '%'; pin.style.top = state.m[k].y + '%'; }
       save(); paintScore();
     });
     app.addEventListener('input', function (ev) {
