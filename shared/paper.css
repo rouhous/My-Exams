@@ -9,6 +9,9 @@ body.pp{background:#e8eeec;margin:0}
 .pp .pbar button{background:#fff;color:#0f4c55;border:0;border-radius:8px;padding:7px 12px;font:inherit;font-weight:700;cursor:pointer;min-height:34px}
 .pp .pbar button.gold{background:#c9a227;color:#fff}
 .pp .pbar button.on{background:#1f7a80;color:#fff}
+.pp .pbar button.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.pp .pbar button.ghost:hover,.pp .pbar button.ghost:focus-visible{background:rgba(255,255,255,.16)}
+@media (max-width:420px){.pp .pbar button{padding:6px 10px;font-size:12.5px}}
 .pp .pbar button:disabled{opacity:.45;cursor:default}
 .sheet{position:relative;background:#fff;max-width:840px;margin:14px auto;border-radius:12px;box-shadow:0 3px 14px rgba(15,76,85,.13);padding:18px 16px 24px;overflow:hidden}
 .pwatermark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-28deg);color:rgba(15,76,85,.055);font-size:clamp(20px,5.4vw,40px);font-weight:800;white-space:nowrap;pointer-events:none;z-index:0;letter-spacing:.5px}

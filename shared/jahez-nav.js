@@ -42,13 +42,19 @@
     const ptop = document.querySelector('.om-top');
     if (ptop && !ptop.querySelector('.jz-priv')) { const pl = document.createElement('a'); pl.className = 'jz-priv'; pl.href = root + 'privacy.html'; pl.textContent = 'الخصوصية';
       pl.style.cssText = 'margin-inline-start:8px;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap'; ptop.appendChild(pl); }
-    const bk = document.body.getAttribute('data-back'), top = document.querySelector('.om-top');
-    if (bk && top) {
-      const b = document.createElement('a'); b.href = root + bk; b.textContent = '‹ رجوع';
+    /* الشريط العلوي قد يعيد بناء نفسه بعد التحميل، فنضيف زر الرجوع ونعيد إضافته لو اختفى. */
+    const addBack = () => {
+      const bk = document.body.getAttribute('data-back'), top = document.querySelector('.om-top');
+      if (!bk || !top || top.querySelector('.jz-back')) return;
+      const b = document.createElement('a'); b.className = 'jz-back'; b.href = root + bk; b.textContent = '‹ رجوع';
       b.style.cssText = 'margin-inline-start:auto;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap';
       b.addEventListener('click', e => { if (history.length > 1) { e.preventDefault(); history.back(); } });
       top.appendChild(b);
-    }
+    };
+    addBack();
+    window.addEventListener('load', addBack);
+    setTimeout(addBack, 900);
+    setTimeout(addBack, 2500);
   }
   window.jzToast = m => { const t = document.createElement('div'); t.className = 'jz-toast'; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 1800); };
   const mount = document.getElementById('jz-continue');

@@ -10,6 +10,18 @@
   'use strict';
   var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
   var LETTERS = ['أ', 'ب', 'ج', 'د', 'هـ'];
+  /* زر الرجوع: يرجع إلى الصفحة التي جاء منها الطالب إن كانت من الموقع،
+     وإلا إلى صفحة الوحدة ثم صفحة الصف، فالصفحة الرئيسية. */
+  function paperBackHref(P) {
+    if (P && P.grade && P.subject && P.unit != null) {
+      return './unit.html?grade=' + encodeURIComponent(P.grade) +
+        '&subject=' + encodeURIComponent(P.subject) +
+        '&unit=' + encodeURIComponent(P.unit) +
+        '&term=' + encodeURIComponent(P.term || 1);
+    }
+    if (P && P.grade) return './grade.html?grade=' + encodeURIComponent(P.grade);
+    return './index.html';
+  }
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -220,7 +232,8 @@
       '<button id="pgo" class="gold">صحّح</button>' +
       '<button id="pkey">نموذج الإجابة</button>' +
       '<button id="pprint">طباعة</button>' +
-      '<button id="prs">إعادة</button></div>';
+      '<button id="prs">إعادة</button>' +
+      '<button id="pback" class="ghost">رجوع</button></div>';
     var printHint = document.createElement('p');
     printHint.className = 'pnote noprint';
     printHint.textContent = 'لطباعة نظيفة، ألغِ علامة «رؤوس الصفحات وتذييلها» في نافذة الطباعة.';
@@ -347,6 +360,18 @@
       save();
     };
     document.getElementById('pprint').onclick = function () { window.print(); };
+    document.getElementById('pback').onclick = function () {
+      var ref = '';
+      try { ref = document.referrer || ''; } catch (e) { }
+      var sameSite = ref.indexOf(location.origin + '/') === 0 && ref !== location.href;
+      if (sameSite && history.length > 1) {
+        history.back();
+        /* لو لم يكن في السجل صفحة سابقة فعلية، نكمل إلى وجهة الرجوع المحسوبة */
+        setTimeout(function () { location.href = paperBackHref(P); }, 700);
+        return;
+      }
+      location.href = paperBackHref(P);
+    };
     document.getElementById('prs').onclick = function () {
       try { localStorage.removeItem(SKEY); } catch (e) { }
       location.reload();
