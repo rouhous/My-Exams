@@ -33,6 +33,18 @@ for (const f of files) {
   }
 }
 
+/* ترقيعات يدوية لملفات لا تحمل سطر مصدر داخل الورقة (shared/past-archive-patches.json) */
+try {
+  const patchPath = 'shared/past-archive-patches.json';
+  if (fs.existsSync(patchPath)) {
+    const patch = JSON.parse(fs.readFileSync(patchPath, 'utf8'));
+    for (const pdf of Object.keys(patch)) {
+      map[pdf] = map[pdf] || [];
+      for (const e of patch[pdf]) if (!map[pdf].some((x) => x.id === e.id)) map[pdf].push({ id: e.id, label: e.label || '' });
+    }
+  }
+} catch (e) { console.error('archive patches:', e.message); }
+
 for (const p of Object.keys(map)) {
   map[p].sort((a, b) => (a.label === '' ? -1 : b.label === '' ? 1 : a.label.localeCompare(b.label, 'ar')));
 }

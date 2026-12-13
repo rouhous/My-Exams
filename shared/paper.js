@@ -65,7 +65,7 @@
     return h >>> 0;
   }
   function shuffleOptions(P) {
-    if (!SHUFFLE_GRADES[P.grade]) return;
+    if (P.keepOptionOrder || !SHUFFLE_GRADES[P.grade]) return;
     (P.sections || []).forEach(function (sec) {
       (sec.items || []).forEach(function (it) {
         if (!it.o || it.o.length !== 4 || it.a == null) return;
@@ -79,12 +79,19 @@
           var k = seed % (j + 1);
           var t = rest[j]; rest[j] = rest[k]; rest[k] = t;
         }
-        var out = [], r = 0;
-        for (var pos = 0; pos < 4; pos++) out.push(pos === target ? it.o[it.a] : it.o[rest[r++]]);
+        var out = [], r = 0, posOf = {};
+        for (var pos = 0; pos < 4; pos++) { var src = (pos === target ? it.a : rest[r++]); posOf[src] = pos; out.push(it.o[src]); }
         it.o = out;
         it.a = target;
+        if (it.accept) it.accept = it.accept.map(function (x) { return posOf[x]; }).filter(function (x) { return x != null; });
       });
     });
+  }
+  /* accept: أرقام خيارات إضافية تُحتسب صحيحة (opt-in). الافتراضي: a وحده. */
+  function acceptIdx(rec, i) {
+    if (i == null) return false;
+    if (i === rec.a) return true;
+    return !!(rec.accept && rec.accept.indexOf(i) >= 0);
   }
   function boot(P) {
     shuffleOptions(P);
@@ -96,8 +103,8 @@
 
     var figs = {}, figN = 0, num = 0, meta = [], total = 0, allItems = [];
 
-    function figHtml(path, n, cap) {
-      return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cap || 'شكل') + '" style="display:block;max-width:340px;width:100%;height:auto"></span>' +
+    function figHtml(path, n, cap, w) {
+      return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cap || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
         '<figcaption>الشكل (' + toAr(n) + ')' + (cap ? ': ' + esc(cap) : '') + '</figcaption></figure>';
     }
     function textHtml(t) {
@@ -109,6 +116,7 @@
       });
       if (t.source) h += '<p class="psrc">' + esc(t.source) + '</p>';
       if (t.note) h += '<p class="ptn">' + esc(t.note) + '</p>';
+      if (t.wordBox) h += '<div class="ptn" style="border:1px solid;padding:8px"><b>' + esc(t.wordBox.title) + '</b><p>' + esc(t.wordBox.text) + '</p></div>';
       return h + '</div>';
     }
     function audioHtml(a) {
@@ -119,7 +127,7 @@
         '<span class="palab">' + esc(label) + '</span>' +
         (note ? '<span class="panote">' + esc(note) + '</span>' : '') + '</div>';
     }
-    function marks(it) { return it.parts ? it.parts.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
+    function marks(it) { var ps = it.subItems || it.parts; return ps ? ps.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
     function areaHtml(k, lines) {
       var n = Math.max(2, lines);
       return '<div class="wr"><div class="rules"></div><textarea data-area="' + k + '" rows="' + n + '" style="height:' + (n * 30 + 4) + 'px" placeholder="اكتب إجابتك هنا"></textarea></div>';
@@ -151,6 +159,37 @@
       return h;
     }
 
+    function mcqHtml(it, key, m) {
+      var out = '';
+      function optionLabel(i) { return it.optionLabels && it.optionLabels[i] != null ? esc(it.optionLabels[i]) : letterAt(P, i); }
+      out += '<div class="popts"' + (isLatinText(it.o[0]) ? ' dir="ltr"' : '') + '>';
+      it.o.forEach(function (t, oi) {
+        out += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span>' + esc(t) + '</span></label>';
+      });
+      out += '</div><div class="fb" data-fb="' + key + '"></div>';
+      if (it.a != null && it.o && it.o[it.a] != null) {
+        var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
+        var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + esc(it.o[x]); }).join(' / ') + '</p>' : '';
+        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li>' + (it.keyNote ? '<li class="note">' + esc(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
+      }
+      return out;
+    }
+    function tableHtml(it, key) {
+      var out = '';
+      out += '<table class="ptab">' + (it.head.length ? '<thead><tr>' + it.head.map(function (h) { return typeof h === 'string' ? '<th>' + esc(h) + '</th>' : '<th colspan="' + (+h.span || 1) + '">' + esc(h.t) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>';
+      it.rows.forEach(function (row, ri) {
+        out += '<tr>';
+        row.forEach(function (cell, ci) {
+          if (typeof cell === 'string') { out += '<td class="lbl">' + esc(cell) + '</td>'; return; }
+          var ck = key + '.r' + ri + '.c' + ci;
+          out += '<td' + (cell.span ? ' colspan="' + cell.span + '"' : '') + '>' + (cell.label ? '<span>' + esc(cell.label) + '</span>' : '') + '<textarea rows="2" data-cell="' + ck + '" aria-label="فراغ"></textarea></td>';
+        });
+        out += '</tr>';
+      });
+      out += '</tbody></table>';
+      return out;
+    }
+
     var EN = isLatinText(P.h1 || '') || /الإنجليزية/.test(P.subject || '');
     function dg(n) { return EN ? String(n) : toAr(n); }
     var body = '';
@@ -168,16 +207,18 @@
         allItems.push(it);
         var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
         total += m;
-        var rec = { key: key, kind: kind, m: m, a: it.a, si: si, points: [] };
-        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
+        var rec = { key: key, kind: kind, m: m, a: it.a, accept: it.accept, si: si, points: [] };
+        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
         if (isLatinText(qt)) {
           /* لا نكرّر رقم السؤال إذا كان مكتوبًا في نص السؤال نفسه */
           var lead = qt.match(/^\s*\(?\s*(\d+)\s*[\)\.\-:]?\s*/);
           if (lead && +lead[1] === num) qt = qt.slice(lead[0].length);
         }
-        body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + numText(qt, num) + ')</span>' + esc(qt) + '</p>';
-        if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc); }
+        /* paperNumber: رقم مطبوع من الورقة نفسها، و0 يخفي الرقم (نموذج الوزارة في الإنجليزية). */
+        var qno = (it.paperNumber == null) ? numText(qt, num) : (Number(it.paperNumber) === 0 ? '' : dg(it.paperNumber));
+        body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + qno + (qno === '' ? '' : ')') + '</span>' + esc(qt) + '</p>';
+        if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.imgWidth); }
 
         if (kind === 'map') {
           var bx = (it.map && it.map.box) || [0, 0, 100, 100];
@@ -187,29 +228,28 @@
             + '<p class="mphint">اضغط على الخريطة لتحديد الموقع.</p>';
           body += modelHtml(key, m, it.points, rec, it);
         } else if (kind === 'mcq') {
-          body += '<div class="popts"' + (isLatinText(it.o[0]) ? ' dir="ltr"' : '') + '>';
-          it.o.forEach(function (t, oi) {
-            body += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(letterAt(P, oi)).trim().toUpperCase() ? '' : '<span class="ol">' + letterAt(P, oi) + '.</span>') + '<span>' + esc(t) + '</span></label>';
-          });
-          body += '</div><div class="fb" data-fb="' + key + '"></div>';
-          if (it.a != null && it.o && it.o[it.a] != null) {
-            body += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + letterAt(P, it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li></ul></div>';
-          }
+          body += mcqHtml(it, key, m);
         } else if (kind === 'table') {
-          body += '<table class="ptab"><thead><tr>' + it.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>';
-          it.rows.forEach(function (row, ri) {
-            body += '<tr>';
-            row.forEach(function (cell, ci) {
-              if (typeof cell === 'string') { body += '<td class="lbl">' + esc(cell) + '</td>'; return; }
-              var ck = key + '.r' + ri + '.c' + ci;
-              body += '<td' + (cell.span ? ' colspan="' + cell.span + '"' : '') + '><textarea rows="2" data-cell="' + ck + '" aria-label="فراغ"></textarea></td>';
-            });
-            body += '</tr>';
-          });
-          body += '</tbody></table>';
+          body += tableHtml(it, key);
           body += modelHtml(key, m, it.points, rec, it);
         } else {
-          if (it.parts) {
+          if (it.subItems && it.subItems.length) {
+            rec.choices = [];
+            body += '<div class="parts">';
+            it.subItems.forEach(function (p, pi) {
+              var pk = key + '.q' + pi;
+              body += '<div class="part"><p class="plabel">' + esc(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
+              if (p.o) {
+                rec.choices.push({ key: pk, a: p.a, m: p.m, it: p });
+                body += mcqHtml(p, pk, p.m);
+              } else {
+                body += (p.rows ? tableHtml(p, pk) : areaHtml(pk, p.lines || 3));
+                body += modelHtml(pk, p.m, p.points, rec, p);
+              }
+              body += '</div>';
+            });
+            body += '</div>';
+          } else if (it.parts) {
             body += '<div class="parts">';
             it.parts.forEach(function (p, pi) {
               body += '<div class="part"><p class="plabel">' + esc(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>' + areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
@@ -227,6 +267,8 @@
       body += '</div>';
     });
 
+    if (P.closingText) body += '<p class="ins" style="text-align:center">' + esc(P.closingText) + '</p>';
+
     var cvRows = '';
     secMeta.forEach(function (s) {
       if (s.allMcq) {
@@ -239,12 +281,17 @@
         }
       }
     });
+    if (P.archiveCover) {
+      cvRows = P.archiveCover.map(function (label, i) {
+        return '<tr><td>' + dg(i + 1) + '</td><td>' + esc(label) + '</td><td></td><td></td><td></td><td></td></tr>';
+      }).join('');
+    }
     var scTxt = String(P.scope || '') + ' ' + String(P.paperLabel || '');
     var rnd = (scTxt.match(/الدور (?:الأول|الثاني)/) || [''])[0];
     if (!rnd && /second session/i.test(scTxt)) rnd = 'الدور الثاني';
     if (!rnd && /first session/i.test(scTxt)) rnd = 'الدور الأول';
     var per = (scTxt.match(/الفترة (?:الصباحية|المسائية)/) || [''])[0];
-    var coverSession = P.session || [rnd, per].filter(Boolean).join(' — ');
+    var coverSession = P.round || P.session || [rnd, per].filter(Boolean).join(' — ');
     var year = P.year || '٢٠٢٦/٢٠٢٧';
     /* لا نكرّر سطر الفصل/الفترة إذا كان سطر النطاق نفسه يحملهما */
     function dgAscii(s) { return String(s || '').replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); }); }
@@ -261,11 +308,14 @@
       out = out.replace(/(^|\s)[—–\-،,:;\/]+(\s|$)/g, ' ');
       return out.replace(/\s+/g, ' ').trim();
     }
-    var saidParts = [P.termAr, P.session, rnd, per, year, dgAscii(year),
+    var saidParts = [P.termAr, P.round, P.session, rnd, per, year, dgAscii(year),
       'Semester One', 'Semester Two', 'Term One', 'Term Two', 'First Session', 'Second Session',
       'Morning Session', 'Evening Session', 'Morning', 'Evening', 'Session', 'Semester', 'Term']
       .filter(function (x) { return x && String(x).trim().length > 1; });
     var scopeExtra = stripSaid(P.scope, saidParts);
+    /* كثافة جدول الغلاف بحسب عدد صفوفه، حتى يبقى الجدول في الصفحة الأولى. */
+    var cvN = (cvRows.match(/<tr/g) || []).length;
+    var cvCls = cvN > 40 ? ' cv-d3' : cvN > 28 ? ' cv-d2' : cvN > 18 ? ' cv-d1' : '';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
@@ -279,14 +329,17 @@
       '<li>الدرجة الكلية للامتحان: ' + toAr(total) + ' درجة</li>' +
       '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
       '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
-      '<table class="cvmarks"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
+      '<table class="cvmarks' + cvCls + '"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
         ? '<th rowspan="2">Question</th><th rowspan="2">Marks<br>in figures</th><th rowspan="2">In words</th><th colspan="2">Signature</th></tr><tr><th>Examiner</th><th>Reviewer</th>'
+        : P.archiveCover ? '<th rowspan="2">السؤال</th><th rowspan="2">الفرع</th><th colspan="2">الدرجة</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>بالأرقام</th><th>بالحروف</th><th>المصحح الأول</th><th>المصحح الثاني</th>'
         : '<th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>اسم المصحح</th><th>اسم المراجع</th>') + '</tr></thead><tbody>' + cvRows +
+      (P.archiveCover ? '<tr class="sum"><td></td><td>المجموع</td><td></td><td rowspan="2"></td><td>جمعه</td><td>مراجعة الجمع</td></tr>' +
+        '<tr class="sum"><td></td><td>المجموع الكلي</td><td>' + dg(total) + '</td><td></td><td></td></tr>' :
       '<tr class="sum"><td>' + (EN ? 'Check total' : 'مراجعة الجمع') + '</td><td></td><td></td><td colspan="2"></td></tr>' +
-      '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total) + '</td><td></td><td colspan="2"></td></tr>' +
+      '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total) + '</td><td></td><td colspan="2"></td></tr>') +
       '</tbody></table></div>';
 
-    var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + ' - الدور الأول - العام الدراسي ' + year + 'م';
+    var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + ' - ' + (P.round || 'الدور الأول') + ' - العام الدراسي ' + year + 'م';
     app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div>' +
       '<div class="pfoot" aria-hidden="true">' + esc(footLine) + '</div></div>' +
       '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
@@ -305,7 +358,7 @@
     bar.parentNode.insertBefore(printHint, bar.nextSibling);
 
     function earnedOf(rec) {
-      if (rec.kind === 'mcq') return state.c[rec.key] === rec.a ? rec.m : 0;
+      if (rec.kind === 'mcq') return acceptIdx(rec, state.c[rec.key]) ? rec.m : 0;
       if (rec.kind === 'map') {
         var pt = state.m && state.m[rec.key];
         var it = allItems[+rec.key.slice(1) - 1];
@@ -313,7 +366,8 @@
         var b = it.map.box || [0, 0, 100, 100];
         return pt.x >= b[0] && pt.x <= b[2] && pt.y >= b[1] && pt.y <= b[3] ? rec.m : 0;
       }
-      return rec.points.reduce(function (a, p) { return a + (state.k[p.key] ? p.m : 0); }, 0);
+      var choiceEarned = (rec.choices || []).reduce(function (a, c) { return a + (state.c[c.key] === c.a ? c.m : 0); }, 0);
+      return rec.points.reduce(function (a, p) { return a + (state.k[p.key] ? p.m : 0); }, choiceEarned);
     }
     function paintScore() {
       var earned = 0, answered = 0;
@@ -324,7 +378,7 @@
           var any = Object.keys(state.t).some(function (k) {
             return k.indexOf(rec.key + '.') === 0 && String(state.t[k] || '').trim() !== '';
           });
-          if (any) answered++;
+          if (any || (rec.choices || []).some(function (c) { return state.c[c.key] != null; })) answered++;
         }
       });
       var box = document.getElementById('psc');
@@ -362,19 +416,19 @@
       });
     }
     function paintMcq(rec) {
-      var it = allItems[+rec.key.slice(1) - 1];
+      var it = rec.it || allItems[+rec.key.slice(1) - 1];
       document.querySelectorAll('.popt[data-item="' + rec.key + '"]').forEach(function (o) {
         var oi = +o.getAttribute('data-opt');
         o.classList.add('lock');
-        if (oi === rec.a) o.classList.add('ok');
-        if (state.c[rec.key] === oi && oi !== rec.a) o.classList.add('bad');
+        if (acceptIdx(rec, oi)) o.classList.add('ok');
+        if (state.c[rec.key] === oi && !acceptIdx(rec, oi)) o.classList.add('bad');
         if (state.c[rec.key] === oi) o.classList.add('sel');
       });
       var fb = document.querySelector('[data-fb="' + rec.key + '"]');
       if (!fb) return;
-      var ok = state.c[rec.key] === rec.a;
+      var ok = acceptIdx(rec, state.c[rec.key]);
       fb.className = 'fb on ' + (ok ? 'good' : 'bad');
-      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + esc(it.o[rec.a]) + '.') + (it.e ? '<br>' + esc(it.e) : '');
+      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + esc(it.o[rec.a]) + '.') + (it.e ? '<br>' + esc(it.e) : '') + (it.keyNote ? '<br>' + esc(it.keyNote) : '');
     }
 
     function paintMap(rec) {
@@ -398,8 +452,11 @@
     document.querySelectorAll('[data-pt]').forEach(function (el) {
       if (state.k[el.getAttribute('data-pt')]) el.checked = true;
     });
-    meta.forEach(function (rec) {
-      if (rec.kind !== 'mcq' || state.c[rec.key] == null) return;
+    function eachMcq(fn) {
+      meta.forEach(function (rec) { if (rec.kind === 'mcq') fn(rec); else (rec.choices || []).forEach(fn); });
+    }
+    eachMcq(function (rec) {
+      if (state.c[rec.key] == null) return;
       var opt = document.querySelector('.popt[data-item="' + rec.key + '"][data-opt="' + state.c[rec.key] + '"]');
       if (opt) opt.classList.add('sel');
     });
@@ -441,7 +498,7 @@
 
     document.getElementById('pgo').onclick = function () {
       state.done = true;
-      meta.forEach(function (rec) { if (rec.kind === 'mcq') paintMcq(rec); });
+      eachMcq(paintMcq);
       document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
       this.disabled = true;
       paintScore(); save();
@@ -477,7 +534,7 @@
       document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
     }
     if (state.done) {
-      meta.forEach(function (rec) { if (rec.kind === 'mcq') paintMcq(rec); });
+      eachMcq(paintMcq);
       document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
       document.getElementById('pgo').disabled = true;
       document.getElementById('pkey').classList.toggle('on', !!state.key);
