@@ -34,8 +34,11 @@
     if (app) app.innerHTML = '<div class="sheet"><p style="padding:24px;text-align:center;color:#8e1c1c;font-size:15px">' + esc(msg) + '</p></div>';
   }
   if (!/^[a-z0-9\-]{3,64}$/i.test(pid)) { fail('لم يتم تحديد اختبار. افتح هذه الصفحة من رابط الاختبار.'); return; }
+  // ?draft=1 reads from shared/papers-draft/ so imported ministry papers stay
+  // off the published list until they are finished.
+  var isDraft = new URLSearchParams(location.search).get('draft') === '1';
   var sc = document.createElement('script');
-  sc.src = './shared/papers/' + pid + '.js';
+  sc.src = './shared/' + (isDraft ? 'papers-draft/' : 'papers/') + pid + '.js';
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
