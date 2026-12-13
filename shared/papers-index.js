@@ -35,7 +35,9 @@
     'المهارات الموسيقية': 'music',
     'الفنون التشكيلية': 'art',
     'الرياضة المدرسية (ذكور)': 'sport',
-    'التربية الرياضية': 'sport'
+    'التربية الرياضية': 'sport',
+    'العالم من حولي': 'alam',
+    'الجغرافيا والتقنيات الحديثة': 'geotech'
   };
 
   function slug(subject) {
@@ -68,18 +70,25 @@
     return 'g' + gr + '-' + s + '-trial' + k + '-t' + t;
   }
 
+  /* الموقع يردّ الملف الغائب بصفحة HTML بحالة 200، فرمز الحالة وحده لا يكفي.
+     نقرأ المحتوى نفسه: ورقة صحيحة تبدأ بموديول PAPERS ولا تحمل وسم HTML. */
+  function looksLikePaper(txt) {
+    if (!txt || txt.length < 200) return false;
+    var head = txt.slice(0, 4000).toLowerCase();
+    if (head.indexOf('<!doctype') >= 0 || head.indexOf('<html') >= 0) return false;
+    return head.indexOf('papers') >= 0 || head.indexOf('window.') >= 0;
+  }
+
   function exists(id, cb) {
     if (!id) { cb(false); return; }
     var done = false;
     function fin(ok) { if (done) return; done = true; cb(!!ok); }
     var timer = setTimeout(function () { fin(false); }, 8000);
     try {
-      fetch('./shared/papers/' + id + '.js', { method: 'HEAD', cache: 'no-store' })
+      fetch('./shared/papers/' + id + '.js', { cache: 'no-store' })
         .then(function (r) {
-          clearTimeout(timer);
-          /* الموقع يردّ الملف الغائب بصفحة HTML بحالة 200، فرمز الحالة وحده لا يكفي: نفحص نوع المحتوى. */
-          var ct = ((r && r.headers && r.headers.get('content-type')) || '').toLowerCase();
-          fin(!!(r && r.ok) && ct.indexOf('javascript') >= 0);
+          if (!r || !r.ok) { clearTimeout(timer); fin(false); return null; }
+          return r.text().then(function (t) { clearTimeout(timer); fin(looksLikePaper(t)); });
         })
         .catch(function () { clearTimeout(timer); fin(false); });
     } catch (e) { clearTimeout(timer); fin(false); }
@@ -89,5 +98,5 @@
     return './paper.html?paper=' + encodeURIComponent(id);
   }
 
-  window.PapersIndex = { slug: slug, idFor: idFor, trialId: trialId, exists: exists, url: url };
+  window.PapersIndex = { slug: slug, idFor: idFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
 })();

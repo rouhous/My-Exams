@@ -152,13 +152,18 @@
     var done = false;
     var timer = setTimeout(function () { if (!done) { done = true; cb(false, true); } }, 7000);
     try {
-      fetch('./shared/papers/' + id + '.js', {method: 'HEAD', cache: 'no-store'})
+      fetch('./shared/papers/' + id + '.js', {cache: 'no-store'})
         .then(function (r) {
           if (done) return;
-          done = true; clearTimeout(timer);
-          /* الملفات غير الموجودة يردّها الموقع بصفحة HTML بحالة 200، فنتحقّق من نوع المحتوى */
-          var ct = ((r && r.headers && r.headers.get('content-type')) || '').toLowerCase();
-          cb(!!(r && r.ok) && ct.indexOf('javascript') >= 0, false);
+          if (!r || !r.ok) { done = true; clearTimeout(timer); cb(false, false); return null; }
+          return r.text().then(function (txt) {
+            if (done) return;
+            done = true; clearTimeout(timer);
+            /* الملف الغائب يرجع صفحة HTML بحالة 200، فنفحص المحتوى: موديول PAPERS بلا وسم HTML */
+            var head = String(txt || '').slice(0, 4000).toLowerCase();
+            var ok = head.length > 200 && head.indexOf('<!doctype') < 0 && head.indexOf('<html') < 0 && (head.indexOf('papers') >= 0 || head.indexOf('window.') >= 0);
+            cb(ok, false);
+          });
         })
         .catch(function () { if (!done) { done = true; clearTimeout(timer); cb(false, true); } });
     } catch (e) { if (!done) { done = true; clearTimeout(timer); cb(false, true); } }
