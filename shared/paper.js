@@ -313,6 +313,18 @@
         cvRows += '<tr class="sec"><td>' + esc(r.label || '') + (branchLine ? ' <span class="cr">' + branchLine + '</span>' : '') + '</td>'
           + '<td>' + dg(r.total != null ? r.total : (r.branches || []).reduce(function (a, b) { return a + (+b.max || 0); }, 0)) + '</td><td></td><td></td><td></td></tr>';
       });
+    } else if (P.coverFlat) {
+      /* جدول غلاف مسطّح كما في أوراق الصف الثاني عشر الوزارية: صفّ لكل جزء مُدرَّج، بلا صفوف عناوين للأسئلة. */
+      allItems.forEach(function (it, i) {
+        var n = i + 1, ps = it.subItems || it.parts;
+        if (ps && ps.length > 1) {
+          ps.forEach(function (pp, pi) {
+            cvRows += '<tr><td>' + dg(n) + (EN ? String.fromCharCode(97 + pi) : letterAt(P, pi)) + '</td><td>' + dg(pp.m) + '</td><td></td><td></td><td></td></tr>';
+          });
+        } else {
+          cvRows += '<tr><td>' + dg(n) + '</td><td>' + dg(marks(it)) + '</td><td></td><td></td><td></td></tr>';
+        }
+      });
     } else {
       var cvGrouped = allItems.length > 20;
       secMeta.forEach(function (s) {
