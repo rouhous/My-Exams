@@ -17,7 +17,7 @@ window.PAPERS["g8-social-u3-t1"] = {
  "pages": 5,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن الأسئلة الآتية:",
    "items": [
     {

@@ -20,7 +20,7 @@ window.PAPERS["g10-maths-comp-t1"] = {
  "pages": 6,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن الأسئلة الآتية موضحًا خطوات الحل:",
    "items": [
     {

@@ -16,7 +16,7 @@ window.PAPERS["g11-phys-comp-t1"] = {
  "pages": 7,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن المفردات الآتية:",
    "items": [
     {

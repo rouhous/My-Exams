@@ -49,6 +49,13 @@ for (const f of files) {
       idx += share;
     });
     secs = secs.filter((s) => !allMcq.includes(s));
+    // the host sections now carry objective items too, so a title that names a
+    // single question type would be wrong; say what they are instead
+    secs.forEach((s) => {
+      if (/(الموضوعية|المقالية|القصيرة)/.test(s.title || '')) {
+        s.title = String(s.title).replace(/:\s*[^:]*$/, ': أسئلة متنوعة');
+      }
+    });
   }
   secs.forEach((s) => { s.items = spread(s.items, 2); });
   // global repair: pull surplus MCQs out of any run longer than two and place
@@ -94,6 +101,15 @@ for (const f of files) {
       host.items = spread(host.items, 2);
     }
   }
+  // keep the ordinal words in the section headings in sequence after merging
+  const ORD = ['أولاً', 'ثانياً', 'ثالثاً', 'رابعاً', 'خامساً', 'سادساً', 'سابعاً'];
+  const ordRe = /^\s*(أولاً|ثانياً|ثالثاً|رابعاً|خامساً|سادساً|سابعاً|أولا|ثانيا|ثالثا|رابعا|خامسا|سادسا|سابعا)\s*:/;
+  let ordIdx = 0;
+  secs.forEach((s) => {
+    if (!ordRe.test(s.title || '')) return;
+    s.title = (s.title || '').replace(ordRe, ORD[Math.min(ordIdx, ORD.length - 1)] + ':');
+    ordIdx++;
+  });
   P.sections = secs;
   if (JSON.stringify(P.sections) === before) continue;
 

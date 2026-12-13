@@ -16,7 +16,7 @@ window.PAPERS["g5-social-comp-t1"] = {
  "pages": 8,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "items": [
     {
      "m": 1,

@@ -18,7 +18,7 @@ window.PAPERS["g10-maths-u1-t1"] = {
  "pages": 4,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن الأسئلة الآتية موضحًا خطوات الحل:",
    "items": [
     {

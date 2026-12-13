@@ -21,7 +21,7 @@ window.PAPERS["g12-bio-comp-t1"] = {
  "pages": 8,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن المفردات الآتية:",
    "items": [
     {

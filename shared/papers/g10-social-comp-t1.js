@@ -19,7 +19,7 @@ window.PAPERS["g10-social-comp-t1"] = {
  "pages": 7,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن الأسئلة الآتية:",
    "items": [
     {

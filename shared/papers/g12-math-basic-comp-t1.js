@@ -22,7 +22,7 @@ window.PAPERS["g12-math-basic-comp-t1"] = {
  "pages": 7,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن المفردات الآتية، موضحًا خطوات الحل:",
    "items": [
     {

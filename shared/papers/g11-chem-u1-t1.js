@@ -20,7 +20,7 @@ window.PAPERS["g11-chem-u1-t1"] = {
  "pages": 5,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة المقالية",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن المفردات الآتية:",
    "items": [
     {

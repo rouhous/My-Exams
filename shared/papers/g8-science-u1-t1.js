@@ -18,7 +18,7 @@ window.PAPERS["g8-science-u1-t1"] = {
  "pages": 3,
  "sections": [
   {
-   "title": "ثانياً: الأسئلة ذات الإجابة القصيرة",
+   "title": "أولاً: أسئلة متنوعة",
    "instruction": "أجب عن المفردات الآتية إجابة قصيرة:",
    "items": [
     {
