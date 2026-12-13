@@ -15,7 +15,7 @@ window.PAPERS["g5-maths-u6-t1"] = {
  "totalMarks": 10,
  "timeMinutes": 40,
  "timeAr": "أربعون دقيقة",
- "pages": 3,
+ "pages": 4,
  "sections": [
   {
    "title": "أجب عن جميع الأسئلة الآتية:",

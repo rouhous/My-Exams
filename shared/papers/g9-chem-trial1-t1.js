@@ -14,7 +14,7 @@ window.PAPERS["g9-chem-trial1-t1"] = {
   "totalMarks": 40,
   "timeMinutes": 90,
   "timeAr": "ساعة ونصف",
-  "pages": 8,
+  "pages": 9,
   "sections": [
     {
       "title": "أجب عن جميع الأسئلة الآتية",

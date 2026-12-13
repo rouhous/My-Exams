@@ -16,7 +16,7 @@ window.PAPERS["g11-english-trial-elective-u1"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 12,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,

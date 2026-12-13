@@ -881,5 +881,5 @@ window.PAPERS["g10-bio-comp2-t1"] = {
    ]
   }
  ],
- "pages": 10
+ "pages": 9
 };

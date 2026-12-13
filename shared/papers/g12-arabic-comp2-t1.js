@@ -13,6 +13,7 @@ window.PAPERS["g12-arabic-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 70,
+  pages: 14,
  "sections": [
   {
    "title": "الوحدة 1 — المحور الأول: أبو الطيب المتنبي",

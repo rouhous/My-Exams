@@ -15,7 +15,7 @@ window.PAPERS['g12-islamic-trial1-t1'] = {
  "timeAr": "ثلاث ساعات",
  "timeMinutes": 180,
  "totalMarks": 70,
- "pages": 10,
+ "pages": 11,
  "keepOptionOrder": true,
  "sections": [
   {

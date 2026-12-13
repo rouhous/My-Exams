@@ -13,6 +13,7 @@ window.PAPERS["g7-social-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
+  pages: 8,
  "sections": [
   {
    "title": "الوحدة 1 —",

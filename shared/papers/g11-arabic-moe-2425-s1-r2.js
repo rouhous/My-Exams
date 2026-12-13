@@ -11,7 +11,7 @@ window.PAPERS["g11-arabic-moe-2425-s1-r2"] = {
   "totalMarks": 60,
   "timeMinutes": 180,
   "timeAr": "ثلاث ساعات",
-  "pages": 10,
+  "pages": 13,
   "sections": [
     {
       "title": "أولًا: المطالعة: السؤال الأول:",

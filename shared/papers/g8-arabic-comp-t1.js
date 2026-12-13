@@ -13,7 +13,7 @@ window.PAPERS["g8-arabic-comp-t1"] = {
  "totalMarks": 40,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 6,
+ "pages": 7,
  "sections": [
   {
    "title": "أولاً: النصوص القرائية",

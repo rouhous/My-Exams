@@ -14,7 +14,7 @@ window.PAPERS["g9-phys-trial1-t1"] = {
   "totalMarks": 40,
   "timeMinutes": 90,
   "timeAr": "ساعة ونصف",
-  "pages": 11,
+  "pages": 12,
   "sections": [
     {
       "title": "أجب عن جميع الأسئلة الآتية",

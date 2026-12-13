@@ -13,6 +13,7 @@ window.PAPERS["g8-arabic-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
+  pages: 9,
  "sections": [
   {
    "title": "الوحدة undefined — الوحدة الأولى: مهاراتي في القراءة",

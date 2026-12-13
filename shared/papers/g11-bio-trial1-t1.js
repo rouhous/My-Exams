@@ -16,7 +16,7 @@ window.PAPERS["g11-bio-trial1-t1"] = {
  "totalMarks": 60,
  "timeMinutes": 150,
  "timeAr": "ساعتان ونصف",
- "pages": 11,
+ "pages": 10,
  "sections": [
   {
    "title": "السؤال الأول",

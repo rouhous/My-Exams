@@ -16,7 +16,7 @@ window.PAPERS["g11-social-comp-t1"] = {
  "totalMarks": 60,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 9,
+ "pages": 8,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",

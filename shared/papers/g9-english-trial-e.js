@@ -16,7 +16,7 @@ window.PAPERS["g9-english-trial-e"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 10,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,

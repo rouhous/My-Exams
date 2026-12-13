@@ -13,6 +13,7 @@ window.PAPERS["g12-chem-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 70,
+  pages: 11,
  "sections": [
   {
    "title": "الوحدة 1 — الوحدة الأولى: الاتزان في المحاليل المائية",

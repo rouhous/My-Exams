@@ -14,7 +14,7 @@ window.PAPERS["g11-math-basic-u2-t1"] = {
  "totalMarks": 30,
  "timeMinutes": 60,
  "timeAr": "ساعة واحدة",
- "pages": 5,
+ "pages": 4,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",

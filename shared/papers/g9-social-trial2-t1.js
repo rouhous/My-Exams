@@ -14,7 +14,7 @@ window.PAPERS["g9-social-trial2-t1"] = {
   "totalMarks": 40,
   "timeMinutes": 90,
   "timeAr": "ساعة ونصف",
-  "pages": 9,
+  "pages": 10,
   "sections": [
     {
       "title": "أولاً: الأسئلة الموضوعية",

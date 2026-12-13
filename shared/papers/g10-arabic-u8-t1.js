@@ -13,7 +13,7 @@ window.PAPERS["g10-arabic-u8-t1"] = {
  "totalMarks": 30,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 6,
+ "pages": 5,
  "sections": [
   {
    "title": "أولاً: المطالعة",

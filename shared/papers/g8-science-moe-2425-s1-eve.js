@@ -15,7 +15,7 @@ window.PAPERS["g8-science-moe-2425-s1-eve"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 10,
+ "pages": 12,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-4bc23d99.pdf",
  "pastFile": "zw-g08-2425-s1-4bc23d99.pdf",

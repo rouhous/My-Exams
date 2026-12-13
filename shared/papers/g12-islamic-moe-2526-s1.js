@@ -16,7 +16,7 @@ window.PAPERS['g12-islamic-moe-2526-s1'] = {
  "timeAr": "ثلاث ساعات",
  "timeMinutes": 180,
  "totalMarks": 70,
- "pages": 11,
+ "pages": 12,
  "keepOptionOrder": true,
  "sections": [
   {

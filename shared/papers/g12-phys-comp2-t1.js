@@ -13,6 +13,7 @@ window.PAPERS["g12-phys-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 70,
+  pages: 13,
  "sections": [
   {
    "title": "الوحدة 1 —",

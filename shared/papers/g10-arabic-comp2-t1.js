@@ -13,6 +13,7 @@ window.PAPERS["g10-arabic-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
+  pages: 13,
  "sections": [
   {
    "title": "الوحدة undefined — الوحدة الأولى: الوطن",

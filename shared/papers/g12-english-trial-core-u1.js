@@ -16,7 +16,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,

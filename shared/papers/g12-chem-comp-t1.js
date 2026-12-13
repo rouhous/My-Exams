@@ -18,7 +18,7 @@ window.PAPERS["g12-chem-comp-t1"] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 9,
+ "pages": 8,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",

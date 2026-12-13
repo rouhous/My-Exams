@@ -13,6 +13,7 @@ window.PAPERS["g12-math-basic-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 70,
+  pages: 9,
  "sections": [
   {
    "title": "الوحدة 1 — الوحدة الأولى: الأسس واللوغاريتمات الطبيعية",

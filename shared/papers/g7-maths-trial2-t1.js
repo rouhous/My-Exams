@@ -12,6 +12,7 @@ window.PAPERS["g7-maths-trial2-t1"] = {
  "h1": "اختبار مادة الرياضيات للصف السابع",
  "scope": "اختبار تجريبي (٢)",
  "totalMarks": 40,
+  pages: 8,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "sections": [

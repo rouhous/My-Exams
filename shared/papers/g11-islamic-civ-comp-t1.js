@@ -14,7 +14,7 @@ window.PAPERS["g11-islamic-civ-comp-t1"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 7,
+ "pages": 6,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",

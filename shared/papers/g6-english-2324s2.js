@@ -20,7 +20,7 @@ window.PAPERS['g6-english-2324s2'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 10,
+ "pages": 16,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g06-2324-s1-5b295620.pdf",

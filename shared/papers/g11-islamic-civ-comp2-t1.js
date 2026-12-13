@@ -13,6 +13,7 @@ window.PAPERS["g11-islamic-civ-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
+  pages: 7,
  "sections": [
   {
    "title": "الوحدة 1 —",

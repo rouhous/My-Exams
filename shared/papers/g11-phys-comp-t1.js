@@ -13,7 +13,7 @@ window.PAPERS["g11-phys-comp-t1"] = {
  "totalMarks": 60,
  "timeMinutes": 150,
  "timeAr": "ساعتان ونصف",
- "pages": 7,
+ "pages": 6,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",

@@ -13,6 +13,7 @@ window.PAPERS["g10-islamic-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
+  pages: 12,
  "sections": [
   {
    "title": "الوحدة 1 — الوحدة الأولى",

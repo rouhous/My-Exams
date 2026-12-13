@@ -17,6 +17,7 @@ window.PAPERS["g6-science-moe-2425-s2a"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
+  pages: 9,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",

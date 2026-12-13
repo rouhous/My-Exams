@@ -13,6 +13,7 @@ window.PAPERS["g11-env-comp2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
+  pages: 10,
  "sections": [
   {
    "title": "الوحدة 1 —",

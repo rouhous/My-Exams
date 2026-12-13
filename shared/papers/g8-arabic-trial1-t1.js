@@ -16,7 +16,7 @@ window.PAPERS["g8-arabic-trial1-t1"] = {
  "totalMarks": 40,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 6,
+ "pages": 7,
  "sections": [
   {
    "title": "أولاً: النصوص القرائية",

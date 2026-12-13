@@ -14,7 +14,7 @@ window.PAPERS['g9-islamic-trial2-t1'] = {
  "totalMarks": 40,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 5,
+ "pages": 8,
  "sections": [
   {
    "title": "السؤال الأول",

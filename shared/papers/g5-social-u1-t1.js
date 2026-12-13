@@ -14,7 +14,7 @@ window.PAPERS["g5-social-u1-t1"] = {
  "totalMarks": 15,
  "timeMinutes": 40,
  "timeAr": "أربعون دقيقة",
- "pages": 5,
+ "pages": 4,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",
