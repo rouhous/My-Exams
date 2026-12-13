@@ -362,7 +362,9 @@
       '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total) + '</td><td></td><td colspan="2"></td></tr>') +
       '</tbody></table></div>';
 
-    var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + ' - ' + (P.round || 'الدور الأول') + ' - العام الدراسي ' + year + 'م';
+    /* الدور في التذييل من الورقة نفسها: P.round أو ما استُخرج من النطاق، لا قيمة ثابتة. */
+    var footRound = P.round || rnd || '';
+    var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + (footRound ? ' - ' + footRound : '') + ' - العام الدراسي ' + year + 'م';
     app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + body + '<div class="psum" id="psum"></div>' +
       '<div class="pfoot" aria-hidden="true">' + esc(footLine) + '</div></div>' +
       '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
