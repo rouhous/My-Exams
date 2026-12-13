@@ -168,14 +168,23 @@
     function mcqHtml(it, key, m) {
       var out = '';
       function optionLabel(i) { return it.optionLabels && it.optionLabels[i] != null ? esc(it.optionLabels[i]) : letterAt(P, i); }
+      function rawLabel(i) { return it.optionLabels && it.optionLabels[i] != null ? String(it.optionLabels[i]) : String(letterAt(P, i)); }
+      /* بعض الأوراق تحمل حرف البديل داخل نصّه («أ- رجب») وبعضها لا؛ نحذفه فقط إن طابق حرف البديل نفسه. */
+      function optBody(t, i) {
+        var s = String(t == null ? '' : t);
+        var lab = rawLabel(i).trim();
+        var m = s.match(/^\s*([^\s\-\u2013\u2014.)]{1,3})\s*[-\u2013\u2014.)]\s*/);
+        if (m && m[1] === lab) s = s.slice(m[0].length);
+        return s;
+      }
       out += '<div class="popts"' + (isLatinText(it.o[0]) ? ' dir="ltr"' : '') + '>';
       it.o.forEach(function (t, oi) {
-        out += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span>' + under(t) + '</span></label>';
+        out += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span>' + under(optBody(t, oi)) + '</span></label>';
       });
       out += '</div><div class="fb" data-fb="' + key + '"></div>';
       if (it.a != null && it.o && it.o[it.a] != null) {
         var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
-        var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + esc(it.o[x]); }).join(' / ') + '</p>' : '';
+        var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(it.o[x], x)); }).join(' / ') + '</p>' : '';
         out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li>' + (it.keyNote ? '<li class="note">' + esc(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
       }
       return out;
