@@ -381,3 +381,8 @@ body.pp{background:#e8eeec;margin:0}
 .pp .mpbox.bad{border-color:#b3261e;background:rgba(179,38,30,.12)}
 .pp .mphint{text-align:center;color:#6b7f7e;font-size:.9em;margin:2px 0 8px}
 @media print{.pp .mphint{display:none}.pp .mppin{border-color:#000}}
+
+/* تسجيل الاستماع داخل القسم (paper.js: sec.audio) — لا يُطبع */
+.pp .paudio{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:10px auto 12px;padding:10px 12px;max-width:640px;border:1px solid #cfdedd;border-radius:10px;background:#f4faf9}
+.pp .paudio audio{width:100%;max-width:520px}
+.pp .palab{font-size:12.5px;color:#0f4c55}

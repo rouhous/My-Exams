@@ -12,6 +12,7 @@ window.PAPERS['g6-english-2526-s1'] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٥/٢٠٢٦ — الفصل الأول (الدور الأول، الفترة الصباحية)",
+ "badge": "(ورقة وزارة سابقة)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE SIX",
  "scope": "Semester One — First Session (Morning) 2025/2026",
  "year": "٢٠٢٥/٢٠٢٦",

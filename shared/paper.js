@@ -10,6 +10,13 @@
   'use strict';
   var AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
   var LETTERS = ['أ', 'ب', 'ج', 'د', 'هـ'];
+  var LATIN = 'ABCDEFGH';
+  /* حروف الخيارات: عربية للورق العربي، ولاتينية للورق الإنجليزي (P.lang === 'en').
+     وإذا زاد عدد الخيارات على الحروف المعروفة يظهر رقم الخيار بدل كلمة undefined. */
+  function letterAt(P, i) {
+    if (P && P.lang === 'en') return LATIN.charAt(i) || String(i + 1);
+    return LETTERS[i] || String(i + 1);
+  }
   /* زر الرجوع: يرجع إلى الصفحة التي جاء منها الطالب إن كانت من الموقع،
      وإلا إلى صفحة الوحدة ثم صفحة الصف، فالصفحة الرئيسية. */
   function paperBackHref(P) {
@@ -102,6 +109,12 @@
       if (t.note) h += '<p class="ptn">' + esc(t.note) + '</p>';
       return h + '</div>';
     }
+    function audioHtml(a) {
+      var src = typeof a === 'string' ? a : a.src;
+      var label = (typeof a === 'object' && a.label) || 'تسجيل الاستماع';
+      return '<div class="paudio noprint"><audio controls preload="metadata" src="./' + esc(src) + '"></audio>' +
+        '<span class="palab">' + esc(label) + '</span></div>';
+    }
     function marks(it) { return it.parts ? it.parts.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
     function areaHtml(k, lines) {
       var n = Math.max(2, lines);
@@ -142,6 +155,7 @@
       body += '<div class="sect"><h2><span>' + esc(sec.title) + '</span><span class="sm">' + toAr(secM) + ' درجة</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
+      if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
       sec.items.forEach(function (it) {
         num++;
         allItems.push(it);
@@ -162,11 +176,11 @@
         } else if (kind === 'mcq') {
           body += '<div class="popts">';
           it.o.forEach(function (t, oi) {
-            body += '<label class="popt" data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span><span class="ol">' + LETTERS[oi] + '.</span><span>' + esc(t) + '</span></label>';
+            body += '<label class="popt" data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span><span class="ol">' + letterAt(P, oi) + '.</span><span>' + esc(t) + '</span></label>';
           });
           body += '</div><div class="fb" data-fb="' + key + '"></div>';
           if (it.a != null && it.o && it.o[it.a] != null) {
-            body += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + toAr(m) + ']</small></h4><ul><li><span class="mp">' + LETTERS[it.a] + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li></ul></div>';
+            body += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + toAr(m) + ']</small></h4><ul><li><span class="mp">' + letterAt(P, it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li></ul></div>';
           }
         } else if (kind === 'table') {
           body += '<table class="ptab"><thead><tr>' + it.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>';
@@ -214,7 +228,7 @@
     var year = P.year || '٢٠٢٦/٢٠٢٧';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
-      '<h1>' + esc(P.h1 || 'اختبار') + ' <span class="trial">(تجريبي)</span></h1>' +
+      '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
       '<p class="cvline">' + esc(P.termAr || '') + ' – الدور الأول</p>' +
       '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
       (P.scope ? '<p class="cvscope">' + esc(P.scope) + '</p>' : '') +
