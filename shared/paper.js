@@ -219,6 +219,8 @@
     var cvFlat = false;
     var secMeta = [];
     P.sections.forEach(function (sec, si) {
+      /* قسم بلا مفردات لا يُطبع: عنوان فارغ ودرجة صفر تشوّه الورقة. */
+      if (!sec.items || !sec.items.length) return;
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
       secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
       var secEn = isLatinText(sec.title);
