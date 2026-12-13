@@ -23,8 +23,8 @@
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
 <main class="om-content"><div class="c" style="padding:0"><div id="app"><div id="grade-first" style="padding:14px 4px;color:#0f4c55"><div style="display:grid;gap:10px;grid-template-columns:1fr 1fr"><a class="lp-row" id="gt1" href="./index.html" style="display:block;text-align:center;text-decoration:none;padding:16px 10px;background:#fff;border:1px solid #dfe6e6;border-radius:14px;font-weight:800;color:#0f4c55">الفصل الأول</a><a class="lp-row" id="gt2" href="./index.html" style="display:block;text-align:center;text-decoration:none;padding:16px 10px;background:#fff;border:1px solid #dfe6e6;border-radius:14px;font-weight:800;color:#0f4c55">الفصل الثاني</a></div></div></div></div></main><script>(function(){var g=+((new URLSearchParams(location.search)).get("grade"))||0;if(!g)return;var a=document.getElementById("gt1"),b=document.getElementById("gt2");if(a)a.href="./term.html?grade="+g+"&term=1";if(b)b.href="./term.html?grade="+g+"&term=2"})();</script>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
-<script src="./shared/zaw.js"></script>
-<script src="./shared/zsubjects.js"></script>
+<script src="./shared/zaw.js?v=2"></script>
+<script src="./shared/zsubjects.js?v=2"></script>
 <script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';var M={5:'./grades5-6/index.html',6:'./grades5-6/index.html',7:'./grades7-8/index.html',8:'./grades7-8/index.html',9:'./grade9/index.html',10:'./grade10/index.html',11:'./grade-skills.html?grade=11',12:'./grade12-skills.html'};return M[g]||''}
 var g=+Q('grade');if(!GN[g])location.replace('./index.html');
 
@@ -59,8 +59,9 @@ if(g>=5&&g<=12){
 else{
 /* ---------- grades 7 to 12: unchanged ---------- */
 document.querySelector('.om-hero h1').textContent=GN[g]||'';document.querySelector('.om-hero p').textContent='اختر المادة';document.title=(GN[g]||'')+' | جاهز للاختبارات';
-var subs=[];ZAW.forEach(function(r){if(r[0]===g&&subs.indexOf(r[3])<0)subs.push(r[3])});
-if(typeof ZSUBJ!=='undefined'&&ZSUBJ[g])ZSUBJ[g].forEach(function(n){if(subs.indexOf(n)<0)subs.push(n)});
+var subs=[];if(typeof ZSUBJ!=='undefined'&&ZSUBJ[g])subs=ZSUBJ[g].slice();
+var EXTRA7={};
+(EXTRA7[g]||[]).forEach(function(s){if(subs.indexOf(s)<0&&Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===g&&r[3]===s;}))subs.push(s)});
 if(subs.indexOf('اللغة الإنجليزية')<0)subs.push('اللغة الإنجليزية');
 subs.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar')});
 document.getElementById('app').innerHTML='<h2>المواد</h2><div class="cg">'+subs.map(function(n){var hp=ZAW.some(function(r){return r[0]===g&&r[3]===n});var lab=trainURL(n,g)?'تدريب · اختبارات سابقة':(hp?'اختبارات سابقة':'دروس ومراجعة');var hd=(typeof ZSUBJ!=='undefined'&&ZSUBJ[g]&&ZSUBJ[g].indexOf(n)>=0);var tu=trainURL(n,g);return '<a class="row live" style="text-decoration:none;color:inherit" href="'+((!hd&&tu)?tu:'./subject.html?grade='+g+'&subject='+encodeURIComponent(n))+'"><div class="ic">▤</div><div><b>'+esc(n)+'</b><small>'+lab+'</small></div></a>'}).join('')+'</div>';

@@ -163,7 +163,6 @@
  function gradeSubjects(grade,LP){
   var list=[];
   if(grade>=7){
-   if(Array.isArray(window.ZAW))window.ZAW.forEach(function(r){if(+r[0]===grade&&list.indexOf(r[3])<0)list.push(r[3]);});
    if(window.ZSUBJ&&window.ZSUBJ[grade])window.ZSUBJ[grade].forEach(function(n){if(list.indexOf(n)<0)list.push(n);});
    if(list.indexOf('اللغة الإنجليزية')<0)list.push('اللغة الإنجليزية');
    list.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar');});
@@ -184,8 +183,8 @@
   if(top){top.className='concept-header';top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';}
   var hero=document.querySelector('.om-hero');if(hero)hero.remove();
   var _term=(new URLSearchParams(location.search)).get('term')==='2'?'2':'1';
-  var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,_term);return u1.length>0||sub==='اللغة الإنجليزية';});
-  var EXTRA_SUBJECTS={12:['اللغة الفرنسية','الفنون التشكيلية','المهارات الموسيقية','الرياضة المدرسية (ذكور)']};
+  var subjects=gradeSubjects(grade,LP).filter(function(sub){var u1=LP.unitsOf(grade,sub,_term);var hasPapers=Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===grade&&r[3]===sub;});return u1.length>0||sub==='اللغة الإنجليزية'||hasPapers;});
+  var EXTRA_SUBJECTS={};
   var _extraSubs=(EXTRA_SUBJECTS[grade]||[]).filter(function(s){return Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===grade&&r[3]===s&&String(r[2])===_term;});});
  var T1=LP.termTotals(grade,'1'),T2=LP.termTotals(grade,'2');
   var totalUnits=0,totalLessons=0;subjects.forEach(function(sub){['1','2'].forEach(function(t){var us=LP.unitsOf(grade,sub,t);totalUnits+=us.length;us.forEach(function(u){totalLessons+=lessonsFor(u).length;});});});
