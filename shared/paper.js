@@ -103,7 +103,7 @@
     try { var raw = localStorage.getItem(SKEY); if (raw) { var o = JSON.parse(raw); for (var k in o) state[k] = o[k]; } } catch (e) { }
     function save() { try { localStorage.setItem(SKEY, JSON.stringify(state)); } catch (e) { } }
 
-    var figs = {}, figN = 0, num = 0, meta = [], total = 0, allItems = [];
+    var figs = {}, figN = 0, num = 0, meta = [], total = 0, teacherMarks = 0, allItems = [];
 
     /* بعض الأوراق تكتب «الشكل (٣): …» في تعليق الصورة، والمحرّك يضيف البادئة بنفسه:
        نحذف البادئة من التعليق فقط إن كانت موجودة، ويبقى المحرّك هو من يطبعها دائمًا. */
@@ -222,15 +222,17 @@
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
       secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
       var secEn = isLatinText(sec.title);
+      var tmSec = !!sec.teacherMarked;
       body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
+      if (tmSec && sec.teacherNote) body += '<p class="ins tnote">' + esc(sec.teacherNote) + '</p>';
       sec.items.forEach(function (it) {
         num++;
         allItems.push(it);
         var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
-        total += m;
+        if (tmSec) teacherMarks += m; else total += m;
         var rec = { key: key, kind: kind, m: m, a: it.a, accept: it.accept, si: si, points: [] };
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
@@ -296,7 +298,7 @@
           }
         }
         body += '</div></div>';
-        meta.push(rec);
+        if (!tmSec) meta.push(rec);
       });
       body += '</div>';
     });
@@ -395,7 +397,7 @@
       '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(Math.max(1, P.pages - 1)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
       '<li>الإجابة في هذا الاختبار نفسه</li>' +
-      '<li>الدرجة الكلية للامتحان: ' + toAr(total) + ' درجة</li>' +
+      '<li>الدرجة الكلية للامتحان: ' + toAr(total + teacherMarks) + ' درجة</li>' +
       '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
       '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
       '<div class="' + ((cvFlat && cvN > 34) ? 'cvwrap-2col' : '') + '"><table class="cvmarks' + cvCls + '"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
@@ -403,9 +405,9 @@
         : P.archiveCover ? '<th rowspan="2">السؤال</th><th rowspan="2">الفرع</th><th colspan="2">الدرجة</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>بالأرقام</th><th>بالحروف</th><th>المصحح الأول</th><th>المصحح الثاني</th>'
         : '<th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>اسم المصحح</th><th>اسم المراجع</th>') + '</tr></thead><tbody>' + cvRows +
       (P.archiveCover ? '<tr class="sum"><td></td><td>المجموع</td><td></td><td rowspan="2"></td><td>جمعه</td><td>مراجعة الجمع</td></tr>' +
-        '<tr class="sum"><td></td><td>المجموع الكلي</td><td>' + dg(total) + '</td><td></td><td></td></tr>' :
+        '<tr class="sum"><td></td><td>المجموع الكلي</td><td>' + dg(total + teacherMarks) + '</td><td></td><td></td></tr>' :
       '<tr class="sum"><td>' + (EN ? 'Check total' : 'مراجعة الجمع') + '</td><td></td><td></td><td colspan="2"></td></tr>' +
-      '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total) + '</td><td></td><td colspan="2"></td></tr>') +
+      '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total + teacherMarks) + '</td><td></td><td colspan="2"></td></tr>') +
       '</tbody></table></div></div>';
 
     /* الدور في التذييل من الورقة نفسها: P.round أو ما استُخرج من النطاق، لا قيمة ثابتة. */
@@ -415,9 +417,9 @@
     var keyBanner = P.keyBanner ? '<div class="kbn" style="border:2px solid #b00020;background:#fff5f5;color:#7a0016;padding:10px 12px;margin:10px 0 14px;border-radius:8px;font-weight:700;line-height:1.8">' + esc(P.keyBanner) + '</div>' : '';
     app.innerHTML = '<div class="sheet"><div class="pwatermark">Mr. Houssem Rouatbi</div>' + cover + keyBanner + body + '<div class="psum" id="psum"></div>' +
       '<div class="pfoot" aria-hidden="true">' + esc(footLine) + '</div></div>' +
-      '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total) + '.</p>';
+      '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total + teacherMarks) + '.</p>';
 
-    if (P.totalMarks && P.totalMarks !== total) console.warn('paper total mismatch', P.totalMarks, total);
+    if (P.totalMarks && P.totalMarks !== total + teacherMarks) console.warn('paper total mismatch', P.totalMarks, total + teacherMarks);
 
     bar.innerHTML = '<div class="pscore" id="psc"></div><div class="prow">' +
       '<button id="pgo" class="gold">صحّح</button>' +
@@ -455,7 +457,7 @@
         }
       });
       var box = document.getElementById('psc');
-      if (box) box.innerHTML = 'الدرجة: ' + toAr(earned) + ' من ' + toAr(total) + '<small>أجبت ' + toAr(answered) + ' من ' + toAr(meta.length) + ' مفردة</small>';
+      if (box) box.innerHTML = 'الدرجة: ' + toAr(earned) + ' من ' + toAr(total) + '<small>أجبت ' + toAr(answered) + ' من ' + toAr(meta.length) + ' مفردة</small>' + (teacherMarks ? '<small class="tnote">' + toAr(teacherMarks) + ' درجة يصحّحها المعلم خارج هذه الدرجة</small>' : '');
       var sum = document.getElementById('psum');
       if (sum) {
         if (!state.done) { sum.className = 'psum'; sum.innerHTML = ''; }
