@@ -151,12 +151,15 @@
       return h;
     }
 
+    var EN = isLatinText(P.h1 || '') || /الإنجليزية/.test(P.subject || '');
+    function dg(n) { return EN ? String(n) : toAr(n); }
     var body = '';
     var secMeta = [];
     P.sections.forEach(function (sec, si) {
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
       secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
-      body += '<div class="sect"><h2><span>' + esc(sec.title) + '</span><span class="sm">' + toAr(secM) + ' درجة</span></h2>';
+      var secEn = isLatinText(sec.title);
+      body += '<div class="sect"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
@@ -221,11 +224,12 @@
     var cvRows = '';
     secMeta.forEach(function (s) {
       if (s.allMcq) {
-        cvRows += '<tr class="sec"><td>' + esc(s.title) + ' <span class="cr">(' + toAr(s.first) + ' ـ ' + toAr(s.last) + ')</span></td><td>' + toAr(s.m) + '</td><td></td><td></td><td></td></tr>';
+        var rng = /[0-9\u0660-\u0669]/.test(s.title) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
+        cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
       } else {
         cvRows += '<tr class="sec"><td colspan="5">' + esc(s.title) + '</td></tr>';
         for (var n = s.first; n <= s.last; n++) {
-          cvRows += '<tr><td>' + toAr(n) + '</td><td>' + toAr(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
+          cvRows += '<tr><td>' + dg(n) + '</td><td>' + dg(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
         }
       }
     });
@@ -243,10 +247,11 @@
       '<li>الدرجة الكلية للامتحان: ' + toAr(total) + ' درجة</li>' +
       '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
       '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
-      '<table class="cvmarks"><thead><tr><th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr>' +
-      '<tr><th>اسم المصحح</th><th>اسم المراجع</th></tr></thead><tbody>' + cvRows +
-      '<tr class="sum"><td>مراجعة الجمع</td><td></td><td></td><td colspan="2"></td></tr>' +
-      '<tr class="sum"><td>المجموع الكلي</td><td>' + toAr(total) + '</td><td></td><td colspan="2"></td></tr>' +
+      '<table class="cvmarks"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
+        ? '<th rowspan="2">Question</th><th rowspan="2">Marks<br>in figures</th><th rowspan="2">In words</th><th colspan="2">Signature</th></tr><tr><th>Examiner</th><th>Reviewer</th>'
+        : '<th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>اسم المصحح</th><th>اسم المراجع</th>') + '</tr></thead><tbody>' + cvRows +
+      '<tr class="sum"><td>' + (EN ? 'Check total' : 'مراجعة الجمع') + '</td><td></td><td></td><td colspan="2"></td></tr>' +
+      '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total) + '</td><td></td><td colspan="2"></td></tr>' +
       '</tbody></table></div>';
 
     var footLine = 'المادة: ' + (P.subject || '') + ' - ' + (P.gradeAr || '') + ' - ' + (P.termAr || '') + ' - الدور الأول - العام الدراسي ' + year + 'م';
