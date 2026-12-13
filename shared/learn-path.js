@@ -128,7 +128,7 @@
     return ids;
   }
 
-  function cacheKey(g, term) { return 'LP_PAPERS_V2:' + g + ':' + term; }
+  function cacheKey(g, term) { return 'LP_PAPERS_V3:' + g + ':' + term; }
   function readCache(g, term) {
     try { return JSON.parse(sessionStorage.getItem(cacheKey(g, term)) || '{}') || {}; } catch (e) { return {}; }
   }
@@ -141,7 +141,13 @@
     var timer = setTimeout(function () { if (!done) { done = true; cb(false, true); } }, 7000);
     try {
       fetch('./shared/papers/' + id + '.js', {method: 'HEAD', cache: 'no-store'})
-        .then(function (r) { if (!done) { done = true; clearTimeout(timer); cb(!!(r && r.ok), false); } })
+        .then(function (r) {
+          if (done) return;
+          done = true; clearTimeout(timer);
+          /* الملفات غير الموجودة يردّها الموقع بصفحة HTML بحالة 200، فنتحقّق من نوع المحتوى */
+          var ct = ((r && r.headers && r.headers.get('content-type')) || '').toLowerCase();
+          cb(!!(r && r.ok) && ct.indexOf('javascript') >= 0, false);
+        })
         .catch(function () { if (!done) { done = true; clearTimeout(timer); cb(false, true); } });
     } catch (e) { if (!done) { done = true; clearTimeout(timer); cb(false, true); } }
   }
