@@ -71,7 +71,12 @@
     var timer = setTimeout(function () { fin(false); }, 8000);
     try {
       fetch('./shared/papers/' + id + '.js', { method: 'HEAD', cache: 'no-store' })
-        .then(function (r) { clearTimeout(timer); fin(r && r.ok); })
+        .then(function (r) {
+          clearTimeout(timer);
+          /* الموقع يردّ الملف الغائب بصفحة HTML بحالة 200، فرمز الحالة وحده لا يكفي: نفحص نوع المحتوى. */
+          var ct = ((r && r.headers && r.headers.get('content-type')) || '').toLowerCase();
+          fin(!!(r && r.ok) && ct.indexOf('javascript') >= 0);
+        })
         .catch(function () { clearTimeout(timer); fin(false); });
     } catch (e) { clearTimeout(timer); fin(false); }
   }
