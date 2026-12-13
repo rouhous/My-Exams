@@ -202,13 +202,10 @@
    var skill=/إنجليزية/.test(subject),skillUrl=skill?(grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade):'';
    var href=(!inOfficial&&skillUrl)?skillUrl:'./subject.html?grade='+grade+'&subject='+encodeURIComponent(subject)+'&term='+_term;
    var isEn=subject==='اللغة الإنجليزية';
-   var ENC={5:[4,32],6:[3,24],7:[3,21],8:[3,21],9:[3,21],10:[4,32],11:[4,0],12:[4,0]};var _en=ENC[grade]||[0,0];var enLabel=_en[0]?(LP.ar(_en[0])+' '+LP.units(_en[0])+(_en[1]?(' · '+LP.ar(_en[1])+' تدريبًا'):' · مساران: أساسي واختياري')):'';var label=isEn?(enLabel||'تدريب · مراجعة · اختبارات سابقة'):((hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'');
+   var ENC={5:[4,32],6:[3,24],7:[3,21],8:[3,21],9:[3,21],10:[4,32],11:[4,0],12:[4,0]};var _en=ENC[grade]||[0,0];var enLabel=_en[0]?(LP.ar(_en[0])+' '+LP.units(_en[0])+(_en[1]?(' · '+LP.ar(_en[1])+' تدريبًا'):' · مساران: أساسي واختياري')):'';var stdLabel=(hasUnits&&lessonTotal>0)?(String(allUnits.length)+' '+LP.units(allUnits.length)+' · '+String(lessonTotal)+' '+LP.lessons(lessonTotal)):'';var label=isEn?(enLabel||stdLabel):stdLabel;
    var src=subjectImageFor(grade,subject,allUnits,_term);
    var visual=src?img(src,'concept-subject-image'):placeholder((subject||'').trim().charAt(0)||'•','concept-subject-image');
    var chips='';
-   if(isEn){var tr=grade===12?'./grade12-skills.html':'./grade-skills.html?grade='+grade;
-    var rev=(grade>=5&&grade<=12)?('./revision/g'+grade+'.html?s='+encodeURIComponent(subject)+'&t='+_term):'';
-    chips='<div class="en-chips"><a href="'+tr+'">تدريب</a>'+(rev?'<a href="'+rev+'">مراجعة</a>':'<span class="soon">مراجعة · قيد الإعداد</span>')+'<a href="./past-exams.html#p/'+grade+'///'+encodeURIComponent(subject)+'">اختبارات سابقة</a></div>';}
    o+='<article class="concept-subject-card'+(chips?' has-chips':'')+'" id="subject-'+si+'"><a class="concept-subject-head" href="'+href+'">'+visual+'<div class="concept-subject-title"><strong>'+esc(LP,subject)+'</strong>'+(label?'<small>'+esc(LP,label)+'</small>':'')+'</div><span class="concept-subject-open" aria-hidden="true">↗</span></a>'+chips+'</article>';
   });
   _extraSubs.forEach(function(subject,ei){

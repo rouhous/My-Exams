@@ -49,7 +49,7 @@ if(g>=5&&g<=12){
  /* the unit data has to be in place before the counts are read: zunits.js announces when its files have run */
  /* Draw once, and only when the grade's unit data is complete. */
  var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
- loadScripts(['./shared/papers-index.js','./shared/learn-path.js?v=4','./shared/jahez-grade-preview.js?v=8'],function(){
+ loadScripts(['./shared/papers-index.js','./shared/learn-path.js?v=4','./shared/jahez-grade-preview.js?v=9'],function(){
   window.addEventListener('zunits-ready',done);
   var waited=0;var iv=setInterval(function(){waited+=120;if((typeof ZUNITS!=='undefined'&&ZUNITS&&Object.keys(ZUNITS).length)||waited>20000){clearInterval(iv);done()}},120);
   window.MX_ZIDX=1;
