@@ -27,7 +27,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script src="./shared/zsum.js?v=2"></script>
 <script data-zidx="1" src="./shared/zunits.js"></script>
-<script src="./shared/papers-index.js?v=7"></script>
+<script src="./shared/papers-index.js?v=8"></script>
 <script src="./shared/papers-manifest.js?v=1"></script>
 <script src="./shared/zpast.js"></script>
 <script src="./shared/subjimg.js?v=1"></script>
@@ -114,7 +114,7 @@ function groupsHTML(term,opt){
  o+=grp('تدريب');
  o+=units.length?row('#t'+term+'/train','✎','وحدات','أسئلة قصيرة على كل وحدة من وحدات '+esc(n)):pend('✎','وحدات','لم تُنشر وحدات هذه المادة بعد');
  o+=(hasComp||hasT)?row(zbase+'&unit=comp','∑','شاملة','أسئلة شاملة على الفصل كاملًا'):pend('∑','شاملة','لا توجد أسئلة شاملة منشورة لهذا الفصل بعد');
- o+=grp('مراجعة');
+ o+=grp('مراجعة');var rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';if(rvp){o+=row(PapersIndex.url(rvp),'\uD83D\uDCC4','\u0645\u0631\u0627\u062c\u0639\u0629 \u2014 \u0648\u0631\u0642\u0629 \u0628\u0627\u0644\u0634\u0643\u0644 \u0627\u0644\u0648\u0632\u0627\u0631\u064A','\u0645\u0631\u0627\u062c\u0639\u0629 \u0634\u0627\u0645\u0644\u0629 \u0628\u0646\u0645\u0637 \u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0648\u0632\u0627\u0631\u0629\u060c \u0645\u0639 \u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0625\u062c\u0627\u0628\u0629').replace('<a class="row live"','<a data-paper="'+rvp+'" style="display:none" class="row live"');paps.push(rvp)}
  o+=units.length?row('#t'+term+'/rev','↻','وحدات','ملخص كل وحدة ودروسها'):pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
  o+=units.length?row('./summaries.html?grade='+g+'&subject='+enc,'📘','دروس','ملخصات الدروس في صفحة واحدة'):pend('📘','دروس','لا ملخصات دروس منشورة بعد');
  o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));

@@ -87,6 +87,15 @@
     return 'g' + gr + '-' + alt + '-comp-t' + t;
   }
 
+  /* ورقة المراجعة بالشكل الوزاري: <grade>-<slug>-rev-t<term>. */
+  function revIdFor(grade, subject, term) {
+    var s = slug(subject);
+    var gr = parseInt(grade, 10);
+    if (!s || !gr) return '';
+    var t = (String(term) === '2') ? '2' : '1';
+    return 'g' + gr + '-' + s + '-rev-t' + t;
+  }
+
   function trialId(grade, subject, n, term) {
     var s = slug(subject);
     if (!s) return '';
@@ -126,5 +135,5 @@
     return './paper.html?paper=' + encodeURIComponent(id);
   }
 
-  window.PapersIndex = { slug: slug, idFor: idFor, shortIdFor: shortIdFor, shortCompIdFor: shortCompIdFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
+  window.PapersIndex = { slug: slug, idFor: idFor, shortIdFor: shortIdFor, shortCompIdFor: shortCompIdFor, revIdFor: revIdFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
 })();
