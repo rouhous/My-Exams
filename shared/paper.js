@@ -239,8 +239,10 @@
         }
       }
     });
-    var scTxt = String(P.scope || '');
+    var scTxt = String(P.scope || '') + ' ' + String(P.paperLabel || '');
     var rnd = (scTxt.match(/الدور (?:الأول|الثاني)/) || [''])[0];
+    if (!rnd && /second session/i.test(scTxt)) rnd = 'الدور الثاني';
+    if (!rnd && /first session/i.test(scTxt)) rnd = 'الدور الأول';
     var per = (scTxt.match(/الفترة (?:الصباحية|المسائية)/) || [''])[0];
     var coverSession = P.session || [rnd, per].filter(Boolean).join(' — ');
     var year = P.year || '٢٠٢٦/٢٠٢٧';
