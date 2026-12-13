@@ -247,7 +247,8 @@ window.PAPERS["g10-social-drill-u2-t1"] = {
         }
        ]
       }
-     ]
+     ],
+     "m": 5
     }
    ]
   }
