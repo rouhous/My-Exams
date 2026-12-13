@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 160" width="760" height="160" font-family="Noto Naskh Arabic, Amiri, serif" direction="rtl">
+<style>text{fill:#000} .ln{fill:none;stroke:#000;stroke-width:2.2} .th{fill:#fff;stroke:#000;stroke-width:2.6}</style>
+<rect x="1" y="1" width="758" height="158" fill="#fff" stroke="none"/>
+<rect class="th" x="540" y="52" width="200" height="76" rx="14" ry="14"/>
+<text x="640" y="98" font-size="23" text-anchor="middle">الثورة الصناعية</text>
+<rect class="th" x="270" y="52" width="210" height="76" rx="14" ry="14"/>
+<text x="375" y="86" font-size="21" text-anchor="middle">تغيير في سلوك</text>
+<text x="375" y="114" font-size="21" text-anchor="middle">الجيل الجديد</text>
+<rect class="th" x="20" y="52" width="190" height="76" rx="14" ry="14"/>
+<text x="115" y="98" font-size="23" text-anchor="middle">فقدان الهوية</text>
+<line class="ln" x1="540" y1="90" x2="510" y2="90"/>
+<path d="M492,90 l16,-8 l0,16 z" fill="#000"/>
+<text x="516" y="40" font-size="18" text-anchor="middle">التأثير</text>
+<line class="ln" x1="270" y1="90" x2="240" y2="90"/>
+<path d="M222,90 l16,-8 l0,16 z" fill="#000"/>
+<text x="246" y="40" font-size="18" text-anchor="middle">النتيجة</text>
+</svg>
