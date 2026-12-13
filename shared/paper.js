@@ -170,7 +170,13 @@
         total += m;
         var rec = { key: key, kind: kind, m: m, a: it.a, si: si, points: [] };
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
-        body += '<p class="pstem"' + (isLatinText(it.q) ? ' dir="ltr"' : '') + '><span class="qno">' + numText(it.q, num) + ')</span>' + esc(it.q) + '</p>';
+        var qt = String(it.q || '');
+        if (isLatinText(qt)) {
+          /* لا نكرّر رقم السؤال إذا كان مكتوبًا في نص السؤال نفسه */
+          var lead = qt.match(/^\s*\(?\s*(\d+)\s*[\)\.\-:]?\s*/);
+          if (lead && +lead[1] === num) qt = qt.slice(lead[0].length);
+        }
+        body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + numText(qt, num) + ')</span>' + esc(qt) + '</p>';
         if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc); }
 
         if (kind === 'map') {
