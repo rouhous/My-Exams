@@ -40,6 +40,10 @@
     'الجغرافيا والتقنيات الحديثة': 'geotech'
   };
 
+  /* بعض المواد يكتبها وكيل المحتوى بالاسم الطويل (chemistry, physics) بدل المختصر،
+     فنسمح بمعرّف بديل للاختبار القصير للوحدة الواحدة. */
+  var ALT = { chem: 'chemistry', phys: 'physics' };
+
   function slug(subject) {
     return SLUG[String(subject == null ? '' : subject).trim()] || '';
   }
@@ -58,6 +62,19 @@
     return pre + '-u' + u + '-t' + t;
   }
 
+
+  /* معرّف الاختبار القصير للوحدة (١٠ درجات): <grade>-<الاسم الطويل>-u<unit>-t<term>.
+     يرجع '' للمواد التي لا اسم طويل لها. */
+  function shortIdFor(grade, subject, unit, term) {
+    var s = slug(subject);
+    var alt = ALT[s];
+    if (!alt) return '';
+    var gr = parseInt(grade, 10);
+    var u = parseInt(unit, 10);
+    if (!gr || !u) return '';
+    var t = (String(term) === '2') ? '2' : '1';
+    return 'g' + gr + '-' + alt + '-u' + u + '-t' + t;
+  }
 
   function trialId(grade, subject, n, term) {
     var s = slug(subject);
@@ -98,5 +115,5 @@
     return './paper.html?paper=' + encodeURIComponent(id);
   }
 
-  window.PapersIndex = { slug: slug, idFor: idFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
+  window.PapersIndex = { slug: slug, idFor: idFor, shortIdFor: shortIdFor, trialId: trialId, exists: exists, looksLikePaper: looksLikePaper, url: url };
 })();
