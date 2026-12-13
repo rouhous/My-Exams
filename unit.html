@@ -78,7 +78,7 @@
 .ilb{position:absolute;transform:translate(-50%,-50%);background:rgba(15,76,85,.92);color:#fff;font-style:normal;font-weight:700;font-size:10px;line-height:1;padding:4px 6px;border-radius:5px;white-space:nowrap}
 .ilfig figcaption{color:#7a8b8a;font-size:.82em;text-align:center;margin-top:5px;line-height:1.6}
 .ilfig figcaption span{display:block}
-</style>
+.mkw .mkitem{border:1px solid #e6eceb;border-radius:12px;padding:10px 12px;margin:8px 0;background:#fff}.mkw .mkbad{color:#8e1c1c;font-size:.95em;line-height:1.7}.mkw .mkgood{color:#0f4c55;font-size:.95em;line-height:1.7;margin-top:6px;padding-top:6px;border-top:1px dashed #e6eceb}.mkw .mkbad b,.mkw .mkgood b{font-weight:700}.mkw .mkitem{border:1px solid #e6eceb;border-radius:12px;padding:10px 12px;margin:8px 0;background:#fff}.mkw .mkl{font-weight:700;color:#0f4c55;font-size:.95em;margin-bottom:6px}.mkw .mkbad{color:#8e1c1c;font-size:.95em;line-height:1.7}.mkw .mkgood{color:#0f4c55;font-size:.95em;line-height:1.7;margin-top:6px;padding-top:6px;border-top:1px dashed #e6eceb}.mkw .mkbad b,.mkw .mkgood b{font-weight:700}</style>
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-grade-preview.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-g5-continuity.css?v=2">
@@ -133,7 +133,19 @@ if(g>=5&&g<=12){
  var _ptq=(lunit.tq&&lunit.tq.length);
  var _phr=(g<=6)?('./practice.html?grade='+g+'&term='+term+'&subject='+encodeURIComponent(n)+'&mode=unit&unit='+lunit.u):(_ptq?('./ztest.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+(term==='2'?'&term=2':'')):('./train.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+(term==='2'?'&term=2':'')));
  o+='<div class="lp-btns one" id="lpbtns"><a class="lp-btn pri" href="'+_phr+'">تدرّب على الوحدة</a></div>';
- o+='<p class="lp-note">هذه الصفحة قائمة دروس وأرقام صفحات فقط. الملخّص والكلمات والخطأ الشائع والأسئلة مكانها صفحة الدرس.</p>';
+ o+='<p class="lp-note">هذه الصفحة قائمة دروس وأرقام صفحات فقط، والأخطاء الشائعة تحتها. الملخّص والكلمات والأسئلة مكانها صفحة الدرس.</p>';
+ /* الأخطاء الشائعة: تُجمع من دروس الوحدة (حقل cm) في قسم واحد هنا. */
+ var MK=[];(lunit.sum||[]).forEach(function(s){if(s.cm)MK.push({l:s.t,m:String(s.cm)})});
+ if(MK.length){
+  o+='<div class="zu mkw"><h3>⚠️ الأخطاء الشائعة</h3><p class="hint">أخطاء يقع فيها الطلبة في دروس هذه الوحدة، والصواب أمام كل واحد منها.</p>';
+  MK.forEach(function(x){
+   var parts=x.m.split('الصحيح أن');
+   var wrong=(parts[0]||'').replace(/^\s*ظنّ أن\s*/,'').replace(/^\s*ظن أن\s*/,'').trim();
+   var right=parts.length>1?('الصحيح أن'+parts.slice(1).join('الصحيح أن')).trim():'';
+   o+='<div class="mkitem"><div class="mkl">'+esc(x.l)+'</div><div class="mkbad"><b>الخطأ:</b> '+esc(wrong)+'</div>'+(right?'<div class="mkgood"><b>الصواب:</b> '+esc(right)+'</div>':'')+'</div>';
+  });
+  o+='</div>';
+ }
  document.getElementById('app').innerHTML=o;
  if(window.PapersIndex){
   var pid=PapersIndex.idFor(g,n,lunit.u,term);
