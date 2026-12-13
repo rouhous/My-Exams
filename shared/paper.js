@@ -233,7 +233,7 @@
         var rng = /[0-9\u0660-\u0669]/.test(s.title) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
         cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
       } else {
-        cvRows += '<tr class="sec"><td colspan="5">' + esc(s.title) + '</td></tr>';
+        cvRows += '<tr class="sec"><td>' + esc(s.title) + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
         for (var n = s.first; n <= s.last; n++) {
           cvRows += '<tr><td>' + dg(n) + '</td><td>' + dg(marks(allItems[n - 1])) + '</td><td></td><td></td><td></td></tr>';
         }
@@ -246,12 +246,32 @@
     var per = (scTxt.match(/الفترة (?:الصباحية|المسائية)/) || [''])[0];
     var coverSession = P.session || [rnd, per].filter(Boolean).join(' — ');
     var year = P.year || '٢٠٢٦/٢٠٢٧';
+    /* لا نكرّر سطر الفصل/الفترة إذا كان سطر النطاق نفسه يحملهما */
+    function dgAscii(s) { return String(s || '').replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); }); }
+    function stripSaid(scope, said) {
+      var out = ' ' + String(scope || '') + ' ';
+      said.slice().sort(function (a, b) { return b.length - a.length; }).forEach(function (s) {
+        var re = String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        out = out.replace(new RegExp(re, 'gi'), ' ');
+      });
+      out = out.replace(/[()\[\]{}]/g, ' ');
+      out = out.replace(/[٠-٩0-9]{4}\s*[\/–\-]\s*[٠-٩0-9]{4}\s*م?/g, ' ');
+      out = out.replace(/(^|\s)م(\s|$)/g, ' ');
+      out = out.replace(/\s+[—–\-،,:;]+\s+/g, ' ');
+      out = out.replace(/(^|\s)[—–\-،,:;\/]+(\s|$)/g, ' ');
+      return out.replace(/\s+/g, ' ').trim();
+    }
+    var saidParts = [P.termAr, P.session, rnd, per, year, dgAscii(year),
+      'Semester One', 'Semester Two', 'Term One', 'Term Two', 'First Session', 'Second Session',
+      'Morning Session', 'Evening Session', 'Morning', 'Evening', 'Session', 'Semester', 'Term']
+      .filter(function (x) { return x && String(x).trim().length > 1; });
+    var scopeExtra = stripSaid(P.scope, saidParts);
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
       '<p class="cvline">' + esc(P.termAr || '') + (coverSession ? ' — ' + esc(coverSession) : '') + '</p>' +
       '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
-      (P.scope ? '<p class="cvscope">' + esc(P.scope) + '</p>' : '') +
+      (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + esc(scopeExtra) + '</p>' : '') +
       '<ul class="cvbul">' +
       '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(Math.max(1, P.pages - 1)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
