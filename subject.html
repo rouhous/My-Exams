@@ -48,7 +48,7 @@ function SUBJLIST(gg){
 }
 
 /* ---------- grades 5 and 6: the subject shows the units of one term (صف ← فصل ← مواد ← وحدة) ---------- */
-if(g===5&&!/إنجليزية/.test(n)){
+if(false&&g===5&&!/إنجليزية/.test(n)){ /* الشكل القديم للصف الخامس أُلغي: الصف الخامس صار مثل بقية الصفوف (أربعة مداخل) */
  document.body.classList.add('lp');
  var term=Q('term')==='2'?'2':'1';
  document.title=n+' · '+LP.termName(term)+' | جاهز للاختبارات';
