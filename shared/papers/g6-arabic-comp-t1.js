@@ -607,5 +607,6 @@ window.PAPERS["g6-arabic-comp-t1"] = {
     }
    ]
   }
- ]
+ ],
+ "badge": "اختبار شامل — الوحدات ١-٣"
 };
