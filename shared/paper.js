@@ -355,8 +355,9 @@
           while (from <= s.last) {
             var to = Math.min(s.last, from + per - 1), gm = 0;
             for (var k = from; k <= to; k++) gm += marks(allItems[k - 1]);
-            var lab = ords[chunk] ? ords[chunk] + (baseTitle ? ': ' + baseTitle : '') : s.title;
-            cvRows += '<tr class="sec"><td>' + esc(lab) + ' <span class="cr">(' + dg(from) + (EN ? '–' : ' ـ ') + dg(to) + ')</span></td><td>' + dg(gm) + '</td><td></td><td></td><td></td></tr>';
+            /* صفوف الغلاف تُسمّى بالنطاق فقط، كما في غلاف الوزارة: «الأسئلة ١ – ٤»، بلا ترتيب وبلا وصف. */
+            var lab = EN ? ('Questions ' + dg(from) + '–' + dg(to)) : ('الأسئلة ' + dg(from) + ' – ' + dg(to));
+            cvRows += '<tr class="sec"><td>' + esc(lab) + '</td><td>' + dg(gm) + '</td><td></td><td></td><td></td></tr>';
             from = to + 1; chunk++;
           }
         } else {
