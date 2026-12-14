@@ -203,6 +203,9 @@ checkPaperMeta();
 /* حارس عرض الرياضيات: √ و∛ و^ إلى عناصر حقيقية. */
 const { checkMathRender } = await import('./check-math-render.mjs');
 checkMathRender();
+/* حارس تراجع المفتاح: كوميت يقلّل إجابات ورقة معروضة = نسخة قديمة دهست تصحيحًا. */
+const { checkKeyRegression } = await import('./check-key-regression.mjs');
+checkKeyRegression();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
