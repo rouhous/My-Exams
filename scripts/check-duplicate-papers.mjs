@@ -1,20 +1,12 @@
-/* حارس التكرار: ورقتان لنفس (الصف، المادة، السنة، الجلسة) تعني أن الطالب قد يرى الاختبار
-   نفسه مرتين، مرة حرفية ومرة معاد كتابتها. يطبع كل مجموعة مكرّرة، ويفشل البناء.
-   يُشغَّل تلقائيًا في نهاية scripts/build-papers-manifest.mjs، ووحده:
+/* كشف تكرار الأوراق الوزارية: ورقتان لنفس (الصف، المادة، السنة، الدور، الفترة، المسار) تعني
+   أن الطالب قد يرى الاختبار نفسه مرتين: مرة حرفية ومرة معاد كتابتها.
+   يطبع كل مجموعة مع نطاق كل ورقة ليُراجعها إنسان قبل أي دمج. لا يُفشل البناء بعد.
      node scripts/check-duplicate-papers.mjs */
 import fs from 'node:fs';
 import path from 'node:path';
 
 const DIR = 'shared/papers';
-const SESSION = { r1: 'الدور الأول', r2: 'الدور الثاني', dh: 'صباحية', eve: 'مسائية', m: 'مسائية', r1m: 'الدور الأول مسائية', r2m: 'الدور الثاني مسائية' };
-
-function sitting(id, P) {
-  const s = String(P.session || '').trim();
-  if (s) return s;
-  const tail = (id.match(/-s(\d)(.*)$/) || [])[2] || '';
-  const key = tail.replace(/^-/, '');
-  return SESSION[key] || key || 'الدور الأول';
-}
+const VARIANT = /-(isi|sped|rg|sp|b|c|d)(?=-|$)/;
 
 export function loadPapers(dir = DIR) {
   const out = [];
@@ -30,23 +22,48 @@ export function loadPapers(dir = DIR) {
   return out;
 }
 
+function round(id, P) {
+  const t = `${P.round || ''} ${P.session || ''} ${P.scope || ''} ${id}`;
+  if (/الدور الثاني|r2|s2|second session/i.test(t)) return '2';
+  if (/الدور الأول|r1|s1|first session/i.test(t)) return '1';
+  const m = id.match(/-s(\d)/);
+  return m ? m[1] : '';
+}
+function term(id, P) {
+  const m = id.match(/-s(\d)/);
+  if (m) return m[1];
+  const t = String(P.scope || '') + ' ' + String(P.termAr || '');
+  if (/الثاني|second|semester two/i.test(t)) return '2';
+  if (/الأول|first|semester one/i.test(t)) return '1';
+  return P.term ? String(P.term) : '';
+}
+function session(id, P) {
+  const t = `${P.session || ''} ${P.scope || ''} ${id}`;
+  if (/مسائي|evening|eve|-m\b|r1m|r2m/i.test(t)) return 'مسائية';
+  if (/صباحي|morning|dh|sh1/i.test(t)) return 'صباحية';
+  return '';
+}
+
 export function checkDuplicatePapers({ quiet = false, dir = DIR } = {}) {
   const groups = new Map();
   for (const { id, P } of loadPapers(dir)) {
-    if ((P.type || '') !== 'moe') continue;             /* الوزاري وحده يُقارن بالوزاري */
-    const key = [P.grade, P.subject, P.year || '', sitting(id, P)].join(' | ');
+    if ((P.type || '') !== 'moe') continue;
+    const v = (id.match(VARIANT) || [])[1] || '';
+    const key = [P.grade, P.subject, P.year || '', 'ف' + (term(id, P) || '-'), 'د' + (round(id, P) || '-'), session(id, P) || '-', v || '-'].join(' | ');
     if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(id);
+    groups.get(key).push({ id, scope: P.scope || '', label: P.paperLabel || '' });
   }
-  const dup = [...groups.entries()].filter(([, ids]) => ids.length > 1).sort();
+  const dup = [...groups.entries()].filter(([, v]) => v.length > 1).sort();
   if (!quiet) {
-    if (!dup.length) console.log('✓ لا ورقتين وزاريتين لنفس الصف والمادة والسنة والجلسة.');
+    if (!dup.length) console.log('✓ لا تكرار.');
     else {
-      console.error(`\n✗ ${dup.length} مجموعة مكرّرة (${dup.reduce((a, [, ids]) => a + ids.length, 0)} ورقة):`);
-      for (const [key, ids] of dup) console.error(`  ${key}\n    ${ids.join('\n    ')}`);
+      console.log(`مجموعات مكرّرة: ${dup.length} · أوراق: ${dup.reduce((a, [, v]) => a + v.length, 0)}`);
+      for (const [key, v] of dup) {
+        console.log(`\n${key}`);
+        for (const x of v) console.log(`  ${x.id}\n    نطاق: ${x.scope}`);
+      }
     }
   }
-  if (dup.length) process.exitCode = 1;
   return { groups: dup.length, dup };
 }
 

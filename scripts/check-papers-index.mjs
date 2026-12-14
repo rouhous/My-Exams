@@ -33,6 +33,8 @@ export function checkPapersIndex({ quiet = false } = {}) {
   const missing = papers.filter((p) => !listed.has(p.id) && !exclusionReason(p)).map((p) => p.id).sort();
   const dangling = [...listed].filter((id) => !onDisk.has(id)).sort();
   const excluded = papers.filter((p) => exclusionReason(p) && !listed.has(p.id)).map((p) => p.id).sort();
+  /* coverPages حقل اختياري: عدد صفحات الأسئلة كما يطبعه غلاف الوزارة. إن وُجد فيجب أن يكون عددًا صحيحًا موجبًا. */
+  const badCover = papers.filter((p) => p.coverPages != null && !(Number.isInteger(+p.coverPages) && +p.coverPages > 0)).map((p) => p.id).sort();
   if (!quiet) {
     console.log(`ملفات الأوراق: ${papers.length} · مداخل القائمة: ${listed.size} · مستبعدة بقاعدة: ${excluded.length}`);
     if (excluded.length) console.log('  مستبعدة عمدًا: ' + excluded.join(', '));
@@ -46,7 +48,11 @@ export function checkPapersIndex({ quiet = false } = {}) {
     console.error(`\n✗ ${dangling.length} مدخل في ${LIST} بلا ملف ورقة:`);
     for (const id of dangling) console.error('  - ' + id);
   }
-  if (missing.length || dangling.length) process.exitCode = 1;
+  if (badCover.length) {
+    console.error(`\n✗ ${badCover.length} ورقة فيها coverPages غير صالح (يجب عدد صحيح موجب):`);
+    for (const id of badCover) console.error('  - ' + id);
+  }
+  if (missing.length || dangling.length || badCover.length) process.exitCode = 1;
   return { files: papers.length, listed: listed.size, missing, dangling, excluded };
 }
 

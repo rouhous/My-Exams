@@ -64,6 +64,7 @@ export function readPapers() {
       marks: +((src.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || 0),
       items: (src.match(/"n"\s*:/g) || []).length,
       year: paperYear(id, src),
+      coverPages: (src.match(/"?\bcoverPages"?\s*:\s*(\d+)/) || [])[1] || null,
       size: src.length,
     };
   });
