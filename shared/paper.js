@@ -121,9 +121,11 @@
     }
     /* بعض الأوراق تكتب مسار الشكل «ill/x.svg» بدل «shared/ill/x.svg»، فنصحّحه هنا. */
     function figPath(p) { p = String(p == null ? '' : p); return p.replace(/^\/?(?:shared\/)?(ill\/)/, 'shared/$1'); }
-    function figHtml(path, n, cap, w) {
+    function figHtml(path, n, cap, w, label) {
       path = figPath(path);
       var cc = stripFigCap(cap);
+      /* اسم الشكل: تجاوز اختياري من الورقة (figLabel مثل «الجدول ١-٥») وإلا «الشكل (n)». */
+      var figName = label ? richText(label) : (esc(P.figLabel || 'الشكل') + ' (' + toAr(n) + ')');
       /* الشكل العريض اختياري لكل شكل: يُفعّل فقط إذا طلبه مؤلف الورقة صراحةً (imgWidth ≥ 480 أو wide:true). */
       var wideW = parseInt(w, 10) || 0;
       var wide = (w === 'wide');
@@ -131,7 +133,7 @@
          بدل أن يبقى قديمًا في الكاش أربع ساعات. */
       var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
       return '<figure class="pfig' + (wide ? ' fig-wide' : '') + '"><span class="svgbox"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (wide ? 620 : (wideW || 340)) + 'px;width:100%;height:auto"></span>' +
-        '<figcaption>' + esc(P.figLabel || 'الشكل') + ' (' + toAr(n) + ')' + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
+        '<figcaption>' + figName + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
@@ -293,7 +295,7 @@
         /* ملاحظة صغيرة أسفل نص المفردة (اختيارية): تُطبع رمادية صغيرة، ولا تُغيّر نص الورقة. */
         if (it.note) body += '<p class="pitemnote">' + esc(it.note) + '</p>';
         /* الخريطة ترسم شكلها داخل منطقة الضغط (.pmap) نفسها؛ لا نطبع الشكل مرتين. */
-        if (it.f && kind !== 'map') { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth); }
+        if (it.f && kind !== 'map') { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth, it.figLabel || it.figName); }
 
         if (kind === 'map') {
           var bx = (it.map && it.map.box) || [0, 0, 100, 100];
@@ -314,7 +316,7 @@
             it.subItems.forEach(function (p, pi) {
               var pk = key + '.q' + pi;
               body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
-              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth); }
+              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName); }
               if (p.o) {
                 rec.choices.push({ key: pk, a: p.a, m: p.m, it: p });
                 body += mcqHtml(p, pk, p.m);
@@ -474,7 +476,9 @@
       '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
       (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + richText(scopeExtra) + '</p>' : '') +
       '<ul class="cvbul">' +
-      '<li>عدد صفحات الأسئلة: ' + ((P.coverPages || P.pages) ? toAr(Math.max(1, P.coverPages || P.pages)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
+      /* الغلاف يطبع رقم الوزارة لصفحات الأسئلة: questionPages ثم coverPages ثم pages.
+         pages يبقى كما هو لأن المحرّك يستعمله لحساب صفحات الورقة نفسها. */
+      '<li>عدد صفحات الأسئلة: ' + ((P.questionPages || P.coverPages || P.pages) ? toAr(Math.max(1, P.questionPages || P.coverPages || P.pages)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
       '<li>الإجابة في هذا الاختبار نفسه</li>' +
       '<li>الدرجة الكلية للامتحان: ' + toAr(total + teacherMarks) + ' درجة</li>' +
