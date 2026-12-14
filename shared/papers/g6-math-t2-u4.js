@@ -7,6 +7,7 @@ window.PAPERS["g6-math-t2-u4"] = {
  "gradeAr": "الصف السادس",
  "subject": "الرياضيات",
  "term": 2,
+ "type": "train",
  "termAr": "الفصل الدراسي الثاني",
  "unit": 4,
  "paperLabel": "تدريب الوحدة الرابعة — القياس",

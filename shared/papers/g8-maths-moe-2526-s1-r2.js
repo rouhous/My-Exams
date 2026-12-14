@@ -8,6 +8,7 @@ window.PAPERS["g8-maths-moe-2526-s1-r2"] = {
  "gradeAr": "الصف الثامن",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٥/٢٠٢٦",
  "badge": "(اختبار وزاري سابق)",

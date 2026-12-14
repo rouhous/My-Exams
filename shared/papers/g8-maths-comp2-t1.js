@@ -4,6 +4,7 @@ window.PAPERS["g8-maths-comp2-t1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "تدريب",
  "h1": "تدريب في مادة الرياضيات للصف الثامن",

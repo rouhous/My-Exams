@@ -4,6 +4,7 @@ window.PAPERS["g6-arabic-comp2-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "تدريب شامل (٢)",
  "h1": "امتحان مادة اللغة العربية للصف السادس",

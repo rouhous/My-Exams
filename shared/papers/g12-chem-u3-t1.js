@@ -7,6 +7,7 @@ window.PAPERS["g12-chem-u3-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الكيمياء",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "unitTitle": "الوحدة الثالثة: طاقة الشبكة البلورية",

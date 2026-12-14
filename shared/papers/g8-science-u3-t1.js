@@ -7,6 +7,7 @@ window.PAPERS["g8-science-u3-t1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "العلوم",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "h1": "اختبار قصير في مادة العلوم للصف الثامن",

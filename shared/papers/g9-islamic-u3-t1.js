@@ -8,6 +8,7 @@ window.PAPERS["g9-islamic-u3-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "unitTitle": "الوحدة الثالثة",

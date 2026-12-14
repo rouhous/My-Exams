@@ -7,6 +7,7 @@ window.PAPERS["g12-phys-trial1-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الفيزياء",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

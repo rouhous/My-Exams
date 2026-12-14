@@ -7,6 +7,7 @@ window.PAPERS["g5-maths-u14-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 14,
  "h1": "اختبار مادة الرياضيات للصف الخامس",

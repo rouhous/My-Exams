@@ -8,6 +8,7 @@ window.PAPERS["g5-arabic-comp-t1"] = {
   "gradeAr": "الصف الخامس",
   "subject": "اللغة العربية",
   "term": 1,
+ "type": "trial",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "اختبار تجريبي شامل (١)",
   "h1": "اختبار مادة اللغة العربية للصف الخامس",

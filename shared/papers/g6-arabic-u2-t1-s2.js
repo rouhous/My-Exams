@@ -4,6 +4,7 @@ window.PAPERS["g6-arabic-u2-t1-s2"] = {
  "gradeAr": "الصف السادس",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "unitTitle": "المحور الثاني: الوطن",

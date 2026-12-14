@@ -8,6 +8,7 @@ window.PAPERS["g11-math-basic-moe-2526-s1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "الرياضيات الأساسية",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٥/٢٠٢٦",
  "badge": "(اختبار وزاري سابق)",

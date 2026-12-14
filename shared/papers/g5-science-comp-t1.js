@@ -8,6 +8,7 @@ window.PAPERS["g5-science-comp-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "العلوم",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "h1": "امتحان مادة العلوم للصف الخامس",
  "scope": "شامل الوحدات (١ – ٣)",

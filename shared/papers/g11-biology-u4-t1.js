@@ -5,6 +5,7 @@ window.PAPERS['g11-biology-u4-t1'] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "الأحياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 4,
  "h1": "اختبار مادة الأحياء للالصف الحادي عشر",

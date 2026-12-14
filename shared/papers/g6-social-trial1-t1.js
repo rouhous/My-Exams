@@ -5,6 +5,7 @@ window.PAPERS["g6-social-trial1-t1"]={
  "gradeAr": "الصف السادس",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "scope": "شامل الوحدات (١ – ٣)",
  "year": "٢٠٢٦/٢٠٢٧",

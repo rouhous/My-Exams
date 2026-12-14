@@ -4,6 +4,7 @@ window.PAPERS["g6-arabic-u3-t1-train"] = {
  "gradeAr": "الصف السادس",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "unitTitle": "الوحدة الثالثة: دنيا العلوم",

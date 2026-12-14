@@ -8,6 +8,7 @@ window.PAPERS["g12-social-trial1-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "التاريخ (العالم من حولي)",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

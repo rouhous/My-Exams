@@ -7,6 +7,7 @@ window.PAPERS["g8-arabic-trial2-t1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (٢)",

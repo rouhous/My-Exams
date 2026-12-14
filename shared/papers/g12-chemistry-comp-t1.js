@@ -5,6 +5,7 @@ window.PAPERS['g12-chemistry-comp-t1'] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الكيمياء",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": 0,
  "h1": "اختبار مادة الكيمياء للصف الثاني عشر",

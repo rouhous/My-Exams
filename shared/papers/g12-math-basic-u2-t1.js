@@ -7,6 +7,7 @@ window.PAPERS["g12-math-basic-u2-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الرياضيات الأساسية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "unitTitle": "الوحدة الثانية: التفاضل",

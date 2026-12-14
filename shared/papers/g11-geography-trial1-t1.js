@@ -9,6 +9,7 @@ window.PAPERS["g11-geography-trial1-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "الجغرافيا الاقتصادية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

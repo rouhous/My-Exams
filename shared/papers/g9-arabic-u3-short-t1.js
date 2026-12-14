@@ -8,6 +8,7 @@ window.PAPERS["g9-arabic-u3-short-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unitTitle": "الوحدة الثالثة",
  "paperLabel": "اختبار قصير (1) — الوحدة الثالثة",

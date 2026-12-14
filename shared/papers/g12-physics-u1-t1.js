@@ -5,6 +5,7 @@ window.PAPERS['g12-physics-u1-t1'] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الفيزياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 1,
  "h1": "اختبار مادة الفيزياء للصف الثاني عشر",

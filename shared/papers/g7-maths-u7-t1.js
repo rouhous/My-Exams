@@ -7,6 +7,7 @@ window.PAPERS["g7-maths-u7-t1"] = {
  "gradeAr": "الصف السابع",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 7,
  "h1": "اختبار مادة الرياضيات للصف السابع",

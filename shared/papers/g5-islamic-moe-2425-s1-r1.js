@@ -9,6 +9,7 @@ window.PAPERS["g5-islamic-moe-2425-s1-r1"] = {
  "subject": "التربية الإسلامية",
  "subjectId": "islamic",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "badge": "(اختبار وزاري سابق)",
  "year": "٢٠٢٤/٢٠٢٥",

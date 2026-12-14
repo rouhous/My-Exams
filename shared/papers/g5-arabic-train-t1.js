@@ -6,6 +6,7 @@ window.PAPERS["g5-arabic-train-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unitTitle": "جميع الوحدات",
  "paperLabel": "ورقة تدريب — العناصر الزائدة عن الاختبارات القصيرة",

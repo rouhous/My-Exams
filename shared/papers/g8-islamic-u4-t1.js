@@ -8,6 +8,7 @@ window.PAPERS["g8-islamic-u4-t1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 4,
  "unitTitle": "الوحدة الرابعة",

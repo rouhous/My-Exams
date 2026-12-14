@@ -8,6 +8,7 @@ window.PAPERS["g10-islamic-u6-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 6,
  "unitTitle": "الوحدة السادسة",

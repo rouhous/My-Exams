@@ -9,6 +9,7 @@ window.PAPERS["g5-islamic-u4-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 4,
  "unitTitle": "الوحدة الرابعة: التجويد والتفسير والحديث والسيرة",

@@ -8,6 +8,7 @@ window.PAPERS["g8-science-comp-t1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "العلوم",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "h1": "امتحان مادة العلوم للصف الثامن",
  "scope": "شامل الوحدات (1-6)",

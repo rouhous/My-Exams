@@ -6,6 +6,7 @@ window.PAPERS['g9-islamic-trial4-t1'] = {
  "gradeAr": "الصف التاسع",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار تجريبي (٤)",
  "h1": "امتحان مادة التربية الإسلامية للصف التاسع",

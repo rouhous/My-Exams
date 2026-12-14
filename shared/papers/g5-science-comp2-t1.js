@@ -6,6 +6,7 @@ window.PAPERS["g5-science-comp2-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "العلوم",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع الوحدات",
  "h1": "امتحان مادة العلوم للصف الخامس",

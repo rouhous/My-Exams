@@ -5,6 +5,7 @@ window.PAPERS["g8-arabic-moe-2526-s1-r2"] = {
  "subject": "اللغة العربية",
  "subjectId": "arabic",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "badge": "(اختبار وزاري سابق)",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٥/٢٠٢٦ — الفصل الأول — الدور الثاني",

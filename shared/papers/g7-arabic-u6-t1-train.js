@@ -8,6 +8,7 @@ window.PAPERS["g7-arabic-u6-t1-train"] = {
   "gradeAr": "الصف السابع",
   "subject": "اللغة العربية",
   "term": 1,
+ "type": "train",
   "termAr": "الفصل الدراسي الأول",
   "unit": "6",
   "unitTitle": "مهاراتي في الكتابة: الوحدة الثانية",

@@ -7,6 +7,7 @@ window.PAPERS["g11-arabic-u4-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": "4",
  "unitTitle": "الباب الرابع: التعبير",

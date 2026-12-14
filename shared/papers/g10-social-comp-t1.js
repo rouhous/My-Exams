@@ -4,6 +4,7 @@ window.PAPERS["g10-social-comp-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": "comp",
  "h1": "اختبار مادة الدراسات الاجتماعية للصف العاشر",

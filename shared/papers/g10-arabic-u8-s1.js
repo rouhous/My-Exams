@@ -5,6 +5,7 @@ window.PAPERS["g10-arabic-u8-s1"] = {
  "subject": "اللغة العربية",
  "subjectId": "arabic",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unitTitle": "الوحدة الثامنة",
  "badge": "(اختبار قصير — نموذج تدريبي)",

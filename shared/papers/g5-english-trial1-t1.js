@@ -8,6 +8,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "اللغة الإنجليزية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار تجريبي — الفصل الدراسي الأول",
  "badge": "(تجريبي)",

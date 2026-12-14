@@ -8,6 +8,7 @@ window.PAPERS["g10-maths-trial1-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

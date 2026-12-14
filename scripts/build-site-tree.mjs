@@ -10,6 +10,7 @@ const DIR = 'shared/papers';
 export const TYPES = [
   { k: 'moe', ar: 'وزاري سابق' },
   { k: 'trial', ar: 'تجريبي' },
+  { k: 'unit', ar: 'اختبار وحدة' },
   { k: 'short', ar: 'قصير' },
   { k: 'train', ar: 'تدريب' },
   { k: 'rev', ar: 'مراجعة' },
@@ -32,7 +33,10 @@ export function paperType(id, src) {
   if (/-comp-t\d+$/.test(id)) return 'trial';
   if (/-u\d+-short-t|-u\d+-t\d+-s2$/.test(id)) return 'short';
   if (/-moe-|-isi-|-(?:2526|2425|2324|2223)-s\d|-(?:2526|2425|2324|2223)[a-z]+\d*$/.test(id)) return 'moe';
-  if (/-u\d+-(?:t|s)\d+$|-t\d-u\d+$/.test(id)) return 'short';
+  if (/-u\d+-(?:t|s)\d+$|-t\d-u\d+$/.test(id)) {
+    const marks = +((src.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || 0);
+    return marks >= 30 ? 'unit' : 'short';
+  }
   return '';
 }
 
@@ -47,6 +51,9 @@ export function readPapers() {
       t: (src.match(/"?\bterm"?\s*:\s*(\d+)/) || [])[1],
       label: (src.match(/"?\bpaperLabel"?\s*:\s*"([^"]+)"/) || [])[1] || '',
       type: paperType(id, src),
+      marks: +((src.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || 0),
+      items: (src.match(/"n"\s*:/g) || []).length,
+      size: src.length,
     };
   });
 }
@@ -82,6 +89,27 @@ export function loadTree() {
 }
 
 /* يعيد {placed, unplaced, duplicated} — لا يكتب شيئًا */
+const SLUG = { phys: 'physics', bio: 'biology', chem: 'chemistry' };
+export function markLegacy(papers) {
+  const key = (p) => {
+    const m = p.id.match(/^g(\d+)-([a-z\-]+?)-(.*)$/);
+    if (!m) return null;
+    const slug = SLUG[m[2]] || m[2];
+    return m[1] + '|' + p.s + '|' + p.t + '|' + slug + '|' + m[3];
+  };
+  const g = {};
+  papers.forEach((p) => { const k = key(p); if (k) (g[k] = g[k] || []).push(p); });
+  const legacy = [];
+  for (const k of Object.keys(g)) {
+    const v = g[k];
+    if (v.length < 2) continue;
+    if (new Set(v.map((x) => x.marks)).size > 1) continue; // different papers that share a name, not duplicates
+    v.sort((a, b) => b.items - a.items || b.size - a.size);
+    for (const x of v.slice(1)) { x.legacy = true; legacy.push({ keep: v[0].id, retire: x.id, why: v[0].items + ' items vs ' + x.items }); }
+  }
+  return legacy;
+}
+
 export function checkPapers(tree, papers) {
   const nodes = new Set();
   for (const gr of tree.grades) for (const su of gr.subjects) for (const te of su.terms) nodes.add(gr.g + '|' + su.s + '|' + te.t);

@@ -7,6 +7,7 @@ window.PAPERS["g6-science-comp2-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "العلوم",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع وحدات الفصل الأول",
  "badge": "(اختبار شامل)",

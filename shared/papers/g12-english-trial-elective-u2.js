@@ -4,6 +4,7 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
   "gradeAr": "الصف الثاني عشر",
   "subject": "مهارات اللغة الإنجليزية",
   "term": 1,
+ "type": "trial",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "اختبار تجريبي الصف الثاني عشر · Elective · الوحدة الثانية · الفصل الدراسي الأول",
   "session": "الصف الثاني عشر · Elective · الوحدة الثانية",

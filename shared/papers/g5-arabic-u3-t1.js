@@ -8,6 +8,7 @@ window.PAPERS["g5-arabic-u3-t1"] = {
   "gradeAr": "الصف الخامس",
   "subject": "اللغة العربية",
   "term": 1,
+ "type": "short",
   "termAr": "الفصل الدراسي الأول",
   "unit": 3,
   "unitTitle": "المحور الثالث: أعمال ومهن",

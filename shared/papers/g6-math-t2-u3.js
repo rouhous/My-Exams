@@ -7,6 +7,7 @@ window.PAPERS["g6-math-t2-u3"] = {
  "gradeAr": "الصف السادس",
  "subject": "الرياضيات",
  "term": 2,
+ "type": "train",
  "termAr": "الفصل الدراسي الثاني",
  "unit": 3,
  "paperLabel": "تدريب الوحدة الثالثة — العدد",

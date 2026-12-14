@@ -10,6 +10,7 @@ window.PAPERS["g9-islamic-comp-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": 0,
  "unitTitle": "الفصل الدراسي الأول كاملًا",

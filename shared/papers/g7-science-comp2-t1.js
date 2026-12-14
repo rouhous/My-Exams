@@ -6,6 +6,7 @@ window.PAPERS["g7-science-comp2-t1"] = {
  "gradeAr": "الصف السابع",
  "subject": "العلوم",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "اختبار شامل (٢) — جميع الوحدات",
  "h1": "امتحان مادة العلوم للصف السابع",

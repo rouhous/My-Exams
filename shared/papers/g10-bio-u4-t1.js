@@ -8,6 +8,7 @@ window.PAPERS["g10-bio-u4-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "الأحياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 4,
  "h1": "اختبار مادة الأحياء للصف العاشر",

@@ -4,6 +4,7 @@ window.PAPERS["g9-maths-comp-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": 0,
  "h1": "اختبار مادة الرياضيات للصف التاسع",

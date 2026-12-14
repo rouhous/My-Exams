@@ -17,10 +17,11 @@ let changed = 0;
 for (const p of need) {
   const f = path.join(DIR, p.id + '.js');
   let s = fs.readFileSync(f, 'utf8');
-  const m = s.match(/(\n\s*"term"\s*:\s*\d+\s*,)/);
+  const m = s.match(/(\n\s*"?term"?\s*:\s*\d+\s*,)/);
   if (!m) { console.error('  no anchor for', p.id); continue; }
   if (write) {
-    s = s.replace(m[1], m[1] + '\n "type": "' + p.type + '",');
+    const q = m[1].includes('"term"') ? '"type"' : 'type';
+    s = s.replace(m[1], m[1] + '\n ' + q + ': "' + p.type + '",');
     fs.writeFileSync(f, s);
     changed++;
   } else {

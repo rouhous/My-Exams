@@ -7,6 +7,7 @@ window.PAPERS["g12-arabic-u10-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 10,
  "unitTitle": "المحور العاشر: تحليل الفقرة وتحليل النص الأدبي",

@@ -5,6 +5,7 @@ window.PAPERS['g12-biology-comp-t1'] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الأحياء",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": 0,
  "h1": "اختبار مادة الأحياء للصف الثاني عشر",

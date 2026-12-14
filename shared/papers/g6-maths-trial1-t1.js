@@ -5,6 +5,7 @@ window.PAPERS["g6-maths-trial1-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

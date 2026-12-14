@@ -7,6 +7,7 @@ window.PAPERS["g12-chem-u1-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الكيمياء",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 1,
  "unitTitle": "الوحدة الأولى: الاتزان في المحاليل المائية",

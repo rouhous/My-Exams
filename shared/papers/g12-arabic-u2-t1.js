@@ -7,6 +7,7 @@ window.PAPERS["g12-arabic-u2-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "unitTitle": "المحور الثاني: من الأدب الأندلسي",

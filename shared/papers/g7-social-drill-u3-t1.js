@@ -5,6 +5,7 @@ window.PAPERS["g7-social-drill-u3-t1"] = {
  "gradeAr": "الصف 7",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "h1": "تدريب مادة الدراسات الاجتماعية للصف السابع",

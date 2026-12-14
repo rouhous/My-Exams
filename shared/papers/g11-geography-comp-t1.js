@@ -7,6 +7,7 @@ window.PAPERS["g11-geography-comp-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "الجغرافيا الاقتصادية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "h1": "امتحان مادة الجغرافيا الاقتصادية للصف الحادي عشر",

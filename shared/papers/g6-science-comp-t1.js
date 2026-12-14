@@ -9,6 +9,7 @@ window.PAPERS["g6-science-comp-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "العلوم",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "h1": "امتحان مادة العلوم للصف السادس",
  "scope": "شامل الوحدات (١ – ٣)",

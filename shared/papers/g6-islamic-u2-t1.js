@@ -11,6 +11,7 @@ window.PAPERS["g6-islamic-u2-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "unitTitle": "الوحدة الثانية: التلاوة والحفظ",

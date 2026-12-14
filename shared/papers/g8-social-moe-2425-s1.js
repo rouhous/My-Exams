@@ -7,6 +7,7 @@ window.PAPERS["g8-social-moe-2425-s1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "session": "الدور الأول — الفترة الصباحية",
  "year": "٢٠٢٤/٢٠٢٥",

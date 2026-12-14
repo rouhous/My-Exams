@@ -7,6 +7,7 @@ window.PAPERS["g12-social-moe-2425-s1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "session": "الدور الأول",
  "year": "٢٠٢٤/٢٠٢٥",

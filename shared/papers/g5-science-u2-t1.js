@@ -7,6 +7,7 @@ window.PAPERS["g5-science-u2-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "العلوم",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "h1": "اختبار مادة العلوم للصف الخامس",

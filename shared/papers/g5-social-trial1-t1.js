@@ -4,6 +4,7 @@ window.PAPERS["g5-social-trial1-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "scope": "شامل الوحدات (١ – ٣)",
  "year": "٢٠٢٦/٢٠٢٧",

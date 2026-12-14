@@ -4,6 +4,7 @@ window.PAPERS["g7-social-comp-t1"] = {
  "gradeAr": "الصف السابع",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "h1": "اختبار مادة الدراسات الاجتماعية للصف السابع",

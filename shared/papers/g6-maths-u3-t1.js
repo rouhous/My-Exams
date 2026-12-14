@@ -7,6 +7,7 @@ window.PAPERS["g6-maths-u3-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "paperLabel": "تدريب الوحدة الثالثة — الهندسة",

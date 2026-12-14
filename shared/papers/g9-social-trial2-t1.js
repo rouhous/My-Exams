@@ -6,6 +6,7 @@ window.PAPERS["g9-social-trial2-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (٢)",

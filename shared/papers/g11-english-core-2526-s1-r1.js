@@ -4,6 +4,7 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
   "gradeAr": "الصف الحادي عشر",
   "subject": "اللغة الإنجليزية",
   "term": 1,
+ "type": "moe",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "امتحان وزارة سابق 2025/2026 · الدور الأول",
   "session": "الدور الأول",

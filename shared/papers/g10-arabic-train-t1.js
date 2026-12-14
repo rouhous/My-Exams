@@ -6,6 +6,7 @@ window.PAPERS["g10-arabic-train-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unitTitle": "جميع الوحدات",
  "paperLabel": "ورقة تدريب — العناصر الزائدة عن الاختبارات القصيرة",

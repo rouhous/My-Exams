@@ -8,6 +8,7 @@ window.PAPERS["g9-chem-u3-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "الكيمياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "h1": "اختبار مادة الكيمياء للصف التاسع",

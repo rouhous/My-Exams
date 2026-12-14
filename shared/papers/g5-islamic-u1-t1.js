@@ -11,6 +11,7 @@ window.PAPERS["g5-islamic-u1-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 1,
  "unitTitle": "الوحدة الأولى: التلاوة والحفظ",

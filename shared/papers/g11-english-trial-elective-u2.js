@@ -4,6 +4,7 @@ window.PAPERS["g11-english-trial-elective-u2"] = {
   "gradeAr": "الصف الحادي عشر",
   "subject": "مهارات اللغة الإنجليزية",
   "term": 1,
+ "type": "trial",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "اختبار تجريبي الصف الحادي عشر · Elective · الوحدة الثانية · الفصل الدراسي الأول",
   "session": "الصف الحادي عشر · Elective · الوحدة الثانية",

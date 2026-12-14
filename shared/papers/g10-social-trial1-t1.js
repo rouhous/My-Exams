@@ -5,6 +5,7 @@ window.PAPERS["g10-social-trial1-t1"]={
  "gradeAr": "الصف العاشر",
  "subject": "الدراسات الاجتماعية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

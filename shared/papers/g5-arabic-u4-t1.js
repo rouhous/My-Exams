@@ -8,6 +8,7 @@ window.PAPERS["g5-arabic-u4-t1"] = {
   "gradeAr": "الصف الخامس",
   "subject": "اللغة العربية",
   "term": 1,
+ "type": "short",
   "termAr": "الفصل الدراسي الأول",
   "unit": 4,
   "unitTitle": "مهاراتي في الكتابة",

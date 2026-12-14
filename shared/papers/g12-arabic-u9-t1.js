@@ -7,6 +7,7 @@ window.PAPERS["g12-arabic-u9-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 9,
  "unitTitle": "المحور التاسع: التحقيق الصحفي وفن الإلقاء",

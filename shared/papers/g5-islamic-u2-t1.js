@@ -9,6 +9,7 @@ window.PAPERS["g5-islamic-u2-t1"] = {
  "gradeAr": "الصف الخامس",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "unitTitle": "الوحدة الثانية: أحكام التلاوة والتفسير",

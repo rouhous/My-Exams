@@ -8,6 +8,7 @@ window.PAPERS["g9-phys-u6-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "الفيزياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 6,
  "h1": "اختبار مادة الفيزياء للصف التاسع",

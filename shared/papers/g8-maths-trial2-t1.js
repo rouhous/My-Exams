@@ -5,6 +5,7 @@ window.PAPERS["g8-maths-trial2-t1"] = {
  "gradeAr": "الصف الثامن",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (٢)",

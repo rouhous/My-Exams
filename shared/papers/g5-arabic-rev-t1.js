@@ -5,6 +5,7 @@ window.PAPERS["g5-arabic-rev-t1"] = {
  "subject": "اللغة العربية",
  "subjectId": "arabic",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "badge": "(اختبار مراجعة — نموذج تدريبي)",
  "paperLabel": "ورقة مراجعة للفصل الدراسي الأول",

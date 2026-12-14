@@ -7,6 +7,7 @@ window.PAPERS['g7-arabic-moe-2324-s2-eve-b'] = {
  "gradeAr": "الصف السابع",
  "subject": "اللغة العربية",
  "term": 2,
+ "type": "moe",
  "termAr": "الفصل الدراسي الثاني",
  "badge": "(اختبار وزاري سابق)",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٣/٢٠٢٤ — الفصل الثاني",

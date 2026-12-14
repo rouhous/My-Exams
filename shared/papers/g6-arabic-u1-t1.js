@@ -4,6 +4,7 @@ window.PAPERS["g6-arabic-u1-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 1,
  "unitTitle": "المحور الأول: الأسرة والمجتمع",

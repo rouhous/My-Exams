@@ -7,6 +7,7 @@ window.PAPERS["g11-arabic-u3-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": "3",
  "unitTitle": "الباب الثالث: المطالعة",

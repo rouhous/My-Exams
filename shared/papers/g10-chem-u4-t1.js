@@ -8,6 +8,7 @@ window.PAPERS["g10-chem-u4-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "الكيمياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 4,
  "h1": "اختبار مادة الكيمياء للصف العاشر",

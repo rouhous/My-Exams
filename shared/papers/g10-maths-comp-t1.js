@@ -9,6 +9,7 @@ window.PAPERS["g10-maths-comp-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": 0,
  "h1": "اختبار مادة الرياضيات للصف العاشر",

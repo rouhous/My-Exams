@@ -7,6 +7,7 @@ window.PAPERS["g6-maths-u1-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "الرياضيات",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unit": 1,
  "paperLabel": "تدريب الوحدة الأولى — الأعداد",

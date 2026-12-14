@@ -7,6 +7,7 @@ window.PAPERS["g12-arabic-u6-t1"] = {
  "gradeAr": "الصف الثاني عشر",
  "subject": "اللغة العربية",
  "term": 1,
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unit": 6,
  "unitTitle": "المحور السادس: الرثاء في الأدب العربي",

@@ -7,6 +7,7 @@ window.PAPERS["g6-science-u3-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "العلوم",
  "term": 1,
+ "type": "train",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "paperLabel": "تدريب الوحدة الثالثة — تغيّرات المادة",

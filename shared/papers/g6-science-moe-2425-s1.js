@@ -8,6 +8,7 @@ window.PAPERS["g6-science-moe-2425-s1"] = {
  "gradeAr": "الصف السادس",
  "subject": "العلوم",
  "term": 1,
+ "type": "moe",
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٤/٢٠٢٥ — الفصل الأول",
  "badge": "(اختبار وزاري سابق)",

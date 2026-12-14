@@ -8,6 +8,7 @@ window.PAPERS["g9-bio-u3-t1"] = {
  "gradeAr": "الصف التاسع",
  "subject": "الأحياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 3,
  "h1": "اختبار مادة الأحياء للصف التاسع",

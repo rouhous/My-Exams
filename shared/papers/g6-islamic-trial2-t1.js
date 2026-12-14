@@ -8,6 +8,7 @@ window.PAPERS["g6-islamic-trial2-t1"] = {
  "gradeAr": "الصف السادس",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (٢)",

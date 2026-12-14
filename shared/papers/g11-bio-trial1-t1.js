@@ -8,6 +8,7 @@ window.PAPERS["g11-bio-trial1-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "الأحياء",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "paperLabel": "اختبار تجريبي (١)",

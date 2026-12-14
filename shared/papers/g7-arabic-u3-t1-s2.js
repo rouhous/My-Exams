@@ -8,6 +8,7 @@ window.PAPERS["g7-arabic-u3-t1-s2"] = {
   "gradeAr": "الصف السابع",
   "subject": "اللغة العربية",
   "term": 1,
+ "type": "short",
   "termAr": "الفصل الدراسي الأول",
   "unit": "3",
   "unitTitle": "الوحدة الثالثة: مهاراتي في القراءة",

@@ -8,6 +8,7 @@ window.PAPERS["g10-phys-u2-t1"] = {
  "gradeAr": "الصف العاشر",
  "subject": "الفيزياء",
  "term": 1,
+ "type": "short",
  "termAr": "الفصل الدراسي الأول",
  "unit": 2,
  "h1": "اختبار مادة الفيزياء للصف العاشر",

@@ -4,6 +4,7 @@ window.PAPERS["g11-english-trial-core-u2"] = {
   "gradeAr": "الصف الحادي عشر",
   "subject": "اللغة الإنجليزية",
   "term": 1,
+ "type": "trial",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "اختبار تجريبي الصف الحادي عشر · Core · الوحدة الثانية · الفصل الدراسي الأول",
   "session": "الصف الحادي عشر · Core · الوحدة الثانية",

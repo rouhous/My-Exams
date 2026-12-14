@@ -7,6 +7,7 @@ window.PAPERS["g11-islamic-civ-comp-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "الحضارة الإسلامية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "h1": "اختبار مادة الحضارة الإسلامية للصف الحادي عشر",

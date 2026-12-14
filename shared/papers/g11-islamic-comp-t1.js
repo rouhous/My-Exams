@@ -8,6 +8,7 @@ window.PAPERS["g11-islamic-comp-t1"] = {
  "gradeAr": "الصف الحادي عشر",
  "subject": "التربية الإسلامية",
  "term": 1,
+ "type": "trial",
  "termAr": "الفصل الدراسي الأول",
  "unit": null,
  "h1": "امتحان مادة التربية الإسلامية للصف الحادي عشر",
