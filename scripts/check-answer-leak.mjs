@@ -51,9 +51,17 @@ function scanItem(it, idx, hard, soft) {
   /* جدول بصفوف بلا حقل head: كان يُسقط الورقة كلها بصفحة بيضاء. عيب يُفشل البناء. */
   if (Array.isArray(it.rows) && it.rows.length && !Array.isArray(it.head))
     hard.push({ n, kind: 'جدول بصفوف بلا حقل رأس (head)', where: 'head', text: 'rows=' + it.rows.length });
-  /* جدول فارغ (رأس أو صفوف فارغة): يُطبع جدولًا بلا مضمون، للمراجعة لا للفشل. */
-  if ((it.kind === 'table' || Array.isArray(it.rows)) && Array.isArray(it.head) && (!it.head.length || !(it.rows || []).length))
-    soft.push({ n, kind: 'جدول فارغ (رأس أو صفوف بلا مضمون)', where: 'table', text: 'head=' + it.head.length + ' rows=' + ((it.rows || []).length) });
+  /* جدول بلا أي مضمون: صفوفه لا تحمل وسمًا ولا نصًّا. أما جدول الفراغات (وسم في أول عمود
+     وخلایا إجابة فارغة) فهو مقصود وليس عيبًا. */
+  if (it.kind === 'table' || Array.isArray(it.rows)) {
+    const rows = Array.isArray(it.rows) ? it.rows : [];
+    const hasText = (c) => (typeof c === 'string' ? c.trim().length > 0 : !!(c && (c.label || c.t)));
+    const headText = (it.head || []).some(hasText);
+    const rowText = rows.some((row) => (row || []).some(hasText));
+    /* جدول الفراغات مقصود: رأسه أو صفوفه تحمل وسمًا وبقية الخلايا فارغة. */
+    if (!rows.length) soft.push({ n, kind: 'جدول بلا صفوف (غالبًا شكل مرجعي مصنَّف جدولًا)', where: 'table', text: 'head=' + ((it.head || []).length) + (it.f ? ' · له شكل' : '') });
+    else if (!headText && !rowText) soft.push({ n, kind: 'جدول بلا أي وسم ولا نص في رأسه وصفوفه', where: 'table', text: 'rows=' + rows.length });
+  }
   const head = (it.head || []).map((h) => norm(str(h)));
   const isTF = head.some((h) => TF_HEAD.test(h));
   (it.rows || []).forEach((row, ri) => {
