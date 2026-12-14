@@ -56,6 +56,7 @@ audio{width:100%;margin:6px 0 12px}
   document.getElementById('back').href='./english-unit.html?grade=11&m='+['A','B','C','D'][unit-1];
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function fail(msg){document.getElementById('box').innerHTML='<div class="empty">'+msg+'</div>'}
+  window.PAPERS=window.PAPERS||{};
   var s=document.createElement('script');
   s.src='./shared/papers/'+id+'.js?t='+Date.now();
   s.onerror=function(){fail('تعذر تحميل اختبار هذه الوحدة.')};
