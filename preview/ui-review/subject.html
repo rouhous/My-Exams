@@ -253,4 +253,18 @@ var html='<div style="max-width:560px;margin:24px auto;padding:18px;background:#
 function show(){var a=document.getElementById('app');if(a&&a.innerHTML.indexOf('قيد الإعداد')<0)a.innerHTML=html;}
 show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);setTimeout(show,1600);setTimeout(show,3000);})();
 </script>
+<script id="pv-exams-redirect">
+(function(){
+ function fix(){
+  var as=document.querySelectorAll('a[href*="sec=papers"]');
+  for(var i=0;i<as.length;i++){
+    var h=as[i].getAttribute('href')||'';
+    var m=h.match(/grade=([^&]*)/),s=h.match(/subject=([^&]*)/),t=h.match(/term=([^&]*)/);
+    if(!m||!s)continue;
+    as[i].setAttribute('href','/preview/ui-review/exams.html?grade='+m[1]+'&subject='+s[1]+'&term='+(t?t[1]:'1'));
+  }
+ }
+ fix();document.addEventListener('DOMContentLoaded',fix);setTimeout(fix,500);setTimeout(fix,1500);setTimeout(fix,3000);
+})();
+</script>
 </body></html>
