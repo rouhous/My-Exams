@@ -34,8 +34,9 @@
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   /* تعبير رياضي بين [[ ]] يُطبع بترتيب LTR داخل جملة عربية، فيبقى «(٧-) + ٣» كما كُتب. */
+  function richText(v) { return bdi(esc(v)); }
   function bdi(html) {
-    return String(html == null ? '' : html).replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '<bdi dir="ltr">' + x + '</bdi>'; });
+    return String(html == null ? '' : html).replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '<bdi dir="ltr" style="unicode-bidi:isolate-override">' + x + '</bdi>'; });
   }
 
   var app = document.getElementById('app');
@@ -122,7 +123,7 @@
       path = figPath(path);
       var cc = stripFigCap(cap);
       return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
-        '<figcaption>الشكل (' + toAr(n) + ')' + (cc ? ': ' + esc(cc) : '') + '</figcaption></figure>';
+        '<figcaption>الشكل (' + toAr(n) + ')' + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
@@ -200,7 +201,7 @@
       if (it.a != null && it.o && it.o[it.a] != null) {
         var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
         var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(it.o[x], x)); }).join(' / ') + '</p>' : '';
-        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + bdi(esc(it.o[it.a])) + '</span></li>' + (it.keyNote ? '<li class="note">' + esc(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
+        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + bdi(esc(it.o[it.a])) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
       }
       return out;
     }
@@ -233,7 +234,7 @@
       var secEn = isLatinText(sec.title);
       var tmSec = !!sec.teacherMarked;
       body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
-      if (sec.instruction) body += '<p class="ins">' + esc(sec.instruction) + '</p>';
+      if (sec.instruction) body += '<p class="ins">' + richText(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
       if (tmSec && sec.teacherNote) body += '<p class="ins tnote">' + esc(sec.teacherNote) + '</p>';
@@ -404,10 +405,10 @@
     var cvCls = cvN > 44 ? ' cv-d4' : cvN > 34 ? ' cv-d3' : cvN > 24 ? ' cv-d2' : cvN > 14 ? ' cv-d1' : '';
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
-      '<h1>' + esc(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
+      '<h1>' + richText(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
       '<p class="cvline">' + esc(P.termAr || '') + (coverSession ? ' — ' + esc(coverSession) : '') + '</p>' +
       '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
-      (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + esc(scopeExtra) + '</p>' : '') +
+      (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + richText(scopeExtra) + '</p>' : '') +
       '<ul class="cvbul">' +
       '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(Math.max(1, P.pages - 1)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
@@ -518,7 +519,7 @@
       if (!fb) return;
       var ok = acceptIdx(rec, state.c[rec.key]);
       fb.className = 'fb on ' + (ok ? 'good' : 'bad');
-      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + bdi(esc(it.o[rec.a])) + '.') + (it.e ? '<br>' + esc(it.e) : '') + (it.keyNote ? '<br>' + esc(it.keyNote) : '');
+      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + bdi(esc(it.o[rec.a])) + '.') + (it.e ? '<br>' + richText(it.e) : '') + (it.keyNote ? '<br>' + richText(it.keyNote) : '');
     }
 
     function paintMap(rec) {
