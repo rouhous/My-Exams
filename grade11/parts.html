@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<title>تدريب جزء · الصف الحادي عشر | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=30">
+<style>
+body{background:#f2f6f5;color:#0f4c55;font-family:system-ui,Tahoma,sans-serif;margin:0;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 60px}
+.top{background:#0f4c55;color:#fff;padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+.top a{color:#f6e7c4;text-decoration:none;font-weight:700}
+.card{background:#fff;border:1px solid #dfe6e6;border-radius:16px;padding:16px;margin:12px 0}
+h1{font-size:19px;margin:8px 0}
+h2{font-size:16px;margin:0 0 8px;border-bottom:2px solid #0f4c55;padding-bottom:6px}
+.sub{color:#5b7271;font-weight:700;font-size:13px;margin:0 0 10px}
+.passage{background:#f6f9fa;border-inline-start:3px solid #0f4c55;padding:12px;border-radius:6px;white-space:pre-wrap;margin:0 0 12px;font-size:15px}
+.q{padding:10px 0;border-bottom:1px solid #e6eded}
+.q b{display:block;margin-bottom:6px}
+label.opt{display:block;border:1px solid #d4dfe6;border-radius:8px;padding:7px 10px;margin:4px 0;cursor:pointer}
+label.opt input{margin-inline-end:8px}
+label.opt.right{background:#eaf7f0;border-color:#167455}
+label.opt.wrong{background:#fdeceb;border-color:#b23b3b}
+textarea{width:100%;min-height:120px;border:1px solid #9daebb;border-radius:8px;padding:8px;font:inherit}
+ul.points{margin:6px 0 0;padding-inline-start:18px;color:#4c6170;font-size:14px}
+.btn{background:#c8a24a;color:#20180a;border:0;border-radius:12px;padding:12px 18px;font:700 16px system-ui,Tahoma,sans-serif;cursor:pointer;margin:10px 6px 0 0}
+.ghost{background:#fff;color:#0f4c55;border:1.5px solid #0f4c55}
+.result{font-weight:800;margin:12px 0 0;padding:10px;border-radius:10px;background:#eaf7f0;border-inline-start:4px solid #167455}
+.empty{background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:14px;padding:16px;color:#6d5c37;font-weight:800;text-align:center}
+audio{width:100%;margin:6px 0 12px}
+</style>
+</head>
+<body>
+<div class="top"><a href="./english-unit.html" id="back">‹ رجوع</a><a href="./index.html">جاهز للاختبارات</a></div>
+<div class="wrap">
+  <h1 id="h1">تدريب جزء</h1>
+  <p class="sub" id="sub"></p>
+  <div id="box"><div class="empty">جارٍ التحميل…</div></div>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var track=(q.get('track')||'core').toLowerCase();
+  var unit=Math.max(1,Math.min(4,parseInt(q.get('unit')||'1',10)||1));
+  var skill=(q.get('skill')||'').toLowerCase();
+  var id='g11-english-'+track+'-u'+unit+'-t1';
+  var TRACK_AR={core:'اللغة الإنجليزية · Core',elective:'مهارات اللغة الإنجليزية · Elective'};
+  var PREFIX={listening1:'LISTENING 1',listening2:'LISTENING 2',vocabulary:'VOCABULARY',grammar:'GRAMMAR',
+              grammarvocabulary:'GRAMMAR/VOCABULARY',reading1:'READING 1',reading2:'READING 2',reading3:'READING 3',
+              writing1:'WRITING 1',writing2:'WRITING 2'};
+  var LABEL={listening1:'انصاتي أول',listening2:'انصاتي ثاني',vocabulary:'مفردات',grammar:'قواعد',
+             grammarvocabulary:'قواعد ومفردات',reading1:'قراءة أول',reading2:'قراءة ثاني',reading3:'قراءة ثالث',
+             writing1:'كتابة أول',writing2:'كتابة ثاني'};
+  document.getElementById('back').href='./english-unit.html?grade=11&m='+['A','B','C','D'][unit-1];
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function fail(msg){document.getElementById('box').innerHTML='<div class="empty">'+msg+'</div>'}
+  var s=document.createElement('script');
+  s.src='./shared/papers/'+id+'.js?t='+Date.now();
+  s.onerror=function(){fail('تعذر تحميل اختبار هذه الوحدة.')};
+  s.onload=function(){
+    var P=(window.PAPERS||{})[id];
+    if(!P){fail('لم يُعثر على اختبار هذه الوحدة.');return}
+    document.getElementById('h1').textContent=P.paperLabel||id;
+    var secs=P.sections||[];
+    var prefix=PREFIX[skill];
+    var idx=-1;
+    for(var i=0;i<secs.length;i++){if(String(secs[i].title||'').toUpperCase().indexOf(prefix)===0){idx=i;break}}
+    if(idx<0){
+      var names=secs.map(function(x){return x.title}).join(' · ');
+      fail('هذا الجزء غير موجود في هذه الوحدة.<br><span style="font-weight:700;font-size:13px">الأجزاء المتاحة: '+esc(names)+'</span>');
+      return;
+    }
+    var sec=secs[idx];
+    document.getElementById('sub').textContent=TRACK_AR[track]+' · الوحدة '+unit+' · '+(LABEL[skill]||skill);
+    var total=0;
+    var html='<div class="card"><h2>'+esc(sec.title)+'</h2>';
+    if(sec.instruction)html+='<p class="sub">'+esc(sec.instruction)+'</p>';
+    if(sec.audio&&sec.audio.src)html+='<audio controls preload="none" src="./'+esc(sec.audio.src)+'"></audio>';
+    if(sec.text&&sec.text.body)html+='<div class="passage">'+sec.text.body.map(esc).join('\n\n')+'</div>';
+    html+='</div><div class="card" id="qs">';
+    (sec.items||[]).forEach(function(it,k){
+      total+=Number(it.m||0);
+      html+='<div class="q" data-k="'+k+'"><b>'+esc(it.q||'')+'</b>';
+      if(Array.isArray(it.o)&&it.o.length){
+        it.o.forEach(function(op,j){
+          html+='<label class="opt" data-j="'+j+'"><input type="radio" name="q'+k+'" value="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(op)+'</label>';
+        });
+      }else{
+        html+='<textarea data-text="'+k+'" placeholder="اكتب إجابتك هنا"></textarea>';
+        if(Array.isArray(it.points)&&it.points.length){
+          html+='<ul class="points">'+it.points.map(function(p){return '<li>'+esc(p.t||'')+'</li>'}).join('')+'</ul>';
+        }
+      }
+      html+='</div>';
+    });
+    html+='</div><div class="card"><button class="btn" id="check">صحّح</button><button class="btn ghost" id="again">إعادة</button><p class="result" id="res" hidden></p></div>';
+    document.getElementById('box').innerHTML=html;
+    var items=sec.items||[];
+    document.getElementById('check').onclick=function(){
+      var got=0,auto=0;
+      items.forEach(function(it,k){
+        var box=document.querySelector('.q[data-k="'+k+'"]');
+        if(!Array.isArray(it.o)||!it.o.length)return;
+        auto+=Number(it.m||0);
+        var picked=box.querySelector('input[type=radio]:checked');
+        box.querySelectorAll('label.opt').forEach(function(l){l.classList.remove('right','wrong')});
+        var right=box.querySelector('label.opt[data-j="'+it.a+'"]');
+        if(right)right.classList.add('right');
+        if(picked){
+          var j=Number(picked.value);
+          if(j===Number(it.a)){got+=Number(it.m||0)}
+          else{var w=box.querySelector('label.opt[data-j="'+j+'"]');if(w)w.classList.add('wrong')}
+        }
+      });
+      var res=document.getElementById('res');
+      res.hidden=false;
+      res.textContent=auto?('نتيجتك في الأسئلة الموضوعية: '+got+' من '+auto+(got===auto?' — ممتاز':'')+' · درجة الجزء كاملة: '+total):('هذا الجزء كتابي · راجع نقاط التصحيح أعلاه، ودرجته الكاملة '+total);
+    };
+    document.getElementById('again').onclick=function(){location.reload()};
+  };
+  document.head.appendChild(s);
+})();
+</script>
+<script src="./shared/jahez-nav.js"></script>
+</body>
+</html>
