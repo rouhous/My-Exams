@@ -183,6 +183,9 @@ checkPaperFiles();
 const { checkMarks } = await import('./check-marks.mjs');
 checkMarks();
 /* حارس تغطية المفتاح: كل مفردة لها إجابة في الحقول التي يقرأها المحرّك. */
+/* وزن الصور: تحذير فقط، لا يُفشل البناء. */
+const { checkImageWeight } = await import('./check-image-weight.mjs');
+checkImageWeight();
 const { checkKeyCoverage } = await import('./check-key-coverage.mjs');
 checkKeyCoverage();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
