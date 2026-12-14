@@ -26,7 +26,7 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–7)",
-   "instruction": "You are going to hear a conversation between Ahmed and Fatima talking about their visit to Nizwa Souq. Listen, and shade in the bubble next to the correct option.\n(التسجيل الوزاري الأصلي غير مرفوع على الموقع بعد.)",
+   "instruction": "You are going to hear a conversation between Ahmed and Fatima talking about their visit to Nizwa Souq. Listen, and shade in the bubble next to the correct option.",
    "items": [
     {
      "m": 1,
@@ -105,11 +105,15 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
      "a": 0,
      "paperNumber": 7
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g11-english-core-2425-s1-r2-listening.mp3",
+    "label": "تسجيل الاستماع الرسمي للوزارة"
+   }
   },
   {
    "title": "LISTENING 2 (Items 8–15)",
-   "instruction": "You are going to hear a radio program about Bamboo Island.\n(التسجيل الوزاري الأصلي غير مرفوع على الموقع بعد.)",
+   "instruction": "You are going to hear a radio program about Bamboo Island.",
    "items": [
     {
      "m": 1,
@@ -203,7 +207,11 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
      "a": 2,
      "paperNumber": 15
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g11-english-core-2425-s1-r2-listening.mp3",
+    "label": "تسجيل الاستماع الرسمي للوزارة"
+   }
   },
   {
    "title": "VOCABULARY (Items 1–5)",
