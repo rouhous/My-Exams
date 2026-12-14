@@ -11,7 +11,7 @@ window.PAPERS["g12-arabic-moe-2526-s1-r2"] = {
   "totalMarks": 70,
   "timeMinutes": 180,
   "timeAr": "ثلاث ساعات",
-  "pages": 16,
+  "pages": 15,
   "sections": [
     {
       "title": "أولًا: المطالعة: السؤال الأول:",
@@ -61,7 +61,6 @@ window.PAPERS["g12-arabic-moe-2526-s1-r2"] = {
           ],
           "rows": [
             [
-              "",
               {
                 "b": 1
               },
@@ -980,7 +979,6 @@ window.PAPERS["g12-arabic-moe-2526-s1-r2"] = {
           ],
           "rows": [
             [
-              "",
               {
                 "b": 1
               },
@@ -989,7 +987,6 @@ window.PAPERS["g12-arabic-moe-2526-s1-r2"] = {
               }
             ],
             [
-              "",
               {
                 "b": 1
               },
