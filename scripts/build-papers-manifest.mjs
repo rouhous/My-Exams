@@ -14,7 +14,7 @@ function paperLabel(id, src) {
     r2c: 'الدور الثاني (ج)', eve: 'الفترة المسائية', dh: 'الفترة الصباحية', sh1: 'الدور الأول' };
   let m = id.match(/-(\d{2})(\d{2})-?s(\d)(.*)$/);
   if (m && /^2\d$/.test(m[1]) && /^2\d$/.test(m[2])) {
-    const yr = '٢٠' + arDigits(m[1]) + '/٢٠' + arDigits(m[2]);
+    const yr = '\u2066٢٠' + arDigits(m[1]) + '/٢٠' + arDigits(m[2]) + '\u2069';
     const tail = (m[4] || '').replace(/^-/, '');
     const tagM = id.match(/-(?:moe|isi)-([a-z]{2})-(\d{2})(\d{2})-/);
     const tag = tagM ? ' (' + tagM[1].toUpperCase() + ')' : '';
