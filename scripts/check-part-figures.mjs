@@ -67,7 +67,7 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
     console.log(`فُحصت ${papers.length} ورقة.`);
     if (withFig.length) console.log(`بنود فيها صورة: ${withFig.length} — ${withFig.slice(0, 10).join(', ')}`);
     else console.log('لا بند فيه صورة الآن (كل صور البنود محوَّلة إلى subItems).');
-    if (withOpts.length) console.log(`بنود فيها خيارات (o): ${withOpts.length} — تُرسم اختيارًا من متعدد كما subItems: ${withOpts.slice(0, 8).join(', ')}`);
+    if (withOpts.length) console.log(`تنبيه: ${withOpts.length} بند فيه خيارات (o) — تُرسم اختيارًا من متعدد كما subItems، وتحتاج rec.choices مهيَّأة في مسار parts: ${withOpts.slice(0, 8).join(', ')}`);
     if (withRows.length) console.log(`تحذير: ${withRows.length} بند فيه جدول (rows) — مسار parts لا يرسمه: ${withRows.slice(0, 8).join(', ')}`);
     if (bad.length) {
       console.error(`\n✗ رسم الفروع: ${bad.length} مشكلة، البناء لا يمر:`);
