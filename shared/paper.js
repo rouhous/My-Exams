@@ -328,12 +328,15 @@
         cvRows += '<tr class="sec"><td>' + esc(r.label || '') + (branchLine ? ' <span class="cr">' + branchLine + '</span>' : '') + '</td>'
           + '<td>' + dg(r.total != null ? r.total : (r.branches || []).reduce(function (a, b) { return a + (+b.max || 0); }, 0)) + '</td><td></td><td></td><td></td></tr>';
       });
-    } else if (P.coverFlat || String(P.grade) === '12') {
+    } else if (P.coverFlat || String(P.grade) === '12' || /-comp\d*-t1$/.test(String(P.id || ''))) {
       cvFlat = true;
-      /* جدول غلاف مسطّح كما في أوراق الصف الثاني عشر الوزارية: صفّ لكل جزء مُدرَّج، بلا صفوف عناوين للأسئلة. */
+      /* جدول غلاف مسطّح كما في غلاف الوزارة: صفّ لكل سؤال رئيس برقمه ودرجته.
+         الورقة الشاملة تُبقى صفًّا لكل سؤال رئيس دون حروف الفروع ودون عناوين الأقسام،
+         أما أوراق الوحدات في الصف الثاني عشر فتُدرج الفروع بحروفها كما كان. */
+      var cvComp = /-comp\d*-t1$/.test(String(P.id || ''));
       allItems.forEach(function (it, i) {
         var n = i + 1, ps = it.subItems || it.parts;
-        if (ps && ps.length > 1) {
+        if (ps && ps.length > 1 && !cvComp) {
           ps.forEach(function (pp, pi) {
             cvRows += '<tr><td>' + dg(n) + (EN ? String.fromCharCode(97 + pi) : letterAt(P, pi)) + '</td><td>' + dg(pp.m) + '</td><td></td><td></td><td></td></tr>';
           });
