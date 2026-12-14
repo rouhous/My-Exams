@@ -677,7 +677,7 @@ window.PAPERS["g11-chemistry-moe-2526-s1"] = {
     {
      "q": "الجدول الدوري للعناصر",
      "f": "shared/ill/g11-chemistry-moe-2526-s1-f8.png",
-     "fc": "",
+     "fc": "الجدول الدوري للعناصر",
      "imgWidth": 620,
      "wide": true,
      "kind": "table",

@@ -738,7 +738,7 @@ window.PAPERS["g11-physics-moe-2526-s1"] = {
     {
      "q": "ملحق القوانين والثوابت",
      "f": "shared/ill/g11-physics-moe-2526-s1-f18.png",
-     "fc": "",
+     "fc": "ورقة القوانين",
      "imgWidth": 620,
      "wide": true,
      "kind": "table",
