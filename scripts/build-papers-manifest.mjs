@@ -174,6 +174,9 @@ checkAnswerLeak();
 await import('./build-fig-versions.mjs');
 /* تحذير فقط: تكرار ورقتين لنفس الصف والمادة والسنة والجلسة. لا يُفشل البناء. */
 /* حارس حساب الدرجات: مجموع كل سؤال = مفرداته، والمجموع الكلي = مجموع المفردات. */
+/* حارس أسماء الملفات: ملف ورقة باسم غير نظيف لا يُحمَّل أبدًا. */
+const { checkPaperFiles } = await import('./check-paper-files.mjs');
+checkPaperFiles();
 const { checkMarks } = await import('./check-marks.mjs');
 checkMarks();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
