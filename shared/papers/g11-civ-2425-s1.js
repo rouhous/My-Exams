@@ -442,3 +442,25 @@ window.PAPERS["g11-civ-2425-s1"] = {
   }
  ]
 };
+
+/* flatten nested sub-parts: the engine renders one level of parts only */
+(function () {
+ var p = window.PAPERS["g11-civ-2425-s1"];
+ p.sections.forEach(function (s) {
+  s.items.forEach(function (it) {
+   if (!it.parts) return;
+   var out = [];
+   it.parts.forEach(function (pt) {
+    if (!pt.parts) { out.push(pt); return; }
+    var head = { t: pt.t, m: 0, lines: 0 };
+    if (pt.f) { head.f = pt.f; head.fc = pt.fc; head.figLabel = pt.figLabel; if (pt.wide) head.wide = true; }
+    out.push(head);
+    pt.parts.forEach(function (sp) {
+     var o = {}; for (var k in sp) o[k] = sp[k];
+     out.push(o);
+    });
+   });
+   it.parts = out;
+  });
+ });
+})();
