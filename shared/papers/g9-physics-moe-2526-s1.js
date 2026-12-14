@@ -1,6 +1,7 @@
 window.PAPERS = window.PAPERS || {};
 window.PAPERS["g9-physics-moe-2526-s1"] = {
  "id": "g9-physics-moe-2526-s1",
+ "type": "moe",
  "grade": 9,
  "gradeAr": "الصف التاسع",
  "subject": "الفيزياء",
