@@ -3,6 +3,35 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+
+/* A readable name for a paper, from its id, because the paper's own title is the first
+   section heading and several papers share it (six cards all reading "LISTENING 1"). */
+function arDigits(x) { return String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]); }
+function paperLabel(id, src) {
+  const AR = { a: 'أ', b: 'ب', c: 'ج', d: 'د', e: 'هـ', f: 'و', g: 'ز' };
+  const ROUNDS = { '': 'الدور الأول', m: 'الفترة الصباحية', e: 'الفترة المسائية', r1: 'الدور الأول', r2: 'الدور الثاني',
+    r1m: 'الدور الأول · مسائية', r2m: 'الدور الثاني · مسائية', r1b: 'الدور الأول (ب)', r2b: 'الدور الثاني (ب)',
+    r2c: 'الدور الثاني (ج)', eve: 'الفترة المسائية', dh: 'الفترة الصباحية', sh1: 'الدور الأول' };
+  let m = id.match(/-(\d{2})(\d{2})-?s(\d)(.*)$/);
+  if (m && /^2\d$/.test(m[1]) && /^2\d$/.test(m[2])) {
+    const yr = '٢٠' + arDigits(m[1]) + '/٢٠' + arDigits(m[2]);
+    const tail = (m[4] || '').replace(/^-/, '');
+    const tagM = id.match(/-(?:moe|isi)-([a-z]{2})-(\d{2})(\d{2})-/);
+    const tag = tagM ? ' (' + tagM[1].toUpperCase() + ')' : '';
+    if (/-trial-/.test(id)) return 'اختبار تجريبي ' + yr + (ROUNDS[tail] ? ' · ' + ROUNDS[tail] : '');
+    if (ROUNDS[tail]) return 'وزاري ' + yr + tag + ' · ' + ROUNDS[tail];
+    const a = tail.match(/^a(?:-r(\d))?$/);
+    if (a) return 'وزاري ' + yr + tag + ' · ' + (a[1] ? (a[1] === '1' ? 'الدور الأول' : 'الدور الثاني') : 'نسخة أ');
+    return 'وزاري ' + yr + tag + (tail ? ' · ' + tail : '');
+  }
+  m = id.match(/-trial-([a-z])(?:-|$)/) || id.match(/-trial(\d)(?:-|$)/);
+  if (m) return 'اختبار تجريبي ' + (AR[m[1]] || arDigits(m[1]));
+  m = id.match(/-u(\d+)-s(\d)$/);
+  if (m) return 'الوحدة ' + arDigits(m[1]) + ' · اختبار قصير';
+  let t = (src.match(/"?\btitle"?\s*:\s*"([^"]+)"/) || [])[1] || '';
+  t = t.replace(/\s+/g, ' ').trim().slice(0, 70);
+  return t || id;
+}
 const dir = 'shared/papers';
 const out = {};
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js'));
@@ -30,8 +59,7 @@ for (const f of files) {
   const t = (s.match(/"?\bterm"?\s*:\s*(\d+)/) || [])[1];
   if (!g || !sub || !t) continue;
   const id = f.replace(/\.js$/, '');
-  let title = (s.match(/"?\btitle"?\s*:\s*"([^"]+)"/) || [])[1] || '';
-  title = title.replace(/\s+/g, ' ').trim().slice(0, 70);
+  let title = paperLabel(id, s);
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
