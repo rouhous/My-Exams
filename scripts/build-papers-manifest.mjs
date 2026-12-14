@@ -167,5 +167,8 @@ fs.writeFileSync('shared/papers-list.js', head + 'window.PAPERS_LIST=' + JSON.st
 /* حارس: كل ملف ورقة على القرص له مدخل في القائمة، وإلا نفشل بصوت عالٍ بدل فقدان صامت. */
 const { checkPapersIndex } = await import('./check-papers-index.mjs');
 checkPapersIndex();
+/* حارس تسريب الإجابة: يفشل البناء إذا ظهرت إجابة في عرض الطالب. */
+const { checkAnswerLeak } = await import('./check-answer-leak.mjs');
+checkAnswerLeak();
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
