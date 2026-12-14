@@ -36,7 +36,16 @@ function paperLabel(id, src) {
   if (m) return 'الوحدة ' + arDigits(m[1]) + ' · اختبار قصير';
   let t = (src.match(/"?\btitle"?\s*:\s*"([^"]+)"/) || [])[1] || '';
   t = t.replace(/\s+/g, ' ').trim().slice(0, 70);
-  return t || id;
+  if (t && t.length >= 12 && !/[:：]\s*$/.test(t)) return t;
+  /* اسم من المعرّف حين لا يحمل الملف اسمًا صالحًا */
+  const u = id.match(/-u(\d+)-/);
+  if (/-comp2-t/.test(id)) return 'اختبار شامل (٢) — تدريب';
+  if (/-comp-t/.test(id)) return 'اختبار شامل';
+  if (/-train/.test(id)) return 'تدريب' + (u ? ' · الوحدة ' + arDigits(u[1]) : '');
+  if (/-rev-t/.test(id)) return 'مراجعة شاملة';
+  if (/-trial/.test(id)) return 'اختبار تجريبي';
+  if (u) return 'الوحدة ' + arDigits(u[1]) + ' · اختبار قصير';
+  return id;
 }
 const dir = 'shared/papers';
 const out = {};
