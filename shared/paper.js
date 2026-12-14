@@ -320,6 +320,12 @@
         body += '</div></div>';
         if (!tmSec) meta.push(rec);
       });
+      /* كتلة داخل نموذج الإجابة فقط (sec.keyText): نص الاستماع للمعلّم أو نحوه.
+         لا تظهر في ورقة الطالب، لأنها تُطبع داخل .model الذي يفتحه زر «نموذج الإجابة» فقط. */
+      if (sec.keyText && sec.keyText.length) {
+        body += '<div class="model" data-model="sk' + si + '"><h4><span>' + esc(sec.keyLabel || 'نص للمعلّم') + '</span></h4><ul>' +
+          sec.keyText.map(function (par) { return '<li class="note knote">' + richText(par) + '</li>'; }).join('') + '</ul></div>';
+      }
       body += '</div>';
     });
 
@@ -428,6 +434,9 @@
       'Morning Session', 'Evening Session', 'Morning', 'Evening', 'Session', 'Semester', 'Term']
       .filter(function (x) { return x && String(x).trim().length > 1; });
     var scopeExtra = stripSaid(P.scope, saidParts);
+    /* نطاق اختُزل إلى كلمة واحدة بعد حذف ما يُقال في الترويسة (مثل «Semester One — Morning Schools»
+       التي كانت تُطبع «Schools» وحدها) لا يُطبع: الكلمة الشاردة أسوأ من غياب السطر. */
+    if (scopeExtra && scopeExtra.split(/\s+/).length < 2 && String(P.scope || '').trim().split(/\s+/).length > 1) scopeExtra = '';
     /* كثافة جدول الغلاف بحسب عدد صفوفه، حتى يبقى الجدول في الصفحة الأولى. */
     var cvN = (cvRows.match(/<tr/g) || []).length + 2;
     var cvCls = cvN > 44 ? ' cv-d4' : cvN > 34 ? ' cv-d3' : cvN > 24 ? ' cv-d2' : cvN > 14 ? ' cv-d1' : '';
