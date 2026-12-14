@@ -567,7 +567,7 @@ window.PAPERS["g11-english-elective-u1-t1"] = {
    "items": [
     {
      "m": 10,
-     "q": "Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Write at least 100 words.\n\nChoose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Write at least 100 words.\n• Informal email: Your friend follows many influencers online and believes everything they say. Write an email of at least 100 words to your friend. Explain how to check claims made by influencers and why it is important.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Write at least 100 words.\n• Informal email: Your friend follows many influencers online and believes everything they say. Write an email of at least 100 words to your friend. Explain how to check claims made by influencers and why it is important.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {
