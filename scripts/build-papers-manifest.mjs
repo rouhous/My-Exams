@@ -196,6 +196,9 @@ checkPartsAnswers();
 const { checkKeyCoverage } = await import('./check-key-coverage.mjs');
 checkKeyCoverage();
 /* حارس المفردات بلا درجة: كل مفردة سؤال لها درجة، والكتل المرجعية معروفة. */
+/* حارس فهرس الاختيار من متعدد: a من الصفر، ويطابق ما يصرّح به keyNote. */
+const { checkMcqIndex } = await import('./check-mcq-index.mjs');
+if (checkMcqIndex().some((x) => x.fatal)) process.exitCode = 1;
 const { checkNoMarkItems } = await import('./check-no-mark-items.mjs');
 {
   const bad = checkNoMarkItems();
