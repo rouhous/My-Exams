@@ -778,8 +778,9 @@ window.PAPERS["g12-chemistry-moe-2526-s1-r1"] = {
    "title": "المرفقات",
    "items": [
     {
-     "q": "الملحق رقم (١): ألوان ومدى قيم pH لبعض الكواشف الكيميائية",
+     "q": "ألوان ومدى قيم pH لبعض الكواشف الكيميائية",
      "f": "shared/ill/g12-chemistry-moe-2526-s1-r1-f18.png",
+     "figLabel": "الملحق رقم (١)",
      "fc": "ألوان ومدى قيم pH لبعض الكواشف الكيميائية",
      "imgWidth": 620,
      "wide": true,
@@ -790,8 +791,9 @@ window.PAPERS["g12-chemistry-moe-2526-s1-r1"] = {
      "paperNumber": 0
     },
     {
-     "q": "الملحق رقم (٢): سلسلة جهود الاختزال القياسية",
+     "q": "سلسلة جهود الاختزال القياسية",
      "f": "shared/ill/g12-chemistry-moe-2526-s1-r1-f19.png",
+     "figLabel": "الملحق رقم (٢)",
      "fc": "سلسلة جهود الاختزال القياسية E°/V",
      "imgWidth": 660,
      "wide": true,
