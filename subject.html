@@ -167,7 +167,8 @@ function sectionHTML(term,sec,cur,paps,en){
   var PLT=(window.PAPERS_LIST&&window.PAPERS_LIST[g]&&window.PAPERS_LIST[g][n]&&window.PAPERS_LIST[g][n][term])||[];
   PLT.forEach(function(pp){
    if(!pp||!pp.i||paps.indexOf(pp.i)>=0)return;
-   if(!/-train|drill|-comp2-t/.test(pp.i))return;
+   if(pp.lg)return;
+   if(pp.ty&&pp.ty!=='train')return;
    paps.push(pp.i);
    o+='<a class="row live" data-static="1" data-paper="'+pp.i+'" style="text-decoration:none;color:inherit" href="./paper.html?paper='+encodeURIComponent(pp.i)+'"><div class="ic">✎</div><div><b>'+esc(pp.t||pp.i)+'</b><small>تدريب · بنك أسئلة</small></div></a>';
   });
@@ -182,7 +183,8 @@ function sectionHTML(term,sec,cur,paps,en){
   var PLR=(window.PAPERS_LIST&&window.PAPERS_LIST[g]&&window.PAPERS_LIST[g][n]&&window.PAPERS_LIST[g][n][term])||[];
   PLR.forEach(function(pp){
    if(!pp||!pp.i||paps.indexOf(pp.i)>=0)return;
-   if(!/-rev-t/.test(pp.i))return;
+   if(pp.lg)return;
+   if(pp.ty&&pp.ty!=='rev')return;
    paps.push(pp.i);
    o+='<a class="row live" data-static="1" data-paper="'+pp.i+'" style="text-decoration:none;color:inherit" href="./paper.html?paper='+encodeURIComponent(pp.i)+'"><div class="ic">↻</div><div><b>'+esc(pp.t||pp.i)+'</b><small>مراجعة · مع نموذج الإجابة</small></div></a>';
   });
@@ -217,7 +219,8 @@ function sectionHTML(term,sec,cur,paps,en){
   var PL=(window.PAPERS_LIST&&window.PAPERS_LIST[g]&&window.PAPERS_LIST[g][n]&&window.PAPERS_LIST[g][n][term])||[];
   PL.forEach(function(pp){
    if(!pp||!pp.i||paps.indexOf(pp.i)>=0)return;
-   if(/-train|drill|-comp2-t|-rev-t/.test(pp.i))return;
+   if(pp.lg)return; /* نسخة قديمة: ملفها يعمل لكنها ليست في الشجرة */
+   if(pp.ty&&pp.ty!=='moe'&&pp.ty!=='trial'&&pp.ty!=='short'&&pp.ty!=='unit')return;
    paps.push(pp.i);
    o+='<a class="row live" data-static="1" data-paper="'+pp.i+'" style="text-decoration:none;color:inherit" href="./paper.html?paper='+encodeURIComponent(pp.i)+'"><div class="ic">✎</div><div><b>'+esc(pp.t||pp.i)+'</b><small>اختبار تفاعلي · مع نموذج الإجابة</small></div></a>';
   });

@@ -118,6 +118,7 @@ export function checkPapers(tree, papers) {
   const duplicated = [];
   const labelCollision = [];
   for (const p of papers) {
+    if (p.legacy) continue; /* ملف قديم يعمل برابطه، لكنه خارج الشجرة */
     const key = p.g + '|' + p.s + '|' + p.t;
     if (!p.g || !p.s || !p.t) { unplaced.push({ id: p.id, why: 'لا يعلن الصف أو المادة أو الفصل' }); continue; }
     if (!nodes.has(key)) { unplaced.push({ id: p.id, why: 'عقدة غير موجودة في الشجرة: ' + key }); continue; }
@@ -143,6 +144,7 @@ if (isMain) {
   } else {
     const tree = loadTree();
     if (!tree) { console.error('missing ' + TREE + ' — run with --init'); process.exit(1); }
+    markLegacy(papers);
     const r = checkPapers(tree, papers);
     console.log('placed:', r.placed, 'of', papers.length, '| unplaced:', r.unplaced.length, '| duplicate subject slugs:', r.duplicated.length, '| same-name pairs:', r.labelCollision.length);
     for (const u of r.unplaced) console.error('  UNPLACED', u.id, '-', u.why);

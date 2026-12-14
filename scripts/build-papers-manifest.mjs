@@ -2,7 +2,7 @@
    يُشغَّل بعد إضافة أي ورقة: node scripts/build-papers-manifest.mjs */
 import fs from 'node:fs';
 import path from 'node:path';
-import { paperType } from './build-site-tree.mjs';
+import { paperType, markLegacy, readPapers } from './build-site-tree.mjs';
 
 
 /* A readable name for a paper, from its id, because the paper's own title is the first
@@ -63,6 +63,7 @@ for (const f of files) {
   out[g][sub] = out[g][sub] || {};
   out[g][sub][t] = (out[g][sub][t] || 0) + 1;
 }
+const legacySet = new Set(markLegacy(readPapers()).map((x) => x.retire));
 const head = '/* مُولَّد آليًا — scripts/build-papers-manifest.mjs. لا تُحرّره يدويًا. */\n';
 fs.writeFileSync('shared/papers-manifest.js', head + 'window.PAPERS_MANIFEST=' + JSON.stringify(out) + ';\n');
 
@@ -81,7 +82,7 @@ for (const f of files) {
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
   const marks = (s.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || '';
-  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0 });
+  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(legacySet.has(id) ? { lg: 1 } : {}) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
 
