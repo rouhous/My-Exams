@@ -186,6 +186,9 @@ checkMarks();
 /* وزن الصور: تحذير فقط، لا يُفشل البناء. */
 const { checkImageWeight } = await import('./check-image-weight.mjs');
 checkImageWeight();
+/* حارس إجابات الفروع: نقاط الفروع = درجة المفردة، ولا إجابات على المستوى الأم. */
+const { checkPartsAnswers } = await import('./check-parts-answers.mjs');
+checkPartsAnswers();
 const { checkKeyCoverage } = await import('./check-key-coverage.mjs');
 checkKeyCoverage();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
