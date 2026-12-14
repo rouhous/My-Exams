@@ -22,6 +22,68 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r2"] = {
  "pages": 16,
  "questionPages": 15,
  "keepOptionOrder": true,
+ "coverRows": [
+  {
+   "label": "١",
+   "total": 4
+  },
+  {
+   "label": "٢",
+   "total": 5
+  },
+  {
+   "label": "٣",
+   "total": 4
+  },
+  {
+   "label": "٤",
+   "total": 5
+  },
+  {
+   "label": "٥",
+   "total": 6
+  },
+  {
+   "label": "٦",
+   "total": 4
+  },
+  {
+   "label": "٧",
+   "total": 7
+  },
+  {
+   "label": "٨",
+   "total": 2
+  },
+  {
+   "label": "٩",
+   "total": 7
+  },
+  {
+   "label": "١٠",
+   "total": 5
+  },
+  {
+   "label": "١١",
+   "total": 5
+  },
+  {
+   "label": "١٢",
+   "total": 4
+  },
+  {
+   "label": "١٣",
+   "total": 5
+  },
+  {
+   "label": "١٤",
+   "total": 4
+  },
+  {
+   "label": "١٥",
+   "total": 3
+  }
+ ],
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sections": [
   {
@@ -619,9 +681,11 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r2"] = {
   {
    "title": "قوانين المادة",
    "instruction": "ورقة القوانين المرفقة بالاختبار الوزاري.",
+   "teacherMarked": true,
    "items": [
     {
      "m": 0,
+     "paperNumber": 0,
      "q": "قوانين الرياضيات المتقدمة للصف الثاني عشر — الفصل الدراسي الأول",
      "f": "shared/ill/g12-math-adv-moe-2526-s1-r2-laws.png",
      "fc": "ورقة القوانين المرفقة: العلاقة بين الدرجات والراديان، قانون الجيب وقانون جيب التمام، طول القوس ومساحة القطاع والقطعة الدائرية ومساحة المثلث، والمتطابقات وقوانين الدوال المثلثية والدوريّة.",
