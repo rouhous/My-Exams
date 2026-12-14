@@ -18,7 +18,7 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  pages: 11,
+ "pages": 8,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",
@@ -36,7 +36,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "العنب (٥٠٪)"
       }
-     ]
+     ],
+     "paperNumber": 1
     },
     {
      "m": 1,
@@ -50,7 +51,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "١٥:٠٠"
       }
-     ]
+     ],
+     "paperNumber": 2
     },
     {
      "m": 1,
@@ -64,7 +66,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "مستحيلة (الدوار يحمل الأرقام ١ – ٦ فقط)"
       }
-     ]
+     ],
+     "paperNumber": 3
     },
     {
      "m": 2,
@@ -95,7 +98,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 4
     }
    ]
   },
@@ -113,7 +117,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "١٧"
       }
-     ]
+     ],
+     "paperNumber": 5
     },
     {
      "m": 1,
@@ -125,7 +130,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "(١) صواب (٢) خطأ"
       }
-     ]
+     ],
+     "paperNumber": 6
     },
     {
      "m": 1,
@@ -137,7 +143,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٠,٥ ← ١/٢ ، ٠,٧٥ ← ٣/٤"
       }
-     ]
+     ],
+     "paperNumber": 7
     },
     {
      "m": 1,
@@ -151,7 +158,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٥٠٪ (أو ١/٢ أو ٠,٥)"
       }
-     ]
+     ],
+     "paperNumber": 8
     }
    ]
   },
@@ -169,7 +177,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٢ ١/٢"
       }
-     ]
+     ],
+     "paperNumber": 9
     },
     {
      "m": 1,
@@ -181,7 +190,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "المكعب"
       }
-     ]
+     ],
+     "paperNumber": 10
     },
     {
      "m": 1,
@@ -195,7 +205,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "الهرم ← رباعي الأوجه ، المكعب ← سداسي الأوجه"
       }
-     ]
+     ],
+     "paperNumber": 11
     },
     {
      "m": 1,
@@ -207,7 +218,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "الرابع"
       }
-     ]
+     ],
+     "paperNumber": 12
     }
    ]
   },
@@ -225,7 +237,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٦,٦ جالون"
       }
-     ]
+     ],
+     "paperNumber": 13
     },
     {
      "m": 2,
@@ -241,7 +254,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "(٣) صواب (٤) خطأ"
       }
-     ]
+     ],
+     "paperNumber": 14
     },
     {
      "m": 2,
@@ -270,7 +284,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 15
     },
     {
      "m": 1,
@@ -284,7 +299,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٠٥:١٥ صباحًا"
       }
-     ]
+     ],
+     "paperNumber": 16
     }
    ]
   },
@@ -302,7 +318,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٤٨ بوصة"
       }
-     ]
+     ],
+     "paperNumber": 17
     },
     {
      "m": 1,
@@ -314,7 +331,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٣٢٠"
       }
-     ]
+     ],
+     "paperNumber": 18
     },
     {
      "m": 2,
@@ -332,7 +350,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "المحيط = ١٨ سم"
       }
-     ]
+     ],
+     "paperNumber": 19
     },
     {
      "m": 1,
@@ -346,7 +365,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٢٢ لاعبًا"
       }
-     ]
+     ],
+     "paperNumber": 20
     },
     {
      "m": 1,
@@ -360,7 +380,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٦"
       }
-     ]
+     ],
+     "paperNumber": 21
     }
    ]
   },
@@ -395,7 +416,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 22
     },
     {
      "m": 1,
@@ -407,7 +429,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٨"
       }
-     ]
+     ],
+     "paperNumber": 23
     },
     {
      "m": 1,
@@ -419,7 +442,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٢١:٢٠"
       }
-     ]
+     ],
+     "paperNumber": 24
     },
     {
      "m": 1,
@@ -431,7 +455,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٤٥"
       }
-     ]
+     ],
+     "paperNumber": 25
     },
     {
      "m": 1,
@@ -443,7 +468,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "الأربعاء"
       }
-     ]
+     ],
+     "paperNumber": 26
     },
     {
      "kind": "table",
@@ -471,7 +497,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "العرض = ٨ سم (٧٢ ÷ ٩)"
       }
-     ]
+     ],
+     "paperNumber": 27
     }
    ]
   },
@@ -489,7 +516,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٠,٤٥"
       }
-     ]
+     ],
+     "paperNumber": 28
     },
     {
      "m": 1,
@@ -501,7 +529,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٥-"
       }
-     ]
+     ],
+     "paperNumber": 29
     },
     {
      "m": 2,
@@ -517,7 +546,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٢٥٠ + ١٠٠ = ٣٥٠ مليلترًا"
       }
-     ]
+     ],
+     "paperNumber": 30
     },
     {
      "m": 2,
@@ -535,7 +565,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "الرقمان: ٣ و٧"
       }
-     ]
+     ],
+     "paperNumber": 31
     }
    ]
   },
@@ -553,7 +584,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "لا؛ لأن ٢/١٤ يكافئ ١/٧ ومقامه عدد زوجي"
       }
-     ]
+     ],
+     "paperNumber": 32
     },
     {
      "m": 1,
@@ -565,7 +597,8 @@ window.PAPERS["g6-maths-moe-2425-s2a"] = {
        "m": 1,
        "t": "٣٨"
       }
-     ]
+     ],
+     "paperNumber": 33
     }
    ]
   }
