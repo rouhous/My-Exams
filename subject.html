@@ -103,27 +103,39 @@ function tabBar(term,active){
  return o+'</div>';
 }
 /* بطاقة ورقة لا تظهر إلا إذا كان ملفها منشورًا فعلًا */
-function paperRow(h,pid,ic,t,sm,paps){if(!pid)return h;paps.push(pid);return h+row(PapersIndex.url(pid),ic,t,sm).replace('<a class="row live"','<a data-paper="'+pid+'" style="display:none" class="row live"')}
+function paperRow(h,pid,ic,t,sm,paps,attr){if(!pid||paps.indexOf(pid)>=0)return h;paps.push(pid);
+ return h+row(PapersIndex.url(pid),ic,t,sm).replace('<a class="row live"','<a data-paper="'+pid+'"'+(attr?' '+attr:'')+' style="display:none" class="row live"')}
+function arNum(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]})}
+/* أسماء الأوراق تتبع حجمها: قصيرة للوحدة، تجريبية شاملة، وزارية سابقة.
+   واختبارات الوحدة تُرقَّم بعد معرفة أيّها منشور، فلا تبقى أرقام فاضية. */
+function numberShorts(){
+ var groups={},list=document.querySelectorAll('[data-short]');
+ for(var i=0;i<list.length;i++){var el=list[i];var k=el.getAttribute('data-short');(groups[k]=groups[k]||[]).push(el)}
+ Object.keys(groups).forEach(function(k){groups[k].forEach(function(el,i){
+  var b=el.querySelector('b');if(b)b.textContent='الوحدة '+k+' — اختبار قصير'+(i?' '+arNum(i+1):'');
+ })});
+}
 function paperRows(units,term,paps,mode){
  var h='';if(!window.PapersIndex)return h;
  if(mode==='exams'){
   units.forEach(function(u){
    var pid=PapersIndex.idFor(g,n,u.u,term);if(!pid)return;
-   h=paperRow(h,pid,u.u,'الوحدة '+u.u+' — اختبار بالشكل الوزاري','اختبار على نمط امتحان الوزارة، مع نموذج الإجابة',paps);
-   [pid.replace(/-u(\d+)-t/,'-u$1-short-t'),pid.replace(/-u(\d+)-t(\d)/,'-u$1-s$2'),pid+'-s1',pid+'-s2'].forEach(function(shid){
+   var attr='data-short="'+u.u+'"';
+   h=paperRow(h,pid,u.u,'الوحدة '+u.u+' — اختبار قصير','اختبار قصير على الوحدة، في حصة واحدة',paps,attr);
+   [pid.replace(/-u(\d+)-t/,'-u$1-short-t'),pid+'-s1',pid+'-s2'].forEach(function(shid){
     if(!shid||shid===pid)return;
-    h=paperRow(h,shid,'⏱','الوحدة '+u.u+' — اختبار قصير — ١٥ درجة','اختبار قصير على الوحدة في حصة واحدة، للتدريب',paps);
+    h=paperRow(h,shid,'⏱','الوحدة '+u.u+' — اختبار قصير','اختبار قصير آخر على الوحدة نفسها',paps,attr);
    });
    var sid=PapersIndex.shortIdFor?PapersIndex.shortIdFor(g,n,u.u,term):'';
-   if(sid)h=paperRow(h,sid,'⏱','الوحدة '+u.u+' — اختبار قصير ١٠ درجات','اختبار قصير على الوحدة، تصحيحه آلي، لا يُحتسب كاختبار كامل',paps);
+   if(sid)h=paperRow(h,sid,'⏱','الوحدة '+u.u+' — اختبار قصير','اختبار قصير على الوحدة، تصحيحه آلي',paps,attr);
   });
   var cpid=PapersIndex.idFor(g,n,'comp',term);
-  if(cpid)h=paperRow(h,cpid,'📄','شامل — اختبار بالشكل الوزاري','اختبار على نمط امتحان الوزارة، مع نموذج الإجابة',paps);
+  if(cpid)h=paperRow(h,cpid,'📄','اختبار تجريبي شامل','يشمل كل وحدات الفصل، بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
   var scp=PapersIndex.shortCompIdFor?PapersIndex.shortCompIdFor(g,n,term):'';
-  if(scp)h=paperRow(h,scp,'📄','شامل — نسخة ثانية','نسخة ثانية من الشامل بالشكل الوزاري، مع نموذج الإجابة',paps);
+  if(scp)h=paperRow(h,scp,'📄','اختبار تجريبي شامل — نسخة ثانية','نسخة ثانية من الاختبار التجريبي الشامل، مع نموذج الإجابة',paps);
   [1,2,3,4].forEach(function(k){
    var tid=PapersIndex.trialId(g,n,k,term);
-   if(tid)h=paperRow(h,tid,'◈','اختبار تجريبي '+k+' — بالشكل الوزاري','اختبار تجريبي على نمط امتحان الوزارة، مع نموذج الإجابة',paps);
+   if(tid)h=paperRow(h,tid,'◈','اختبار تجريبي شامل '+arNum(k),'يشمل كل وحدات الفصل، مع نموذج الإجابة',paps);
   });
  }else{
   var c2=PapersIndex.idFor(g,n,'comp2',term);
@@ -161,7 +173,7 @@ function sectionHTML(term,sec,cur,paps){
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
  }else if(sec==='rev'){
   var rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';
-  if(rvp)o+=paperRow('',rvp,'📄','مراجعة — ورقة بالشكل الوزاري','مراجعة شاملة بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
+  if(rvp)o+=paperRow('',rvp,'📄','مراجعة — ورقة شاملة','مراجعة شاملة بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
   var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
   if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'📘',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
@@ -171,7 +183,7 @@ function sectionHTML(term,sec,cur,paps){
   o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));
   if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
  }else{
-  o+=pPast?row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبارات الوزارة كما نزلت','بالاسم والدور، من أرشيف الوزارة'):pend('▤','اختبارات الوزارة كما نزلت','لا اختبارات وزارية سابقة لهذه المادة في هذا الفصل');
+  o+=pPast?row('./past-exams.html#p/'+g+'///'+enc,'▤','اختبار وزاري سابق','أوراق الوزارة من زاويتي، كما نزلت'):pend('▤','اختبار وزاري سابق','لا اختبارات وزارية سابقة لهذه المادة في هذا الفصل');
   o+=paperRows(units,term,paps,'exams');
   o+='<div id="pnone" style="display:none" class="row"><div class="ic">◌</div><div><b>لا توجد اختبارات تفاعلية منشورة بعد</b><small>ستظهر هنا اختبارات هذه المادة فور نشرها</small></div></div>';
  }
@@ -183,7 +195,7 @@ function mainHTML(term,ready){
  if(!ready)o+='<div class="row" style="color:inherit"><div class="ic">◌</div><div><b>هذه المادة قيد الإعداد <span class="lp-badge soon">قيد الإعداد</span></b><small>لم تُنشر وحدات '+esc(n)+' للصف '+(GN[g]||'')+' بعد؛ الأقسام أدناه تبيّن ما هو جاهز وما لم يُنشر.</small></div></div>';
  [['train','✎','تدريب','أسئلة على كل وحدة، بنوك أسئلة، وبطاقات'],
   ['rev','↻','مراجعة','ملخصات الوحدات والدروس، ومراجعة المادة'],
-  ['papers','◈','اختبارات سابقة','بالشكل الوزاري، وشاملة، وتجريبية']].forEach(function(s){
+  ['papers','◈','اختبارات سابقة','قصيرة للوحدات، وتجريبية شاملة، ووزارية سابقة']].forEach(function(s){
   o+=row('#t'+term+'/'+s[0],s[1],s[2],s[3]);
  });
  return o;
@@ -198,7 +210,7 @@ function footHTML(term){
 function probe(paps){
  if(!window.PapersIndex||!paps.length)return;
  var shown=0,left=paps.length;
- paps.forEach(function(pid){PapersIndex.exists(pid,function(ok){var el=document.querySelector('[data-paper="'+pid+'"]');if(ok){if(el)el.style.display='';shown++}else if(el&&el.parentNode){el.parentNode.removeChild(el)}if(--left===0){var pn=document.getElementById('pnone');if(pn&&!shown)pn.style.display=''}})});
+ paps.forEach(function(pid){PapersIndex.exists(pid,function(ok){var el=document.querySelector('[data-paper="'+pid+'"]');if(ok){if(el)el.style.display='';shown++}else if(el&&el.parentNode){el.parentNode.removeChild(el)}if(--left===0){numberShorts();var pn=document.getElementById('pnone');if(pn&&!shown)pn.style.display=''}})});
 }
 /* زر رجوع الترويسة: من أي تبويب يرجع إلى الصفحة الرئيسية للمادة، ومنها إلى الفصل */
 function patchBack(target){
