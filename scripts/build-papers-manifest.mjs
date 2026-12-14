@@ -61,7 +61,7 @@ function paperLabel(id, src) {
 }
 const dir = 'shared/papers';
 const out = {};
-const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js'));
+const files = fs.readdirSync(dir).filter((f) => /^g\d{1,2}-[a-z0-9]+(?:-[a-z0-9]+)*\.js$/.test(f));
 for (const f of files) {
   const s = fs.readFileSync(path.join(dir, f), 'utf8');
   /* bare keys ("grade: 12") and quoted keys ("grade": 12) both occur in shared/papers/. */

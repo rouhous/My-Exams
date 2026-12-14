@@ -60,8 +60,12 @@ export function exclusionReason(p) {
   return '';
 }
 
+/* ملفات الأوراق فقط: اسم يطابق معرّف الورقة. أي اسم آخر (بادئة رقم من رفع GitHub مثلًا)
+   لا يُحمَّل أصلًا، فلا يُحسب ورقةً ولا يدخل القوائم. */
+export const cleanPaperFile = (f) => f.endsWith('.js') && /^g\d{1,2}-[a-z0-9]+(?:-[a-z0-9]+)*\.js$/.test(f);
+
 export function readPapers() {
-  return fs.readdirSync(DIR).filter((f) => f.endsWith('.js')).map((f) => {
+  return fs.readdirSync(DIR).filter(cleanPaperFile).map((f) => {
     const src = fs.readFileSync(path.join(DIR, f), 'utf8');
     const id = f.replace(/\.js$/, '');
     return {
