@@ -78,7 +78,7 @@ subs.forEach(function(s,i){
 });
 o+='<h2 class="lp-sec">أدوات الفصل</h2>';
 o+='<a class="lp-card" href="./practice.html?grade='+g+'&term='+t+'"><div class="lp-ico">✎</div><div class="lp-txt"><h3>تدرّب</h3><p>بالدرس، بالوحدة، أو شامل على الفصل</p></div><div class="lp-arrow">‹</div></a>';
-o+='<a class="lp-card" href="./papers.html?grade='+g+'&term='+t+'"><div class="lp-ico">▤</div><div class="lp-txt"><h3>'+(g>=5&&g<=12?'اختبارات الفصل':'اختبارات الفصل الوزارية')+'</h3><p data-ptotal>'+(g>=5&&g<=12?'اختبارات الوحدات والشاملة، بالشكل الوزاري':'اختبارات الوحدات والشاملة، بالشكل الوزاري')+'</p></div><div class="lp-arrow">‹</div></a>';
+o+='<a class="lp-card" href="./papers.html?grade='+g+'&term='+t+'"><div class="lp-ico">▤</div><div class="lp-txt"><h3>'+(g>=5&&g<=12?'اختبارات الفصل':'اختبارات الفصل الوزارية')+'</h3><p data-ptotal>'+(g>=5&&g<=12?'اختبارات قصيرة للوحدات، وتجريبية شاملة':'اختبارات قصيرة للوحدات، وتجريبية شاملة')+'</p></div><div class="lp-arrow">‹</div></a>';
 
 o+='<p class="lp-note">كل مادة تفتح على وحداتها في هذا الفصل، وكل وحدة على دروسها. الملخّص والأسئلة داخل صفحة الدرس.</p>';
 document.getElementById('app').innerHTML=o;
@@ -94,7 +94,7 @@ subs.forEach(function(s,i){
    else {label='▤ لا اختبارات وزارية بعد'}
    if(el)el.textContent=label;
   total.n+=n;total.left--;
-  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=(total.n>0?LP.ar(total.n)+(total.n===1?' اختبار وزاري':' اختبارات وزارية'):'لا اختبارات وزارية')+' للفصل، بالشكل الوزاري';}
+  if(total.left===0){var tt=document.querySelector('[data-ptotal]');if(tt)tt.textContent=(total.n>0?LP.ar(total.n)+(total.n===1?' اختبار وزاري':' اختبارات وزارية'):'لا اختبارات وزارية')+' للفصل';}
 
  }
  var mf=window.PAPERS_MANIFEST&&window.PAPERS_MANIFEST[g]&&window.PAPERS_MANIFEST[g][s];

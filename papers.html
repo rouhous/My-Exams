@@ -31,7 +31,7 @@ var esc=LP.esc,ar=LP.ar,subs=LP.subjectsOf(g),total=0,left=subs.length,gradeFive
 document.title=(gradeFive?'اختبارات ':'اختبارات ')+LP.termName(t)+' | جاهز للاختبارات';
 var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(LP.GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+t+'">'+LP.termName(t)+'</a><i>›</i>'+(gradeFive?'اختبارات الفصل':'اختبارات الفصل')+'</div>';
 o+='<h1 class="lp-h1">'+(gradeFive?'اختبارات ':'اختبارات ')+LP.termName(t)+(gradeFive?'':' الوزارية')+'</h1>';
-o+='<p class="lp-sub" id="lpsub">'+(gradeFive?'اختبارات الوحدات والشاملة، بالشكل الوزاري، مع نموذج الإجابة':'اختبارات الوحدات والشاملة، بالشكل الوزاري، مع نموذج الإجابة')+'</p>';
+o+='<p class="lp-sub" id="lpsub">'+(gradeFive?'اختبارات قصيرة للوحدات، وتجريبية شاملة، مع نموذج الإجابة':'اختبارات قصيرة للوحدات، وتجريبية شاملة، مع نموذج الإجابة')+'</p>';
 o+='<div id="lpsecs"></div>';
 o+='<div class="lp-empty" id="lpnone" hidden>'+(gradeFive?'لا توجد اختبارات منشورة لهذا الفصل بعد. ستظهر هنا فور نشرها.':'لا توجد اختبارات منشورة لهذا الفصل بعد. ستظهر هنا فور نشرها.')+'</div>';
 o+='<p class="lp-note">'+(gradeFive?'الاختبار يُحل على الشاشة أو يُطبع. الأسئلة نفسها موجودة في التدريب، والاختبار شكل الامتحان.':'الاختبار تُحل على الشاشة أو تُطبع. الأسئلة نفسها موجودة في التدريب، والاختبار شكل الامتحان.')+'</p>';
@@ -44,13 +44,13 @@ subs.forEach(function(s,i){
  var labels={};
  LP.unitsOf(g,s,t).forEach(function(u){
   var id=PapersIndex.idFor(g,s,u.u,t);
-  if(id)labels[id]={t:LP.unitTitle(u),p:u.p,u:u.u};
+  if(id)labels[id]={t:'اختبار قصير — '+LP.unitTitle(u),p:u.p,u:u.u};
  });
- for(var n=1;n<=4;n++){var tid=PapersIndex.trialId(g,s,n,t);if(tid)labels[tid]={t:'اختبار تجريبي '+ar(n),p:0,u:0,trial:n};}
+ for(var n=1;n<=4;n++){var tid=PapersIndex.trialId(g,s,n,t);if(tid)labels[tid]={t:'اختبار تجريبي شامل '+ar(n),p:0,u:0,trial:n};}
  var cid=PapersIndex.idFor(g,s,'comp',t);
- if(cid)labels[cid]={t:'شامل · اختبار الفصل',p:0,u:0,comp:1};
+ if(cid)labels[cid]={t:'اختبار تجريبي شامل',p:0,u:0,comp:1};
  var c2id=PapersIndex.idFor(g,s,'comp2',t);
- if(c2id)labels[c2id]={t:'شامل (٢) · اختبار الفصل',p:0,u:0,comp:2};
+ if(c2id)labels[c2id]={t:'شامل (٢) — تدريب',p:0,u:0,comp:2};
 
  LP.papers(g,s,t,function(count,ids){
   if(ids&&ids.length){
@@ -67,7 +67,7 @@ subs.forEach(function(s,i){
    var none=document.getElementById('lpnone');
    if(none&&!total)none.hidden=false;
    var sub=document.getElementById('lpsub');
-   if(sub)sub.textContent=total?(gradeFive?String(total)+' اختبارًا · '+LP.termName(t)+' · '+esc(LP.GN[g]):ar(total)+' '+LP.papersWord(total)+' · '+LP.termName(t)+' · '+esc(LP.GN[g])):(gradeFive?'اختبارات '+LP.termName(t)+' بالشكل الوزاري':'اختبارات '+LP.termName(t)+' بالشكل الوزاري');
+   if(sub)sub.textContent=total?(gradeFive?String(total)+' اختبارًا · '+LP.termName(t)+' · '+esc(LP.GN[g]):ar(total)+' '+LP.papersWord(total)+' · '+LP.termName(t)+' · '+esc(LP.GN[g])):(gradeFive?'اختبارات '+LP.termName(t)+' — قصيرة وتجريبية':'اختبارات '+LP.termName(t)+' — قصيرة وتجريبية');
 
   }
  });
