@@ -26,7 +26,7 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–7)",
-   "instruction": "You are going to hear a conversation between a school teacher and a parent. Listen, and shade in the bubble next to the correct option.\n(التسجيل الوزاري الأصلي غير مرفوع على الموقع بعد.)",
+   "instruction": "You are going to hear a conversation between a school teacher and a parent. Listen, and shade in the bubble next to the correct option.",
    "items": [
     {
      "m": 1,
@@ -105,11 +105,15 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
      "a": 2,
      "paperNumber": 7
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g11-english-core-2425-s1-r1-listening.mp3",
+    "label": "تسجيل الاستماع الرسمي للوزارة"
+   }
   },
   {
    "title": "LISTENING 2 (Items 8–15)",
-   "instruction": "You are going to hear a talk about Sulawesi Island.\n(التسجيل الوزاري الأصلي غير مرفوع على الموقع بعد.)",
+   "instruction": "You are going to hear a talk about Sulawesi Island.",
    "items": [
     {
      "m": 1,
@@ -203,7 +207,11 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
      "a": 2,
      "paperNumber": 15
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g11-english-core-2425-s1-r1-listening.mp3",
+    "label": "تسجيل الاستماع الرسمي للوزارة"
+   }
   },
   {
    "title": "VOCABULARY (Items 1–5)",
