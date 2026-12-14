@@ -116,7 +116,10 @@
         .replace(/^\s*(?:الشكل|شكل|Figure|Fig\.?)\s*\(?\s*[٠-٩0-9]+\s*\)?\s*[:\-–—.]?\s*/, '')
         .trim();
     }
+    /* بعض الأوراق تكتب مسار الشكل «ill/x.svg» بدل «shared/ill/x.svg»، فنصحّحه هنا. */
+    function figPath(p) { p = String(p == null ? '' : p); return p.replace(/^\/?(?:shared\/)?(ill\/)/, 'shared/$1'); }
     function figHtml(path, n, cap, w) {
+      path = figPath(path);
       var cc = stripFigCap(cap);
       return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
         '<figcaption>الشكل (' + toAr(n) + ')' + (cc ? ': ' + esc(cc) : '') + '</figcaption></figure>';
