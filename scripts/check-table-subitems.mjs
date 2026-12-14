@@ -12,11 +12,12 @@ const ENGINE = 'shared/paper.js';
 export function checkTableSubitems({ quiet = false, dir = DIR } = {}) {
   const engine = fs.readFileSync(ENGINE, 'utf8');
   /* فرع الجدول: نأخذ ما بين `kind === 'table'` ونهاية الفرع التقريبي. */
-  const i = engine.indexOf("else if (kind === 'table')");
-  /* الفرع ينتهي عند أول `} else` بعده؛ لا نقرأ ما بعده حتى لا نرى subItems في فرع آخر. */
-  const j = i >= 0 ? engine.indexOf('} else', i) : -1;
-  const branch = i >= 0 && j > i ? engine.slice(i, j) : '';
-  const engineHandles = /subItems/.test(branch);
+  /* المحرّك الصحيح: مفردة جدول لها بنود فرعية تُوجَّه لمسار المفردات الفرعية (hasSub)،
+     ويرسم جدولها قبلها. أي اختفاء لأحد الشرطين = رجوع العيب. */
+  const routesToSubs = /kind === 'table' && !hasSub/.test(engine) && /hasSub/.test(engine);
+  const drawsTableFirst = /it\.rows && it\.rows\.length\) body \+= tableHtml\(it, key \+ '\.t'\)/.test(engine);
+  const runtimeThrow = /has subItems but none were printed/.test(engine);
+  const engineHandles = routesToSubs && drawsTableFirst;
 
   const hits = [];
   for (const f of fs.readdirSync(dir).filter((x) => /^g\d{1,2}-[a-z0-9]+(?:-[a-z0-9]+)*\.js$/.test(x))) {
@@ -41,13 +42,13 @@ export function checkTableSubitems({ quiet = false, dir = DIR } = {}) {
     for (const s of P.sections || []) for (const it of s.items || []) { n++; walk(it); }
   }
   const bad = [];
-  if (!engineHandles && hits.length) {
-    bad.push(`${ENGINE}: فرع kind='table' لا يقرأ subItems`);
+  if (!engineHandles) {
+    bad.push(`${ENGINE}: مفردة الجدول ذات البنود الفرعية لم تعد تُوجَّه لمسار المفردات الفرعية (routes=${routesToSubs} tableFirst=${drawsTableFirst} throw=${runtimeThrow})`);
     for (const h of hits) bad.push(`${h.id} · مفردة ${h.item} · ${h.subs} بندًا فرعيًا ستُسقط نقاطه`);
   }
   if (!quiet) {
     if (!hits.length) console.log('✓ لا مفردة جدول ببنود فرعية.');
-    else if (engineHandles) console.log(`✓ العارض يعالج subItems في فرع الجدول (${hits.length} مفردة جدول ببنود فرعية).`);
+    else if (engineHandles) console.log(`✓ العارض يوجّه مفردة الجدول ذات البنود الفرعية لمسار المفردات الفرعية ويرسم جدولها قبلها (${hits.length} مفردة كذلك، كلها تُطبع الآن).`);
     if (bad.length) {
       console.error(`\n✗ إسقاط نقاط الجدول: ${bad.length} حالة، البناء لا يمر:`);
       for (const b of bad) console.error('  ' + b);
