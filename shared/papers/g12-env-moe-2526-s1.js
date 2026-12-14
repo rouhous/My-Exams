@@ -75,7 +75,7 @@ window.PAPERS['g12-env-moe-2526-s1'] = {
         {
           m: 4,
           q: 'يبين الشكل (٤) سمكة عظمية تعيش في وسط مالح تبلغ ملوحته 3.5%.',
-          f: 'shared/ill/g12-env-moe-2526-s1-f4.svg',
+          f: 'shared/ill/g12-env-moe-2526-s1-f4.png',
           fc: 'سمكة عظمية في وسط مالح',
           imgWidth: 430,
           subItems: [
@@ -380,7 +380,7 @@ window.PAPERS['g12-env-moe-2526-s1'] = {
         {
           m: 2,
           q: 'يوضح الشكل (٢٥) مستويات ثاني أكسيد الكربون خلال 800,000 سنة.',
-          f: 'shared/ill/g12-env-moe-2526-s1-f13.svg',
+          f: 'shared/ill/g12-env-moe-2526-s1-f13.png',
           fc: 'مستويات ثاني أكسيد الكربون خلال 800,000 سنة',
           imgWidth: 430,
           subItems: [
