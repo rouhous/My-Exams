@@ -58,9 +58,11 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
   const engine = fs.readFileSync(ENGINE, 'utf8');
   const draws = (engine.match(/figs\[p\.f\] === undefined/g) || []).length;
   const drawsOpts = (engine.match(/mcqHtml\(p, /g) || []).length;
-  const engineOk = draws >= 2 && drawsOpts >= 2;
+  /* جدول المفردة: مسار table ومسار mcq كلاهما يرسمه. */
+  const drawsTables = (engine.match(/tableHtml\(it, /g) || []).length;
+  const engineOk = draws >= 2 && drawsOpts >= 2 && drawsTables >= 2;
   const bad = [];
-  if (!engineOk) bad.push(`${ENGINE}: مسار parts لا يرسم صورة البند أو خياراته (figHtml ${draws} مرة، mcqHtml ${drawsOpts} مرة، المطلوب ٢ لكل)`);
+  if (!engineOk) bad.push(`${ENGINE}: مسار ناقص (figHtml ${draws}، mcqHtml ${drawsOpts}، tableHtml-it ${drawsTables}؛ المطلوب ٢ لكل)`);
   for (const b of badOpts) bad.push(`بند بخيارات وإجابة صحيحة غير صالحة: ${b}`);
   for (const m of missingFile) bad.push(`ملف صورة البند غير موجود: ${m}`);
   if (!quiet) {

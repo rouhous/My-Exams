@@ -305,6 +305,8 @@
             + '<p class="mphint">اضغط على الخريطة لتحديد الموقع.</p>';
           body += modelHtml(key, m, it.points, rec, it);
         } else if (kind === 'mcq') {
+          /* جدول المفردة يُرسم قبل خياراتها: مفردة اختيار من متعدد قد تحمل جدولًا (rows). */
+          if (it.rows && it.rows.length) body += tableHtml(it, key + '.t');
           body += mcqHtml(it, key, m);
         } else if (kind === 'table') {
           body += tableHtml(it, key);
