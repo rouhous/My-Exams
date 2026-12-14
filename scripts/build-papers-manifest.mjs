@@ -182,6 +182,9 @@ const { checkPaperFiles } = await import('./check-paper-files.mjs');
 checkPaperFiles();
 const { checkMarks } = await import('./check-marks.mjs');
 checkMarks();
+/* حارس تغطية المفتاح: كل مفردة لها إجابة في الحقول التي يقرأها المحرّك. */
+const { checkKeyCoverage } = await import('./check-key-coverage.mjs');
+checkKeyCoverage();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
