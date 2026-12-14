@@ -288,7 +288,8 @@ window.PAPERS["g8-islamic-u2-t1"] = {
         }
        ]
       }
-     ]
+     ],
+     "m": 3
     },
     {
      "m": 2,
@@ -344,7 +345,8 @@ window.PAPERS["g8-islamic-u2-t1"] = {
         }
        ]
       }
-     ]
+     ],
+     "m": 3
     },
     {
      "m": 2,

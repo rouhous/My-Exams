@@ -300,7 +300,8 @@ window.PAPERS["g8-maths-trial1-t1"] = {
        ]
       }
      ],
-     "lv": "معرفة"
+     "lv": "معرفة",
+     "m": 2
     }
    ]
   },
