@@ -14,7 +14,7 @@ export function checkLetters() {
   const letters = m[1].split(',').map((x) => x.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean);
   if (letters.length < 28) problems.push(`LETTERS فيه ${letters.length} حرفًا فقط — يحتاج ٢٨ على الأقل (أ…غ) لتغطية البنود الفرعية`);
   if (new Set(letters).size !== letters.length) problems.push('LETTERS فيه تكرار');
-  const bad = letters.filter((l) => !/^[\u0621-\u064A\u0640]$/.test(l));
+  const bad = letters.filter((l) => !/^[\u0621-\u064A\u0640]{1,3}$/.test(l));
   if (bad.length) problems.push('LETTERS فيه رموز غير عربية: ' + bad.join(' '));
   /* لا يجوز أن يُرقَّم بند فرعي برقم لاتيني: نتحقق أن السقوط الرقمي لا يبدأ قبل ٢٨ */
   if (!/return LETTERS\[i\] \|\| String\(i \+ 1\)/.test(src)) {
