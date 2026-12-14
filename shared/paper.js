@@ -196,9 +196,18 @@
       if (it.rows && it.rows.length) return false;
       return it.kind === 'table' || /ملحق|مرفق/.test(String(it.q || ''));
     }
+    /* درجة البند: صريحة، أو مجموع أبنائه (وهم قد يتداخلون)، أو مجموع نقاطه، أو درجة واحدة. */
+    function partMarks(p) {
+      if (!p) return 0;
+      if (p.m != null) return +p.m;
+      var kids = (p.parts && p.parts.length) ? p.parts : ((p.subItems && p.subItems.length) ? p.subItems : null);
+      if (kids) return kids.reduce(function (a, x) { return a + partMarks(x); }, 0);
+      if (p.points && p.points.length) return p.points.reduce(function (a, x) { return a + (+x.m || 0); }, 0);
+      return 0;
+    }
     function marks(it) {
       var ps = it.subItems || it.parts;
-      if (ps) return ps.reduce(function (a, p) { return a + (+p.m || 0); }, 0);
+      if (ps) return ps.reduce(function (a, p) { return a + partMarks(p); }, 0);
       if (it.m != null) return +it.m;
       return isAppendixFig(it) ? 0 : 1;
     }
@@ -320,9 +329,7 @@
            ودرجة البند الأب = مجموع أبنائه إن لم تُذكر صريحة. */
         function renderPartNode(cp, ck, depth, ordinal) {
           var kids = (cp.parts && cp.parts.length) ? cp.parts : ((cp.subItems && cp.subItems.length) ? cp.subItems : null);
-          var cm = cp.m != null ? +cp.m
-            : (kids ? kids.reduce(function (a, x) { return a + (+x.m || 0); }, 0)
-              : (cp.points && cp.points.length ? cp.points.reduce(function (a, x) { return a + (+x.m || 0); }, 0) : 0));
+          var cm = partMarks(cp);
           var label = depth === 0 ? under(cp.t || '') : ('<span class="pnum">(' + toAr(ordinal) + ')</span> ' + under(cp.t || ''));
           var out = '<div class="part' + (depth > 0 ? ' subpart' : '') + '"><p class="plabel">' + label + ' <span class="pm2">(' + toAr(cm) + ')</span></p>';
           if (cp.f) { if (figs[cp.f] === undefined) { figN++; figs[cp.f] = figN; } out += figHtml(cp.f, figs[cp.f], cp.fc, cp.wide === true ? 'wide' : cp.imgWidth, cp.figLabel || cp.figName); }
