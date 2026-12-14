@@ -214,7 +214,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
    "title": "VOCABULARY (Items 16–20)",
    "items": [
     {
-     "m": 1,
+     "m": 0.5,
      "q": "16. Gap 1",
      "o": [
       "independence",
@@ -225,7 +225,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 16
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "17. Gap 2",
      "o": [
       "respect",
@@ -236,7 +236,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 17
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "18. Gap 3",
      "o": [
       "pressure",
@@ -247,7 +247,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 18
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "19. Gap 4",
      "o": [
       "timetable",
@@ -258,7 +258,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 19
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "20. Gap 5",
      "o": [
       "support",
@@ -280,7 +280,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
    "title": "GRAMMAR (Items 21–25)",
    "items": [
     {
-     "m": 1,
+     "m": 0.5,
      "q": "21. Gap 1",
      "o": [
       "was doing",
@@ -290,7 +290,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 21
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "22. Gap 2",
      "o": [
       "went to sleep",
@@ -300,7 +300,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 22
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "23. Gap 3",
      "o": [
       "should",
@@ -310,7 +310,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 23
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "24. Gap 4",
      "o": [
       "gave",
@@ -320,7 +320,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "paperNumber": 24
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "25. Gap 5",
      "o": [
       "will",
@@ -338,57 +338,182 @@ window.PAPERS["g11-english-core-u2-t1"] = {
    }
   },
   {
-   "title": "READING 1 (Items 26–30)",
+   "title": "GRAMMAR/VOCABULARY (Items 26–35)",
    "items": [
     {
-     "m": 1,
-     "q": "26. Students must describe their concerns publicly before booking.",
+     "m": 0.5,
+     "q": "26. A teenager is a person who is going through ___.",
      "o": [
-      "True",
-      "False"
+      "innovation",
+      "transport",
+      "adolescence",
+      "tourism"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 26
     },
     {
-     "m": 1,
-     "q": "27. The writer hopes to attend an alternative weekend practice.",
+     "m": 0.5,
+     "q": "27. I ___ my friend when the teacher entered.",
      "o": [
-      "True",
-      "False"
+      "talk",
+      "talked every day",
+      "am talking",
+      "was talking to"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 27
     },
     {
-     "m": 1,
-     "q": "28. The club meets every school day.",
+     "m": 0.5,
+     "q": "28. We ___ to the beach last weekend.",
      "o": [
-      "True",
-      "False"
+      "went",
+      "were going",
+      "go",
+      "are going"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 28
     },
     {
-     "m": 1,
-     "q": "29. The reminder says online photographs always show people's complete lives.",
+     "m": 0.5,
+     "q": "29. I used to ___ football after school.",
      "o": [
-      "True",
-      "False"
+      "plays",
+      "play",
+      "playing",
+      "played"
      ],
      "a": 1,
      "paperNumber": 29
     },
     {
+     "m": 0.5,
+     "q": "30. Someone who gives help and encouragement is ___.",
+     "o": [
+      "historic",
+      "wireless",
+      "supportive",
+      "faulty"
+     ],
+     "a": 2,
+     "paperNumber": 30
+    },
+    {
+     "m": 0.5,
+     "q": "31. Teenagers may feel ___ when they compare themselves with others.",
+     "o": [
+      "spectacular",
+      "automatic",
+      "digital",
+      "self-conscious"
+     ],
+     "a": 3,
+     "paperNumber": 31
+    },
+    {
+     "m": 0.5,
+     "q": "32. Which word is closest in meaning to 'anxious'?",
+     "o": [
+      "worried",
+      "relaxed",
+      "ancient",
+      "convenient"
+     ],
+     "a": 0,
+     "paperNumber": 32
+    },
+    {
+     "m": 0.5,
+     "q": "33. A disagreement between two people is an ___.",
+     "o": [
+      "attachment",
+      "argument",
+      "arrival",
+      "invention"
+     ],
+     "a": 1,
+     "paperNumber": 33
+    },
+    {
+     "m": 0.5,
+     "q": "34. While I ___, my sister was reading.",
+     "o": [
+      "study",
+      "am studying",
+      "was studying",
+      "studied once"
+     ],
+     "a": 2,
+     "paperNumber": 34
+    },
+    {
+     "m": 0.5,
+     "q": "35. Which sentence describes a past habit?",
+     "o": [
+      "I am walking to school now.",
+      "I walk to school every day.",
+      "I will walk tomorrow.",
+      "I used to walk to school."
+     ],
+     "a": 3,
+     "paperNumber": 35
+    }
+   ]
+  },
+  {
+   "title": "READING 1 (Items 36–40)",
+   "items": [
+    {
      "m": 1,
-     "q": "30. Most respondents preferred shorter study sessions.",
+     "q": "36. Students must describe their concerns publicly before booking.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "paperNumber": 36
+    },
+    {
+     "m": 1,
+     "q": "37. The writer hopes to attend an alternative weekend practice.",
      "o": [
       "True",
       "False"
      ],
      "a": 0,
-     "paperNumber": 30
+     "paperNumber": 37
+    },
+    {
+     "m": 1,
+     "q": "38. The club meets every school day.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "paperNumber": 38
+    },
+    {
+     "m": 1,
+     "q": "39. The reminder says online photographs always show people's complete lives.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "paperNumber": 39
+    },
+    {
+     "m": 1,
+     "q": "40. Most respondents preferred shorter study sessions.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "paperNumber": 40
     }
    ],
    "instruction": "Read the short texts. Then answer the items that follow.",
@@ -403,84 +528,84 @@ window.PAPERS["g11-english-core-u2-t1"] = {
    }
   },
   {
-   "title": "READING 2 (Items 31–37)",
+   "title": "READING 2 (Items 41–47)",
    "items": [
     {
      "m": 1,
-     "q": "31. What worries some parents and teachers about part-time jobs?",
+     "q": "41. What worries some parents and teachers about part-time jobs?",
      "o": [
       "Shops are unsafe",
       "Work may damage school results",
       "Teenagers earn too much"
      ],
      "a": 1,
-     "paperNumber": 31
+     "paperNumber": 41
     },
     {
      "m": 1,
-     "q": "32. What do teenagers learn from serving customers?",
+     "q": "42. What do teenagers learn from serving customers?",
      "o": [
       "To be polite and arrive on time",
       "To write essays",
       "To repair machines"
      ],
      "a": 0,
-     "paperNumber": 32
+     "paperNumber": 42
     },
     {
      "m": 1,
-     "q": "33. Why were the youngest assistants careful, according to the manager?",
+     "q": "43. Why were the youngest assistants careful, according to the manager?",
      "o": [
       "They were afraid of her",
       "They were paid more",
       "They knew how hard it was to save money"
      ],
      "a": 2,
-     "paperNumber": 33
+     "paperNumber": 43
     },
     {
      "m": 1,
-     "q": "34. Why are exam years difficult for working students?",
+     "q": "44. Why are exam years difficult for working students?",
      "o": [
       "Shops close early",
       "Revision needs regular hours of quiet study",
       "Exams take place at weekends"
      ],
      "a": 1,
-     "paperNumber": 34
+     "paperNumber": 44
     },
     {
      "m": 1,
-     "q": "35. What do most experts think matters most?",
+     "q": "45. What do most experts think matters most?",
      "o": [
       "The type of shop",
       "The age of the employer",
       "The number of hours worked"
      ],
      "a": 2,
-     "paperNumber": 35
+     "paperNumber": 45
     },
     {
      "m": 1,
-     "q": "36. What can happen if a teenager works many hours every week?",
+     "q": "46. What can happen if a teenager works many hours every week?",
      "o": [
       "Marks may fall",
       "Wages rise",
       "Homework disappears"
      ],
      "a": 0,
-     "paperNumber": 36
+     "paperNumber": 46
     },
     {
      "m": 1,
-     "q": "37. What is the writer's opinion?",
+     "q": "47. What is the writer's opinion?",
      "o": [
       "Teenagers should never work",
       "A short, sensible job can be valuable if education comes first",
       "School is less important than money"
      ],
      "a": 1,
-     "paperNumber": 37
+     "paperNumber": 47
     }
    ],
    "instruction": "Read the text. Then answer the items that follow.",
@@ -491,11 +616,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
    }
   },
   {
-   "title": "READING 3 (Items 38–45)",
+   "title": "READING 3 (Items 48–55)",
    "items": [
     {
      "m": 1,
-     "q": "38. Where were the friends going to camp?",
+     "q": "48. Where were the friends going to camp?",
      "lines": 2,
      "points": [
       {
@@ -503,11 +628,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
        "t": "near Wahiba Sands"
       }
      ],
-     "paperNumber": 38
+     "paperNumber": 48
     },
     {
      "m": 1,
-     "q": "39. Who had promised to drive?",
+     "q": "49. Who had promised to drive?",
      "lines": 2,
      "points": [
       {
@@ -515,11 +640,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
        "t": "Rashid's brother"
       }
      ],
-     "paperNumber": 39
+     "paperNumber": 49
     },
     {
      "m": 1,
-     "q": "40. Who said Omar looked like a storm cloud?",
+     "q": "50. Who said Omar looked like a storm cloud?",
      "lines": 2,
      "points": [
       {
@@ -527,11 +652,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
        "t": "his younger sister"
       }
      ],
-     "paperNumber": 40
+     "paperNumber": 50
     },
     {
      "m": 1,
-     "q": "41. How often did Omar promise to send a message?",
+     "q": "51. How often did Omar promise to send a message?",
      "lines": 2,
      "points": [
       {
@@ -539,51 +664,51 @@ window.PAPERS["g11-english-core-u2-t1"] = {
        "t": "every three hours"
       }
      ],
-     "paperNumber": 41
+     "paperNumber": 51
     },
     {
      "m": 1,
-     "q": "42. Why did Omar choose Thursday after dinner to ask?",
+     "q": "52. Why did Omar choose Thursday after dinner to ask?",
      "o": [
       "His friends were waiting",
       "His parents seemed relaxed",
       "It was a holiday"
      ],
      "a": 1,
-     "paperNumber": 42
+     "paperNumber": 52
     },
     {
      "m": 1,
-     "q": "43. How did Omar feel after his parents said they would think about it?",
+     "q": "53. How did Omar feel after his parents said they would think about it?",
      "o": [
       "Angry",
       "Excited",
       "Bored"
      ],
      "a": 0,
-     "paperNumber": 43
+     "paperNumber": 53
     },
     {
      "m": 1,
-     "q": "44. What did Omar do differently the second time?",
+     "q": "54. What did Omar do differently the second time?",
      "o": [
       "He asked his sister to speak for him",
       "He refused to eat",
       "He wrote out a clear plan"
      ],
      "a": 2,
-     "paperNumber": 44
+     "paperNumber": 54
     },
     {
      "m": 1,
-     "q": "45. What did Omar finally understand about his parents?",
+     "q": "55. What did Omar finally understand about his parents?",
      "o": [
       "They hated camping",
       "They wanted to know he was ready",
       "They did not trust Rashid"
      ],
      "a": 1,
-     "paperNumber": 45
+     "paperNumber": 55
     }
    ],
    "instruction": "Read the text. Then answer the items that follow.",
