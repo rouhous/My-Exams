@@ -95,7 +95,8 @@ const SITTING = (() => {
   return map;
 })();
 const head = '/* مُولَّد آليًا — scripts/build-papers-manifest.mjs. لا تُحرّره يدويًا. */\n';
-fs.writeFileSync('shared/papers-manifest.js', head + 'window.PAPERS_MANIFEST=' + JSON.stringify(out) + ';\n');
+/* papers-manifest يُكتب في نهاية الملف من القائمة نفسها (بعد استثناء المخفيّ)،
+   حتى لا تعرض بطاقات الشجرة عددًا أكبر من الأوراق التي يراها الطالب. */
 
 /* the same pass also writes the flat list every page needs: which papers exist for each
    (grade, subject, term), with their own titles, so no page has to keep a hand-written list. */
@@ -206,6 +207,9 @@ checkMathRender();
 /* حارس تراجع المفتاح: كوميت يقلّل إجابات ورقة معروضة = نسخة قديمة دهست تصحيحًا. */
 const { checkKeyRegression } = await import('./check-key-regression.mjs');
 checkKeyRegression();
+/* حارس إسقاط نقاط مفردة الجدول (subItems داخل فرع kind='table'). */
+const { checkTableSubitems } = await import('./check-table-subitems.mjs');
+checkTableSubitems();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
@@ -217,3 +221,23 @@ const { stampAll } = await import('./stamp-indexes.mjs');
 stampAll();
 const { checkCacheBust } = await import('./check-cache-bust.mjs');
 checkCacheBust();
+
+/* عدد الأوراق المنشورة فعلًا لكل (صف، مادة، فصل) — من القائمة نفسها، لا من ملفات القرص. */
+const man = {};
+for (const g of Object.keys(list)) {
+  for (const sub of Object.keys(list[g])) {
+    for (const t of Object.keys(list[g][sub])) {
+      const n = list[g][sub][t].length;
+      if (!n) continue;
+      man[g] = man[g] || {};
+      man[g][sub] = man[g][sub] || {};
+      man[g][sub][t] = n;
+    }
+  }
+}
+fs.writeFileSync('shared/papers-manifest.js', head + 'window.PAPERS_MANIFEST=' + JSON.stringify(man) + ';\n');
+{
+  let m = 0;
+  for (const g of Object.keys(man)) for (const sub of Object.keys(man[g])) for (const t of Object.keys(man[g][sub])) m += man[g][sub][t];
+  console.log('papers-manifest written:', m, 'papers (from the list, hidden excluded)');
+}
