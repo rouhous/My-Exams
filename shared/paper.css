@@ -201,6 +201,12 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g5-science-comp-t1 .sect>.ins{margin:2px 0 6px}
 }
 
+/* ===== g5-science-trial1-t1: keep the printed paper on its measured pages, no trailing blank (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-science-trial1-t1 .pq{padding:5px 0}
+  body.pid-g5-science-trial1-t1 .pfig{margin:4px 0 5px}
+}
+
 /* ===== g6-science-comp-t1: keep the ministry marks table on the cover page ===== */
 @media print{
   body.pid-g6-science-comp-t1 .cvmarks{font-size:9pt}
