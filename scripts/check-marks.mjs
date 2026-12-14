@@ -20,9 +20,13 @@ export function loadPapers(dir = DIR) {
   }
   return out;
 }
-const itemMarks = (it) => (it && Array.isArray(it.subItems) && it.subItems.length
-  ? it.subItems.reduce((a, p) => a + (+p.m || 0), 0)
-  : (it && it.m != null ? +it.m : 1));
+/* نفس حساب المحرّك: subItems أو parts تُجمع درجاتها، وإلا m، وإلا درجة واحدة. */
+const itemMarks = (it) => {
+  if (!it) return 1;
+  const ps = it.subItems && it.subItems.length ? it.subItems : (it.parts && it.parts.length ? it.parts : null);
+  if (ps) return ps.reduce((a, p) => a + (+p.m || 0), 0);
+  return it.m != null ? +it.m : 1;
+};
 
 export function checkMarks({ quiet = false, dir = DIR } = {}) {
   const papers = loadPapers(dir);

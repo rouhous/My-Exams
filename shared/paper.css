@@ -163,6 +163,9 @@ body.pp{background:#e8eeec;margin:0}
 .cvmarks tr.sec td:first-child{letter-spacing:.1px}
 .cvmarks tbody tr:not(.sec) td:first-child{padding-inline-start:16px;font-weight:600;color:#33555b}
 .cvmarks tbody tr:not(.sec) td{font-weight:500}
+/* أرقام الدرجات أكبر وأثقل: ٥ العربية دائرية و٠ نقطة، ويتشابهان عند الحجم الصغير. */
+.cvmarks td:nth-child(2),.cvmarks th:nth-child(2){font-size:1.4em;font-weight:800;letter-spacing:.5px}
+.cvmarks tr.sec td:nth-child(2){font-size:1.3em}
 .cvmarks .cr{font-weight:400;font-size:.92em}
 .cvmarks tr.sum td{font-weight:700}
 .pfoot{display:none}
