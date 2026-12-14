@@ -27,8 +27,8 @@ window.PAPERS["g7-english-2526-s1-e"] = {
       "title": "LISTENING 1 (Items 1–5)",
       "instruction": "You are going to hear five people speaking about Travel. Listen, and for each question, shade in the bubble next to the correct answer.",
       "audio": {
-        "src": "shared/audio/past/g7-english-2526-s1-e-listening.mp3",
-        "label": "تسجيل الاستماع الرسمي للوزارة"
+        "src": "shared/audio/past/g7-english-2526-s1-e-listening.mp3?v=2",
+        "label": "تسجيل الاستماع"
       },
       "items": [
         {
@@ -40,7 +40,7 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "C"
           ],
           "a": 2,
-          "paperNumber": 1,
+          "keyNote": "تسجيل الاستماع مُولَّد من نص الاستماع الوزاري الرسمي، والتكرار مطابق لتعليمات الورقة.","paperNumber": 1,
           "f": "shared/ill/g7-english-2526-s1-e-l1.png",
           "fc": "صور خيارات الاستماع ١–٥ (مقصوصة من ورقة الوزارة الأصلية)",
           "imgWidth": 1000
