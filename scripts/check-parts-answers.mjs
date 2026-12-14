@@ -42,7 +42,9 @@ export function checkPartsAnswers({ quiet = false, dir = DIR } = {}) {
            فنقاط الأم لا تُقرأ إطلاقًا ويظهر الفرع بلا نقاط قابلة للتأشير. */
         const bareParts = parts.every((p) => !(p.points || []).length && !(Array.isArray(p.o) && p.o.length) && p.a == null);
         if ((it.points || []).length && bareParts) {
-          bad.push({ id, item: label, kind: 'نقاط على المفردة الأم والفروع بلا نقاط', parts: parts.length, points: it.points.length });
+          /* المعروضة تمنع الدفع. المخفيّة تُطبع خطأً ظاهرًا ولا توقف البناء، فلا تتوقف الفهارس. */
+          const rec = { id, item: label, kind: 'نقاط على المفردة الأم والفروع بلا نقاط', parts: parts.length, points: it.points.length };
+          (listed && !listed.has(id) ? hiddenBad : bad).push(rec);
           continue;
         }
         if ((it.points || []).length)
@@ -73,7 +75,12 @@ export function checkPartsAnswers({ quiet = false, dir = DIR } = {}) {
       for (const x of bad) console.error(`  ${x.id} · مفردة ${x.item} · ${x.kind} · فروع ${x.parts} · نقاط الأم ${x.points}`);
       console.error('  انقل points إلى داخل كل فرع (p.points) بدل المفردة الأم.');
     } else console.log('\n✓ كل مفردات الفروع: إجاباتها داخل فروعها ومجموع نقاطها = درجة المفردة.');
-    if (hiddenBad.length) console.log(`(وفي أوراق مخفيّة: ${hiddenBad.length} مفردة — لا توقف البناء لأن الورقة غير معروضة: ${[...new Set(hiddenBad.map((x) => x.id))].join(', ')})`);
+    if (hiddenBad.length) {
+      const byPaper = {};
+      for (const x of hiddenBad) (byPaper[x.id] = byPaper[x.id] || []).push(x.item);
+      console.error(`\n✗ خطأ في أوراق مخفيّة (لا يوقف البناء لأن الطالب لا يراها): ${hiddenBad.length} مفردة`);
+      for (const id of Object.keys(byPaper)) console.error(`  ${id} · مفردات ${byPaper[id].join(', ')} — انقل points إلى داخل كل فرع`);
+    }
   }
   if (bad.length) process.exitCode = 1;
   return { papers: papers.length, warn, bad, hiddenBad };
