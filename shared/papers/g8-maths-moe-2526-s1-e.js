@@ -17,7 +17,7 @@ window.PAPERS["g8-maths-moe-2526-s1-e"] = {
  "year": "٢٠٢٥/٢٠٢٦",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
- "pages": 11,
+ "pages": 9,
  "totalMarks": 40,
  "sections": [
   {
