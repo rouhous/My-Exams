@@ -34,6 +34,8 @@ export function paperYear(id, src) {
   return y ? y[1].slice(2) + y[2].slice(2) : '';
 }
 
+const EXCLUDE_OLD_78 = false;
+
 /* قواعد استبعاد المحتوى (بقرار الأستاذ): الورقة تبقى في ملفاتها كاملة،
    لكنها لا تدخل الشجرة ولا القوائم. */
 export function exclusionReason(p) {
@@ -41,7 +43,9 @@ export function exclusionReason(p) {
   const g = Number(p.g);
   if (g === 9 && p.s === 'اللغة الإنجليزية' && type === 'moe')
     return 'إنجليزي الصف التاسع: منهج جديد هذا العام، لا اختبارات وزارية سابقة';
-  if ((g === 7 || g === 8) && type === 'moe' && p.year && p.year !== '2526')
+  /* الصفان ٧ و٨: قرار «اختبارات العام الماضي فقط» بانتظار تأكيد الأستاذ.
+     القاعدة مكتوبة وجاهزة: قلب EXCLUDE_OLD_78 إلى true وإعادة البناء تكفي. */
+  if (EXCLUDE_OLD_78 && (g === 7 || g === 8) && type === 'moe' && p.year && p.year !== '2526')
     return 'الصفان ٧ و٨: اختبارات العام الماضي فقط (٢٠٢٥/٢٠٢٦)، وهذا أقدم';
   return '';
 }
