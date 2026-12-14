@@ -14,7 +14,7 @@ function paperLabel(id, src) {
   const clean = own ? own.replace(/\s+/g, ' ').trim() : '';
   /* عنوان مقطع («أجب عن جميع الأسئلة الآتية:») ليس اسم ورقة: نتجاهله ونبني اسمًا من المعرّف */
   const bare = clean.replace(/[\u064B-\u0652]/g, '');
-  const weak = !clean || clean.length < 12 || /[:：]\s*$/.test(clean) || /^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)\b/.test(bare);
+  const weak = !clean || clean.length < 12 || /[:：]\s*$/.test(clean) || /^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)/.test(bare);
   if (clean && !weak) return clean;
   const ROUNDS = { '': 'الدور الأول', m: 'الفترة الصباحية', e: 'الفترة المسائية', r1: 'الدور الأول', r2: 'الدور الثاني',
     r1m: 'الدور الأول · مسائية', r2m: 'الدور الثاني · مسائية', r1b: 'الدور الأول (ب)', r2b: 'الدور الثاني (ب)',
