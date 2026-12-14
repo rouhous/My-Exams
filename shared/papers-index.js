@@ -44,6 +44,20 @@
      فنسمح بمعرّف بديل للاختبار القصير للوحدة الواحدة. */
   var ALT = { chem: 'chemistry', phys: 'physics' };
 
+
+  /* لا معرّف يُبنى من نمط ويُعرض قبل التأكد من وجوده: نتحقق من القائمة المولَّدة.
+     كل معرّف يعرضه أي صفحة يجب أن يكون موجودًا في PAPERS_LIST، وإلا رجعنا فراغًا. */
+  function inList(id) {
+    if (!id) return false;
+    var L = window.PAPERS_LIST || {};
+    for (var g in L) if (L[g]) for (var s in L[g]) if (L[g][s]) for (var t in L[g][s]) {
+      var arr = L[g][s][t] || [];
+      for (var i = 0; i < arr.length; i++) if (arr[i] && arr[i].i === id) return true;
+    }
+    return false;
+  }
+  function only(id) { return inList(id) ? id : ''; }
+
   function slug(subject) {
     return SLUG[String(subject == null ? '' : subject).trim()] || '';
   }
@@ -59,7 +73,7 @@
     if (unit === 'comp2' || unit === 'c2') return pre + '-comp2-t' + t;
     var u = parseInt(unit, 10);
     if (!u) return '';
-    return pre + '-u' + u + '-t' + t;
+    return only(pre + '-u' + u + '-t' + t);
   }
 
 
@@ -73,7 +87,7 @@
     var u = parseInt(unit, 10);
     if (!gr || !u) return '';
     var t = (String(term) === '2') ? '2' : '1';
-    return 'g' + gr + '-' + alt + '-u' + u + '-t' + t;
+    return only('g' + gr + '-' + alt + '-u' + u + '-t' + t);
   }
 
   /* الشامل بالاسم الطويل (chemistry/physics): <grade>-<الاسم الطويل>-comp-t<term>. */
@@ -84,7 +98,7 @@
     var gr = parseInt(grade, 10);
     if (!gr) return '';
     var t = (String(term) === '2') ? '2' : '1';
-    return 'g' + gr + '-' + alt + '-comp-t' + t;
+    return only('g' + gr + '-' + alt + '-comp-t' + t);
   }
 
   /* ورقة المراجعة بالشكل الوزاري: <grade>-<slug>-rev-t<term>. */
@@ -93,7 +107,7 @@
     var gr = parseInt(grade, 10);
     if (!s || !gr) return '';
     var t = (String(term) === '2') ? '2' : '1';
-    return 'g' + gr + '-' + s + '-rev-t' + t;
+    return only('g' + gr + '-' + s + '-rev-t' + t);
   }
 
   function trialId(grade, subject, n, term) {
@@ -104,7 +118,7 @@
     var k = parseInt(n, 10);
     if (!k || k < 1) return '';
     var t = (String(term) === '2') ? '2' : '1';
-    return 'g' + gr + '-' + s + '-trial' + k + '-t' + t;
+    return only('g' + gr + '-' + s + '-trial' + k + '-t' + t);
   }
 
   /* الموقع يردّ الملف الغائب بصفحة HTML بحالة 200، فرمز الحالة وحده لا يكفي.
