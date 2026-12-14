@@ -12,7 +12,7 @@ window.PAPERS['g7-english-2526-s1'] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٥/٢٠٢٦ — الفصل الأول (الدور الأول، المدارس الصباحية)",
- "badge": "(ورقة وزارة سابقة)",
+ "badge": "(اختبار وزاري سابق)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE SEVEN",
  "scope": "Semester One — First Session 2025/2026 (Morning Schools)",
  "year": "٢٠٢٥/٢٠٢٦",

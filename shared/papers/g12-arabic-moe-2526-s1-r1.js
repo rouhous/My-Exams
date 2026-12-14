@@ -1236,7 +1236,7 @@ window.PAPERS["g12-arabic-moe-2526-s1-r1"] = {
   ],
   "round": "الدور الأول",
   "year": "٢٠٢٥/٢٠٢٦",
-  "badge": "(ورقة وزارية سابقة)",
+  "badge": "(اختبار وزاري سابق)",
   "paperLabel": "ورقة وزارية سابقة",
   "keepOptionOrder": true,
   "archiveCover": [

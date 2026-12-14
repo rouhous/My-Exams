@@ -9,7 +9,7 @@ window.PAPERS["g9-english-2526-s1-m"] = {
   "session": "الدور الأول — الفترة الصباحية",
   "round": "الدور الأول",
   "keepOptionOrder": true,
-  "badge": "(ورقة وزارة سابقة)",
+  "badge": "(اختبار وزاري سابق)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE NINE",
   "scope": "Semester One — Morning Schools",
   "year": "٢٠٢٥/٢٠٢٦",

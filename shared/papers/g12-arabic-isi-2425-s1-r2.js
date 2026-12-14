@@ -1074,7 +1074,7 @@ window.PAPERS["g12-arabic-isi-2425-s1-r2"] = {
   ],
   "round": "الدور الثاني",
   "year": "٢٠٢٤/٢٠٢٥",
-  "badge": "(ورقة وزارية سابقة)",
+  "badge": "(اختبار وزاري سابق)",
   "paperLabel": "ورقة وزارية سابقة",
   "keepOptionOrder": true,
   "archiveCover": [

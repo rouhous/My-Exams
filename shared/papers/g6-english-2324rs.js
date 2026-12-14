@@ -13,7 +13,7 @@ window.PAPERS['g6-english-2324rs'] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول (إعادة، الفترة الصباحية — شمال الشرقية)",
- "badge": "(ورقة وزارة سابقة)",
+ "badge": "(اختبار وزاري سابق)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE SIX",
  "scope": "Semester One — Re-sit Exam 2023/2024",
  "year": "٢٠٢٣/٢٠٢٤",

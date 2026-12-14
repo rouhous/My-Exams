@@ -19,6 +19,9 @@ for (const f of files) {
   const s = fs.readFileSync(path.join(dir, f), 'utf8');
   const id = (s.match(/"id":\s*"([^"]+)"/) || [])[1];
   if (!id) continue;
+  /* الاختبارات الوزارية السابقة فقط: الأوراق التي يصنعها الموقع (تجريبي، شامل، تدريب، مراجعة)
+     ليست تحويلًا لورقة وزارية، ولا يجوز أن يفتحها الطالب وهو يظنّها ورقة الوزارة. */
+  if (/-(trial|comp|comp2|train|rev|drill)\d*(-|$)/.test(id)) continue;
   const head = s.split('\n').slice(0, 16).join('\n');
   /* ملف الورقة نفسها فقط: السطر الذي يبدأ بـ«المصدر»، لا دليل التصحيح ولا نص الاستماع */
   const srcLine = head.split('\n').find((l) => /المصدر/.test(l)) || '';

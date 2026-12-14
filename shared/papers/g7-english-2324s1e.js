@@ -12,7 +12,7 @@ window.PAPERS['g7-english-2324s1e'] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول (الدور الأول، بعد الظهر)",
- "badge": "(ورقة وزارة سابقة)",
+ "badge": "(اختبار وزاري سابق)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE SEVEN",
  "scope": "Semester One — First Session 2023/2024 (Afternoon)",
  "year": "٢٠٢٣/٢٠٢٤",

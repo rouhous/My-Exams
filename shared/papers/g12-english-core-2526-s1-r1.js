@@ -9,7 +9,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
   "session": "الدور الأول",
   "round": "الدور الأول",
   "keepOptionOrder": true,
-  "badge": "(ورقة وزارة سابقة)",
+  "badge": "(اختبار وزاري سابق)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE TWELVE ‘CORE’",
   "scope": "Semester One — First Session",
   "year": "٢٠٢٥/٢٠٢٦",

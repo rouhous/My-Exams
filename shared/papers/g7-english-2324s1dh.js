@@ -13,7 +13,7 @@ window.PAPERS['g7-english-2324s1dh'] = {
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
  "paperLabel": "امتحان وزارة سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول، محافظة الظاهرة",
- "badge": "(ورقة وزارة سابقة)",
+ "badge": "(اختبار وزاري سابق)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE SEVEN",
  "scope": "Semester One — First Session 2023/2024 — Al Dhahirah",
  "year": "٢٠٢٣/٢٠٢٤",

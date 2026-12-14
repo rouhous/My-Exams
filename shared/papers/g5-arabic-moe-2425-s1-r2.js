@@ -3,7 +3,7 @@ window.PAPERS["g5-arabic-moe-2425-s1-r2"] = {
  "subjectId": "arabic",
  "term": 1,
  "termAr": "الفصل الدراسي الأول",
- "badge": "(ورقة وزارة سابقة)",
+ "badge": "(اختبار وزاري سابق)",
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "id": "g5-arabic-moe-2425-s1-r2",
