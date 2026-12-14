@@ -17,13 +17,12 @@
     if (P && P.lang === 'en') return LATIN.charAt(i) || String(i + 1);
     return LETTERS[i] || String(i + 1);
   }
-  /* زر الرجوع: يرجع إلى الصفحة التي جاء منها الطالب إن كانت من الموقع،
-     وإلا إلى صفحة الوحدة ثم صفحة الصف، فالصفحة الرئيسية. */
+  /* زر الرجوع: يرجع دائمًا إلى الصفحة الرئيسية للمادة (تبويباتها الثلاثة)،
+     لا إلى التبويب الذي جاء منه الطالب. وإن لم تكن للورقة مادة، فصفحة الصف. */
   function paperBackHref(P) {
-    if (P && P.grade && P.subject && P.unit != null) {
-      return './unit.html?grade=' + encodeURIComponent(P.grade) +
+    if (P && P.grade && P.subject) {
+      return './subject.html?grade=' + encodeURIComponent(P.grade) +
         '&subject=' + encodeURIComponent(P.subject) +
-        '&unit=' + encodeURIComponent(P.unit) +
         '&term=' + encodeURIComponent(P.term || 1);
     }
     if (P && P.grade) return './grade.html?grade=' + encodeURIComponent(P.grade);
@@ -623,18 +622,8 @@
       save();
     };
     document.getElementById('pprint').onclick = function () { window.print(); };
-    document.getElementById('pback').onclick = function () {
-      var ref = '';
-      try { ref = document.referrer || ''; } catch (e) { }
-      var sameSite = ref.indexOf(location.origin + '/') === 0 && ref !== location.href;
-      if (sameSite && history.length > 1) {
-        history.back();
-        /* لو لم يكن في السجل صفحة سابقة فعلية، نكمل إلى وجهة الرجوع المحسوبة */
-        setTimeout(function () { location.href = paperBackHref(P); }, 700);
-        return;
-      }
-      location.href = paperBackHref(P);
-    };
+    /* رجوع الورقة يذهب إلى صفحة المادة نفسها، لا إلى سجل التصفح (التبويب السابق) */
+    document.getElementById('pback').onclick = function () { location.href = paperBackHref(P); };
     document.getElementById('prs').onclick = function () {
       try { localStorage.removeItem(SKEY); } catch (e) { }
       location.reload();
