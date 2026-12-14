@@ -17,7 +17,7 @@ window.PAPERS['g12-env-sped-moe-2526-s1'] = {
   timeAr: 'ثلاث ساعات',
   timeMinutes: 180,
   totalMarks: 70,
-  pages: 13,
+  pages: 14,
   coverRows: [
     { label: 'الأسئلة من ١ إلى ٣١', total: 70 }
   ],

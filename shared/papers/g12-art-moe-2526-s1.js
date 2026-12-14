@@ -17,7 +17,7 @@ window.PAPERS['g12-art-moe-2526-s1'] = {
   timeAr: 'ساعتان',
   timeMinutes: 120,
   totalMarks: 30,
-  pages: 11,
+  pages: 12,
   coverRows: [
     { label: 'السؤال الأول', total: 21 },
     { label: 'السؤال الثاني', total: 9 }
