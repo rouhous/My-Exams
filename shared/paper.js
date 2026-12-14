@@ -336,7 +336,14 @@
               body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
               /* صورة الفرع وتسميتها: نفس مسار subItems، وإلا اختفت صورة البند من الورقة. */
               if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName); }
-              body += areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
+              /* بند بخيارات = اختيار من متعدد، وبند بجدول = جدول: نفس مسار subItems. */
+              if (Array.isArray(p.o) && p.o.length) {
+                rec.choices.push({ key: key + '.q' + pi, a: p.a, m: p.m, it: p });
+                body += mcqHtml(p, key + '.q' + pi, p.m);
+              } else {
+                body += (p.rows ? tableHtml(p, key + '.q' + pi) : areaHtml(key + '.q' + pi, p.lines || 3));
+              }
+              body += '</div>';
               (p.points || []).forEach(function (pt, idx) { rec.points.push({ key: key + '.q' + pi + '.p' + idx, m: pt.m }); });
             });
             body += '</div>' + modelHtmlParts(key, m, it.parts, it);

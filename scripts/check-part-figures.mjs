@@ -31,6 +31,7 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
   const withFig = [];
   const withOpts = [];
   const withRows = [];
+  const badOpts = [];
   for (const { id, P } of papers) {
     let n = 0;
     for (const s of P.sections || []) {
@@ -42,7 +43,12 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
             withFig.push(`${id}#${num}.${i + 1}`);
             if (!fs.existsSync(figPath(p.f))) missingFile.push(`${id}#${num}.${i + 1} → ${p.f}`);
           }
-          if (Array.isArray(p.o) && p.o.length) withOpts.push(`${id}#${num}.${i + 1}`);
+          if (Array.isArray(p.o) && p.o.length) {
+            withOpts.push(`${id}#${num}.${i + 1}`);
+            /* بند بخيارات بلا إجابة صحيحة صالحة = لا يمكن تصحيحه. */
+            const ai = p.a;
+            if (!(Number.isInteger(ai) && ai >= 0 && ai < p.o.length)) badOpts.push(`${id}#${num}.${i + 1} (a=${ai})`);
+          }
           if (Array.isArray(p.rows) && p.rows.length) withRows.push(`${id}#${num}.${i + 1}`);
         });
       }
@@ -51,23 +57,25 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
   /* العارض: مسارا subItems و parts يجب أن يرسم كل منهما صورة البند. */
   const engine = fs.readFileSync(ENGINE, 'utf8');
   const draws = (engine.match(/figs\[p\.f\] === undefined/g) || []).length;
-  const engineOk = draws >= 2;
+  const drawsOpts = (engine.match(/mcqHtml\(p, /g) || []).length;
+  const engineOk = draws >= 2 && drawsOpts >= 2;
   const bad = [];
-  if (!engineOk) bad.push(`${ENGINE}: مسار parts لا يرسم صورة البند (نداء figHtml موجود ${draws} مرة، المطلوب ٢)`);
+  if (!engineOk) bad.push(`${ENGINE}: مسار parts لا يرسم صورة البند أو خياراته (figHtml ${draws} مرة، mcqHtml ${drawsOpts} مرة، المطلوب ٢ لكل)`);
+  for (const b of badOpts) bad.push(`بند بخيارات وإجابة صحيحة غير صالحة: ${b}`);
   for (const m of missingFile) bad.push(`ملف صورة البند غير موجود: ${m}`);
   if (!quiet) {
     console.log(`فُحصت ${papers.length} ورقة.`);
     if (withFig.length) console.log(`بنود فيها صورة: ${withFig.length} — ${withFig.slice(0, 10).join(', ')}`);
     else console.log('لا بند فيه صورة الآن (كل صور البنود محوَّلة إلى subItems).');
-    if (withOpts.length) console.log(`تحذير: ${withOpts.length} بند فيه خيارات (o) — مسار parts يرسم له منطقة كتابة لا اختيارات: ${withOpts.slice(0, 8).join(', ')}`);
+    if (withOpts.length) console.log(`بنود فيها خيارات (o): ${withOpts.length} — تُرسم اختيارًا من متعدد كما subItems: ${withOpts.slice(0, 8).join(', ')}`);
     if (withRows.length) console.log(`تحذير: ${withRows.length} بند فيه جدول (rows) — مسار parts لا يرسمه: ${withRows.slice(0, 8).join(', ')}`);
     if (bad.length) {
-      console.error(`\n✗ صور الفروع: ${bad.length} مشكلة، البناء لا يمر:`);
+      console.error(`\n✗ رسم الفروع: ${bad.length} مشكلة، البناء لا يمر:`);
       for (const b of bad) console.error('  ' + b);
-    } else console.log('✓ العارض يرسم صورة كل بند، وكل ملفات صور البنود موجودة.');
+    } else console.log('✓ العارض يرسم صورة كل بند وخياراته، وكل ملفات صور البنود موجودة.');
   }
   if (bad.length) process.exitCode = 1;
-  return { papers: papers.length, withFig, withOpts, withRows, bad };
+  return { papers: papers.length, withFig, withOpts, withRows, badOpts, bad };
 }
 
 if ((process.argv[1] || '').endsWith('check-part-figures.mjs')) checkPartFigures();
