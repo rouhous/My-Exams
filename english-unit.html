@@ -42,7 +42,7 @@ fetch('./english.json').then(function(r){return r.json()}).then(function(D){
   if(!skills.length){box.innerHTML='<div class="pv-empty">لا توجد تدريبات منشورة لهذه الوحدة بعد.</div>';return}
   box.innerHTML=skills.map(function(k){
     var lab=(d.skillLabels&&d.skillLabels[k])||SK[k]||[k,''];
-    var href=d.bank+'?grade='+e(g)+'&model='+e(m)+'&skill='+e(k);
+    var href=(d.links&&d.links[k])?d.links[k].replace('{u}',(u&&u.u!=null?u.u:'')):(d.bank+'?grade='+e(g)+'&model='+e(m)+'&skill='+e(k));
     return '<a class="lp-card" href="'+href+'"><div class="pv-ico">▤</div><div class="lp-txt"><h3>'+lab[0]+'</h3><p>'+lab[1]+'</p></div><div class="lp-arrow">‹</div></a>';
   }).join('');
 });
