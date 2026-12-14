@@ -320,7 +320,9 @@
            ودرجة البند الأب = مجموع أبنائه إن لم تُذكر صريحة. */
         function renderPartNode(cp, ck, depth, ordinal) {
           var kids = (cp.parts && cp.parts.length) ? cp.parts : ((cp.subItems && cp.subItems.length) ? cp.subItems : null);
-          var cm = cp.m != null ? +cp.m : (kids ? kids.reduce(function (a, x) { return a + (+x.m || 0); }, 0) : 0);
+          var cm = cp.m != null ? +cp.m
+            : (kids ? kids.reduce(function (a, x) { return a + (+x.m || 0); }, 0)
+              : (cp.points && cp.points.length ? cp.points.reduce(function (a, x) { return a + (+x.m || 0); }, 0) : 0));
           var label = depth === 0 ? under(cp.t || '') : ('<span class="pnum">(' + toAr(ordinal) + ')</span> ' + under(cp.t || ''));
           var out = '<div class="part' + (depth > 0 ? ' subpart' : '') + '"><p class="plabel">' + label + ' <span class="pm2">(' + toAr(cm) + ')</span></p>';
           if (cp.f) { if (figs[cp.f] === undefined) { figN++; figs[cp.f] = figN; } out += figHtml(cp.f, figs[cp.f], cp.fc, cp.wide === true ? 'wide' : cp.imgWidth, cp.figLabel || cp.figName); }
