@@ -32,12 +32,19 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
   const withOpts = [];
   const withRows = [];
   const badOpts = [];
+  const badOptFig = [];
+  let optFigCount = 0;
   for (const { id, P } of papers) {
     let n = 0;
     for (const s of P.sections || []) {
       for (const it of s.items || []) {
         n++;
         const num = it.paperNumber != null ? it.paperNumber : n;
+        const optFigs = (Array.isArray(it.o) ? it.o : []).filter((o) => o && typeof o === 'object' && o.f);
+        for (const o of optFigs) {
+          optFigCount++;
+          if (!fs.existsSync(figPath(o.f))) badOptFig.push(`${id}#${num} → ${o.f}`);
+        }
         (it.parts || []).forEach((p, i) => {
           if (p.f) {
             withFig.push(`${id}#${num}.${i + 1}`);
@@ -60,16 +67,20 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
   const drawsOpts = (engine.match(/mcqHtml\(p, /g) || []).length;
   /* جدول المفردة: مسار table ومسار mcq كلاهما يرسمه. */
   const drawsTables = (engine.match(/tableHtml\(it, /g) || []).length;
-  const engineOk = draws >= 2 && drawsOpts >= 2 && drawsTables >= 2;
+  const drawsOptFigs = (engine.match(/class="optimg"/g) || []).length;
+  const engineOk = draws >= 2 && drawsOpts >= 2 && drawsTables >= 2 && drawsOptFigs >= 1;
   const bad = [];
-  if (!engineOk) bad.push(`${ENGINE}: مسار ناقص (figHtml ${draws}، mcqHtml ${drawsOpts}، tableHtml-it ${drawsTables}؛ المطلوب ٢ لكل)`);
+  if (!engineOk) bad.push(`${ENGINE}: مسار ناقص (figHtml ${draws}، mcqHtml ${drawsOpts}، tableHtml-it ${drawsTables}، صورة البديل ${drawsOptFigs}؛ المطلوب ٢ و٢ و٢ و١)`);
+  if (!/\.optimg\b/.test(fs.readFileSync('shared/paper.css', 'utf8'))) bad.push('shared/paper.css: تنسيق .optimg مفقود');
   for (const b of badOpts) bad.push(`بند بخيارات وإجابة صحيحة غير صالحة: ${b}`);
+  for (const b of badOptFig) bad.push(`ملف صورة بديل غير موجود: ${b}`);
   for (const m of missingFile) bad.push(`ملف صورة البند غير موجود: ${m}`);
   if (!quiet) {
     console.log(`فُحصت ${papers.length} ورقة.`);
     if (withFig.length) console.log(`بنود فيها صورة: ${withFig.length} — ${withFig.slice(0, 10).join(', ')}`);
     else console.log('لا بند فيه صورة الآن (كل صور البنود محوَّلة إلى subItems).');
     if (withOpts.length) console.log(`تنبيه: ${withOpts.length} بند فيه خيارات (o) — تُرسم اختيارًا من متعدد كما subItems، وتحتاج rec.choices مهيَّأة في مسار parts: ${withOpts.slice(0, 8).join(', ')}`);
+    if (optFigCount) console.log(`بدائل بصورة: ${optFigCount} — ملفاتها موجودة وتُرسم فوق النص.`);
     if (withRows.length) console.log(`تحذير: ${withRows.length} بند فيه جدول (rows) — مسار parts لا يرسمه: ${withRows.slice(0, 8).join(', ')}`);
     if (bad.length) {
       console.error(`\n✗ رسم الفروع: ${bad.length} مشكلة، البناء لا يمر:`);

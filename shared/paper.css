@@ -613,3 +613,7 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .rad .radicand{border-top:1.4px solid currentColor;padding:.05em .12em 0 .04em;display:inline-block;line-height:1.25;align-self:flex-end}
 .rad .radidx{position:absolute;top:-.22em;left:.52em;font-size:.58em;line-height:1;font-weight:600}
 .rad sup,.ptext sup,.popt sup,.model sup{font-size:.72em;vertical-align:super;line-height:0}
+/* بديل بصورة: الصورة فوق نصّ البديل، ودائرة الاختيار تبقى في مكانها. */
+.popt-fig{flex-direction:column;align-items:center;gap:4px}
+.popt .optimg{display:block;max-width:220px;max-height:150px;width:auto;height:auto;border:1px solid #d6ded9;border-radius:6px;background:#fff}
+.popt-fig .ol{align-self:flex-start}

@@ -246,15 +246,20 @@
         if (m && m[1] === lab) s = s.slice(m[0].length);
         return s;
       }
-      out += '<div class="popts"' + (isLatinText(it.o[0]) ? ' dir="ltr"' : '') + '>';
+      /* البديل قد يكون نصًّا، أو كائنًا {t, f}: نصًّا وصورة (أو صورة وحدها). صورة البديل تُرسم فوق نصّه. */
+      function optText(t) { return t && typeof t === 'object' ? (t.t == null ? '' : String(t.t)) : String(t == null ? '' : t); }
+      function optFig(t) { return t && typeof t === 'object' && t.f ? figPath(t.f) : null; }
+      function optFigHtml(t) { var f = optFig(t); return f ? '<img class="optimg" src="./' + esc(f) + '" alt="">' : ''; }
+      out += '<div class="popts"' + (isLatinText(optText(it.o[0])) ? ' dir="ltr"' : '') + '>';
       it.o.forEach(function (t, oi) {
-        out += '<label class="popt"' + (isLatinText(t) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(t) && String(t).trim().length === 1 && String(t).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span>' + under(optBody(t, oi)) + '</span></label>';
+        var txt = optText(t);
+        out += '<label class="popt' + (optFig(t) ? ' popt-fig' : '') + '"' + (isLatinText(txt) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(txt) && String(txt).trim().length === 1 && String(txt).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + optFigHtml(t) + (txt ? '<span>' + under(optBody(txt, oi)) + '</span>' : '') + '</label>';
       });
       out += '</div><div class="fb" data-fb="' + key + '"></div>';
       if (it.a != null && it.o && it.o[it.a] != null) {
         var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
-        var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(it.o[x], x)); }).join(' / ') + '</p>' : '';
-        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + bdi(esc(it.o[it.a])) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
+        var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(optText(it.o[x]), x)); }).join(' / ') + '</p>' : '';
+        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span>' + optFigHtml(it.o[it.a]) + '<span class="mt">' + bdi(esc(optText(it.o[it.a]))) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
       }
       return out;
     }
