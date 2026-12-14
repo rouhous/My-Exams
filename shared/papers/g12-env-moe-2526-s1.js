@@ -15,7 +15,7 @@ window.PAPERS['g12-env-moe-2526-s1'] = {
   timeAr: 'ثلاث ساعات',
   timeMinutes: 180,
   totalMarks: 70,
-  pages: 15,
+  pages: 19,
   sections: [
     {
       title: 'أجب عن جميع الأسئلة الآتية',

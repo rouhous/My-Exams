@@ -194,6 +194,33 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g5-maths-trial1-t1 .pfig svg[style*="max-width:360px"],body.pid-g5-maths-trial1-t1 .pfig img[style*="max-width:360px"]{max-width:360px!important}
 }
 
+/* ===== g9-chemistry-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:280px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:280px"]{max-width:280px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:300px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:340px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:340px"]{max-width:340px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:380px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:400px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:400px"]{max-width:400px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g10-biology-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-biology-moe-2526-s1-r2 .pfig svg[style*="max-width:330px"],body.pid-g10-biology-moe-2526-s1-r2 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g10-biology-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g10-biology-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g10-physics-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:330px"],body.pid-g10-physics-moe-2526-s1-r2 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g10-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g10-physics-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-env-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-env-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g12-env-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
 /* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
 @media print{
   body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}
