@@ -12,7 +12,7 @@ window.PAPERS["g7-english-2526-s1-e"] = {
   "keepOptionOrder": true,
   "badge": "(اختبار وزاري سابق)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE SEVEN",
-  "scope": "Semester One — 1st Session, Evening Schools",
+  "scope": "Evening Schools",
   "year": "٢٠٢٥/٢٠٢٦",
   "timeAr": "ساعتان",
   "timeMinutes": 120,
