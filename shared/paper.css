@@ -317,6 +317,28 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g12-env-comp-t1 .pfig svg[style*="max-width:420px"],body.pid-g12-env-comp-t1 .pfig img[style*="max-width:420px"]{max-width:420px!important}
 }
 
+/* ===== g10-biology-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-biology-moe-2526-s1 .pfig svg[style*="max-width:420px"],body.pid-g10-biology-moe-2526-s1 .pfig img[style*="max-width:420px"]{max-width:420px!important}
+}
+
+/* ===== g11-chemistry-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:330px"],body.pid-g11-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g11-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g11-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+  body.pid-g11-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:470px"],body.pid-g11-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:470px"]{max-width:470px!important}
+}
+
+/* ===== g11-islamic-moe-2425-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-islamic-moe-2425-s1 .pfig svg[style*="max-width:430px"],body.pid-g11-islamic-moe-2425-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-math-basic-moe-2425-s1-a-r1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-math-basic-moe-2425-s1-a-r1 .pfig svg[style*="max-width:380px"],body.pid-g12-math-basic-moe-2425-s1-a-r1 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+}
+
 /* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
 @media print{
   body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}
