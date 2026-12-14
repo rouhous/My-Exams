@@ -7,6 +7,22 @@ const dir = 'shared/papers';
 const map = {};
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.js'));
 
+/* الجلسة من الورقة نفسها أولًا (session/round)، ثم من صفّ زاويتي، ثم من نص الورقة. */
+const ZAWLAB = {};
+try {
+  const src = fs.readFileSync('shared/zaw.js', 'utf8');
+  const Z = new Function(src + '; return ZAW;')();
+  for (const r of Z) for (const f of [r[5], r[6]]) if (f && !ZAWLAB[f]) ZAWLAB[f] = r[4] || '';
+} catch (e) { console.error('zaw map:', e.message); }
+
+function fromText(x) {
+  if (/مسائية/.test(x)) return 'المسائية';
+  if (/صباحية/.test(x)) return 'الصباحية';
+  if (/الثاني/.test(x)) return 'الدور الثاني';
+  if (/الأول/.test(x)) return 'الدور الأول';
+  return '';
+}
+
 function label(head) {
   if (/الفترة المسائية/.test(head)) return 'المسائية';
   if (/الفترة الصباحية/.test(head)) return 'الصباحية';
@@ -29,8 +45,10 @@ for (const f of files) {
     ? (srcLine.match(/zw-g\d{2}-[0-9a-z-]+\.pdf/g) || [])
     : (head.match(/zw-g\d{2}-[0-9a-z-]+\.pdf/g) || []);
   if (!pdfs.length) continue;
-  const lab = label(head);
+  const sess = (s.match(/"session":\s*"([^"]*)"/) || [])[1] || (s.match(/"round":\s*"([^"]*)"/) || [])[1] || '';
+  const headLab = label(head);
   for (const p of pdfs) {
+    const lab = fromText(sess) || fromText(ZAWLAB[p] || '') || headLab;
     map[p] = map[p] || [];
     if (!map[p].some((x) => x.id === id)) map[p].push({ id, label: lab });
   }
