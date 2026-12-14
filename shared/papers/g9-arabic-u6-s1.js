@@ -59,8 +59,8 @@ window.PAPERS["g9-arabic-u6-s1"] = {
      "lines": 1,
      "points": [
       {
-         "m": 2,
-         "t": "(من علٍ)."
+       "m": 2,
+       "t": "(من علٍ)."
       }
      ]
     }
