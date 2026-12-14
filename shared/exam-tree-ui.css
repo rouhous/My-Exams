@@ -37,3 +37,6 @@
 @media(max-width:480px){.et-page{padding:16px 12px 44px}.et-filters{grid-template-columns:1fr}.et-paper-grid{grid-template-columns:1fr}.et-hero{padding:21px 17px}}
 
 .et-data-status{display:block;margin-top:9px;font-size:13px;color:var(--et-muted);font-weight:700}.et-data-status.et-fail{color:#9b3b22}.et-data-status.et-pass{color:#176247}
+
+.et-node-subject,.et-node-train{font-size:13px;font-weight:800;color:var(--et-brand);text-decoration:none;border:1px solid #cfe0da;border-radius:999px;padding:6px 11px;background:#fff;white-space:nowrap}
+.et-node-subject:hover,.et-node-train:hover{border-color:var(--et-brand);background:#f2f9f6}
