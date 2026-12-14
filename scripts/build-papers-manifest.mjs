@@ -2,6 +2,7 @@
    يُشغَّل بعد إضافة أي ورقة: node scripts/build-papers-manifest.mjs */
 import fs from 'node:fs';
 import path from 'node:path';
+import { paperType } from './build-site-tree.mjs';
 
 
 /* A readable name for a paper, from its id, because the paper's own title is the first
@@ -65,7 +66,7 @@ for (const f of files) {
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
-  list[g][sub][t].push({ i: id, t: title });
+  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
 fs.writeFileSync('shared/papers-list.js', head + 'window.PAPERS_LIST=' + JSON.stringify(list) + ';\n');
