@@ -27,8 +27,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "title": "LISTENING 1 (Items 1–5)",
       "instruction": "You are going to hear five people speaking. Where are they shopping? Listen and for each item, shade in the bubble under the correct option.",
       "audio": {
-        "src": "shared/audio/past/g7-english-2425-s1-m-listening.mp3",
-        "label": "تسجيل الاستماع (مُولَّد من نص الاستماع الوزاري)"
+        "src": "shared/audio/past/g7-english-2425-s1-m-listening.mp3?v=2",
+        "label": "تسجيل الاستماع"
       },
       "items": [
         {
@@ -43,7 +43,7 @@ window.PAPERS["g7-english-2425-s1-m"] = {
             "furniture shop"
           ],
           "a": 2,
-          "paperNumber": 1
+          "keyNote": "تسجيل الاستماع مُولَّد من نص الاستماع الوزاري الرسمي، والتكرار مطابق لتعليمات الورقة.","paperNumber": 1
         },
         {
           "m": 1,
