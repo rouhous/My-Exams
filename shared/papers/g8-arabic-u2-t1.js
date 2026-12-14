@@ -5,7 +5,7 @@ window.PAPERS["g8-arabic-u2-t1"] = {
  "subject": "اللغة العربية",
  "subjectId": "arabic",
  "term": 1,
- "type": "train",
+ "type": "unit",
  "termAr": "الفصل الدراسي الأول",
  "unitTitle": "الوحدة الثانية",
  "badge": "(اختبار وحدة — نموذج تدريبي)",
