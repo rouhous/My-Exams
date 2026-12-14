@@ -464,3 +464,13 @@ window.PAPERS["g11-civ-2425-s1"] = {
   });
  });
 })();
+
+/* ---- flatten note (15 Dec 2026) ----
+   The ministry original keeps one level of sub-parts under each part. The engine
+   currently prints only one level of parts, so the shim above flattens the nesting
+   at load time. The object literal above still holds the original nesting: delete
+   the shim block to restore it once paper.js prints two levels.
+   Parents currently flattened (8): 13أ (2 subs, m 2+2), 13ب (2, 1+1), 13د (2, 1+2),
+   14أ (4, 1+1+1+1, carries figure f07), 14ب (2, 2+2), 15أ (3, 1+2+1),
+   16ب (4, 2+2+1+1), 16ج (3, 1+1+1, carries figure f10).
+*/
