@@ -455,7 +455,7 @@
       '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
       (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + richText(scopeExtra) + '</p>' : '') +
       '<ul class="cvbul">' +
-      '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(Math.max(1, P.pages - 1)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
+      '<li>عدد صفحات الأسئلة: ' + (P.pages ? toAr(Math.max(1, P.pages)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
       '<li>الإجابة في هذا الاختبار نفسه</li>' +
       '<li>الدرجة الكلية للامتحان: ' + toAr(total + teacherMarks) + ' درجة</li>' +
