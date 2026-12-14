@@ -17,7 +17,7 @@ window.PAPERS["g8-english-2425-s1-m"] = {
  "keepOptionOrder": true,
  "badge": "(اختبار وزاري سابق)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE EIGHT",
- "scope": "Semester One — Morning Schools",
+ "scope": "Semester One — First session (Morning)",
  "year": "٢٠٢٤/٢٠٢٥",
  "timeAr": "ساعتان",
  "timeMinutes": 120,
