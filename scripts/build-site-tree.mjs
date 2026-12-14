@@ -25,8 +25,8 @@ export function paperType(id, src) {
   if (/وزاري/.test(badge)) return 'moe';
   if (/تجريبي|شامل/.test(badge)) return 'trial';
   if (/قصير/.test(badge)) return 'short';
-  if (/تدريب/.test(badge)) return 'train';
   if (/مراجعة/.test(badge)) return 'rev';
+  if (/تدريب/.test(badge)) return 'train';
   if (/-train|drill|-comp2-t/.test(id)) return 'train';
   if (/-rev-t/.test(id)) return 'rev';
   if (/-trial/.test(id)) return 'trial';
