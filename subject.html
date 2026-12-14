@@ -114,6 +114,9 @@ function numberShorts(){
  Object.keys(groups).forEach(function(k){groups[k].forEach(function(el,i){
   var b=el.querySelector('b');if(b)b.textContent='الوحدة '+k+' — اختبار قصير'+(i?' '+arNum(i+1):'');
  })});
+ /* الاختبارات التجريبية الشاملة سلسلة واحدة مرقّمة: لا واحد مرقّم وآخر بلا رقم */
+ var comps=document.querySelectorAll('[data-series="comp"]');
+ for(var j=0;j<comps.length;j++){var b2=comps[j].querySelector('b');if(b2)b2.textContent='اختبار تجريبي شامل '+arNum(j+1)}
 }
 function paperRows(units,term,paps,mode){
  var h='';if(!window.PapersIndex)return h;
@@ -130,16 +133,16 @@ function paperRows(units,term,paps,mode){
    if(sid)h=paperRow(h,sid,'⏱','الوحدة '+u.u+' — اختبار قصير','اختبار قصير على الوحدة، تصحيحه آلي',paps,attr);
   });
   var cpid=PapersIndex.idFor(g,n,'comp',term);
-  if(cpid)h=paperRow(h,cpid,'📄','اختبار تجريبي شامل','يشمل كل وحدات الفصل، بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
+  if(cpid)h=paperRow(h,cpid,'◈','اختبار تجريبي شامل','يشمل كل وحدات الفصل، بنمط امتحان الوزارة، مع نموذج الإجابة',paps,'data-series="comp"');
   var scp=PapersIndex.shortCompIdFor?PapersIndex.shortCompIdFor(g,n,term):'';
-  if(scp)h=paperRow(h,scp,'📄','اختبار تجريبي شامل — نسخة ثانية','نسخة ثانية من الاختبار التجريبي الشامل، مع نموذج الإجابة',paps);
+  if(scp)h=paperRow(h,scp,'◈','اختبار تجريبي شامل — نسخة ثانية','نسخة ثانية من الاختبار التجريبي الشامل، مع نموذج الإجابة',paps);
   [1,2,3,4].forEach(function(k){
    var tid=PapersIndex.trialId(g,n,k,term);
-   if(tid)h=paperRow(h,tid,'◈','اختبار تجريبي شامل '+arNum(k),'يشمل كل وحدات الفصل، مع نموذج الإجابة',paps);
+   if(tid)h=paperRow(h,tid,'◈','اختبار تجريبي شامل','يشمل كل وحدات الفصل، مع نموذج الإجابة',paps,'data-series="comp"');
   });
  }else{
   var c2=PapersIndex.idFor(g,n,'comp2',term);
-  if(c2)h=paperRow(h,c2,'📄','شامل (٢) — تدريب','بنك أسئلة للتدريب على جميع الوحدات، لا يُحتسب كاختبار',paps);
+  if(c2)h=paperRow(h,c2,'✎','شامل (٢) — تدريب','بنك أسئلة للتدريب على جميع الوحدات، لا يُحتسب كاختبار',paps);
   units.forEach(function(u){
    var base=PapersIndex.idFor(g,n,u.u,term);if(!base)return;
    [base+'-train',base.replace('-u','-drill-u')].forEach(function(did){
@@ -173,10 +176,10 @@ function sectionHTML(term,sec,cur,paps){
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
  }else if(sec==='rev'){
   var rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';
-  if(rvp)o+=paperRow('',rvp,'📄','مراجعة — ورقة شاملة','مراجعة شاملة بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
+  if(rvp)o+=paperRow('',rvp,'↻','مراجعة — ورقة شاملة','مراجعة شاملة بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
   var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
-  if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'📘',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
+  if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'☰',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
   if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
   if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
