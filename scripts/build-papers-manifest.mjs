@@ -173,6 +173,9 @@ checkAnswerLeak();
 /* بصمات الأشكال: كل شكل يُطلب بنسخة محتواه. */
 await import('./build-fig-versions.mjs');
 /* تحذير فقط: تكرار ورقتين لنفس الصف والمادة والسنة والجلسة. لا يُفشل البناء. */
+/* حارس حساب الدرجات: مجموع كل سؤال = مفرداته، والمجموع الكلي = مجموع المفردات. */
+const { checkMarks } = await import('./check-marks.mjs');
+checkMarks();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
