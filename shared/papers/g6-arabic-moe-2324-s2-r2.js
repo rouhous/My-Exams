@@ -19,6 +19,7 @@ window.PAPERS['g6-arabic-moe-2324-s2-r2'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
+  "pages": 5,
   pages: 8,
  "sections": [
   {
