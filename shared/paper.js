@@ -349,11 +349,22 @@
         if (cvGrouped && secMeta.length === 1) {
           /* قسم واحد طويل: نجمّع صفوفه في مجموعات صغيرة ليبقى الجدول مفيدًا للتصحيح وأيضًا داخل الصفحة الأولى. */
           var per = Math.ceil((s.last - s.first + 1) / 8), from = s.first, chunk = 0;
+          /* لا يبقى صفّ بسؤال واحد: إذا كان آخر صفّ مفردةً واحدة نُنقص السابق ونزيد الأخير. */
+          var cvBounds = [], cvCur = s.first;
+          while (cvCur <= s.last) { var cvEnd = Math.min(s.last, cvCur + per - 1); cvBounds.push([cvCur, cvEnd]); cvCur = cvEnd + 1; }
+          if (cvBounds.length > 1) {
+            var cvLast = cvBounds[cvBounds.length - 1], cvPrev = cvBounds[cvBounds.length - 2];
+            if (cvLast[1] - cvLast[0] + 1 === 1 && cvPrev[1] - cvPrev[0] + 1 > 1) {
+              cvLast[0] -= 1; cvPrev[1] -= 1;
+            }
+          }
+          var cvIdx = 0;
           /* قسم واحد طويل يُقسَّم: كل مجموعة تأخذ ترتيبها (أولاً، ثانياً…) بدل تكرار عنوان واحد سبع مرات. */
           var ords = ['أولاً', 'ثانياً', 'ثالثاً', 'رابعاً', 'خامساً', 'سادساً', 'سابعاً', 'ثامناً', 'تاسعاً', 'عاشراً'];
           var baseTitle = String(s.title || '').replace(/^\s*(أولاً|ثانياً|ثالثاً|رابعاً|خامساً|سادساً|سابعاً|ثامناً|تاسعاً|عاشراً)\s*[:：]\s*/, '');
           while (from <= s.last) {
-            var to = Math.min(s.last, from + per - 1), gm = 0;
+            var bnd = cvBounds[cvIdx++] || [from, Math.min(s.last, from + per - 1)];
+            from = bnd[0]; var to = bnd[1], gm = 0;
             for (var k = from; k <= to; k++) gm += marks(allItems[k - 1]);
             /* صفوف الغلاف تُسمّى بالنطاق فقط، كما في غلاف الوزارة: «الأسئلة ١ – ٤»، بلا ترتيب وبلا وصف. */
             var lab = EN ? ('Questions ' + dg(from) + '–' + dg(to)) : ('الأسئلة ' + dg(from) + ' – ' + dg(to));

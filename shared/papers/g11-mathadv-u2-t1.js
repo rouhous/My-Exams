@@ -17,8 +17,8 @@ window.PAPERS["g11-mathadv-u2-t1"] = {
  "pages": 5,
  "sections": [
   {
-   "title": "أولاً: أسئلة متنوعة",
-   "instruction": "أجب عن المفردات الآتية:",
+   "title": "الأسئلة ١ – ١٨",
+   "instruction": "أسئلة متنوعة: أجب عن المفردات الآتية:",
    "items": [
     {
      "m": 1,
