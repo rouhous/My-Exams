@@ -19,6 +19,9 @@ const refNumber = (t) => {
   return m ? Number(toAscii(m[1])) : null;
 };
 
+/* «الصورة 40 مم» أو «الشكل 12.5» ليست إشارة إلى شكل مرقّم: رقم يتبعه رقم أو وحدة قياس. */
+const NOT_A_NUMBER = /(?:الشكل|الصورة|الخريطة|خريطة|الجدول)\s*\(?\s*[٠-٩0-9]+(?:[٠-٩0-9]|[.٫]|\s*(?:مم|سم|متر|كجم|كغ|مل|لتر|%|درجة))/;
+
 export const loadPapers = (dir = DIR) => {
   const out = [];
   for (const f of fs.readdirSync(dir).filter((x) => /^g\d{1,2}-[a-z0-9]+(?:-[a-z0-9]+)*\.js$/.test(x))) {
@@ -79,10 +82,10 @@ export function checkFigureRefs({ quiet = false, dir = DIR } = {}) {
       const hasFig = ancFig || sub.fig;
       const hasTable = ancTab || sub.tab;
       const t = txt(it);
-      if (FIG_REF.test(t) && !hasFig && !ANSWER_BOX.test(t)) {
+      if (FIG_REF.test(t) && !hasFig && !ANSWER_BOX.test(t) && !NOT_A_NUMBER.test(t)) {
         const num = refNumber(t);
         if (!(num != null && num <= figCount) && !(num == null && figCount > 0)) { flagged++; seen.push(`${label}:${t.match(FIG_REF)[0]}`); }
-      } else if (TAB_REF.test(t) && !hasTable && !hasFig) {
+      } else if (TAB_REF.test(t) && !hasTable && !hasFig && !NOT_A_NUMBER.test(t)) {
         const num = refNumber(t);
         if (!(num != null && num <= tabCount) && !(num == null && tabCount > 0)) { flagged++; seen.push(`${label}:جدول`); }
       }
