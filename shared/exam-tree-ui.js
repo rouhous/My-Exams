@@ -1,7 +1,11 @@
 (function(){
 'use strict';
-var TREE_URL='./data/site-tree.json', LIST_URL='./shared/papers-list.js';
+var TREE_URL='./data/site-tree.json', LIST_URL='./shared/papers-list.js?v=520e808b';
 var TYPES={}, TREE=null, PAPERS=null, ALL=[];
+/* الفصل الثاني مجمّد: عُقده تبقى في data/site-tree.json ولا تظهر في أي واجهة. */
+var HIDDEN_TERMS=[2];
+function termVisible(t){return HIDDEN_TERMS.indexOf(Number(t))<0;}
+function visibleTerms(s){return (s.terms||[]).filter(function(t){return termVisible(t.t);});}
 function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;}
 function link(href,cls,txt){var n=el('a',cls,txt);n.href=href;return n;}
 function loadScript(src){return new Promise(function(resolve,reject){var s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=function(){reject(new Error('تعذر تحميل قائمة الاختبارات'));};document.head.appendChild(s);});}
@@ -20,18 +24,18 @@ function renderGrade(audit){var root=document.getElementById('jahez-grade-app');
  var q=new URLSearchParams(location.search),num=Number(q.get('grade')),g=(TREE.grades||[]).find(function(x){return Number(x.g)===num;});
  root.innerHTML='';if(!g){root.appendChild(el('div','et-empty','لم يُعثر على هذا الصف في شجرة الموقع.'));return;}
  var page=el('div','et-page'),crumb=el('nav','et-breadcrumb');crumb.setAttribute('aria-label','مسار التنقل');crumb.appendChild(link('./index.html','', 'الرئيسية'));crumb.appendChild(el('span',null,'←'));crumb.appendChild(el('span',null,g.ar));page.appendChild(crumb);
- var hero=el('header','et-hero');hero.appendChild(el('h1',null,g.ar));hero.appendChild(el('p',null,'اختر المادة والفصل من أدوات التصفية، أو استعرض الاختبارات المتاحة في هذه الصفحة.'));var stats=el('div','et-stats');var gradePapers=ALL.filter(function(x){return Number(x.grade)===num;});stats.appendChild(stat(gradePapers.length,'اختبارًا في هذا الصف'));stats.appendChild(stat((g.subjects||[]).length,'مادة في الشجرة'));stats.appendChild(stat(audit.listCount,'اختبارًا في قائمة الموقع'));hero.appendChild(stats);page.appendChild(hero);
+ var hero=el('header','et-hero');hero.appendChild(el('h1',null,g.ar));hero.appendChild(el('p',null,'اختر المادة والفصل من أدوات التصفية، أو استعرض الاختبارات المتاحة في هذه الصفحة.'));var stats=el('div','et-stats');var gradePapers=ALL.filter(function(x){return Number(x.grade)===num&&termVisible(x.term);});stats.appendChild(stat(gradePapers.length,'اختبارًا في هذا الصف'));stats.appendChild(stat((g.subjects||[]).length,'مادة في الشجرة'));stats.appendChild(stat(audit.listCount,'اختبارًا في قائمة الموقع'));hero.appendChild(stats);page.appendChild(hero);
  var filters=el('section','et-filters');filters.setAttribute('aria-label','تصفية الاختبارات');
  var subject=selectField('المادة','كل المواد'),term=selectField('الفصل','كل الفصول'),type=selectField('نوع الاختبار','كل الأنواع');
- (g.subjects||[]).forEach(function(s){addOption(subject.select,s.s,s.s);});
- (g.subjects||[]).forEach(function(s){(s.terms||[]).forEach(function(t){var v=s.s+'||'+t.t;addOption(term.select,v,s.s+' — الفصل '+t.t);});});
+ (g.subjects||[]).forEach(function(s){if(visibleTerms(s).length||!(s.terms||[]).length)addOption(subject.select,s.s,s.s);});
+ (g.subjects||[]).forEach(function(s){visibleTerms(s).forEach(function(t){var v=s.s+'||'+t.t;addOption(term.select,v,s.s+' — الفصل '+t.t);});});
  (TREE.types||[]).forEach(function(t){addOption(type.select,t.k,t.ar);});
  filters.appendChild(subject.wrap);filters.appendChild(term.wrap);filters.appendChild(type.wrap);page.appendChild(filters);
  var head=el('div','et-results-head');head.appendChild(el('h2',null,'الاختبارات'));var resultCount=el('span','et-results-count','');head.appendChild(resultCount);page.appendChild(head);
  var results=el('div','et-results');page.appendChild(results);
  function draw(){results.innerHTML='';var sVal=subject.select.value,tVal=term.select.value,ty=type.select.value;var visibleNodes=0,shown=0;
- (g.subjects||[]).forEach(function(s){if(sVal&&s.s!==sVal)return;if(!(s.terms||[]).length){visibleNodes++;var emptySubject=el('section','et-node');emptySubject.appendChild(el('h3',null,s.s));emptySubject.appendChild(el('div','et-empty','لا توجد فصول مسجلة لهذه المادة في شجرة الموقع.'));results.appendChild(emptySubject);return;}(s.terms||[]).forEach(function(tm){var nodeKey=s.s+'||'+tm.t;if(tVal&&nodeKey!==tVal)return;visibleNodes++;var papers=gradePapers.filter(function(x){return x.subject===s.s&&String(x.term)===String(tm.t)&&(!ty||x.paper.ty===ty);});
- var box=el('section','et-node'),nh=el('div','et-node-head');nh.appendChild(el('h3',null,s.s+' — الفصل '+tm.t));nh.appendChild(el('span','et-node-meta',papers.length+' اختبار'));box.appendChild(nh);
+ (g.subjects||[]).forEach(function(s){if(sVal&&s.s!==sVal)return;if(!(s.terms||[]).length){visibleNodes++;var emptySubject=el('section','et-node');emptySubject.appendChild(el('h3',null,s.s));emptySubject.appendChild(el('div','et-empty','لا توجد فصول مسجلة لهذه المادة في شجرة الموقع.'));results.appendChild(emptySubject);return;}visibleTerms(s).forEach(function(tm){var nodeKey=s.s+'||'+tm.t;if(tVal&&nodeKey!==tVal)return;visibleNodes++;var papers=gradePapers.filter(function(x){return x.subject===s.s&&String(x.term)===String(tm.t)&&(!ty||x.paper.ty===ty);});
+ var box=el('section','et-node'),nh=el('div','et-node-head');nh.appendChild(el('h3',null,s.s+' — الفصل '+tm.t));nh.appendChild(el('span','et-node-meta',papers.length+' اختبار'));var trainHref=(typeof window.JAHEZ_TRAIN_URL==='function')?window.JAHEZ_TRAIN_URL(s.s,g.g):'';if(trainHref)nh.appendChild(link(trainHref,'et-node-train','تدريب · اختبارات سابقة'));box.appendChild(nh);
  if(!papers.length){box.appendChild(el('div','et-empty','لا توجد اختبارات مسجلة لهذه المادة في هذا الفصل'+(ty?' بهذا النوع المحدد.':' حاليًا.')));}
  else{var grid=el('div','et-paper-grid');papers.forEach(function(item){var p=item.paper,a=link('./paper.html?paper='+encodeURIComponent(p.i),'et-paper');a.appendChild(el('div','et-paper-title',p.t));var meta=el('div','et-paper-meta');meta.appendChild(el('span','et-tag et-kind',TYPES[p.ty]||'نوع غير معروف'));meta.appendChild(el('span','et-tag',g.ar));meta.appendChild(el('span','et-tag',s.s));meta.appendChild(el('span','et-tag','الفصل '+tm.t));meta.appendChild(el('span','et-tag',String(p.m)+' درجة'));a.appendChild(meta);grid.appendChild(a);shown++;});box.appendChild(grid);}
  results.appendChild(box);

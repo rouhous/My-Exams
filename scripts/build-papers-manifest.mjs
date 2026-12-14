@@ -38,15 +38,18 @@ function paperLabel(id, src) {
   let t = (src.match(/"?\btitle"?\s*:\s*"([^"]+)"/) || [])[1] || '';
   t = t.replace(/\s+/g, ' ').trim().slice(0, 70);
   const tbare = t.replace(/[\u064B-\u0652]/g, '');
-  if (t && t.length >= 12 && !/[:：]\s*$/.test(t) && !/^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)/.test(tbare)) return t;
+  /* عنوان مقطع مثل «الأسئلة ١ – ٣» أو «… ١٠ درجة» ليس اسم ورقة: نتجاهله ونبني اسمًا من المعرّف */
+  if (/^الأسئلة/.test(tbare) || /درجة\s*$/.test(tbare)) t = '';
+  const tbare2 = t.replace(/[\u064B-\u0652]/g, '');
+  if (t && t.length >= 12 && !/[:：]\s*$/.test(t) && !/^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)/.test(tbare2)) return t;
   /* اسم من المعرّف حين لا يحمل الملف اسمًا صالحًا */
   const u = id.match(/-u(\d+)-/);
-  if (/-comp2-t/.test(id)) return 'اختبار شامل (٢) — تدريب';
+  if (/-comp2-t/.test(id)) return 'اختبار شامل (٢)';
   if (/-comp-t/.test(id)) return 'اختبار شامل';
   if (/-train/.test(id)) return 'تدريب' + (u ? ' · الوحدة ' + arDigits(u[1]) : '');
   if (/-rev-t/.test(id)) return 'مراجعة شاملة';
   if (/-trial/.test(id)) return 'اختبار تجريبي';
-  if (u) return 'الوحدة ' + arDigits(u[1]) + ' · اختبار قصير';
+  if (u) return 'الوحدة ' + arDigits(u[1]) + ' · ' + (/"type"\s*:\s*"short"/.test(src) ? 'اختبار قصير' : 'اختبار');
   return id;
 }
 const dir = 'shared/papers';

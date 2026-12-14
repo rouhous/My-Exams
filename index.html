@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="./shared/jahez-home.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-themes.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=9">
-<link rel="stylesheet" href="./shared/exam-tree-ui.css?v=1">
+<link rel="stylesheet" href="./shared/exam-tree-ui.css?v=ae7cb97a">
 <link rel="stylesheet" href="./shared/site-credit.css?v=1">
 </head>
 <body class="om-shell jz jz-concept-home"><div class="site-credit">إعداد الأستاذ حسام الرواتبي — جميع الحقوق محفوظة ٢٠٢٦ / ٢٠٢٧</div>
@@ -56,11 +56,72 @@
   </section>
 
   <section class="concept-section" id="install"><h2>ثبّت الموقع كتطبيق</h2><p>بعد فتح الصف مرة واحدة يعمل بلا إنترنت، ويفتح من أيقونته على شاشة الهاتف مثل أي تطبيق.</p><p id="mx-installed" hidden style="color:#0f4c55;font-weight:700">التطبيق مثبّت على هذا الجهاز ✓</p><button id="mx-install" type="button" hidden style="padding:12px 22px;border:0;border-radius:12px;background:#0f4c55;color:#fff;font-weight:800;font-size:16px;margin:6px 0 14px">تثبيت التطبيق</button><div class="mx-inst-grid" style="display:grid;gap:12px;grid-template-columns:1fr"><div style="background:#fff;border:1px solid #dfe6e6;border-radius:12px;padding:14px"><b>أندرويد — Chrome</b><ol style="margin:8px 18px 0;padding:0"><li>اضغط زر «تثبيت التطبيق» أعلاه إن ظهر.</li><li>أو اضغط القائمة ⋮ أعلى المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li></ol></div><div style="background:#fff;border:1px solid #dfe6e6;border-radius:12px;padding:14px" id="mx-ios-steps"><b>آيفون — Safari</b><ol style="margin:8px 18px 0;padding:0"><li>اضغط زر المشاركة في أسفل الشاشة.</li><li>اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة».</li></ol></div></div><p style="margin:12px 0 0;font-size:14px;color:#5a6b6e">الاختبارات الوزارية والتصحيح بالذكاء الاصطناعي يحتاجان اتصالًا بالإنترنت، ويظهر تنبيه بذلك عند فتحهما بلا نت.</p></section>
+
+  <section class="concept-archive" id="archive">
+    <div class="concept-archive-intro"><span class="concept-kicker">بحث مباشر</span><h2>أرشيف الاختبارات السابقة</h2><p>تُحمّل قائمة المواد من فهرس الاختبارات الموجود في الموقع، حتى لا تظهر خيارات غير متاحة.</p></div>
+    <form class="concept-archive-form" id="archive-form">
+      <label>الصف الدراسي
+        <select id="archive-grade" required>
+          <option value="5">الصف الخامس</option><option value="6">الصف السادس</option><option value="7">الصف السابع</option><option value="8">الصف الثامن</option><option value="9">الصف التاسع</option><option value="10" selected>الصف العاشر</option><option value="11">الصف الحادي عشر</option><option value="12">الصف الثاني عشر</option>
+        </select>
+      </label>
+      <label>المادة
+        <select id="archive-subject" required><option value="">جارٍ تحميل المواد…</option></select>
+      </label>
+      <button class="concept-archive-submit" id="archive-submit" type="submit" disabled>عرض الاختبارات السابقة <span aria-hidden="true">←</span></button>
+    </form>
+    <div class="concept-archive-note" id="archive-status" role="status" aria-live="polite">تظهر فقط المواد المسجلة في فهرس الأرشيف. محتوى الوحدات والدروس يُستعرض من صفحة الصف.</div>
+  </section>
 </main>
 <footer class="concept-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 
 
-<script src="./shared/exam-tree-ui.js?v=1"></script>
+<script src="./shared/zaw.js?v=3222ae66"></script>
+<script>
+(function(){
+  'use strict';
+  var grade=document.getElementById('archive-grade');
+  var subject=document.getElementById('archive-subject');
+  var submit=document.getElementById('archive-submit');
+  var status=document.getElementById('archive-status');
+  function updateSubjects(){
+    var g=Number(grade.value),names=[];
+    if(Array.isArray(window.ZAW)){
+      window.ZAW.forEach(function(record){
+        if(Number(record[0])===g&&typeof record[3]==='string'&&record[3]&&names.indexOf(record[3])===-1)names.push(record[3]);
+      });
+    }
+    names.sort(function(a,b){return a.localeCompare(b,'ar');});
+    subject.innerHTML='';
+    var first=document.createElement('option');
+    first.value='';
+    first.textContent=names.length?'اختر المادة':'لا توجد مواد مفهرسة لهذا الصف';
+    subject.appendChild(first);
+    names.forEach(function(name){
+      var option=document.createElement('option');
+      option.value=name;
+      option.textContent=name;
+      subject.appendChild(option);
+    });
+    submit.disabled=names.length===0;
+    status.textContent=names.length
+      ? 'تم العثور على '+names.length+' مواد في فهرس أرشيف الصف '+g+'.'
+      : 'لا توجد مواد مسجلة في فهرس الأرشيف لهذا الصف حالياً.';
+  }
+  grade.addEventListener('change',updateSubjects);
+  document.getElementById('archive-form').addEventListener('submit',function(event){
+    event.preventDefault();
+    if(!subject.value)return;
+    location.href='./past-exams.html#p/'+grade.value+'///'+encodeURIComponent(subject.value);
+  });
+  if(Array.isArray(window.ZAW)){updateSubjects();}
+  else{
+    subject.innerHTML='<option value="">تعذر تحميل فهرس المواد</option>';
+    status.textContent='تعذر تحميل فهرس الأرشيف. يمكنك اختيار الصف واستعراض المواد من بطاقاته أعلاه.';
+  }
+})();
+</script>
+<script src="./shared/exam-tree-ui.js?v=21e97593"></script>
 <script src="./shared/jahez-theme-switch.js"></script>
 <script src="./shared/install.js"></script>
 <script src="./shared/jahez-nav.js"></script>
