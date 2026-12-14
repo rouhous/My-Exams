@@ -14,7 +14,7 @@ function collect(){var seen=Object.create(null),duplicates=[],invalid=[],orphans
 function renderHome(audit){var host=document.getElementById('jahez-tree-home');if(!host)return;host.innerHTML='';host.className='et-home-grade-grid';
  (TREE.grades||[]).forEach(function(g){var n=link('./grade.html?grade='+encodeURIComponent(g.g),'et-home-grade');n.appendChild(el('b',null,String(g.g).padStart(2,'0')));n.appendChild(el('span',null,g.ar));n.appendChild(el('small',null,(g.subjects||[]).length+' مواد مسجلة في الشجرة'));host.appendChild(n);});
  var counter=document.getElementById('jahez-total-count');if(counter)counter.textContent=String(audit.listCount);
- var note=document.getElementById('jahez-data-status');if(note){note.textContent='اختبارات القائمة: '+audit.listCount+'؛ البطاقات المرتبطة بالشجرة: '+audit.count+'؛ '+(audit.match?'العددان متطابقان.':'يوجد اختلاف في البيانات ويظهر تنبيه التدقيق في صفحات الصفوف.');}
+ var note=document.getElementById('jahez-data-status');if(note){note.textContent='اختبارات القائمة: '+audit.listCount+'؛ البطاقات التي ستُعرض: '+audit.count+'؛ '+(audit.match?'العددان متطابقان.':'فشل المطابقة: لم تُحذف أي بيانات لإخفاء الفرق.');note.className='et-data-status '+(audit.match?'et-pass':'et-fail');}
 }
 function renderGrade(audit){var root=document.getElementById('jahez-grade-app');if(!root)return;
  var q=new URLSearchParams(location.search),num=Number(q.get('grade')),g=(TREE.grades||[]).find(function(x){return Number(x.g)===num;});
