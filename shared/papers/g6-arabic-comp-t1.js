@@ -162,6 +162,7 @@ window.PAPERS["g6-arabic-comp-t1"] = {
     {
      "pg": 40,
      "lv": "تطبيق",
+     "m": 2,
      "q": "استخرج من النص:",
      "parts": [
       {
