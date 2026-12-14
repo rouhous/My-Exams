@@ -348,7 +348,10 @@
     } else {
       var cvGrouped = allItems.length > 20;
       secMeta.forEach(function (s) {
-        var rng = /[0-9\u0660-\u0669]/.test(s.title) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
+        /* نطاق الأرقام لا يُطبع إلا حين يكون للقسم أكثر من مفردة ولا يكون عنوانه قد ذكر درجاته
+           (بالأرقام أو بالحروف)؛ فقسم الحفظ (درجتان) مفردةٌ واحدة، ونطاقه (مثل: ١٥ ـ ١٥) أثرٌ لا معنى له على ورقة مطبوعة. */
+        var titled = /[0-9\u0660-\u0669]|درجات|درجة|درجتان|درجتين/.test(String(s.title || ''));
+        var rng = (titled || s.first === s.last) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
         if (cvGrouped && secMeta.length === 1) {
           /* قسم واحد طويل: نجمّع صفوفه في مجموعات صغيرة ليبقى الجدول مفيدًا للتصحيح وأيضًا داخل الصفحة الأولى. */
           var per = Math.ceil((s.last - s.first + 1) / 8), from = s.first, chunk = 0;
