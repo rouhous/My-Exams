@@ -423,6 +423,10 @@
     /* كثافة جدول الغلاف بحسب عدد صفوفه، حتى يبقى الجدول في الصفحة الأولى. */
     var cvN = (cvRows.match(/<tr/g) || []).length + 2;
     var cvCls = cvN > 44 ? ' cv-d4' : cvN > 34 ? ' cv-d3' : cvN > 24 ? ' cv-d2' : cvN > 14 ? ' cv-d1' : '';
+    /* غلاف الوزارة: الاختبارات الوزارية تعرض جدول التصحيح كما في الاختبار الأصلي
+       (السؤال | الدرجة: بالأرقام وبالحروف | التوقيع بالاسم: المصحح الأول والثاني)،
+       لا جدول المصحح والمراجع الافتراضي. */
+    var minCover = !!(P.archiveCover || P.type === 'moe');
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + richText(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
@@ -439,8 +443,11 @@
       '<div class="' + ((cvFlat && cvN > 34) ? 'cvwrap-2col' : '') + '"><table class="cvmarks' + cvCls + '"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
         ? '<th rowspan="2">Question</th><th rowspan="2">Marks<br>in figures</th><th rowspan="2">In words</th><th colspan="2">Signature</th></tr><tr><th>Examiner</th><th>Reviewer</th>'
         : P.archiveCover ? '<th rowspan="2">السؤال</th><th rowspan="2">الفرع</th><th colspan="2">الدرجة</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>بالأرقام</th><th>بالحروف</th><th>المصحح الأول</th><th>المصحح الثاني</th>'
+        : minCover ? '<th rowspan="2">السؤال</th><th colspan="2">الدرجة</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>بالأرقام</th><th>بالحروف</th><th>المصحح الأول</th><th>المصحح الثاني</th>'
         : '<th rowspan="2">السؤال</th><th rowspan="2">الدرجة<br>بالأرقام</th><th rowspan="2">بالأحرف</th><th colspan="2">التوقيع بالاسم</th></tr><tr><th>اسم المصحح</th><th>اسم المراجع</th>') + '</tr></thead><tbody>' + cvRows +
       (P.archiveCover ? '<tr class="sum"><td></td><td>المجموع</td><td></td><td rowspan="2"></td><td>جمعه</td><td>مراجعة الجمع</td></tr>' +
+        '<tr class="sum"><td></td><td>المجموع الكلي</td><td>' + dg(total + teacherMarks) + '</td><td></td><td></td></tr>' :
+      minCover ? '<tr class="sum"><td></td><td>المجموع</td><td></td><td>جمعه</td><td>مراجعة الجمع</td></tr>' +
         '<tr class="sum"><td></td><td>المجموع الكلي</td><td>' + dg(total + teacherMarks) + '</td><td></td><td></td></tr>' :
       '<tr class="sum"><td>' + (EN ? 'Check total' : 'مراجعة الجمع') + '</td><td></td><td></td><td colspan="2"></td></tr>' +
       '<tr class="sum"><td>' + (EN ? 'Grand total' : 'المجموع الكلي') + '</td><td>' + dg(total + teacherMarks) + '</td><td></td><td colspan="2"></td></tr>') +
