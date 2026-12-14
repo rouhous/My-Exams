@@ -27,10 +27,17 @@ const isAppendixFig = (it) => {
   if (it.rows && it.rows.length) return false;
   return it.kind === 'table' || /ملحق|مرفق/.test(String(it.q || ''));
 };
+/* الأجزاء قد تتداخل مستويين: درجة الأب = مجموع أبنائه إن لم تُذكر، وإلا m الصريح. */
+const partMarks = (p) => {
+  const kids = (p.parts && p.parts.length) ? p.parts : ((p.subItems && p.subItems.length) ? p.subItems : null);
+  if (p.m != null) return +p.m;
+  if (kids) return kids.reduce((a, k) => a + partMarks(k), 0);
+  return 0;
+};
 const itemMarks = (it) => {
   if (!it) return 1;
   const ps = it.subItems && it.subItems.length ? it.subItems : (it.parts && it.parts.length ? it.parts : null);
-  if (ps) return ps.reduce((a, p) => a + (+p.m || 0), 0);
+  if (ps) return ps.reduce((a, p) => a + partMarks(p), 0);
   if (it.m != null) return +it.m;
   return isAppendixFig(it) ? 0 : 1;
 };

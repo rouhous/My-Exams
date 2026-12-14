@@ -227,9 +227,17 @@
     }
     function modelHtmlParts(key, m, parts, it) {
       var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>';
-      parts.forEach(function (p, pi) {
-        h += '<li class="ph">' + esc(p.t) + '</li>' + pointLis(p.points || [], key + '.q' + pi);
-      });
+      /* الأجزاء المتداخلة: كل بند أب يُطبع ثم أبناؤه بنقاطهم، وإلا ضاع تصحيح المستوى الثاني. */
+      function walkParts(list, prefix, depth) {
+        list.forEach(function (p, pi) {
+          var kk = prefix + '.q' + pi;
+          var label = depth === 0 ? esc(p.t || '') : '(' + toAr(pi + 1) + ') ' + esc(p.t || '');
+          h += '<li class="ph' + (depth > 0 ? ' ph-sub' : '') + '">' + label + '</li>';
+          if (p.parts && p.parts.length) walkParts(p.parts, kk, depth + 1);
+          else h += pointLis(p.points || [], kk);
+        });
+      }
+      walkParts(parts, key, 0);
       h += '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
       return h;
     }
@@ -308,6 +316,28 @@
         if (tmSec) teacherMarks += m; else total += m;
         var rec = { key: key, kind: kind, m: m, cap: it.cap, a: it.a, accept: it.accept, si: si, points: [] };
         var _itemStart = body.length;
+        /* مستويان من الأجزاء (بند داخل بند): «١٣أ» تحته (١) و(٢). يُرسم ويُصحَّح بنفس القواعد،
+           ودرجة البند الأب = مجموع أبنائه إن لم تُذكر صريحة. */
+        function renderPartNode(cp, ck, depth, ordinal) {
+          var kids = (cp.parts && cp.parts.length) ? cp.parts : ((cp.subItems && cp.subItems.length) ? cp.subItems : null);
+          var cm = cp.m != null ? +cp.m : (kids ? kids.reduce(function (a, x) { return a + (+x.m || 0); }, 0) : 0);
+          var label = depth === 0 ? under(cp.t || '') : ('<span class="pnum">(' + toAr(ordinal) + ')</span> ' + under(cp.t || ''));
+          var out = '<div class="part' + (depth > 0 ? ' subpart' : '') + '"><p class="plabel">' + label + ' <span class="pm2">(' + toAr(cm) + ')</span></p>';
+          if (cp.f) { if (figs[cp.f] === undefined) { figN++; figs[cp.f] = figN; } out += figHtml(cp.f, figs[cp.f], cp.fc, cp.wide === true ? 'wide' : cp.imgWidth, cp.figLabel || cp.figName); }
+          if (kids) {
+            kids.forEach(function (ch, ci) { out += renderPartNode(ch, ck + '.s' + ci, depth + 1, ci + 1); });
+          } else if (Array.isArray(cp.o) && cp.o.length) {
+            rec.choices = rec.choices || [];
+            rec.choices.push({ key: ck, a: cp.a, m: cm, it: cp });
+            out += mcqHtml(cp, ck, cm);
+          } else {
+            out += (cp.rows ? tableHtml(cp, ck) : areaHtml(ck, cp.lines || 3));
+            (cp.points || []).forEach(function (pt, i) { rec.points.push({ key: ck + '.p' + i, m: pt.m }); });
+          }
+          out += '</div>';
+          return out;
+        }
+
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk">' + (m > 0 ? '<b>[' + numText(it.q, m) + ']</b>' : '') + '<span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
         if (isLatinText(qt)) {
@@ -374,20 +404,7 @@
           } else if (it.parts) {
             body += '<div class="parts">';
             it.parts.forEach(function (p, pi) {
-              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
-              /* صورة الفرع وتسميتها: نفس مسار subItems، وإلا اختفت صورة البند من الورقة. */
-              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName); }
-              /* بند بخيارات = اختيار من متعدد، وبند بجدول = جدول: نفس مسار subItems. */
-              if (Array.isArray(p.o) && p.o.length) {
-                /* rec.choices يُهيَّأ في فرع subItems فقط؛ في parts لا بد من تهيئته هنا وإلا رمت الصفحة. */
-                rec.choices = rec.choices || [];
-                rec.choices.push({ key: key + '.q' + pi, a: p.a, m: p.m, it: p });
-                body += mcqHtml(p, key + '.q' + pi, p.m);
-              } else {
-                body += (p.rows ? tableHtml(p, key + '.q' + pi) : areaHtml(key + '.q' + pi, p.lines || 3));
-              }
-              body += '</div>';
-              (p.points || []).forEach(function (pt, idx) { rec.points.push({ key: key + '.q' + pi + '.p' + idx, m: pt.m }); });
+              body += renderPartNode(p, key + '.q' + pi, 0, pi + 1);
             });
             body += '</div>' + modelHtmlParts(key, m, it.parts, it);
           } else {

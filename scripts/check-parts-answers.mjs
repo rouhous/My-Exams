@@ -49,14 +49,23 @@ export function checkPartsAnswers({ quiet = false, dir = DIR } = {}) {
         }
         if ((it.points || []).length)
           warn.push({ id, item: label, kind: 'إجابات على المستوى الأم مع وجود فروع', count: it.points.length });
-        const partMarks = sum(parts.map((p) => p.m));
+        /* درجة الجزء: صريحة، أو مجموع أبنائه إن كان متداخلًا. */
+        const partMarkOf = (p) => {
+          if (p.m != null) return +p.m || 0;
+          const kids = (p.parts && p.parts.length) ? p.parts : ((p.subItems && p.subItems.length) ? p.subItems : null);
+          return kids ? kids.reduce((a, k) => a + partMarkOf(k), 0) : 0;
+        };
+        const partMarks = sum(parts.map(partMarkOf));
         /* درجة الفرع تأتي من نقاطه، أو من اختياره (o/a) إن لم تكن له نقاط — لا من الاثنين معًا. */
-        const partPointMarks = sum(parts.map((p) => {
+        const pointMarksOf = (p) => {
+          const kids = (p.parts && p.parts.length) ? p.parts : ((p.subItems && p.subItems.length) ? p.subItems : null);
+          if (kids) return sum(kids.map(pointMarksOf));
           const pts = sum((p.points || []).map((x) => x.m));
           if (pts) return pts;
           const isChoice = p.a != null || (Array.isArray(p.o) && p.o.length);
           return isChoice ? (+p.m || 0) : 0;
-        }));
+        };
+        const partPointMarks = sum(parts.map(pointMarksOf));
         if (Math.abs(partPointMarks - partMarks) > 0.001) {
           const rec = { id, item: label, kind: 'مجموع نقاط الفروع لا يساوي درجة المفردة', parts: partMarks, points: partPointMarks };
           (listed && !listed.has(id) ? hiddenBad : bad).push(rec);
