@@ -35,3 +35,5 @@
 .et-home-grade small{color:var(--et-muted)}
 @media(max-width:760px){.et-filters{grid-template-columns:1fr 1fr}.et-home-grade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.et-page{padding:16px 12px 44px}.et-filters{grid-template-columns:1fr}.et-paper-grid{grid-template-columns:1fr}.et-hero{padding:21px 17px}}
+
+.et-data-status{display:block;margin-top:9px;font-size:13px;color:var(--et-muted);font-weight:700}.et-data-status.et-fail{color:#9b3b22}.et-data-status.et-pass{color:#176247}
