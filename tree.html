@@ -32,9 +32,9 @@ code{background:#eef2f0;padding:1px 5px;border-radius:5px;font-size:13px}
 </div>
 <script src="./shared/papers-list.js?v=1"></script>
 <script>
-var TYPE_AR={moe:'وزاري سابق',trial:'تجريبي',short:'قصير',train:'تدريب',rev:'مراجعة'};
-var TYPES=['moe','trial','short','train','rev'];
+var TYPE_AR={},TYPES=[];
 fetch('./data/site-tree.json').then(function(r){return r.json()}).then(function(tree){
+  (tree.types||[]).forEach(function(t){TYPES.push(t.k);TYPE_AR[t.k]=t.ar});
   var L=window.PAPERS_LIST||{};
   var nodes={},counts={},papers=[];
   tree.grades.forEach(function(g){g.subjects.forEach(function(s){s.terms.forEach(function(t){
