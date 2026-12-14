@@ -231,6 +231,9 @@ const { stampAll } = await import('./stamp-indexes.mjs');
 stampAll();
 const { checkCacheBust } = await import('./check-cache-bust.mjs');
 checkCacheBust();
+/* طباعة نموذج الإجابة: لا مساحات كتابة فارغة ولا مربّع درجات فارغ على الورق. */
+const { checkPrintBlank } = await import('./check-print-blank.mjs');
+if (checkPrintBlank().length) process.exitCode = 1;
 
 /* عدد الأوراق المنشورة فعلًا لكل (صف، مادة، فصل) — من القائمة نفسها، لا من ملفات القرص. */
 const man = {};
