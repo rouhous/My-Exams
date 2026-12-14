@@ -348,12 +348,16 @@
         var rng = /[0-9\u0660-\u0669]/.test(s.title) ? '' : ' <span class="cr">(' + dg(s.first) + (EN ? '–' : ' ـ ') + dg(s.last) + ')</span>';
         if (cvGrouped && secMeta.length === 1) {
           /* قسم واحد طويل: نجمّع صفوفه في مجموعات صغيرة ليبقى الجدول مفيدًا للتصحيح وأيضًا داخل الصفحة الأولى. */
-          var per = Math.ceil((s.last - s.first + 1) / 8), from = s.first;
+          var per = Math.ceil((s.last - s.first + 1) / 8), from = s.first, chunk = 0;
+          /* قسم واحد طويل يُقسَّم: كل مجموعة تأخذ ترتيبها (أولاً، ثانياً…) بدل تكرار عنوان واحد سبع مرات. */
+          var ords = ['أولاً', 'ثانياً', 'ثالثاً', 'رابعاً', 'خامساً', 'سادساً', 'سابعاً', 'ثامناً', 'تاسعاً', 'عاشراً'];
+          var baseTitle = String(s.title || '').replace(/^\s*(أولاً|ثانياً|ثالثاً|رابعاً|خامساً|سادساً|سابعاً|ثامناً|تاسعاً|عاشراً)\s*[:：]\s*/, '');
           while (from <= s.last) {
             var to = Math.min(s.last, from + per - 1), gm = 0;
             for (var k = from; k <= to; k++) gm += marks(allItems[k - 1]);
-            cvRows += '<tr class="sec"><td>' + esc(s.title) + ' <span class="cr">(' + dg(from) + (EN ? '–' : ' ـ ') + dg(to) + ')</span></td><td>' + dg(gm) + '</td><td></td><td></td><td></td></tr>';
-            from = to + 1;
+            var lab = ords[chunk] ? ords[chunk] + (baseTitle ? ': ' + baseTitle : '') : s.title;
+            cvRows += '<tr class="sec"><td>' + esc(lab) + ' <span class="cr">(' + dg(from) + (EN ? '–' : ' ـ ') + dg(to) + ')</span></td><td>' + dg(gm) + '</td><td></td><td></td><td></td></tr>';
+            from = to + 1; chunk++;
           }
         } else {
           /* مجموع القسم يُحسب من مفرداته المطبوعة مباشرة، لا من قيمة مخزّنة قد تكون صفرًا. */
