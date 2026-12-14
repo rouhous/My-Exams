@@ -338,6 +338,8 @@
               if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName); }
               /* بند بخيارات = اختيار من متعدد، وبند بجدول = جدول: نفس مسار subItems. */
               if (Array.isArray(p.o) && p.o.length) {
+                /* rec.choices يُهيَّأ في فرع subItems فقط؛ في parts لا بد من تهيئته هنا وإلا رمت الصفحة. */
+                rec.choices = rec.choices || [];
                 rec.choices.push({ key: key + '.q' + pi, a: p.a, m: p.m, it: p });
                 body += mcqHtml(p, key + '.q' + pi, p.m);
               } else {
