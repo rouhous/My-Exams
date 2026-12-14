@@ -172,7 +172,7 @@ function sectionHTML(term,sec,cur,paps,en){
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
  }else if(sec==='rev'){
   var rvp=PapersIndex.revIdFor?PapersIndex.revIdFor(g,n,term):'';
-  if(rvp)o+=paperRow('',rvp,'↻',en?'مراجعة — ورقة بالشكل الوزاري':'مراجعة — ورقة شاملة','مراجعة شاملة بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
+  if(rvp)o+=paperRow('',rvp,'↻',en?'مراجعة — بالشكل الوزاري':'مراجعة شاملة','بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
   var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
   if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'☰',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
@@ -182,7 +182,7 @@ function sectionHTML(term,sec,cur,paps,en){
   o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));
   if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
  }else{
-  o+=pPast?row('./past-exams.html#p/'+g+'///'+enc,'▤',en?'اختبارات الوزارة كما نزلت':'اختبار وزاري سابق',en?'بالاسم والدور، من أرشيف الوزارة':'أوراق الوزارة من زاويتي، كما نزلت'):pend('▤',en?'اختبارات الوزارة كما نزلت':'اختبار وزاري سابق','لا اختبارات وزارية سابقة لهذه المادة في هذا الفصل');
+  o+=pPast?row('./past-exams.html#p/'+g+'///'+enc,'▤',en?'اختبارات الوزارة كما نزلت':'اختبار وزاري سابق',en?'بالاسم والدور، من أرشيف الوزارة':'اختبارات الوزارة من زاويتي، كما نزلت'):pend('▤',en?'اختبارات الوزارة كما نزلت':'اختبار وزاري سابق','لا اختبارات وزارية سابقة لهذه المادة في هذا الفصل');
   o+=paperRows(units,term,paps,'exams');
   o+='<div id="pnone" style="display:none" class="row"><div class="ic">◌</div><div><b>لا توجد اختبارات تفاعلية منشورة بعد</b><small>ستظهر هنا اختبارات هذه المادة فور نشرها</small></div></div>';
  }
