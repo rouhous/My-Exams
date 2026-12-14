@@ -19,11 +19,18 @@ export const TYPES = [
 export function paperType(id, src) {
   const declared = (src.match(/"?\btype"?\s*:\s*"([a-z]+)"/) || [])[1];
   if (declared) return TYPES.some((t) => t.k === declared) ? declared : 'BAD:' + declared;
+  /* النوع من الورقة نفسها أولًا (شارتها)، ثم من معرّفها. لا تخمين من الاسم. */
+  const badge = (src.match(/"?\bbadge"?\s*:\s*"([^"]*)"/) || [])[1] || '';
+  if (/وزاري/.test(badge)) return 'moe';
+  if (/تجريبي|شامل/.test(badge)) return 'trial';
+  if (/قصير/.test(badge)) return 'short';
+  if (/تدريب/.test(badge)) return 'train';
+  if (/مراجعة/.test(badge)) return 'rev';
   if (/-train|drill|-comp2-t/.test(id)) return 'train';
   if (/-rev-t/.test(id)) return 'rev';
   if (/-trial/.test(id)) return 'trial';
   if (/-comp-t\d+$/.test(id)) return 'trial';
-  if (/-u\d+-short-t/.test(id)) return 'short';
+  if (/-u\d+-short-t|-u\d+-t\d+-s2$/.test(id)) return 'short';
   if (/-moe-|-isi-|-(?:2526|2425|2324|2223)-s\d|-(?:2526|2425|2324|2223)[a-z]+\d*$/.test(id)) return 'moe';
   if (/-u\d+-(?:t|s)\d+$|-t\d-u\d+$/.test(id)) return 'short';
   return '';

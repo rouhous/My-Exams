@@ -11,7 +11,10 @@ function arDigits(x) { return String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦
 function paperLabel(id, src) {
   const AR = { a: 'أ', b: 'ب', c: 'ج', d: 'د', e: 'هـ', f: 'و', g: 'ز' };
   const own = (src.match(/"?\bpaperLabel"?\s*:\s*"([^"]+)"/) || [])[1];
-  if (own) return own.replace(/\s+/g, ' ').trim();
+  const clean = own ? own.replace(/\s+/g, ' ').trim() : '';
+  /* عنوان مقطع («أجب عن جميع الأسئلة الآتية:») ليس اسم ورقة: نتجاهله ونبني اسمًا من المعرّف */
+  const weak = !clean || clean.length < 12 || /[:：]\s*$/.test(clean) || /^(أول[ًا]?|ثاني[ًا]?|ثالث[ًا]?)\s*[:：]/.test(clean);
+  if (clean && !weak) return clean;
   const ROUNDS = { '': 'الدور الأول', m: 'الفترة الصباحية', e: 'الفترة المسائية', r1: 'الدور الأول', r2: 'الدور الثاني',
     r1m: 'الدور الأول · مسائية', r2m: 'الدور الثاني · مسائية', r1b: 'الدور الأول (ب)', r2b: 'الدور الثاني (ب)',
     r2c: 'الدور الثاني (ج)', eve: 'الفترة المسائية', dh: 'الفترة الصباحية', sh1: 'الدور الأول' };
@@ -66,9 +69,34 @@ for (const f of files) {
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
-  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s) });
+  const marks = (s.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || '';
+  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0 });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
+
+/* لا بطاقتان بالاسم نفسه: نضيف ما يميّز الورقة (رقم الوحدة، ثم الدرجات، ثم نسخة) */
+const ARD = (x) => String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) {
+  const arr = list[g][sub][t];
+  const byLabel = new Map();
+  arr.forEach((p) => { const k = p.t; byLabel.set(k, (byLabel.get(k) || []).concat([p])); });
+  for (const [lab, group] of byLabel) {
+    if (group.length < 2) continue;
+    const seen = new Map();
+    for (const p of group) {
+      let extra = '';
+      const u = p.i.match(/-u(\d+)-/);
+      if (u && !new RegExp('(^|\\D)' + u[1] + '(\\D|$)').test(lab) && !lab.includes(ARD(u[1]))) extra = 'الوحدة ' + ARD(u[1]);
+      let name = extra ? lab + ' · ' + extra : lab;
+      if (seen.has(name)) {
+        const other = seen.get(name);
+        name = lab + ' · ' + (p.m && p.m !== other.m ? ARD(p.m) + ' درجة' : 'نسخة ' + ARD(seen.size + 1));
+      }
+      seen.set(name, p);
+      p.t = name;
+    }
+  }
+}
 fs.writeFileSync('shared/papers-list.js', head + 'window.PAPERS_LIST=' + JSON.stringify(list) + ';\n');
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
