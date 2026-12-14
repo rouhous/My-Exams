@@ -17,7 +17,7 @@ window.PAPERS["g6-social-moe-2526-s1-r1m"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 9,
+ "pages": 8,
  "coverRows": [
   {
    "label": "أولاً: الأسئلة الموضوعية (١-١٢)",
@@ -533,3 +533,4 @@ window.PAPERS["g6-social-moe-2526-s1-r1m"] = {
  ],
  "closingLine": "انتهت الأسئلة مع الدعاء للجميع بالتوفيق والنجاح"
 };
+
