@@ -22,6 +22,7 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r2"] = {
  "pages": 16,
  "questionPages": 15,
  "keepOptionOrder": true,
+ "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "coverRows": [
   {
    "label": "١",
@@ -84,7 +85,6 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r2"] = {
    "total": 3
   }
  ],
- "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sections": [
   {
    "title": "الأسئلة ١ – ٢",
