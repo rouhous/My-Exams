@@ -302,7 +302,9 @@
       sec.items.forEach(function (it) {
         num++;
         allItems.push(it);
-        var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
+        /* مفردة بجدول وأسئلة تحته (rows + subItems) تُعامل مكتوبةً لا جدولًا، وإلا اختفت أسئلتها. */
+        var hasSub = !!(it.subItems && it.subItems.length);
+        var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows && !hasSub ? 'table' : 'written')));
         if (tmSec) teacherMarks += m; else total += m;
         var rec = { key: key, kind: kind, m: m, cap: it.cap, a: it.a, accept: it.accept, si: si, points: [] };
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk">' + (m > 0 ? '<b>[' + numText(it.q, m) + ']</b>' : '') + '<span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
@@ -345,6 +347,9 @@
           body += tableHtml(it, key);
           body += modelHtml(key, m, it.points, rec, it);
         } else {
+          /* جدول المفردة يُرسم قبل مفرداتها الفرعية: مفردة مكتوبة قد تحمل جدولًا (rows)
+             ثم أسئلة تحته، كما في أوراق الوزارة (مسار mcq يفعل ذلك أصلًا). */
+          if (it.rows && it.rows.length) body += tableHtml(it, key + '.t');
           if (it.subItems && it.subItems.length) {
             rec.choices = [];
             body += '<div class="parts">';
