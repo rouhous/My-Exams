@@ -16,7 +16,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -215,7 +215,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       "title": "VOCABULARY (Items 16–20)",
       "items": [
         {
-          "m": 1,
+          "m": 0.5,
           "q": "16. Gap 1",
           "o": [
             "audience",
@@ -226,7 +226,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 16
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "17. Gap 2",
           "o": [
             "Feedback",
@@ -237,7 +237,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 17
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "18. Gap 3",
           "o": [
             "source",
@@ -248,7 +248,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 18
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "19. Gap 4",
           "o": [
             "connection",
@@ -259,7 +259,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 19
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "20. Gap 5",
           "o": [
             "information",
@@ -281,7 +281,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       "title": "GRAMMAR (Items 21–25)",
       "items": [
         {
-          "m": 1,
+          "m": 0.5,
           "q": "21. Gap 1",
           "o": [
             "was writing",
@@ -291,7 +291,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 21
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "22. Gap 2",
           "o": [
             "Have",
@@ -301,7 +301,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 22
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "23. Gap 3",
           "o": [
             "was checked",
@@ -311,7 +311,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 23
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "24. Gap 4",
           "o": [
             "should not",
@@ -321,7 +321,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
           "paperNumber": 24
         },
         {
-          "m": 1,
+          "m": 0.5,
           "q": "25. Gap 5",
           "o": [
             "will",
@@ -339,57 +339,173 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       }
     },
     {
-      "title": "READING 1 (Items 26–30)",
+      "title": "GRAMMAR/VOCABULARY (Items 26–35)",
       "items": [
         {
-          "m": 1,
-          "q": "26. Candidates need previous experience.",
+          "m": 0.5,
+          "q": "26. The radio presenter adjusted the __ before speaking to her guest.",
           "o": [
-            "True",
-            "False"
+            "studio",
+            "microphone",
+            "poster"
           ],
           "a": 1,
           "paperNumber": 26
         },
         {
-          "m": 1,
-          "q": "27. Yusuf missed the call because his battery was empty.",
+          "m": 0.5,
+          "q": "27. Good speakers pay attention to their __ and watch how listeners react.",
           "o": [
-            "True",
-            "False"
+            "audience",
+            "deadline",
+            "invoice"
           ],
           "a": 0,
           "paperNumber": 27
         },
         {
-          "m": 1,
-          "q": "28. The offer is available for a limited time.",
+          "m": 0.5,
+          "q": "28. He gave a short __ to thank the team for their work.",
           "o": [
-            "True",
-            "False"
+            "speech",
+            "shelf",
+            "scent"
           ],
           "a": 0,
           "paperNumber": 28
         },
         {
-          "m": 1,
-          "q": "29. Most teenagers in the survey prefer to phone their friends.",
+          "m": 0.5,
+          "q": "29. A clear __ helps readers find the main point of a news report.",
           "o": [
-            "True",
-            "False"
+            "headline",
+            "headlight",
+            "headache"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 29
         },
         {
+          "m": 0.5,
+          "q": "30. She sent a brief __ to confirm the meeting time.",
+          "o": [
+            "message",
+            "massage",
+            "voyage"
+          ],
+          "a": 0,
+          "paperNumber": 30
+        },
+        {
+          "m": 0.5,
+          "q": "31. By the time we arrived, the talk __ .",
+          "o": [
+            "had already started",
+            "has already started",
+            "already starts"
+          ],
+          "a": 0,
+          "paperNumber": 31
+        },
+        {
+          "m": 0.5,
+          "q": "32. She asked me whether I __ the newsletter before.",
+          "o": [
+            "had read",
+            "have read",
+            "was reading"
+          ],
+          "a": 0,
+          "paperNumber": 32
+        },
+        {
+          "m": 0.5,
+          "q": "33. The article __ by a student last week.",
+          "o": [
+            "was written",
+            "wrote",
+            "has wrote"
+          ],
+          "a": 0,
+          "paperNumber": 33
+        },
+        {
+          "m": 0.5,
+          "q": "34. You __ interrupt the speaker while she is answering.",
+          "o": [
+            "should not",
+            "not should",
+            "do not should"
+          ],
+          "a": 0,
+          "paperNumber": 34
+        },
+        {
+          "m": 0.5,
+          "q": "35. If I had more time, I __ prepare a longer report.",
+          "o": [
+            "would",
+            "will",
+            "am"
+          ],
+          "a": 0,
+          "paperNumber": 35
+        }
+      ],
+      "instruction": "For each item, shade in the bubble next to the correct option."
+    },
+    {
+      "title": "READING 1 (Items 36–40)",
+      "items": [
+        {
           "m": 1,
-          "q": "30. Students may answer calls in the reading room.",
+          "q": "36. Candidates need previous experience.",
           "o": [
             "True",
             "False"
           ],
           "a": 1,
-          "paperNumber": 30
+          "paperNumber": 36
+        },
+        {
+          "m": 1,
+          "q": "37. Yusuf missed the call because his battery was empty.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": 0,
+          "paperNumber": 37
+        },
+        {
+          "m": 1,
+          "q": "38. The offer is available for a limited time.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": 0,
+          "paperNumber": 38
+        },
+        {
+          "m": 1,
+          "q": "39. Most teenagers in the survey prefer to phone their friends.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": 1,
+          "paperNumber": 39
+        },
+        {
+          "m": 1,
+          "q": "40. Students may answer calls in the reading room.",
+          "o": [
+            "True",
+            "False"
+          ],
+          "a": 1,
+          "paperNumber": 40
         }
       ],
       "instruction": "Read the short texts. Then answer the items that follow.",
@@ -404,84 +520,84 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       }
     },
     {
-      "title": "READING 2 (Items 31–37)",
+      "title": "READING 2 (Items 41–47)",
       "items": [
         {
           "m": 1,
-          "q": "31. What do critics say about texting?",
+          "q": "41. What do critics say about texting?",
           "o": [
             "It makes students read more",
             "It encourages careless habits",
             "It improves examination results"
           ],
           "a": 1,
-          "paperNumber": 31
+          "paperNumber": 41
         },
         {
           "m": 1,
-          "q": "32. Why might essays lack clear structure, according to some teachers?",
+          "q": "42. Why might essays lack clear structure, according to some teachers?",
           "o": [
             "Pupils are used to writing quick, short messages",
             "Pupils do not own phones",
             "Essays are too long"
           ],
           "a": 0,
-          "paperNumber": 32
+          "paperNumber": 42
         },
         {
           "m": 1,
-          "q": "33. What did the study of schoolchildren find?",
+          "q": "43. What did the study of schoolchildren find?",
           "o": [
             "Texting made spelling worse",
             "Messages had no connection with school",
             "Those who sent more messages did slightly better in spelling"
           ],
           "a": 2,
-          "paperNumber": 33
+          "paperNumber": 43
         },
         {
           "m": 1,
-          "q": "34. Why does making a shortcut help with spelling?",
+          "q": "44. Why does making a shortcut help with spelling?",
           "o": [
             "The phone corrects the word",
             "You must first know how the word is spelled",
             "Shortcuts are in the dictionary"
           ],
           "a": 1,
-          "paperNumber": 34
+          "paperNumber": 44
         },
         {
           "m": 1,
-          "q": "35. What does the writer say about language?",
+          "q": "45. What does the writer say about language?",
           "o": [
             "It never changes",
             "It should not be used for jokes",
             "It has always changed"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 45
         },
         {
           "m": 1,
-          "q": "36. How can teachers help?",
+          "q": "46. How can teachers help?",
           "o": [
             "By showing students how to change style for different readers",
             "By banning phones",
             "By giving less homework"
           ],
           "a": 0,
-          "paperNumber": 36
+          "paperNumber": 46
         },
         {
           "m": 1,
-          "q": "37. What is the writer's overall opinion?",
+          "q": "47. What is the writer's overall opinion?",
           "o": [
             "Texting should be forbidden",
             "Texting is not the enemy of good writing",
             "Writing is no longer important"
           ],
           "a": 1,
-          "paperNumber": 37
+          "paperNumber": 47
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
@@ -492,11 +608,11 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       }
     },
     {
-      "title": "READING 3 (Items 38–45)",
+      "title": "READING 3 (Items 48–55)",
       "items": [
         {
           "m": 1,
-          "q": "38. What did Salma ask Huda to move to Friday?",
+          "q": "48. What did Salma ask Huda to move to Friday?",
           "lines": 2,
           "points": [
             {
@@ -504,11 +620,11 @@ window.PAPERS["g11-english-trial-core-u1"] = {
               "t": "their study meeting"
             }
           ],
-          "paperNumber": 38
+          "paperNumber": 48
         },
         {
           "m": 1,
-          "q": "39. Which one word did Huda reply with?",
+          "q": "49. Which one word did Huda reply with?",
           "lines": 2,
           "points": [
             {
@@ -516,11 +632,11 @@ window.PAPERS["g11-english-trial-core-u1"] = {
               "t": "Fine"
             }
           ],
-          "paperNumber": 39
+          "paperNumber": 49
         },
         {
           "m": 1,
-          "q": "40. Who noticed the girls' faces during the break?",
+          "q": "50. Who noticed the girls' faces during the break?",
           "lines": 2,
           "points": [
             {
@@ -528,11 +644,11 @@ window.PAPERS["g11-english-trial-core-u1"] = {
               "t": "Rana"
             }
           ],
-          "paperNumber": 40
+          "paperNumber": 50
         },
         {
           "m": 1,
-          "q": "41. Where did Salma find Huda after school?",
+          "q": "51. Where did Salma find Huda after school?",
           "lines": 2,
           "points": [
             {
@@ -540,51 +656,51 @@ window.PAPERS["g11-english-trial-core-u1"] = {
               "t": "at the school gate"
             }
           ],
-          "paperNumber": 41
+          "paperNumber": 51
         },
         {
           "m": 1,
-          "q": "42. Why did Huda reply with only one word?",
+          "q": "52. Why did Huda reply with only one word?",
           "o": [
             "She was angry about the dentist",
             "She was tired",
             "She had no phone credit"
           ],
           "a": 1,
-          "paperNumber": 42
+          "paperNumber": 52
         },
         {
           "m": 1,
-          "q": "43. Why did Salma delete the message 'Are you angry with me?'",
+          "q": "53. Why did Salma delete the message 'Are you angry with me?'",
           "o": [
             "It seemed silly",
             "She had no battery",
             "It was too long"
           ],
           "a": 0,
-          "paperNumber": 43
+          "paperNumber": 53
         },
         {
           "m": 1,
-          "q": "44. What does Rana say a message cannot show?",
+          "q": "54. What does Rana say a message cannot show?",
           "o": [
             "The time of day",
             "Where you are",
             "Your voice or your smile"
           ],
           "a": 2,
-          "paperNumber": 44
+          "paperNumber": 54
         },
         {
           "m": 1,
-          "q": "45. What lesson does the story suggest?",
+          "q": "55. What lesson does the story suggest?",
           "o": [
             "Never use a phone",
             "Important things are best said in person",
             "Friends should not study together"
           ],
           "a": 1,
-          "paperNumber": 45
+          "paperNumber": 55
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
