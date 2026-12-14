@@ -195,6 +195,16 @@ const { checkPartsAnswers } = await import('./check-parts-answers.mjs');
 checkPartsAnswers();
 const { checkKeyCoverage } = await import('./check-key-coverage.mjs');
 checkKeyCoverage();
+/* حارس المفردات بلا درجة: كل مفردة سؤال لها درجة، والكتل المرجعية معروفة. */
+const { checkNoMarkItems } = await import('./check-no-mark-items.mjs');
+{
+  const bad = checkNoMarkItems();
+  if (bad.length) {
+    console.error(`\n✗ ${bad.length} مفردة سؤال بلا درجة (البناء لا يمر): ` + bad.slice(0, 10).map((x) => `${x.id} ق${x.sec}م${x.item}`).join(' · '));
+    process.exitCode = 1;
+  } else console.log('\n✓ كل مفردة لها درجة أو كتلة مرجعية معروفة.');
+}
+
 /* حارس صور الفروع: العارض يرسم f/fc داخل parts، وملفات الصور موجودة. */
 const { checkPartFigures } = await import('./check-part-figures.mjs');
 checkPartFigures();
