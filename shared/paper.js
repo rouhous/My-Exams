@@ -354,7 +354,11 @@
             from = to + 1;
           }
         } else {
-          cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(s.m) + '</td><td></td><td></td><td></td></tr>';
+          /* مجموع القسم يُحسب من مفرداته المطبوعة مباشرة، لا من قيمة مخزّنة قد تكون صفرًا. */
+          var secSum = 0;
+          for (var q = s.first; q <= s.last; q++) { if (allItems[q - 1]) secSum += marks(allItems[q - 1]); }
+          if (!secSum && s.m) secSum = s.m;
+          cvRows += '<tr class="sec"><td>' + esc(s.title) + rng + '</td><td>' + dg(secSum) + '</td><td></td><td></td><td></td></tr>';
         }
         if (!cvGrouped && !s.allMcq) {
           for (var n = s.first; n <= s.last; n++) {
