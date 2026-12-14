@@ -8,13 +8,20 @@ import { paperType, markLegacy, readPapers } from './build-site-tree.mjs';
 /* A readable name for a paper, from its id, because the paper's own title is the first
    section heading and several papers share it (six cards all reading "LISTENING 1"). */
 function arDigits(x) { return String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]); }
+/* عنوان مقطع («السؤال الأول: …»، «الأسئلة ١ – ٣»، «… ١٥ درجة») ليس اسم ورقة.
+   يُطبَّق على اسم الملف نفسه وعلى عنوانه، حتى لا يعود الاسم من عنوان أول مقطع. */
+const SECTION_HEAD = /^(السؤال|الأسئلة|أولا|ثانيا|ثالثا|رابعا|خامسا|سادسا|سابعا|أجب)/;
+function isSectionHeading(s) {
+  const b = String(s || '').replace(/[\u064B-\u0652]/g, '');
+  return !b || SECTION_HEAD.test(b) || /درجة/.test(b) || /[:：]\s*$/.test(b);
+}
 function paperLabel(id, src) {
   const AR = { a: 'أ', b: 'ب', c: 'ج', d: 'د', e: 'هـ', f: 'و', g: 'ز' };
   const own = (src.match(/"?\bpaperLabel"?\s*:\s*"([^"]+)"/) || [])[1];
   const clean = own ? own.replace(/\s+/g, ' ').trim() : '';
   /* عنوان مقطع («أجب عن جميع الأسئلة الآتية:») ليس اسم ورقة: نتجاهله ونبني اسمًا من المعرّف */
   const bare = clean.replace(/[\u064B-\u0652]/g, '');
-  const weak = !clean || clean.length < 12 || /[:：]\s*$/.test(clean) || /^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)/.test(bare);
+  const weak = !clean || clean.length < 12 || isSectionHeading(clean);
   if (clean && !weak) return clean;
   const ROUNDS = { '': 'الدور الأول', m: 'الفترة الصباحية', e: 'الفترة المسائية', r1: 'الدور الأول', r2: 'الدور الثاني',
     r1m: 'الدور الأول · مسائية', r2m: 'الدور الثاني · مسائية', r1b: 'الدور الأول (ب)', r2b: 'الدور الثاني (ب)',
@@ -38,15 +45,15 @@ function paperLabel(id, src) {
   let t = (src.match(/"?\btitle"?\s*:\s*"([^"]+)"/) || [])[1] || '';
   t = t.replace(/\s+/g, ' ').trim().slice(0, 70);
   const tbare = t.replace(/[\u064B-\u0652]/g, '');
-  /* عنوان مقطع مثل «الأسئلة ١ – ٣» أو «… ١٠ درجة» ليس اسم ورقة: نتجاهله ونبني اسمًا من المعرّف */
-  if (/^الأسئلة/.test(tbare) || /درجة\s*$/.test(tbare)) t = '';
-  const tbare2 = t.replace(/[\u064B-\u0652]/g, '');
-  if (t && t.length >= 12 && !/[:：]\s*$/.test(t) && !/^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)/.test(tbare2)) return t;
+  /* عنوان مقطع مثل «السؤال الأول: …» أو «الأسئلة ١ – ٣» أو «… ١٥ درجة» ليس اسم ورقة */
+  if (isSectionHeading(t)) t = '';
+  if (t && t.length >= 12) return t;
   /* اسم من المعرّف حين لا يحمل الملف اسمًا صالحًا */
   const u = id.match(/-u(\d+)-/);
   if (/-comp2-t/.test(id)) return 'اختبار شامل (٢)';
   if (/-comp-t/.test(id)) return 'اختبار شامل';
   if (/-train/.test(id)) return 'تدريب' + (u ? ' · الوحدة ' + arDigits(u[1]) : '');
+  if (/-drill-/.test(id)) { const du = id.match(/-u(\d+)-/); return du ? 'الوحدة ' + arDigits(du[1]) + ' · تدريب' : 'تدريب'; }
   if (/-rev-t/.test(id)) return 'مراجعة شاملة';
   if (/-trial/.test(id)) return 'اختبار تجريبي';
   if (u) return 'الوحدة ' + arDigits(u[1]) + ' · ' + (/"type"\s*:\s*"short"/.test(src) ? 'اختبار قصير' : 'اختبار');
@@ -93,6 +100,11 @@ fs.writeFileSync('shared/papers-manifest.js', head + 'window.PAPERS_MANIFEST=' +
 /* the same pass also writes the flat list every page needs: which papers exist for each
    (grade, subject, term), with their own titles, so no page has to keep a hand-written list. */
 const list = {};
+const GOVS = ['شمال الباطنة', 'جنوب الباطنة', 'شمال الشرقية', 'جنوب الشرقية', 'مسقط', 'ظفار', 'مسندم', 'البريمي', 'الداخلية', 'الظاهرة', 'الوسطى'];
+function govOf(scope) {
+  for (const g of GOVS) if (new RegExp('محافظة\\s+' + g).test(scope)) return g;
+  return '';
+}
 for (const f of files) {
   const s = fs.readFileSync(path.join(dir, f), 'utf8');
   const g = (s.match(/"?\bgrade"?\s*:\s*(\d+)/) || [])[1];
@@ -106,7 +118,9 @@ for (const f of files) {
   list[g][sub][t] = list[g][sub][t] || [];
   const marks = (s.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || '';
   const scope = (s.match(/"?\bscope"?\s*:\s*"([^"]*)"/) || [])[1] || '';
-  const gov = (scope.match(/محافظة\s+([^\s،)]+)/) || [])[1] || '';
+  /* المحافظة من نص الـscope: بمطابقة اسم من قائمة محافظات السلطنة فقط،
+     حتى لا يُقرأ تعبير مثل «المحافظة على الصلاة» اسم محافظة. */
+  const gov = govOf(scope);
   list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
