@@ -214,7 +214,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    "title": "VOCABULARY (Items 16–20)",
    "items": [
     {
-     "m": 1,
+     "m": 0.5,
      "q": "16. Gap 1",
      "o": [
       "schedule",
@@ -225,7 +225,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 16
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "17. Gap 2",
      "o": [
       "passport",
@@ -236,7 +236,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 17
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "18. Gap 3",
      "o": [
       "customs",
@@ -247,7 +247,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 18
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "19. Gap 4",
      "o": [
       "break",
@@ -258,7 +258,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 19
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "20. Gap 5",
      "o": [
       "heritage",
@@ -280,7 +280,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    "title": "GRAMMAR (Items 21–25)",
    "items": [
     {
-     "m": 1,
+     "m": 0.5,
      "q": "21. Gap 1",
      "o": [
       "have been",
@@ -290,7 +290,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 21
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "22. Gap 2",
      "o": [
       "were staying",
@@ -300,7 +300,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 22
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "23. Gap 3",
      "o": [
       "would start",
@@ -310,7 +310,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 23
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "24. Gap 4",
      "o": [
       "must not",
@@ -320,7 +320,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "paperNumber": 24
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "25. Gap 5",
      "o": [
       "will need",
@@ -338,57 +338,182 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    }
   },
   {
-   "title": "READING 1 (Items 26–30)",
+   "title": "GRAMMAR/VOCABULARY (Items 26–35)",
    "items": [
     {
-     "m": 1,
-     "q": "26. Pupils must register before Monday to join the tour.",
+     "m": 0.5,
+     "q": "26. A place that tourists visit is an ___.",
      "o": [
-      "True",
-      "False"
+      "abbreviation",
+      "attachment",
+      "argument",
+      "attraction"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 26
     },
     {
-     "m": 1,
-     "q": "27. Hamad expects to reach the hotel before six o'clock.",
+     "m": 0.5,
+     "q": "27. I think tourism ___ grow in Oman.",
      "o": [
-      "True",
-      "False"
+      "will",
+      "was",
+      "has",
+      "is"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 27
     },
     {
+     "m": 0.5,
+     "q": "28. We are ___ to visit Nizwa tomorrow.",
+     "o": [
+      "gone",
+      "going",
+      "went",
+      "goes"
+     ],
+     "a": 1,
+     "paperNumber": 28
+    },
+    {
+     "m": 0.5,
+     "q": "29. We ___ to Muscat on Thursday; the tickets are booked.",
+     "o": [
+      "travel every day",
+      "travels",
+      "are travelling",
+      "travelled yesterday"
+     ],
+     "a": 2,
+     "paperNumber": 29
+    },
+    {
+     "m": 0.5,
+     "q": "30. A plan of a trip is an ___.",
+     "o": [
+      "argument",
+      "innovation",
+      "abbreviation",
+      "itinerary"
+     ],
+     "a": 3,
+     "paperNumber": 30
+    },
+    {
+     "m": 0.5,
+     "q": "31. A tourist guide can give visitors information about ___.",
+     "o": [
+      "local attractions",
+      "mobile batteries",
+      "school deadlines",
+      "email attachments"
+     ],
+     "a": 0,
+     "paperNumber": 31
+    },
+    {
+     "m": 0.5,
+     "q": "32. Which phrase makes a suggestion?",
+     "o": [
+      "The fort is old.",
+      "Why don't we visit the fort?",
+      "Where did you visit it?",
+      "We visited the fort."
+     ],
+     "a": 1,
+     "paperNumber": 32
+    },
+    {
+     "m": 0.5,
+     "q": "33. A brochure usually gives information about a ___.",
+     "o": [
+      "friendship",
+      "device",
+      "destination",
+      "grammar rule"
+     ],
+     "a": 2,
+     "paperNumber": 33
+    },
+    {
+     "m": 0.5,
+     "q": "34. A souvenir is something you buy to ___ a trip.",
+     "o": [
+      "cancel",
+      "repair",
+      "upload",
+      "remember"
+     ],
+     "a": 3,
+     "paperNumber": 34
+    },
+    {
+     "m": 0.5,
+     "q": "35. The word 'scenery' refers to ___.",
+     "o": [
+      "natural views",
+      "hotel staff",
+      "travel documents",
+      "online messages"
+     ],
+     "a": 0,
+     "paperNumber": 35
+    }
+   ]
+  },
+  {
+   "title": "READING 1 (Items 36–40)",
+   "items": [
+    {
      "m": 1,
-     "q": "28. Visitors can hire a guide at the entrance.",
+     "q": "36. Pupils must register before Monday to join the tour.",
      "o": [
       "True",
       "False"
      ],
      "a": 0,
-     "paperNumber": 28
+     "paperNumber": 36
     },
     {
      "m": 1,
-     "q": "29. Most of the families preferred to travel by plane.",
+     "q": "37. Hamad expects to reach the hotel before six o'clock.",
      "o": [
       "True",
       "False"
      ],
      "a": 1,
-     "paperNumber": 29
+     "paperNumber": 37
     },
     {
      "m": 1,
-     "q": "30. Guests may stay in their rooms after noon on the day they leave.",
+     "q": "38. Visitors can hire a guide at the entrance.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "paperNumber": 38
+    },
+    {
+     "m": 1,
+     "q": "39. Most of the families preferred to travel by plane.",
      "o": [
       "True",
       "False"
      ],
      "a": 1,
-     "paperNumber": 30
+     "paperNumber": 39
+    },
+    {
+     "m": 1,
+     "q": "40. Guests may stay in their rooms after noon on the day they leave.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "paperNumber": 40
     }
    ],
    "instruction": "Read the short texts. Then answer the items that follow.",
@@ -403,84 +528,84 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    }
   },
   {
-   "title": "READING 2 (Items 31–37)",
+   "title": "READING 2 (Items 41–47)",
    "items": [
     {
      "m": 1,
-     "q": "31. According to the writer, how do local families gain when tourists buy crafts?",
+     "q": "41. According to the writer, how do local families gain when tourists buy crafts?",
      "o": [
       "The money goes directly to the families",
       "The government pays the families",
       "The crafts become cheaper"
      ],
      "a": 0,
-     "paperNumber": 31
+     "paperNumber": 41
     },
     {
      "m": 1,
-     "q": "32. Why do young people stay in their villages?",
+     "q": "42. Why do young people stay in their villages?",
      "o": [
       "They are not allowed to travel",
       "Tourism gives them work",
       "The capital is closed to them"
      ],
      "a": 1,
-     "paperNumber": 32
+     "paperNumber": 42
     },
     {
      "m": 1,
-     "q": "33. What can ticket money be used for?",
+     "q": "43. What can ticket money be used for?",
      "o": [
       "Repairing forts and old markets",
       "Building new airports",
       "Paying for school trips"
      ],
      "a": 0,
-     "paperNumber": 33
+     "paperNumber": 43
     },
     {
      "m": 1,
-     "q": "34. What is one problem for residents in tourist towns?",
+     "q": "44. What is one problem for residents in tourist towns?",
      "o": [
       "There are no visitors in winter",
       "Prices and rents may rise",
       "Guides are very expensive"
      ],
      "a": 1,
-     "paperNumber": 34
+     "paperNumber": 44
     },
     {
      "m": 1,
-     "q": "35. How do wild animals suffer from tourism?",
+     "q": "45. How do wild animals suffer from tourism?",
      "o": [
       "They are fed too much",
       "They are moved to the zoo",
       "Noise and crowds frighten them"
      ],
      "a": 2,
-     "paperNumber": 35
+     "paperNumber": 45
     },
     {
      "m": 1,
-     "q": "36. What does the writer say about signs that say \"Forbidden\"?",
+     "q": "46. What does the writer say about signs that say \"Forbidden\"?",
      "o": [
       "Friendly explanations from guides work better",
       "They are the best solution",
       "They should be written in English only"
      ],
      "a": 0,
-     "paperNumber": 36
+     "paperNumber": 46
     },
     {
      "m": 1,
-     "q": "37. What is the writer's final opinion?",
+     "q": "47. What is the writer's final opinion?",
      "o": [
       "Tourism should be stopped",
       "Tourism is worth supporting if it is carefully managed",
       "Only rich visitors should be allowed"
      ],
      "a": 1,
-     "paperNumber": 37
+     "paperNumber": 47
     }
    ],
    "instruction": "Read the text. Then answer the items that follow.",
@@ -491,11 +616,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    }
   },
   {
-   "title": "READING 3 (Items 38–45)",
+   "title": "READING 3 (Items 48–55)",
    "items": [
     {
      "m": 1,
-     "q": "38. Where did the school travel club go?",
+     "q": "48. Where did the school travel club go?",
      "lines": 2,
      "points": [
       {
@@ -503,11 +628,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
        "t": "the old fort at Nizwa"
       }
      ],
-     "paperNumber": 38
+     "paperNumber": 48
     },
     {
      "m": 1,
-     "q": "39. Who met the pupils at the gate?",
+     "q": "49. Who met the pupils at the gate?",
      "lines": 2,
      "points": [
       {
@@ -515,11 +640,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
        "t": "Rashid"
       }
      ],
-     "paperNumber": 39
+     "paperNumber": 49
     },
     {
      "m": 1,
-     "q": "40. What was the fort built from?",
+     "q": "50. What was the fort built from?",
      "lines": 2,
      "points": [
       {
@@ -527,11 +652,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
        "t": "stone and clay"
       }
      ],
-     "paperNumber": 40
+     "paperNumber": 50
     },
     {
      "m": 1,
-     "q": "41. What was Hamad's special job?",
+     "q": "51. What was Hamad's special job?",
      "lines": 2,
      "points": [
       {
@@ -539,51 +664,51 @@ window.PAPERS["g11-english-core-u3-t1"] = {
        "t": "the first-aid bag"
       }
      ],
-     "paperNumber": 41
+     "paperNumber": 51
     },
     {
      "m": 1,
-     "q": "42. Why was Hamad disappointed at the fort?",
+     "q": "52. Why was Hamad disappointed at the fort?",
      "o": [
       "His camera battery was almost empty",
       "He lost his ticket",
       "He missed the bus"
      ],
      "a": 0,
-     "paperNumber": 42
+     "paperNumber": 52
     },
     {
      "m": 1,
-     "q": "43. What did Hamad do when Yusuf felt dizzy?",
+     "q": "53. What did Hamad do when Yusuf felt dizzy?",
      "o": [
       "He ignored the problem",
       "He gave him water and called the teacher",
       "He sent him back to the bus alone"
      ],
      "a": 1,
-     "paperNumber": 43
+     "paperNumber": 53
     },
     {
      "m": 1,
-     "q": "44. Why did the group have less time in the market?",
+     "q": "54. Why did the group have less time in the market?",
      "o": [
       "The market was closed",
       "The guide was late",
       "Helping Yusuf caused a delay"
      ],
      "a": 2,
-     "paperNumber": 44
+     "paperNumber": 54
     },
     {
      "m": 1,
-     "q": "45. What did Mr Said suggest at the end?",
+     "q": "55. What did Mr Said suggest at the end?",
      "o": [
       "Using the photograph on the magazine cover",
       "Visiting the fort again next week",
       "Buying a new camera"
      ],
      "a": 0,
-     "paperNumber": 45
+     "paperNumber": 55
     }
    ],
    "instruction": "Read the text. Then answer the items that follow.",
