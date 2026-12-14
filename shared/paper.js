@@ -177,6 +177,7 @@
       if (!pts || !pts.length) return '';
       pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
       return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>' + pointLis(pts, key) +
+        (it && it.cap != null ? '<li class="note capnote">بحد أقصى ' + toAr(it.cap) + ' درجات: تُقبل جميع النقاط أعلاه وتُحتسب ' + toAr(it.cap) + ' فقط، كما في نموذج الوزارة.</li>' : '') +
         '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
     }
     function modelHtmlParts(key, m, parts, it) {
@@ -250,7 +251,7 @@
         allItems.push(it);
         var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
         if (tmSec) teacherMarks += m; else total += m;
-        var rec = { key: key, kind: kind, m: m, a: it.a, accept: it.accept, si: si, points: [] };
+        var rec = { key: key, kind: kind, m: m, cap: it.cap, a: it.a, accept: it.accept, si: si, points: [] };
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
         if (isLatinText(qt)) {
@@ -502,7 +503,9 @@
         return pt.x >= b[0] && pt.x <= b[2] && pt.y >= b[1] && pt.y <= b[3] ? rec.m : 0;
       }
       var choiceEarned = (rec.choices || []).reduce(function (a, c) { return a + (state.c[c.key] === c.a ? c.m : 0); }, 0);
-      return rec.points.reduce(function (a, p) { return a + (state.k[p.key] ? p.m : 0); }, choiceEarned);
+      var got = rec.points.reduce(function (a, p) { return a + (state.k[p.key] ? p.m : 0); }, choiceEarned);
+      if (rec.cap != null && got > rec.cap) got = rec.cap;
+      return got;
     }
     function paintScore() {
       var earned = 0, answered = 0;

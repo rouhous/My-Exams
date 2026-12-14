@@ -71,8 +71,14 @@ for (const [id, p] of Object.entries(window.PAPERS)) {
       if (!ps && typeof it.m !== 'number') {
         problems.push('المفردة ' + (ii + 1) + ' في القسم ' + (si + 1) + ' بلا درجة ولا فروع (تُحسب درجة واحدة صامتة): ' + String(it.q || '').slice(0, 60));
       }
-      if (!ps && it.points && it.points.reduce((a, x) => a + (x.m || 0), 0) !== it.m) {
-        problems.push('نموذج الإجابة في المفردة ' + (ii + 1) + ' بالقسم ' + (si + 1) + ' يجمع ' + it.points.reduce((a, x) => a + (x.m || 0), 0) + ' والدرجة ' + it.m);
+      if (!ps && it.points) {
+        const sum = it.points.reduce((a, x) => a + (x.m || 0), 0);
+        if (it.cap != null) {
+          if (typeof it.cap !== 'number' || it.cap > it.m) problems.push('سقف المفردة ' + (ii + 1) + ' بالقسم ' + (si + 1) + ' = ' + it.cap + ' أكبر من درجتها ' + it.m);
+          if (sum < it.m) problems.push('نموذج الإجابة في المفردة ' + (ii + 1) + ' بالقسم ' + (si + 1) + ' يجمع ' + sum + ' والدرجة ' + it.m + ' (سقف ' + it.cap + ')');
+        } else if (sum !== it.m) {
+          problems.push('نموذج الإجابة في المفردة ' + (ii + 1) + ' بالقسم ' + (si + 1) + ' يجمع ' + sum + ' والدرجة ' + it.m);
+        }
       }
       total += marks(it);
     });
