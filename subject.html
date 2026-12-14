@@ -29,6 +29,7 @@
 <script data-zidx="1" src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js?v=8"></script>
 <script src="./shared/papers-manifest.js?v=1"></script>
+<script src="./shared/zaw.js?v=2"></script>
 <script src="./shared/zpast.js"></script>
 <script src="./shared/subjimg.js?v=1"></script>
 <script src="./shared/mistakes-index.js?v=2"></script>
@@ -86,22 +87,15 @@ var enc=encodeURIComponent(n),te=trainURL(n,g);
 function row(href,ic,t,sm){return '<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
 function pend(ic,t,sm){return '<div class="row" style="color:inherit"><div class="ic">'+ic+'</div><div><b>'+t+' <span class="lp-badge soon">قيد الإعداد</span></b><small>'+sm+'</small></div></div>'}
 var terms=[];if(hasT1)terms.push('1');if(hasT2)terms.push('2');
-function parse(){var h=location.hash.replace(/^#/,'').split('/');var t=h[0].replace('t','');var sec=h[1]||'';if(terms.length===1&&terms[0]!==t){t=terms[0]}
+function parse(){var hh=location.hash.replace(/^#/,'');var h=/^t[12]/.test(hh)?hh.split('/'):[];var t=h[0]?h[0].replace('t',''):'';var sec=h[1]||'';if(terms.length===1&&terms[0]!==t){t=terms[0]}
  if(!t&&Q('term')==='2'&&hasT2)t='2';if(!t&&terms.length<2)t=terms[0]||'1';if(!t&&Q('term')==='1'&&hasT1)t='1';if(!t&&terms.length)t=terms[0];return {t:t,sec:sec}}
 function go(t,sec){location.hash='t'+t+(sec?'/'+sec:'')}
 function homeURL(term){return './subject.html?grade='+g+'&subject='+enc+(term==='2'?'&term=2':'&term='+term)}
+function secURL(term,sec){return homeURL(term)+'&sec='+sec}
+function zawUrl(p){return p.indexOf('P:')===0?(typeof ZAW_BASE!=='undefined'?ZAW_BASE:'')+'ar/zawity/'+p.slice(2):(typeof ZAW_BASE!=='undefined'?ZAW_BASE:'')+'files/zawity/'+p}
 
 /* ---------- المادة ثلاثة أقسام فقط: تدريب، مراجعة، اختبارات سابقة ----------
    كل قسم تبويب واحد. البطاقات لا تختلط في شبكة واحدة بعد اليوم. */
-var TABS=[['train','تدريب'],['rev','مراجعة'],['papers','اختبارات سابقة']];
-function tabBar(term,active){
- var o='<div class="mt" role="tablist" aria-label="أقسام المادة" style="grid-column:1/-1;margin:2px 0 10px">';
- TABS.forEach(function(t){
-  var on=t[0]===active;
-  o+='<a role="tab" aria-selected="'+(on?'true':'false')+'" class="'+(on?'on':'')+'" href="#t'+term+'/'+t[0]+'">'+t[1]+'</a>';
- });
- return o+'</div>';
-}
 /* بطاقة ورقة لا تظهر إلا إذا كان ملفها منشورًا فعلًا */
 function paperRow(h,pid,ic,t,sm,paps,attr){if(!pid||paps.indexOf(pid)>=0)return h;paps.push(pid);
  return h+row(PapersIndex.url(pid),ic,t,sm).replace('<a class="row live"','<a data-paper="'+pid+'"'+(attr?' '+attr:'')+' style="display:none" class="row live"')}
@@ -182,27 +176,49 @@ function sectionHTML(term,sec,cur,paps,en){
   o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));
   if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
  }else{
-  o+=pPast?row('./past-exams.html#p/'+g+'///'+enc,'▤',en?'اختبارات الوزارة كما نزلت':'اختبار وزاري سابق',en?'بالاسم والدور، من أرشيف الوزارة':'اختبارات الوزارة من زاويتي، كما نزلت'):pend('▤',en?'اختبارات الوزارة كما نزلت':'اختبار وزاري سابق','لا اختبارات وزارية سابقة لهذه المادة في هذا الفصل');
+  var ZA=(typeof ZAW!=='undefined')?ZAW:[];
+  var mrows=ZA.filter(function(r){return r[0]===g&&r[3]===n&&String(r[2])===String(term)&&r[7]!=='l'});
+  var seenF={},byYear={};
+  mrows.forEach(function(r){
+   var lab0=String(r[4]||'').replace(/^[^-]{2,20}\s*-\s*/,'')||'الدور الأول';
+   var key=r[1]+'|'+lab0;if(seenF[key])return;seenF[key]=1;(byYear[r[1]]=byYear[r[1]]||[]).push(r);
+  });
+  var myears=Object.keys(byYear).sort().reverse();
+  if(myears.length){
+   o+='<div class="tree-h" style="grid-column:1/-1">اختبارات الوزارة السابقة</div>';
+   myears.forEach(function(y){
+    o+='<div class="tree-h" style="grid-column:1/-1;font-size:13px;border-bottom:0;padding:8px 4px 0">'+esc(y)+'</div>';
+    byYear[y].forEach(function(r){
+     var lab=String(r[4]||'').replace(/^[^-]{2,20}\s*-\s*/,'')||'الدور الأول';
+     var uq=zawUrl(r[5]),ua=r[6]?zawUrl(r[6]):'';
+     o+='<div class="row live"><div class="ic">▤</div><div style="flex:1"><b>'+esc(lab)+'</b><small>وزاري · زاويتي · وزارة التعليم</small></div>'+
+        '<a class="lp-badge" style="text-decoration:none" target="_blank" rel="noopener" href="'+uq+'">الأسئلة</a>'+
+        (ua?'<a class="lp-badge" style="text-decoration:none;margin-inline-start:6px" target="_blank" rel="noopener" href="'+ua+'">الإجابة</a>':'')+'</div>';
+    });
+   });
+  }
+  o+='<div class="tree-h" style="grid-column:1/-1">الاختبارات التفاعلية</div>';
   o+=paperRows(units,term,paps,'exams');
-  o+='<div id="pnone" style="display:none" class="row"><div class="ic">◌</div><div><b>لا توجد اختبارات تفاعلية منشورة بعد</b><small>ستظهر هنا اختبارات هذه المادة فور نشرها</small></div></div>';
+  o+='<p id="pnone" class="lp-note" style="display:none">لا توجد اختبارات تفاعلية منشورة بعد لهذه المادة.</p>';
+  o+='<p class="lp-note" style="grid-column:1/-1">كل نسخ الوزارة بالتفصيل (المحافظات والدورات) في <a href="./past-exams.html#p/'+g+'///'+enc+'">أرشيف الاختبارات الوزارية</a>.</p>';
  }
  return o;
 }
 /* الصفحة الرئيسية للمادة: ثلاثة مداخل فقط، وكل مدخل يفتح تبويبه */
 function mainHTML(term,ready){
  var o='';
- if(!ready)o+='<div class="row" style="color:inherit"><div class="ic">◌</div><div><b>هذه المادة قيد الإعداد <span class="lp-badge soon">قيد الإعداد</span></b><small>لم تُنشر وحدات '+esc(n)+' للصف '+(GN[g]||'')+' بعد؛ الأقسام أدناه تبيّن ما هو جاهز وما لم يُنشر.</small></div></div>';
+ if(!ready)o+='<p class="lp-note" style="grid-column:1/-1;margin:2px 4px 10px">هذه المادة قيد الإعداد — لم تُنشر وحداتها بعد.</p>';
  [['train','✎','تدريب','أسئلة على كل وحدة، بنوك أسئلة، وبطاقات'],
   ['rev','↻','مراجعة','ملخصات الوحدات والدروس، ومراجعة المادة'],
-  ['papers','◈','اختبارات سابقة','قصيرة للوحدات، وتجريبية شاملة، ووزارية سابقة']].forEach(function(s){
-  o+=row('#t'+term+'/'+s[0],s[1],s[2],s[3]);
+  ['papers','◈','اختبارات','اختبارات وزارية سابقة واختبارات تفاعلية']].forEach(function(s){
+  o+=row(secURL(term,s[0]),s[1],s[2],s[3]);
  });
  return o;
 }
-function footHTML(term){
+function footHTML(term,sec){
  var a=[];
  var st='style="color:#0f4c55;font-weight:700;text-decoration:none"';
- if(terms.length>1){var other=term==='2'?'1':'2';a.push('<a '+st+' href="#t'+other+'">الفصل '+(other==='2'?'الثاني':'الأول')+'</a>')}
+ if(terms.length>1){var other=term==='2'?'1':'2';a.push('<a '+st+' href="'+(sec?secURL(other,sec):homeURL(other))+'">الفصل '+(other==='2'?'الثاني':'الأول')+'</a>')}
  a.push('<a '+st+' href="./grade.html?grade='+g+'">رجوع إلى مواد الصف</a>');
  return '<p class="lp-note" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">'+a.join('<span aria-hidden="true">·</span>')+'</p>';
 }
@@ -229,12 +245,12 @@ window.addEventListener('click',function(e){
 function render(){
  var en=!ZU&&/إنجليزية/.test(n);if(en)document.body.classList.add('jz-en-page');
  var ready=!!(ZU&&(hasT1||hasT2));
- var st=parse(),term=st.t||'1',sec=st.sec||'';
+ var st=parse(),term=st.t||'1',sec=st.sec||Q('sec')||'';
  var cur=ready?(term==='2'?t2:t1):null;
  var paps=[],o='<div class="cg">';
- if(sec){o+=tabBar(term,sec)+sectionHTML(term,sec,cur,paps,en)}
+ if(sec){o+=sectionHTML(term,sec,cur,paps,en)}
  else{o+=mainHTML(term,ready)}
- document.getElementById('app').innerHTML=o+'</div>'+footHTML(term);window.scrollTo(0,0);
+ document.getElementById('app').innerHTML=o+'</div>'+footHTML(term,sec);window.scrollTo(0,0);
  probe(paps);
  backTarget=sec?homeURL(term):'./grade.html?grade='+g;
  patchBack(backTarget);
