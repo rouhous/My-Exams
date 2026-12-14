@@ -18,7 +18,7 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  pages: 10,
+ "pages": 7,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",
@@ -34,7 +34,10 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٢١"
       }
-     ]
+     ],
+     "paperNumber": 1,
+     "f": "shared/ill/g6-maths-moe-2425-s2c-t1.png",
+     "fc": "جدول الرموز الرومانية: العدد ١ رمزه Ι، والعدد ١٠ رمزه Χ"
     },
     {
      "m": 1,
@@ -46,7 +49,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "عدد فردي: متساو ، العدد ٨: مستحيل"
       }
-     ]
+     ],
+     "paperNumber": 2
     },
     {
      "m": 2,
@@ -75,7 +79,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 3
     },
     {
      "m": 1,
@@ -89,7 +94,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "الأحمر (٦٠٪)"
       }
-     ]
+     ],
+     "paperNumber": 4
     }
    ]
   },
@@ -109,7 +115,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٦:١٥"
       }
-     ]
+     ],
+     "paperNumber": 5
     },
     {
      "m": 1,
@@ -121,7 +128,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "(١) خطأ (٢) صواب"
       }
-     ]
+     ],
+     "paperNumber": 6
     },
     {
      "m": 1,
@@ -135,7 +143,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "الجمعة"
       }
-     ]
+     ],
+     "paperNumber": 7
     },
     {
      "m": 1,
@@ -147,7 +156,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "هرم ثلاثي"
       }
-     ]
+     ],
+     "paperNumber": 8
     }
    ]
   },
@@ -165,7 +175,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٠,٤٢"
       }
-     ]
+     ],
+     "paperNumber": 9
     },
     {
      "m": 1,
@@ -179,7 +190,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٤:٥"
       }
-     ]
+     ],
+     "paperNumber": 10
     },
     {
      "m": 1,
@@ -191,7 +203,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٢ ١/٢"
       }
-     ]
+     ],
+     "paperNumber": 11
     },
     {
      "m": 1,
@@ -203,7 +216,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٠,٢"
       }
-     ]
+     ],
+     "paperNumber": 12
     },
     {
      "m": 2,
@@ -234,7 +248,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 13
     }
    ]
   },
@@ -252,7 +267,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "الأول"
       }
-     ]
+     ],
+     "paperNumber": 14
     },
     {
      "m": 2,
@@ -270,7 +286,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "= ٢٢ سم"
       }
-     ]
+     ],
+     "paperNumber": 15
     },
     {
      "m": 1,
@@ -282,7 +299,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٢٧"
       }
-     ]
+     ],
+     "paperNumber": 16
     },
     {
      "m": 1,
@@ -294,7 +312,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٣٦٠ مل"
       }
-     ]
+     ],
+     "paperNumber": 17
     },
     {
      "m": 1,
@@ -306,7 +325,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٤ ساعات"
       }
-     ]
+     ],
+     "paperNumber": 18
     }
    ]
   },
@@ -341,7 +361,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 19
     },
     {
      "m": 1,
@@ -353,7 +374,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "١٣:٥٠"
       }
-     ]
+     ],
+     "paperNumber": 20
     },
     {
      "m": 2,
@@ -382,7 +404,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
         }
        ]
       }
-     ]
+     ],
+     "paperNumber": 21
     },
     {
      "m": 1,
@@ -394,7 +417,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٢٠"
       }
-     ]
+     ],
+     "paperNumber": 22
     },
     {
      "m": 1,
@@ -406,7 +430,10 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "١٨ كغم"
       }
-     ]
+     ],
+     "paperNumber": 23,
+     "f": "shared/ill/g6-maths-moe-2425-s2c-t2.png",
+     "fc": "جدول كتل ستة طلبة بالكيلوغرام: ٤٢، ٤٥، ٤٨، ٥٠، ٥٣، ٦٠"
     }
    ]
   },
@@ -426,7 +453,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٤٠٠ مليلتر"
       }
-     ]
+     ],
+     "paperNumber": 24
     },
     {
      "m": 1,
@@ -438,7 +466,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٧ سم"
       }
-     ]
+     ],
+     "paperNumber": 25
     },
     {
      "m": 1,
@@ -450,7 +479,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٢٨"
       }
-     ]
+     ],
+     "paperNumber": 26
     },
     {
      "m": 1,
@@ -462,7 +492,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٣ جالونات"
       }
-     ]
+     ],
+     "paperNumber": 27
     },
     {
      "m": 1,
@@ -474,7 +505,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٣-"
       }
-     ]
+     ],
+     "paperNumber": 28
     }
    ]
   },
@@ -498,7 +530,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "الرقمان: ١ و٥"
       }
-     ]
+     ],
+     "paperNumber": 29
     },
     {
      "m": 1,
@@ -510,7 +543,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٠,٣٢"
       }
-     ]
+     ],
+     "paperNumber": 30
     },
     {
      "m": 2,
@@ -526,7 +560,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "١٥٠ + ٣٠ = ١٨٠ مليلترًا"
       }
-     ]
+     ],
+     "paperNumber": 31
     },
     {
      "m": 1,
@@ -538,7 +573,8 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "٣٩"
       }
-     ]
+     ],
+     "paperNumber": 32
     },
     {
      "m": 1,
@@ -550,9 +586,11 @@ window.PAPERS["g6-maths-moe-2425-s2c"] = {
        "m": 1,
        "t": "نعم؛ لأن ١٥/١٨ = ٥/٦ بعد وضعه في أبسط صورة"
       }
-     ]
+     ],
+     "paperNumber": 33
     }
    ]
   }
- ]
+ ],
+ "session": "الدور الثاني"
 };
