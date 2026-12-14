@@ -1,0 +1,73 @@
+/* حارس صور الفروع: العارض يرسم صورة البند (f/fc) داخل parts مثل subItems.
+   يفشل البناء إذا: (١) بند فيه صورة وملفها غير موجود، (٢) عاد العارض يتجاهل صورة البند
+   (أي اختفى نداء figHtml من مسار parts). ويطبع تحذيرًا للبنود التي تحمل خيارات أو جدولًا
+   لأن مسار parts يرسم لها منطقة كتابة فقط.
+     node scripts/check-part-figures.mjs */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const DIR = 'shared/papers';
+const ENGINE = 'shared/paper.js';
+
+export function loadPapers(dir = DIR) {
+  const out = [];
+  for (const f of fs.readdirSync(dir).filter((x) => /^g\d{1,2}-[a-z0-9]+(?:-[a-z0-9]+)*\.js$/.test(x))) {
+    const win = { PAPERS: {} };
+    try {
+      // eslint-disable-next-line no-new-func
+      new Function('window', fs.readFileSync(path.join(dir, f), 'utf8'))(win);
+    } catch (e) { continue; }
+    const id = f.replace(/\.js$/, '');
+    if (win.PAPERS[id]) out.push({ id, P: win.PAPERS[id] });
+  }
+  return out;
+}
+
+const figPath = (p) => String(p == null ? '' : p).replace(/^\/?(?:shared\/)?(ill\/)/, 'shared/$1');
+
+export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
+  const papers = loadPapers(dir);
+  const missingFile = [];
+  const withFig = [];
+  const withOpts = [];
+  const withRows = [];
+  for (const { id, P } of papers) {
+    let n = 0;
+    for (const s of P.sections || []) {
+      for (const it of s.items || []) {
+        n++;
+        const num = it.paperNumber != null ? it.paperNumber : n;
+        (it.parts || []).forEach((p, i) => {
+          if (p.f) {
+            withFig.push(`${id}#${num}.${i + 1}`);
+            if (!fs.existsSync(figPath(p.f))) missingFile.push(`${id}#${num}.${i + 1} → ${p.f}`);
+          }
+          if (Array.isArray(p.o) && p.o.length) withOpts.push(`${id}#${num}.${i + 1}`);
+          if (Array.isArray(p.rows) && p.rows.length) withRows.push(`${id}#${num}.${i + 1}`);
+        });
+      }
+    }
+  }
+  /* العارض: مسارا subItems و parts يجب أن يرسم كل منهما صورة البند. */
+  const engine = fs.readFileSync(ENGINE, 'utf8');
+  const draws = (engine.match(/figs\[p\.f\] === undefined/g) || []).length;
+  const engineOk = draws >= 2;
+  const bad = [];
+  if (!engineOk) bad.push(`${ENGINE}: مسار parts لا يرسم صورة البند (نداء figHtml موجود ${draws} مرة، المطلوب ٢)`);
+  for (const m of missingFile) bad.push(`ملف صورة البند غير موجود: ${m}`);
+  if (!quiet) {
+    console.log(`فُحصت ${papers.length} ورقة.`);
+    if (withFig.length) console.log(`بنود فيها صورة: ${withFig.length} — ${withFig.slice(0, 10).join(', ')}`);
+    else console.log('لا بند فيه صورة الآن (كل صور البنود محوَّلة إلى subItems).');
+    if (withOpts.length) console.log(`تحذير: ${withOpts.length} بند فيه خيارات (o) — مسار parts يرسم له منطقة كتابة لا اختيارات: ${withOpts.slice(0, 8).join(', ')}`);
+    if (withRows.length) console.log(`تحذير: ${withRows.length} بند فيه جدول (rows) — مسار parts لا يرسمه: ${withRows.slice(0, 8).join(', ')}`);
+    if (bad.length) {
+      console.error(`\n✗ صور الفروع: ${bad.length} مشكلة، البناء لا يمر:`);
+      for (const b of bad) console.error('  ' + b);
+    } else console.log('✓ العارض يرسم صورة كل بند، وكل ملفات صور البنود موجودة.');
+  }
+  if (bad.length) process.exitCode = 1;
+  return { papers: papers.length, withFig, withOpts, withRows, bad };
+}
+
+if ((process.argv[1] || '').endsWith('check-part-figures.mjs')) checkPartFigures();

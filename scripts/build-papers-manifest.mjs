@@ -194,6 +194,9 @@ const { checkPartsAnswers } = await import('./check-parts-answers.mjs');
 checkPartsAnswers();
 const { checkKeyCoverage } = await import('./check-key-coverage.mjs');
 checkKeyCoverage();
+/* حارس صور الفروع: العارض يرسم f/fc داخل parts، وملفات الصور موجودة. */
+const { checkPartFigures } = await import('./check-part-figures.mjs');
+checkPartFigures();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);

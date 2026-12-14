@@ -333,7 +333,10 @@
           } else if (it.parts) {
             body += '<div class="parts">';
             it.parts.forEach(function (p, pi) {
-              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>' + areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
+              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
+              /* صورة الفرع وتسميتها: نفس مسار subItems، وإلا اختفت صورة البند من الورقة. */
+              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName); }
+              body += areaHtml(key + '.q' + pi, p.lines || 3) + '</div>';
               (p.points || []).forEach(function (pt, idx) { rec.points.push({ key: key + '.q' + pi + '.p' + idx, m: pt.m }); });
             });
             body += '</div>' + modelHtmlParts(key, m, it.parts, it);
