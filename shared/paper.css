@@ -221,6 +221,11 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g12-env-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g12-env-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
 }
 
+/* ===== g10-physics-moe-2526-s1-r2: last figure 10% smaller so the closing line stays on page 13 (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-physics-moe-2526-s1-r2 .pfig img[src*="g10-physics-moe-2526-s1-r2-f15"]{max-width:320px!important}
+}
+
 /* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
 @media print{
   body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}
