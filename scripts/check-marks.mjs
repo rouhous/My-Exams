@@ -38,6 +38,7 @@ const itemMarks = (it) => {
 export function checkMarks({ quiet = false, dir = DIR } = {}) {
   const papers = loadPapers(dir);
   const bad = [];
+  const warnings = [];
   for (const { id, P } of papers) {
     const problems = [];
     let allItems = 0, declaredTotal = 0, teacherSum = 0;
@@ -52,6 +53,17 @@ export function checkMarks({ quiet = false, dir = DIR } = {}) {
         problems.push({ sec: si + 1, kind: 'مجموع القسم المخزَّن لا يساوي مفرداته', declared: +s.m, items: sum });
       if (!isTeacher && !items.length && !s.keyText)
         problems.push({ sec: si + 1, kind: 'قسم بلا مفردات', declared: s.m != null ? +s.m : null, items: 0 });
+    });
+    /* تنبيه: مفردة تحمل m خامًّا يخالف مجموع parts/subItems. المحرّك يعتمد الأجزاء،
+       فمن يقرأ m وحده يرى رقمًا آخر ويظن الورقة ناقصة. */
+    (P.sections || []).forEach((s, si) => {
+      (s.items || []).forEach((it, ii) => {
+        const ps = it.subItems && it.subItems.length ? it.subItems : (it.parts && it.parts.length ? it.parts : null);
+        if (!ps || it.m == null) return;
+        const sum = ps.reduce((a, x) => a + (+x.m || 0), 0);
+        if (+it.m !== sum)
+          warnings.push({ id, sec: si + 1, item: ii + 1, raw: +it.m, parts: sum });
+      });
     });
     const total = P.totalMarks != null ? +P.totalMarks : null;
     /* الغلاف يطبع total + teacherMarks، فالمقارنة مع مجموعهما. */
@@ -84,8 +96,11 @@ export function checkMarks({ quiet = false, dir = DIR } = {}) {
       }
     }
   }
+  if (warnings.length && !quiet)
+    console.log(`\nتنبيه (لا يُفشل البناء): ${warnings.length} مفردة في ${new Set(warnings.map((w) => w.id)).size} ورقة حقل m الخام فيها لا يطابق مجموع أجزائها: ` +
+      warnings.slice(0, 12).map((w) => `${w.id} ق${w.sec}م${w.item} (m=${w.raw} أجزاء=${w.parts})`).join(' · ') + (warnings.length > 12 ? ' …' : ''));
   if (bad.length) process.exitCode = 1;
-  return { papers: papers.length, bad };
+  return { papers: papers.length, bad, warnings };
 }
 
 if ((process.argv[1] || '').endsWith('check-marks.mjs')) checkMarks();
