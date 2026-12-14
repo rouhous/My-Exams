@@ -18,7 +18,7 @@ window.PAPERS["g6-science-moe-2324-s2b"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  "pages": 8,
+ "pages": 8,
  "sections": [
   {
    "title": "الأسئلة ١ – ٥",
@@ -173,7 +173,9 @@ window.PAPERS["g6-science-moe-2324-s2b"] = {
         }
        ]
       }
-     ]
+     ],
+     "f": "shared/ill/6-science-moe2324s2b-q6tab.png",
+     "fc": "جدول العلاقة بين القوة والمسافة والشغل: القوة ٣ ، ٣ ، ٣ ، ٣ نيوتن، والمسافة ١ ، ٢ ، ٣ ، ٤ متر، والشغل ٣ ، ٦ ، ٩ ، ١٢ نيوتن.متر"
     },
     {
      "m": 1,

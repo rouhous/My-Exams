@@ -18,7 +18,7 @@ window.PAPERS["g6-science-moe-2425-s2a"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  pages: 9,
+ "pages": 9,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",
@@ -286,8 +286,8 @@ window.PAPERS["g6-science-moe-2425-s2a"] = {
     {
      "m": 3,
      "q": "الشكل المقابل يمثل دائرتين كهربائيتين (A) و (B):",
-     "f": "shared/ill/6-science-moe2425s2a-q16.png",
-     "fc": "دائرتان: (A) بها خلية واحدة ومصباح ومفتاح مغلق، و(B) بها خليتان ومصباح ومفتاح مفتوح",
+     "f": "shared/ill/6-science-moe2425s2a-q16tab.png",
+     "fc": "جدول الخاصية والدائرة: تحتوي على خلية واحدة، تحتوي على طلائين، المفتاح الكهربائي مفتوح",
      "lv": "استدلال",
      "parts": [
       {
@@ -455,8 +455,8 @@ window.PAPERS["g6-science-moe-2425-s2a"] = {
        "lines": 1,
        "points": [
         {
-          "m": 1,
-          "t": "إزالة المصباح"
+         "m": 1,
+         "t": "إزالة المصباح"
         }
        ]
       }
