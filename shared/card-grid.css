@@ -1,0 +1,38 @@
+/* جاهز للاختبارات — شبكة البطاقات على عرض الحاسوب.
+   الجوال: عمود واحد. التابلت: عمودان. الحاسوب: ثلاثة.
+   الصفحات التي تحمل nav-wide هي صفحات التنقّل فقط؛ صفحات قراءة الورقة والدروس تبقى بعمودها الضيّق. */
+body.nav-wide .om-content > .c{max-width:1140px}
+
+/* البطاقات المفردة (المواد، أقسام المادة، أنواع الاختبار، أقسام الإنجليزية) */
+@media (min-width:600px){
+  body.nav-wide .pv-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch;max-width:none}
+  body.nav-wide .pv-list > .lp-card{margin:0;height:100%}
+  body.nav-wide .pv-list > .pv-soon-card{grid-column:1/-1}
+  body.nav-wide .pv-terms{max-width:none;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1000px){
+  body.nav-wide .pv-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* شبكة الأقسام الثلاثة في صفحة المادة */
+@media (max-width:599px){
+  body.nav-wide .cg{grid-template-columns:minmax(0,1fr)}
+}
+@media (min-width:600px){
+  body.nav-wide .cg{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1000px){
+  body.nav-wide .cg{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* صفوف القوائم داخل الأقسام (الوحدات، الأوراق، الدروس) تصبح بطاقات */
+@media (min-width:600px){
+  body.nav-wide .lp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;background:transparent;border:0;box-shadow:none;overflow:visible}
+  body.nav-wide .lp-list > .lp-row{background:#fffdf6;border:1px solid #b5d6d2;border-radius:14px;box-shadow:0 1px 2px #0f4c5510}
+  body.nav-wide .lp-list > .tree-h,
+  body.nav-wide .lp-list > .lp-note,
+  body.nav-wide .lp-list > p{grid-column:1/-1}
+}
+@media (min-width:1000px){
+  body.nav-wide .lp-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
