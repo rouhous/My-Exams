@@ -234,7 +234,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
     {
      "q": "(ج) صنّف الموارد الطبيعية التالية بكتابتها أسفل الصورة الدالة عليها: (النفط، طاقة الرياح والطاقة الشمسية، العيون والأفلاج، الغاز الطبيعي).",
      "f": "shared/ill/g6-social-moe-2425-s1-p13_0.png",
-     "fc": "الصورة (٠): الغاز الطبيعي (مثال من الاختبار الوزاري)",
+     "fc": "الغاز الطبيعي (مثال من الاختبار الوزاري)",
      "m": 3,
      "subItems": [
       {
@@ -248,7 +248,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
         }
        ],
        "f": "shared/ill/g6-social-moe-2425-s1-p13_1.png",
-       "fc": "الصورة (١)",
+       "fc": "",
        "imgWidth": 300
       },
       {
@@ -262,7 +262,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
         }
        ],
        "f": "shared/ill/g6-social-moe-2425-s1-p13_2.png",
-       "fc": "الصورة (٢)",
+       "fc": "",
        "imgWidth": 300
       },
       {
@@ -276,7 +276,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
         }
        ],
        "f": "shared/ill/g6-social-moe-2425-s1-p13_3.png",
-       "fc": "الصورة (٣)",
+       "fc": "",
        "imgWidth": 300
       }
      ]
@@ -514,7 +514,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
         }
        ],
        "f": "shared/ill/g6-social-moe-2425-s1-p16_1.png",
-       "fc": "الشكل (١)",
+       "fc": "",
        "imgWidth": 300
       },
       {
@@ -528,7 +528,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
         }
        ],
        "f": "shared/ill/g6-social-moe-2425-s1-p16_2.png",
-       "fc": "الشكل (٢)",
+       "fc": "",
        "imgWidth": 300
       },
       {
@@ -542,7 +542,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
         }
        ],
        "f": "shared/ill/g6-social-moe-2425-s1-p16_3.png",
-       "fc": "الشكل (٣)",
+       "fc": "",
        "imgWidth": 300
       }
      ]
