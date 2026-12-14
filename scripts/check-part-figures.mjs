@@ -63,14 +63,18 @@ export function checkPartFigures({ quiet = false, dir = DIR } = {}) {
   }
   /* العارض: مسارا subItems و parts يجب أن يرسم كل منهما صورة البند. */
   const engine = fs.readFileSync(ENGINE, 'utf8');
-  const draws = (engine.match(/figs\[p\.f\] === undefined/g) || []).length;
-  const drawsOpts = (engine.match(/mcqHtml\(p, /g) || []).length;
+  /* مساران قديمان (subItems و parts) أو مسار واحد متكرّر (renderPartNode) يخدم كل الأعماق. */
+  const recursive = /function renderPartNode\s*\(/.test(engine);
+  const recDrawsFig = /function renderPartNode[\s\S]{0,3000}figs\[cp\.f\] === undefined/.test(engine);
+  const recDrawsOpts = /function renderPartNode[\s\S]{0,3000}mcqHtml\(cp, /.test(engine);
+  const draws = Math.max((engine.match(/figs\[p\.f\] === undefined/g) || []).length, recDrawsFig ? 2 : 0);
+  const drawsOpts = Math.max((engine.match(/mcqHtml\(p, /g) || []).length, recDrawsOpts ? 2 : 0);
   /* جدول المفردة: مسار table ومسار mcq كلاهما يرسمه. */
   const drawsTables = (engine.match(/tableHtml\(it, /g) || []).length;
   const drawsOptFigs = (engine.match(/class="optimg"/g) || []).length;
   const engineOk = draws >= 2 && drawsOpts >= 2 && drawsTables >= 2 && drawsOptFigs >= 1;
   const bad = [];
-  if (!engineOk) bad.push(`${ENGINE}: مسار ناقص (figHtml ${draws}، mcqHtml ${drawsOpts}، tableHtml-it ${drawsTables}، صورة البديل ${drawsOptFigs}؛ المطلوب ٢ و٢ و٢ و١)`);
+  if (!engineOk) bad.push(`${ENGINE}: مسار ناقص (figHtml ${draws}، mcqHtml ${drawsOpts}، tableHtml-it ${drawsTables}، صورة البديل ${drawsOptFigs}؛ المطلوب ٢ و٢ و٢ و١${recursive ? ' — والعارض المتكرّر renderPartNode موجود' : ''})`);
   if (!/\.optimg\b/.test(fs.readFileSync('shared/paper.css', 'utf8'))) bad.push('shared/paper.css: تنسيق .optimg مفقود');
   for (const b of badOpts) bad.push(`بند بخيارات وإجابة صحيحة غير صالحة: ${b}`);
   for (const b of badOptFig) bad.push(`ملف صورة بديل غير موجود: ${b}`);
