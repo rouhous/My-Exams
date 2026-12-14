@@ -128,6 +128,18 @@ for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (
 /* اسم البطاقة: اسم الورقة + ما يميّزها (جلسة الامتحان، المحافظة، رقم الوحدة)،
    ثم لا بطاقتان بالاسم نفسه داخل العقدة. */
 const ARD = (x) => String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+/* جلسة الامتحان تُضاف مرة واحدة فقط: لا نكرّر الدور أو الفترة إن كان الاسم يذكرهما */
+function addSitting(name, sitting) {
+  const plain = name.replace(/[\u064B-\u0652]/g, '');
+  /* الاسم الذي يذكر الدور والفترة معًا هو المرجع: لا نضيف جلسة قد تخالفه */
+  if (/الدور (الأول|الثاني)/.test(plain) && /الفترة (الصباحية|المسائية)/.test(plain)) return name;
+  const round = (sitting.match(/الدور (الأول|الثاني)/) || [])[1];
+  const period = (sitting.match(/الفترة (الصباحية|المسائية)/) || [])[1];
+  const add = [];
+  if (round && !plain.includes('الدور ' + round)) add.push('الدور ' + round);
+  if (period && !plain.includes('الفترة ' + period)) add.push('الفترة ' + period);
+  return add.length ? name + ' · ' + add.join(' · ') : name;
+}
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) {
   const arr = list[g][sub][t];
   const seen = new Map();
@@ -135,10 +147,11 @@ for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (
     let name = p.t;
     const sitting = SITTING[p.i] || '';
     const gov = p.r || '';
-    if (sitting && !name.includes(sitting)) name += ' · ' + sitting + (gov ? ' · ' + gov : '');
-    else if (!sitting && gov && !name.includes(gov)) name += ' · ' + gov;
+    if (sitting) name = addSitting(name, sitting);
+    if (gov && !name.includes(gov)) name += ' · ' + gov;
     const u = p.i.match(/-u(\d+)-/);
-    if (u && !new RegExp('(^|\\D)' + u[1] + '(\\D|$)').test(name) && !name.includes(ARD(u[1]))) name += ' · الوحدة ' + ARD(u[1]);
+    /* لا نكرّر الوحدة إن كان الاسم يذكرها بأي صيغة («الوحدة الأولى» تكفي) */
+    if (u && !name.includes('الوحدة')) name += ' · الوحدة ' + ARD(u[1]);
     if (seen.has(name)) {
       const other = seen.get(name);
       name += p.m && p.m !== other.m ? ' · ' + ARD(p.m) + ' درجة' : ' · نسخة ' + ARD(seen.size + 1);

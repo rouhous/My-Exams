@@ -4,6 +4,7 @@
 window.PAPERS = window.PAPERS || {};
 window.PAPERS["g5-arabic-trial1-t1"] = {
   "id": "g5-arabic-trial1-t1",
+ "type": "trial",
   "grade": 5,
   "gradeAr": "الصف الخامس",
   "subject": "اللغة العربية",

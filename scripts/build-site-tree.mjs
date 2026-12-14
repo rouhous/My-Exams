@@ -16,28 +16,12 @@ export const TYPES = [
   { k: 'rev', ar: 'مراجعة' },
 ];
 
-/* نوع الورقة: من حقل type إن وُجد، وإلا من معرّفها. لا تخمين صامت: ما لا يُعرف يُفشل البناء. */
+/* نوع الورقة: من حقل type المعلن في ملف الورقة فقط. لا استنتاج من الشارة ولا من المعرّف:
+   ما لا يعلن نوعه يُفشل البناء ويُعدّ غير موضوع. */
 export function paperType(id, src) {
-  const declared = (src.match(/"?\btype"?\s*:\s*"([a-z]+)"/) || [])[1];
+  const declared = (src.match(/"?\btype"?\s*:\s*["']([a-z]+)["']/) || [])[1];
   if (declared) return TYPES.some((t) => t.k === declared) ? declared : 'BAD:' + declared;
-  /* النوع من الورقة نفسها أولًا (شارتها)، ثم من معرّفها. لا تخمين من الاسم. */
-  const badge = (src.match(/"?\bbadge"?\s*:\s*"([^"]*)"/) || [])[1] || '';
-  if (/وزاري/.test(badge)) return 'moe';
-  if (/تجريبي|شامل/.test(badge)) return 'trial';
-  if (/قصير/.test(badge)) return 'short';
-  if (/مراجعة/.test(badge)) return 'rev';
-  if (/تدريب/.test(badge)) return 'train';
-  if (/-train|drill|-comp2-t/.test(id)) return 'train';
-  if (/-rev-t/.test(id)) return 'rev';
-  if (/-trial/.test(id)) return 'trial';
-  if (/-comp-t\d+$/.test(id)) return 'trial';
-  if (/-u\d+-short-t|-u\d+-t\d+-s2$/.test(id)) return 'short';
-  if (/-moe-|-isi-|-(?:2526|2425|2324|2223)-s\d|-(?:2526|2425|2324|2223)[a-z]+\d*$/.test(id)) return 'moe';
-  if (/-u\d+-(?:t|s)\d+$|-t\d-u\d+$/.test(id)) {
-    const marks = +((src.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || 0);
-    return marks >= 30 ? 'unit' : 'short';
-  }
-  return '';
+  return 'BAD:undeclared';
 }
 
 export function readPapers() {
@@ -123,6 +107,7 @@ export function checkPapers(tree, papers) {
     if (!p.g || !p.s || !p.t) { unplaced.push({ id: p.id, why: 'لا يعلن الصف أو المادة أو الفصل' }); continue; }
     if (!nodes.has(key)) { unplaced.push({ id: p.id, why: 'عقدة غير موجودة في الشجرة: ' + key }); continue; }
     if (!p.type) { unplaced.push({ id: p.id, why: 'لا يعلن نوعه ولا يُستنتج من معرّفه' }); continue; }
+    if (p.type.startsWith('BAD:undeclared')) { unplaced.push({ id: p.id, why: 'لا يعلن نوعه في ملفه (type)' }); continue; }
     if (p.type.startsWith('BAD:')) { unplaced.push({ id: p.id, why: 'نوع غير معروف: ' + p.type.slice(4) }); continue; }
     const dk = key + '|' + p.type + '|' + p.label;
     if (seen.has(dk)) {
