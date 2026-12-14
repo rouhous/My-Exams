@@ -184,6 +184,9 @@ const { checkMarks } = await import('./check-marks.mjs');
 checkMarks();
 /* حارس تغطية المفتاح: كل مفردة لها إجابة في الحقول التي يقرأها المحرّك. */
 /* وزن الصور: تحذير فقط، لا يُفشل البناء. */
+/* إشارات الأشكال الناقصة: تحذير فقط. */
+const { checkFigureRefs } = await import('./check-figure-refs.mjs');
+checkFigureRefs();
 const { checkImageWeight } = await import('./check-image-weight.mjs');
 checkImageWeight();
 /* حارس إجابات الفروع: نقاط الفروع = درجة المفردة، ولا إجابات على المستوى الأم. */
