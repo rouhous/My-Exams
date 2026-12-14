@@ -240,6 +240,9 @@ if (checkPrintBlank().length) process.exitCode = 1;
 /* بصمات الأشكال: رابط الشكل يحمل بصمة محتواه، وإلا بقي المصحَّح في كاش المتصفح/PWA. */
 const { checkFigVersion } = await import('./check-fig-version.mjs');
 if (checkFigVersion().length) process.exitCode = 1;
+/* ترقيم البنود الفرعية: أ…غ بلا سقف، ولا أرقام لاتينية في جدول الغلاف. */
+const { checkLetters } = await import('./check-letters.mjs');
+if (checkLetters().length) process.exitCode = 1;
 
 /* عدد الأوراق المنشورة فعلًا لكل (صف، مادة، فصل) — من القائمة نفسها، لا من ملفات القرص. */
 const man = {};
