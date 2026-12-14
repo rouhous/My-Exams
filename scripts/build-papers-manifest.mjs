@@ -200,6 +200,9 @@ checkPartFigures();
 /* جرد بيانات الورقة: ترقيم المفردات وعدد صفحات الوزارة (لا يفشل البناء). */
 const { checkPaperMeta } = await import('./check-paper-meta.mjs');
 checkPaperMeta();
+/* حارس عرض الرياضيات: √ و∛ و^ إلى عناصر حقيقية. */
+const { checkMathRender } = await import('./check-math-render.mjs');
+checkMathRender();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);

@@ -33,7 +33,35 @@
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   /* تعبير رياضي بين [[ ]] يُطبع بترتيب LTR داخل جملة عربية، فيبقى «(٧-) + ٣» كما كُتب. */
-  function richText(v) { return bdi(esc(v)); }
+  /* رياضيات النص: جذر بخط علوي يمتد فوق المُجذَّر، جذر تكعيبي برقم صغير، وأس مرتفع.
+     تُطبَّق على نص مُهرَّب (بعد esc) فلا تُدخل وسومًا من عند الورقة.
+     «√)» في أوراق الصح والخطأ ليست جذرًا: لا نلمسها. */
+  /* داخل الأقواس: أرقام ورموز، ويُسمح بحروف عربية قصيرة (س، ص، ع) لا بكلمات مثل «عبارة». */
+  function looksLikeRadicand(x) {
+    if (!/[٠-٩0-9]/.test(x)) return false;
+    if (!/^[\s٠-٩0-9٬,.+\-×÷\/^a-zA-Zء-ي]*$/.test(x)) return false;
+    var words = x.split(/[\s+\-×÷\/^,٬]+/).filter(Boolean);
+    return words.every(function (w) { return !/[ء-ي]{3,}/.test(w); });
+  }
+  function radHtml(x, idx) {
+    return '<span class="rad"><span class="radsym">√</span>' + (idx ? '<span class="radidx">' + idx + '</span>' : '') +
+      '<span class="radicand">' + x + '</span></span>';
+  }
+  function mathText(h) {
+    var s = String(h == null ? '' : h);
+    /* جذر تكعيبي بأقواس: ∛(...) */
+    s = s.replace(/∛\s*\(([^()]{1,40})\)/g, function (m, x) { return radHtml(x, '3'); });
+    /* جذر تربيعي بأقواس، فقط إذا كان داخل الأقواس رقمًا/رمزًا رياضيًا */
+    s = s.replace(/√\s*\(([^()]{1,40})\)/g, function (m, x) { return looksLikeRadicand(x) ? radHtml(x, '') : m; });
+    /* بلا أقواس: √ متبوعًا بأرقام متصلة (مع فواصل الآلاف) */
+    s = s.replace(/∛\s*([٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)/g, function (m, x) { return radHtml(x, '3'); });
+    s = s.replace(/√\s*([٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)/g, function (m, x) { return radHtml(x, ''); });
+    /* الأس: ^(...) ثم ^رمز */
+    s = s.replace(/\^\s*\(([^()]{1,20})\)/g, '<sup>$1</sup>');
+    s = s.replace(/\^\s*([٠-٩0-9A-Za-zء-ي]{1,3})/g, '<sup>$1</sup>');
+    return s;
+  }
+  function richText(v) { return mathText(bdi(esc(v))); }
   function bdi(html) {
     return String(html == null ? '' : html).replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '<bdi dir="ltr" style="unicode-bidi:isolate-override">' + x + '</bdi>'; });
   }
@@ -137,7 +165,7 @@
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
-      return bdi(esc(s)).replace(/__([^_]+)__/g, '<u>$1</u>');
+      return mathText(bdi(esc(s)).replace(/__([^_]+)__/g, '<u>$1</u>'));
     }
     function textHtml(t) {
       var h = '<div class="ptext">';

@@ -606,3 +606,9 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 /* ملاحظة صغيرة أسفل المفردة */
 .pitemnote{margin:2px 0 0;font-size:11px;line-height:1.7;color:#6b6b6b}
 @media print{.pitemnote{font-size:9.5px;color:#555}}
+/* الجذر والأس: الخط العلوي يمتد فوق كل المُجذَّر، ورقم الجذر التكعيبي فوق يمين العلامة. */
+.rad{display:inline-flex;align-items:stretch;direction:ltr;vertical-align:middle;position:relative;white-space:nowrap}
+.rad .radsym{font-size:1.15em;line-height:1;align-self:flex-start}
+.rad .radicand{border-top:1.2px solid currentColor;padding:.12em .12em 0;margin-top:.08em;display:inline-block}
+.rad .radidx{position:absolute;top:-.28em;left:-.02em;font-size:.62em;line-height:1}
+.rad sup,.ptext sup,.popt sup,.model sup{font-size:.72em;vertical-align:super;line-height:0}
