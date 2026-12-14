@@ -197,6 +197,9 @@ checkKeyCoverage();
 /* حارس صور الفروع: العارض يرسم f/fc داخل parts، وملفات الصور موجودة. */
 const { checkPartFigures } = await import('./check-part-figures.mjs');
 checkPartFigures();
+/* جرد بيانات الورقة: ترقيم المفردات وعدد صفحات الوزارة (لا يفشل البناء). */
+const { checkPaperMeta } = await import('./check-paper-meta.mjs');
+checkPaperMeta();
 const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
 const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
