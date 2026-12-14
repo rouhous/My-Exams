@@ -1,4 +1,5 @@
 /* g5-social-comp-t1 — training paper in the ministry shape: two named sections, 12 objective at one mark, four essay questions with parts. */
+/* NOTE: trial paper written by us — no ministry original exists for it. Its schematic SVG figures are intentional (our own drawings), not stand-ins for a missing ministry figure. */
 window.PAPERS["g5-social-comp-t1"] = {
  "id": "g5-social-comp-t1",
  "grade": 5,
