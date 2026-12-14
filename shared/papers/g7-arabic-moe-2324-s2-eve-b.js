@@ -18,7 +18,6 @@ window.PAPERS['g7-arabic-moe-2324-s2-eve-b'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
   "pages": 7,
-  pages: 7,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية",

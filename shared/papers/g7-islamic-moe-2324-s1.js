@@ -19,7 +19,6 @@ window.PAPERS['g7-islamic-moe-2324-s1'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
   "pages": 6,
-  pages: 6,
  "sections": [
   {
    "title": "السؤال الأول: المحفوظات والتلاوة (٨ درجات)",

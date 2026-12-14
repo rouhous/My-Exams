@@ -4,7 +4,6 @@
    النصوص والأسئلة والدرجات من الورقة الرسمية ونموذج إجابتها، منقولة كما هي حرفيا. */
 window.PAPERS['g6-arabic-moe-2324-s1-c'] = {
  "id": "g6-arabic-moe-2324-s1-c",
- "pages": 6,
  "grade": 6,
  "gradeAr": "الصف السادس",
  "subject": "اللغة العربية",
@@ -19,6 +18,7 @@ window.PAPERS['g6-arabic-moe-2324-s1-c'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
+  "pages": 6,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية (١٠ درجات)",

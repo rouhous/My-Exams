@@ -18,8 +18,8 @@ window.PAPERS["g10-maths-moe-2526-s1-r2"] = {
  "year": "٢٠٢٥/٢٠٢٦",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
- "pages": 10,
  "totalMarks": 60,
+  "pages": 10,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",

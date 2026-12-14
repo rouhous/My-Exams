@@ -19,7 +19,6 @@ window.PAPERS["g6-science-moe-2324-s1"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
   "pages": 10,
-  pages: 10,
  "sections": [
   {
    "title": "الأسئلة ١ – ٣ (الوحدة الأولى: جسم الإنسان)",

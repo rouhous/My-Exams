@@ -18,8 +18,8 @@ window.PAPERS["g11-math-basic-moe-2526-s1"] = {
  "year": "٢٠٢٥/٢٠٢٦",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
- "pages": 11,
  "totalMarks": 60,
+  "pages": 11,
  "keepOptionOrder": true,
  "coverRows": [
   {

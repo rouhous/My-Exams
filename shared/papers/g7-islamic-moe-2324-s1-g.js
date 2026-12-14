@@ -4,7 +4,6 @@
    الأسئلة والدرجات وأرقام صفحات الكتاب منقولة من الورقة الرسمية ونموذج إجابتها. */
 window.PAPERS['g7-islamic-moe-2324-s1-g'] = {
  "id": "g7-islamic-moe-2324-s1-g",
- "pages": 6,
  "grade": 7,
  "gradeAr": "الصف السابع",
  "subject": "التربية الإسلامية",
@@ -19,6 +18,7 @@ window.PAPERS['g7-islamic-moe-2324-s1-g'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
+  "pages": 6,
  "sections": [
   {
    "title": "السؤال الأول (٨ درجات)",
