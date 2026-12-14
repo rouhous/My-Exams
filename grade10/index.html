@@ -172,7 +172,7 @@ async function prepareOffline(){
  }catch(e){status('Offline download failed: '+e.message)}
 }
 const PREV={A:'units/paper-a-preview.html',B:'units/paper-b-preview.html',C:'units/paper-c-preview.html',D:'units/paper-d-preview.html',E:'units/comprehensive-1-preview.html',F:'units/comprehensive-2-preview.html'};
-const SKMAP={listening:'lst1',vocabulary:'vcb',grammar:'grm',reading1:'rdg1',reading2:'rdg2',writing1:'wrt1',writing2:'wrt2'};
+const SKMAP={listening:'lst1',listening1:'lst1',listening2:'lst2',vocabulary:'vcb',grammar:'grm',reading1:'rdg1',reading2:'rdg2',writing1:'wrt1',writing2:'wrt2'};
 function goPaper(m,sk,pr){const u=PREV[m];if(!u)return false;const q=(pr&&SKMAP[sk])?'?mode=skill&skill='+SKMAP[sk]+'&open=1':'';location.replace(u+q);return true}
 async function init(){
  try{
