@@ -2,73 +2,36 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f4c55">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
-<link rel="icon" href="./favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
-<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة واختبارات وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <title>الصف | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=30">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=1">
-<link rel="stylesheet" href="./shared/learn-path.css?v=2">
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=1">
-<link rel="stylesheet" href="./shared/jahez-grade-preview.css?v=1">
 <link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=16">
+<link rel="stylesheet" href="./shared/learn-path.css?v=2">
 <link rel="stylesheet" href="./shared/site-credit.css?v=1">
+<style>.pv-terms{display:grid;gap:12px;max-width:520px;margin:14px auto 0}.pv-terms .concept-term-big{display:block;background:#fff;border:1px solid #dfe6e6;border-radius:16px;padding:18px 16px;text-decoration:none;color:#0f4c55}.pv-terms .concept-term-big b{display:block;font-size:22px;font-weight:800}.pv-terms .concept-term-big small{display:block;margin-top:6px;color:#5b7271;font-weight:700;font-size:13px}.pv-terms .concept-term-big.pv-soon{background:#f7f4ec;border-style:dashed;color:#7a6a4a}</style>
 </head>
 <body class="om-shell jz" data-back="index.html"><div class="site-credit">إعداد الأستاذ حسام الرواتبي — جميع الحقوق محفوظة ٢٠٢٦ / ٢٠٢٧</div>
-<div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> جاهز للاختبارات</a></div>
-<header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
-<main class="om-content"><div class="c" style="padding:0"><div id="app"><div id="grade-first" style="padding:14px 4px;color:#0f4c55"><div style="display:grid;gap:10px;grid-template-columns:1fr 1fr"><a class="lp-row" id="gt1" href="./index.html" style="display:block;text-align:center;text-decoration:none;padding:16px 10px;background:#fff;border:1px solid #dfe6e6;border-radius:14px;font-weight:800;color:#0f4c55">الفصل الأول</a><a class="lp-row" id="gt2" href="./index.html" style="display:block;text-align:center;text-decoration:none;padding:16px 10px;background:#fff;border:1px solid #dfe6e6;border-radius:14px;font-weight:800;color:#0f4c55">الفصل الثاني</a></div></div></div></div></main><script>(function(){var g=+((new URLSearchParams(location.search)).get("grade"))||0;if(!g)return;var a=document.getElementById("gt1"),b=document.getElementById("gt2");if(a)a.href="./term.html?grade="+g+"&term=1";if(b)b.href="./term.html?grade="+g+"&term=2"})();</script>
+<div class="om-top"><a class="om-brand" href="./index.html">جاهز للاختبارات</a></div>
+<main class="om-content"><div class="c" style="padding:16px 14px 40px">
+  <h1 class="lp-h1" id="gname">الصف</h1>
+  <p class="lp-sub">اختر الفصل الدراسي</p>
+  <div class="pv-terms">
+    <a class="concept-term-big" id="t1" href="#"><b>الفصل الأول</b><small>المواد والوحدات والدروس والاختبارات</small></a>
+    <a class="concept-term-big pv-soon" id="t2" href="#"><b>الفصل الثاني</b><small>قيد الإعداد</small></a>
+  </div>
+</div></main>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
-<script src="./shared/zaw.js?v=3222ae66"></script>
-<script src="./shared/zsubjects.js?v=28f14938"></script>
-<script>function Q(k){return new URLSearchParams(location.search).get(k)||''}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};function trainURL(n,g){if(!/الإنجليزية/.test(n))return '';var M={5:'./grades5-6/index.html',6:'./grades5-6/index.html',7:'./grades7-8/index.html',8:'./grades7-8/index.html',9:'./grade9/index.html',10:'./grade10/index.html',11:'./grade-skills.html?grade=11',12:'./grade12-skills.html'};return M[g]||''}
-var g=+Q('grade');if(!GN[g])location.replace('./index.html');
-
-/* ---------- grades 5 and 6: the ladder starts at the term (صف ← فصل ← مواد ← وحدة ← درس) ---------- */
-function loadScripts(list,done){var i=0;(function next(){if(i>=list.length){done();return}var s=document.createElement('script');s.src=list[i++];s.onload=s.onerror=next;document.head.appendChild(s)})()}
-function ladder(){
- document.body.classList.add('lp');
- document.title=GN[g]+' | جاهز للاختبارات';
- var T1=LP.termTotals(g,'1'),T2=LP.termTotals(g,'2');
- window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});return;
-
- document.body.classList.add('jz-concept-grade');
- document.title=GN[g]+' · '+LP.termName('1')+' | جاهز للاختبارات';
- var header=document.querySelector('.om-top');
- header.className='concept-header';
- header.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a><nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./index.html#grades">الصفوف الدراسية</a></nav><button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';
- document.querySelector('.om-hero').remove();
- window.JahezGradePreview.render({grade:g,gradeName:GN[g],LP:LP});
- return;
-}
-if(g>=5&&g<=12){
- /* the unit data has to be in place before the counts are read: zunits.js?v=88e63d0b announces when its files have run */
- /* Draw once, and only when the grade's unit data is complete. */
- var drawn=false,done=function(){if(drawn)return;drawn=true;ladder();};
- loadScripts(['./shared/papers-index.js?v=46510af4','./shared/learn-path.js?v=5','./shared/jahez-grade-preview.js?v=9'],function(){
-  window.addEventListener('zunits-ready',done);
-  var waited=0;var iv=setInterval(function(){waited+=120;if((typeof ZUNITS!=='undefined'&&ZUNITS&&Object.keys(ZUNITS).length)||waited>20000){clearInterval(iv);done()}},120);
-  window.MX_ZIDX=1;
-  var z=document.createElement('script');z.src='./shared/zunits.js?v=88e63d0b';document.head.appendChild(z);
- });
-}
-else{
-/* ---------- grades 7 to 12: unchanged ---------- */
-document.querySelector('.om-hero h1').textContent=GN[g]||'';document.querySelector('.om-hero p').textContent='اختر المادة';document.title=(GN[g]||'')+' | جاهز للاختبارات';
-var subs=[];if(typeof ZSUBJ!=='undefined'&&ZSUBJ[g])subs=ZSUBJ[g].slice();
-var EXTRA7={};
-(EXTRA7[g]||[]).forEach(function(s){if(subs.indexOf(s)<0&&Array.isArray(window.ZAW)&&window.ZAW.some(function(r){return +r[0]===g&&r[3]===s;}))subs.push(s)});
-if(subs.indexOf('اللغة الإنجليزية')<0)subs.push('اللغة الإنجليزية');
-subs.sort(function(a,b){var ea=/إنجليزية/.test(a)?0:1,eb=/إنجليزية/.test(b)?0:1;return ea-eb||a.localeCompare(b,'ar')});
-document.getElementById('app').innerHTML='<h2>المواد</h2><div class="cg">'+subs.map(function(n){var hp=ZAW.some(function(r){return r[0]===g&&r[3]===n});var lab=trainURL(n,g)?'تدريب · اختبارات سابقة':(hp?'اختبارات سابقة':'دروس ومراجعة');var hd=(typeof ZSUBJ!=='undefined'&&ZSUBJ[g]&&ZSUBJ[g].indexOf(n)>=0);var tu=trainURL(n,g);return '<a class="row live" style="text-decoration:none;color:inherit" href="'+((!hd&&tu)?tu:'./subject.html?grade='+g+'&subject='+encodeURIComponent(n))+'"><div class="ic">▤</div><div><b>'+esc(n)+'</b><small>'+lab+'</small></div></a>'}).join('')+'</div>';
-}
+<script>
+var g=+(new URLSearchParams(location.search).get('grade')||0);var GN={"5":"الصف الخامس","6":"الصف السادس","7":"الصف السابع","8":"الصف الثامن","9":"الصف التاسع","10":"الصف العاشر","11":"الصف الحادي عشر","12":"الصف الثاني عشر"};
+if(GN[g]){document.getElementById('gname').textContent=GN[g];document.title=GN[g]+' | جاهز للاختبارات';}
+document.getElementById('t1').href='./term.html?grade='+g+'&term=1';
+document.getElementById('t2').href='./term.html?grade='+g+'&term=2';
 </script>
 <script src="./shared/jahez-nav.js"></script>
-<script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="./shared/visits-config.js"></script><script src="./shared/visits.js"></script>
 <script src="./shared/site-identity.js?v=1" defer></script>
-</body></html>
+</body>
+</html>

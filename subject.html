@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl">
 <head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script>
 <meta charset="utf-8">
+<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة واختبارات وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
 <meta name="theme-color" content="#0f4c55">
@@ -28,8 +29,8 @@
 <script src="./shared/zsum.js?v=2"></script>
 <script data-zidx="1" src="./shared/zunits.js?v=88e63d0b"></script>
 <script src="./shared/papers-index.js?v=46510af4"></script>
-<script src="./shared/papers-manifest.js?v=107ea920"></script>
-<script src="./shared/papers-list.js?v=034b28a2"></script>
+<script src="./shared/papers-manifest.js?v=4dcb43b4"></script>
+<script src="./shared/papers-list.js?v=4cd2b4b8"></script>
 <script src="./shared/zaw.js?v=3222ae66"></script>
 <script src="./shared/zpast.js?v=909f1224"></script>
 <script src="./shared/subjimg.js?v=1"></script>
@@ -246,4 +247,54 @@ window.addEventListener('load',function(){if(n){try{render()}catch(e){}}});
 <script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="./shared/visits-config.js"></script><script src="./shared/visits.js"></script>
 <script src="./shared/site-identity.js?v=1" defer></script>
+<script>
+(function(){var q=new URLSearchParams(location.search);if(Number(q.get('term'))!==2)return;
+var html='<div style="max-width:560px;margin:24px auto;padding:18px;background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:16px;color:#6d5c37;font-weight:800;text-align:center;line-height:1.9">الفصل الثاني قيد الإعداد<br><span style="font-weight:700;font-size:13px">لا يوجد محتوى منشور في هذا الفصل بعد.</span></div>';
+function show(){var a=document.getElementById('app');if(a&&a.innerHTML.indexOf('قيد الإعداد')<0)a.innerHTML=html;}
+show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);setTimeout(show,1600);setTimeout(show,3000);})();
+</script>
+<script>
+(function(){
+ function build(){
+  var box=document.getElementById('pvquick');
+  if(!box){
+    box=document.createElement('div'); box.id='pvquick';
+    box.setAttribute('style','display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px 10px;background:#f7f4ec;border-bottom:1px solid #e6ddc8');
+    var c=document.querySelector('.c')||document.querySelector('main')||document.body;
+    c.insertBefore(box,c.firstChild);
+  }
+  if(box.dataset.done)return;
+  var q=new URLSearchParams(location.search);
+  var g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1',sec=q.get('sec')||'';
+  if(!g||!sub)return;
+  box.dataset.done='1';
+  var e=encodeURIComponent;
+  var base='./subject.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm)+'&sec=';
+  var ex='./exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
+  var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد',1]];
+  if(sec!=='train')items.push([base+'train','التدريب',0]);
+  if(sec!=='rev')items.push([base+'rev','المراجعة',0]);
+  if(sec!=='papers')items.push([ex,'الاختبارات',0]);
+  box.innerHTML=items.map(function(it){
+    var st='display:inline-block;border-radius:999px;padding:9px 15px;font:800 13px/1.4 system-ui,Tahoma,sans-serif;text-decoration:none;'+(it[2]?'background:#0f6258;color:#fff;border:1px solid #0f6258':'background:#fff;color:#0f4c55;border:1px solid #dfe6e6');
+    return '<a href="'+it[0]+'" style="'+st+'">'+it[1]+'</a>';
+  }).join('');
+ }
+ build();document.addEventListener('DOMContentLoaded',build);setTimeout(build,400);setTimeout(build,1500);
+})();
+</script>
+<script id="pv-exams-redirect">
+(function(){
+ function fix(){
+  var as=document.querySelectorAll('a[href*="sec=papers"]');
+  for(var i=0;i<as.length;i++){
+    var h=as[i].getAttribute('href')||'';
+    var m=h.match(/grade=([^&]*)/),s=h.match(/subject=([^&]*)/),t=h.match(/term=([^&]*)/);
+    if(!m||!s)continue;
+    as[i].setAttribute('href','./exams.html?grade='+m[1]+'&subject='+s[1]+'&term='+(t?t[1]:'1'));
+  }
+ }
+ fix();document.addEventListener('DOMContentLoaded',fix);setTimeout(fix,500);setTimeout(fix,1500);setTimeout(fix,3000);
+})();
+</script>
 </body></html>

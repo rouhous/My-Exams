@@ -16,27 +16,37 @@ export const TYPES = [
   { k: 'rev', ar: 'مراجعة' },
 ];
 
-/* نوع الورقة: من حقل type إن وُجد، وإلا من معرّفها. لا تخمين صامت: ما لا يُعرف يُفشل البناء. */
+/* نوع الورقة: من حقل type المعلن في ملف الورقة فقط. لا استنتاج من الشارة ولا من المعرّف:
+   ما لا يعلن نوعه يُفشل البناء ويُعدّ غير موضوع. */
 export function paperType(id, src) {
-  const declared = (src.match(/"?\btype"?\s*:\s*"([a-z]+)"/) || [])[1];
+  const declared = (src.match(/"?\btype"?\s*:\s*["']([a-z]+)["']/) || [])[1];
   if (declared) return TYPES.some((t) => t.k === declared) ? declared : 'BAD:' + declared;
-  /* النوع من الورقة نفسها أولًا (شارتها)، ثم من معرّفها. لا تخمين من الاسم. */
-  const badge = (src.match(/"?\bbadge"?\s*:\s*"([^"]*)"/) || [])[1] || '';
-  if (/وزاري/.test(badge)) return 'moe';
-  if (/تجريبي|شامل/.test(badge)) return 'trial';
-  if (/قصير/.test(badge)) return 'short';
-  if (/مراجعة/.test(badge)) return 'rev';
-  if (/تدريب/.test(badge)) return 'train';
-  if (/-train|drill|-comp2-t/.test(id)) return 'train';
-  if (/-rev-t/.test(id)) return 'rev';
-  if (/-trial/.test(id)) return 'trial';
-  if (/-comp-t\d+$/.test(id)) return 'trial';
-  if (/-u\d+-short-t|-u\d+-t\d+-s2$/.test(id)) return 'short';
-  if (/-moe-|-isi-|-(?:2526|2425|2324|2223)-s\d|-(?:2526|2425|2324|2223)[a-z]+\d*$/.test(id)) return 'moe';
-  if (/-u\d+-(?:t|s)\d+$|-t\d-u\d+$/.test(id)) {
-    const marks = +((src.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || 0);
-    return marks >= 30 ? 'unit' : 'short';
-  }
+  return 'BAD:undeclared';
+}
+
+/* سنة الاختبار: من المعرّف (2324/2425/2526) أو من حقل year في الورقة. */
+export function paperYear(id, src) {
+  const m = id.match(/-(\d{2})(\d{2})(?=[a-z-]|$)/);
+  if (m && /^2\d$/.test(m[1]) && /^2\d$/.test(m[2])) return m[1] + m[2];
+  const raw = (src.match(/"?\byear"?\s*:\s*["']([^"']+)["']/) || [])[1] || '';
+  const digits = raw.replace(/[\u0660-\u0669]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+  const y = digits.match(/(\d{4})\D+(\d{4})/);
+  return y ? y[1].slice(2) + y[2].slice(2) : '';
+}
+
+const EXCLUDE_OLD_78 = false;
+
+/* قواعد استبعاد المحتوى (بقرار الأستاذ): الورقة تبقى في ملفاتها كاملة،
+   لكنها لا تدخل الشجرة ولا القوائم. */
+export function exclusionReason(p) {
+  const type = p.type || '';
+  const g = Number(p.g);
+  if (g === 9 && p.s === 'اللغة الإنجليزية' && type === 'moe')
+    return 'إنجليزي الصف التاسع: منهج جديد هذا العام، لا اختبارات وزارية سابقة';
+  /* الصفان ٧ و٨: قرار «اختبارات العام الماضي فقط» بانتظار تأكيد الأستاذ.
+     القاعدة مكتوبة وجاهزة: قلب EXCLUDE_OLD_78 إلى true وإعادة البناء تكفي. */
+  if (EXCLUDE_OLD_78 && (g === 7 || g === 8) && type === 'moe' && p.year && p.year !== '2526')
+    return 'الصفان ٧ و٨: اختبارات العام الماضي فقط (٢٠٢٥/٢٠٢٦)، وهذا أقدم';
   return '';
 }
 
@@ -53,6 +63,7 @@ export function readPapers() {
       type: paperType(id, src),
       marks: +((src.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || 0),
       items: (src.match(/"n"\s*:/g) || []).length,
+      year: paperYear(id, src),
       size: src.length,
     };
   });
@@ -111,6 +122,7 @@ export function markLegacy(papers) {
 }
 
 export function checkPapers(tree, papers) {
+  const excluded = [];
   const nodes = new Set();
   for (const gr of tree.grades) for (const su of gr.subjects) for (const te of su.terms) nodes.add(gr.g + '|' + su.s + '|' + te.t);
   const unplaced = [];
@@ -119,10 +131,13 @@ export function checkPapers(tree, papers) {
   const labelCollision = [];
   for (const p of papers) {
     if (p.legacy) continue; /* ملف قديم يعمل برابطه، لكنه خارج الشجرة */
+    const ex = exclusionReason(p);
+    if (ex) { excluded.push({ id: p.id, why: ex }); continue; }
     const key = p.g + '|' + p.s + '|' + p.t;
     if (!p.g || !p.s || !p.t) { unplaced.push({ id: p.id, why: 'لا يعلن الصف أو المادة أو الفصل' }); continue; }
     if (!nodes.has(key)) { unplaced.push({ id: p.id, why: 'عقدة غير موجودة في الشجرة: ' + key }); continue; }
     if (!p.type) { unplaced.push({ id: p.id, why: 'لا يعلن نوعه ولا يُستنتج من معرّفه' }); continue; }
+    if (p.type.startsWith('BAD:undeclared')) { unplaced.push({ id: p.id, why: 'لا يعلن نوعه في ملفه (type)' }); continue; }
     if (p.type.startsWith('BAD:')) { unplaced.push({ id: p.id, why: 'نوع غير معروف: ' + p.type.slice(4) }); continue; }
     const dk = key + '|' + p.type + '|' + p.label;
     if (seen.has(dk)) {
@@ -132,7 +147,7 @@ export function checkPapers(tree, papers) {
       (alias ? duplicated : labelCollision).push({ a, b: p.id, why: alias ? 'مادتان بمعرّفين لنفس المادة (' + slug(a) + '/' + slug(p.id) + ')' : 'الاسم نفسه داخل العقدة نفسها' });
     } else seen.set(dk, p.id);
   }
-  return { placed: papers.length - unplaced.length, unplaced, duplicated, labelCollision };
+  return { placed: papers.length - unplaced.length - excluded.length, unplaced, duplicated, labelCollision, excluded };
 }
 
 const isMain = process.argv[1] && process.argv[1].endsWith('build-site-tree.mjs');
@@ -146,7 +161,8 @@ if (isMain) {
     if (!tree) { console.error('missing ' + TREE + ' — run with --init'); process.exit(1); }
     markLegacy(papers);
     const r = checkPapers(tree, papers);
-    console.log('placed:', r.placed, 'of', papers.length, '| unplaced:', r.unplaced.length, '| duplicate subject slugs:', r.duplicated.length, '| same-name pairs:', r.labelCollision.length);
+    console.log('placed:', r.placed, 'of', papers.length, '| excluded:', r.excluded.length, '| unplaced:', r.unplaced.length, '| duplicate subject slugs:', r.duplicated.length, '| same-name pairs:', r.labelCollision.length);
+    for (const x of r.excluded) console.log('  EXCLUDED', x.id, '-', x.why);
     for (const u of r.unplaced) console.error('  UNPLACED', u.id, '-', u.why);
     for (const d of r.duplicated) console.error('  DUPLICATE', d.a, '<->', d.b, '-', d.why);
     if (r.unplaced.length || r.duplicated.length) process.exit(1);
