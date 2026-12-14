@@ -253,6 +253,36 @@ var html='<div style="max-width:560px;margin:24px auto;padding:18px;background:#
 function show(){var a=document.getElementById('app');if(a&&a.innerHTML.indexOf('قيد الإعداد')<0)a.innerHTML=html;}
 show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);setTimeout(show,1600);setTimeout(show,3000);})();
 </script>
+<script>
+(function(){
+ function build(){
+  var box=document.getElementById('pvquick');
+  if(!box){
+    box=document.createElement('div'); box.id='pvquick';
+    box.setAttribute('style','display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px 10px;background:#f7f4ec;border-bottom:1px solid #e6ddc8');
+    var c=document.querySelector('.c')||document.querySelector('main')||document.body;
+    c.insertBefore(box,c.firstChild);
+  }
+  if(box.dataset.done)return;
+  var q=new URLSearchParams(location.search);
+  var g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1',sec=q.get('sec')||'';
+  if(!g||!sub)return;
+  box.dataset.done='1';
+  var e=encodeURIComponent;
+  var base='/preview/ui-review/subject.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm)+'&sec=';
+  var ex='/preview/ui-review/exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
+  var items=[['/preview/ui-review/term.html?grade='+e(g)+'&term='+e(tm),'← المواد',1]];
+  if(sec!=='train')items.push([base+'train','التدريب',0]);
+  if(sec!=='rev')items.push([base+'rev','المراجعة',0]);
+  if(sec!=='papers')items.push([ex,'الاختبارات',0]);
+  box.innerHTML=items.map(function(it){
+    var st='display:inline-block;border-radius:999px;padding:9px 15px;font:800 13px/1.4 system-ui,Tahoma,sans-serif;text-decoration:none;'+(it[2]?'background:#0f6258;color:#fff;border:1px solid #0f6258':'background:#fff;color:#0f4c55;border:1px solid #dfe6e6');
+    return '<a href="'+it[0]+'" style="'+st+'">'+it[1]+'</a>';
+  }).join('');
+ }
+ build();document.addEventListener('DOMContentLoaded',build);setTimeout(build,400);setTimeout(build,1500);
+})();
+</script>
 <script id="pv-exams-redirect">
 (function(){
  function fix(){
