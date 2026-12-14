@@ -139,6 +139,26 @@
   const requestedUnit = Number(params.get('unit')) || 'ABCD'.indexOf(params.get('model') || '-') + 1;
   if (requestedUnit >= 1 && requestedUnit <= topics.length) $('unit').value = requestedUnit - 1;
   const skills = isUpper ? (track === 'core' ? upperCore : upperElective) : gradeSkills[grade];
+  /* الصفان الخامس والسادس: التدريب معروض بالوحدة ثم بأقسام ورقة الوزارة نفسها،
+     وكل قسم مدخل مستقل (Listening 1، Listening 2، Vocabulary، Grammar، Reading 1،
+     Reading 2، Writing 1، Writing 2) حتى يتدرّب الطالب على مهارة واحدة.
+     القائمة المنسدلة القديمة تبقى كما هي للصفوف الأخرى. */
+  if (grade <= 6) {
+    const panel = document.querySelector('.om-formpanel');
+    if (panel) panel.hidden = true;
+    const host = $('skills');
+    host.className = '';
+    host.innerHTML = topics.map((topic, index) => {
+      const model = 'ABCD'[index];
+      const links = skills.map(([key, title]) =>
+        '<a class="om-card" href="./grades5-6/index.html?grade=' + grade + '&model=' + model + '&skill=' + key + '">' +
+        '<strong>' + title + '</strong><small>تدريب · 5 marks</small></a>').join('');
+      return '<div style="margin:0 0 16px"><h3 style="margin:6px 2px 8px;color:#0f4c55;font-size:1rem">' +
+        'الوحدة ' + ordinals[index] + ' · ' + topic + '</h3><div class="om-skillgrid">' + links + '</div></div>';
+    }).join('');
+    $('gradeContent').hidden = false;
+    return;
+  }
   function showSkills() {
     const unit = Number($('unit').value);
     $('skills').replaceChildren(...skills
