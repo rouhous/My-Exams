@@ -11,6 +11,14 @@ const FIG_REF = /(الشكل\s*\(?\s*[٠-٩0-9]|الشكل\s+(الآتي|الت�
 const TAB_REF = /(الجدول\s*\(?\s*[٠-٩0-9]|الجدول\s+(الآتي|التالي|المجاور|أمامك)|أكمل\s+الجدول|انظر\s+إلى\s+الجدول)/;
 const SCI = /(العلوم|الرياضيات|الفيزياء|الكيمياء|الدراسات|الأحياء|العلوم البيئية)/;
 
+/* رقم الشكل المذكور في النص: «الشكل (٢)» أو «الشكل 2» أو «الصورة ٤» → 2/4 */
+const AR_DIGITS = { '٠': '0', '١': '1', '٢': '2', '٣': '3', '٤': '4', '٥': '5', '٦': '6', '٧': '7', '٨': '8', '٩': '9' };
+const toAscii = (x) => String(x).replace(/[٠-٩]/g, (d) => AR_DIGITS[d]);
+const refNumber = (t) => {
+  const m = /(?:الشكل|الصورة|الخريطة|خريطة|الجدول)\s*\(?\s*([٠-٩0-9]+)/.exec(t);
+  return m ? Number(toAscii(m[1])) : null;
+};
+
 export const loadPapers = (dir = DIR) => {
   const out = [];
   for (const f of fs.readdirSync(dir).filter((x) => /^g\d{1,2}-[a-z0-9]+(?:-[a-z0-9]+)*\.js$/.test(x))) {
@@ -36,16 +44,49 @@ export function checkFigureRefs({ quiet = false, dir = DIR } = {}) {
   for (const { id, P } of papers) {
     let n = 0, figs = 0, flagged = 0;
     const seen = [];
-    const walk = (it, label) => {
+    /* عدّ أشكال الورقة المختلفة وجداولها قبل الفحص. */
+    const paths = new Set();
+    let tabCount = 0;
+    const countAll = (it) => {
+      if (!it) return;
+      if (it.f) paths.add(String(it.f).replace(/^\/?(?:shared\/)?ill\//, 'ill/'));
+      if (Array.isArray(it.rows) && it.rows.length) tabCount++;
+      (it.parts || []).forEach(countAll);
+      (it.subItems || []).forEach(countAll);
+    };
+    for (const s of P.sections || []) for (const it of s.items || []) countAll(it);
+    const figCount = paths.size;
+    /* الشكل يُعدّ موجودًا إذا كان في هذه المفردة أو في أي فرع منها أو في أب أعلى داخل المفردة نفسها:
+       المحرّك يرسم شكل الأب فوق الفروع، فإشارة الفرع إليه ليست نقصًا. وكذلك الجدول (rows/head).
+       والـSVG ملفًا في shared/ill يُعدّ شكلًا كأي صورة (f: 'ill/x.svg'). */
+    const subFlags = (it) => {
+      let fig = !!(it && it.f);
+      let tab = !!(it && Array.isArray(it.rows) && it.rows.length);
+      for (const kid of [].concat(it && it.parts || [], it && it.subItems || [])) {
+        const s = subFlags(kid);
+        fig = fig || s.fig;
+        tab = tab || s.tab;
+      }
+      return { fig, tab };
+    };
+    /* المحرّك يرقّم الأشكال على مستوى الورقة (أول ظهور لكل مسار)، فـ«الشكل (n)» موجود
+       إذا كانت الورقة تحمل n شكلًا مختلفًا على الأقل، حتى لو رُسم في مفردة أخرى.
+       الناقص حقًا: إشارة إلى رقم أكبر من عدد أشكال الورقة، أو جدول ولا جدول في الورقة. */
+    const walk = (it, label, ancFig, ancTab) => {
       if (!it) return;
       if (it.f) figs++;
+      const sub = subFlags(it);
+      const hasFig = ancFig || sub.fig;
+      const hasTable = ancTab || sub.tab;
       const t = txt(it);
-      const hasFig = !!it.f;
-      const hasTable = Array.isArray(it.rows) && it.rows.length;
-      if (FIG_REF.test(t) && !hasFig && !ANSWER_BOX.test(t)) { flagged++; seen.push(`${label}:${t.match(FIG_REF)[0]}`); }
-      else if (TAB_REF.test(t) && !hasTable && !hasFig) { flagged++; seen.push(`${label}:جدول`); }
-      (it.parts || []).forEach((p, i) => walk(p, label + '.' + (i + 1)));
-      (it.subItems || []).forEach((p, i) => walk(p, label + '.' + (i + 1)));
+      if (FIG_REF.test(t) && !hasFig && !ANSWER_BOX.test(t)) {
+        const num = refNumber(t);
+        if (!(num != null && num <= figCount) && !(num == null && figCount > 0)) { flagged++; seen.push(`${label}:${t.match(FIG_REF)[0]}`); }
+      } else if (TAB_REF.test(t) && !hasTable && !hasFig) {
+        const num = refNumber(t);
+        if (!(num != null && num <= tabCount) && !(num == null && tabCount > 0)) { flagged++; seen.push(`${label}:جدول`); }
+      }
+      for (const kid of [].concat(it.parts || [], it.subItems || [])) walk(kid, label + '.' + ((it.parts || []).indexOf(kid) + 1), hasFig, hasTable);
     };
     for (const s of P.sections || []) for (const it of s.items || []) { n++; walk(it, String(it.paperNumber != null ? it.paperNumber : n)); }
     if (flagged) suspects.push({ id, g: P.grade, s: P.subject, n, figs, flagged, seen: seen.slice(0, 4) });
