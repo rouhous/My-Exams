@@ -29,6 +29,7 @@
 <script data-zidx="1" src="./shared/zunits.js"></script>
 <script src="./shared/papers-index.js?v=8"></script>
 <script src="./shared/papers-manifest.js?v=1"></script>
+<script src="./shared/papers-list.js?v=1"></script>
 <script src="./shared/zaw.js?v=2"></script>
 <script src="./shared/zpast.js"></script>
 <script src="./shared/subjimg.js?v=1"></script>
@@ -199,6 +200,11 @@ function sectionHTML(term,sec,cur,paps,en){
   }
   o+='<div class="tree-h" style="grid-column:1/-1">الاختبارات التفاعلية</div>';
   o+=paperRows(units,term,paps,'exams');
+  var PL=(window.PAPERS_LIST&&window.PAPERS_LIST[g]&&window.PAPERS_LIST[g][n]&&window.PAPERS_LIST[g][n][term])||[];
+  PL.forEach(function(pp){
+   if(!pp||!pp.i||paps.indexOf(pp.i)>=0)return;paps.push(pp.i);
+   o+='<a class="row live" data-paper="'+pp.i+'" style="display:none;text-decoration:none;color:inherit" href="./paper.html?paper='+encodeURIComponent(pp.i)+'"><div class="ic">✎</div><div><b>'+esc(pp.t||pp.i)+'</b><small>اختبار تفاعلي · مع نموذج الإجابة</small></div></a>';
+  });
   o+='<p id="pnone" class="lp-note" style="display:none">لا توجد اختبارات تفاعلية منشورة بعد لهذه المادة.</p>';
   o+='<p class="lp-note" style="grid-column:1/-1">كل نسخ الوزارة بالتفصيل (المحافظات والدورات) في <a href="./past-exams.html#p/'+g+'///'+enc+'">أرشيف الاختبارات الوزارية</a>.</p>';
  }
@@ -218,7 +224,7 @@ function mainHTML(term,ready){
 function footHTML(term,sec){
  var a=[];
  var st='style="color:#0f4c55;font-weight:700;text-decoration:none"';
- if(terms.length>1){var other=term==='2'?'1':'2';a.push('<a '+st+' href="'+(sec?secURL(other,sec):homeURL(other))+'">الفصل '+(other==='2'?'الثاني':'الأول')+'</a>')}
+ if(terms.length>1){var other=term==='2'?'1':'2';var opl=(window.PAPERS_LIST&&window.PAPERS_LIST[g]&&window.PAPERS_LIST[g][n]&&window.PAPERS_LIST[g][n][other])||[];if(terms.indexOf(other)>=0||opl.length)a.push('<a '+st+' href="'+(sec?secURL(other,sec):homeURL(other))+'">الفصل '+(other==='2'?'الثاني':'الأول')+'</a>')}
  a.push('<a '+st+' href="./grade.html?grade='+g+'">رجوع إلى مواد الصف</a>');
  return '<p class="lp-note" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">'+a.join('<span aria-hidden="true">·</span>')+'</p>';
 }
