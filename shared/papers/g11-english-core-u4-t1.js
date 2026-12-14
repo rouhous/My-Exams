@@ -755,7 +755,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
    "items": [
     {
      "m": 10,
-     "q": "You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it.\n\nChoose ONE of the following tasks:\n• Formal email: Your school is holding an Innovation Day exhibition. Write a formal email of at least 100 words to your principal asking for space and equipment for your project. Describe the project, explain a problem you had and how you solved it, and say what you need for the day.\n• Informal email: You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Your school is holding an Innovation Day exhibition. Write a formal email of at least 100 words to your principal asking for space and equipment for your project. Describe the project, explain a problem you had and how you solved it, and say what you need for the day.\n• Informal email: You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {
