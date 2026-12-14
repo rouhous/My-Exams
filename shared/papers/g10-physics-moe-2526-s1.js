@@ -15,7 +15,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
- "pages": 14,
+ "pages": 15,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع دعواتنا لكم بالتوفيق والنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g10-2526-s1-679b25b0.pdf",
@@ -146,7 +146,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
      ],
      "a": 0,
      "keyNote": "الرمز ١.",
-     "wide": false
+     "wide": true
     },
     {
      "n": 5,
@@ -195,7 +195,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
        "keyNote": "مفتاح الوزارة: في حالة رسم أي دائرة صحيحة تزيد من شدة التيار في الطريقة الأولى يأخذ الدرجة. ومثال المفتاح: «يمكن حذف مقاومة أو إضافة مقاومة ثالثة في الدائرة على التوالي» — وهذا المثال يصلح للطريقة الثانية لا الأولى."
       }
      ],
-     "wide": false
+     "wide": true
     },
     {
      "n": 6,
@@ -236,7 +236,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
       }
      ],
      "keyNote": "مفتاح الوزارة: لكل ميزة درجة، ولكل تفسير صحيح درجة.",
-     "wide": false
+     "wide": true
     },
     {
      "m": 2,
@@ -382,7 +382,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
        "keyNote": "مفتاح الوزارة: تُقبل أي إجابة من الإجابتين."
       }
      ],
-     "wide": false
+     "wide": true
     },
     {
      "m": 4,
@@ -407,7 +407,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
       }
      ],
      "keyNote": "مفتاح الوزارة: درجة لحساب الاستطالة، ودرجة للتعويض في K، ودرجة لنتاج K، ودرجتان لحساب X ونتائجه.",
-     "wide": false
+     "wide": true
     },
     {
      "m": 1,
@@ -472,7 +472,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
        "keyNote": "مفتاح الوزارة: أي مثال آخر يعطي نفس المعنى."
       }
      ],
-     "wide": false
+     "wide": true
     },
     {
      "m": 1,
@@ -595,7 +595,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
        "keyNote": "⁵₂A"
       }
      ],
-     "wide": false
+     "wide": true
     },
     {
      "m": 3,
@@ -659,7 +659,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
        ]
       }
      ],
-     "wide": false
+     "wide": true
     },
     {
      "m": 1,
@@ -674,7 +674,7 @@ window.PAPERS['g10-physics-moe-2526-s1'] = {
      ],
      "a": 1,
      "keyNote": "لا. مفتاح الوزارة: لأن الأشعة المستخدمة هي جاما مما يعني عدم قدرة الدخان على إيقافها وبالتالي تظل الدائرة مفتوحة.",
-     "wide": false
+     "wide": true
     },
     {
      "m": 1,
