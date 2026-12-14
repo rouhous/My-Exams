@@ -122,7 +122,10 @@
     function figHtml(path, n, cap, w) {
       path = figPath(path);
       var cc = stripFigCap(cap);
-      return '<figure class="pfig"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (parseInt(w, 10) || 340) + 'px;width:100%;height:auto"></span>' +
+      /* الشكل العريض اختياري لكل شكل: يُفعّل فقط إذا طلبه مؤلف الورقة صراحةً (imgWidth ≥ 480 أو wide:true). */
+      var wideW = parseInt(w, 10) || 0;
+      var wide = (w === 'wide');
+      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + '"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (wide ? 620 : (wideW || 340)) + 'px;width:100%;height:auto"></span>' +
         '<figcaption>الشكل (' + toAr(n) + ')' + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
@@ -266,7 +269,7 @@
         body += '<p class="pstem"' + (isLatinText(qt) ? ' dir="ltr"' : '') + '><span class="qno">' + qno + (qno === '' ? '' : ')') + '</span>' + under(qt) + '</p>';
         /* ملاحظة صغيرة أسفل نص المفردة (اختيارية): تُطبع رمادية صغيرة، ولا تُغيّر نص الورقة. */
         if (it.note) body += '<p class="pitemnote">' + esc(it.note) + '</p>';
-        if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.imgWidth); }
+        if (it.f) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth); }
 
         if (kind === 'map') {
           var bx = (it.map && it.map.box) || [0, 0, 100, 100];

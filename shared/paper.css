@@ -121,6 +121,7 @@ body.pp{background:#e8eeec;margin:0}
   .ptab td textarea{resize:none}
   .pfig{break-inside:avoid;margin:5px 0 7px}
   .pfig svg,.pfig img{max-width:240px!important}
+  .pfig.fig-wide svg,.pfig.fig-wide img{max-width:620px!important;width:auto!important;height:auto!important}
   .popt{border:0;background:none;border-radius:0;padding:1px 0}
   .popts{gap:2px}
   .model,.fb{display:none!important}
