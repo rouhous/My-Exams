@@ -26,7 +26,7 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–10)",
-   "instruction": "You are going to hear an interview with an Olympic gold medalist. Task One: Listen, and shade in the bubble next to the correct option.\n(التسجيل الوزاري الأصلي غير مرفوع على الموقع بعد.)",
+   "instruction": "You are going to hear an interview with an Olympic gold medalist. Task One: Listen, and shade in the bubble next to the correct option.",
    "items": [
     {
      "m": 1,
@@ -134,11 +134,15 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
      "a": 0,
      "paperNumber": 10
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g11-english-elective-2425-s1-r2-listening.mp3",
+    "label": "تسجيل الاستماع الرسمي للوزارة"
+   }
   },
   {
    "title": "LISTENING 2 (Items 11–20)",
-   "instruction": "You are going to hear a report about Maple Harvest Festival. Part One: For each item, write a short answer (not more than FOUR WORDS). Part Two: For each item, complete the missing words (not more than three words).\n(التسجيل الوزاري الأصلي غير مرفوع على الموقع بعد.)",
+   "instruction": "You are going to hear a report about Maple Harvest Festival. Part One: For each item, write a short answer (not more than FOUR WORDS). Part Two: For each item, complete the missing words (not more than three words).",
    "items": [
     {
      "m": 1,
@@ -260,7 +264,11 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
      ],
      "paperNumber": 20
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g11-english-elective-2425-s1-r2-listening.mp3",
+    "label": "تسجيل الاستماع الرسمي للوزارة"
+   }
   },
   {
    "title": "READING 1 (Items 1–10)",
@@ -537,7 +545,7 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
    "items": [
     {
      "m": 10,
-     "q": "Write an informative text of at least 100 words. Use ALL the information in the graph/figure.\n\n[الرسم الوزاري — موضعه معلّق حتى يُرفع إلى الموقع.]\n\nYour writing should be clear and well-organised.",
+     "q": "Write an informative text of at least 100 words. Use ALL the information in the graph/figure.\n\nYour writing should be clear and well-organised.",
      "lines": 20,
      "points": [
       {
@@ -560,7 +568,10 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
        "m": 2,
        "t": "Band 2/10: Presents very little relevant information indeed. No use of details and examples. Writing is incoherent and confusing. Extremely limited range of grammar and vocabulary with frequent serious errors."
       }
-     ]
+     ],
+     "f": "shared/img/past/g11-english-elective-2425-s1-r2-w1.png",
+     "fc": "الرسم البياني الوزاري",
+     "imgWidth": 560
     }
    ]
   },
