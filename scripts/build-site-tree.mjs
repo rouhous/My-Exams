@@ -36,11 +36,21 @@ export function paperYear(id, src) {
 
 const EXCLUDE_OLD_78 = false;
 
+/* قائمة الإخفاء بقرار الأستاذ: أوراق تبقى في ملفاتها ولا تظهر في القوائم.
+   في ملف منفصل حتى لا يعيد تشغيلٌ لاحق «استعادة» ورقة مخفيّة بالخطأ. */
+const HIDE_LIST = (() => {
+  try {
+    const j = JSON.parse(fs.readFileSync('scripts/hide-list.json', 'utf8'));
+    return new Map((j.hidden || []).map((x) => [x.id, x.reason || 'مخفيّة بقرار الأستاذ']));
+  } catch (e) { return new Map(); }
+})();
+
 /* قواعد استبعاد المحتوى (بقرار الأستاذ): الورقة تبقى في ملفاتها كاملة،
    لكنها لا تدخل الشجرة ولا القوائم. */
 export function exclusionReason(p) {
   const type = p.type || '';
   const g = Number(p.g);
+  if (HIDE_LIST.has(p.id)) return HIDE_LIST.get(p.id);
   if (g === 9 && p.s === 'اللغة الإنجليزية' && type === 'moe')
     return 'إنجليزي الصف التاسع: منهج جديد هذا العام، لا اختبارات وزارية سابقة';
   /* الصفان ٧ و٨: قرار «اختبارات العام الماضي فقط» بانتظار تأكيد الأستاذ.

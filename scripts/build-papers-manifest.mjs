@@ -172,5 +172,9 @@ const { checkAnswerLeak } = await import('./check-answer-leak.mjs');
 checkAnswerLeak();
 /* بصمات الأشكال: كل شكل يُطلب بنسخة محتواه. */
 await import('./build-fig-versions.mjs');
+/* تحذير فقط: تكرار ورقتين لنفس الصف والمادة والسنة والجلسة. لا يُفشل البناء. */
+const { checkDuplicatePapers } = await import('./check-duplicate-papers.mjs');
+const dupRes = checkDuplicatePapers({ quiet: true });
+if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
