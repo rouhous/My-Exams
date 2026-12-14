@@ -170,5 +170,7 @@ checkPapersIndex();
 /* حارس تسريب الإجابة: يفشل البناء إذا ظهرت إجابة في عرض الطالب. */
 const { checkAnswerLeak } = await import('./check-answer-leak.mjs');
 checkAnswerLeak();
+/* بصمات الأشكال: كل شكل يُطلب بنسخة محتواه. */
+await import('./build-fig-versions.mjs');
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));

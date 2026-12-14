@@ -127,7 +127,10 @@
       /* الشكل العريض اختياري لكل شكل: يُفعّل فقط إذا طلبه مؤلف الورقة صراحةً (imgWidth ≥ 480 أو wide:true). */
       var wideW = parseInt(w, 10) || 0;
       var wide = (w === 'wide');
-      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + '"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (wide ? 620 : (wideW || 340)) + 'px;width:100%;height:auto"></span>' +
+      /* نسخة الشكل من بصمة محتواه (shared/fig-versions.js): الشكل المصحَّح يُجلب فورًا
+         بدل أن يبقى قديمًا في الكاش أربع ساعات. */
+      var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
+      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + '"><span class="svgbox"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (wide ? 620 : (wideW || 340)) + 'px;width:100%;height:auto"></span>' +
         '<figcaption>' + esc(P.figLabel || 'الشكل') + ' (' + toAr(n) + ')' + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
