@@ -37,7 +37,8 @@ function paperLabel(id, src) {
   if (m) return 'الوحدة ' + arDigits(m[1]) + ' · اختبار قصير';
   let t = (src.match(/"?\btitle"?\s*:\s*"([^"]+)"/) || [])[1] || '';
   t = t.replace(/\s+/g, ' ').trim().slice(0, 70);
-  if (t && t.length >= 12 && !/[:：]\s*$/.test(t)) return t;
+  const tbare = t.replace(/[\u064B-\u0652]/g, '');
+  if (t && t.length >= 12 && !/[:：]\s*$/.test(t) && !/^(أولا|ثانيا|ثالثا|رابعا|خامسا|أجب)/.test(tbare)) return t;
   /* اسم من المعرّف حين لا يحمل الملف اسمًا صالحًا */
   const u = id.match(/-u(\d+)-/);
   if (/-comp2-t/.test(id)) return 'اختبار شامل (٢) — تدريب';
