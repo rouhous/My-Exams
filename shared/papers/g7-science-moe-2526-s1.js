@@ -21,7 +21,7 @@ window.PAPERS["g7-science-moe-2526-s1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 7,
+ "pages": 8,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع دعواتنا لكم بالتوفيق والنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g07-2526-s1-a6430da6.pdf",
