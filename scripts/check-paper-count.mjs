@@ -21,7 +21,8 @@ export function checkPaperCount({ quiet = false } = {}) {
   const hasGit = git('git rev-parse --git-dir') != null;
   let prev = null, deleted = [];
   if (hasGit) {
-    const listing = git(`git ls-tree -r --name-only HEAD~1 -- ${DIR}`);
+    /* عدّ غير متداخل: المسار المتداخل shared/papers/shared/papers/... ليس ورقة. */
+    const listing = git(`git ls-tree --name-only HEAD~1 -- ${DIR}`);
     if (listing != null) {
       prev = listing.split('\n').filter((p) => CLEAN.test(p.split('/').pop() || '')).length;
       const diff = git(`git diff --diff-filter=D --name-only HEAD~1 HEAD -- ${DIR}`);
