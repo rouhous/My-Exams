@@ -40,7 +40,13 @@ export function checkPartsAnswers({ quiet = false, dir = DIR } = {}) {
         if ((it.points || []).length)
           warn.push({ id, item: label, kind: 'إجابات على المستوى الأم مع وجود فروع', count: it.points.length });
         const partMarks = sum(parts.map((p) => p.m));
-        const partPointMarks = sum(parts.map((p) => sum((p.points || []).map((x) => x.m))));
+        /* درجة الفرع تأتي من نقاطه، أو من اختياره (o/a) إن لم تكن له نقاط — لا من الاثنين معًا. */
+        const partPointMarks = sum(parts.map((p) => {
+          const pts = sum((p.points || []).map((x) => x.m));
+          if (pts) return pts;
+          const isChoice = p.a != null || (Array.isArray(p.o) && p.o.length);
+          return isChoice ? (+p.m || 0) : 0;
+        }));
         if (Math.abs(partPointMarks - partMarks) > 0.001) {
           const rec = { id, item: label, kind: 'مجموع نقاط الفروع لا يساوي درجة المفردة', parts: partMarks, points: partPointMarks };
           (listed && !listed.has(id) ? hiddenBad : bad).push(rec);

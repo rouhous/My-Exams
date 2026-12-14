@@ -49,6 +49,9 @@ function answerState(it) {
 function branchAnswered(x) {
   if (!x) return false;
   if (x.a != null) return true;
+  /* فرع فيه خيارات (o) أو شرح (e) مُجاب: الدرجة تُحسب من choices + points،
+     وإضافة نقطة له تضاعفها، فلا يُعدّ فارغًا. */
+  if (Array.isArray(x.o) && x.o.length) return true;
   if ((x.points || []).some((p) => p && (p.t || p.m != null))) return true;
   if (x.accept && x.accept.length) return true;
   if (typeof x.e === 'string' && x.e.trim().length > 3) return true;
@@ -73,7 +76,10 @@ export function checkKeyCoverage({ quiet = false, dir = DIR } = {}) {
     if (total && missing) low.push({ id, total, missing, pct: Math.round(((total - missing) / total) * 100) });
   }
   low.sort((a, b) => a.pct - b.pct || b.missing - a.missing);
-  const critical = low.filter((x) => x.pct < 50);
+  /* الورقة المخفيّة لا تُعرض للطالب، فلا تُوقف البناء. */
+  let listed = null;
+  try { const src = fs.readFileSync('shared/papers-list.js', 'utf8'); listed = new Set([...src.matchAll(/"i":"([^"]+)"/g)].map((x) => x[1])); } catch (e) { listed = null; }
+  const critical = low.filter((x) => x.pct < 50 && (!listed || listed.has(x.id)));
   if (!quiet) {
     console.log(`فُحصت ${papers.length} ورقة.`);
     if (!low.length) console.log('✓ تغطية المفتاح ١٠٠٪ في كل الأوراق.');
