@@ -183,6 +183,17 @@ body.pp{background:#e8eeec;margin:0}
   .cover{break-after:page}
 }
 
+/* ===== g5-science-trial1-t1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-science-trial1-t1 .pfig svg[style*="max-width:430px"],body.pid-g5-science-trial1-t1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g5-maths-trial1-t1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-maths-trial1-t1 .pfig svg[style*="max-width:300px"],body.pid-g5-maths-trial1-t1 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g5-maths-trial1-t1 .pfig svg[style*="max-width:360px"],body.pid-g5-maths-trial1-t1 .pfig img[style*="max-width:360px"]{max-width:360px!important}
+}
+
 /* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
 @media print{
   body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}

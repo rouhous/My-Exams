@@ -15,7 +15,7 @@ window.PAPERS["g5-maths-trial1-t1"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 10,
+ "pages": 11,
  "sections": [
   {
    "title": "أولًا: أسئلة متنوعة",
