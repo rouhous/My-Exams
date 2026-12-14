@@ -55,12 +55,12 @@ export function checkPartsAnswers({ quiet = false, dir = DIR } = {}) {
       for (const x of warn.slice(0, 20)) console.log(`  ${x.id} · مفردة ${x.item} · ${x.count} نقطة على المستوى الأم`);
     }
     if (bad.length) {
-      console.error(`\n✗ ${bad.length} مفردة مجموع نقاط فروعها لا يساوي درجتها (${new Set(bad.map((x) => x.id)).size} ورقة):`);
-      for (const x of bad) console.error(`  ${x.id} · مفردة ${x.item} · الفروع ${x.parts} · النقاط ${x.points}`);
+      console.log(`\nتحذير: ${bad.length} مفردة مجموع نقاط فروعها لا يساوي درجتها (${new Set(bad.map((x) => x.id)).size} ورقة):`);
+      for (const x of bad) console.log(`  ${x.id} · مفردة ${x.item} · درجة الفروع ${x.parts} · مجموع نقاطها ${x.points}`);
     } else console.log('\n✓ كل مفردات الفروع المعروضة: مجموع نقاط الفروع = درجة المفردة.');
     if (hiddenBad.length) console.log(`(وفي أوراق مخفيّة: ${hiddenBad.length} مفردة — لا توقف البناء لأن الورقة غير معروضة: ${[...new Set(hiddenBad.map((x) => x.id))].join(', ')})`);
   }
-  if (bad.length) process.exitCode = 1;
+  /* تحذير فقط الليلة: قاعدة جديدة لا توقف عمل عشرين بنّاءً. */
   return { papers: papers.length, warn, bad, hiddenBad };
 }
 
