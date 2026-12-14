@@ -164,5 +164,8 @@ for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (
 }
 
 fs.writeFileSync('shared/papers-list.js', head + 'window.PAPERS_LIST=' + JSON.stringify(list) + ';\n');
+/* حارس: كل ملف ورقة على القرص له مدخل في القائمة، وإلا نفشل بصوت عالٍ بدل فقدان صامت. */
+const { checkPapersIndex } = await import('./check-papers-index.mjs');
+checkPapersIndex();
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
