@@ -21,11 +21,18 @@ export function loadPapers(dir = DIR) {
   return out;
 }
 /* نفس حساب المحرّك: subItems أو parts تُجمع درجاتها، وإلا m، وإلا درجة واحدة. */
+const isAppendixFig = (it) => {
+  if (!it || !it.f || it.o) return false;
+  if ((it.parts && it.parts.length) || (it.subItems && it.subItems.length)) return false;
+  if (it.rows && it.rows.length) return false;
+  return it.kind === 'table' || /ملحق|مرفق/.test(String(it.q || ''));
+};
 const itemMarks = (it) => {
   if (!it) return 1;
   const ps = it.subItems && it.subItems.length ? it.subItems : (it.parts && it.parts.length ? it.parts : null);
   if (ps) return ps.reduce((a, p) => a + (+p.m || 0), 0);
-  return it.m != null ? +it.m : 1;
+  if (it.m != null) return +it.m;
+  return isAppendixFig(it) ? 0 : 1;
 };
 
 export function checkMarks({ quiet = false, dir = DIR } = {}) {

@@ -159,7 +159,19 @@
         '<span class="palab">' + esc(label) + '</span>' +
         (note ? '<span class="panote">' + esc(note) + '</span>' : '') + '</div>';
     }
-    function marks(it) { var ps = it.subItems || it.parts; return ps ? ps.reduce(function (a, p) { return a + p.m; }, 0) : (it.m || 1); }
+    /* شكل ملحق (جدول دوري، ملحق قوانين) ليس سؤالًا: لا درجة له، فلا يُحسب في المجموع. */
+    function isAppendixFig(it) {
+      if (!it || !it.f || it.o) return false;
+      if ((it.parts && it.parts.length) || (it.subItems && it.subItems.length)) return false;
+      if (it.rows && it.rows.length) return false;
+      return it.kind === 'table' || /ملحق|مرفق/.test(String(it.q || ''));
+    }
+    function marks(it) {
+      var ps = it.subItems || it.parts;
+      if (ps) return ps.reduce(function (a, p) { return a + (+p.m || 0); }, 0);
+      if (it.m != null) return +it.m;
+      return isAppendixFig(it) ? 0 : 1;
+    }
     function areaHtml(k, lines) {
       var n = Math.max(2, lines);
       return '<div class="wr"><div class="rules"></div><textarea data-area="' + k + '" rows="' + n + '" style="height:' + (n * 30 + 4) + 'px" placeholder="اكتب إجابتك هنا"></textarea></div>';
@@ -258,7 +270,7 @@
         var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows ? 'table' : 'written')));
         if (tmSec) teacherMarks += m; else total += m;
         var rec = { key: key, kind: kind, m: m, cap: it.cap, a: it.a, accept: it.accept, si: si, points: [] };
-        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk"><b>[' + numText(it.q, m) + ']</b><span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
+        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk">' + (m > 0 ? '<b>[' + numText(it.q, m) + ']</b>' : '') + '<span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
         if (isLatinText(qt)) {
           /* لا نكرّر رقم السؤال إذا كان مكتوبًا في نص السؤال نفسه */
