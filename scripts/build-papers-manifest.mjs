@@ -199,3 +199,8 @@ const dupRes = checkDuplicatePapers({ quiet: true });
 if (dupRes.groups) console.log(`تحذير: ${dupRes.groups} مجموعة تكرار محتملة (${dupRes.dup.reduce((a, [, v]) => a + v.length, 0)} ورقة) — node scripts/check-duplicate-papers.mjs`);
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
+
+/* كسر الكاش: نختم الفهارس ببصمة محتواها ثم نتحقق أن كل صفحة تطلب النسخة الحالية. */
+await import('./stamp-indexes.mjs');
+const { checkCacheBust } = await import('./check-cache-bust.mjs');
+checkCacheBust();
