@@ -14,7 +14,7 @@ window.PAPERS["g11-math-basic-u4-t1"] = {
  "totalMarks": 30,
  "timeMinutes": 60,
  "timeAr": "ساعة واحدة",
- "pages": 4,
+ "pages": 5,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",
@@ -153,7 +153,9 @@ window.PAPERS["g11-math-basic-u4-t1"] = {
        "m": 2,
        "t": "الوسط = [[190 ÷ 10 = 19]]."
       }
-     ]
+     ],
+     "f": "shared/ill/g11-math-basic-u4-t1-q09.svg",
+     "fc": "جدول فئات بمراكزها وتكراراتها"
     },
     {
      "m": 1,

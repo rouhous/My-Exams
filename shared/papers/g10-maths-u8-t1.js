@@ -13,7 +13,7 @@ window.PAPERS["g10-maths-u8-t1"] = {
  "totalMarks": 30,
  "timeMinutes": 60,
  "timeAr": "ساعة واحدة",
- "pages": 4,
+ "pages": 5,
  "sections": [
   {
    "title": "أولاً: أسئلة متنوعة",
@@ -177,7 +177,9 @@ window.PAPERS["g10-maths-u8-t1"] = {
        "m": 1,
        "t": "الأزواج: (٠، ١) و(١، ٣) و(٢، ٥)"
       }
-     ]
+     ],
+     "f": "shared/ill/g10-maths-u8-t1-q12.svg",
+     "fc": "جدول المدخلات والمخرجات"
     },
     {
      "m": 1,
