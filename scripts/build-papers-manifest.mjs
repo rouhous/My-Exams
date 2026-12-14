@@ -201,6 +201,7 @@ console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Obj
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
 
 /* كسر الكاش: نختم الفهارس ببصمة محتواها ثم نتحقق أن كل صفحة تطلب النسخة الحالية. */
-await import('./stamp-indexes.mjs');
+const { stampAll } = await import('./stamp-indexes.mjs');
+stampAll();
 const { checkCacheBust } = await import('./check-cache-bust.mjs');
 checkCacheBust();

@@ -1,73 +1,58 @@
-/* حارس كسر الكاش: الملفات المولَّدة تُخدَم من الحافة بـ cache-control: public, max-age=14400،
-   فأي صفحة تطلبها بلا ?v=<بصمة المحتوى> تعرض نسخة قديمة للطالب أربع ساعات.
-   يفحص: (١) كل إشارة إلى فهرس مولَّد تحمل ?v= وبصمة مطابقة لمحتواه الآن،
-          (٢) كل fetch لملف بيانات محلي يستخدم cache:'no-store' أو ?v=.
+/* حارس كسر الكاش: كل ملف مشترك (shared/*.js و shared/*.css) تُخدَم من الحافة بـ
+   cache-control: public, max-age=14400، فأي صفحة تطلبها بلا ?v=<بصمة المحتوى> تعرض نسخة
+   قديمة للطالب أربع ساعات. يفحص أيضًا كل fetch لملف بيانات محلي: لازم no-store أو ?v=.
    يفشل البناء ويطبع كل موضع مخالف.
      node scripts/check-cache-bust.mjs */
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
+import { sharedHashes } from './stamp-indexes.mjs';
 
-const INDEXES = [
-  'shared/papers-list.js', 'shared/papers-manifest.js', 'shared/papers-index.js',
-  'shared/past-interactive.js', 'shared/zunits.js', 'shared/zsubjects.js',
-  'shared/zaw.js', 'shared/zpast.js', 'shared/mistakes-index.js',
-];
-
-function md5(f) {
-  return crypto.createHash('md5').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
-}
-
-function walk(dir, out = []) {
+function walkHtml(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.name === '.git' || e.name === 'node_modules') continue;
     const p = path.join(dir, e.name);
-    if (e.isDirectory()) walk(p, out);
+    if (e.isDirectory()) walkHtml(p, out);
     else if (e.name.endsWith('.html')) out.push(p);
   }
   return out;
 }
 
 export function checkCacheBust({ quiet = false } = {}) {
-  const hash = {};
-  for (const f of INDEXES) if (fs.existsSync(f)) hash[path.basename(f)] = md5(f);
+  const hash = sharedHashes();
   const bad = [];
   let refs = 0;
-  for (const file of walk('.')) {
-    const lines = fs.readFileSync(file, 'utf8').split('\n');
-    lines.forEach((line, i) => {
-      for (const [name, h] of Object.entries(hash)) {
-        /* إشارة تحميل: src= أو href= */
-        const attr = new RegExp('(?:src|href)="[^"]*' + name.replace(/\./g, '\\.') + '([^"]*)"', 'g');
-        let m;
-        while ((m = attr.exec(line))) {
+  for (const file of walkHtml('.')) {
+    fs.readFileSync(file, 'utf8').split('\n').forEach((line, i) => {
+      const urls = [];
+      const attr = /(?:src|href)="([^"]*)"/g;
+      let m;
+      while ((m = attr.exec(line))) urls.push({ url: m[1], kind: 'attr' });
+      const fet = /fetch\(\s*'([^']*)'\s*(,\s*\{[^}]*\})?/g;
+      while ((m = fet.exec(line))) urls.push({ url: m[1], kind: 'fetch', opts: m[2] || '' });
+      for (const u of urls) {
+        const shared = /^(?:.*\/)?shared\/([^/?#]+)(.*)$/.exec(u.url);
+        if (shared && hash[shared[1]]) {
           refs++;
-          const q = m[1];
-          const v = /[?&]v=([0-9a-f]+)/.exec(q);
-          if (!v) bad.push({ file, line: i + 1, what: name, why: 'بلا ?v=' });
-          else if (v[1] !== h) bad.push({ file, line: i + 1, what: name, why: `بصمة قديمة ${v[1]} بدل ${h}` });
+          const v = /[?&]v=([0-9a-zA-Z.]+)/.exec(shared[2] || '');
+          if (!v) bad.push({ file, line: i + 1, what: u.url, why: 'بلا ?v=' });
+          else if (v[1] !== hash[shared[1]]) bad.push({ file, line: i + 1, what: u.url, why: `بصمة قديمة ${v[1]} بدل ${hash[shared[1]]}` });
+          continue;
         }
-      }
-      /* fetch لملف بيانات محلي */
-      const fet = /fetch\(\s*'\.\/(?:shared|data)\/[^']+'\s*(,\s*\{[^}]*\})?/g;
-      let f;
-      while ((f = fet.exec(line))) {
-        refs++;
-        const opts = f[1] || '';
-        const url = /'([^']+)'/.exec(f[0])[1];
-        if (!/[?&]v=/.test(url) && !/no-store/.test(opts)) {
-          bad.push({ file, line: i + 1, what: url, why: "fetch بلا ?v= ولا cache:'no-store'" });
+        if (u.kind === 'fetch' && /^\.?\/(shared|data)\//.test(u.url)) {
+          refs++;
+          if (!/[?&]v=/.test(u.url) && !/no-store/.test(u.opts)) bad.push({ file, line: i + 1, what: u.url, why: "fetch بلا ?v= ولا cache:'no-store'" });
         }
       }
     });
   }
   if (bad.length) {
     console.error(`✗ كسر الكاش: ${bad.length} موضعًا يعرض نسخة قديمة للطالب:`);
-    for (const b of bad) console.error(`  ${b.file}:${b.line} · ${b.what} · ${b.why}`);
+    for (const b of bad.slice(0, 60)) console.error(`  ${b.file}:${b.line} · ${b.what} · ${b.why}`);
+    if (bad.length > 60) console.error(`  … و${bad.length - 60} غيرها`);
     console.error('  أصلح الموضع، ثم node scripts/stamp-indexes.mjs');
     throw new Error('cache-bust');
   }
-  if (!quiet) console.log(`✓ كسر الكاش: ${refs} إشارة إلى ملفات مولَّدة، كلها ببصمة محتواها الحالية.`);
+  if (!quiet) console.log(`✓ كسر الكاش: ${refs} إشارة إلى ملفات مشتركة، كلها ببصمة محتواها الحالية (${Object.keys(hash).length} ملفًا).`);
   return { bad, refs };
 }
 
