@@ -53,6 +53,9 @@
   var sc = document.createElement('script');
   /* كل تحميل يحمل بصمة وقت: تصحيح ورقة يجب أن يصل فورًا، لا بعد انتهاء مدة التخزين المؤقت. */
   sc.src = './shared/' + (isDraft ? 'papers-draft/' : 'papers/') + pid + '.js?v=' + Date.now();
+  sc.onerror = function () {
+    fail('تعذّر تحميل هذا الاختبار الآن. أعد تحميل الصفحة بعد قليل.');
+  };
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
@@ -134,7 +137,9 @@
     function textHtml(t) {
       var h = '<div class="ptext">';
       if (t.title) h += '<h3 class="ptt">' + esc(t.title) + '</h3>';
-      (t.body || []).forEach(function (p) {
+      /* body مصفوفة سطور؛ نقبل نصًّا واحدًا أيضًا بدل أن تفشل الورقة كلها بصفحة فارغة. */
+      var tbody = typeof t.body === 'string' ? [t.body] : (t.body || []);
+      tbody.forEach(function (p) {
         if (Array.isArray(p)) h += '<p class="pverse"><span>' + under(p[0]) + '</span><span>' + under(p[1]) + '</span></p>';
         else h += '<p class="ppara">' + under(p) + '</p>';
       });
