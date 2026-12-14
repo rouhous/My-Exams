@@ -173,14 +173,14 @@
       if (!pts || !pts.length) return '';
       pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
       return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>' + pointLis(pts, key) +
-        '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li></ul></div>';
+        '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
     }
     function modelHtmlParts(key, m, parts, it) {
       var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>';
       parts.forEach(function (p, pi) {
         h += '<li class="ph">' + esc(p.t) + '</li>' + pointLis(p.points || [], key + '.q' + pi);
       });
-      h += '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li></ul></div>';
+      h += '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
       return h;
     }
 
