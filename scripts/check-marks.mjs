@@ -55,8 +55,16 @@ export function checkMarks({ quiet = false, dir = DIR } = {}) {
     });
     const total = P.totalMarks != null ? +P.totalMarks : null;
     /* الغلاف يطبع total + teacherMarks، فالمقارنة مع مجموعهما. */
-    if (total != null && total !== allItems + teacherSum)
-      problems.push({ sec: 0, kind: 'المجموع الكلي لا يساوي مجموع المفردات' + (teacherSum ? ' (+ قسم المعلم)' : ''), declared: total, items: allItems + teacherSum });
+    /* مجموع الأقسام كما يطبعه الغلاف (كل قسم من مفرداته) يجب أن يساوي المجموع المعلن. */
+    const sectionsSum = allItems;
+    if (total != null && total !== sectionsSum + teacherSum)
+      problems.push({
+        sec: 0,
+        kind: 'المجموع المعلن لا يساوي مجموع الأقسام' + (teacherSum ? ' (+ قسم المعلم)' : ''),
+        declared: total,
+        items: sectionsSum + teacherSum,
+        detail: (P.sections || []).filter((x) => (x.items || []).length).map((x, i) => 'ق' + (i + 1) + '=' + (x.items || []).reduce((a, it) => a + itemMarks(it), 0)).join(' + '),
+      });
     if (declaredTotal && declaredTotal !== allItems)
       problems.push({ sec: 0, kind: 'مجموع الأقسام المخزَّنة لا يساوي مجموع المفردات', declared: declaredTotal, items: allItems });
     if (problems.length) bad.push({ id, problems });
@@ -68,7 +76,7 @@ export function checkMarks({ quiet = false, dir = DIR } = {}) {
       console.error(`\n✗ ${bad.length} ورقة فيها خلل في حساب الدرجات. هذه قائمة أوراق قائمة تحتاج تصحيح مالكها، وليست بسبب تعديلك الحالي:`);
       for (const { id, problems } of bad) {
         console.error(`\n${id}`);
-        for (const p of problems) console.error(`  ${p.sec ? 'قسم ' + p.sec : 'الإجمالي'} · ${p.kind} · المخزَّن ${p.declared} · المفردات ${p.items}`);
+        for (const p of problems) console.error(`  ${p.sec ? 'قسم ' + p.sec : 'الإجمالي'} · ${p.kind} · المعلن ${p.declared} · المحسوب ${p.items}` + (p.detail ? ` · (${p.detail})` : ''));
         if (problems.some((p) => p.kind.startsWith('المجموع'))) {
           const items = (bad.find((b) => b.id === id) || {}).items;
           console.error('  السبب الغالب: مفردات بلا حقل m، فتُطبع [١] لكل واحدة.');
