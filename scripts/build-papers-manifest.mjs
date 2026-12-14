@@ -9,6 +9,8 @@ import path from 'node:path';
 function arDigits(x) { return String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]); }
 function paperLabel(id, src) {
   const AR = { a: 'أ', b: 'ب', c: 'ج', d: 'د', e: 'هـ', f: 'و', g: 'ز' };
+  const own = (src.match(/"?\bpaperLabel"?\s*:\s*"([^"]+)"/) || [])[1];
+  if (own) return own.replace(/\s+/g, ' ').trim();
   const ROUNDS = { '': 'الدور الأول', m: 'الفترة الصباحية', e: 'الفترة المسائية', r1: 'الدور الأول', r2: 'الدور الثاني',
     r1m: 'الدور الأول · مسائية', r2m: 'الدور الثاني · مسائية', r1b: 'الدور الأول (ب)', r2b: 'الدور الثاني (ب)',
     r2c: 'الدور الثاني (ج)', eve: 'الفترة المسائية', dh: 'الفترة الصباحية', sh1: 'الدور الأول' };
@@ -59,7 +61,7 @@ for (const f of files) {
   const t = (s.match(/"?\bterm"?\s*:\s*(\d+)/) || [])[1];
   if (!g || !sub || !t) continue;
   const id = f.replace(/\.js$/, '');
-  let title = paperLabel(id, s);
+  let title = paperLabel(id, s).replace(/([\u0660-\u0669\d]{4}\/[\u0660-\u0669\d]{4})/g, '\u2066$1\u2069');
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
