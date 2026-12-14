@@ -6,21 +6,21 @@ function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cl
 function link(href,cls,txt){var n=el('a',cls,txt);n.href=href;return n;}
 function loadScript(src){return new Promise(function(resolve,reject){var s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=function(){reject(new Error('تعذر تحميل قائمة الاختبارات'));};document.head.appendChild(s);});}
 function readData(){return fetch(TREE_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw Error('تعذر تحميل شجرة الموقع');return r.json();}).then(function(t){TREE=t;(t.types||[]).forEach(function(x){TYPES[x.k]=x.ar;});return loadScript(LIST_URL);}).then(function(){PAPERS=window.PAPERS_LIST||{};});}
-function collect(){var seen=Object.create(null),duplicates=[],invalid=[],orphans=[],count=0;
- (TREE.grades||[]).forEach(function(g){(g.subjects||[]).forEach(function(s){(s.terms||[]).forEach(function(tm){var arr=((((PAPERS[String(g.g)]||{})[s.s]||{})[String(tm.t)])||[]);arr.forEach(function(p){if(!p||!p.i)return;if(seen[p.i]){duplicates.push(p.i);return;}seen[p.i]=1;if(!Object.prototype.hasOwnProperty.call(TYPES,p.ty))invalid.push(p.i);ALL.push({grade:g.g,gradeName:g.ar,subject:s.s,term:tm.t,paper:p});count++;});});});});
- Object.keys(PAPERS).forEach(function(g){Object.keys(PAPERS[g]||{}).forEach(function(s){Object.keys(PAPERS[g][s]||{}).forEach(function(t){(PAPERS[g][s][t]||[]).forEach(function(p){if(p&&p.i&&!seen[p.i])orphans.push(p.i);});});});});
- return {count:count,duplicates:duplicates,invalid:invalid,orphans:orphans};
+function collect(){var seen=Object.create(null),duplicates=[],invalid=[],orphans=[],count=0,listCount=0,malformed=0,treeKeys=Object.create(null);
+ (TREE.grades||[]).forEach(function(g){(g.subjects||[]).forEach(function(sub){(sub.terms||[]).forEach(function(tm){treeKeys[String(g.g)+'||'+sub.s+'||'+String(tm.t)]=true;});});});
+ Object.keys(PAPERS).forEach(function(g){Object.keys(PAPERS[g]||{}).forEach(function(sub){Object.keys(PAPERS[g][sub]||{}).forEach(function(tm){var arr=PAPERS[g][sub][tm];if(!Array.isArray(arr))return;arr.forEach(function(p){listCount++;if(!p||typeof p.i!=='string'||!p.i){malformed++;return;}if(seen[p.i]){duplicates.push(p.i);return;}seen[p.i]=1;if(!treeKeys[String(g)+'||'+sub+'||'+String(tm)]){orphans.push(p.i);return;}var grade=(TREE.grades||[]).find(function(x){return String(x.g)===String(g);});if(!grade){orphans.push(p.i);return;}if(!Object.prototype.hasOwnProperty.call(TYPES,p.ty))invalid.push(p.i);ALL.push({grade:Number(g),gradeName:grade.ar,subject:sub,term:String(tm),paper:p});count++;});});});});
+ return {count:count,listCount:listCount,duplicates:duplicates,invalid:invalid,orphans:orphans,malformed:malformed,match:count===listCount&&duplicates.length===0&&orphans.length===0&&malformed===0};
 }
 function renderHome(audit){var host=document.getElementById('jahez-tree-home');if(!host)return;host.innerHTML='';host.className='et-home-grade-grid';
  (TREE.grades||[]).forEach(function(g){var n=link('./grade.html?grade='+encodeURIComponent(g.g),'et-home-grade');n.appendChild(el('b',null,String(g.g).padStart(2,'0')));n.appendChild(el('span',null,g.ar));n.appendChild(el('small',null,(g.subjects||[]).length+' مواد مسجلة في الشجرة'));host.appendChild(n);});
- var counter=document.getElementById('jahez-total-count');if(counter)counter.textContent=String(audit.count);
- var note=document.getElementById('jahez-data-status');if(note){note.textContent='عدد الاختبارات المقروءة من الشجرة والقائمة: '+audit.count+'.';}
+ var counter=document.getElementById('jahez-total-count');if(counter)counter.textContent=String(audit.listCount);
+ var note=document.getElementById('jahez-data-status');if(note){note.textContent='اختبارات القائمة: '+audit.listCount+'؛ البطاقات المرتبطة بالشجرة: '+audit.count+'؛ '+(audit.match?'العددان متطابقان.':'يوجد اختلاف في البيانات ويظهر تنبيه التدقيق في صفحات الصفوف.');}
 }
 function renderGrade(audit){var root=document.getElementById('jahez-grade-app');if(!root)return;
  var q=new URLSearchParams(location.search),num=Number(q.get('grade')),g=(TREE.grades||[]).find(function(x){return Number(x.g)===num;});
  root.innerHTML='';if(!g){root.appendChild(el('div','et-empty','لم يُعثر على هذا الصف في شجرة الموقع.'));return;}
  var page=el('div','et-page'),crumb=el('nav','et-breadcrumb');crumb.setAttribute('aria-label','مسار التنقل');crumb.appendChild(link('./index.html','', 'الرئيسية'));crumb.appendChild(el('span',null,'←'));crumb.appendChild(el('span',null,g.ar));page.appendChild(crumb);
- var hero=el('header','et-hero');hero.appendChild(el('h1',null,g.ar));hero.appendChild(el('p',null,'اختر المادة والفصل من أدوات التصفية، أو استعرض الاختبارات المتاحة في هذه الصفحة.'));var stats=el('div','et-stats');var gradePapers=ALL.filter(function(x){return Number(x.grade)===num;});stats.appendChild(stat(gradePapers.length,'اختبارًا في هذا الصف'));stats.appendChild(stat((g.subjects||[]).length,'مادة في الشجرة'));stats.appendChild(stat(audit.count,'اختبارًا في الموقع'));hero.appendChild(stats);page.appendChild(hero);
+ var hero=el('header','et-hero');hero.appendChild(el('h1',null,g.ar));hero.appendChild(el('p',null,'اختر المادة والفصل من أدوات التصفية، أو استعرض الاختبارات المتاحة في هذه الصفحة.'));var stats=el('div','et-stats');var gradePapers=ALL.filter(function(x){return Number(x.grade)===num;});stats.appendChild(stat(gradePapers.length,'اختبارًا في هذا الصف'));stats.appendChild(stat((g.subjects||[]).length,'مادة في الشجرة'));stats.appendChild(stat(audit.listCount,'اختبارًا في قائمة الموقع'));hero.appendChild(stats);page.appendChild(hero);
  var filters=el('section','et-filters');filters.setAttribute('aria-label','تصفية الاختبارات');
  var subject=selectField('المادة','كل المواد'),term=selectField('الفصل','كل الفصول'),type=selectField('نوع الاختبار','كل الأنواع');
  (g.subjects||[]).forEach(function(s){addOption(subject.select,s.s,s.s);});
@@ -37,12 +37,12 @@ function renderGrade(audit){var root=document.getElementById('jahez-grade-app');
  results.appendChild(box);
  });});
  if(!visibleNodes)results.appendChild(el('div','et-empty','لا توجد عقد مطابقة للتصفية المحددة في شجرة هذا الصف.'));
- resultCount.textContent='يعرض '+shown+' من '+gradePapers.length+' اختبارًا في الصف';
+ resultCount.textContent='البطاقات المعروضة الآن: '+shown+'؛ إجمالي بطاقات الصف: '+gradePapers.length+'؛ إجمالي القائمة: '+audit.listCount;
  }
  subject.select.addEventListener('change',function(){term.select.value='';draw();});
  term.select.addEventListener('change',draw);type.select.addEventListener('change',draw);draw();
  if(!(g.subjects||[]).length)results.appendChild(el('div','et-empty','لا توجد مواد مسجلة لهذا الصف في شجرة الموقع.'));
- if(audit.duplicates.length||audit.invalid.length||audit.orphans.length){var warn=el('div','et-warning','تنبيه تدقيق البيانات: '+audit.duplicates.length+' معرّف مكرر، '+audit.invalid.length+' نوع غير معرّف، '+audit.orphans.length+' اختبار خارج عقد الشجرة.');page.insertBefore(warn,filters);}
+ if(!audit.match||audit.invalid.length){var warn=el('div','et-warning','فشل مطابقة بيانات الاختبارات: القائمة تضم '+audit.listCount+' اختبارًا، والبطاقات المرتبطة بالشجرة '+audit.count+'. المعرّفات المكررة: '+audit.duplicates.length+'؛ الاختبارات خارج الشجرة: '+audit.orphans.length+'؛ السجلات بلا معرّف: '+audit.malformed+'؛ الأنواع غير المعروفة: '+audit.invalid.length+'. لم تُحذف السجلات لإخفاء الاختلاف.');page.insertBefore(warn,filters);}
  root.appendChild(page);
 }
 function stat(value,label){var n=el('div','et-stat');n.appendChild(el('b',null,String(value)));n.appendChild(document.createTextNode(label));return n;}
