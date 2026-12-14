@@ -27,18 +27,29 @@ function countFromSource(src) {
   const id = Object.keys(win.PAPERS)[0];
   const P = win.PAPERS[id];
   if (!P) return null;
-  let total = 0;
-  let notes = 0;
-  const sig = [];
-  const walk = (it) => {
-    if (!it) return;
-    const kids = (it.subItems && it.subItems.length) ? it.subItems : ((it.parts && it.parts.length) ? it.parts : null);
-    if (kids) { kids.forEach((p) => { total++; if (answered(p)) total += 0; }); kids.forEach(walk); }
-    else if (answered(it)) { total++; sig.push(String(it.a)); }
-    if (typeof it.keyNote === 'string' && it.keyNote.trim().length > 3) notes++;
+  /* المقارنة على مستوى المفردة لا الفرع: إعادة هيكلة مفردة (نقاط ← بنود فرعية أو جدول)
+     ليست تراجعًا ما دامت المفردة ما زالت مُجابة. التراجع = مفردة كانت مُجابة وصارت فارغة. */
+  const items = {};
+  let n = 0;
+  const answeredIn = (it) => {
+    let c = 0;
+    const walk = (x) => {
+      if (!x) return;
+      const kids = (x.subItems && x.subItems.length) ? x.subItems : ((x.parts && x.parts.length) ? x.parts : null);
+      if (kids) kids.forEach(walk);
+      else if (answered(x)) c++;
+    };
+    walk(it);
+    return c;
   };
-  for (const s of P.sections || []) for (const it of s.items || []) walk(it);
-  return { answered: total, notes, sig: sig.join(',') };
+  for (const s of P.sections || []) {
+    for (const it of s.items || []) {
+      n++;
+      const k = it.paperNumber != null ? 'p' + it.paperNumber : 'i' + n;
+      items[k] = { ans: answeredIn(it), note: (typeof it.keyNote === 'string' && it.keyNote.trim().length > 3) ? 1 : 0 };
+    }
+  }
+  return { items };
 }
 
 const git = (cmd) => { try { return execSync(cmd, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); } catch (e) { return null; } };
@@ -58,19 +69,30 @@ export function checkKeyRegression({ quiet = false } = {}) {
       const a = countFromSource(before);
       const b = countFromSource(now);
       if (!a || !b) continue;
-      if (b.answered < a.answered || b.notes < a.notes) {
-        bad.push({ id, visible: !listed || listed.has(id), was: a, now: b });
-      } else if (a.sig !== b.sig) {
-        changedAnswers.push({ id, visible: !listed || listed.has(id) });
+      const lostAns = [];
+      const lostNote = [];
+      const changed = [];
+      for (const k of Object.keys(a.items)) {
+        const before = a.items[k];
+        const after = b.items[k];
+        if (!after) continue;
+        if (before.ans > 0 && after.ans === 0) lostAns.push(k);
+        else if (before.ans !== after.ans) changed.push(k);
+        if (before.note > after.note) lostNote.push(k);
+      }
+      if (lostAns.length || lostNote.length) {
+        bad.push({ id, visible: !listed || listed.has(id), lostAns, lostNote });
+      } else if (changed.length) {
+        changedAnswers.push({ id, visible: !listed || listed.has(id), items: changed });
       }
     }
   }
   if (!quiet) {
-    if (changedAnswers.length) console.log(`معلومة: قيم إجابات تغيّرت في ${changedAnswers.length} ورقة عدّلها الكوميت الأخير (${changedAnswers.map((x) => x.id).join(', ')}) — راجعها صاحبها.`);
+    if (changedAnswers.length) console.log(`معلومة: عدد نقاط إجابات تغيّر في ${changedAnswers.length} ورقة عدّلها الكوميت الأخير (${changedAnswers.map((x) => x.id).join(', ')}) — راجعها صاحبها.`);
     if (!bad.length) console.log('✓ لا تراجع في عدد إجابات أو ملاحظات أي ورقة عدّلها الكوميت الأخير.');
     else {
       console.error(`\n✗ تراجع مفتاح في ${bad.length} ورقة (الكوميت الأخير دهس تصحيحًا سابقًا):`);
-      for (const x of bad) console.error(`  ${x.id} · ${x.visible ? 'معروضة' : 'مخفيّة'} · إجابات ${x.was.answered}→${x.now.answered} · ملاحظات ${x.was.notes}→${x.now.notes}`);
+      for (const x of bad) console.error(`  ${x.id} · ${x.visible ? 'معروضة' : 'مخفيّة'}${x.lostAns.length ? ' · مفردات فقدت إجابتها: ' + x.lostAns.join(', ') : ''}${x.lostNote.length ? ' · مفردات فقدت ملاحظتها: ' + x.lostNote.join(', ') : ''}`);
     }
   }
   if (bad.some((x) => x.visible)) process.exitCode = 1;
