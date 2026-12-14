@@ -46,7 +46,7 @@ function keyTexts(it) {
   return out;
 }
 
-function scanItem(it, idx, hard, soft) {
+function scanItem(it, idx, hard, soft, info) {
   const n = it.paperNumber || idx + 1;
   /* جدول بصفوف بلا حقل head: كان يُسقط الورقة كلها بصفحة بيضاء. عيب يُفشل البناء. */
   if (Array.isArray(it.rows) && it.rows.length && !Array.isArray(it.head))
@@ -59,8 +59,8 @@ function scanItem(it, idx, hard, soft) {
     const headText = (it.head || []).some(hasText);
     const rowText = rows.some((row) => (row || []).some(hasText));
     /* جدول الفراغات مقصود: رأسه أو صفوفه تحمل وسمًا وبقية الخلايا فارغة. */
-    if (!rows.length) soft.push({ n, kind: 'جدول بلا صفوف (غالبًا شكل مرجعي مصنَّف جدولًا)', where: 'table', text: 'head=' + ((it.head || []).length) + (it.f ? ' · له شكل' : '') });
-    else if (!headText && !rowText) soft.push({ n, kind: 'جدول بلا أي وسم ولا نص في رأسه وصفوفه', where: 'table', text: 'rows=' + rows.length });
+    if (!rows.length) info.push({ n, kind: 'جدول بلا صفوف (شكل ملحق: لا خلايا فلا إطار)', where: 'table', text: 'head=' + ((it.head || []).length) + (it.f ? ' · له شكل' : '') });
+    else if (!headText && !rowText) info.push({ n, kind: 'جدول بلا أي وسم ولا نص في رأسه وصفوفه', where: 'table', text: 'rows=' + rows.length });
   }
   const head = (it.head || []).map((h) => norm(str(h)));
   const isTF = head.some((h) => TF_HEAD.test(h));
@@ -92,12 +92,13 @@ function scanItem(it, idx, hard, soft) {
 
 export function checkAnswerLeak({ quiet = false, dir = DIR } = {}) {
   const papers = loadPapers(dir);
-  const hardReport = [], softReport = [];
+  const hardReport = [], softReport = [], infoReport = [];
   for (const { id, P } of papers) {
-    const hard = [], soft = [];
-    for (const sec of P.sections || []) (sec.items || []).forEach((it, i) => scanItem(it || {}, i, hard, soft));
+    const hard = [], soft = [], info = [];
+    for (const sec of P.sections || []) (sec.items || []).forEach((it, i) => scanItem(it || {}, i, hard, soft, info));
     if (hard.length) hardReport.push({ id, flags: hard });
     if (soft.length) softReport.push({ id, flags: soft });
+    if (info.length) infoReport.push({ id, flags: info });
   }
   if (!quiet) {
     console.log(`فُحصت ${papers.length} ورقة في عرض الطالب.`);
@@ -113,9 +114,10 @@ export function checkAnswerLeak({ quiet = false, dir = DIR } = {}) {
       console.log(`\nللمراجعة (${softReport.length} ورقة، لا تُفشل البناء):`);
       for (const { id, flags } of softReport) console.log(`  ${id}: ${flags.length} موضع — ${flags[0].kind}`);
     }
+    if (infoReport.length) console.log(`\nمعلوماتي (${infoReport.length} ورقة، لا تُوجَّه لأحد): ${infoReport.map((x) => x.id).join(', ')}`);
   }
   if (hardReport.length) process.exitCode = 1;
-  return { papers: papers.length, hard: hardReport, soft: softReport };
+  return { papers: papers.length, hard: hardReport, soft: softReport, info: infoReport };
 }
 
 if ((process.argv[1] || '').endsWith('check-answer-leak.mjs')) checkAnswerLeak();
