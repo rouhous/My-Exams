@@ -48,6 +48,12 @@ function keyTexts(it) {
 
 function scanItem(it, idx, hard, soft) {
   const n = it.paperNumber || idx + 1;
+  /* جدول بصفوف بلا حقل head: كان يُسقط الورقة كلها بصفحة بيضاء. عيب يُفشل البناء. */
+  if (Array.isArray(it.rows) && it.rows.length && !Array.isArray(it.head))
+    hard.push({ n, kind: 'جدول بصفوف بلا حقل رأس (head)', where: 'head', text: 'rows=' + it.rows.length });
+  /* جدول فارغ (رأس أو صفوف فارغة): يُطبع جدولًا بلا مضمون، للمراجعة لا للفشل. */
+  if ((it.kind === 'table' || Array.isArray(it.rows)) && Array.isArray(it.head) && (!it.head.length || !(it.rows || []).length))
+    soft.push({ n, kind: 'جدول فارغ (رأس أو صفوف بلا مضمون)', where: 'table', text: 'head=' + it.head.length + ' rows=' + ((it.rows || []).length) });
   const head = (it.head || []).map((h) => norm(str(h)));
   const isTF = head.some((h) => TF_HEAD.test(h));
   (it.rows || []).forEach((row, ri) => {

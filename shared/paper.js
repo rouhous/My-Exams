@@ -218,8 +218,11 @@
     }
     function tableHtml(it, key) {
       var out = '';
-      out += '<table class="ptab">' + (it.head.length ? '<thead><tr>' + it.head.map(function (h) { return typeof h === 'string' ? '<th>' + under(h) + '</th>' : '<th colspan="' + (+h.span || 1) + '">' + under(h.t) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>';
-      it.rows.forEach(function (row, ri) {
+      /* جدول بلا رأس أو بلا صفوف لا يُسقط الورقة: نطبع ما في البيانات، وغياب الرأس عيب يُكشف في البناء. */
+      var head = Array.isArray(it.head) ? it.head : [];
+      var rows = Array.isArray(it.rows) ? it.rows : [];
+      out += '<table class="ptab">' + (head.length ? '<thead><tr>' + head.map(function (h) { return typeof h === 'string' ? '<th>' + under(h) + '</th>' : '<th colspan="' + (+h.span || 1) + '">' + under(h.t) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>';
+      rows.forEach(function (row, ri) {
         out += '<tr>';
         row.forEach(function (cell, ci) {
           if (typeof cell === 'string') { out += '<td class="lbl">' + under(cell) + '</td>'; return; }
