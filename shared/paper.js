@@ -307,6 +307,7 @@
         var key = 'i' + num, m = marks(it), kind = it.kind || (it.map ? 'map' : (it.o ? 'mcq' : (it.rows && !hasSub ? 'table' : 'written')));
         if (tmSec) teacherMarks += m; else total += m;
         var rec = { key: key, kind: kind, m: m, cap: it.cap, a: it.a, accept: it.accept, si: si, points: [] };
+        var _itemStart = body.length;
         body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk">' + (m > 0 ? '<b>[' + numText(it.q, m) + ']</b>' : '') + '<span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
         if (isLatinText(qt)) {
@@ -343,7 +344,7 @@
           /* جدول المفردة يُرسم قبل خياراتها: مفردة اختيار من متعدد قد تحمل جدولًا (rows). */
           if (it.rows && it.rows.length) body += tableHtml(it, key + '.t');
           body += mcqHtml(it, key, m);
-        } else if (kind === 'table') {
+        } else if (kind === 'table' && !hasSub) {
           body += tableHtml(it, key);
           body += modelHtml(key, m, it.points, rec, it);
         } else {
@@ -393,6 +394,16 @@
             body += areaHtml(key + '.a', it.lines || 5);
             body += modelHtml(key, m, it.points, rec, it);
           }
+        }
+        /* حارس بناء: مفردة بأسئلة فرعية يجب أن تُطبع أسئلتها (ونقاط تصحيحها) في الورقة
+           وفي نموذج الإجابة. أي إسقاط صامت يوقف الرسم بصوت عالٍ بدل ورقة ناقصة. */
+        if (hasSub) {
+          var seg = body.slice(_itemStart);
+          if (seg.indexOf('class="parts"') === -1) throw new Error('PAPER: item ' + num + ' has subItems but none were printed (kind=' + kind + ')');
+          if (it.keyNote && seg.indexOf('knote') === -1) throw new Error('PAPER: item ' + num + ' keyNote not printed');
+          (it.subItems || []).forEach(function (p, pi) {
+            if (p.points && p.points.length && seg.indexOf('data-model="' + key + '.q' + pi) === -1) throw new Error('PAPER: item ' + num + ' sub ' + (pi + 1) + ' model answer missing');
+          });
         }
         body += '</div></div>';
         if (!tmSec) meta.push(rec);
