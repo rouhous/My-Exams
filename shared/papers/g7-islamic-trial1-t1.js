@@ -15,8 +15,8 @@ window.PAPERS["g7-islamic-trial1-t1"] = {
  "h1": "امتحان مادة التربية الإسلامية للصف السابع",
  "scope": "شامل الوحدات (١ – ٤)، اختبار تجريبي (١)",
  "totalMarks": 40,
- "timeMinutes": 90,
- "timeAr": "ساعة ونصف",
+ "timeMinutes": 120,
+ "timeAr": "ساعتان",
  "pages": 7,
  "sections": [
   {
@@ -478,3 +478,4 @@ window.PAPERS["g7-islamic-trial1-t1"] = {
   }
  ]
 };
+

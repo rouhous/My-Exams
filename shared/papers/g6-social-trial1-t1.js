@@ -32,7 +32,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 34,
-     "lv": "فهم"
+     "lv": "معرفة"
     },
     {
      "m": 1,
@@ -60,7 +60,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 36,
-     "lv": "تطبيق"
+     "lv": "معرفة"
     },
     {
      "m": 1,
@@ -101,7 +101,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 41,
-     "lv": "معرفة"
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -114,7 +114,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 0,
      "pg": 44,
-     "lv": "معرفة"
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -127,7 +127,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 48,
-     "lv": "فهم"
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -142,7 +142,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 2,
      "pg": 50,
-     "lv": "معرفة"
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -157,7 +157,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 2,
      "pg": 51,
-     "lv": "فهم"
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -187,7 +187,7 @@ window.PAPERS["g6-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 46,
-     "lv": "تطبيق"
+     "lv": "استدلال"
     }
    ]
   },
@@ -196,6 +196,7 @@ window.PAPERS["g6-social-trial1-t1"]={
    "items": [
     {
      "m": 7,
+     "lv": "تطبيق",
      "q": "أجب عن الأسئلة الآتية:",
      "lines": 2,
      "parts": [
@@ -276,6 +277,7 @@ window.PAPERS["g6-social-trial1-t1"]={
     },
     {
      "m": 7,
+     "lv": "تطبيق",
      "q": "أجب عن الأسئلة الآتية:",
      "lines": 2,
      "parts": [
@@ -335,6 +337,7 @@ window.PAPERS["g6-social-trial1-t1"]={
     },
     {
      "m": 7,
+     "lv": "استدلال",
      "q": "أجب عن الأسئلة الآتية:",
      "lines": 2,
      "parts": [
@@ -401,6 +404,7 @@ window.PAPERS["g6-social-trial1-t1"]={
     },
     {
      "m": 7,
+     "lv": "معرفة",
      "q": "أجب عن الأسئلة الآتية:",
      "lines": 2,
      "parts": [
@@ -491,3 +495,4 @@ window.PAPERS["g6-social-trial1-t1"]={
   }
  ]
 };
+

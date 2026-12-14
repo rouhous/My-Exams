@@ -33,7 +33,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 2,
      "pg": 2,
-     "lv": 1,
+     "lv": "تطبيق",
      "f": "shared/ill/g9-social-trial1-census.svg",
      "fc": "استمارة إحصائية"
     },
@@ -48,7 +48,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 0,
      "pg": 2,
-     "lv": 1
+     "lv": "معرفة"
     },
     {
      "m": 1,
@@ -61,7 +61,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 3,
-     "lv": 1,
+     "lv": "معرفة",
      "f": "shared/ill/g9-social-trial1-t1-pyramids.svg",
      "fc": "مقارنة بين هرمين سكانيين"
     },
@@ -76,7 +76,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 3,
      "pg": 3,
-     "lv": 1
+     "lv": "معرفة"
     },
     {
      "m": 1,
@@ -89,7 +89,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 0,
      "pg": 4,
-     "lv": 1
+     "lv": "معرفة"
     },
     {
      "m": 1,
@@ -102,7 +102,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 2,
      "pg": 4,
-     "lv": 1,
+     "lv": "معرفة",
      "f": "shared/ill/g9-social-trial1-coast.svg",
      "fc": "خريطة غرب المحيط الهندي"
     },
@@ -117,7 +117,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 5,
-     "lv": 1,
+     "lv": "تطبيق",
      "f": "shared/ill/g9-social-trial1-t1-winds.svg",
      "fc": "اتجاهان يتناوبان على مدار السنة"
     },
@@ -132,7 +132,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 2,
      "pg": 5,
-     "lv": 1
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -145,7 +145,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 3,
      "pg": 6,
-     "lv": 1,
+     "lv": "تطبيق",
      "f": "shared/ill/g9-social-trial1-islands.svg",
      "fc": "جزر زنجبار"
     },
@@ -160,7 +160,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 0,
      "pg": 6,
-     "lv": 1
+     "lv": "تطبيق"
     },
     {
      "m": 1,
@@ -173,7 +173,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 1,
      "pg": 7,
-     "lv": 1,
+     "lv": "تطبيق",
      "f": "shared/ill/g9-social-trial1-t1-print.svg",
      "fc": "بطاقة وثائقية"
     },
@@ -188,7 +188,7 @@ window.PAPERS["g9-social-trial1-t1"]={
      ],
      "a": 3,
      "pg": 7,
-     "lv": 1,
+     "lv": "استدلال",
      "f": "shared/ill/g9-social-trial1-timeline.svg",
      "fc": "خط زمني"
     }
@@ -199,6 +199,7 @@ window.PAPERS["g9-social-trial1-t1"]={
    "items": [
     {
      "m": 7,
+     "lv": "معرفة",
      "q": "اكتب المصطلح المناسب لكل وصف من الأوصاف الآتية:",
      "lines": 1,
      "parts": [
@@ -284,6 +285,7 @@ window.PAPERS["g9-social-trial1-t1"]={
     },
     {
      "m": 7,
+     "lv": "تطبيق",
      "q": "اقرأ الرسم البياني ثم أجب:",
      "f": "shared/ill/g9-social-trial1-growth.svg",
      "fc": "بيانات تدريبية، لا تمثّل دولة بعينها",
@@ -343,6 +345,7 @@ window.PAPERS["g9-social-trial1-t1"]={
     },
     {
      "m": 7,
+     "lv": "تطبيق",
      "q": "تأمّل الخريطة ثم أجب:",
      "f": "shared/ill/g9-social-trial1-route.svg",
      "fc": "خريطة عُمان وشرقي أفريقيا",
@@ -402,6 +405,7 @@ window.PAPERS["g9-social-trial1-t1"]={
     },
     {
      "m": 7,
+     "lv": "استدلال",
      "q": "أكمل المخطط ثم أجب:",
      "f": "shared/ill/g9-social-trial1-t1-flow.svg",
      "fc": "مخطط مفاهيم",
@@ -492,3 +496,4 @@ window.PAPERS["g9-social-trial1-t1"]={
   }
  ]
 };
+
