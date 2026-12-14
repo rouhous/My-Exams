@@ -126,7 +126,7 @@
       var wideW = parseInt(w, 10) || 0;
       var wide = (w === 'wide');
       return '<figure class="pfig' + (wide ? ' fig-wide' : '') + '"><span class="svgbox"><img src="./' + esc(path) + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (wide ? 620 : (wideW || 340)) + 'px;width:100%;height:auto"></span>' +
-        '<figcaption>الشكل (' + toAr(n) + ')' + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
+        '<figcaption>' + esc(P.figLabel || 'الشكل') + ' (' + toAr(n) + ')' + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
