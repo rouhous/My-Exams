@@ -17,6 +17,7 @@ window.PAPERS["g6-english-u1-t1"] = {
  "timeMinutes": 60,
  "totalMarks": 40,
  "pages": 8,
+ "coverPages": 7,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
