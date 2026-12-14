@@ -2,7 +2,7 @@
    يُشغَّل بعد إضافة أي ورقة: node scripts/build-papers-manifest.mjs */
 import fs from 'node:fs';
 import path from 'node:path';
-import { paperType, markLegacy, readPapers } from './build-site-tree.mjs';
+import { paperType, markLegacy, readPapers, paperYear, exclusionReason } from './build-site-tree.mjs';
 
 
 /* A readable name for a paper, from its id, because the paper's own title is the first
@@ -112,6 +112,8 @@ for (const f of files) {
   const t = (s.match(/"?\bterm"?\s*:\s*(\d+)/) || [])[1];
   if (!g || !sub || !t) continue;
   const id = f.replace(/\.js$/, '');
+  /* قواعد الاستبعاد: الورقة تبقى في ملفها ولا تدخل القائمة */
+  if (exclusionReason({ id, g: Number(g), s: sub, t: Number(t), type: paperType(id, s), year: paperYear(id, s) })) continue;
   let title = paperLabel(id, s).replace(/([\u0660-\u0669\d]{4}\/[\u0660-\u0669\d]{4})/g, '\u2066$1\u2069');
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};

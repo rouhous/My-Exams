@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-var TREE_URL='./data/site-tree.json', LIST_URL='./shared/papers-list.js?v=a842ca04';
+var TREE_URL='./data/site-tree.json', LIST_URL='./shared/papers-list.js?v=77dec32f';
 var TYPES={}, TREE=null, PAPERS=null, ALL=[];
 /* الفصل الثاني مجمّد: عُقده تبقى في data/site-tree.json ولا تظهر في أي واجهة. */
 var HIDDEN_TERMS=[2];
