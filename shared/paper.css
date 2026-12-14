@@ -339,6 +339,16 @@ body.pp{background:#e8eeec;margin:0}
   body.pid-g12-math-basic-moe-2425-s1-a-r1 .pfig svg[style*="max-width:380px"],body.pid-g12-math-basic-moe-2425-s1-a-r1 .pfig img[style*="max-width:380px"]{max-width:380px!important}
 }
 
+/* ===== g12-math-basic-moe-2425-s1-a-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-math-basic-moe-2425-s1-a-r2 .pfig svg[style*="max-width:380px"],body.pid-g12-math-basic-moe-2425-s1-a-r2 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+}
+
+/* ===== g9-english-2526-s1-m: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g9-english-2526-s1-m .pfig svg[style*="max-width:367px"],body.pid-g9-english-2526-s1-m .pfig img[style*="max-width:367px"]{max-width:367px!important}
+}
+
 /* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
 @media print{
   body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}

@@ -18,7 +18,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
  "year": "٢٠٢٤/٢٠٢٥",
  "timeAr": "ثلاث ساعات",
  "timeMinutes": 180,
- "pages": 8,
+ "pages": 9,
  "totalMarks": 70,
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sections": [
