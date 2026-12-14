@@ -289,6 +289,7 @@
             it.subItems.forEach(function (p, pi) {
               var pk = key + '.q' + pi;
               body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
+              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth); }
               if (p.o) {
                 rec.choices.push({ key: pk, a: p.a, m: p.m, it: p });
                 body += mcqHtml(p, pk, p.m);
