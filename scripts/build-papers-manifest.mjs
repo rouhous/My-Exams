@@ -64,6 +64,26 @@ for (const f of files) {
   out[g][sub][t] = (out[g][sub][t] || 0) + 1;
 }
 const legacySet = new Set(markLegacy(readPapers()).map((x) => x.retire));
+
+/* جلسة الامتحان (الدور الأول/الثاني، الصباحية/المسائية) من خريطة الملفات الوزارية،
+   حتى لا يختار الطالب بين ورقتين لا يعرف أيّهما صباحية وأيّهما مسائية. */
+const SITTING = (() => {
+  const map = {};
+  try {
+    const src = fs.readFileSync('shared/past-interactive.js', 'utf8');
+    const w = {};
+    new Function('window', src)(w);
+    for (const f of Object.keys(w.PAST_INTERACTIVE || {})) {
+      const arr = w.PAST_INTERACTIVE[f];
+      (Array.isArray(arr) ? arr : [arr]).forEach((x) => {
+        const id = typeof x === 'string' ? x : x && x.id;
+        const label = (x && x.label) || '';
+        if (id && label) map[id] = label;
+      });
+    }
+  } catch (e) { /* لا خريطة: نكمل بلا جلسة */ }
+  return map;
+})();
 const head = '/* مُولَّد آليًا — scripts/build-papers-manifest.mjs. لا تُحرّره يدويًا. */\n';
 fs.writeFileSync('shared/papers-manifest.js', head + 'window.PAPERS_MANIFEST=' + JSON.stringify(out) + ';\n');
 
@@ -82,33 +102,35 @@ for (const f of files) {
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
   const marks = (s.match(/"?\btotalMarks"?\s*:\s*(\d+)/) || [])[1] || '';
-  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(legacySet.has(id) ? { lg: 1 } : {}) });
+  const scope = (s.match(/"?\bscope"?\s*:\s*"([^"]*)"/) || [])[1] || '';
+  const gov = (scope.match(/محافظة\s+([^\s،)]+)/) || [])[1] || '';
+  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
 
-/* لا بطاقتان بالاسم نفسه: نضيف ما يميّز الورقة (رقم الوحدة، ثم الدرجات، ثم نسخة) */
+/* اسم البطاقة: اسم الورقة + ما يميّزها (جلسة الامتحان، المحافظة، رقم الوحدة)،
+   ثم لا بطاقتان بالاسم نفسه داخل العقدة. */
 const ARD = (x) => String(x).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) {
   const arr = list[g][sub][t];
-  const byLabel = new Map();
-  arr.forEach((p) => { const k = p.t; byLabel.set(k, (byLabel.get(k) || []).concat([p])); });
-  for (const [lab, group] of byLabel) {
-    if (group.length < 2) continue;
-    const seen = new Map();
-    for (const p of group) {
-      let extra = '';
-      const u = p.i.match(/-u(\d+)-/);
-      if (u && !new RegExp('(^|\\D)' + u[1] + '(\\D|$)').test(lab) && !lab.includes(ARD(u[1]))) extra = 'الوحدة ' + ARD(u[1]);
-      let name = extra ? lab + ' · ' + extra : lab;
-      if (seen.has(name)) {
-        const other = seen.get(name);
-        name = lab + ' · ' + (p.m && p.m !== other.m ? ARD(p.m) + ' درجة' : 'نسخة ' + ARD(seen.size + 1));
-      }
-      seen.set(name, p);
-      p.t = name;
+  const seen = new Map();
+  for (const p of arr) {
+    let name = p.t;
+    const sitting = SITTING[p.i] || '';
+    const gov = p.r || '';
+    if (sitting && !name.includes(sitting)) name += ' · ' + sitting + (gov ? ' · ' + gov : '');
+    else if (!sitting && gov && !name.includes(gov)) name += ' · ' + gov;
+    const u = p.i.match(/-u(\d+)-/);
+    if (u && !new RegExp('(^|\\D)' + u[1] + '(\\D|$)').test(name) && !name.includes(ARD(u[1]))) name += ' · الوحدة ' + ARD(u[1]);
+    if (seen.has(name)) {
+      const other = seen.get(name);
+      name += p.m && p.m !== other.m ? ' · ' + ARD(p.m) + ' درجة' : ' · نسخة ' + ARD(seen.size + 1);
     }
+    seen.set(name, p);
+    p.t = name;
   }
 }
+
 fs.writeFileSync('shared/papers-list.js', head + 'window.PAPERS_LIST=' + JSON.stringify(list) + ';\n');
 console.log('papers-list written:', Object.values(list).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y.length, 0), 0), 0), 'ids');
 console.log('subjects indexed:', Object.keys(out).length, 'papers:', Object.values(out).reduce((n, m) => n + Object.values(m).reduce((a, o) => a + Object.values(o).reduce((x, y) => x + y, 0), 0), 0));
