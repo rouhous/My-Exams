@@ -17,7 +17,8 @@ let changed = 0;
 for (const p of need) {
   const f = path.join(DIR, p.id + '.js');
   let s = fs.readFileSync(f, 'utf8');
-  const m = s.match(/(\n\s*"?term"?\s*:\s*\d+\s*,)/);
+  let m = s.match(/(\n\s*"?term"?\s*:\s*\d+\s*,)/);
+  if (!m) m = s.match(/("?term"?\s*:\s*\d+,)/); /* ملف بسطر واحد */
   if (!m) { console.error('  no anchor for', p.id); continue; }
   if (write) {
     const q = m[1].includes('"term"') ? '"type"' : 'type';
