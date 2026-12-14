@@ -33,6 +33,10 @@
   function isLatinText(t) { return !/[\u0600-\u06FF]/.test(String(t || '')); }
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  /* تعبير رياضي بين [[ ]] يُطبع بترتيب LTR داخل جملة عربية، فيبقى «(٧-) + ٣» كما كُتب. */
+  function bdi(html) {
+    return String(html == null ? '' : html).replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '<bdi dir="ltr">' + x + '</bdi>'; });
+  }
 
   var app = document.getElementById('app');
   window.PAPERS = window.PAPERS || {};
@@ -119,7 +123,7 @@
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
-      return esc(s).replace(/__([^_]+)__/g, '<u>$1</u>');
+      return bdi(esc(s)).replace(/__([^_]+)__/g, '<u>$1</u>');
     }
     function textHtml(t) {
       var h = '<div class="ptext">';
@@ -149,7 +153,7 @@
     function pointLis(pts, prefix) {
       return pts.map(function (p, idx) {
         var pk = prefix + '.p' + idx;
-        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + esc(p.t) + '</span></li>';
+        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + bdi(esc(p.t)) + '</span></li>';
       }).join('');
     }
     function srcTag(it) {
@@ -193,7 +197,7 @@
       if (it.a != null && it.o && it.o[it.a] != null) {
         var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
         var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(it.o[x], x)); }).join(' / ') + '</p>' : '';
-        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + esc(it.o[it.a]) + '</span></li>' + (it.keyNote ? '<li class="note">' + esc(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
+        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span><span class="mt">' + bdi(esc(it.o[it.a])) + '</span></li>' + (it.keyNote ? '<li class="note">' + esc(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
       }
       return out;
     }
@@ -507,7 +511,7 @@
       if (!fb) return;
       var ok = acceptIdx(rec, state.c[rec.key]);
       fb.className = 'fb on ' + (ok ? 'good' : 'bad');
-      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + esc(it.o[rec.a]) + '.') + (it.e ? '<br>' + esc(it.e) : '') + (it.keyNote ? '<br>' + esc(it.keyNote) : '');
+      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + bdi(esc(it.o[rec.a])) + '.') + (it.e ? '<br>' + esc(it.e) : '') + (it.keyNote ? '<br>' + esc(it.keyNote) : '');
     }
 
     function paintMap(rec) {
