@@ -230,7 +230,7 @@ window.PAPERS["g5-arabic-rev-t1"] = {
   },
   {
    "title": "السؤال الثالث: الحفظ (درجتان)",
-   "instruction": "اكتب ممّا تحفظ من نص (سرّ الوجود) تكملة المقطع الآتي مرتّبًا:",
+   "instruction": "",
    "items": [
     {
      "kind": "table",
@@ -252,8 +252,8 @@ window.PAPERS["g5-arabic-rev-t1"] = {
        {}
       ],
       [
-       "أن نعملا",
-       {}
+       {},
+       "أن نعملا"
       ]
      ],
      "points": [
