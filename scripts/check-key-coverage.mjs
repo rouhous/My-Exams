@@ -28,16 +28,31 @@ export function loadPapers(dir = DIR) {
   return out;
 }
 
-function hasAnswer(it) {
-  if (!it) return false;
-  if (MANUAL_ITEM(it)) return true;
+/* الإجابة تُقاس على كل خانة يعرضها المحرّك للطالب:
+   مفردة بفروع (parts/subItems) تُقاس فروعها واحدًا واحدًا، ولا تنفعها نقاط على مستوى المفردة
+   لأن العارض يقرأ مفتاح كل فرع من داخل الفرع نفسه. */
+function answerState(it) {
+  if (!it) return { branches: 0, answered: 0 };
+  if (MANUAL_ITEM(it)) return { branches: 1, answered: 1 };
   const ps = it.subItems && it.subItems.length ? it.subItems : (it.parts && it.parts.length ? it.parts : null);
-  if (ps) return ps.every((p) => hasAnswer(p) || (p.points || []).length > 0 || p.a != null);
-  if (it.a != null) return true;                       /* خيار صحيح */
-  if ((it.points || []).some((p) => p && (p.t || p.m != null))) return true;  /* نقاط تصحيح */
-  if (it.accept && it.accept.length) return true;      /* بدائل مقبولة */
-  if (typeof it.e === 'string' && it.e.trim().length > 3) return true;  /* شرح إجابة (e) كما يقرأه المحرّك */
-  if (typeof it.keyNote === 'string' && it.keyNote.trim().length > 3) return true;
+  if (ps) {
+    let answered = 0;
+    for (const p of ps) {
+      const sub = p.subItems && p.subItems.length ? p.subItems : (p.parts && p.parts.length ? p.parts : null);
+      if (sub) { const st = answerState(p); answered += st.answered; continue; }
+      if (branchAnswered(p)) answered++;
+    }
+    return { branches: ps.length, answered };
+  }
+  return { branches: 1, answered: branchAnswered(it) ? 1 : 0 };
+}
+function branchAnswered(x) {
+  if (!x) return false;
+  if (x.a != null) return true;
+  if ((x.points || []).some((p) => p && (p.t || p.m != null))) return true;
+  if (x.accept && x.accept.length) return true;
+  if (typeof x.e === 'string' && x.e.trim().length > 3) return true;
+  if (typeof x.keyNote === 'string' && x.keyNote.trim().length > 3) return true;
   return false;
 }
 
@@ -50,8 +65,9 @@ export function checkKeyCoverage({ quiet = false, dir = DIR } = {}) {
       if (s.teacherMarked || s.teacherNote) continue;
       for (const it of s.items || []) {
         if (APPENDIX(it)) continue;
-        total++;
-        if (!hasAnswer(it)) missing++;
+        const st = answerState(it);
+        total += st.branches;
+        missing += st.branches - st.answered;
       }
     }
     if (total && missing) low.push({ id, total, missing, pct: Math.round(((total - missing) / total) * 100) });
