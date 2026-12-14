@@ -214,7 +214,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
    "title": "VOCABULARY (Items 16–20)",
    "items": [
     {
-     "m": 1,
+     "m": 0.5,
      "q": "16. Gap 1",
      "o": [
       "invention",
@@ -225,7 +225,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 16
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "17. Gap 2",
      "o": [
       "prototype",
@@ -236,7 +236,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 17
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "18. Gap 3",
      "o": [
       "measurement",
@@ -247,7 +247,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 18
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "19. Gap 4",
      "o": [
       "cost",
@@ -258,7 +258,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 19
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "20. Gap 5",
      "o": [
       "environment",
@@ -280,7 +280,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
    "title": "GRAMMAR (Items 21–25)",
    "items": [
     {
-     "m": 1,
+     "m": 0.5,
      "q": "21. Gap 1",
      "o": [
       "has designed",
@@ -290,7 +290,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 21
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "22. Gap 2",
      "o": [
       "Has",
@@ -300,7 +300,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 22
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "23. Gap 3",
      "o": [
       "was tested",
@@ -310,7 +310,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 23
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "24. Gap 4",
      "o": [
       "could",
@@ -320,7 +320,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "paperNumber": 24
     },
     {
-     "m": 1,
+     "m": 0.5,
      "q": "25. Gap 5",
      "o": [
       "might win",
@@ -338,57 +338,182 @@ window.PAPERS["g11-english-core-u4-t1"] = {
    }
   },
   {
-   "title": "READING 1 (Items 26–30)",
+   "title": "GRAMMAR/VOCABULARY (Items 26–35)",
    "items": [
     {
-     "m": 1,
-     "q": "26. Pupils must give their team name to Ms Laila before the event.",
+     "m": 0.5,
+     "q": "26. The first wind-powered device ____ at the exhibition last year.",
      "o": [
-      "True",
-      "False"
+      "was displayed",
+      "displayed is",
+      "were displaying",
+      "was display"
      ],
      "a": 0,
      "paperNumber": 26
     },
     {
-     "m": 1,
-     "q": "27. Mr Anwar thinks the battery in the lamp is big enough.",
+     "m": 0.5,
+     "q": "27. Many new ideas ____ by young inventors in the science fair.",
      "o": [
-      "True",
-      "False"
+      "had present",
+      "were presented",
+      "was present",
+      "are presenting yesterday"
      ],
      "a": 1,
      "paperNumber": 27
     },
     {
-     "m": 1,
-     "q": "28. The bottle can be used for very hot drinks.",
+     "m": 0.5,
+     "q": "28. The team has ____ three prototype designs.",
      "o": [
-      "True",
-      "False"
+      "building",
+      "builded",
+      "built",
+      "build"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 28
     },
     {
+     "m": 0.5,
+     "q": "29. The experiment was ____ by two researchers.",
+     "o": [
+      "conduct",
+      "conducting",
+      "conducts",
+      "conducted"
+     ],
+     "a": 3,
+     "paperNumber": 29
+    },
+    {
+     "m": 0.5,
+     "q": "30. The batteries were ____ before the demonstration.",
+     "o": [
+      "charged",
+      "charge",
+      "charging",
+      "charges"
+     ],
+     "a": 0,
+     "paperNumber": 30
+    },
+    {
+     "m": 0.5,
+     "q": "31. A student who creates something new is an ____.",
+     "o": [
+      "organiser of travel",
+      "inventor",
+      "itinerary",
+      "passenger"
+     ],
+     "a": 1,
+     "paperNumber": 31
+    },
+    {
+     "m": 0.5,
+     "q": "32. A working early version of an invention is a ____.",
+     "o": [
+      "climate",
+      "border",
+      "prototype",
+      "souvenir"
+     ],
+     "a": 2,
+     "paperNumber": 32
+    },
+    {
+     "m": 0.5,
+     "q": "33. An invention needs careful ____ before it can be sold.",
+     "o": [
+      "travelling",
+      "boarding",
+      "booking",
+      "testing"
+     ],
+     "a": 3,
+     "paperNumber": 33
+    },
+    {
+     "m": 0.5,
+     "q": "34. The original design was ____ after several trials.",
+     "o": [
+      "improved",
+      "improving",
+      "improve",
+      "improvement"
+     ],
+     "a": 0,
+     "paperNumber": 34
+    },
+    {
+     "m": 0.5,
+     "q": "35. An important scientific change can be called a ____.",
+     "o": [
+      "landmark",
+      "breakthrough",
+      "departure",
+      "souvenir"
+     ],
+     "a": 1,
+     "paperNumber": 35
+    }
+   ]
+  },
+  {
+   "title": "READING 1 (Items 36–40)",
+   "items": [
+    {
      "m": 1,
-     "q": "29. Most pupils in the survey use a tablet for homework.",
+     "q": "36. Pupils must give their team name to Ms Laila before the event.",
      "o": [
       "True",
       "False"
      ],
      "a": 0,
-     "paperNumber": 29
+     "paperNumber": 36
     },
     {
      "m": 1,
-     "q": "30. Pupils can use the printer without a teacher.",
+     "q": "37. Mr Anwar thinks the battery in the lamp is big enough.",
      "o": [
       "True",
       "False"
      ],
      "a": 1,
-     "paperNumber": 30
+     "paperNumber": 37
+    },
+    {
+     "m": 1,
+     "q": "38. The bottle can be used for very hot drinks.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "paperNumber": 38
+    },
+    {
+     "m": 1,
+     "q": "39. Most pupils in the survey use a tablet for homework.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "paperNumber": 39
+    },
+    {
+     "m": 1,
+     "q": "40. Pupils can use the printer without a teacher.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "paperNumber": 40
     }
    ],
    "instruction": "Read the short texts. Then answer the items that follow.",
@@ -403,84 +528,84 @@ window.PAPERS["g11-english-core-u4-t1"] = {
    }
   },
   {
-   "title": "READING 2 (Items 31–37)",
+   "title": "READING 2 (Items 41–47)",
    "items": [
     {
      "m": 1,
-     "q": "31. What can doctors do because of new technology?",
+     "q": "41. What can doctors do because of new technology?",
      "o": [
       "Send test results across the world quickly",
       "Work without any equipment",
       "Stop visiting patients"
      ],
      "a": 0,
-     "paperNumber": 31
+     "paperNumber": 41
     },
     {
      "m": 1,
-     "q": "32. Why are electric cars described as better than petrol cars?",
+     "q": "42. Why are electric cars described as better than petrol cars?",
      "o": [
       "They are cheaper to buy",
       "They are quieter",
       "They are faster"
      ],
      "a": 1,
-     "paperNumber": 32
+     "paperNumber": 42
     },
     {
      "m": 1,
-     "q": "33. How do some Omani villages use solar power?",
+     "q": "43. How do some Omani villages use solar power?",
      "o": [
       "For television",
       "For lighting the roads",
       "For water pumps"
      ],
      "a": 2,
-     "paperNumber": 33
+     "paperNumber": 43
     },
     {
      "m": 1,
-     "q": "34. Why may families with lower incomes be left behind?",
+     "q": "44. Why may families with lower incomes be left behind?",
      "o": [
       "Many gadgets are expensive",
       "Schools forbid gadgets",
       "Gadgets do not work at home"
      ],
      "a": 0,
-     "paperNumber": 34
+     "paperNumber": 44
     },
     {
      "m": 1,
-     "q": "35. What problem do old phones and batteries cause?",
+     "q": "45. What problem do old phones and batteries cause?",
      "o": [
       "They become waste that is hard to recycle",
       "They make a lot of noise",
       "They are too heavy to carry"
      ],
      "a": 0,
-     "paperNumber": 35
+     "paperNumber": 45
     },
     {
      "m": 1,
-     "q": "36. What should schools teach, according to experts?",
+     "q": "46. What should schools teach, according to experts?",
      "o": [
       "How to repair machines",
       "Problem solving and teamwork",
       "How to avoid computers"
      ],
      "a": 1,
-     "paperNumber": 36
+     "paperNumber": 46
     },
     {
      "m": 1,
-     "q": "37. What question should we ask about a new product?",
+     "q": "47. What question should we ask about a new product?",
      "o": [
       "Is it popular on the internet?",
       "Is it safe, fair and good for the planet?",
       "Is it made abroad?"
      ],
      "a": 1,
-     "paperNumber": 37
+     "paperNumber": 47
     }
    ],
    "instruction": "Read the text. Then answer the items that follow.",
@@ -491,11 +616,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
    }
   },
   {
-   "title": "READING 3 (Items 38–45)",
+   "title": "READING 3 (Items 48–55)",
    "items": [
     {
      "m": 1,
-     "q": "38. What did Noor keep in a box at home?",
+     "q": "48. What did Noor keep in a box at home?",
      "lines": 2,
      "points": [
       {
@@ -503,11 +628,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
        "t": "wires, small motors and old toys"
       }
      ],
-     "paperNumber": 38
+     "paperNumber": 48
     },
     {
      "m": 1,
-     "q": "39. Who worked with Noor on the machine?",
+     "q": "49. Who worked with Noor on the machine?",
      "lines": 2,
      "points": [
       {
@@ -515,11 +640,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
        "t": "Maryam"
       }
      ],
-     "paperNumber": 39
+     "paperNumber": 49
     },
     {
      "m": 1,
-     "q": "40. What was wrong with the first test?",
+     "q": "50. What was wrong with the first test?",
      "lines": 2,
      "points": [
       {
@@ -527,11 +652,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
        "t": "the pump stopped after a minute"
       }
      ],
-     "paperNumber": 40
+     "paperNumber": 50
     },
     {
      "m": 1,
-     "q": "41. Which prize did the girls win?",
+     "q": "51. Which prize did the girls win?",
      "lines": 2,
      "points": [
       {
@@ -539,51 +664,51 @@ window.PAPERS["g11-english-core-u4-t1"] = {
        "t": "second prize"
       }
      ],
-     "paperNumber": 41
+     "paperNumber": 51
     },
     {
      "m": 1,
-     "q": "42. What did Noor decide to build?",
+     "q": "52. What did Noor decide to build?",
      "o": [
       "A machine to water the school garden",
       "A robot for her brother",
       "A solar car"
      ],
      "a": 0,
-     "paperNumber": 42
+     "paperNumber": 52
     },
     {
      "m": 1,
-     "q": "43. What was the problem with the wire?",
+     "q": "53. What was the problem with the wire?",
      "o": [
       "It was too short",
       "It was too thin",
       "It was broken"
      ],
      "a": 1,
-     "paperNumber": 43
+     "paperNumber": 53
     },
     {
      "m": 1,
-     "q": "44. How did Mr Anwar help Noor?",
+     "q": "54. How did Mr Anwar help Noor?",
      "o": [
       "He built the pump for her",
       "He told her the answer",
       "He asked her to explain every step"
      ],
      "a": 2,
-     "paperNumber": 44
+     "paperNumber": 54
     },
     {
      "m": 1,
-     "q": "45. What did Noor learn from the experience?",
+     "q": "55. What did Noor learn from the experience?",
      "o": [
       "Mistakes can show you what to change",
       "Only the first prize matters",
       "Machines never fail"
      ],
      "a": 0,
-     "paperNumber": 45
+     "paperNumber": 55
     }
    ],
    "instruction": "Read the text. Then answer the items that follow.",
