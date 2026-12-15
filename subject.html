@@ -96,6 +96,24 @@ function go(t,sec){location.hash='t'+t+(sec?'/'+sec:'')}
 function homeURL(term){return './subject.html?grade='+g+'&subject='+enc+(term==='2'?'&term=2':'&term='+term)}
 function secURL(term,sec){return homeURL(term)+'&sec='+sec}
 function zawUrl(p){return p.indexOf('P:')===0?(typeof ZAW_BASE!=='undefined'?ZAW_BASE:'')+'ar/zawity/'+p.slice(2):(typeof ZAW_BASE!=='undefined'?ZAW_BASE:'')+'files/zawity/'+p}
+/* ---------- مراجعة اللغة الإنجليزية الجاهزة في /revision/ ----------
+   المادة التي لا ورقة مراجعة منشورة لها في papers-list تُفتح على صفحة
+   المراجعة الموجودة أصلًا (v51…v12e2) بدل تبويب فارغ. الفصل الثاني يبقى على حاله. */
+function hasRevPaper(term){
+ var PL=(window.PAPERS_LIST&&PAPERS_LIST[g]&&PAPERS_LIST[g][n]&&PAPERS_LIST[g][n][term])||[];
+ return PL.some(function(p){return p&&p.ty==='rev'&&!p.lg});
+}
+function legacyRevURL(term){
+ if(term==='2')return '';
+ if(!/إنجليزية/.test(n))return '';
+ var k=g+'-'+(term==='2'?'2':'1');
+ var m={'5-1':'v51','5-2':'v52','6-1':'v61','6-2':'v62','7-1':'v71','7-2':'v72','8-1':'v81','8-2':'v82','9-1':'v91','10-1':'v101','10-2':'v102'};
+ if(m[k])return './revision/'+m[k]+'.html';
+ if(g===11||g===12)return './revision/v'+g+(/مهارات/.test(n)?'e':'c')+((term==='2')?'2':'1')+'.html';
+ return '';
+}
+function revURL(term){var lg=hasRevPaper(term)?'':legacyRevURL(term);return lg||secURL(term,'rev')}
+window.jzRevURL=revURL;
 
 /* ---------- المادة ثلاثة أقسام فقط: تدريب، مراجعة، اختبارات سابقة ----------
    كل قسم تبويب واحد. البطاقات لا تختلط في شبكة واحدة بعد اليوم. */
@@ -187,7 +205,7 @@ function mainHTML(term,ready){
  [['train','✎','تدريب','أسئلة على كل وحدة، بنوك أسئلة، وبطاقات'],
   ['rev','↻','مراجعة','ملخصات الوحدات والدروس، ومراجعة المادة'],
   ['papers','◈','اختبارات','اختبارات وزارية سابقة واختبارات تفاعلية']].forEach(function(s){
-  o+=row(secURL(term,s[0]),s[1],s[2],s[3]);
+  o+=row(s[0]==='rev'?revURL(term):secURL(term,s[0]),s[1],s[2],s[3]);
  });
  return o;
 }
@@ -229,6 +247,7 @@ function render(){
  var paps=[],o='<div class="cg">';
  if(sec){var _sec=sectionHTML(term,sec,cur,paps,en);
   /* قسم فاضي ما يخلّيش الصفحة طريقًا مسدودًا: رسالة وروابط للتبويبين الآخرين. */
+  if(sec==='rev'&&!hasRevPaper(term)&&legacyRevURL(term))_sec=row(legacyRevURL(term),'↻','مراجعة المادة — اللغة الإنجليزية','قواعد ومفردات وكتابة، الفصل الأول')+_sec;
   if(_sec.indexOf('class="row')<0){
    var _lb=(sec==='rev')?'لا توجد مراجعة منشورة لهذه المادة في هذا الفصل بعد.':(sec==='train'?'لا يوجد تدريب منشور لهذه المادة في هذا الفصل بعد.':'لا توجد اختبارات تفاعلية منشورة لهذه المادة في هذا الفصل بعد.');
    var _lnk=[['train','التدريب'],['rev','المراجعة'],['papers','الاختبارات']].filter(function(x){return x[0]!==sec}).map(function(x){return '<a href="'+secURL(term,x[0])+'">'+x[1]+'</a>'}).join(' · ');
@@ -280,7 +299,7 @@ show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);s
   var ex='./exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
   var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد',1]];
   if(sec!=='train')items.push([base+'train','التدريب',0]);
-  if(sec!=='rev')items.push([base+'rev','المراجعة',0]);
+  if(sec!=='rev')items.push([(typeof window.jzRevURL==='function'?window.jzRevURL(tm):base+'rev'),'المراجعة',0]);
   if(sec!=='papers')items.push([ex,'الاختبارات',0]);
   box.innerHTML=items.map(function(it){
     var st='display:inline-block;border-radius:999px;padding:9px 15px;font:800 13px/1.4 system-ui,Tahoma,sans-serif;text-decoration:none;'+(it[2]?'background:#0f6258;color:#fff;border:1px solid #0f6258':'background:#fff;color:#0f4c55;border:1px solid #dfe6e6');
