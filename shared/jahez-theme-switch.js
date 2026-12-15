@@ -169,6 +169,15 @@
   function mount(){
     var body=document.body;
     if(!body)return;
+    /* الصفحات القديمة المضمّنة في تطبيق أندرويد لا تربط ورقة المظهر؛ نضمنها من هنا. */
+    try{
+      var hasCss=false,links=document.querySelectorAll('link[rel="stylesheet"]');
+      for(var i=0;i<links.length;i++){if((links[i].href||'').indexOf('jahez-themes.css')>=0){hasCss=true;break;}}
+      if(!hasCss){
+        var cs=document.currentScript&&document.currentScript.src?new URL('jahez-themes.css',document.currentScript.src).href:'./shared/jahez-themes.css?v=b7d31e04';
+        var l=document.createElement('link');l.rel='stylesheet';l.href=cs;document.head.appendChild(l);
+      }
+    }catch(_){}
     if(state.mode!=='default')body.setAttribute('data-jz-theme','energetic');
     var button=document.getElementById('jz-theme-toggle');
     if(!button){

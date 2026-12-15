@@ -1,3 +1,11 @@
+/* Two optional visual themes for the redesigned homepage. Content and routes remain untouched. */
+.jz-theme-toggle{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;
+  min-height:40px;padding:8px 13px;border:1px solid #ffffff55;border-radius:999px;
+  background:#ffffff18;color:#fff;font:inherit;font-size:12px;font-weight:850;
+  cursor:pointer;transition:background .18s ease,transform .18s ease,border-color .18s ease;
+}
+.jz-theme-toggle:hover{background:#ffffff2b;transform:translateY(-1px)}
 .jz-theme-toggle:focus-visible{outline:3px solid #f5c45e;outline-offset:3px}
 .jz-theme-icon{font-size:15px;line-height:1}
 body.om-shell.jz[data-jz-theme="energetic"]{
@@ -47,6 +55,8 @@ body.om-shell.jz[data-jz-theme="energetic"] :is(a,button,select):focus-visible{o
 @media(max-width:760px){
   .jz-theme-toggle{min-height:36px;padding:7px 10px;font-size:11px;gap:6px}
 }
+@media(max-width:430px){
+  .jz-theme-toggle{padding:7px 9px}.jz-theme-label{max-width:88px}
 }
 @media(prefers-reduced-motion:reduce){.jz-theme-toggle{transition:none}.jz-theme-toggle:hover{transform:none}}
 
