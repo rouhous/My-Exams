@@ -51,9 +51,9 @@ jobs:
             esac
             echo "::group::re-encode $path"
             gh api "repos/$REPO/git/blobs/$sha" -H "Accept: application/vnd.github.raw" > /tmp/src.audio
-            before=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/src.audio)
-            ffmpeg -y -hide_banner -loglevel error -i /tmp/src.audio -vn -map_metadata -1 -ac 1 -ar 44100 -b:a 64k /tmp/out.mp3
-            after=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/out.mp3)
+            before=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/src.audio < /dev/null)
+            ffmpeg -nostdin -y -hide_banner -loglevel error -i /tmp/src.audio -vn -map_metadata -1 -ac 1 -ar 44100 -b:a 64k /tmp/out.mp3
+            after=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/out.mp3 < /dev/null)
             newsize=$(stat -c%s /tmp/out.mp3)
             echo "$path: $((size/1048576)) MiB / ${before}s  ->  $((newsize/1048576)) MiB / ${after}s"
             if [ "$newsize" -ge "$LIMIT" ]; then
@@ -72,9 +72,13 @@ jobs:
       - name: Verify nothing is left over the limit
         run: |
           set -euo pipefail
-          sleep 15
-          gh api "repos/$REPO/git/trees/main?recursive=1" > /tmp/tree2.json
-          jq -r --argjson lim "$LIMIT" '.tree[] | select(.type=="blob" and (.size // 0) > $lim) | "\(.path)\t\(.size)"' /tmp/tree2.json > /tmp/big2.txt
+          for attempt in 1 2 3 4 5 6; do
+            gh api "repos/$REPO/git/trees/main?recursive=1" > /tmp/tree2.json
+            jq -r --argjson lim "$LIMIT" '.tree[] | select(.type=="blob" and (.size // 0) > $lim) | "\(.path)\t\(.size)"' /tmp/tree2.json > /tmp/big2.txt
+            [ -s /tmp/big2.txt ] || break
+            echo "attempt $attempt still sees: $(cat /tmp/big2.txt | tr '\t' ' ')"
+            sleep 10
+          done
           if [ -s /tmp/big2.txt ]; then
             while IFS=$'\t' read -r p s; do
               echo "::error file=$p::$p is $((s/1048576)) MiB. Cloudflare Pages refuses files over 25 MiB, so the site build fails until it is shrunk or moved out of the deployed tree."
