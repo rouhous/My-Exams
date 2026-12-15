@@ -192,14 +192,20 @@
     /* قسم استماع بلا ملف صوت (الوزارة لم تنشر التسجيل): تنبيه واضح للطالب. */
     function listenMissingHtml(P, sec) {
       var round = (P && (P.round || P.session)) || '';
-      var why = round ? ('الوزارة لم تنشر تسجيلًا لهذا الاختبار (' + round + ').') : 'الوزارة لم تنشر تسجيلًا لهذا الاختبار.';
+      /* ورقة وزارية: نسبة النشر للوزارة. ورقة من عندنا (trial/unit/train/...): صياغة محايدة بلا أي ادّعاء عن نسخة وزارية. */
+      var isMoe = !P || P.type === 'moe';
+      var head = isMoe ? 'هذا القسم بلا تسجيل في نسخة الوزارة' : 'هذا القسم بلا تسجيل صوتي';
+      var why = isMoe
+        ? (round ? ('الوزارة لم تنشر تسجيلًا لهذا الاختبار (' + round + ').') : 'الوزارة لم تنشر تسجيلًا لهذا الاختبار.')
+        : 'لا يوجد ملف صوتي مرفق بهذا القسم في هذه النسخة.';
+      var tail = isMoe ? ' الأسئلة مثبتة كما في الورقة الوزارية، ولا يمكن سماع النص.' : ' الأسئلة مكتوبة كاملة، ولا يمكن سماع النص.';
       var sp = sec && sec.scriptPdf;
       var ssrc = sp ? (typeof sp === 'string' ? sp : sp.src) : '';
       var slab = (sp && typeof sp === 'object' && sp.label) || 'افتح نص الاستماع الرسمي (PDF)';
       var link = ssrc ? '<a class="plisten-script" href="' + esc(ssrc) + '" target="_blank" rel="noopener">' + esc(slab) + '</a>' : '';
       return '<div class="plisten-missing noprint" role="note">' +
-        '<b>هذا القسم بلا تسجيل في نسخة الوزارة</b>' +
-        '<span>' + esc(why) + ' الأسئلة مثبتة كما في الورقة الوزارية، ولا يمكن سماع النص.</span>' +
+        '<b>' + head + '</b>' +
+        '<span>' + esc(why + tail) + '</span>' +
         link +
         '</div>';
     }
