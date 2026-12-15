@@ -28,6 +28,19 @@
     document.head.appendChild(sc);
   }
 
+  /* الانتظار حتى يصبح للوحدة عرض فعلي قبل الطلب، وإلا رفض AdSense الطلب (availableWidth=0) */
+  function pushWhenReady(ins, tries) {
+    tries = tries || 0;
+    if (ins.offsetWidth > 0) {
+      var q = (window.adsbygoogle = window.adsbygoogle || []);
+      q.requestNonPersonalizedAds = 1;
+      try { q.push({}); } catch (e) {}
+      return;
+    }
+    if (tries > 60) return;
+    setTimeout(function () { pushWhenReady(ins, tries + 1); }, 50);
+  }
+
   function mount(box) {
     if (!box || box.getAttribute('data-ad-mounted') === '1') return;
     if (!navigator.onLine) { box.hidden = true; return; }
@@ -51,9 +64,7 @@
     box.appendChild(ins);
 
     ensureLoader();
-    var q = (window.adsbygoogle = window.adsbygoogle || []);
-    q.requestNonPersonalizedAds = 1;
-    try { q.push({}); } catch (e) {}
+    pushWhenReady(ins);
 
     var settled = false;
     function settle(filled) {
