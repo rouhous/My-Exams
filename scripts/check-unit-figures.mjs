@@ -69,7 +69,7 @@ export function checkUnitFigures({ quiet = false, dir = DIR, all = false } = {})
     const figCount = paths.size;
     const seen = [];
     let n = 0;
-    const walk = (it, label, ancFig = false, ancTab = false, laterFig = false) => {
+    const walk = (it, label, ancFig = false, ancTab = false, laterFig = false, exc = null) => {
       if (!it) return;
       const t = txt(it);
       const self = own(it);
@@ -89,10 +89,11 @@ export function checkUnitFigures({ quiet = false, dir = DIR, all = false } = {})
         seen.push(`${label}: إشارة إلى جدول بلا جدول — «${(t.match(TAB_REF) || [''])[0]}»`);
       /* keyNote يقول صراحةً إن صور الأصل حُوّلت إلى وصف: هذا استبدال شكل بالكلام،
          ما لم تسجّل الورقة سببًا صريحًا (figException) لأن الشكل غير قابل للقص. */
-      if (DESC_REPLACED.test(String(it.keyNote || '')) && !it.figException)
+      const exception = it.figException || exc;
+      if (DESC_REPLACED.test(String(it.keyNote || '')) && !exception)
         seen.push(`${label}: keyNote يقول إن الشكل استُبدل بوصف نصي — يحتاج قصًّا أو figException`);
       for (const kid of [].concat(it.parts || [], it.subItems || []))
-        walk(kid, label + '.' + ((it.parts || []).indexOf(kid) + 1), has.fig, has.tab, laterFig);
+        walk(kid, label + '.' + ((it.parts || []).indexOf(kid) + 1), has.fig, has.tab, laterFig, exception);
     };
     for (const s of P.sections || []) {
       const items = s.items || [];
