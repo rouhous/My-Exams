@@ -4,8 +4,12 @@ import android.app.Activity;
 import android.content.Intent;
 import android.graphics.Color;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.view.Gravity;
+import android.view.View;
 import android.view.ViewGroup;
+import android.view.WindowInsets;
 import android.webkit.ServiceWorkerClient;
 import android.webkit.ServiceWorkerController;
 import android.webkit.WebResourceRequest;
@@ -15,39 +19,78 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
-import java.io.ByteArrayInputStream;
 import java.io.InputStream;
 
 /**
- * جاهز للاختبار — offline shell (no audio in the APK).
+ * جاهز للاختبارات — offline shell.
  *
- * The whole site shell (pages, question banks, images) is bundled under assets/www and
- * served from there, while anything not bundled (audio, licence, progress) goes to the
- * network as usual. Same origin as the real site, so localStorage, the Service Worker
- * and the on-demand audio downloads behave exactly like they do on the web.
- *
- * ServiceWorkerClient interception is needed because, once the site's Service Worker is
- * controlling the page, its fetches no longer pass through WebViewClient.
+ * System-bar insets are applied once at the native WebView container. This prevents
+ * Android 15 edge-to-edge from leaving an oversized blank band above the web page.
+ * The chat bubble and all website UI remain untouched.
  */
 public class MainActivity extends Activity {
 
     static final String HOME = "https://myexams.rouhous.com/";
     static final String HOST = "myexams.rouhous.com";
+    private static final int STATUS_BAR_COLOR = Color.rgb(49, 39, 110);
 
     private WebView web;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        getWindow().setStatusBarColor(Color.parseColor("#0f4c55"));
+
+        getWindow().setStatusBarColor(STATUS_BAR_COLOR);
         getWindow().setNavigationBarColor(Color.WHITE);
 
+        // Root draws the status-bar backdrop; the WebView itself is inset below it.
         FrameLayout root = new FrameLayout(this);
-        root.setBackgroundColor(Color.WHITE);
+        root.setBackgroundColor(STATUS_BAR_COLOR);
+
         web = new WebView(this);
-        root.addView(web, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        web.setBackgroundColor(Color.WHITE);
+        FrameLayout.LayoutParams webParams = new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
+        root.addView(web, webParams);
+
+        // Keep the gesture/navigation area white while the page ends above it.
+        View navigationInset = new View(this);
+        navigationInset.setBackgroundColor(Color.WHITE);
+        navigationInset.setClickable(false);
+        root.addView(navigationInset, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, 0, Gravity.BOTTOM));
+
+        root.setOnApplyWindowInsetsListener((view, insets) -> {
+            int topInset;
+            int bottomInset;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                android.graphics.Insets bars = insets.getInsets(
+                        WindowInsets.Type.statusBars()
+                                | WindowInsets.Type.navigationBars()
+                                | WindowInsets.Type.displayCutout());
+                topInset = bars.top;
+                bottomInset = insets.getInsets(WindowInsets.Type.navigationBars()).bottom;
+            } else {
+                topInset = insets.getSystemWindowInsetTop();
+                bottomInset = insets.getSystemWindowInsetBottom();
+            }
+
+            FrameLayout.LayoutParams pageParams =
+                    (FrameLayout.LayoutParams) web.getLayoutParams();
+            pageParams.topMargin = topInset;
+            pageParams.bottomMargin = bottomInset;
+            web.setLayoutParams(pageParams);
+
+            FrameLayout.LayoutParams navParams =
+                    (FrameLayout.LayoutParams) navigationInset.getLayoutParams();
+            navParams.height = bottomInset;
+            navParams.gravity = Gravity.BOTTOM;
+            navigationInset.setLayoutParams(navParams);
+            return insets;
+        });
+
         setContentView(root);
+        root.requestApplyInsets();
 
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -104,7 +147,7 @@ public class MainActivity extends Activity {
             InputStream d = open(p + "/index.html");
             if (d != null) { in = d; p = p + "/index.html"; }
         }
-        if (in == null) return null;              // not bundled: audio, licence, progress -> network
+        if (in == null) return null;
         return new WebResourceResponse(mime(p), charset(p), in);
     }
 
