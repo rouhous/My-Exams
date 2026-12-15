@@ -190,6 +190,9 @@ const { checkFigureRefs } = await import('./check-figure-refs.mjs');
 checkFigureRefs();
 /* حارس أشكال اختبارات الوحدة (قرار المستخدم ١٥ ديسمبر ٢٠٢٦): تحذير فقط الآن،
    يصير حاجزًا يوقف النشر بعد ما تُصلَح المواضع المعلومة. */
+/* حدّ كلاودفلير Pages: ملف واحد أكبر من ٢٥ ميغا يوقف النشر كله — يُكشف قبل الدفع. */
+const { checkFileSize } = await import('./check-file-size.mjs');
+if (checkFileSize().length) process.exitCode = 1;
 const { checkUnitFigures } = await import('./check-unit-figures.mjs');
 const unitFig = checkUnitFigures({ quiet: true });
 if (unitFig.bad.length) {
