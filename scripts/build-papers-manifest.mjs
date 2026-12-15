@@ -188,6 +188,12 @@ checkMarks();
 /* إشارات الأشكال الناقصة: تحذير فقط. */
 const { checkFigureRefs } = await import('./check-figure-refs.mjs');
 checkFigureRefs();
+/* حارس أشكال اختبارات الوحدة (قرار المستخدم ١٥ ديسمبر ٢٠٢٦): تحذير فقط الآن،
+   يصير حاجزًا يوقف النشر بعد ما تُصلَح المواضع المعلومة. */
+const { checkUnitFigures } = await import('./check-unit-figures.mjs');
+const unitFig = checkUnitFigures({ quiet: true });
+if (unitFig.bad.length) console.log(`تحذير (حارس أشكال اختبارات الوحدة): ${unitFig.bad.length} ورقة · ${unitFig.bad.reduce((a, x) => a + x.seen.length, 0)} موضع — ${unitFig.bad.map((x) => x.id).join(', ')}`);
+else console.log(`✓ حارس أشكال اختبارات الوحدة: ${unitFig.figScope} اختبار وحدة، كل إشارة شكل معها صورتها.`);
 const { checkImageWeight } = await import('./check-image-weight.mjs');
 checkImageWeight();
 /* حارس إجابات الفروع: نقاط الفروع = درجة المفردة، ولا إجابات على المستوى الأم. */
