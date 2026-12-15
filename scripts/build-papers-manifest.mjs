@@ -192,7 +192,11 @@ checkFigureRefs();
    يصير حاجزًا يوقف النشر بعد ما تُصلَح المواضع المعلومة. */
 const { checkUnitFigures } = await import('./check-unit-figures.mjs');
 const unitFig = checkUnitFigures({ quiet: true });
-if (unitFig.bad.length) console.log(`تحذير (حارس أشكال اختبارات الوحدة): ${unitFig.bad.length} ورقة · ${unitFig.bad.reduce((a, x) => a + x.seen.length, 0)} موضع — ${unitFig.bad.map((x) => x.id).join(', ')}`);
+if (unitFig.bad.length) {
+  console.error(`\n✗ حارس أشكال اختبارات الوحدة: ${unitFig.bad.length} ورقة · ${unitFig.bad.reduce((a, x) => a + x.seen.length, 0)} موضع — البناء لا يمر:`);
+  for (const x of unitFig.bad) console.error(`  ${x.id} · ${x.seen.slice(0, 4).join(' | ')}`);
+  process.exitCode = 1;
+}
 else console.log(`✓ حارس أشكال اختبارات الوحدة: ${unitFig.figScope} اختبار وحدة، كل إشارة شكل معها صورتها.`);
 const { checkImageWeight } = await import('./check-image-weight.mjs');
 checkImageWeight();
