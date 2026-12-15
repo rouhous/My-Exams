@@ -653,5 +653,5 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 
 /* رموز الشكل تُرسم في HTML فوق الصورة (أ/ب/ج/د أو ١/٢/٣)، وتُطبع معها. */
 .svgbox.figov{position:relative;display:inline-block;max-width:100%}
-.svgbox.figov .fmark{position:absolute;transform:translate(-50%,-50%);min-width:26px;height:26px;padding:0 4px;border-radius:50%;background:#fff;border:2px solid #111;color:#111;font:700 15px/22px system-ui,Tahoma,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff;z-index:2}
+.svgbox.figov .fmark{position:absolute;transform:translate(-50%,-50%);min-width:21px;height:21px;padding:0 3px;border-radius:50%;background:#fff;border:1.6px solid #111;color:#111;font:700 12px/18px system-ui,Tahoma,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff;z-index:2}
 @media print{.svgbox.figov .fmark{background:#fff!important;color:#000!important;border-color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
