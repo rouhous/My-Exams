@@ -1,20 +1,25 @@
-# Android app workspace — جاهز للاختبارات
+# جاهز للاختبارات — Android app fixes
 
-This directory is reserved for the Android application build and app-only fixes.
+هذا المجلد مخصص لتعديلات تطبيق Android فقط. الموقع لم يتم تعديله.
 
-## Scope
-- Apply the mobile safe-area / status-bar spacing corrections across the Android app pages.
-- Correct bottom navigation and footer/privacy-bar overlap in the app container.
-- Leave the chat bubble unchanged.
-- Do not modify the hosted website as part of this work.
+## الإصلاح المضاف
 
-## Current state
-- The available artifact is the APK: `Jahez-Exams-1.3.12-statusbar-c4a93b68.apk`.
-- The original Android Studio project and signing keystore have not yet been supplied.
-- An APK alone is not a safe substitute for the original source project and cannot guarantee a compatible signed update.
+- معالجة المساحة العلوية الزائدة التي ظهرت في لقطة الشاشة.
+- قراءة Insets الخاصة بشريط الحالة وشريط التنقل من Android.
+- إزاحة WebView بمقدار Insets الحقيقي مرة واحدة فقط، بدلاً من ترك فراغ إضافي فوق محتوى الصفحة.
+- إبقاء خلفية شريط الحالة بلون التطبيق، ومنطقة التنقل السفلية بيضاء.
+- لم يتم تغيير فقاعة المحادثة أو HTML/CSS الخاص بالموقع.
 
-## Next required inputs
-1. Original Android Studio project ZIP or the exact Android source repository.
-2. Original signing keystore and its alias/passwords, supplied securely (do not commit credentials here).
+## الملفات
 
-No rebuilt APK or source-code patch has been committed yet.
+- `java/com/rouhous/myexams/MainActivity.java` — نسخة مصدر Android المعدلة داخل هذا المجلد.
+- `../android-shell/java/com/rouhous/myexams/MainActivity.java` — المصدر الأساسي الذي يستخدمه بناء التطبيق.
+- `../android-shell/README.md` — تعليمات البناء والتوقيع الموجودة للمشروع.
+
+## البناء
+
+استخدم تعليمات البناء في `android-shell/README.md`. تأكد أن أمر البناء يترجم ملف `MainActivity.java` من مجلد `android-shell/java` بعد هذا التعديل.
+
+## ملاحظة الاختبار
+
+هذا تعديل مصدر فقط؛ لم يتم إنشاء APK أو اختباره على جهاز فعلي في هذه الخطوة. بعد البناء، اختبر أعلى الصفحة الرئيسية وصفحة الصف وصفحة المادة وصفحة الدرس للتأكد من أن بداية محتوى WebView تقع مباشرة أسفل شريط الحالة، وأن المساحة السفلية لا تتداخل مع شريط التنقل.
