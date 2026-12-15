@@ -2,6 +2,8 @@
    غير مخصّص (NPA) + معاملة الفئة العمرية (TEEN) + إخفاء بلا إنترنت وبلا مربّع فارغ. */
 (function () {
   'use strict';
+  /* داخل التطبيق: لا AdSense في WebView — البانر الأصلي (AdMob) هو اللي يخدم. */
+  if (window.AndroidAds) return;
   var CLIENT = 'ca-pub-4398872382599598';
   var SLOT = '6637882222';
   var AGE = '2';            /* 2 = teen (تحت 16) · 1 = child */
