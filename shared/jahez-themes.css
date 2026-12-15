@@ -59,3 +59,216 @@ body.om-shell.jz[data-jz-theme="energetic"] :is(a,button,select):focus-visible{o
   .jz-theme-toggle{padding:7px 9px}.jz-theme-label{max-width:88px}
 }
 @media(prefers-reduced-motion:reduce){.jz-theme-toggle{transition:none}.jz-theme-toggle:hover{transform:none}}
+
+/* ===================================================================
+   النمط الأكاديمي على صفحات التطبيق (موحّد لكل صفحة، لا يخصّ الرئيسية).
+   المحدِّد يبدأ من <html data-jz-theme="energetic"> حتى يُطبَّق قبل أول رسم،
+   ولا يمسّ صفحة الورقة الوزارية (paper.html) لأن جسمها ليس .jz.
+   =================================================================== */
+html[data-jz-theme="energetic"] body.jz{
+  --om-green:#5141c8;--om-deep:#30266f;--om-gold:#ffb84d;--om-paper:#f2f0ff;
+  --om-text:#252044;--om-border:#e1def7;--om-muted:#77739a;
+  --jz-coral:#ff6f91;--jz-tint:#eeebff;--jz-card:#fff;
+  --jc-ink:#252044;--jc-deep:#30266f;--jc-green:#5141c8;--jc-lime:#ffd166;
+  --jc-coral:#ff6f91;--jc-paper:#f2f0ff;--jc-white:#fff;--jc-muted:#77739a;
+  --jc-line:#e1def7;--jc-shadow:0 18px 48px rgba(61,46,156,.12);
+  background:var(--om-paper);color:var(--om-text);
+}
+html[data-jz-theme="energetic"] body.jz .site-credit{
+  background:#241b57;color:#ffd166;border-bottom-color:rgba(255,209,102,.3);
+}
+html[data-jz-theme="energetic"] body.jz .om-top{
+  background:linear-gradient(105deg,#30266f,#5141c8 70%,#087eae);border-bottom:3px solid #ffd166;
+}
+html[data-jz-theme="energetic"] body.jz .om-brand{color:#fff}
+html[data-jz-theme="energetic"] body.jz .om-hero{
+  background:#eeebff!important;background-image:none!important;border-bottom:1px solid #e1def7;
+}
+html[data-jz-theme="energetic"] body.jz .om-hero h1{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .om-hero p{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .om-hero .om-mark{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .om-hero::after{
+  background:linear-gradient(90deg,transparent,#b3a9ee 35% 65%,transparent);
+}
+html[data-jz-theme="energetic"] body.jz .om-footer{
+  background:#30266f;color:#f2f0ff;border-top:3px solid #ffd166;
+}
+html[data-jz-theme="energetic"] body.jz .om-footer a{color:#ffd166}
+html[data-jz-theme="energetic"] body.jz .om-btn{background:#5141c8;color:#fff}
+html[data-jz-theme="energetic"] body.jz .om-btn.outline{background:#fff;border-color:#cfc8f6;color:#30266f}
+html[data-jz-theme="energetic"] body.jz .om-intro{background:#eeebff;border-color:#d7d0ff;color:#30266f}
+html[data-jz-theme="energetic"] body.jz .om-card,
+html[data-jz-theme="energetic"] body.jz .om-quick a{
+  background:linear-gradient(140deg,#fff,#f7f5ff);border-color:#e1def7;color:#30266f;
+  box-shadow:0 3px 9px rgba(61,46,156,.1);
+}
+html[data-jz-theme="energetic"] body.jz .om-card small,
+html[data-jz-theme="energetic"] body.jz .om-quick small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .om-symbol{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .om-quick a.primary{background:linear-gradient(135deg,#5141c8,#087eae);color:#fff}
+html[data-jz-theme="energetic"] body.jz .om-quick a.gold,
+html[data-jz-theme="energetic"] body.jz .om-btn.gold{background:linear-gradient(130deg,#ffd166,#f0b429);color:#30266f}
+html[data-jz-theme="energetic"] body.jz .om-card-comprehensive{
+  border-color:#cfc8f6;background:linear-gradient(140deg,#eeebff,#e4dfff);
+}
+html[data-jz-theme="energetic"] body.jz .om-formpanel{background:#fff;border-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .om-formpanel select{border-color:#d9d3f7;color:#252044}
+html[data-jz-theme="energetic"] body.jz .om-breadcrumb a{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .om-section h2{color:#30266f}
+html[data-jz-theme="energetic"] body.jz :is(a,button,select,summary):focus-visible{outline-color:#ff9f43}
+html[data-jz-theme="energetic"] body.jz .jz-bn{background:#fff;border-top-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .jz-bn a{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .jz-bn a.on{color:#5141c8}
+
+/* سلّم التعلّم: الفصل، المادة، الوحدة، الدرس */
+html[data-jz-theme="energetic"] body.jz .lp-crumb{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .lp-crumb a{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .lp-h1{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .lp-sub{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .lp-sec{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .lp-card{
+  background:#fff;border-color:#e1def7;box-shadow:0 1px 3px rgba(61,46,156,.08);
+}
+html[data-jz-theme="energetic"] body.jz .lp-card:active{background:#f6f4ff}
+html[data-jz-theme="energetic"] body.jz .lp-card .lp-ico{background:#eeebff;color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .lp-card h3{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .lp-card p{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .lp-card .lp-arrow{color:#b3a9ee}
+html[data-jz-theme="energetic"] body.jz .lp-badge{background:#e6e2ff;color:#4934b8}
+html[data-jz-theme="energetic"] body.jz .lp-badge.part{background:#fff4df;color:#80501b}
+html[data-jz-theme="energetic"] body.jz .lp-badge.soon{background:#efeaff;color:#6b63a0}
+html[data-jz-theme="energetic"] body.jz .lp-mini{
+  background:#eeebff;border-color:#d7d0ff;color:#4934b8;
+}
+html[data-jz-theme="energetic"] body.jz .lp-list{background:#fff;border-color:#e1def7;box-shadow:0 1px 3px rgba(61,46,156,.08)}
+html[data-jz-theme="energetic"] body.jz .lp-row{border-bottom-color:#efedfb}
+html[data-jz-theme="energetic"] body.jz .lp-row:active{background:#f6f4ff}
+html[data-jz-theme="energetic"] body.jz .lp-row .n{background:#eeebff;color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .lp-row .t{color:#252044}
+html[data-jz-theme="energetic"] body.jz .lp-row .p{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .lp-btn.pri{background:linear-gradient(100deg,#5141c8,#087eae);color:#fff}
+html[data-jz-theme="energetic"] body.jz .lp-btn.sec{background:#fff;border-color:#d9d3f7;color:#30266f}
+html[data-jz-theme="energetic"] body.jz .lp-note{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .lp-empty{background:#fff;border-color:#d7d0ff;color:#77739a}
+html[data-jz-theme="energetic"] body.jz .lp-papers{color:#77739a}
+
+/* مكوّنات jahez-app المشتركة */
+html[data-jz-theme="energetic"] body.jz .card{background:#fff;border-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .grade{background:#fff;border-color:#e1def7;color:#30266f}
+html[data-jz-theme="energetic"] body.jz .grade small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .grade.gon{background:#5141c8;border-color:#5141c8;color:#fff}
+html[data-jz-theme="energetic"] body.jz .gb{
+  background:linear-gradient(100deg,#5141c8,#087eae);border-color:transparent;color:#fff;
+}
+html[data-jz-theme="energetic"] body.jz h2{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .tabs{background:#eeebff}
+html[data-jz-theme="energetic"] body.jz .tabs div{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .tabs .on{background:#5141c8;color:#fff}
+html[data-jz-theme="energetic"] body.jz .chip{background:#fff;border-color:#d9d3f7;color:#30266f}
+html[data-jz-theme="energetic"] body.jz .chip.on{background:#5141c8;border-color:#5141c8;color:#fff}
+html[data-jz-theme="energetic"] body.jz .row{background:#fff;border-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .row small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .row.live:active{background:#f6f4ff}
+html[data-jz-theme="energetic"] body.jz .ic{background:#5141c8;color:#fff}
+html[data-jz-theme="energetic"] body.jz .pill{background:#eeebff;color:#4934b8}
+html[data-jz-theme="energetic"] body.jz .mt div,
+html[data-jz-theme="energetic"] body.jz .mt a{background:#fff;border-color:#d9d3f7;color:#30266f}
+html[data-jz-theme="energetic"] body.jz .mt .on{background:#ff6f91;border-color:#ff6f91;color:#fff}
+html[data-jz-theme="energetic"] body.jz .src{background:#fff;border-color:#d7d0ff;color:#77739a}
+html[data-jz-theme="energetic"] body.jz .sel select{border-color:#d9d3f7;color:#252044}
+html[data-jz-theme="energetic"] body.jz .row2{background:#fff;border-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .row2 .rt small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .fb{border-color:#5141c8;color:#5141c8;background:#fff}
+html[data-jz-theme="energetic"] body.jz .fb.pri{background:#5141c8;color:#fff}
+html[data-jz-theme="energetic"] body.jz .hero{background:#eeebff;border-bottom-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .hero h1{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .hero small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .cont{background:#fff;border-color:#d9d3f7}
+html[data-jz-theme="energetic"] body.jz .cont b{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .cont small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .res{background:#fff;border-color:#e1def7}
+html[data-jz-theme="energetic"] body.jz .res .m{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .res .s{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .cg .row{border-color:#e1def7}
+
+/* صفحات الصف والفصل: البطاقات المكتوبة داخل الصفحة */
+html[data-jz-theme="energetic"] body.jz .pv-terms .concept-term-big{
+  background:#fff;border-color:#e1def7;color:#30266f;
+}
+html[data-jz-theme="energetic"] body.jz .pv-terms .concept-term-big small{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .pv-terms .concept-term-big.pv-soon{
+  background:#f6f4ff;border-color:#cfc8f6;color:#6b63a0;
+}
+html[data-jz-theme="energetic"] body.jz .pv-soon-card{
+  background:#f6f4ff;border-color:#cfc8f6;color:#6b63a0;
+}
+html[data-jz-theme="energetic"] body.jz .tree-h{color:#30266f;border-bottom-color:rgba(48,38,111,.12)}
+
+/* صفحة الوحدة والدرس: الكتل المكتوبة داخل الصفحة */
+html[data-jz-theme="energetic"] body.jz .zu,
+html[data-jz-theme="energetic"] body.jz .lz{
+  background:#fff;border-color:#e1def7;box-shadow:0 2px 9px rgba(61,46,156,.08);
+}
+html[data-jz-theme="energetic"] body.jz .zu h3,
+html[data-jz-theme="energetic"] body.jz .lz h3{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .zu .hint,
+html[data-jz-theme="energetic"] body.jz .lz .hint{color:#77739a}
+html[data-jz-theme="energetic"] body.jz .zgs{
+  background:linear-gradient(180deg,#f6f4ff,#eeebff);border-inline-start-color:#5141c8;color:#252044;
+}
+html[data-jz-theme="energetic"] body.jz .zles{border-bottom-color:#efedfb}
+html[data-jz-theme="energetic"] body.jz .zles span.p{color:#30266f}
+html[data-jz-theme="energetic"] body.jz .lcard{border-color:#e1def7;background:#fff}
+html[data-jz-theme="energetic"] body.jz .lcard .lh{background:linear-gradient(90deg,#30266f,#5141c8)}
+html[data-jz-theme="energetic"] body.jz .lcard .lb{color:#252044}
+html[data-jz-theme="energetic"] body.jz .lcard .lb .cap{color:#8a86ab}
+html[data-jz-theme="energetic"] body.jz .lcard .lb a.open{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .zb li{color:#252044;border-bottom-color:#efedfb}
+html[data-jz-theme="energetic"] body.jz .zb li:before{color:#ffb84d}
+html[data-jz-theme="energetic"] body.jz .kwrow b{color:#5141c8}
+html[data-jz-theme="energetic"] body.jz .kw{background:#eeebff;border-color:#d7d0ff;color:#4934b8}
+html[data-jz-theme="energetic"] body.jz .cm{
+  background:#fff6e6;border-color:#f2dfae;border-inline-start-color:#ffb84d;color:#4a3a10;
+}
+html[data-jz-theme="energetic"] body.jz .cm b{color:#8a6d0b}
+html[data-jz-theme="energetic"] body.jz .sc{background:#30266f;color:#fff}
+
+/* سياسة الخصوصية: نفس اللوحة، بمتغيّرات الصفحة */
+html[data-jz-theme="energetic"] body.pp-page{
+  --pp-teal:#30266f;--pp-teal-2:#5141c8;--pp-gold:#ffd166;--pp-ink:#252044;
+  --pp-soft:#77739a;--pp-line:#e1def7;--pp-bg:#f2f0ff;
+  background:var(--pp-bg);color:var(--pp-ink);
+}
+html[data-jz-theme="energetic"] body.pp-page .pp-card a{color:#4934b8}
+html[data-jz-theme="energetic"] body.pp-page .pp-note{background:#fff6e6;border-color:#f2dfae}
+
+/* داخل عنوان الوحدة/الدرس (g5-flow-intro) الخلفية غامقة، فالنصّ يبقى فاتحًا. */
+html[data-jz-theme="energetic"] body.jz .g5-flow-intro .lp-h1{color:#fff}
+html[data-jz-theme="energetic"] body.jz .g5-flow-intro .lp-sub{color:#d8d3f7}
+html[data-jz-theme="energetic"] body.jz .g5-flow-intro .lp-crumb{color:#d8d3f7}
+html[data-jz-theme="energetic"] body.jz .g5-flow-intro .lp-crumb a{color:#ffd166}
+/* شريط التنقّل السريع المولَّد بأنماط سطرية */
+html[data-jz-theme="energetic"] body.jz #pvquick{
+  background:#eeebff!important;border-bottom-color:#e1def7!important;
+}
+html[data-jz-theme="energetic"] body.jz #pvquick a{
+  background:#fff!important;border-color:#d9d3f7!important;color:#30266f!important;
+}
+html[data-jz-theme="energetic"] body.jz #pvquick a[style*="0f6258"]{
+  background:#5141c8!important;border-color:#5141c8!important;color:#fff!important;
+}
+/* شريط الموافقة/الإعلانات */
+html[data-jz-theme="energetic"] body [class*="mexc"] a{color:#4934b8!important}
+html[data-jz-theme="energetic"] body .mexc-go{background:#5141c8!important}
+html[data-jz-theme="energetic"] body :is(.mexc-one,.mexc-inline-yes){
+  border-color:#5141c8!important;background:#5141c8!important;color:#fff!important;
+}
+html[data-jz-theme="energetic"] body.jz .g5-flow-intro .lp-crumb a:visited{color:#ffd166}
+/* لوحة الموافقة/الإعدادات (تُبنى وقت التشغيل) */
+html[data-jz-theme="energetic"] body .mexc-box{background:#f2f0ff;color:#252044}
+html[data-jz-theme="energetic"] body .mexc-box h2{color:#30266f}
+html[data-jz-theme="energetic"] body .mexc-lab{border-color:#e1def7;background:#fff}
+html[data-jz-theme="energetic"] body .mexc-note{color:#77739a}
+html[data-jz-theme="energetic"] body .mexc-inline-no{border-color:#d9d3f7;background:#fff;color:#30266f}
+html[data-jz-theme="energetic"] body .mexc-off{background:#fff6e6;border-color:#f2dfae;color:#7a5514}
+html[data-jz-theme="energetic"] body .mexc-off a{color:#4934b8}
