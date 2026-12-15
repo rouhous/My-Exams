@@ -4,7 +4,7 @@ window.PAPERS["g9-english-trial-d"] = {
   "gradeAr": "الصف التاسع",
   "subject": "اللغة الإنجليزية",
   "term": 1,
- "type": "trial",
+  "type": "trial",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "اختبار تجريبي الصف التاسع · النموذج الرابع · الفصل الدراسي الأول",
   "session": "الصف التاسع · النموذج الرابع",
@@ -98,10 +98,7 @@ window.PAPERS["g9-english-trial-d"] = {
         }
       ],
       "instruction": "You are going to hear five short texts. Listen, and for each question, shade in the bubble above the correct picture.",
-      "audio": {
-        "src": "shared/audio/past/g9-english-trial-d-l1.mp3",
-        "label": "تسجيل الاستماع للنموذج التجريبي"
-      }
+      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
     },
     {
       "title": "LISTENING 2 (Items 6–10)",
@@ -163,10 +160,7 @@ window.PAPERS["g9-english-trial-d"] = {
         }
       ],
       "instruction": "You are going to hear an interview. Listen, and for each item, shade in the bubble next to the correct answer.",
-      "audio": {
-        "src": "shared/audio/past/g9-english-trial-d-l2.mp3",
-        "label": "تسجيل الاستماع للنموذج التجريبي"
-      }
+      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
     },
     {
       "title": "GRAMMAR/VOCABULARY (Items 1–10)",
