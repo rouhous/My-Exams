@@ -150,8 +150,6 @@ function sectionHTML(term,sec,cur,paps,en){
   if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
   if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
-  o+=hasOwnMistake?row('./mistakes.html?grade='+g+'&subject='+enc+'&term='+term,'⚠','خطأ شائع','أخطاء الطلبة في هذه المادة، والصواب أمام كل واحد منها'):(hasMistake?row('./revision/v'+g+term+'.html','⚠','خطأ شائع','الأخطاء الشائعة في مراجعة '+esc(n)):pend('⚠','خطأ شائع','لم تُنشر صفحة الأخطاء الشائعة لهذه المادة بعد'));
-  if(te)o+=row('./revision/g'+g+'.html','⟳','المراجعة الذكية','مراجعة موجّهة حسب أدائك');
  }else{
   var ZA=(typeof ZAW!=='undefined')?ZAW:[];
   var mrows=ZA.filter(function(r){return r[0]===g&&r[3]===n&&String(r[2])===String(term)&&r[7]!=='l'});
@@ -224,7 +222,8 @@ window.addEventListener('click',function(e){
 function render(){
  var en=!ZU&&/إنجليزية/.test(n);if(en)document.body.classList.add('jz-en-page');
  var ready=!!(ZU&&(hasT1||hasT2));
- var st=parse(),term=st.t||'1',sec=st.sec||Q('sec')||'';
+ /* بلا صفحة وسطية: المادة تفتح مباشرة على مراجعتها للفصل المختار. */
+ var st=parse(),term=st.t||'1',sec=st.sec||Q('sec')||'rev';
  var cur=ready?(term==='2'?t2:t1):null;
  var paps=[],o='<div class="cg">';
  if(sec){o+=sectionHTML(term,sec,cur,paps,en)}
