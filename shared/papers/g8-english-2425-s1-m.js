@@ -29,18 +29,21 @@ window.PAPERS["g8-english-2425-s1-m"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",
-      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-fb05ca06.pdf", "label": "افتح نص الاستماع الرسمي (PDF)"},
+   "scriptPdf": {
+    "src": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-fb05ca06.pdf",
+    "label": "افتح نص الاستماع الرسمي (PDF)"
+   },
    "instruction": "You are going to hear five people speaking. What are they doing? Listen and for each item, shade in the bubble under the correct option.",
    "note": "التسجيل الصوتي لهذه الدورة غير منشور في أرشيف الوزارة (لا يوجد ملف mp3 لاختبار ٢٠٢٤/٢٠٢٥)؛ نص الاستماع مطبوع في ملف الاختبار الأصلي ولم يُدرج هنا حتى لا يُقرأ بدل أن يُسمَع.",
    "keyLabel": "نص الاستماع — للمعلّم",
    "keyText": [
- "نص الاستماع — LISTENING 1 (Items 1–5): You are going to hear five people speaking. What are they doing? Listen to the text twice and complete your answer.",
- "1. I am in the kitchen. I love mixing ingredients and trying out new recipes. The best part is sharing what I make.",
- "2. I love exploring new places. I often visit parks and museums, discovering interesting things along the way.",
- "3. I am listening to my favorite songs. I like to sing along and sometimes even make up my own tunes.",
- "4. During weekends, I like to get together with friends in the pool near our house. We often swim, and then have some snacks.",
- "5. I am planting my favorite plants in our small farm. I love watching them grow and making my space feel bright and lively."
-],
+    "نص الاستماع — LISTENING 1 (Items 1–5): You are going to hear five people speaking. What are they doing? Listen to the text twice and complete your answer.",
+    "1. I am in the kitchen. I love mixing ingredients and trying out new recipes. The best part is sharing what I make.",
+    "2. I love exploring new places. I often visit parks and museums, discovering interesting things along the way.",
+    "3. I am listening to my favorite songs. I like to sing along and sometimes even make up my own tunes.",
+    "4. During weekends, I like to get together with friends in the pool near our house. We often swim, and then have some snacks.",
+    "5. I am planting my favorite plants in our small farm. I love watching them grow and making my space feel bright and lively."
+   ],
    "items": [
     {
      "m": 1,
@@ -112,22 +115,30 @@ window.PAPERS["g8-english-2425-s1-m"] = {
      "a": 1,
      "paperNumber": 5
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g8-english-2425-s1-m-listening1-v3.mp3",
+    "label": "تسجيل من إعدادنا من نص الوزارة",
+    "note": "تسجيل من إعدادنا من نص الوزارة، وليس تسجيلًا وزاريًا"
+   }
   },
   {
    "title": "LISTENING 2 (Items 6–10)",
-      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-fb05ca06.pdf", "label": "افتح نص الاستماع الرسمي (PDF)"},
+   "scriptPdf": {
+    "src": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-fb05ca06.pdf",
+    "label": "افتح نص الاستماع الرسمي (PDF)"
+   },
    "instruction": "You are going to hear Sara talking about a school celebration. Listen and for each item, write a short answer (not more than FOUR WORDS).",
    "note": "التسجيل الصوتي لهذه الدورة غير منشور في أرشيف الوزارة (لا يوجد ملف mp3 لاختبار ٢٠٢٤/٢٠٢٥)؛ نص الاستماع مطبوع في ملف الاختبار الأصلي ولم يُدرج هنا حتى لا يُقرأ بدل أن يُسمَع.",
    "keyLabel": "نص الاستماع — للمعلّم",
    "keyText": [
- "نص الاستماع — LISTENING 2 (Items 6–10): You are going to hear Sara talking about a school traditional celebration. Listen to the text twice and answer the questions.",
- "Two years ago, our school decided to have a traditional celebration at the end of the academic year. I invited two of my friends from Britain, Sara and her mother, to experience this special event. They arrived at the end of April.",
- "The next morning, we went to the school fair. The atmosphere was exciting with colorful decorations and cheerful music.",
- "During the break time, we enjoyed a presentation about the history of Oman done by grade eight students, including traditional dances and a play about Omani history.",
- "Later, we visited the game section where we tried our luck at different traditional games. Sara’s mother won a gift of a camel toy, which she liked very much. We also participated in making pottery, Sara made a very beautiful pot with Islamic designs.",
- "At the end of the day, we took photographs in traditional clothes. Sara and her mother loved the shuwa and halwa. It was an unforgettable experience."
-],
+    "نص الاستماع — LISTENING 2 (Items 6–10): You are going to hear Sara talking about a school traditional celebration. Listen to the text twice and answer the questions.",
+    "Two years ago, our school decided to have a traditional celebration at the end of the academic year. I invited two of my friends from Britain, Sara and her mother, to experience this special event. They arrived at the end of April.",
+    "The next morning, we went to the school fair. The atmosphere was exciting with colorful decorations and cheerful music.",
+    "During the break time, we enjoyed a presentation about the history of Oman done by grade eight students, including traditional dances and a play about Omani history.",
+    "Later, we visited the game section where we tried our luck at different traditional games. Sara’s mother won a gift of a camel toy, which she liked very much. We also participated in making pottery, Sara made a very beautiful pot with Islamic designs.",
+    "At the end of the day, we took photographs in traditional clothes. Sara and her mother loved the shuwa and halwa. It was an unforgettable experience."
+   ],
    "items": [
     {
      "m": 1,
@@ -189,7 +200,12 @@ window.PAPERS["g8-english-2425-s1-m"] = {
      ],
      "paperNumber": 10
     }
-   ]
+   ],
+   "audio": {
+    "src": "shared/audio/past/g8-english-2425-s1-m-listening2-v3.mp3",
+    "label": "تسجيل من إعدادنا من نص الوزارة",
+    "note": "تسجيل من إعدادنا من نص الوزارة، وليس تسجيلًا وزاريًا"
+   }
   },
   {
    "title": "GRAMMAR/VOCABULARY (Items 1–10)",
