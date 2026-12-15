@@ -3,7 +3,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
  "id": "g12-english-elective-2526-s1-r2",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
- "subject": "اللغة الإنجليزية",
+ "subject": "مهارات اللغة الإنجليزية",
  "term": 1,
  "type": "moe",
  "termAr": "الفصل الدراسي الأول",
