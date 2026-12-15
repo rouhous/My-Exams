@@ -18,14 +18,14 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 30,
- "pages": 10,
+ "pages": 6,
  "lang": "en",
  "letters": "ABCD",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-cab82377.pdf",
  "sections": [
   {
    "title": "Question One — Part One (items 1-9)",
-   "instruction": "Part One: for each item, shade in the bubble next to the correct option. (9 marks)",
+   "instruction": "Part One: for each item. Shade in the bubble (  ) next to the correct option. (9 marks)",
    "items": [
     {
      "m": 1,
@@ -142,7 +142,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
   },
   {
    "title": "Question One — Part Two (items 10-16)",
-   "instruction": "Part Two: complete the following statements with the appropriate words. (7 marks)",
+   "instruction": "Part Two: Complete the the following statements with the appropriate words: (7 marks)",
    "items": [
     {
      "m": 1,
@@ -231,7 +231,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
   },
   {
    "title": "Question One — Part Three (items 17-21)",
-   "instruction": "Part Three: shade in the bubble in column (A) to the correct option in column (B). (5 marks)",
+   "instruction": "Part Three: Shade in the bubble (  ) in column (A) to the crrect option in column (B): (5 marks)",
    "items": [
     {
      "m": 1,
@@ -305,7 +305,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
   },
   {
    "title": "Question Two — Part One (items 22-23)",
-   "instruction": "Part one: From your study of the unit “Caricature and Cartoon Art”. (4 marks)",
+   "instruction": "Part one: From your study of the unit “Caricature and Cartoon Art”: (4 marks)",
    "items": [
     {
      "m": 2,
@@ -347,7 +347,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
   },
   {
    "title": "Question Two — Part Two (item 24)",
-   "instruction": "Part Two: From your study of the “Mosaic” unit, answer the following. (2 marks)",
+   "instruction": "Part Two: From your study of the “Mosaic” unit, answer the following: (2 marks)",
    "items": [
     {
      "m": 2,
@@ -364,7 +364,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
   },
   {
    "title": "Question Two — Part Three (items 25-26)",
-   "instruction": "Part Three: From your study of the “Modern Art” unit. (3 marks)",
+   "instruction": "Part Three: From your study of the “Modern Art” unit: (3 marks)",
    "items": [
     {
      "m": 2,
@@ -397,5 +397,6 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
     }
    ]
   }
- ]
+ ],
+ "keyNote": "نص الوزارة منقول حرفيًا بما فيه أخطاؤه المطبعية كما طبعت في الأصل: «for each item.» بنقطة بدل الفاصلة، و«Complete the the following»، و«the crrect option». وعدد صفحات الأسئلة في الأصل ست صفحات مرقّمة (١–٦)، والغلاف الوزاري لا يطبع عددًا، فالغلاف هنا يعرض ٦. الدرجة الكلية ٣٠ (الموضوعي ٢١، المقالي ٩)."
 };
