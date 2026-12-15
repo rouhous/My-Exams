@@ -26,10 +26,6 @@ window.PAPERS["g9-english-2425-s1-m"] = {
     {
       "title": "LISTENING 1 (Items 1–5)",
       "instruction": "You are going to hear five teens speaking. What are they talking about? Listen and for each item, shade in the bubble under the correct option.",
-      "audio": {
-        "src": "shared/audio/past/g9-english-2425-s1-m-listening.mp3?v=2",
-        "label": "تسجيل الاستماع"
-      },
       "items": [
         {
           "m": 1,
