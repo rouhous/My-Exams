@@ -31,6 +31,14 @@
   function numText(sample, n) { return isLatinText(sample) ? String(n) : toAr(n); }
   function isLatinText(t) { return !/[\u0600-\u06FF]/.test(String(t || '')); }
   function toAr(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  /* كلمة «درجة» بصيغتها الصحيحة: مفرد/مثنى/جمع، وللمجرور (بعد «بحد أقصى») صيغة تختلف في المثنى. */
+  function markWord(n, genitive) {
+    var v = Number(n);
+    if (v === 1) return 'درجة';
+    if (v === 2) return genitive ? 'درجتين' : 'درجتان';
+    if (v > 2 && Math.floor(v) === v) return 'درجات';
+    return 'درجة';
+  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   /* تعبير رياضي بين [[ ]] يُطبع بترتيب LTR داخل جملة عربية، فيبقى «(٧-) + ٣» كما كُتب. */
   /* رياضيات النص: جذر بخط علوي يمتد فوق المُجذَّر، جذر تكعيبي برقم صغير، وأس مرتفع.
@@ -252,12 +260,12 @@
     function modelHtml(key, m, pts, rec, it) {
       if (!pts || !pts.length) return '';
       pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
-      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>' + pointLis(pts, key) +
-        (it && it.cap != null ? '<li class="note capnote">بحد أقصى ' + toAr(it.cap) + ' درجات: تُقبل جميع النقاط أعلاه وتُحتسب ' + toAr(it.cap) + ' فقط، كما في نموذج الوزارة.</li>' : '') +
+      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>' + pointLis(pts, key) +
+        (it && it.cap != null ? '<li class="note capnote">بحد أقصى ' + toAr(it.cap) + ' ' + markWord(it.cap, true) + ': تُقبل جميع النقاط أعلاه وتُحتسب ' + toAr(it.cap) + ' فقط، كما في نموذج الوزارة.</li>' : '') +
         '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
     }
     function modelHtmlParts(key, m, parts, it) {
-      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' درجات' + srcTag(it) + '</small></h4><ul>';
+      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>';
       /* الأجزاء المتداخلة: كل بند أب يُطبع ثم أبناؤه بنقاطهم، وإلا ضاع تصحيح المستوى الثاني. */
       function walkParts(list, prefix, depth) {
         list.forEach(function (p, pi) {
@@ -335,7 +343,7 @@
       appxMode = (sec.items || []).some(isAppendixFig);
       var secEn = isLatinText(sec.title);
       var tmSec = !!sec.teacherMarked;
-      body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + (appxMode ? ' pappx' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
+      body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + (appxMode ? ' pappx' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' ' + markWord(secM)) + '</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + richText(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
@@ -596,7 +604,7 @@
       '<li>عدد صفحات الأسئلة: ' + ((P.questionPages || P.coverPages || P.pages) ? toAr(Math.max(1, P.questionPages || P.coverPages || P.pages)) + ' صفحات' : 'يُطبع على حسب الجهاز') + '</li>' +
       '<li>زمن الامتحان: ' + esc(P.timeAr || 'ساعة') + '</li>' +
       '<li>الإجابة في هذا الاختبار نفسه</li>' +
-      '<li>الدرجة الكلية للامتحان: ' + toAr(total + teacherMarks) + ' درجة</li>' +
+      '<li>الدرجة الكلية للامتحان: ' + toAr(total + teacherMarks) + ' ' + markWord(total + teacherMarks) + '</li>' +
       '<li>تُكتب الإجابة بالقلم الأزرق أو الأسود</li></ul>' +
       '<p class="cvname">اسم الطالب: <span class="ln"></span> الصف: <span class="ln s"></span></p>' +
       '<div class="' + ((cvFlat && cvN > 34) ? 'cvwrap-2col' : '') + '"><table class="cvmarks' + cvCls + '"' + (EN ? ' dir="ltr"' : '') + '><thead><tr>' + (EN
@@ -675,7 +683,7 @@
         }
       });
       var box = document.getElementById('psc');
-      if (box) box.innerHTML = 'الدرجة: ' + toAr(earned) + ' من ' + toAr(total) + '<small>أجبت ' + toAr(answered) + ' من ' + toAr(meta.length) + ' مفردة</small>' + (teacherMarks ? '<small class="tnote">' + toAr(teacherMarks) + ' درجة يصحّحها المعلم خارج هذه الدرجة</small>' : '');
+      if (box) box.innerHTML = 'الدرجة: ' + toAr(earned) + ' من ' + toAr(total) + '<small>أجبت ' + toAr(answered) + ' من ' + toAr(meta.length) + ' مفردة</small>' + (teacherMarks ? '<small class="tnote">' + toAr(teacherMarks) + ' ' + markWord(teacherMarks) + ' يصحّحها المعلم خارج هذه الدرجة</small>' : '');
       var sum = document.getElementById('psum');
       if (sum) {
         if (!state.done) { sum.className = 'psum'; sum.innerHTML = ''; }

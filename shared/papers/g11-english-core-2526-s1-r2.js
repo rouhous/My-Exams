@@ -40,49 +40,77 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
     {
      "m": 1,
      "q": "Laila went to _____________ for her summer holiday.",
-     "o": ["Jakarta", "Bali", "Lombok"],
+     "o": [
+      "Jakarta",
+      "Bali",
+      "Lombok"
+     ],
      "a": 1,
      "paperNumber": 1
     },
     {
      "m": 1,
      "q": "Laila did not _________________ in her holiday.",
-     "o": ["go shopping", "visit temples", "go snorkeling"],
+     "o": [
+      "go shopping",
+      "visit temples",
+      "go snorkeling"
+     ],
      "a": 0,
      "paperNumber": 2
     },
     {
      "m": 1,
      "q": "Laila paid the airport taxi driver _____________ Omani rials.",
-     "o": ["4", "5", "20"],
+     "o": [
+      "4",
+      "5",
+      "20"
+     ],
      "a": 2,
      "paperNumber": 3
     },
     {
      "m": 1,
      "q": "For most of the trip, Laila travelled by a ________________.",
-     "o": ["taxi", "bus", "private car"],
+     "o": [
+      "taxi",
+      "bus",
+      "private car"
+     ],
      "a": 2,
      "paperNumber": 4
     },
     {
      "m": 1,
      "q": "Laila cancelled hiking activity because the weather was ________________.",
-     "o": ["sunny", "windy", "rainy"],
+     "o": [
+      "sunny",
+      "windy",
+      "rainy"
+     ],
      "a": 2,
      "paperNumber": 5
     },
     {
      "m": 1,
      "q": "Laila liked the place because of the __________________.",
-     "o": ["beaches", "malls", "food"],
+     "o": [
+      "beaches",
+      "malls",
+      "food"
+     ],
      "a": 0,
      "paperNumber": 6
     },
     {
      "m": 1,
      "q": "Ahmed is going to visit Indonesia next ________________.",
-     "o": ["summer", "week", "month"],
+     "o": [
+      "summer",
+      "week",
+      "month"
+     ],
      "a": 2,
      "paperNumber": 7
     }
@@ -147,28 +175,44 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
     {
      "m": 1,
      "q": "The shoe house has ____________ bedrooms.",
-     "o": ["two", "three", "four"],
+     "o": [
+      "two",
+      "three",
+      "four"
+     ],
      "a": 1,
      "paperNumber": 12
     },
     {
      "m": 1,
      "q": "The toe area of the shoe house contains the ___________.",
-     "o": ["living room", "kitchen", "bedrooms"],
+     "o": [
+      "living room",
+      "kitchen",
+      "bedrooms"
+     ],
      "a": 0,
      "paperNumber": 13
     },
     {
      "m": 1,
      "q": "Between 1950s and 1960s, the house was turned into __________.",
-     "o": ["a hotel", "an ice-cream shop", "a museum"],
+     "o": [
+      "a hotel",
+      "an ice-cream shop",
+      "a museum"
+     ],
      "a": 1,
      "paperNumber": 14
     },
     {
      "m": 1,
      "q": "Today, visitors can ______________ inside the house.",
-     "o": ["rent rooms", "take photos", "explore history"],
+     "o": [
+      "rent rooms",
+      "take photos",
+      "explore history"
+     ],
      "a": 2,
      "paperNumber": 15
     }
@@ -318,70 +362,120 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
     {
      "m": 0.5,
      "q": "11.",
-     "o": ["interrogate", "encounter", "wander", "repair"],
+     "o": [
+      "interrogate",
+      "encounter",
+      "wander",
+      "repair"
+     ],
      "a": 2,
      "paperNumber": 11
     },
     {
      "m": 0.5,
      "q": "12.",
-     "o": ["anything", "someone", "everywhere", "anyone"],
+     "o": [
+      "anything",
+      "someone",
+      "everywhere",
+      "anyone"
+     ],
      "a": 1,
      "paperNumber": 12
     },
     {
      "m": 0.5,
      "q": "13.",
-     "o": ["on", "in", "to", "at"],
+     "o": [
+      "on",
+      "in",
+      "to",
+      "at"
+     ],
      "a": 3,
      "paperNumber": 13
     },
     {
      "m": 0.5,
      "q": "14.",
-     "o": ["suspicious", "selfish", "critical", "confused"],
+     "o": [
+      "suspicious",
+      "selfish",
+      "critical",
+      "confused"
+     ],
      "a": 0,
      "paperNumber": 14
     },
     {
      "m": 0.5,
      "q": "15.",
-     "o": ["sell", "selling", "was selling", "was sold"],
+     "o": [
+      "sell",
+      "selling",
+      "was selling",
+      "was sold"
+     ],
      "a": 2,
      "paperNumber": 15
     },
     {
      "m": 0.5,
      "q": "16.",
-     "o": ["wasn’t", "doesn’t", "couldn’t", "isn’t"],
+     "o": [
+      "wasn’t",
+      "doesn’t",
+      "couldn’t",
+      "isn’t"
+     ],
      "a": 2,
      "paperNumber": 16
     },
     {
      "m": 0.5,
      "q": "17.",
-     "o": ["gestures", "adventures", "transitions", "pressures"],
+     "o": [
+      "gestures",
+      "adventures",
+      "transitions",
+      "pressures"
+     ],
      "a": 0,
      "paperNumber": 17
     },
     {
      "m": 0.5,
      "q": "18.",
-     "o": ["who", "which", "when", "where"],
+     "o": [
+      "who",
+      "which",
+      "when",
+      "where"
+     ],
      "a": 1,
      "paperNumber": 18
     },
     {
      "m": 0.5,
      "q": "19.",
-     "o": ["them", "it", "her", "him"],
+     "o": [
+      "them",
+      "it",
+      "her",
+      "him"
+     ],
      "a": 3,
      "paperNumber": 19
     },
     {
      "m": 0.5,
      "q": "20.",
-     "o": ["forgot", "forget", "forgetting", "forgotten"],
+     "o": [
+      "forgot",
+      "forget",
+      "forgetting",
+      "forgotten"
+     ],
      "a": 1,
      "paperNumber": 20
     }
@@ -394,35 +488,50 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
     {
      "m": 1,
      "q": "Dear Eliza,\nI think my reading and listening skills are alright for my level, but I’m worried about my speaking. I don’t feel very relaxed when I speak English and I want to improve. Do you have any ideas?\nMaha\n\nStatement: Maha is anxious about her speaking skill.",
-     "o": ["True", "False"],
+     "o": [
+      "True",
+      "False"
+     ],
      "a": 0,
      "paperNumber": 1
     },
     {
      "m": 1,
      "q": "I'm studying in London. While I’m here, I’m writing a blog to keep my friends and family at home up to date. Most of my friends use Facebook, but I prefer writing a blog. It is easy to do, and it is quicker than writing 50 emails.\n\nStatement: The writer likes writing blogs than using Facebook.",
-     "o": ["True", "False"],
+     "o": [
+      "True",
+      "False"
+     ],
      "a": 0,
      "paperNumber": 2
     },
     {
      "m": 1,
      "q": "In 1974, local farmers were digging in Xi’an, a city in China. They were looking for water, but instead they found a soldier made of mud. Fortunately, the farmers stopped digging before they damaged anything.\n\nStatement: Farmers were digging to search for soldiers.",
-     "o": ["True", "False"],
+     "o": [
+      "True",
+      "False"
+     ],
      "a": 1,
      "paperNumber": 3
     },
     {
      "m": 1,
      "q": "Many teenagers today spend several hours a day on their phones. They use them for chatting, watching videos, and playing games. Some schools now teach students how to manage screen time and focus better.\n\nStatement: Teenagers use their phones only for schoolwork.",
-     "o": ["True", "False"],
+     "o": [
+      "True",
+      "False"
+     ],
      "a": 1,
      "paperNumber": 4
     },
     {
      "m": 1,
      "q": "Many people enjoy shopping online because it is easy and fast. You can buy clothes, books, or electronics from home. Some websites offer free delivery, but others charge extra money depending on your location or order size.\n\nStatement: All websites offer free delivery for online shopping.",
-     "o": ["True", "False"],
+     "o": [
+      "True",
+      "False"
+     ],
      "a": 1,
      "paperNumber": 5
     }
@@ -445,49 +554,78 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
     {
      "m": 1,
      "q": "Nowadays, teenagers’ use of AI has increased to ____________%.",
-     "o": ["60", "62", "85"],
+     "o": [
+      "60",
+      "62",
+      "85"
+     ],
      "a": 2,
      "paperNumber": 6
     },
     {
      "m": 1,
      "q": "The most popular AI tool among teenagers is _____________.",
-     "o": ["ChatGPT", "Snapchat My AI", "Google Bard"],
+     "o": [
+      "ChatGPT",
+      "Snapchat My AI",
+      "Google Bard"
+     ],
      "a": 0,
      "paperNumber": 7
     },
     {
      "m": 1,
      "q": "The use of AI affects students’_________ skill more than the other skills.",
-     "o": ["speaking", "reading", "writing"],
+     "o": [
+      "speaking",
+      "reading",
+      "writing"
+     ],
      "a": 2,
      "paperNumber": 8
     },
     {
      "m": 1,
      "q": "Replika is created to provide support for its users’ ________.",
-     "o": ["language", "emotions", "thinking"],
+     "o": [
+      "language",
+      "emotions",
+      "thinking"
+     ],
      "a": 1,
      "paperNumber": 9
     },
     {
      "m": 1,
      "q": "Teenagers prefer chatting with AI tools because they make them feel __________.",
-     "o": ["important", "lonely", "depressed"],
+     "o": [
+      "important",
+      "lonely",
+      "depressed"
+     ],
      "a": 0,
+     "keyNote": "نموذج الوزارة المطبوع يظلّل خيارين في هذا البند: important وdepressed. اخترنا important اعتمادًا على نص القطعة الذي يقول إن الذكاء الاصطناعي يجعل المراهقين يشعرون بأنهم مهمّون.",
      "paperNumber": 10
     },
     {
      "m": 1,
      "q": "Misunderstanding body language makes teens seem_________ when talking.",
-     "o": ["nervous", "impolite", "upset"],
+     "o": [
+      "nervous",
+      "impolite",
+      "upset"
+     ],
      "a": 1,
      "paperNumber": 11
     },
     {
      "m": 1,
      "q": "Boys use AI to choose things ___________girls.",
-     "o": ["more than", "as much as", "less than"],
+     "o": [
+      "more than",
+      "as much as",
+      "less than"
+     ],
      "a": 0,
      "paperNumber": 12
     }
@@ -557,28 +695,44 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
     {
      "m": 1,
      "q": "She enjoyed ______________ during her free time.",
-     "o": ["cleaning the boat", "cooking meals", "watching dolphins"],
+     "o": [
+      "cleaning the boat",
+      "cooking meals",
+      "watching dolphins"
+     ],
      "a": 2,
      "paperNumber": 17
     },
     {
      "m": 1,
      "q": "She faced difficulties while sailing in the _______________ ocean.",
-     "o": ["Pacific", "Indian", "Atlantic"],
+     "o": [
+      "Pacific",
+      "Indian",
+      "Atlantic"
+     ],
      "a": 2,
      "paperNumber": 18
     },
     {
      "m": 1,
      "q": "She took __________ days to complete her trip.",
-     "o": ["100", "210", "1000"],
+     "o": [
+      "100",
+      "210",
+      "1000"
+     ],
      "a": 1,
      "paperNumber": 19
     },
     {
      "m": 1,
      "q": "She won the Order of Australia Medal in ______________.",
-     "o": ["2010", "2012", "2020"],
+     "o": [
+      "2010",
+      "2012",
+      "2020"
+     ],
      "a": 1,
      "paperNumber": 20
     }
