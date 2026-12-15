@@ -15,7 +15,7 @@ window.PAPERS["g5-science-trial2-t1"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 9,
+ "pages": 10,
  "sections": [
   {
    "title": "أجب عن جميع الأسئلة الآتية:",
