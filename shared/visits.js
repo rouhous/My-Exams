@@ -127,3 +127,17 @@
     else setTimeout(send, 1200);
   } catch (e) {}
 })();
+
+/* صفحات قديمة مضمّنة في تطبيق Android (نتائجي، الأرشيف) لا تحمّل سكربت التخصيص.
+   نحمّله من هنا فتتبع اللون المختار بلا حزمة جديدة. لا يغيّر أي سلوك آخر. */
+(function(){
+  try{
+    if(window.JZPalette||!document.body||!document.body.classList.contains('jz'))return;
+    var s=document.createElement('script');
+    s.src=(document.currentScript&&document.currentScript.src)
+      ?new URL('jahez-theme-switch.js',document.currentScript.src).href
+      :'./shared/jahez-theme-switch.js';
+    s.async=false;
+    (document.head||document.documentElement).appendChild(s);
+  }catch(e){}
+})();
