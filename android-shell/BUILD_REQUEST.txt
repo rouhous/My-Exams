@@ -1,0 +1,1 @@
+Build request: compile the Android shell source with the status-bar inset fix in MainActivity.java. This file exists only to trigger .github/workflows/build-android-apk.yml.
