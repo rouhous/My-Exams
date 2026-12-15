@@ -157,7 +157,7 @@
     }
     /* بعض الأوراق تكتب مسار الشكل «ill/x.svg» بدل «shared/ill/x.svg»، فنصحّحه هنا. */
     function figPath(p) { p = String(p == null ? '' : p); return p.replace(/^\/?(?:shared\/)?(ill\/)/, 'shared/$1'); }
-    function figHtml(path, n, cap, w, label) {
+    function figHtml(path, n, cap, w, label, marks) {
       path = figPath(path);
       var cc = stripFigCap(cap);
       /* اسم الشكل: تجاوز اختياري من الورقة (figLabel مثل «الجدول ١-٥») وإلا «الشكل (n)». */
@@ -168,7 +168,18 @@
       /* نسخة الشكل من بصمة محتواه (shared/fig-versions.js): الشكل المصحَّح يُجلب فورًا
          بدل أن يبقى قديمًا في الكاش أربع ساعات. */
       var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
-      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + (appxMode ? ' fig-appx' : '') + '"><span class="svgbox"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (appxMode ? '100%' : (wide ? 620 : (wideW || 340)) + 'px') + ';width:100%;height:auto"></span>' +
+      /* رموز الشكل (أ/ب/ج/د أو ١/٢/٣) تُرسم في HTML فوق الصورة، لا داخل الصورة:
+         تبقى واضحة عند الطباعة وتُطابق نص السؤال. marks = [[الرمز, س%, ص%], ...] */
+      var marksHtml = '';
+      if (marks && marks.length) {
+        marks.forEach(function (mk) {
+          var lbl = mk[0], mx = parseFloat(mk[1]), my = parseFloat(mk[2]);
+          if (isNaN(mx) || isNaN(my)) return;
+          marksHtml += '<span class="fmark" style="left:' + mx + '%;top:' + my + '%">' + esc(lbl) + '</span>';
+        });
+      }
+      var boxCls = 'svgbox' + (marksHtml ? ' figov' : '');
+      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + (appxMode ? ' fig-appx' : '') + '"><span class="' + boxCls + '"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (appxMode ? '100%' : (wide ? 620 : (wideW || 340)) + 'px') + ';width:100%;height:auto">' + marksHtml + '</span>' +
         '<figcaption>' + figName + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
@@ -370,7 +381,7 @@
           var cm = partMarks(cp);
           var label = depth === 0 ? under(cp.t || '') : ('<span class="pnum">(' + toAr(ordinal) + ')</span> ' + under(cp.t || ''));
           var out = '<div class="part' + (depth > 0 ? ' subpart' : '') + '"><p class="plabel">' + label + ' <span class="pm2">(' + toAr(cm) + ')</span></p>';
-          if (cp.f) { if (figs[cp.f] === undefined) { figN++; figs[cp.f] = figN; } out += figHtml(cp.f, figs[cp.f], cp.fc, cp.wide === true ? 'wide' : cp.imgWidth, cp.figLabel || cp.figName); }
+          if (cp.f) { if (figs[cp.f] === undefined) { figN++; figs[cp.f] = figN; } out += figHtml(cp.f, figs[cp.f], cp.fc, cp.wide === true ? 'wide' : cp.imgWidth, cp.figLabel || cp.figName, cp.fa); }
           if (kids) {
             kids.forEach(function (ch, ci) { out += renderPartNode(ch, ck + '.s' + ci, depth + 1, ci + 1); });
           } else if (Array.isArray(cp.o) && cp.o.length) {
@@ -408,7 +419,7 @@
         /* ملاحظة صغيرة أسفل نص المفردة (اختيارية): تُطبع رمادية صغيرة، ولا تُغيّر نص الورقة. */
         if (it.note) body += '<p class="pitemnote">' + esc(it.note) + '</p>';
         /* الخريطة ترسم شكلها داخل منطقة الضغط (.pmap) نفسها؛ لا نطبع الشكل مرتين. */
-        if (it.f && kind !== 'map') { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth, it.figLabel || it.figName); }
+        if (it.f && kind !== 'map') { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth, it.figLabel || it.figName, it.fa); }
 
         if (kind === 'map') {
           var bx = (it.map && it.map.box) || [0, 0, 100, 100];
@@ -434,7 +445,7 @@
             it.subItems.forEach(function (p, pi) {
               var pk = key + '.q' + pi;
               body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
-              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName); }
+              if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName, p.fa); }
               if (p.o) {
                 rec.choices.push({ key: pk, a: p.a, m: p.m, it: p });
                 body += mcqHtml(p, pk, p.m);
