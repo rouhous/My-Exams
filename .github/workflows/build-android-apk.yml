@@ -1,0 +1,73 @@
+name: Build Jahez Exams APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "android-shell/**"
+      - ".github/workflows/build-android-apk.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build tools
+        run: |
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          yes | sdkmanager --licenses >/dev/null
+
+      - name: Compile and package APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd android-shell
+          AJ="$ANDROID_HOME/platforms/android-35/android.jar"
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          mkdir -p build/classes build/gen build/dex
+
+          "$BT/aapt2" compile --dir res -o build/res.zip
+          "$BT/aapt2" link -o build/app.apk -I "$AJ" --manifest AndroidManifest.xml \
+            -R build/res.zip --java build/gen --auto-add-overlay \
+            --min-sdk-version 26 --target-sdk-version 35 \
+            --version-code 3 --version-name 1.1.1
+
+          javac -encoding UTF-8 --release 11 -cp "$AJ" -d build/classes \
+            $(find java build/gen -name '*.java')
+          "$BT/d8" --min-api 26 --lib "$AJ" --output build/dex \
+            $(find build/classes -name '*.class')
+
+          cp build/app.apk build/unsigned.apk
+          (cd build/dex && zip -q ../unsigned.apk classes.dex)
+          "$BT/zipalign" -p -f 4 build/unsigned.apk build/aligned.apk
+
+          keytool -genkeypair -v -keystore build/debug-release.jks \
+            -storepass android -keypass android -alias androiddebugkey \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+          "$BT/apksigner" sign --ks build/debug-release.jks \
+            --ks-key-alias androiddebugkey --ks-pass pass:android \
+            --key-pass pass:android --out ../Jahez-Exams-1.1.1-debug.apk build/aligned.apk
+          "$BT/apksigner" verify --verbose ../Jahez-Exams-1.1.1-debug.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Jahez-Exams-1.1.1-debug-apk
+          path: Jahez-Exams-1.1.1-debug.apk
+          if-no-files-found: error
+          retention-days: 30
