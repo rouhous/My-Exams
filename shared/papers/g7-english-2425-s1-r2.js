@@ -25,6 +25,7 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
   "sections": [
     {
       "title": "LISTENING 1 (Items 1–5)",
+      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g07-2425-s1-73780fd5.pdf", "label": "نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار"},
       "instruction": "You are going to hear five people speaking. Who are they talking to? Listen and for each item, shade in the bubble under the correct option.",
       "items": [
         {
@@ -101,6 +102,7 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
     },
     {
       "title": "LISTENING 2 (Items 6–10)",
+      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g07-2425-s1-73780fd5.pdf", "label": "نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار"},
       "instruction": "You are going to hear Hilal talking about his visit to Cairo. Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
       "items": [
         {

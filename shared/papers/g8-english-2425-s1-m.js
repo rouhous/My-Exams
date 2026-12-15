@@ -29,6 +29,7 @@ window.PAPERS["g8-english-2425-s1-m"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",
+      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-fb05ca06.pdf", "label": "نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار"},
    "instruction": "You are going to hear five people speaking. What are they doing? Listen and for each item, shade in the bubble under the correct option.",
    "note": "التسجيل الصوتي لهذه الدورة غير منشور في أرشيف الوزارة (لا يوجد ملف mp3 لاختبار ٢٠٢٤/٢٠٢٥)؛ نص الاستماع مطبوع في ملف الاختبار الأصلي ولم يُدرج هنا حتى لا يُقرأ بدل أن يُسمَع.",
    "keyLabel": "نص الاستماع — للمعلّم",
@@ -115,6 +116,7 @@ window.PAPERS["g8-english-2425-s1-m"] = {
   },
   {
    "title": "LISTENING 2 (Items 6–10)",
+      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-fb05ca06.pdf", "label": "نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار"},
    "instruction": "You are going to hear Sara talking about a school celebration. Listen and for each item, write a short answer (not more than FOUR WORDS).",
    "note": "التسجيل الصوتي لهذه الدورة غير منشور في أرشيف الوزارة (لا يوجد ملف mp3 لاختبار ٢٠٢٤/٢٠٢٥)؛ نص الاستماع مطبوع في ملف الاختبار الأصلي ولم يُدرج هنا حتى لا يُقرأ بدل أن يُسمَع.",
    "keyLabel": "نص الاستماع — للمعلّم",

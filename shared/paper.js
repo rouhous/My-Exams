@@ -190,12 +190,17 @@
         (note ? '<span class="panote">' + esc(note) + '</span>' : '') + '</div>';
     }
     /* قسم استماع بلا ملف صوت (الوزارة لم تنشر التسجيل): تنبيه واضح للطالب. */
-    function listenMissingHtml(P) {
+    function listenMissingHtml(P, sec) {
       var round = (P && (P.round || P.session)) || '';
       var why = round ? ('الوزارة لم تنشر تسجيلًا لهذا الاختبار (' + round + ').') : 'الوزارة لم تنشر تسجيلًا لهذا الاختبار.';
+      var sp = sec && sec.scriptPdf;
+      var ssrc = sp ? (typeof sp === 'string' ? sp : sp.src) : '';
+      var slab = (sp && typeof sp === 'object' && sp.label) || 'نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار';
+      var link = ssrc ? '<a class="plisten-script" href="' + esc(ssrc) + '" target="_blank" rel="noopener">' + esc(slab) + '</a>' : '';
       return '<div class="plisten-missing noprint" role="note">' +
         '<b>هذا القسم بلا تسجيل</b>' +
         '<span>' + esc(why) + ' الأسئلة مثبتة كما في الورقة الوزارية، ولا يمكن سماع النص.</span>' +
+        link +
         '</div>';
     }
     /* شكل ملحق (جدول دوري، ملحق قوانين) ليس سؤالًا: لا درجة له، فلا يُحسب في المجموع. */
@@ -325,7 +330,7 @@
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
       /* قسم استماع بلا تسجيل: تنبيه ظاهر مكان المشغّل، لا صفحة صامتة. */
-      else if (sec.listen === true || /listening|استماع/i.test(String(sec.title || ''))) body += listenMissingHtml(P);
+      else if (sec.listen === true || /listening|استماع/i.test(String(sec.title || ''))) body += listenMissingHtml(P, sec);
       if (tmSec && sec.teacherNote) body += '<p class="ins tnote">' + esc(sec.teacherNote) + '</p>';
       sec.items.forEach(function (it) {
         num++;

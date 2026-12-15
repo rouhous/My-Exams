@@ -25,6 +25,7 @@ window.PAPERS["g7-english-2425-s1-e"] = {
   "sections": [
     {
       "title": "LISTENING 1 (Items 1–5)",
+      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g07-2425-s1-9632eac4.pdf", "label": "نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار"},
       "instruction": "You are going to hear five people speaking. What are they talking about? Listen and for each item, shade in the bubble under the correct option.",
       "items": [
         {
@@ -101,6 +102,7 @@ window.PAPERS["g7-english-2425-s1-e"] = {
     },
     {
       "title": "LISTENING 2 (Items 6–10)",
+      "scriptPdf": {"src": "https://home.moe.gov.om/files/zawity/zw-g07-2425-s1-9632eac4.pdf", "label": "نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار"},
       "instruction": "You are going to hear Rawan speaking about her summer holiday. Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
       "items": [
         {
