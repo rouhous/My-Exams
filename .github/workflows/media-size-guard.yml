@@ -60,9 +60,10 @@ jobs:
               echo "::error file=$path::$path is still $((newsize/1048576)) MiB after re-encoding to 64 kbps mono"
               exit 1
             fi
+            base64 -w0 /tmp/out.mp3 > /tmp/out.b64
             jq -n --arg m "media: re-encode $path to 64 kbps mono (Cloudflare Pages 25 MiB per-file limit)" \
-                  --arg c "$(base64 -w0 /tmp/out.mp3)" --arg s "$sha" \
-                  '{message:$m, content:$c, sha:$s, branch:"main"}' > /tmp/payload.json
+                  --arg s "$sha" --rawfile c /tmp/out.b64 \
+                  '{message:$m, content:($c|rtrimstr("\n")), sha:$s, branch:"main"}' > /tmp/payload.json
             gh api --method PUT "repos/$REPO/contents/$path" --input /tmp/payload.json > /tmp/put.json
             echo "committed $(jq -r .commit.sha /tmp/put.json)"
             echo "::endgroup::"
