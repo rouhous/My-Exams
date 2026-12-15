@@ -172,7 +172,9 @@
         sec.innerHTML = '<b>📢 إعدادات الإعلانات</b>'
           + '<p style="margin:6px 0;font-size:13px;color:#41606a;line-height:1.7">بانر إعلاني يظهر في الرئيسية و«نتائجي» فقط. لا إعلانات داخل الورقة أو الاختبار أو المراجعة.</p>'
           + '<label style="display:flex;gap:8px;align-items:center;font-weight:800"><input type="checkbox" id="mex-ads-p" style="width:20px;height:20px"><span>السماح بالإعلانات المخصّصة</span></label>'
-          + '<button type="button" id="mex-ads-priv" style="margin-top:8px;padding:8px 12px;border-radius:10px;border:1px solid #0f4c55;background:#fff;color:#0f4c55;font-weight:800">🔒 خيارات الخصوصية</button>';
+          + '<button type="button" id="mex-ads-priv" style="margin-top:8px;padding:8px 12px;border-radius:10px;border:1px solid #0f4c55;background:#fff;color:#0f4c55;font-weight:800">🔒 خيارات الخصوصية</button>'
+          + '<button type="button" id="mex-ads-diag" style="margin-top:8px;margin-inline-start:6px;padding:8px 12px;border-radius:10px;border:1px solid #0f4c55;background:#fff;color:#0f4c55;font-weight:800">🔄 حالة الإعلانات</button>'
+          + '<p id="mex-ads-diag-out" dir="ltr" style="margin:8px 0 0;font-size:12px;color:#41606a;word-break:break-word"></p>';
         var go = box.querySelector('.mexc-go');
         if (go) box.insertBefore(sec, go); else box.appendChild(sec);
         var cb = sec.querySelector('#mex-ads-p'); cb.checked = pref();
@@ -181,6 +183,10 @@
           try { A.setPersonalized(cb.checked); } catch (e) {}
         });
         sec.querySelector('#mex-ads-priv').addEventListener('click', function () { try { A.openPrivacyOptions(); } catch (e) {} });
+        sec.querySelector('#mex-ads-diag').addEventListener('click', function () {
+          var out = sec.querySelector('#mex-ads-diag-out');
+          try { out.textContent = A.status ? A.status() : 'no-status-api'; } catch (e) { out.textContent = 'status-error'; }
+        });
       }, 60);
     };
     try { A.setPersonalized(pref()); } catch (e) {}

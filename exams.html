@@ -34,7 +34,7 @@
 var q=new URLSearchParams(location.search),g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1';
 document.getElementById('esub').textContent=(sub?sub+' · ':'')+'اختر نوع الاختبار';
 var e=encodeURIComponent;
-document.getElementById('cPdf').href='/past-exams.html?grade='+e(g)+'&subject='+e(sub);
+document.getElementById('cPdf').href='./past-exams.html#p/'+e(g)+'///'+e(sub);
 document.getElementById('cInt').href='./interactive.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
 </script><script>
 (function(){
