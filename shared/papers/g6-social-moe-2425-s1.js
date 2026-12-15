@@ -134,7 +134,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
     },
     {
      "m": 1,
-     "f": "shared/ill/6-social-moe-pq10.svg",
+     "f": "shared/ill/g6-social-moe-2425-s1-p04q10.webp",
      "fc": "خريطة سلطنة عُمان وعليها أربعة مواقع مرقّمة",
      "q": "الرقم الذي يشير إلى مشروع استزراع الصفيلح في الخريطة المقابلة:",
      "o": [
@@ -143,7 +143,8 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       "٣",
       "٤"
      ],
-     "a": 3
+     "a": 3,
+     "imgWidth": 330
     },
     {
      "m": 1,
