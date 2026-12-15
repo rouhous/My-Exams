@@ -17,11 +17,12 @@ window.PAPERS['g12-art-moe-2526-s1'] = {
   year: '٢٠٢٥/٢٠٢٦',
   h1: 'امتحان مادة الفنون التشكيلية للصف الثاني عشر',
   scope: 'دبلوم التعليم العام — الفصل الدراسي الأول — الدور الأول 2025/2026. نص الأسئلة بالإنجليزية كما ورد في ورقة الوزارة، والأشكال مقتطعة من الأصل. الإجابات نموذج إجابة مكتوب أُعدّ للمراجعة، لأن الورقة بلا مفتاح تصحيح رسمي. توزيع درجات المفردات داخل كل سؤال اجتهاد منّا، لأن الورقة تطبع درجة كل سؤال فقط.',
-  keyBanner: 'تنبيه: الإجابات في هذه الورقة من إعدادنا وليست مفتاح تصحيح رسميًا. ورقة وزارة التربية والتعليم لهذا الدور (الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦) لم يُنشر لها نموذج إجابة، وقد راجعنا كل إجابة بأنفسنا. نص الأسئلة والأشكال مأخوذ من الورقة الأصلية كما هي.',
+  keyBanner: 'تنبيه: إجابات هذا الاختبار من إعدادنا — الوزارة لم تنشر نموذج إجابة للدور الأول لهذه المادة. نص الأسئلة والأشكال مأخوذة من ورقة الوزارة نفسها كما هي.',
+  keyNote: 'نص الأسئلة منقول حرفيًا من ورقة الوزارة بما فيه أخطاؤها المطبعية: «for each item.» بنقطة، و«to the crrect option». وعدد صفحات الأسئلة في الأصل سبع صفحات مرقّمة (١–٧)، والغلاف الوزاري لا يطبع عددًا، فالغلاف هنا يعرض ٧. الدرجة الكلية ٣٠ (٩ + ٧ + ٥ + ٤ + ٢ + ٣) كما في صناديق الورقة. إجابات هذا الاختبار من إعدادنا — الوزارة لم تنشر نموذج إجابة للدور الأول لهذه المادة.',
   timeAr: 'ساعتان',
   timeMinutes: 120,
   totalMarks: 30,
-  pages: 12,
+  pages: 7,
   coverRows: [
     { label: 'السؤال الأول', total: 21 },
     { label: 'السؤال الثاني', total: 9 }
@@ -29,7 +30,7 @@ window.PAPERS['g12-art-moe-2526-s1'] = {
   sections: [
     {
       title: 'Question One — Part One (items 1-9)',
-      instruction: 'For each item, shade in the bubble next to the correct option.',
+      instruction: 'Part One: for each item. Shade in the bubble (  ) next to the correct option.',
       items: [
         { m: 1, q: 'The first Arab country in drawing cartoon stories is:',
           o: ['Syria', 'Iraq', 'Egypt', 'Lebanon'], a: 2,
@@ -66,7 +67,7 @@ window.PAPERS['g12-art-moe-2526-s1'] = {
     },
     {
       title: 'Question One — Part Two (items 10-16)',
-      instruction: 'Complete the following statements.',
+      instruction: 'Part Two: Complete the following statements:',
       items: [
         { m: 1, q: 'The Impressionist artists broke down sunlight using a prism into the ......................................... colors.',
           lines: 2, points: [{ m: 1, t: 'سبعة ألوان (ألوان الطيف السبعة: الأحمر والبرتقالي والأصفر والأخضر والأزرق والنيلي والبنفسجي).' }] },
@@ -88,7 +89,7 @@ window.PAPERS['g12-art-moe-2526-s1'] = {
     },
     {
       title: 'Question One — Part Three (items 17-21)',
-      instruction: 'Shade in the bubble in column (A) next to the correct option in column (B).',
+      instruction: 'Part Three : Shade in the bubble (  ) in column (A) to the crrect option in column (B):',
       items: [
         { m: 1, q: 'An artwork created in a simple abstraction style.',
           f: 'shared/ill/g12-art-moe-2526-s1-f7.png', fc: 'الأعمال الستة (A) إلى (F) في العمود (B)', imgWidth: 470,
@@ -128,7 +129,7 @@ window.PAPERS['g12-art-moe-2526-s1'] = {
     },
     {
       title: 'Question Two — Part Two (item 24)',
-      instruction: 'From your study of Mosaic Art, answer the following.',
+      instruction: 'From your study of “Mosaic Art,” answer the following:',
       items: [
         { m: 2, q: 'a. Why is grout (paste) used after arranging and fixing the mosaic pieces? b. Explain: The Byzantine era witnessed great development in the art of mosaic making.',
           lines: 6,
