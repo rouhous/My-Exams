@@ -226,7 +226,14 @@ function render(){
  var st=parse(),term=st.t||'1',sec=st.sec||Q('sec')||'rev';
  var cur=ready?(term==='2'?t2:t1):null;
  var paps=[],o='<div class="cg">';
- if(sec){o+=sectionHTML(term,sec,cur,paps,en)}
+ if(sec){var _sec=sectionHTML(term,sec,cur,paps,en);
+  /* قسم فاضي ما يخلّيش الصفحة طريقًا مسدودًا: رسالة وروابط للتبويبين الآخرين. */
+  if(_sec.indexOf('class="row')<0){
+   var _lb=(sec==='rev')?'لا توجد مراجعة منشورة لهذه المادة في هذا الفصل بعد.':(sec==='train'?'لا يوجد تدريب منشور لهذه المادة في هذا الفصل بعد.':'لا توجد اختبارات تفاعلية منشورة لهذه المادة في هذا الفصل بعد.');
+   var _lnk=[['train','التدريب'],['rev','المراجعة'],['papers','الاختبارات']].filter(function(x){return x[0]!==sec}).map(function(x){return '<a href="'+secURL(term,x[0])+'">'+x[1]+'</a>'}).join(' · ');
+   _sec='<p class="lp-note" style="grid-column:1/-1;margin:4px 4px 12px">'+_lb+'</p><p class="lp-note" style="grid-column:1/-1">'+_lnk+'</p>';
+  }
+  o+=_sec}
  else{o+=mainHTML(term,ready)}
  document.getElementById('app').innerHTML=o+'</div>'+footHTML(term,sec);window.scrollTo(0,0);
  probe(paps);
