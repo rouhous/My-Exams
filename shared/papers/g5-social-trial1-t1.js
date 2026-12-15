@@ -21,7 +21,7 @@ window.PAPERS["g5-social-trial1-t1"] = {
    "items": [
     {
      "m": 1,
-     "f": "shared/ill/5-social-trial1-q1.svg",
+     "f": "shared/ill/g5-social-trial1-q1.webp",
      "fc": "رسم على جدار كهف يوضّح نهرًا وجبالًا وحيوانًا واتجاهًا",
      "q": "الغرض الذي دفع الشعوب القديمة إلى رسم أشكال مبسّطة على الرمال وجدران الكهوف هو:",
      "o": [

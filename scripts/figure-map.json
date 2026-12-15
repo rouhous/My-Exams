@@ -4,10 +4,10 @@
   "papers": 0,
   "papersWithFigures": 412,
   "figures": 3268,
-  "image": 2521,
+  "image": 2522,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 409,
+  "picture-svg": 408,
   "missing": 0,
   "papersWithMissing": 0,
   "papersNeedingReplacement": 91
@@ -9100,8 +9100,8 @@
    "type": "trial",
    "figures": [
     {
-     "ref": "shared/ill/5-social-trial1-q1.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/g5-social-trial1-q1.webp",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -9136,11 +9136,12 @@
     }
    ],
    "counts": {
-    "picture-svg": 6,
+    "image": 1,
+    "picture-svg": 5,
     "chart": 1
    },
    "missing": 0,
-   "needsReplacement": 6
+   "needsReplacement": 5
   },
   "g5-social-trial2-t1": {
    "type": "trial",
