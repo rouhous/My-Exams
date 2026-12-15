@@ -2,12 +2,12 @@
  "generated": "2026-12-15",
  "totals": {
   "papers": 0,
-  "papersWithFigures": 412,
-  "figures": 3268,
-  "image": 2525,
+  "papersWithFigures": 413,
+  "figures": 3278,
+  "image": 2536,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 405,
+  "picture-svg": 404,
   "missing": 0,
   "papersWithMissing": 0,
   "papersNeedingReplacement": 91
@@ -6424,6 +6424,66 @@
    ],
    "counts": {
     "image": 11
+   },
+   "missing": 0,
+   "needsReplacement": 0
+  },
+  "g12-music-moe-2526-s1": {
+   "type": "",
+   "figures": [
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f1.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f4-o1.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f4-o2.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f4-o3.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f4-o4.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f2.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f3.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f6.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f4.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g12-music-moe-2526-s1-f5.png",
+     "kind": "image",
+     "state": "present"
+    }
+   ],
+   "counts": {
+    "image": 10
    },
    "missing": 0,
    "needsReplacement": 0
@@ -15088,8 +15148,8 @@
      "state": "present"
     },
     {
-     "ref": "shared/ill/7-social-moe-pq11.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/g7-social-moe-2425-s1-pq11.webp",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -15139,11 +15199,11 @@
     }
    ],
    "counts": {
-    "picture-svg": 14,
-    "image": 3
+    "picture-svg": 13,
+    "image": 4
    },
    "missing": 0,
-   "needsReplacement": 14
+   "needsReplacement": 13
   },
   "g7-social-moe-2526-s1-r1m": {
    "type": "moe",
