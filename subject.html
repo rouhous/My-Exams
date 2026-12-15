@@ -106,11 +106,8 @@ function hasRevPaper(term){
 function legacyRevURL(term){
  if(term==='2')return '';
  if(!/إنجليزية/.test(n))return '';
- var k=g+'-'+(term==='2'?'2':'1');
- var m={'5-1':'v51','5-2':'v52','6-1':'v61','6-2':'v62','7-1':'v71','7-2':'v72','8-1':'v81','8-2':'v82','9-1':'v91','10-1':'v101','10-2':'v102'};
- if(m[k])return './revision/'+m[k]+'.html';
- if(g===11||g===12)return './revision/v'+g+(/مهارات/.test(n)?'e':'c')+((term==='2')?'2':'1')+'.html';
- return '';
+ if(g<5||g>12)return '';
+ return './revision/g'+g+'.html';
 }
 function revURL(term){var lg=hasRevPaper(term)?'':legacyRevURL(term);return lg||secURL(term,'rev')}
 window.jzRevURL=revURL;
@@ -247,7 +244,7 @@ function render(){
  var paps=[],o='<div class="cg">';
  if(sec){var _sec=sectionHTML(term,sec,cur,paps,en);
   /* قسم فاضي ما يخلّيش الصفحة طريقًا مسدودًا: رسالة وروابط للتبويبين الآخرين. */
-  if(sec==='rev'&&!hasRevPaper(term)&&legacyRevURL(term))_sec=row(legacyRevURL(term),'↻','مراجعة المادة — اللغة الإنجليزية','قواعد ومفردات وكتابة، الفصل الأول')+_sec;
+  if(sec==='rev'&&!hasRevPaper(term)&&legacyRevURL(term))_sec=row(legacyRevURL(term),'↻','مراجعة المادة — اللغة الإنجليزية','قواعد ومفردات وكتابة — الفصلان')+_sec;
   if(_sec.indexOf('class="row')<0){
    var _lb=(sec==='rev')?'لا توجد مراجعة منشورة لهذه المادة في هذا الفصل بعد.':(sec==='train'?'لا يوجد تدريب منشور لهذه المادة في هذا الفصل بعد.':'لا توجد اختبارات تفاعلية منشورة لهذه المادة في هذا الفصل بعد.');
    var _lnk=[['train','التدريب'],['rev','المراجعة'],['papers','الاختبارات']].filter(function(x){return x[0]!==sec}).map(function(x){return '<a href="'+secURL(term,x[0])+'">'+x[1]+'</a>'}).join(' · ');
