@@ -107,7 +107,7 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
       ],
       "instruction": "You are going to hear a conversation between a radio presenter and Dr. Takahashi about Mira Robot. Listen, and shade in the bubble next to the correct option.",
       "audio": {
-        "src": "shared/audio/past/g11-english-core-2526-s1-r1-listening.mp3",
+        "src": "shared/audio/past/g11-english-core-2526-s1-r1-listening.mp3?v=20261215b",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
@@ -210,7 +210,7 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
       ],
       "instruction": "You are going to hear a report about a Young Hero called Ben Fallow. Part One: For each item, write a short answer (not more than FOUR WORDS).",
       "audio": {
-        "src": "shared/audio/past/g11-english-core-2526-s1-r1-listening.mp3",
+        "src": "shared/audio/past/g11-english-core-2526-s1-r1-listening.mp3?v=20261215b",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },

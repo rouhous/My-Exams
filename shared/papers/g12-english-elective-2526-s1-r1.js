@@ -135,7 +135,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
       ],
       "instruction": "You are going to hear a conversation between James Oliver and a receptionist at the Sydney Opera House. Task One: Listen, and shade in the bubble next to the correct option.",
       "audio": {
-        "src": "shared/audio/past/g12-english-elective-2526-s1-r1-listening.mp3",
+        "src": "shared/audio/past/g12-english-elective-2526-s1-r1-listening.mp3?v=20261215b",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
@@ -265,7 +265,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
       ],
       "instruction": "You are going to hear a podcast about the University of Munich. Task One: Listen, and make notes in the table below. (not more than TWO WORDS or a NUMBER).",
       "audio": {
-        "src": "shared/audio/past/g12-english-elective-2526-s1-r1-listening.mp3",
+        "src": "shared/audio/past/g12-english-elective-2526-s1-r1-listening.mp3?v=20261215b",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
