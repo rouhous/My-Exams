@@ -99,7 +99,7 @@ window.PAPERS["g9-english-2526-s1-m"] = {
       ],
       "instruction": "You are going to hear five short texts about places. Where are they? Listen and for each item, shade in the bubble under the correct option.",
       "audio": {
-        "src": "shared/audio/past/g9-english-2526-s1-m-listening.mp3",
+        "src": "shared/audio/past/g9-english-2526-s1-m-listening.mp3?v=20261215b",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
@@ -169,7 +169,7 @@ window.PAPERS["g9-english-2526-s1-m"] = {
       ],
       "instruction": "You are going to hear a talk about a Hector Melot .Listen and for each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
       "audio": {
-        "src": "shared/audio/past/g9-english-2526-s1-m-listening.mp3",
+        "src": "shared/audio/past/g9-english-2526-s1-m-listening.mp3?v=20261215b",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
