@@ -251,3 +251,56 @@ body.om-shell{font-family:"Noto Kufi Arabic","Noto Naskh Arabic",system-ui,Tahom
  .jz-bn a.on{color:#1f7a80}
 }
 .mg-row{border-color:#e3dccb!important}
+
+
+/* Global mobile/WebView layout repair — shared by every My Exams page.
+   Keep the conversation bubble and all page content untouched. */
+:root {
+  --jz-safe-top: env(safe-area-inset-top, 0px);
+  --jz-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --jz-rights-h: 22px;
+  --jz-privacy-h: var(--mex-foot-h, 22px);
+}
+html { min-height: 100%; }
+body.om-shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+.om-top {
+  padding-top: calc(10px + var(--jz-safe-top));
+}
+@media (max-width: 700px) {
+  .om-top {
+    padding-top: calc(9px + var(--jz-safe-top));
+  }
+  body.jz-has-bn {
+    /* Reserve the complete stack: nav + privacy + rights + device safe area. */
+    padding-bottom: calc(
+      var(--bn-h, 57px) + var(--jz-privacy-h) + var(--jz-rights-h)
+      + var(--jz-safe-bottom) + 18px
+    ) !important;
+  }
+  .jz-bn {
+    bottom: 0;
+    padding-bottom: var(--jz-safe-bottom);
+    min-height: calc(57px + var(--jz-safe-bottom));
+  }
+  body.jz-has-bn .mexc-foot.mexc-foot {
+    bottom: calc(var(--bn-h, 57px) + var(--jz-safe-bottom)) !important;
+    min-height: var(--jz-privacy-h);
+  }
+  body.jz-has-bn .om-footer {
+    bottom: calc(
+      var(--bn-h, 57px) + var(--jz-safe-bottom) + var(--jz-privacy-h)
+    ) !important;
+    min-height: var(--jz-rights-h);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media (max-width: 430px) {
+  .om-top {
+    padding-top: calc(8px + var(--jz-safe-top));
+  }
+}
