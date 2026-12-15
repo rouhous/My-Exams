@@ -93,6 +93,10 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
     },
     {
       "title": "LISTENING 2 (Items 6–10)",
+   "audio": {
+    "src": "shared/audio/past/g7-english-2526-s1-r2-listening.mp3?v=2",
+    "label": "تسجيل الوزارة الرسمي — نفس الملف يحتوي قسمي الاستماع (الأول والثاني)"
+   },
       "instruction": "You are going to hear a dialogue between Saif and Sarah. Listen, and for each item, shade in the bubble to indicate whether the statement is True/False.",
       "items": [
         {
