@@ -148,10 +148,6 @@ window.PAPERS["g11-english-elective-2526-s1-r3"] = {
   },
   {
    "title": "Listening 2 (Items 11 – 20)",
-   "audio": {
-    "src": "shared/audio/past/g11-english-elective-2526-s1-r3-listening2.mp3?v=1",
-    "label": "تسجيل الوزارة الرسمي — قسم الاستماع الثاني (الجزء الثاني من تسجيل اختبار الإعادة)"
-   },
    "instruction": "You are going to hear a talk about the Swift company.\nTask One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER).\nTask Two: For each item, complete the missing words (not more than TWO WORDS or a NUMBER).",
    "items": [
     {
@@ -164,7 +160,7 @@ window.PAPERS["g11-english-elective-2526-s1-r3"] = {
        "t": "Brazil"
       }
      ],
-     "keyNote": "تسجيل الاستماع الثاني هو الجزء الثاني من تسجيل اختبار الإعادة الرسمي نفسه (من الدقيقة ٨:٣٧ إلى النهاية)؛ الوزارة نشرته ملفًا واحدًا يضم القسمين، فقُطع على القسم الثاني. الإجابات منقولة من نموذج الإجابة الوزاري (ص ٥٢).",
+     "keyNote": "الوزارة لم تنشر تسجيلًا لقسم الاستماع الثاني في اختبار الإعادة؛ الجزء الثاني من الملف الرسمي هو محادثة أخرى لا تطابق أسئلة هذا القسم، فلا مشغّل صوت هنا. الإجابات منقولة من نموذج الإجابة الوزاري (ص ٥٢).",
      "paperNumber": 11
     },
     {
