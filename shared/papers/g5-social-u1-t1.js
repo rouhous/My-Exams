@@ -64,7 +64,7 @@ window.PAPERS["g5-social-u1-t1"] = {
     },
     {
      "m": 1,
-     "f": "shared/ill/5-social-moe-pq1.svg",
+     "f": "shared/ill/5-social-moe-pq1.png",
      "fc": "خريطة قديمة رسمها المصريون القدماء",
      "q": "الحضارة التي رسمت الخريطة الواضحة في الصورة المقابلة:",
      "o": [

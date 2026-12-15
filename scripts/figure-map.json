@@ -4,13 +4,13 @@
   "papers": 0,
   "papersWithFigures": 412,
   "figures": 3268,
-  "image": 2518,
+  "image": 2521,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 412,
+  "picture-svg": 409,
   "missing": 0,
   "papersWithMissing": 0,
-  "papersNeedingReplacement": 92
+  "papersNeedingReplacement": 91
  },
  "papers": {
   "g10-bio-trial1-t1": {
@@ -9202,23 +9202,24 @@
      "state": "present"
     },
     {
-     "ref": "shared/ill/5-social-moe-pq1.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/5-social-moe-pq1.png",
+     "kind": "image",
      "state": "present"
     }
    ],
    "counts": {
-    "picture-svg": 2
+    "picture-svg": 1,
+    "image": 1
    },
    "missing": 0,
-   "needsReplacement": 2
+   "needsReplacement": 1
   },
   "g5-social-u2-t1": {
    "type": "short",
    "figures": [
     {
-     "ref": "shared/ill/5-social-moe-pq2.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/5-social-moe-pq2.png",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -9228,25 +9229,26 @@
     }
    ],
    "counts": {
-    "picture-svg": 2
+    "image": 1,
+    "picture-svg": 1
    },
    "missing": 0,
-   "needsReplacement": 2
+   "needsReplacement": 1
   },
   "g5-social-u3-t1": {
    "type": "short",
    "figures": [
     {
-     "ref": "shared/ill/5-social-moe-pq3.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/5-social-moe-pq3.png",
+     "kind": "image",
      "state": "present"
     }
    ],
    "counts": {
-    "picture-svg": 1
+    "image": 1
    },
    "missing": 0,
-   "needsReplacement": 1
+   "needsReplacement": 0
   },
   "g6-arabic-moe-2526-s1-r2": {
    "type": "moe",

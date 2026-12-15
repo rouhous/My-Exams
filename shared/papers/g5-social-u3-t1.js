@@ -34,7 +34,7 @@ window.PAPERS["g5-social-u3-t1"] = {
     },
     {
      "m": 1,
-     "f": "shared/ill/5-social-moe-pq3.svg",
+     "f": "shared/ill/5-social-moe-pq3.png",
      "fc": "أسرة عمانية أمام منزلها",
      "q": "أحد معززات الانتماء والولاء للوطن الواضح في الصورة المقابلة:",
      "o": [
