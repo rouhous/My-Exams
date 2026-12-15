@@ -29,6 +29,7 @@
 <div class="ad-end" data-ad-end></div>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script src="./shared/jahez-nav.js?v=cd8259c2"></script>
+<script src="./shared/papers-list.js?v=060ee211"></script>
 <script src="./shared/site-identity.js?v=08334465" defer></script>
 <script>
 function pvQuick(items){var b=document.getElementById('quick');if(!b)return;
@@ -40,7 +41,14 @@ document.getElementById('h1').textContent='اللغة الإنجليزية';
 document.getElementById('sub').textContent=(GN[g]||'')+' · الفصل الأول';
 var subj='اللغة الإنجليزية';
 document.getElementById('cTrain').href='./english-train.html?grade='+e(g);
-document.getElementById('cRev').href='./revision/g'+e(g)+'.html';
+/* بطاقة المراجعة: ورقة المراجعة المنشورة إن وُجدت، وإلا صفحة مراجعة الصف القديمة (الفصلان معًا). */
+document.getElementById('cRev').href=(function(){
+ try{var PL=(window.PAPERS_LIST&&PAPERS_LIST[g]&&PAPERS_LIST[g][subj]&&PAPERS_LIST[g][subj]['1'])||[];
+  var rev=PL.filter(function(p){return p&&p.ty==='rev'&&!p.lg});
+  if(rev.length)return './subject.html?grade='+e(g)+'&subject='+e(subj)+'&term=1&sec=rev';
+ }catch(err){}
+ return './revision/g'+e(g)+'.html';
+})();
 document.getElementById('cExam').href='./exams.html?grade='+e(g)+'&subject='+e(subj)+'&term=1';
 pvQuick([['./term.html?grade='+e(g)+'&term=1','← المواد',1]]);
 </script>
