@@ -75,7 +75,7 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
       "C",
       "D"
      ],
-     "a": 3
+     "a": 2
     },
     {
      "m": 1,
@@ -220,7 +220,7 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
    ]
   },
   {
-   "title": "Question 4 (Items 16 – 18)",
+   "title": "Question 4 (Items 16 – 19)",
    "instruction": "(5 marks)",
    "items": [
     {
@@ -270,13 +270,7 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
        "t": "a. Second  b. Seventh (½ each)"
       }
      ]
-    }
-   ]
-  },
-  {
-   "title": "Question 5 (Items 19 – 22)",
-   "instruction": "(9 marks)",
-   "items": [
+    },
     {
      "m": 2,
      "q": "List four string instruments that appeared in the Andalusian era.",
@@ -287,7 +281,13 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
        "t": "Oud, Tanbur, Harp, Qanun, Kinara, Rebab, Violin (½ each; all answers are correct)"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "title": "Question 5 (Items 20 – 22)",
+   "instruction": "(9 marks)",
+   "items": [
     {
      "m": 2,
      "q": "Identify the unusual rhythmic patterns in the following exercise.",
