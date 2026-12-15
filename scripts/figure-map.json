@@ -4,10 +4,10 @@
   "papers": 0,
   "papersWithFigures": 412,
   "figures": 3269,
-  "image": 2506,
+  "image": 2510,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 425,
+  "picture-svg": 421,
   "missing": 0,
   "papersWithMissing": 0,
   "papersNeedingReplacement": 92
@@ -8628,8 +8628,8 @@
    "type": "trial",
    "figures": [
     {
-     "ref": "shared/ill/5-science-t2-fruit.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-apple-seeds.webp",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -8638,8 +8638,8 @@
      "state": "present"
     },
     {
-     "ref": "shared/ill/5-science-t2-germ.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-bean-germinating.webp",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -8663,13 +8663,13 @@
      "state": "present"
     },
     {
-     "ref": "shared/ill/5-science-t2-drops.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-cold-glass-drops.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/5-science-t2-dish.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-salt-dish-sun.webp",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -8689,11 +8689,12 @@
     }
    ],
    "counts": {
-    "picture-svg": 11,
+    "image": 4,
+    "picture-svg": 7,
     "chart": 1
    },
    "missing": 0,
-   "needsReplacement": 11
+   "needsReplacement": 7
   },
   "g5-social-comp-t1": {
    "type": "trial",
