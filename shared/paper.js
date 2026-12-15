@@ -259,7 +259,7 @@
     }
     /* شكل من نموذج الوزارة داخل نموذج الإجابة: يظهر مع النقاط ولا يغيّر أي درجة. */
     function keyFigHtml(it) {
-      return (it && it.keyFig) ? '<li class="kfigli"><img class="kfig" src="./' + esc(it.keyFig) + '" alt="" loading="lazy"></li>' : '';
+      return (it && it.keyFig) ? '<li class="kfigli"><img class="kfig" src="./' + esc(it.keyFig) + '" alt=""></li>' : '';
     }
     function modelHtml(key, m, pts, rec, it) {
       if (!pts || !pts.length) return '';
