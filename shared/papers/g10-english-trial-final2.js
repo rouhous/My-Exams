@@ -4,7 +4,7 @@ window.PAPERS["g10-english-trial-final2"] = {
   "gradeAr": "الصف العاشر",
   "subject": "اللغة الإنجليزية",
   "term": 1,
- "type": "trial",
+  "type": "trial",
   "termAr": "الفصل الدراسي الأول",
   "paperLabel": "اختبار تجريبي الصف العاشر · الامتحان النهائي ٢ · الفصل الدراسي الأول",
   "session": "الصف العاشر · الامتحان النهائي ٢",
@@ -105,10 +105,7 @@ window.PAPERS["g10-english-trial-final2"] = {
         }
       ],
       "instruction": "You are going to hear a recording. Listen, and for each item, shade in the bubble next to the correct answer.",
-      "audio": {
-        "src": "shared/audio/past/g10-english-trial-final2-l1.mp3",
-        "label": "تسجيل الاستماع للنموذج التجريبي"
-      }
+      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
     },
     {
       "title": "LISTENING 2 (Items 8–15)",
@@ -203,10 +200,7 @@ window.PAPERS["g10-english-trial-final2"] = {
         }
       ],
       "instruction": "You are going to hear a recording. Listen, and answer each item as instructed.",
-      "audio": {
-        "src": "shared/audio/past/g10-english-trial-final2-l2.mp3",
-        "label": "تسجيل الاستماع للنموذج التجريبي"
-      }
+      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
     },
     {
       "title": "VOCABULARY (Items 16–20)",
