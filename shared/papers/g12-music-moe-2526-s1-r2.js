@@ -258,7 +258,9 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
        "m": 1,
        "t": "c. As shown in the figure."
       }
-     ]
+     ],
+     "keyFig": "shared/ill/g12-music-moe-2526-s1-r2-k17c.png",
+     "keyNote": "نموذج الوزارة المطبوع يتناقض في هذا البند: يذكر في (أ) «Soprano» بينما يصف في (ب) أعمق طبقة صوتية. الورقة تتبع نموذج الوزارة كما هو."
     },
     {
      "m": 1,
@@ -300,7 +302,8 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
        "m": 2,
        "t": "As identified in the marking guide (½ each for any four identified items)."
       }
-     ]
+     ],
+     "keyFig": "shared/ill/g12-music-moe-2526-s1-r2-k20.png"
     },
     {
      "m": 1,
@@ -314,7 +317,8 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
        "m": 1,
        "t": "As shown in the marking guide (½ each)."
       }
-     ]
+     ],
+     "keyFig": "shared/ill/g12-music-moe-2526-s1-r2-k21.png"
     },
     {
      "m": 3,
@@ -332,7 +336,8 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
        "m": 1,
        "t": "a. New scale name: G major  b. Key signature: F-sharp (#) (½ each)"
       }
-     ]
+     ],
+     "keyFig": "shared/ill/g12-music-moe-2526-s1-r2-k22.png"
     }
    ]
   }

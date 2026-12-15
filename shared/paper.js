@@ -257,15 +257,19 @@
       if (it && it.lv) t.push(it.lv);
       return t.length ? ' · ' + esc(t.join(' · ')) : '';
     }
+    /* شكل من نموذج الوزارة داخل نموذج الإجابة: يظهر مع النقاط ولا يغيّر أي درجة. */
+    function keyFigHtml(it) {
+      return (it && it.keyFig) ? '<li class="kfigli"><img class="kfig" src="./' + esc(it.keyFig) + '" alt="" loading="lazy"></li>' : '';
+    }
     function modelHtml(key, m, pts, rec, it) {
       if (!pts || !pts.length) return '';
       pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
-      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>' + pointLis(pts, key) +
+      return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>' + keyFigHtml(it) + pointLis(pts, key) +
         (it && it.cap != null ? '<li class="note capnote">بحد أقصى ' + toAr(it.cap) + ' ' + markWord(it.cap, true) + ': تُقبل جميع النقاط أعلاه وتُحتسب ' + toAr(it.cap) + ' فقط، كما في نموذج الوزارة.</li>' : '') +
         '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
     }
     function modelHtmlParts(key, m, parts, it) {
-      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>';
+      var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>' + keyFigHtml(it);
       /* الأجزاء المتداخلة: كل بند أب يُطبع ثم أبناؤه بنقاطهم، وإلا ضاع تصحيح المستوى الثاني. */
       function walkParts(list, prefix, depth) {
         list.forEach(function (p, pi) {

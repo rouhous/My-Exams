@@ -645,3 +645,8 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
   body.pp .sect.pappx .pfig.fig-land .svgbox{display:block!important;width:100%!important;max-width:100%!important;height:236mm;border:0;padding:0;overflow:hidden}
   body.pp .sect.pappx .pfig.fig-land img{width:100%!important;height:100%!important;max-width:100%!important;max-height:236mm!important;object-fit:contain}
 }
+
+/* شكل من نموذج الوزارة داخل نموذج الإجابة (بند يقول «كما في الشكل»): يُطبع بعرض الصفحة وبلا كسر. */
+.model .kfigli{list-style:none;margin:6px 0 8px}
+.model .kfig{display:block;max-width:100%;height:auto;border:1px solid #d8dee6;border-radius:6px;background:#fff}
+@media print{.model .kfig{max-width:100%;page-break-inside:avoid;break-inside:avoid}}
