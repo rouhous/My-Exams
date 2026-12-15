@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "rule": "الصفان ٧ و٨: أوراق الوزارة من ٢٠٢٥/٢٠٢٦ فقط تبقى في القائمة؛ ما قبلها يُخفى. القاعدة تُطبَّق على سنة كل ورقة كما تُعلن في ملفها، لا على صيغة معرّفها.",
  "summary": {
-  "totalPapers": 197,
+  "totalPapers": 195,
   "moeGrades7and8": 60,
   "keep": 12,
   "hide": 48,
@@ -2652,34 +2652,6 @@
    "url": "https://myexams.rouhous.com/paper.html?paper=g8-social-u3-t1"
   },
   {
-   "id": "g9-english-2526-s1-e",
-   "grade": 9,
-   "subjectAr": "اللغة الإنجليزية",
-   "subject": "english",
-   "type": "moe",
-   "declaredYear": "٢٠٢٥/٢٠٢٦",
-   "year": "2025/2026",
-   "term": 1,
-   "session": "الدور الأول — الفترة المسائية",
-   "status": "keep",
-   "reason": "٢٠٢٥/٢٠٢٦ — العام الحالي؛ القاعدة الثانية تمنع بناء أوراق إنجليزية وزارية جديدة للصف ٩، ولا تُلغي هذه",
-   "url": "https://myexams.rouhous.com/paper.html?paper=g9-english-2526-s1-e"
-  },
-  {
-   "id": "g9-english-2526-s1-m",
-   "grade": 9,
-   "subjectAr": "اللغة الإنجليزية",
-   "subject": "english",
-   "type": "moe",
-   "declaredYear": "٢٠٢٥/٢٠٢٦",
-   "year": "2025/2026",
-   "term": 1,
-   "session": "الدور الأول — الفترة الصباحية",
-   "status": "keep",
-   "reason": "٢٠٢٥/٢٠٢٦ — العام الحالي؛ القاعدة الثانية تمنع بناء أوراق إنجليزية وزارية جديدة للصف ٩، ولا تُلغي هذه",
-   "url": "https://myexams.rouhous.com/paper.html?paper=g9-english-2526-s1-m"
-  },
-  {
    "id": "g9-english-trial-a",
    "grade": 9,
    "subjectAr": "اللغة الإنجليزية",
@@ -2776,6 +2748,12 @@
    "status": "unchanged",
    "reason": "ليست ورقة وزارية؛ القاعدة تتحدث عن أوراق الوزارة فقط",
    "url": "https://myexams.rouhous.com/paper.html?paper=g9-english-trial-g"
+  }
+ ],
+ "notes": [
+  {
+   "date": "2026-12-15",
+   "note": "أُزيل سطرا إنجليزي الصف التاسع ٢٠٢٥/٢٠٢٦ (e و m) بعد أمر الأستاذ بحذف وزاريات إنجليزي صف ٩ نهائيًا (f114587، 07a4564)."
   }
  ]
 }
