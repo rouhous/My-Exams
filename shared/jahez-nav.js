@@ -30,6 +30,11 @@
     const a = activeIdx();
     nav.innerHTML = items.map((it, i) => '<a href="' + (it[0] === '#settings' ? '#' : root + it[0]) + '"' + (i === a ? ' class="on"' : '') + (it[0] === '#settings' ? ' data-jz-settings="1"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + icon[it[2]] + '</svg>' + it[1] + '</a>').join('');
     document.body.appendChild(nav); document.body.classList.add('jz-has-bn');
+    /* ارتفاع شريط التنقل الفعلي إلى المتغيّر --bn-h، فترتفع عنه الشريطان الثابتان
+       على أي جهاز (خط كبير، حافة آمنة، تكبير المتصفح) بدل رقم ثابت يخطئ. */
+    const setBnH = () => { const h = Math.round(nav.getBoundingClientRect().height || nav.offsetHeight || 0); if (h) document.documentElement.style.setProperty('--bn-h', h + 'px'); };
+    setBnH(); requestAnimationFrame(setBnH); window.addEventListener('resize', setBnH);
+    if (window.ResizeObserver) { try { new ResizeObserver(setBnH).observe(nav); } catch (e) {} }
     const st = nav.querySelector('[data-jz-settings]');
     if (st) st.addEventListener('click', e => {
       e.preventDefault();
@@ -37,7 +42,7 @@
       setTimeout(() => { if (window.MexConsent) window.MexConsent.open(); }, 500);
     });
     if (!window.MexConsent && !document.getElementById('mex-consent-script')) {
-      const cs = document.createElement('script'); cs.id = 'mex-consent-script'; cs.src = root + 'shared/consent.js'; (document.head || document.documentElement).appendChild(cs);
+      const cs = document.createElement('script'); cs.id = 'mex-consent-script'; cs.src = root + 'shared/consent.js?v=a255f6e6'; (document.head || document.documentElement).appendChild(cs);
     }
     const ptop = document.querySelector('.om-top');
     if (ptop && !ptop.querySelector('.jz-priv')) { const pl = document.createElement('a'); pl.className = 'jz-priv'; pl.href = root + 'privacy.html'; pl.textContent = 'الخصوصية';

@@ -52,7 +52,7 @@
     '.mexc-inline-yes{border:1px solid #0b6348;background:#0b6348;color:#fff}',
     '.mexc-inline-no{border:1px solid #cfe3dd;background:#fff;color:#1c3a3f}',
     '.mexc-foot{margin:0;padding:2px 8px;text-align:center;font:10.5px/1.35 system-ui,Tahoma,sans-serif;color:#cfe3dd;direction:rtl;background:#0f4c55;border-top:1px solid #8fc9c6}',
-    'body.jz-has-bn .mexc-foot{position:fixed;left:0;right:0;bottom:57px;z-index:49}',
+    'body.jz-has-bn .mexc-foot{position:fixed;left:0;right:0;bottom:calc(var(--bn-h, 57px) + 3px);z-index:49}',
     '.mexc-foot a{color:#f2d484;font-weight:600}',
     '@media print{.mexc-foot{display:none}}',
     '.mexc-one{display:inline-block;margin:6px 0 0;padding:8px 12px;border:1px solid #0b6348;border-radius:9px;background:#fff;color:#0b6348;font:700 13px system-ui,sans-serif;cursor:pointer}'
@@ -118,6 +118,13 @@
     var p = d.createElement('p'); p.id = 'mexc-foot'; p.className = 'mexc-foot'; p.dir = 'rtl';
     p.innerHTML = TXT.foot + '<a href="' + PRIVACY + '" target="_blank" rel="noopener">' + TXT.footLink + '</a>';
     (d.body || d.documentElement).appendChild(p);
+    /* ارتفاع الشريط الفعلي يُمرَّر للمتغيّر --mex-foot-h حتى يجلس شريط الحقوق فوقه دائمًا. */
+    var measure = function () {
+      var h = Math.round(p.getBoundingClientRect().height || p.offsetHeight || 0);
+      if (h) d.documentElement.style.setProperty('--mex-foot-h', h + 'px');
+    };
+    measure(); requestAnimationFrame(measure);
+    window.addEventListener('resize', measure);
   }
 
   function boot() {
