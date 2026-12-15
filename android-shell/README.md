@@ -40,3 +40,48 @@ $BT/apksigner sign --ks ~/keys///myexams.rouhous.com/ --ks-key-alias myexams-she
 
 Never commit the keystore or its password. Keep the same key for every future
 version of this package — Android refuses an update signed with a different key.
+
+---
+
+# النسخة الأوفلاين (versionCode 2 · versionName 1.1.0)
+
+الشل + كل الصفحات + بنوك الأسئلة + الصور داخل الحزمة (3.92 ميغا)، **بلا أي mp3**.
+الصوت يبقى أونلاين، ومنطق «تنزيل لكل صف/اختبار + حجم قبل التنزيل + حذف» مرحلة ثانية في الصفحة
+(Service Worker + Cache API) — موش في الـAPK.
+
+## كيف يشتغل
+- الصفحة تتحمّل من الأصل الحقيقي `https://myexams.rouhous.com/`.
+- `WebViewClient.shouldInterceptRequest`: أي مسار موجود في `assets/www` يتقرا من الحزمة؛ أي مسار موش
+  موجود (mp3، ترخيص، تقدّم) يرجع `null` فيمرّ للشبكة.
+- `ServiceWorkerClient` بنفس المنطق: لازم، لأن بعد ما يسيطر Service Worker الموقع، طلباته ما تعدّيش
+  على `WebViewClient`.
+- `sw.js` **موش** داخل الحزمة: يتحمّل من الشبكة، والـService Worker يتثبت أول مرة يكون فيها نت —
+  وهي نفس الحالة اللي فيها تنزيل الصوت. هكذا تحديثات الموقع توصل للتطبيق.
+
+## تحضير `assets/www`
+1. خُذ `SHELL` من `https://myexams.rouhous.com/sw.js` (190 مسار) — هذا كل الصفحات والبنوك.
+2. زيد كل الصور المشار إليها (webp/png/svg/jpg) — 303 ملف.
+3. بلا mp3.
+
+## البناء
+```sh
+$BT/aapt2 compile --dir res -o build/res.zip
+$BT/aapt2 link -o build/app.apk -I $AJ --manifest AndroidManifest.xml -R build/res.zip \
+  --java build/gen --min-sdk-version 26 --target-sdk-version 35 --auto-add-overlay
+javac -encoding UTF-8 -d build/classes -cp $AJ build/gen/com/rouhous/myexams/R.java \
+  java/com/rouhous/myexams/MainActivity.java
+$BT/d8 --min-api 26 --lib $AJ --output build/dex $(find build/classes -name '*.class')
+cp build/app.apk build/unsigned.apk
+zip -q -r -9 build/unsigned.apk assets
+cp build/dex/classes.dex . && zip -q build/unsigned.apk classes.dex && rm -f classes.dex
+$BT/zipalign -p -f 4 build/unsigned.apk build/aligned.apk
+$BT/apksigner sign --ks <keystore> --ks-key-alias myexams --ks-pass file:<pw> --key-pass file:<pw> \
+  --out <out>.apk build/aligned.apk
+```
+
+ملاحظة: ملف كلمة السر لازم يكون **سطرين** (كلمة المخزن + كلمة المفتاح).
+
+## المفتاح
+- Keystore: `myexams-release.jks` — alias `myexams`
+- SHA-256: `b50f95e6cd6b7a1d43d8f8a6d31d4cd56df56722a993e972d25ecf258eb0fbd0`
+- المفتاح وكلمة السر ما يدخلوش الريبو. كل تحديث بنفس المفتاح وversionCode يزيد.
