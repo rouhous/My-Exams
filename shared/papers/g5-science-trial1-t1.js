@@ -32,8 +32,9 @@ window.PAPERS["g5-science-trial1-t1"] = {
      ],
      "a": 0,
      "e": "تتكوّن البذرة من الجنين والغذاء المخزّن وغلاف يحميها.",
-     "f": "shared/ill/g5-science-trial1-f1.svg",
-     "fc": "أجزاء البذرة"
+     "f": "shared/ill/gen-seed-cross.webp",
+     "fc": "أجزاء البذرة",
+     "imgWidth": 400
     },
     {
      "m": 1,
@@ -167,8 +168,9 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "البتلات، السبلات، السداة (المئبر)، والمبيض"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-f2.svg",
-     "fc": "أجزاء الزهرة"
+     "f": "shared/ill/gen-flower-parts.webp",
+     "fc": "أجزاء الزهرة",
+     "imgWidth": 400
     },
     {
      "m": 2,
@@ -301,8 +303,9 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "التكاثف وتكوّن السحب ثم الهطول (المطر)"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-f3.svg",
-     "fc": "دورة الماء"
+     "f": "shared/ill/gen-water-cycle.webp",
+     "fc": "دورة الماء",
+     "imgWidth": 440
     },
     {
      "m": 2,
@@ -321,9 +324,31 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "البذرة الجافة، ثم ظهور الجذر، ثم الشتلة الصغيرة، ثم النبات النامي"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-g1.svg",
+     "f": "shared/ill/gen-seed-germination.webp",
      "fc": "مراحل إنبات البذرة",
-     "imgWidth": 430
+     "imgWidth": 470,
+     "fa": [
+      [
+       "ب",
+       12.0,
+       45.0
+      ],
+      [
+       "ج",
+       37.0,
+       45.0
+      ],
+      [
+       "د",
+       62.0,
+       45.0
+      ],
+      [
+       "أ",
+       88.0,
+       45.0
+      ]
+     ]
     },
     {
      "m": 2,
@@ -342,7 +367,7 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "الرياح تحملها لمسافة بعيدة لأنها خفيفة، فتسقط في مكان جديد وتنبت"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-g2.svg",
+     "f": "shared/ill/gen-seed-dispersal.webp",
      "fc": "طرق انتشار البذور",
      "imgWidth": 430
     },
@@ -359,9 +384,9 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "يتجمّد ويتحوّل من الحالة السائلة إلى الحالة الصلبة (جليد)"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-g4.svg",
+     "f": "shared/ill/gen-water-freezer.webp",
      "fc": "ماء في مجمد الثلاجة",
-     "imgWidth": 430
+     "imgWidth": 420
     },
     {
      "m": 2,
@@ -380,7 +405,7 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "يبقى الرمل على ورق الترشيح ويمرّ الماء الصافي إلى الكأس"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-g3.svg",
+     "f": "shared/ill/gen-filtration.webp",
      "fc": "أدوات الترشيح",
      "imgWidth": 430
     },
@@ -397,8 +422,21 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "الوعاء (ب) الواسع، لأن مساحة سطح الماء فيه أكبر"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-f4.svg",
-     "fc": "وعاءان بمقدار الماء نفسه"
+     "f": "shared/ill/gen-two-vessels.webp",
+     "fc": "وعاءان بمقدار الماء نفسه",
+     "imgWidth": 450,
+     "fa": [
+      [
+       "أ",
+       16.0,
+       45.0
+      ],
+      [
+       "ب",
+       68.0,
+       55.0
+      ]
+     ]
     },
     {
      "m": 2,
@@ -543,8 +581,26 @@ window.PAPERS["g5-science-trial1-t1"] = {
        "t": "كلما زادت كمية الماء التي تُروى بها البذور زاد عدد البذور التي تنبت"
       }
      ],
-     "f": "shared/ill/g5-science-trial1-f5.svg",
-     "fc": "أطباق الاستقصاء"
+     "f": "shared/ill/gen-inquiry-plates.webp",
+     "fc": "أطباق الاستقصاء",
+     "imgWidth": 470,
+     "fa": [
+      [
+       "أ",
+       17.0,
+       45.0
+      ],
+      [
+       "ب",
+       50.0,
+       45.0
+      ],
+      [
+       "ج",
+       83.0,
+       45.0
+      ]
+     ]
     },
     {
      "m": 2,

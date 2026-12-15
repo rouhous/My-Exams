@@ -4,13 +4,13 @@
   "papers": 0,
   "papersWithFigures": 412,
   "figures": 3269,
-  "image": 2497,
+  "image": 2506,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 434,
+  "picture-svg": 425,
   "missing": 0,
   "papersWithMissing": 0,
-  "papersNeedingReplacement": 93
+  "papersNeedingReplacement": 92
  },
  "papers": {
   "g10-bio-trial1-t1": {
@@ -8573,56 +8573,56 @@
    "type": "trial",
    "figures": [
     {
-     "ref": "shared/ill/g5-science-trial1-f1.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-seed-cross.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-f2.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-flower-parts.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-f3.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-water-cycle.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-g1.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-seed-germination.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-g2.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-seed-dispersal.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-g4.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-water-freezer.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-g3.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-filtration.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-f4.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-two-vessels.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g5-science-trial1-f5.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/gen-inquiry-plates.webp",
+     "kind": "image",
      "state": "present"
     }
    ],
    "counts": {
-    "picture-svg": 9
+    "image": 9
    },
    "missing": 0,
-   "needsReplacement": 9
+   "needsReplacement": 0
   },
   "g5-science-trial2-t1": {
    "type": "trial",
