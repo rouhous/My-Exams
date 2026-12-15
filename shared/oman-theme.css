@@ -143,6 +143,15 @@ body.om-shell {
 .om-footer .site-rights, .om-footer .om-consent { display: block; }
 .om-footer a { font-weight: 600; }
 body.jz-has-bn .om-footer { position: fixed; left: 0; right: 0; bottom: 76px; z-index: 49; }
+/* سطر الموافقة على سياسة الخصوصية: نفس الشريط الرقيق فوق شريط التنقل (الملف يُحمّل بـ?v= فلا يعتمد على كاش consent.js) */
+body.jz-has-bn .mexc-foot.mexc-foot {
+  position: fixed !important; left: 0; right: 0; bottom: 57px !important;
+  z-index: 49; margin: 0 !important; padding: 2px 8px !important;
+  background: #0f4c55 !important; border-top: 1px solid #8fc9c6;
+  color: #cfe3dd !important; font-size: 10.5px !important; line-height: 1.35 !important;
+  text-align: center; direction: rtl;
+}
+body.jz-has-bn .mexc-foot.mexc-foot a { color: #f2d484 !important; font-weight: 600; }
 .om-footer a, .om-footer a:visited { color: #f2d484; text-decoration: underline; font-weight: 700; }
 .om-footer a:hover, .om-footer a:focus { color: #fff6d8; }
 .om-breadcrumb { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-bottom: 8px; color: var(--om-muted); font-size: 14px; }
