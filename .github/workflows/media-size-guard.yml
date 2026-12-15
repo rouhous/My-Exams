@@ -1,9 +1,9 @@
 name: media-size-guard
 
-# Cloudflare Pages refuses any file over 25 MiB and the whole build fails,
-# so the live site silently stops updating. This workflow catches that on the
-# push that introduces it: oversized audio is re-encoded in place, anything
-# else oversized fails the run with the file name and size.
+# Cloudflare Pages refuses any file over 25 MiB and then the whole build fails,
+# which silently freezes the live site on the last good deployment.
+# This check runs on every push to main and fails loudly with the offending
+# file name and size, so the next push does not bury the cause.
 
 on:
   push:
@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: media-size-guard
@@ -25,64 +25,20 @@ jobs:
       REPO: ${{ github.repository }}
       LIMIT: "26214400"
     steps:
-      - name: List files over the Cloudflare Pages limit (25 MiB)
-        id: scan
+      - name: Fail if any file is over the Cloudflare Pages 25 MiB limit
         run: |
           set -euo pipefail
           gh api "repos/$REPO/git/trees/main?recursive=1" > /tmp/tree.json
           if [ "$(jq -r .truncated /tmp/tree.json)" = "true" ]; then
-            echo "::warning::tree listing was truncated; some files were not checked"
+            echo "::warning::the tree listing was truncated; some files were not checked"
           fi
-          jq -r --argjson lim "$LIMIT" '.tree[] | select(.type=="blob" and (.size // 0) > $lim) | [.path, (.size|tostring), .sha] | @tsv' /tmp/tree.json > /tmp/big.tsv
-          echo "oversized files in main:"
-          cat /tmp/big.tsv
-          if [ -s /tmp/big.tsv ]; then echo "found=1" >> "$GITHUB_OUTPUT"; else echo "found=0" >> "$GITHUB_OUTPUT"; fi
-
-      - name: Shrink oversized audio in place
-        if: steps.scan.outputs.found == '1'
-        run: |
-          set -euo pipefail
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          while IFS=$'\t' read -r path size sha; do
-            case "$path" in
-              *.mp3|*.m4a|*.wav|*.ogg|*.aac|*.flac) ;;
-              *) echo "::error file=$path::$path is $((size/1048576)) MiB and is not audio. Move it out of the deployed tree."; continue ;;
-            esac
-            echo "::group::re-encode $path"
-            gh api "repos/$REPO/git/blobs/$sha" -H "Accept: application/vnd.github.raw" > /tmp/src.audio
-            before=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/src.audio < /dev/null)
-            ffmpeg -nostdin -y -hide_banner -loglevel error -i /tmp/src.audio -vn -map_metadata -1 -ac 1 -ar 44100 -b:a 64k /tmp/out.mp3
-            after=$(ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 /tmp/out.mp3 < /dev/null)
-            newsize=$(stat -c%s /tmp/out.mp3)
-            echo "$path: $((size/1048576)) MiB / ${before}s  ->  $((newsize/1048576)) MiB / ${after}s"
-            if [ "$newsize" -ge "$LIMIT" ]; then
-              echo "::error file=$path::$path is still $((newsize/1048576)) MiB after re-encoding to 64 kbps mono"
-              exit 1
-            fi
-            base64 -w0 /tmp/out.mp3 > /tmp/out.b64
-            jq -n --arg m "media: re-encode $path to 64 kbps mono (Cloudflare Pages 25 MiB per-file limit)" \
-                  --arg s "$sha" --rawfile c /tmp/out.b64 \
-                  '{message:$m, content:($c|rtrimstr("\n")), sha:$s, branch:"main"}' > /tmp/payload.json
-            gh api --method PUT "repos/$REPO/contents/$path" --input /tmp/payload.json > /tmp/put.json
-            echo "committed $(jq -r .commit.sha /tmp/put.json)"
-            echo "::endgroup::"
-          done < /tmp/big.tsv
-
-      - name: Verify nothing is left over the limit
-        run: |
-          set -euo pipefail
-          for attempt in 1 2 3 4 5 6; do
-            gh api "repos/$REPO/git/trees/main?recursive=1" > /tmp/tree2.json
-            jq -r --argjson lim "$LIMIT" '.tree[] | select(.type=="blob" and (.size // 0) > $lim) | "\(.path)\t\(.size)"' /tmp/tree2.json > /tmp/big2.txt
-            [ -s /tmp/big2.txt ] || break
-            echo "attempt $attempt still sees: $(cat /tmp/big2.txt | tr '\t' ' ')"
-            sleep 10
-          done
-          if [ -s /tmp/big2.txt ]; then
-            while IFS=$'\t' read -r p s; do
-              echo "::error file=$p::$p is $((s/1048576)) MiB. Cloudflare Pages refuses files over 25 MiB, so the site build fails until it is shrunk or moved out of the deployed tree."
-            done < /tmp/big2.txt
+          jq -r --argjson lim "$LIMIT" '.tree[] | select(.type=="blob" and (.size // 0) > $lim) | "\(.path)\t\(.size)"' /tmp/tree.json > /tmp/big.txt
+          if [ -s /tmp/big.txt ]; then
+            echo "Files over 25 MiB in main (Cloudflare Pages refuses these and the whole build fails):"
+            while IFS=$'\t' read -r path size; do
+              echo "  $path  $((size/1048576)) MiB"
+              echo "::error file=$path::$path is $((size/1048576)) MiB. Cloudflare Pages refuses files over 25 MiB, so the site build fails and myexams.rouhous.com stays on the last good deployment. Re-encode it under 25 MiB or keep it out of the deployed tree."
+            done < /tmp/big.txt
             exit 1
           fi
           echo "OK: no file in main exceeds 25 MiB"
