@@ -195,7 +195,7 @@
       var why = round ? ('الوزارة لم تنشر تسجيلًا لهذا الاختبار (' + round + ').') : 'الوزارة لم تنشر تسجيلًا لهذا الاختبار.';
       var sp = sec && sec.scriptPdf;
       var ssrc = sp ? (typeof sp === 'string' ? sp : sp.src) : '';
-      var slab = (sp && typeof sp === 'object' && sp.label) || 'نص الاستماع الرسمي (PDF) — الوزارة لم تنشر تسجيلًا صوتيًا لهذا الاختبار';
+      var slab = (sp && typeof sp === 'object' && sp.label) || 'افتح نص الاستماع الرسمي (PDF)';
       var link = ssrc ? '<a class="plisten-script" href="' + esc(ssrc) + '" target="_blank" rel="noopener">' + esc(slab) + '</a>' : '';
       return '<div class="plisten-missing noprint" role="note">' +
         '<b>هذا القسم بلا تسجيل</b>' +
