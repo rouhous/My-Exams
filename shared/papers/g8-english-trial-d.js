@@ -98,7 +98,7 @@ window.PAPERS["g8-english-trial-d"] = {
         }
       ],
       "instruction": "You are going to hear five short texts. Listen, and for each question, shade in the bubble above the correct picture.",
-      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
+      "audioNote": "لا يتوفر حاليًا تسجيل صوتي مطابق لأسئلة هذا القسم."
     },
     {
       "title": "LISTENING 2 (Items 6–10)",
@@ -155,7 +155,7 @@ window.PAPERS["g8-english-trial-d"] = {
         }
       ],
       "instruction": "You are going to hear a dialogue. Listen, and for each item, shade in the bubble to indicate whether the statement is True or False.",
-      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
+      "audioNote": "لا يتوفر حاليًا تسجيل صوتي مطابق لأسئلة هذا القسم."
     },
     {
       "title": "GRAMMAR/VOCABULARY (Items 1–10)",

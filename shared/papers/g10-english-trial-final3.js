@@ -105,7 +105,7 @@ window.PAPERS["g10-english-trial-final3"] = {
         }
       ],
       "instruction": "You are going to hear a recording. Listen, and for each item, shade in the bubble next to the correct answer.",
-      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
+      "audioNote": "لا يتوفر حاليًا تسجيل صوتي مطابق لأسئلة هذا القسم."
     },
     {
       "title": "LISTENING 2 (Items 8–15)",
@@ -200,7 +200,7 @@ window.PAPERS["g10-english-trial-final3"] = {
         }
       ],
       "instruction": "You are going to hear a recording. Listen, and answer each item as instructed.",
-      "audioNote": "التسجيل الموجود عندنا ما يطابقش أسئلة هذا القسم (سجّلناه وتحققنا)، فما نشغّلوش. الأسئلة كاملة كما هي."
+      "audioNote": "لا يتوفر حاليًا تسجيل صوتي مطابق لأسئلة هذا القسم."
     },
     {
       "title": "VOCABULARY (Items 16–20)",
