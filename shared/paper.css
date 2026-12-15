@@ -628,3 +628,6 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .popt-fig{flex-direction:column;align-items:center;gap:4px}
 .popt .optimg{display:block;max-width:220px;max-height:150px;width:auto;height:auto;border:1px solid #d6ded9;border-radius:6px;background:#fff}
 .popt-fig .ol{align-self:flex-start}
+/* قسم استماع بلا تسجيل: تنبيه ظاهر مكان المشغّل بدل صفحة صامتة. */
+.plisten-missing{display:flex;flex-direction:column;gap:4px;margin:10px auto 14px;padding:12px 14px;max-width:640px;border:1px solid #e0b34a;border-radius:10px;background:#fff8e6;color:#6b4d10;font-size:13px;line-height:1.8;text-align:start}
+.plisten-missing b{color:#8a5b00;font-size:13.5px}
