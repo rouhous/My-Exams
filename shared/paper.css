@@ -127,6 +127,7 @@ body.pp{background:#e8eeec;margin:0}
   .pfig{break-inside:avoid;margin:5px 0 7px}
   .pfig svg,.pfig img{max-width:240px!important}
   .pfig.fig-wide svg,.pfig.fig-wide img{max-width:620px!important;width:auto!important;height:auto!important}
+  /* صفحة أفقية لملحق كبير (جدول دوري، ورقة قوانين): الشكل يأخذ عرض الصفحة كاملًا. */
   .popt{border:0;background:none;border-radius:0;padding:1px 0}
   .popts{gap:2px}
   .model,.fb{display:none!important}
@@ -633,3 +634,14 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .plisten-missing b{color:#8a5b00;font-size:13.5px}
 .plisten-script{display:inline-block;margin-top:6px;padding:7px 12px;border-radius:8px;background:#8a5b00;color:#fff!important;font-size:12.5px;text-decoration:none;align-self:flex-start}
 .plisten-script:hover{background:#6b4600}
+
+/* صفحة الملاحق: الشكل الكبير يأخذ صفحة مستقلة بعرض الصفحة كاملًا. */
+@media print{
+  body.pp .sect.pappx{break-before:page}
+  body.pp .sect.pappx .pq{display:block!important;padding:0!important;border:0!important}
+  body.pp .sect.pappx .pmk{display:none!important}
+  body.pp .sect.pappx .pbody{display:block!important;width:100%!important;max-width:100%!important}
+  body.pp .sect.pappx .pfig.fig-land{width:100%!important;max-width:100%!important;margin:0!important}
+  body.pp .sect.pappx .pfig.fig-land .svgbox{display:block!important;width:100%!important;max-width:100%!important;height:236mm;border:0;padding:0;overflow:hidden}
+  body.pp .sect.pappx .pfig.fig-land img{width:100%!important;height:100%!important;max-width:100%!important;max-height:236mm!important;object-fit:contain}
+}

@@ -160,7 +160,7 @@
       /* نسخة الشكل من بصمة محتواه (shared/fig-versions.js): الشكل المصحَّح يُجلب فورًا
          بدل أن يبقى قديمًا في الكاش أربع ساعات. */
       var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
-      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + '"><span class="svgbox"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (wide ? 620 : (wideW || 340)) + 'px;width:100%;height:auto"></span>' +
+      return '<figure class="pfig' + (wide ? ' fig-wide' : '') + (appxMode ? ' fig-appx' : '') + '"><span class="svgbox"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (appxMode ? '100%' : (wide ? 620 : (wideW || 340)) + 'px') + ';width:100%;height:auto"></span>' +
         '<figcaption>' + figName + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
@@ -316,6 +316,7 @@
     var EN = isLatinText(P.h1 || '') || /الإنجليزية/.test(P.subject || '');
     function dg(n) { return EN ? String(n) : toAr(n); }
     var body = '';
+    var appxMode = false; /* القسم الحالي قسم ملاحق: شكله يأخذ صفحة أفقية كاملة عند الطباعة */
     var cvFlat = false;
     var secMeta = [];
     P.sections.forEach(function (sec, si) {
@@ -323,9 +324,10 @@
       if (!sec.items || !sec.items.length) return;
       var secM = sec.items.reduce(function (a, it) { return a + marks(it); }, 0);
       secMeta.push({ title: sec.title, m: secM, got: 0, first: num + 1, last: num + sec.items.length, allMcq: sec.items.every(function (x) { return !x.parts && !x.rows && x.o; }) });
+      appxMode = (sec.items || []).some(isAppendixFig);
       var secEn = isLatinText(sec.title);
       var tmSec = !!sec.teacherMarked;
-      body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
+      body += '<div class="sect' + (sec.pageBreakBefore ? ' sbrk' : '') + (appxMode ? ' pappx' : '') + '"' + (secEn ? ' dir="ltr"' : '') + '><h2><span>' + esc(sec.title) + '</span><span class="sm">' + (secEn ? secM + ' marks' : toAr(secM) + ' درجة') + '</span></h2>';
       if (sec.instruction) body += '<p class="ins">' + richText(sec.instruction) + '</p>';
       if (sec.text) body += textHtml(sec.text);
       if (sec.audio && (sec.audio.src || typeof sec.audio === 'string')) body += audioHtml(sec.audio);
@@ -612,6 +614,20 @@
       '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total + teacherMarks) + '.</p>';
 
     if (P.totalMarks && P.totalMarks !== total + teacherMarks) console.warn('paper total mismatch', P.totalMarks, total + teacherMarks);
+
+    /* ملحق كبير: الشكل العريض فقط (جدول دوري، جدول بيانات) يأخذ صفحة كاملة عند الطباعة.
+       الشكل الطولي (ورقة قوانين) يبقى بمقاسه العادي، فلا يُقصّ ولا يصغر. */
+    try {
+      Array.prototype.forEach.call(document.querySelectorAll('.pappx .pfig.fig-appx img'), function (im) {
+        var mark = function () {
+          if (im.naturalWidth && im.naturalHeight && im.naturalWidth > im.naturalHeight * 1.15) {
+            var fg = im.closest ? im.closest('.pfig') : null;
+            if (fg) fg.classList.add('fig-land');
+          }
+        };
+        if (im.complete) mark(); else im.addEventListener('load', mark);
+      });
+    } catch (e) {}
 
     bar.innerHTML = '<div class="pscore" id="psc"></div><div class="prow">' +
       '<button id="pgo" class="gold">صحّح</button>' +
