@@ -9,13 +9,14 @@
 <link rel="icon" href="./favicon.ico" sizes="48x48">
 <title>اختبار | جاهز للاختبارات</title>
 <link rel="stylesheet" href="./shared/oman-theme.css?v=58d9135e">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
 <link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
 <style>
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
-.chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:#0f4c55;text-decoration:none;font-size:.9em;white-space:nowrap}
-.chips a.on{background:#0f4c55;color:#fff;border-color:#0f4c55}
+.chips a{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #dfe6e5;color:var(--om-deep,#0f4c55);text-decoration:none;font-size:.9em;white-space:nowrap}
+.chips a.on{background:var(--om-deep,#0f4c55);color:#fff;border-color:var(--om-deep,#0f4c55)}
 .zt{background:#fff;border:1px solid #eef2f1;border-radius:16px;box-shadow:0 2px 8px rgba(15,76,85,.07);padding:12px 14px;margin:0 0 12px}
-.zt h3{margin:4px 0 10px;color:#0f4c55;font-size:1.02em}
+.zt h3{margin:4px 0 10px;color:var(--om-deep,#0f4c55);font-size:1.02em}
 .q{padding:10px 0;border-bottom:1px dashed #eef2f1}
 .q:last-child{border-bottom:0}
 .q>p{margin:0 0 8px;line-height:1.9;font-size:.97em;color:#243b3e}
@@ -23,8 +24,8 @@
 .opt{display:flex;align-items:center;gap:9px;padding:7px 10px;border:1px solid #e3e9e8;border-radius:10px;background:#fbfdfd;cursor:pointer;font-size:.95em;line-height:1.7}
 .opt input{position:absolute;opacity:0;pointer-events:none}
 .bub{flex:0 0 auto;width:17px;height:12px;border:1.6px solid #7a8b8a;border-radius:50%;background:#fff}
-.opt.sel{border-color:#0f4c55;background:#eef7f6}
-.opt.sel .bub{background:#0f4c55;border-color:#0f4c55}
+.opt.sel{border-color:var(--om-deep,#0f4c55);background:#eef7f6}
+.opt.sel .bub{background:var(--om-deep,#0f4c55);border-color:var(--om-deep,#0f4c55)}
 .opt.ok{border-color:#2e7d32;background:#eef8ee}
 .opt.ok .bub{background:#2e7d32;border-color:#2e7d32}
 .opt.bad{border-color:#c62828;background:#fdeeee}
@@ -35,17 +36,18 @@
 .fb.bad{background:#fdeeee;color:#8e1c1c}
 .qfig{display:block;width:100%;max-width:320px;height:auto;margin:8px auto;border:1px solid #e3e9e8;border-radius:10px;background:#fff}
 .q .cap{text-align:center;color:#7a8b8a;font-size:.82em;margin:-4px 0 8px}
-.score{position:sticky;top:0;z-index:5;background:#0f4c55;color:#fff;border-radius:14px;padding:10px 14px;margin:0 0 12px;display:none;font-weight:700;text-align:center}
+.score{position:sticky;top:0;z-index:5;background:var(--om-deep,#0f4c55);color:#fff;border-radius:14px;padding:10px 14px;margin:0 0 12px;display:none;font-weight:700;text-align:center}
 .score.on{display:block}
 .zbtn{display:block;width:100%;padding:12px;border:0;border-radius:12px;background:#c9a227;color:#fff;font:inherit;font-weight:700;font-size:1em;cursor:pointer;margin:6px 0 14px}
-.zbtn.alt{background:#0f4c55}
+.zbtn.alt{background:var(--om-deep,#0f4c55)}
 .pz-wrong{font-weight:400}
 .pz-wrong ol{margin:6px 18px 0 0;padding:0}
 .pz-wrong li{margin:0 0 6px}
-.pz-wrong .ok-a{display:block;color:#0f4c55;font-weight:700}
-.pz{color:#0f4c55}
+.pz-wrong .ok-a{display:block;color:var(--om-deep,#0f4c55);font-weight:700}
+.pz{color:var(--om-deep,#0f4c55)}
 </style>
 <link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
 </head>
 <body class="om-shell jz" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html">My Exams</a></div>
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
