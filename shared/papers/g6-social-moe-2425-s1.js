@@ -25,7 +25,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
    "items": [
     {
      "m": 1,
-     "f": "shared/ill/6-social-moe-pq1.svg",
+     "f": "shared/ill/g6-social-moe-2425-s1-p02q1.webp",
      "fc": "أربعة مخططات لأنواع رموز الخريطة",
      "q": "المخطط الصحيح الذي يوضح أنواع رموز الخريطة:",
      "o": [
@@ -34,7 +34,8 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       "المخطط (ج)",
       "المخطط (د)"
      ],
-     "a": 0
+     "a": 0,
+     "imgWidth": 600
     },
     {
      "m": 1,
@@ -49,7 +50,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
     },
     {
      "m": 1,
-     "f": "shared/ill/6-social-moe-pq3.svg",
+     "f": "shared/ill/g6-social-moe-2425-s1-p02q3.webp",
      "fc": "أربعة أشكال لكتابة الاسم الجغرافي على الخريطة",
      "q": "الشكل الذي يمثل الكتابة الصحيحة للأسماء الجغرافية في الخريطة:",
      "o": [
@@ -58,7 +59,8 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       "الشكل (ج)",
       "الشكل (د)"
      ],
-     "a": 3
+     "a": 3,
+     "imgWidth": 600
     },
     {
      "m": 1,
