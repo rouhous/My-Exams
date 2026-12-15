@@ -127,6 +127,9 @@ body.pp{background:#e8eeec;margin:0}
   .pfig{break-inside:avoid;margin:5px 0 7px}
   .pfig svg,.pfig img{max-width:240px!important}
   .pfig.fig-wide svg,.pfig.fig-wide img{max-width:620px!important;width:auto!important;height:auto!important}
+  /* الحاوية inline-block تنكمش على عرض أصغر من العمود، فيخرج الشكل العريض صغيرًا؛ نجعلها بلوكًا كامل العرض. */
+  .pfig.fig-wide .svgbox{display:block;width:100%;max-width:100%}
+  .pfig.fig-wide img{width:100%!important;max-width:620px!important;height:auto!important}
   /* صفحة أفقية لملحق كبير (جدول دوري، ورقة قوانين): الشكل يأخذ عرض الصفحة كاملًا. */
   .popt{border:0;background:none;border-radius:0;padding:1px 0}
   .popts{gap:2px}
