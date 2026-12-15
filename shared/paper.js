@@ -198,7 +198,7 @@
       var slab = (sp && typeof sp === 'object' && sp.label) || 'افتح نص الاستماع الرسمي (PDF)';
       var link = ssrc ? '<a class="plisten-script" href="' + esc(ssrc) + '" target="_blank" rel="noopener">' + esc(slab) + '</a>' : '';
       return '<div class="plisten-missing noprint" role="note">' +
-        '<b>هذا القسم بلا تسجيل</b>' +
+        '<b>هذا القسم بلا تسجيل في نسخة الوزارة</b>' +
         '<span>' + esc(why) + ' الأسئلة مثبتة كما في الورقة الوزارية، ولا يمكن سماع النص.</span>' +
         link +
         '</div>';

@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-15",
+ "change": "appendix figure prints on its own page at full printable width (object-fit:contain); tall law sheets keep full size",
+ "method": "headless Chrome print-to-PDF of the live page, appendix page inspected visually; blank-page check per page",
+ "papers": [
+  {
+   "id": "g9-chemistry-moe-2526-s1",
+   "pages": 14,
+   "appendix": [
+    "الجدول الدوري للعناصر"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g9-chemistry-moe-2526-s1-r2",
+   "pages": 16,
+   "appendix": [
+    "الجدول الدوري للعناصر"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g9-chemistry-moe-2526-s1-r2c",
+   "pages": 15,
+   "appendix": [
+    "الجدول الدوري للعناصر"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g10-chemistry-moe-2526-s1-r2",
+   "pages": 16,
+   "appendix": [
+    "سلسلة النشاط الكيميائي للفلزات",
+    "الجدول الدوري للعناصر"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g11-chemistry-moe-2526-s1",
+   "pages": 14,
+   "appendix": [
+    "الجدول الدوري للعناصر"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g11-chemistry-moe-2526-s1-r2",
+   "pages": 15,
+   "appendix": [
+    "الجدول الدوري للعناصر"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g11-physics-moe-2526-s1",
+   "pages": 14,
+   "appendix": [
+    "ملحق القوانين والثوابت"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g11-physics-moe-2526-s1-r2",
+   "pages": 15,
+   "appendix": [
+    "ملحق القوانين والثوابت"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g11-physics-moe-2526-s1-r2c",
+   "pages": 14,
+   "appendix": [
+    "ملحق القوانين والثوابت (١)",
+    "ملحق القوانين والثوابت (٢)"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g12-chemistry-moe-2526-s1-r1",
+   "pages": 17,
+   "appendix": [
+    "ألوان ومدى قيم pH لبعض الكواشف الكيميائية",
+    "سلسلة جهود الاختزال القياسية"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g12-chemistry-moe-2526-s1-r2",
+   "pages": 14,
+   "appendix": [
+    "الملحق رقم (١): ألوان ومدى قيم pH",
+    "الملحق رقم (٢): سلسلة جهود الاختزال القياسية"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g12-physics-moe-2526-s1-r1",
+   "pages": 23,
+   "appendix": [
+    "الملحق رقم (١): صفحة القوانين والثوابت"
+   ],
+   "result": "pass"
+  },
+  {
+   "id": "g12-physics-moe-2526-s1-r2",
+   "pages": 20,
+   "appendix": [
+    "الملحق رقم (١): صفحة القوانين والثوابت"
+   ],
+   "result": "pass"
+  }
+ ],
+ "totals": {
+  "papers": 13,
+  "figures": 17,
+  "blank_pages": 0,
+  "stopped": 0
+ },
+ "note": "Chrome cannot mix A4 portrait and landscape in one document: a named landscape page is printed on a landscape sheet but laid out at portrait width (figure loses ~40%), and rotating the figure splits it across pages. The chosen fix keeps the paper portrait and gives the appendix a full page."
+}
