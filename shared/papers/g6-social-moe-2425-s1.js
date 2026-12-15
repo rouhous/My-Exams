@@ -35,7 +35,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       "المخطط (د)"
      ],
      "a": 0,
-     "imgWidth": 600
+     "imgWidth": 620
     },
     {
      "m": 1,
@@ -60,7 +60,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       "الشكل (د)"
      ],
      "a": 3,
-     "imgWidth": 600
+     "imgWidth": 620
     },
     {
      "m": 1,
@@ -347,7 +347,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       }
      ],
      "m": 2,
-     "imgWidth": 470
+     "imgWidth": 620
     },
     {
      "q": "(ج) ادرس الخريطة التي أمامك ثم أجب عن الأسئلة التي تليها:",
@@ -389,7 +389,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       }
      ],
      "m": 3,
-     "imgWidth": 300
+     "imgWidth": 380
     },
     {
      "q": "(أ) تُعد الرموز لغة عالمية لفهم دلالات الظواهر الجغرافية الموجودة في الخريطة.",
@@ -448,7 +448,7 @@ window.PAPERS["g6-social-moe-2425-s1"] = {
       }
      ],
      "m": 3,
-     "imgWidth": 520
+     "imgWidth": 560
     },
     {
      "q": "(أ) أجب عما يلي:",
