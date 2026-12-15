@@ -3,11 +3,11 @@
  "totals": {
   "papers": 0,
   "papersWithFigures": 412,
-  "figures": 3269,
-  "image": 2513,
+  "figures": 3268,
+  "image": 2515,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 418,
+  "picture-svg": 415,
   "missing": 0,
   "papersWithMissing": 0,
   "papersNeedingReplacement": 92
@@ -13453,11 +13453,6 @@
      "state": "present"
     },
     {
-     "ref": "shared/ill/6-social-moe-pq13a.svg",
-     "kind": "picture-svg",
-     "state": "present"
-    },
-    {
      "ref": "shared/ill/g6-social-moe-2425-s1-p13_0.png",
      "kind": "image",
      "state": "present"
@@ -13478,13 +13473,13 @@
      "state": "present"
     },
     {
-     "ref": "shared/ill/6-social-moe-pq14b.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/g6-social-moe-2425-s1-p05q14b.webp",
+     "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/6-social-moe-pq14c.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/g6-social-moe-2425-s1-p05q14c.webp",
+     "kind": "image",
      "state": "present"
     },
     {
@@ -13509,11 +13504,11 @@
     }
    ],
    "counts": {
-    "picture-svg": 7,
-    "image": 10
+    "picture-svg": 4,
+    "image": 12
    },
    "missing": 0,
-   "needsReplacement": 7
+   "needsReplacement": 4
   },
   "g6-social-moe-2526-s1-r1m": {
    "type": "moe",
