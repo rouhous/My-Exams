@@ -630,7 +630,7 @@ window.PAPERS["g11-english-trial-core-u3"] = {
     },
     {
       "title": "WRITING 2",
-      "instruction": "Complete the following task. Write at least 100 words.",
+      "instruction": "Complete the following task.",
       "items": [
         {
           "m": 10,

@@ -628,7 +628,7 @@ window.PAPERS["g10-english-trial-final2"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 100 words.",
+   "instruction": "Complete the following task.",
    "items": [
     {
      "m": 10,

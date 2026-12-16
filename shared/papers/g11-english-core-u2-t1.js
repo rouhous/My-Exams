@@ -17,7 +17,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 14,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -753,7 +753,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 100 words.",
+   "instruction": "Complete the following task.",
    "items": [
     {
      "m": 10,
