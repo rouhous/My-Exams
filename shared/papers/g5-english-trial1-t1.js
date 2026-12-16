@@ -587,7 +587,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "n": 1,
      "u": 1,
      "lv": "تطبيق",
-     "q": "“A friend who took part in your school talent show”. Use these questions to plan your writing: Who are you writing about? What does he/she look like? What is he/she like? What is he/she like doing? Your writing should be clear and well organised.",
+     "q": "«My best friend». Use these questions to plan your writing: Who are you writing about? What does he/she look like? What is he/she like? What do you like doing together? Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
