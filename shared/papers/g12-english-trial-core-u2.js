@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 13,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -657,6 +657,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Some students prefer to study at a university close to home, while others choose to live away from their families. Write an evaluative essay of at least 100 words discussing the advantages and disadvantages of both choices. Include your own justified opinion and a conclusion.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
@@ -689,6 +690,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Write a story of at least 100 words beginning: 'On my first day at university, I opened my bag and discovered that the most important document was missing.' Describe what happened next, how you solved the problem and what you learned.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [

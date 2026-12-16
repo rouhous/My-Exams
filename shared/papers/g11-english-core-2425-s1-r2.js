@@ -736,6 +736,7 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an informative text of at least 85 words on the following topic:\n“Activities people do on the Omani National Day.”\n\nYour writing should be clear and well-organised.",
      "lines": 18,
      "points": [
@@ -768,6 +769,7 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Complete the following task. Write at least 100 words.\nSituation: Imagine that you are Bader/Badria, a grade 11 student. Your friend Sami/Samia is planning to design a school magazine for teenagers and needs your help.\nTask: Write an email giving him/her ideas or topics related to teenagers that he/she can include in this magazine.",
      "lines": 20,
      "points": [

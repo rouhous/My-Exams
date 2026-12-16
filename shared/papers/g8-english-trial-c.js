@@ -15,7 +15,7 @@ window.PAPERS["g8-english-trial-c"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 10,
+ "pages": 11,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": null,
@@ -475,6 +475,7 @@ window.PAPERS["g8-english-trial-c"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The two charts show the answers of 100 students to two questions.",
      "lines": 12,
      "points": [
@@ -511,6 +512,7 @@ window.PAPERS["g8-english-trial-c"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an email to a friend giving advice about managing pocket money. Describe how to compare prices, avoid unnecessary spending and save for a goal.",
      "lines": 12,
      "points": [

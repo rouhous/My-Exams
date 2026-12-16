@@ -586,6 +586,7 @@ window.PAPERS["g10-english-u2-t1"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The pie chart shows the estimated sources of emissions in a fictional school project.",
      "lines": 12,
      "points": [
@@ -622,6 +623,7 @@ window.PAPERS["g10-english-u2-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing two practical ways students can respond to climate change. Explain how each idea would help and suggest one first step.\n• Informal email: Write an email to a friend suggesting three simple things your family can do at home to use less energy. Explain why each one helps.\nYour writing should be clear and well organised.",
      "lines": 16,
      "points": [

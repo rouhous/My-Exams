@@ -456,6 +456,7 @@ window.PAPERS["g9-english-trial-g"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write a story about finding an unusual object while helping someone. Explain what happened and what you learned. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
@@ -489,6 +490,7 @@ window.PAPERS["g9-english-trial-g"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write an email to a friend about a public place you visited for the first time. Describe what interested you and suggest a visit together. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [

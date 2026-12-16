@@ -17,7 +17,7 @@ window.PAPERS["g11-english-elective-u3-t1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -533,6 +533,7 @@ window.PAPERS["g11-english-elective-u3-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "The chart shows how many students visited the school heritage exhibition during four weeks.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
@@ -569,6 +570,7 @@ window.PAPERS["g11-english-elective-u3-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: Your school is planning an exhibition called Everyday History. Write a formal email of at least 100 words to the local museum coordinator. Explain the purpose of the exhibition, ask whether the museum could lend safe replicas or provide advice, describe how students will check historical sources, and politely request a reply.\n• Informal email: Your friend could not come to your school's Everyday History exhibition. Write an email of at least 100 words to your friend. Describe what was in the exhibition, how students checked historical sources and which part you enjoyed most. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [

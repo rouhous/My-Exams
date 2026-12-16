@@ -17,7 +17,7 @@ window.PAPERS["g11-english-trial-core-u2"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 13,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -601,6 +601,7 @@ window.PAPERS["g11-english-trial-core-u2"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "“How teenagers can balance revision, friendships, family responsibilities and rest”. Give two practical suggestions and a clear conclusion. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
@@ -634,6 +635,7 @@ window.PAPERS["g11-english-trial-core-u2"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Your friend emails you: 'I find it difficult to organise homework, hobbies and time with family. I also worry when I compare myself with others online. What should I do?' Write a reply email of at least 100 words. Respond to both concerns, suggest practical steps and encourage your friend to seek help from a trusted adult if needed. Choose ONE of the following tasks:\n• Formal email: Your school wants to help students balance homework, hobbies and family time. Write a formal email of at least 100 words to the school counsellor, Mrs Huda. Describe the problem students face, suggest a short workshop and explain how it would help students who worry about comparing themselves with others online.\n• Informal email: Your friend emails you: 'I find it difficult to organise homework, hobbies and time with family. I also worry when I compare myself with others online. What should I do?' Write a reply email of at least 100 words. Respond to both concerns, suggest practical steps and encourage your friend to seek help from a trusted adult if needed. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [

@@ -456,6 +456,7 @@ window.PAPERS["g9-english-trial-f"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write a story about a school event where a team had to change its plan at the last minute. Include a clear ending. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
@@ -489,6 +490,7 @@ window.PAPERS["g9-english-trial-f"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write an email to a friend explaining a creative community project you joined, what you did there, and why you would recommend it. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [

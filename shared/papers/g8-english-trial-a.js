@@ -15,7 +15,7 @@ window.PAPERS["g8-english-trial-a"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 11,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": null,
@@ -475,6 +475,7 @@ window.PAPERS["g8-english-trial-a"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The two charts show the answers of 100 students to two questions.",
      "lines": 12,
      "points": [
@@ -511,6 +512,7 @@ window.PAPERS["g8-english-trial-a"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an email suggesting three practical actions your school can take to protect the environment. Explain why each action matters.",
      "lines": 12,
      "points": [

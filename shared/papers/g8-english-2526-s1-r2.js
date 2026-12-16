@@ -453,6 +453,7 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write a text including all the information in the diagrams below. Write at least 80 words. Your writing should be clear and well-organised.",
      "lines": 11,
      "f": "shared/ill/g8-english-2526-s1-r2-w1.png",
@@ -489,6 +490,7 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Complete the following task. Write at least 80 words.\n\nSituation: Imagine that you are Samia/Sami. Write an email to your friend Sami/Samia telling him/her about your favourite shop.\n\nDescribe\n• what the shop sells.\n• what you like to buy.\n• with whom you go.\n• how you feel.\n\nYour writing should be clear and well organized.",
      "lines": 11,
      "points": [

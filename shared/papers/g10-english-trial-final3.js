@@ -17,7 +17,7 @@ window.PAPERS["g10-english-trial-final3"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 14,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": null,
@@ -596,6 +596,7 @@ window.PAPERS["g10-english-trial-final3"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The chart below shows how many Grade 10 students (40 boys and 40 girls) took part in different environmental activities this year.",
      "lines": 14,
      "points": [
@@ -632,6 +633,7 @@ window.PAPERS["g10-english-trial-final3"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: You are a member of your school's history club. You would like to invite a local guide to talk to your class about Omani history.\nWrite a formal email to the guide, Mr Salim Al Harthy.\nIn your email, include the following:\n• who you are and why you are writing\n• a suitable date, time and place for the talk\n• two questions you would like him to answer\n• Informal email: Your English friend Emma wants to know how young people in Oman learn about their country's history.\nWrite an email to Emma.\nIn your email, include the following:\n• two ways students your age learn about Omani heritage\n• which way you prefer\n• why you prefer it Your writing should be clear and well organised.",
      "lines": 18,
      "points": [

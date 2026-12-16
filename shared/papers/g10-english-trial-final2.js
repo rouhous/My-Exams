@@ -17,7 +17,7 @@ window.PAPERS["g10-english-trial-final2"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": null,
@@ -596,6 +596,7 @@ window.PAPERS["g10-english-trial-final2"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The chart below shows how many Grade 10 students (40 boys and 40 girls) joined different after-school clubs this term.",
      "lines": 14,
      "points": [
@@ -632,6 +633,7 @@ window.PAPERS["g10-english-trial-final2"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: You are a member of your school's science club. Your class has finished a school project and you would like to show it at the school's open day.\nWrite a formal email to your principal, Mr Nasser, asking for permission.\nIn your email, include the following:\n• what the project is about\n• where and when you would like to show it\n• what help the class needs\n• Informal email: Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [

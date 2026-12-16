@@ -17,7 +17,7 @@ window.PAPERS["g11-english-elective-u2-t1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -533,6 +533,7 @@ window.PAPERS["g11-english-elective-u2-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "The chart shows students attending memory and study-skills workshops over four weeks.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
@@ -569,6 +570,7 @@ window.PAPERS["g11-english-elective-u2-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a practical workshop on memory strategies and managing exam worries. Explain its aims, two activities, how students could give feedback and why it would benefit the school. • Informal email: Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [

@@ -456,6 +456,7 @@ window.PAPERS["g9-english-trial-e"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write a story beginning with: “The message arrived just as we were leaving.” Explain the unexpected event and its outcome. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
@@ -489,6 +490,7 @@ window.PAPERS["g9-english-trial-e"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write an email to a friend suggesting an environmentally friendly activity for your school. Explain the steps and expected benefits. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [

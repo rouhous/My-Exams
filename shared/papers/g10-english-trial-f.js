@@ -588,6 +588,7 @@ window.PAPERS["g10-english-trial-f"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "The bar chart compares visitors to four fictional heritage attractions in 2024 and 2025.",
           "lines": 12,
           "points": [
@@ -624,6 +625,7 @@ window.PAPERS["g10-english-trial-f"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal suggesting a renewable-energy project for your school. Explain its benefits and what help you need.\n• Informal email: Write an email to a friend about a renewable-energy project in your community. Explain how it works and why it is a good idea.\nYour writing should be clear and well organised.",
           "lines": 16,
           "points": [

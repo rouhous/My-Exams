@@ -588,6 +588,7 @@ window.PAPERS["g10-english-trial-e"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "The pie chart shows the estimated sources of emissions in a fictional school project.",
           "lines": 12,
           "points": [
@@ -624,6 +625,7 @@ window.PAPERS["g10-english-trial-e"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal asking permission for your class to visit an archaeological site. Explain what students will learn there and suggest two ways to protect the site.\n• Informal email: Write an email to a friend about an archaeological site or a famous Omani person you have studied. Use clear sequence words and relevant historical facts.\nYour writing should be clear and well organised.",
           "lines": 16,
           "points": [

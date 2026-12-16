@@ -17,7 +17,7 @@ window.PAPERS["g11-english-elective-u4-t1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -533,6 +533,7 @@ window.PAPERS["g11-english-elective-u4-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "The chart shows the number of students attending careers guidance workshops during four months: September 25, October 37, November 49 and December 64.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
@@ -569,6 +570,7 @@ window.PAPERS["g11-english-elective-u4-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email of at least 100 words to a local company asking for permission for a small group of Grade Eleven students to visit. Explain the purpose of the careers visit, suggest a suitable date, ask about safety rules and explain what pupils hope to learn. Use a polite greeting and closing.\n• Informal email: Your friend wants to know what you learned on the careers visit to a local company. Write an email of at least 100 words to your friend. Explain the purpose of the visit, what you learned about the safety rules and the jobs, and what you hope to do in the future. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [

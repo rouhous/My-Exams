@@ -434,11 +434,10 @@ window.PAPERS["g5-english-u1-t1"] = {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
-    "body": [
-     "Last Thursday, our school held a talent show in the hall. Huda played a lively tune on her drum while her friends sang. After the music, Salma read a poem that she had written about her grandmother. She was nervous at first, but the audience listened carefully. Later, Nasser played the piano, and Mariam painted a picture beside the stage. A teacher took photographs for the school website, but she asked the performers for permission first. The show began at three o'clock and finished at five. The students put away the instruments and cleaned the hall before going home."
-    ]
-   },
-   "items": [
+     "body": [
+       "Last Thursday, our school held a talent show in the hall. Huda played a lively tune on her drum while her friends sang. After the music, Salma read a poem that she had written about her grandmother. She was nervous at first, but the audience listened very carefully. Later, Nasser played the piano, and Mariam painted a picture beside the stage. A teacher took photographs for the school website, but she asked the performers for permission first. The show began at three o'clock and finished at five. The students put away the instruments and cleaned the hall before going home."
+     ]
+   },   "items": [
     {
      "m": 1,
      "q": "The show was held outside the school.",

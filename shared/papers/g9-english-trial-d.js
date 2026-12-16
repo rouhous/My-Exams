@@ -450,6 +450,7 @@ window.PAPERS["g9-english-trial-d"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write a story about a small mistake that unexpectedly helped you learn something important. Describe the setting, the problem, and how it was resolved. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
@@ -483,6 +484,7 @@ window.PAPERS["g9-english-trial-d"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "Write an email to a cousin about a useful skill you learned recently. Say how you learned it and how it could help in the future. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [

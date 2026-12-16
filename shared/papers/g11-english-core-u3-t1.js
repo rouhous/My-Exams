@@ -17,7 +17,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 13,
+ "pages": 14,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -724,6 +724,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "“How tourists can help to protect the places they visit”. Give two practical suggestions and a clear conclusion. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
@@ -757,6 +758,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: Your class is planning a week-long trip to tourist places in Oman. Write a formal email of at least 100 words to the manager of a local tour company. Ask for advice about where to go, what visitors should bring and how a group should respect local customs.\n• Informal email: Your cousin from another country will visit Oman for a week. Write an email of at least 100 words with advice about where to go, what to bring and how to respect local customs. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [

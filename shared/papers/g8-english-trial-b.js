@@ -15,7 +15,7 @@ window.PAPERS["g8-english-trial-b"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 11,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": null,
@@ -475,6 +475,7 @@ window.PAPERS["g8-english-trial-b"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The two charts show the answers of 100 students to two questions.",
      "lines": 12,
      "points": [
@@ -511,6 +512,7 @@ window.PAPERS["g8-english-trial-b"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an email to a friend about an adventure sport you would like to try. Explain the equipment, safety rules and reasons for your choice.",
      "lines": 12,
      "points": [

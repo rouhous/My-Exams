@@ -601,6 +601,7 @@ window.PAPERS["g11-english-trial-core-u4"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "“An invention that has made life easier for students”. Explain how it works and give a clear conclusion. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
@@ -634,6 +635,7 @@ window.PAPERS["g11-english-trial-core-u4"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it. Choose ONE of the following tasks:\n• Formal email: Your school is holding an Innovation Day exhibition. Write a formal email of at least 100 words to your principal asking for space and equipment for your project. Describe the project, explain a problem you had and how you solved it, and say what you need for the day.\n• Informal email: You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [

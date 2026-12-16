@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 13,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -608,6 +608,7 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
       "items": [
         {
           "m": 15,
+          "paperNumber": 0,
           "q": "Some people believe schools should spend more money on public art exhibitions, while others think the money should be used to improve sports facilities. Discuss both views and explain your own opinion.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
@@ -640,6 +641,7 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "The chart shows the number of visitors to four activities at a fictional school arts festival in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\n\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [

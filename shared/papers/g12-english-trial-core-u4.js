@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-core-u4"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -657,6 +657,7 @@ window.PAPERS["g12-english-trial-core-u4"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Write an evaluative essay of at least 100 words discussing whether cities should spend more money on public transport or on new roads. Explain both sides and give your justified opinion.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
@@ -689,6 +690,7 @@ window.PAPERS["g12-english-trial-core-u4"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Write a narrative of at least 100 words beginning: 'The announcement said that our flight would be delayed, so I decided to look for something useful to do at the airport.' Explain what happened, how you used the time and what you learned.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [

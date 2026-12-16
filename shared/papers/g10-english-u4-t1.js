@@ -586,6 +586,7 @@ window.PAPERS["g10-english-u4-t1"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "The bar chart compares visitors to four fictional heritage attractions in 2024 and 2025.",
      "lines": 12,
      "points": [
@@ -622,6 +623,7 @@ window.PAPERS["g10-english-u4-t1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to the manager of an Omani fort or museum asking about a class visit. Say when you would like to come, what you want to see and ask about the entry fee.\n• Informal email: Write an email to a friend about an Omani fort or archaeological site you visited. Explain what you saw, what you learned and why your friend should visit it.\nYour writing should be clear and well organised.",
      "lines": 16,
      "points": [

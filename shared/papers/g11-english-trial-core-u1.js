@@ -17,7 +17,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 13,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -717,6 +717,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       "items": [
         {
           "m": 5,
+          "paperNumber": 0,
           "q": "“How good communication helps students at school and at home”. Give two examples and a clear conclusion. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
@@ -750,6 +751,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct. Choose ONE of the following tasks:\n• Formal email: Your class would like to publish a news bulletin. Write a formal email of at least 100 words to your school principal asking for permission. Explain what the bulletin will include, how often it will be published and how students will check that the information is correct.\n• Informal email: Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [

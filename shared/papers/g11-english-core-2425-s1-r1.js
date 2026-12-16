@@ -18,7 +18,7 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 14,
+ "pages": 15,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g11-2425-s1-bd879b71.pdf",
@@ -737,6 +737,7 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
    "items": [
     {
      "m": 5,
+     "paperNumber": 0,
      "q": "Write an informative text of at least 85 words on the following topic:\n“A country or a city you want to travel to in the summer.”\n\nYour writing should be clear and well-organised.",
      "lines": 18,
      "points": [
@@ -769,6 +770,7 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Complete the following task. Write at least 100 words.\nSituation: Imagine that you are Bader/Badria who is a grade 11 student. Your friend Sami/Samia is going to participate in an international English-speaking competition in London.\nTask: Write a letter / an email giving him/her ideas on how to prepare for the competition and what communication skills he/she might need. Your writing should be clear and well-organised.",
      "lines": 20,
      "points": [

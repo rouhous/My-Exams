@@ -17,7 +17,7 @@ window.PAPERS["g11-english-trial-elective-u1"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -535,6 +535,7 @@ window.PAPERS["g11-english-trial-elective-u1"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "The chart shows the number of students following a school media-awareness page over four weeks: 45, 62, 78 and 86.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
@@ -571,6 +572,7 @@ window.PAPERS["g11-english-trial-elective-u1"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. • Informal email: Your friend follows many influencers online and believes everything they say. Write an email of at least 100 words to your friend. Explain how to check claims made by influencers and why it is important. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [

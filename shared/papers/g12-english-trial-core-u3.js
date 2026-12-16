@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-core-u3"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 13,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -657,6 +657,7 @@ window.PAPERS["g12-english-trial-core-u3"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Write an evaluative essay of at least 100 words discussing the benefits and difficulties of tourism and hospitality for local communities. Explain both sides and give your justified opinion.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
@@ -689,6 +690,7 @@ window.PAPERS["g12-english-trial-core-u3"] = {
       "items": [
         {
           "m": 10,
+          "paperNumber": 0,
           "q": "Write a narrative of at least 100 words beginning: 'We arrived at the meeting point, but the information on our ticket did not match the official notice.' Explain what happened, how the problem was solved and what you learned.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [

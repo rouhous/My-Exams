@@ -18,7 +18,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABCDEF",
  "revision": 2,
@@ -423,6 +423,13 @@ window.PAPERS["g5-english-trial1-t1"] = {
   {
    "title": "READING 1 (Items 1–5)",
    "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each sentence, shade in the bubble under the correct letter.",
+   "text": {
+     "body": [
+       "A  This is a small shop near my house. You can buy bread, milk and eggs here every day.",
+       "B  This is the town library. You can read and borrow books here. Children can play football on the small pitch next to it.",
+       "C  This is the clinic in our town. You go here when you are ill. The doctor works in the day and at night, too."
+     ]
+   },
    "items": [
     {
      "m": 1,
@@ -504,6 +511,11 @@ window.PAPERS["g5-english-trial1-t1"] = {
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text about Salim. Then for each statement shade in the bubble under TRUE or FALSE.",
+   "text": {
+     "body": [
+       "Salim is ten years old. He lives in a small village near Nizwa with his family. Every morning he goes to school with his sister. He likes English and he reads a book every evening. His father works on a farm, and his mother works in a small shop. Salim has one brother and two sisters. His brother is six and his sisters are four and two. After school, Salim helps his father on the farm. On Fridays, he plays football with his friends in the park. He likes football very much and he plays it every day."
+     ]
+   },
    "items": [
     {
      "m": 1,

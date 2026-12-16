@@ -18,7 +18,7 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 11,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFG",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g11-2425-s1-71a1fed6.pdf",
@@ -545,6 +545,7 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Write an informative text of at least 100 words. Use ALL the information in the graph/figure.\n\nYour writing should be clear and well-organised.",
      "lines": 20,
      "points": [
@@ -580,6 +581,7 @@ window.PAPERS["g11-english-elective-2425-s1-r2"] = {
    "items": [
     {
      "m": 10,
+     "paperNumber": 0,
      "q": "Complete the following task. Write at least 100 words.\nSituation: Imagine that you are Nasser/Nasra. You saw an advertisement for a summer job as a museum guide in the National Museum.\nTask: Write a formal letter / an email to the head of the museum to apply for the job providing information about:\n- Reason why you are applying for the job\n- Your experience and skills\n- When you are available for interview\n\nYour writing should be clear and well-organised.",
      "lines": 20,
      "points": [
