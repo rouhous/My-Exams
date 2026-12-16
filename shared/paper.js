@@ -281,7 +281,7 @@
     }
     function areaHtml(k, lines) {
       var n = Math.max(2, lines);
-      return '<div class="wr"><div class="rules"></div><textarea data-area="' + k + '" rows="' + n + '" style="height:' + (n * 30 + 4) + 'px" placeholder="اكتب إجابتك هنا"></textarea></div>';
+      return '<div class="wr"><div class="rules"></div><textarea data-area="' + k + '" rows="' + n + '" style="height:' + (n * 30 + 4) + 'px" placeholder="' + (P.lang === 'en' ? 'Write your answer here' : 'اكتب إجابتك هنا') + '"></textarea></div>';
     }
     function pointLis(pts, prefix) {
       return pts.map(function (p, idx) {
