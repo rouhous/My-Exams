@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -608,7 +608,7 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
       "items": [
         {
           "m": 15,
-          "q": "Some people argue that students should have to complete community service before graduating, while others believe volunteering must always be a personal choice. Discuss both sides and give a justified conclusion. Write at least 150 words.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "Some people argue that students should have to complete community service before graduating, while others believe volunteering must always be a personal choice. Discuss both sides and give a justified conclusion.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {
@@ -640,7 +640,7 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
       "items": [
         {
           "m": 10,
-          "q": "The chart shows the number of volunteers participating in four fictional school community projects in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "The chart shows the number of volunteers participating in four fictional school community projects in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\n\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {

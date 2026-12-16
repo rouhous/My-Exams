@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -608,7 +608,7 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
       "items": [
         {
           "m": 15,
-          "q": "Many school leavers face difficulties choosing a suitable higher-education course and adapting to university or vocational study. Explain the main problems they may face and suggest practical solutions. Support your ideas with examples, and organise your response as a problem–solution essay. Write at least 150 words.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "Many school leavers face difficulties choosing a suitable higher-education course and adapting to university or vocational study. Explain the main problems they may face and suggest practical solutions. Support your ideas with examples, and organise your response as a problem–solution essay.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {
@@ -640,7 +640,7 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
       "items": [
         {
           "m": 10,
-          "q": "The chart shows how students at a fictional school chose four post-school pathways in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "The chart shows how students at a fictional school chose four post-school pathways in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\n\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {

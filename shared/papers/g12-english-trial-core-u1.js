@@ -657,7 +657,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
       "items": [
         {
           "m": 10,
-          "q": "Many people enjoy shopping in malls, while others prefer online shops or traditional souqs. Evaluate the benefits and drawbacks of these three ways of shopping, and explain which is the most responsible choice for students. Write at least 100 words.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Many people enjoy shopping in malls, while others prefer online shops or traditional souqs. Evaluate the benefits and drawbacks of these three ways of shopping, and explain which is the most responsible choice for students.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {
@@ -689,7 +689,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
       "items": [
         {
           "m": 10,
-          "q": "Write a story beginning: 'When I checked the receipt, I realised the item had not been charged at the advertised price.' Describe what you bought, what went wrong and how you solved the problem. Write at least 100 words.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Write a story beginning: 'When I checked the receipt, I realised the item had not been charged at the advertised price.' Describe what you bought, what went wrong and how you solved the problem.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {

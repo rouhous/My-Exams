@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 12,
+  "pages": 13,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -608,7 +608,7 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
       "items": [
         {
           "m": 15,
-          "q": "Some people believe digital technology will improve everyone's life, while others worry that older and disadvantaged groups may be left behind. Evaluate both views and explain your own opinion. Write at least 150 words.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "Some people believe digital technology will improve everyone's life, while others worry that older and disadvantaged groups may be left behind. Evaluate both views and explain your own opinion.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {
@@ -640,7 +640,7 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
       "items": [
         {
           "m": 10,
-          "q": "The chart compares electricity supplied by three fictional sources to a school microgrid in 2023 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "The chart compares electricity supplied by three fictional sources to a school microgrid in 2023 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\n\n\nWrite at least 150 words. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {
