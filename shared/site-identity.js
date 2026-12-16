@@ -32,7 +32,7 @@
     if (!host || document.querySelector('.om-site-link')) return;
     var a = document.createElement('a');
     a.className = 'om-site-link';
-    a.href = 'https://rouhous.github.io/';
+    a.href = 'https://rouhous.com/';
     a.textContent = 'الموقع الرسمي';
     host.appendChild(a);
   }

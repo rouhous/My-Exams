@@ -7,7 +7,7 @@
  function raster(src){
   if(!src||! /\.(?:webp|png|jpe?g)(?:[?#].*)?$/i.test(String(src)))return '';
   var value=String(src).trim();
-  var production='https://rouhous.github.io/My-Exams/';
+  var production='https://myexams.rouhous.com/';
   if(value.indexOf(production)===0)value='./'+value.slice(production.length);
   else if(value.indexOf('/My-Exams/')===0)value='./'+value.slice('/My-Exams/'.length);
   else if(value.indexOf('shared/ill/')===0)value='./'+value;
