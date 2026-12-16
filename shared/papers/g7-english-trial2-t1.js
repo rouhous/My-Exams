@@ -736,12 +736,12 @@ window.PAPERS['g7-english-trial2-t1'] = {
   {
    "title": "WRITING 2",
    "newPage": true,
-   "instruction": "Complete the following task. Write at least 60 words. Situation: You are Salim / Maha. Your English friend Alex / Sara wants to know about your favourite place in Oman. Write an email telling him / her: Where is this place? What do you do there? Why do you like it? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Salim / Maha. Your English friend Alex / Sara wants to know about your favourite place in Oman. Write an email telling him / her: Where is this place? What do you do there? Why do you like it? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
    "items": [
     {
      "m": 6,
      "paperNumber": 0,
-     "q": "Write an email to Alex / Sara about your favourite place in Oman (at least 60 words). You are Salim / Maha.",
+     "q": "Write an email to Alex / Sara about your favourite place in Oman (at least 80 words). You are Salim / Maha.",
      "lines": 14,
      "points": [
       {

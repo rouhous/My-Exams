@@ -19,7 +19,7 @@ window.PAPERS["g7-english-u3-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -503,12 +503,12 @@ window.PAPERS["g7-english-u3-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a paragraph about the family trip to the mountain village using all the information in the box (at least 60 words).",
+     "q": "Write a paragraph about the family trip to the mountain village using all the information in the box (at least 80 words).",
      "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,
@@ -532,17 +532,17 @@ window.PAPERS["g7-english-u3-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 60 words. Situation: You are Maha. Your English friend Emma wants to know about your school day trip to Nizwa. Write an email telling her how you travelled, what you planned to see and what changed during the day. Start with Dear … and finish with your name.",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Maha. Your English friend Emma wants to know about your school day trip to Nizwa. Write an email telling her how you travelled, what you planned to see and what changed during the day. Start with Dear … and finish with your name.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to your friend about your school day trip to Nizwa (at least 60 words). You are Maha.",
+     "q": "Write an email to your friend about your school day trip to Nizwa (at least 80 words). You are Maha.",
      "lines": 14,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,

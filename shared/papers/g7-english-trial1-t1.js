@@ -20,7 +20,7 @@ window.PAPERS['g7-english-trial1-t1'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 13,
+ "pages": 14,
  "lang": "en",
  "letters": "ABCDEFGH",
  "coverRows": [{"label":"LISTENING","branches":[{"label":"L1","max":5},{"label":"L2","max":5}],"total":10},{"label":"GRM/VCB","branches":[{"label":"VOC","max":2.5},{"label":"GRM","max":2.5},{"label":"GRM/VCB","max":5}],"total":10},{"label":"READING","branches":[{"label":"R1","max":4},{"label":"R2","max":6}],"total":10},{"label":"WRITING","branches":[{"label":"W1","max":4},{"label":"W2","max":6}],"total":10}],
@@ -149,12 +149,12 @@ window.PAPERS['g7-english-trial1-t1'] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 60 words. Situation: You are Nasser / Noora. Your English friend Emma / Tom wants to know about your school day. Write an email telling him / her: What time does your school start? Which subjects do you like? What do you do after school? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Nasser / Noora. Your English friend Emma / Tom wants to know about your school day. Write an email telling him / her: What time does your school start? Which subjects do you like? What do you do after school? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
    "items": [
     {
      "m": 6,
      "paperNumber": 0,
-     "q": "Write an email to Emma / Tom about your school day (at least 60 words). You are Nasser / Noora.",
+     "q": "Write an email to Emma / Tom about your school day (at least 80 words). You are Nasser / Noora.",
      "lines": 14,
      "points": [
       { "m": 1, "t": "The message to the reader is very clear and the email clearly achieves its purpose." },

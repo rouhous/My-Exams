@@ -503,12 +503,12 @@ window.PAPERS["g7-english-u1-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a paragraph about the school arts evening using all the information in the box (at least 60 words).",
+     "q": "Write a paragraph about the school arts evening using all the information in the box (at least 80 words).",
      "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,
@@ -532,17 +532,17 @@ window.PAPERS["g7-english-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 60 words. Situation: You are Hanan. Your English friend Emma wants to know about the evening when you performed on stage. Write an email telling her what you performed, how you felt before and after the show, and what the audience did. Start with Dear … and finish with your name.",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Hanan. Your English friend Emma wants to know about the evening when you performed on stage. Write an email telling her what you performed, how you felt before and after the show, and what the audience did. Start with Dear … and finish with your name.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to your friend about the evening when you performed on stage (at least 60 words). You are Hanan.",
+     "q": "Write an email to your friend about the evening when you performed on stage (at least 80 words). You are Hanan.",
      "lines": 14,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,
