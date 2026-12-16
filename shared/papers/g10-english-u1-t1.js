@@ -586,7 +586,7 @@ window.PAPERS["g10-english-u1-t1"] = {
    "items": [
     {
      "m": 5,
-     "q": "The pie chart shows how students at a fictional school usually get news. Describe the largest and smallest shares, compare the categories and make one suggestion for checking reliable information. Your writing should be clear and well organised.",
+     "q": "The pie chart shows how students at a fictional school usually get news.",
      "lines": 12,
      "points": [
       {
@@ -622,7 +622,7 @@ window.PAPERS["g10-english-u1-t1"] = {
    "items": [
     {
      "m": 10,
-     "q": "A friend shares a surprising story on social media. Write an email explaining how to check the story before sharing it. Give at least two steps and explain why they matter. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: You are a member of your school's media club. Write a formal email to your ICT teacher asking for a short workshop on how to check news before sharing it. Explain why students need it and suggest a date.\n• Informal email: A friend shares a surprising story on social media. Write an email explaining how to check the story before sharing it. Give at least two steps and explain why they matter.\nYour writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {

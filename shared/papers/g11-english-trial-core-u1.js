@@ -717,7 +717,7 @@ window.PAPERS["g11-english-trial-core-u1"] = {
       "items": [
         {
           "m": 5,
-          "q": "Write an informative text of at least 85 words about how good communication helps students at school and at home. Give two examples and a clear conclusion. Your writing should be clear and well organised.",
+          "q": "“How good communication helps students at school and at home”. Give two examples and a clear conclusion. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {
