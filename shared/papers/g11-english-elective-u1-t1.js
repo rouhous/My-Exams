@@ -529,10 +529,11 @@ window.PAPERS["g11-english-elective-u1-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Summarise all the given information and make comparisons where relevant. Write a text of at least 100 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 10,
-     "q": "The chart shows the number of students following a school media-awareness page over four weeks: 45, 62, 78 and 86.\nDescribe the findings from the chart in 150 to 200 words.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+     "q": "The chart shows the number of students following a school media-awareness page over four weeks: 45, 62, 78 and 86.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {
@@ -564,10 +565,11 @@ window.PAPERS["g11-english-elective-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. Write at least 100 words.\n• Informal email: Your friend follows many influencers online and believes everything they say. Write an email of at least 100 words to your friend. Explain how to check claims made by influencers and why it is important.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a campaign about responsible social-media influence. Explain how students can check claims made by influencers and how the campaign will benefit the school. • Informal email: Your friend follows many influencers online and believes everything they say. Write an email of at least 100 words to your friend. Explain how to check claims made by influencers and why it is important. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {

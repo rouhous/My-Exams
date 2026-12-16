@@ -529,10 +529,11 @@ window.PAPERS["g11-english-elective-u4-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Summarise all the given information and make comparisons where relevant. Write a text of at least 100 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 10,
-     "q": "The chart shows the number of students attending careers guidance workshops during four months: September 25, October 37, November 49 and December 64.\nDescribe the findings from the chart in 150 to 200 words.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+     "q": "The chart shows the number of students attending careers guidance workshops during four months: September 25, October 37, November 49 and December 64.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {
@@ -564,10 +565,11 @@ window.PAPERS["g11-english-elective-u4-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email of at least 100 words to a local company asking for permission for a small group of Grade Eleven students to visit. Explain the purpose of the careers visit, suggest a suitable date, ask about safety rules and explain what pupils hope to learn. Use a polite greeting and closing.\n• Informal email: Your friend wants to know what you learned on the careers visit to a local company. Write an email of at least 100 words to your friend. Explain the purpose of the visit, what you learned about the safety rules and the jobs, and what you hope to do in the future.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email of at least 100 words to a local company asking for permission for a small group of Grade Eleven students to visit. Explain the purpose of the careers visit, suggest a suitable date, ask about safety rules and explain what pupils hope to learn. Use a polite greeting and closing.\n• Informal email: Your friend wants to know what you learned on the careers visit to a local company. Write an email of at least 100 words to your friend. Explain the purpose of the visit, what you learned about the safety rules and the jobs, and what you hope to do in the future. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {

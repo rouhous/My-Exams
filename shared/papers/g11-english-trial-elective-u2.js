@@ -531,10 +531,11 @@ window.PAPERS["g11-english-trial-elective-u2"] = {
     },
     {
       "title": "WRITING 1",
+      "instruction": "Summarise all the given information and make comparisons where relevant. Write a text of at least 100 words. Your writing should be clear and well-organised.",
       "items": [
         {
           "m": 10,
-          "q": "The chart shows students attending memory and study-skills workshops over four weeks.\nDescribe the findings from the chart in 150 to 200 words.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+          "q": "The chart shows students attending memory and study-skills workshops over four weeks.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {
@@ -566,10 +567,11 @@ window.PAPERS["g11-english-trial-elective-u2"] = {
     },
     {
       "title": "WRITING 2",
+      "instruction": "Complete the following task. Write at least 100 words.",
       "items": [
         {
           "m": 10,
-          "q": "Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help.\n\nChoose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a practical workshop on memory strategies and managing exam worries. Explain its aims, two activities, how students could give feedback and why it would benefit the school. Write at least 100 words.\n• Informal email: Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help. Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a practical workshop on memory strategies and managing exam worries. Explain its aims, two activities, how students could give feedback and why it would benefit the school. • Informal email: Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {

@@ -584,10 +584,11 @@ window.PAPERS["g10-english-trial-e"] = {
     },
     {
       "title": "WRITING 1",
+      "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
       "items": [
         {
           "m": 5,
-          "q": "The pie chart shows the estimated sources of emissions in a fictional school project. Describe the largest source and the smaller sources, compare the percentages and suggest two ways to reduce emissions. Write at least 80 words.\n\nWrite at least 80 words. Your writing should be clear and well organised.",
+          "q": "The pie chart shows the estimated sources of emissions in a fictional school project. Describe the largest source and the smaller sources, compare the percentages and suggest two ways to reduce emissions. Your writing should be clear and well organised.",
           "lines": 12,
           "points": [
             {
@@ -619,10 +620,11 @@ window.PAPERS["g10-english-trial-e"] = {
     },
     {
       "title": "WRITING 2",
+      "instruction": "Complete the following task. Write at least 100 words.",
       "items": [
         {
           "m": 10,
-          "q": "Write at least 100 words. Write a short paragraph about an archaeological site or famous Omani person. Use clear sequence words and relevant historical facts. (80–100 words)\n\nYour writing should be clear and well organised.",
+          "q": "Write a short paragraph about an archaeological site or famous Omani person. Use clear sequence words and relevant historical facts. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {

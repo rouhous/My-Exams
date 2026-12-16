@@ -582,10 +582,11 @@ window.PAPERS["g10-english-u2-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 5,
-     "q": "The pie chart shows the estimated sources of emissions in a fictional school project. Describe the largest source and the smaller sources, compare the percentages and suggest two ways to reduce emissions. Write at least 80 words.\n\nWrite at least 80 words. Your writing should be clear and well organised.",
+     "q": "The pie chart shows the estimated sources of emissions in a fictional school project. Describe the largest source and the smaller sources, compare the percentages and suggest two ways to reduce emissions. Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -617,10 +618,11 @@ window.PAPERS["g10-english-u2-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Write at least 100 words. Write a message to your school council proposing two practical ways students can respond to climate change. Explain how each idea would help and suggest one first step.\n\nYour writing should be clear and well organised.",
+     "q": "Write a message to your school council proposing two practical ways students can respond to climate change. Explain how each idea would help and suggest one first step. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {

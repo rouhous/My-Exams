@@ -529,10 +529,11 @@ window.PAPERS["g11-english-elective-u3-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Summarise all the given information and make comparisons where relevant. Write a text of at least 100 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 10,
-     "q": "The chart shows how many students visited the school heritage exhibition during four weeks.\nDescribe the findings from the chart in 150 to 200 words.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses.\n\nWrite at least 150 words. Your writing should be clear and well organised.",
+     "q": "The chart shows how many students visited the school heritage exhibition during four weeks.\nDescribe the findings from the chart.\n• Use the Useful expressions.\n• Organise your information logically, using reference words.\n• Don't forget to include data.\n• Look for opportunities to use relative clauses. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {
@@ -564,10 +565,11 @@ window.PAPERS["g11-english-elective-u3-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Choose ONE of the following tasks:\n• Formal email: Your school is planning an exhibition called Everyday History. Write a formal email of at least 100 words to the local museum coordinator. Explain the purpose of the exhibition, ask whether the museum could lend safe replicas or provide advice, describe how students will check historical sources, and politely request a reply.\n• Informal email: Your friend could not come to your school's Everyday History exhibition. Write an email of at least 100 words to your friend. Describe what was in the exhibition, how students checked historical sources and which part you enjoyed most.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Your school is planning an exhibition called Everyday History. Write a formal email of at least 100 words to the local museum coordinator. Explain the purpose of the exhibition, ask whether the museum could lend safe replicas or provide advice, describe how students will check historical sources, and politely request a reply.\n• Informal email: Your friend could not come to your school's Everyday History exhibition. Write an email of at least 100 words to your friend. Describe what was in the exhibition, how students checked historical sources and which part you enjoyed most. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {

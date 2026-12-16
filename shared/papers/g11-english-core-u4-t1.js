@@ -720,10 +720,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Write an informative text of at least 85 words on the following topic.",
    "items": [
     {
      "m": 5,
-     "q": "Write an informative text of at least 85 words about an invention that has made life easier for students. Explain how it works and give a clear conclusion.\n\nWrite at least 85 words. Your writing should be clear and well organised.",
+     "q": "Write an informative text of at least 85 words about an invention that has made life easier for students. Explain how it works and give a clear conclusion. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {
@@ -752,10 +753,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Choose ONE of the following tasks:\n• Formal email: Your school is holding an Innovation Day exhibition. Write a formal email of at least 100 words to your principal asking for space and equipment for your project. Describe the project, explain a problem you had and how you solved it, and say what you need for the day.\n• Informal email: You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Your school is holding an Innovation Day exhibition. Write a formal email of at least 100 words to your principal asking for space and equipment for your project. Describe the project, explain a problem you had and how you solved it, and say what you need for the day.\n• Informal email: You took part in your school's Innovation Day. Write an email of at least 100 words to a friend describing your project, a problem you had and how you solved it. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {

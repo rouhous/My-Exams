@@ -597,10 +597,11 @@ window.PAPERS["g11-english-trial-core-u2"] = {
     },
     {
       "title": "WRITING 1",
+      "instruction": "Write an informative text of at least 85 words on the following topic.",
       "items": [
         {
           "m": 5,
-          "q": "Write an informative text of at least 85 words explaining how teenagers can balance revision, friendships, family responsibilities and rest. Give two practical suggestions and a clear conclusion.\n\nWrite at least 85 words. Your writing should be clear and well organised.",
+          "q": "Write an informative text of at least 85 words explaining how teenagers can balance revision, friendships, family responsibilities and rest. Give two practical suggestions and a clear conclusion. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {
@@ -629,10 +630,11 @@ window.PAPERS["g11-english-trial-core-u2"] = {
     },
     {
       "title": "WRITING 2",
+      "instruction": "Complete the following task. Write at least 100 words.",
       "items": [
         {
           "m": 10,
-          "q": "Your friend emails you: 'I find it difficult to organise homework, hobbies and time with family. I also worry when I compare myself with others online. What should I do?' Write a reply email of at least 100 words. Respond to both concerns, suggest practical steps and encourage your friend to seek help from a trusted adult if needed.\n\nChoose ONE of the following tasks:\n• Formal email: Your school wants to help students balance homework, hobbies and family time. Write a formal email of at least 100 words to the school counsellor, Mrs Huda. Describe the problem students face, suggest a short workshop and explain how it would help students who worry about comparing themselves with others online.\n• Informal email: Your friend emails you: 'I find it difficult to organise homework, hobbies and time with family. I also worry when I compare myself with others online. What should I do?' Write a reply email of at least 100 words. Respond to both concerns, suggest practical steps and encourage your friend to seek help from a trusted adult if needed.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Your friend emails you: 'I find it difficult to organise homework, hobbies and time with family. I also worry when I compare myself with others online. What should I do?' Write a reply email of at least 100 words. Respond to both concerns, suggest practical steps and encourage your friend to seek help from a trusted adult if needed. Choose ONE of the following tasks:\n• Formal email: Your school wants to help students balance homework, hobbies and family time. Write a formal email of at least 100 words to the school counsellor, Mrs Huda. Describe the problem students face, suggest a short workshop and explain how it would help students who worry about comparing themselves with others online.\n• Informal email: Your friend emails you: 'I find it difficult to organise homework, hobbies and time with family. I also worry when I compare myself with others online. What should I do?' Write a reply email of at least 100 words. Respond to both concerns, suggest practical steps and encourage your friend to seek help from a trusted adult if needed. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {

@@ -711,10 +711,11 @@ window.PAPERS["g11-english-core-u1-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Write an informative text of at least 85 words on the following topic.",
    "items": [
     {
      "m": 5,
-     "q": "Write an informative text of at least 85 words about how good communication helps students at school and at home. Give two examples and a clear conclusion.\n\nWrite at least 85 words. Your writing should be clear and well organised.",
+     "q": "Write an informative text of at least 85 words about how good communication helps students at school and at home. Give two examples and a clear conclusion. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {
@@ -743,10 +744,11 @@ window.PAPERS["g11-english-core-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Choose ONE of the following tasks:\n• Formal email: Your class would like to publish a news bulletin. Write a formal email of at least 100 words to your school principal asking for permission. Explain what the bulletin will include, how often it will be published and how students will check that the information is correct.\n• Informal email: Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Choose ONE of the following tasks:\n• Formal email: Your class would like to publish a news bulletin. Write a formal email of at least 100 words to your school principal asking for permission. Explain what the bulletin will include, how often it will be published and how students will check that the information is correct.\n• Informal email: Your friend wants to start a news bulletin in your class. Write an email of at least 100 words to your friend. Explain what the bulletin should include, how often it should be published and how to check that the information is correct. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {

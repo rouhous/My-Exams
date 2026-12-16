@@ -582,10 +582,11 @@ window.PAPERS["g10-english-u4-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 5,
-     "q": "The bar chart compares visitors to four fictional heritage attractions in 2024 and 2025. Summarise the main patterns, identify the most and least popular places and compare figures from both years. Write at least 80 words.\n\nWrite at least 80 words. Your writing should be clear and well organised.",
+     "q": "The bar chart compares visitors to four fictional heritage attractions in 2024 and 2025. Summarise the main patterns, identify the most and least popular places and compare figures from both years. Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -617,10 +618,11 @@ window.PAPERS["g10-english-u4-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Write at least 100 words. Write a report about an Omani fort or archaeological site that your class could visit. Explain what students could learn there and suggest two ways to protect the site.\n\nYour writing should be clear and well organised.",
+     "q": "Write a report about an Omani fort or archaeological site that your class could visit. Explain what students could learn there and suggest two ways to protect the site. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {

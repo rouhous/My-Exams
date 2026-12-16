@@ -592,10 +592,11 @@ window.PAPERS["g10-english-trial-final2"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 5,
-     "q": "The chart below shows how many Grade 10 students (40 boys and 40 girls) joined different after-school clubs this term. Describe the chart. Write at least 100 words. Compare boys and girls, and mention the most and the least popular clubs.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "The chart below shows how many Grade 10 students (40 boys and 40 girls) joined different after-school clubs this term. Describe the chart. Compare boys and girls, and mention the most and the least popular clubs. Your writing should be clear and well organised.",
      "lines": 14,
      "points": [
       {
@@ -627,10 +628,11 @@ window.PAPERS["g10-english-trial-final2"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you.\n\nChoose ONE of the following tasks:\n• Formal email: You are a member of your school's science club. Your class has finished a school project and you would like to show it at the school's open day.\nWrite a formal email to your principal, Mr Nasser, asking for permission.\nIn your email, include the following:\n• what the project is about\n• where and when you would like to show it\n• what help the class needs\nWrite at least 100 words.\n• Informal email: Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+     "q": "Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you. Choose ONE of the following tasks:\n• Formal email: You are a member of your school's science club. Your class has finished a school project and you would like to show it at the school's open day.\nWrite a formal email to your principal, Mr Nasser, asking for permission.\nIn your email, include the following:\n• what the project is about\n• where and when you would like to show it\n• what help the class needs • Informal email: Your English friend Sam wants to know about a school project you are proud of. Write an email of at least 100 words to Sam. Describe the project, explain what your class did, and say why it matters to you. Your writing should be clear and well organised.",
      "lines": 18,
      "points": [
       {

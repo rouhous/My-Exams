@@ -584,10 +584,11 @@ window.PAPERS["g10-english-trial-f"] = {
     },
     {
       "title": "WRITING 1",
+      "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
       "items": [
         {
           "m": 5,
-          "q": "The bar chart compares visitors to four fictional heritage attractions in 2024 and 2025. Summarise the main patterns, identify the most and least popular places and compare figures from both years. Write at least 80 words.\n\nWrite at least 80 words. Your writing should be clear and well organised.",
+          "q": "The bar chart compares visitors to four fictional heritage attractions in 2024 and 2025. Summarise the main patterns, identify the most and least popular places and compare figures from both years. Your writing should be clear and well organised.",
           "lines": 12,
           "points": [
             {
@@ -619,10 +620,11 @@ window.PAPERS["g10-english-trial-f"] = {
     },
     {
       "title": "WRITING 2",
+      "instruction": "Complete the following task. Write at least 100 words.",
       "items": [
         {
           "m": 10,
-          "q": "Write at least 100 words. Write a formal email suggesting a renewable-energy project for your school or community. Explain its benefits. (80–100 words)\n\nYour writing should be clear and well organised.",
+          "q": "Write a formal email suggesting a renewable-energy project for your school or community. Explain its benefits. Your writing should be clear and well organised.",
           "lines": 16,
           "points": [
             {

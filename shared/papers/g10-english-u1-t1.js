@@ -582,10 +582,11 @@ window.PAPERS["g10-english-u1-t1"] = {
   },
   {
    "title": "WRITING 1",
+   "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 5,
-     "q": "The pie chart shows how students at a fictional school usually get news. Describe the largest and smallest shares, compare the categories and make one suggestion for checking reliable information. Write at least 80 words.\n\nWrite at least 80 words. Your writing should be clear and well organised.",
+     "q": "The pie chart shows how students at a fictional school usually get news. Describe the largest and smallest shares, compare the categories and make one suggestion for checking reliable information. Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -617,10 +618,11 @@ window.PAPERS["g10-english-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 100 words.",
    "items": [
     {
      "m": 10,
-     "q": "Write at least 100 words. A friend shares a surprising story on social media. Write an email explaining how to check the story before sharing it. Give at least two steps and explain why they matter.\n\nYour writing should be clear and well organised.",
+     "q": "A friend shares a surprising story on social media. Write an email explaining how to check the story before sharing it. Give at least two steps and explain why they matter. Your writing should be clear and well organised.",
      "lines": 16,
      "points": [
       {
