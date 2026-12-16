@@ -1,9 +1,5 @@
-/* اختبار تجريبي (٢) — اللغة الإنجليزية — الصف السابع — الفصل الدراسي الأول
-   بالشكل الوزاري لأوراق الصف السابع ٢٠٢٣/٢٠٢٤: ٩ أقسام، ٤٠ درجة، أنصاف درجات في المفردات والقواعد،
-   جدول درجات على الغلاف، صندوق كلمات في قسم القواعد، صور READING 1 في سؤالها الأول.
-   النصوص والأسئلة جديدة من إعدادنا، والصور رسوم خطية أبيض وأسود من إعدادنا.
-   قسمَا الاستماع: النصّ من كتابتنا، ويُقرأ على الطلبة من النصّ المرفق في نموذج الإجابة. */
-window.PAPERS['g7-english-trial2-t1'] = {
+window.PAPERS = window.PAPERS || {};
+window.PAPERS["g7-english-trial2-t1"] = {
  "id": "g7-english-trial2-t1",
  "grade": 7,
  "gradeAr": "الصف السابع",
@@ -20,7 +16,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 13,
+ "pages": 9,
  "lang": "en",
  "letters": "ABCDEF",
  "coverRows": [
@@ -234,315 +230,133 @@ window.PAPERS['g7-english-trial2-t1'] = {
    }
   },
   {
-   "title": "VOCABULARY (Items 1–5)",
-   "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
+   "title": "GRAMMAR/VOCABULARY (Items 1–10)",
+   "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
+   "text": {
+    "body": [
+     "My mother goes to the (1) _____ every Friday to buy food. The last question in the test was (2) _____, but I answered it. I read every day because I want to (3) _____ my English. Every (4) _____ must bring a pencil to the exam. She crossed the road (5) _____. My cousin (6) _____ lives in Sohar came to visit us. He brought (7) _____ books about space, and we read them (8) _____ dinner. We did not finish all of them, (9) _____ we read the best parts. He stayed for a (10) _____ days."
+    ]
+   },
    "items": [
     {
+     "m": 1,
      "paperNumber": 1,
-     "m": 0.5,
-     "q": "(noun) a big shop where you can buy food and other things. e.g. My mother goes to the sup _ _ _ _ _ _ _ _ every Friday.",
-     "lines": 1,
-     "points": [
-      {
-       "m": 0.5,
-       "t": "supermarket"
-      }
-     ]
+     "q": "",
+     "o": [
+      "supermarket",
+      "supervisor",
+      "superpower"
+     ],
+     "a": 0,
+     "e": "الفراغ (1): supermarket."
     },
     {
+     "m": 1,
      "paperNumber": 2,
-     "m": 0.5,
-     "q": "(adjective) not easy. e.g. The last question was diff _ _ _ _ _ _, but I answered it.",
-     "lines": 1,
-     "points": [
-      {
-       "m": 0.5,
-       "t": "difficult"
-      }
-     ]
+     "q": "",
+     "o": [
+      "different",
+      "difficult",
+      "delighted"
+     ],
+     "a": 1,
+     "e": "الفراغ (2): difficult."
     },
     {
+     "m": 1,
      "paperNumber": 3,
-     "m": 0.5,
-     "q": "(verb) to become better, or to make something better. e.g. I read every day to impr _ _ _ my English.",
-     "lines": 1,
-     "points": [
-      {
-       "m": 0.5,
-       "t": "improve"
-      }
-     ]
+     "q": "",
+     "o": [
+      "improve",
+      "approve",
+      "remove"
+     ],
+     "a": 0,
+     "e": "الفراغ (3): improve."
     },
     {
+     "m": 1,
      "paperNumber": 4,
-     "m": 0.5,
-     "q": "(noun) a person who is studying at a school. e.g. Every stud _ _ _ must bring a pencil to the exam.",
-     "lines": 1,
-     "points": [
-      {
-       "m": 0.5,
-       "t": "student"
-      }
-     ]
+     "q": "",
+     "o": [
+      "speaker",
+      "student",
+      "stranger"
+     ],
+     "a": 1,
+     "e": "الفراغ (4): student."
     },
     {
+     "m": 1,
      "paperNumber": 5,
-     "m": 0.5,
-     "q": "(adverb) in a careful way. e.g. She looked both ways and crossed the road careful _ _.",
-     "lines": 1,
-     "points": [
-      {
-       "m": 0.5,
-       "t": "carefully"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "GRAMMAR (Items 6–10)",
-   "instruction": "For each item, choose the correct word from the box. There are five extra words in the box. Word box: after — although — any — because — but — few — how — many — much — whose. [½ mark each]",
-   "text": {
-    "body": [
-     "My cousin (6) ______ lives in Sohar came to visit us last week. He brought (7) ______ books about space, and we read them together (8) ______ dinner. We did not finish all of them, (9) ______ we read the best parts. He stayed with us for a (10) ______ days, and we hope he comes again next year."
-    ]
-   },
-   "items": [
+     "q": "",
+     "o": [
+      "careless",
+      "carefully",
+      "careful"
+     ],
+     "a": 1,
+     "e": "الفراغ (5): carefully."
+    },
     {
+     "m": 1,
      "paperNumber": 6,
-     "m": 0.5,
-     "q": "My cousin ______ lives in Sohar came to visit us",
+     "q": "",
      "o": [
-      "after",
-      "although",
-      "any",
-      "because",
-      "but",
-      "few",
-      "how",
-      "many",
-      "much",
-      "whose"
+      "whose",
+      "which",
+      "who"
      ],
-     "a": 9,
-     "e": "ضمير وصل للملكية → whose."
+     "a": 0,
+     "e": "الفراغ (6): whose."
     },
     {
+     "m": 1,
      "paperNumber": 7,
-     "m": 0.5,
-     "q": "He brought ______ books about space",
+     "q": "",
      "o": [
-      "after",
-      "although",
-      "any",
-      "because",
-      "but",
-      "few",
-      "how",
-      "many",
       "much",
-      "whose"
+      "many",
+      "few"
      ],
-     "a": 7,
-     "e": "مع اسم جمع → many."
+     "a": 1,
+     "e": "الفراغ (7): many."
     },
     {
+     "m": 1,
      "paperNumber": 8,
-     "m": 0.5,
-     "q": "we read them together ______ dinner",
+     "q": "",
      "o": [
       "after",
-      "although",
-      "any",
-      "because",
-      "but",
-      "few",
-      "how",
-      "many",
-      "much",
-      "whose"
+      "before",
+      "during"
      ],
      "a": 0,
-     "e": "بعد العشاء → after."
+     "e": "الفراغ (8): after."
     },
     {
+     "m": 1,
      "paperNumber": 9,
-     "m": 0.5,
-     "q": "We did not finish all of them, ______ we read the best parts",
+     "q": "",
      "o": [
-      "after",
-      "although",
-      "any",
       "because",
       "but",
-      "few",
-      "how",
-      "many",
-      "much",
-      "whose"
+      "although"
      ],
-     "a": 4,
-     "e": "تناقض خفيف → but."
+     "a": 1,
+     "e": "الفراغ (9): but."
     },
     {
+     "m": 1,
      "paperNumber": 10,
-     "m": 0.5,
-     "q": "He stayed with us for a ______ days",
+     "q": "",
      "o": [
-      "after",
-      "although",
-      "any",
-      "because",
-      "but",
       "few",
-      "how",
-      "many",
-      "much",
-      "whose"
-     ],
-     "a": 5,
-     "e": "a few + جمع → few."
-    }
-   ]
-  },
-  {
-   "title": "GRAMMAR/VOCABULARY (Items 11–20)",
-   "instruction": "For each item, choose the correct option. [½ mark each]",
-   "text": {
-    "body": [
-     "Dates are (11) ______ important fruit in Oman. In summer, (12) ______ families go to the date farms to help. Farmers (13) ______ the dates in June and July, and they put them in big boxes (14) ______ take them to the market. Dates are (15) ______ than sweets, and doctors say they are good (16) ______ our health. Last year my grandfather (17) ______ me how to pick dates, and we (18) ______ a lot of fun that day. Next week we (19) ______ go to his farm again. (20) ______ you ever eaten dates from a farm?"
-    ]
-   },
-   "items": [
-    {
-     "paperNumber": 11,
-     "m": 0.5,
-     "q": "Dates are ______ important fruit in Oman",
-     "o": [
-      "a",
-      "an",
-      "the",
-      "some"
-     ],
-     "a": 1,
-     "e": "قبل حرف علة → an."
-    },
-    {
-     "paperNumber": 12,
-     "m": 0.5,
-     "q": "In summer, ______ families go to the date farms",
-     "o": [
-      "much",
-      "many",
-      "a little",
-      "any"
-     ],
-     "a": 1,
-     "e": "مع جمع → many."
-    },
-    {
-     "paperNumber": 13,
-     "m": 0.5,
-     "q": "Farmers ______ the dates in June and July",
-     "o": [
-      "pick",
-      "picks",
-      "picking",
-      "picked"
+      "little",
+      "many"
      ],
      "a": 0,
-     "e": "مضارع بسيط مع جمع → pick."
-    },
-    {
-     "paperNumber": 14,
-     "m": 0.5,
-     "q": "they put them in big boxes ______ take them to the market",
-     "o": [
-      "so",
-      "and",
-      "but",
-      "because"
-     ],
-     "a": 1,
-     "e": "عطف جملتين متتابعتين → and."
-    },
-    {
-     "paperNumber": 15,
-     "m": 0.5,
-     "q": "Dates are ______ than sweets",
-     "o": [
-      "healthy",
-      "healthier",
-      "healthiest",
-      "more healthy"
-     ],
-     "a": 1,
-     "e": "مقارنة قصيرة → healthier."
-    },
-    {
-     "paperNumber": 16,
-     "m": 0.5,
-     "q": "doctors say they are good ______ our health",
-     "o": [
-      "at",
-      "for",
-      "of",
-      "in"
-     ],
-     "a": 1,
-     "e": "good for → for."
-    },
-    {
-     "paperNumber": 17,
-     "m": 0.5,
-     "q": "Last year my grandfather ______ me how to pick dates",
-     "o": [
-      "teach",
-      "teaches",
-      "taught",
-      "teaching"
-     ],
-     "a": 2,
-     "e": "الماضي → taught."
-    },
-    {
-     "paperNumber": 18,
-     "m": 0.5,
-     "q": "we ______ a lot of fun that day",
-     "o": [
-      "have",
-      "has",
-      "had",
-      "having"
-     ],
-     "a": 2,
-     "e": "الماضي → had."
-    },
-    {
-     "paperNumber": 19,
-     "m": 0.5,
-     "q": "Next week we ______ go to his farm again",
-     "o": [
-      "are going",
-      "go",
-      "went",
-      "going"
-     ],
-     "a": 0,
-     "e": "خطة مستقبلية → are going to."
-    },
-    {
-     "paperNumber": 20,
-     "m": 0.5,
-     "q": "______ you ever eaten dates from a farm?",
-     "o": [
-      "Have",
-      "Has",
-      "Do",
-      "Are"
-     ],
-     "a": 0,
-     "e": "المضارع التام مع you → Have."
+     "e": "الفراغ (10): few."
     }
    ]
   },
@@ -617,7 +431,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
   },
   {
    "title": "READING 2 (Items 5–10)",
-   "instruction": "Read the text. Then for each item choose the correct option.",
+   "instruction": "Read the text. Answer the questions in the spaces provided.",
    "text": {
     "body": [
      "Last year, the students of Grade Seven at Al Noor School started a project called \"Our School, Our Home\". They wanted to make their school cleaner, so they decided to collect paper, plastic bottles and empty cans.",
@@ -629,76 +443,82 @@ window.PAPERS['g7-english-trial2-t1'] = {
    },
    "items": [
     {
+     "m": 1,
      "paperNumber": 5,
-     "m": 1,
      "q": "What is the name of the project?",
-     "o": [
-      "Our School, Our Home",
-      "Clean Oman",
-      "Our Garden"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "Our School, Our Home"
+      }
      ],
-     "a": 0,
-     "e": "اسم المشروع في السطر الأول."
+     "e": "الإجابة النموذجية: Our School, Our Home."
     },
     {
+     "m": 1,
      "paperNumber": 6,
-     "m": 1,
      "q": "Why did the students start the project?",
-     "o": [
-      "To sell paper to a company.",
-      "To make their school cleaner.",
-      "To get new friends."
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "To make their school cleaner."
+      }
      ],
-     "a": 1,
-     "e": "السبب: جعل المدرسة أنظف."
+     "e": "الإجابة النموذجية: To make their school cleaner.."
     },
     {
+     "m": 1,
      "paperNumber": 7,
-     "m": 1,
      "q": "Where did every class put the box?",
-     "o": [
-      "In the school garden.",
-      "In the corner of the room.",
-      "In the store room."
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "In the corner of the room."
+      }
      ],
-     "a": 1,
-     "e": "في زاوية الغرفة."
+     "e": "الإجابة النموذجية: In the corner of the room.."
     },
     {
+     "m": 1,
      "paperNumber": 8,
-     "m": 1,
      "q": "How often did the students take the boxes to the store room?",
-     "o": [
-      "Every week.",
-      "Every month.",
-      "Every year."
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "Every month."
+      }
      ],
-     "a": 1,
-     "e": "في نهاية كل شهر."
+     "e": "الإجابة النموذجية: Every month.."
     },
     {
+     "m": 1,
      "paperNumber": 9,
-     "m": 1,
-     "q": "The money from the paper and plastic was used to ______.",
-     "o": [
-      "buy new footballs",
-      "pay for a school trip",
-      "buy new books for the library"
+     "q": "What was the money from the paper and plastic used for?",
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "to buy new books for the library"
+      }
      ],
-     "a": 2,
-     "e": "شراء كتب جديدة للمكتبة."
+     "e": "الإجابة النموذجية: to buy new books for the library."
     },
     {
-     "paperNumber": 10,
      "m": 1,
+     "paperNumber": 10,
      "q": "What did Mr Said teach the students?",
-     "o": [
-      "How to make small boxes from old paper.",
-      "How to grow plants in the garden.",
-      "How to write stories about their school."
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "How to make small boxes from old paper."
+      }
      ],
-     "a": 0,
-     "e": "صنع علب صغيرة من الورق القديم."
+     "e": "الإجابة النموذجية: How to make small boxes from old paper.."
     }
    ]
   },
@@ -708,7 +528,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
    "instruction": "Write a paragraph about a famous Omani navigator called Ahmed bin Majid. Use ALL the information in the box. Your writing should be correct and well organized. Information box: Ahmed bin Majid — navigator — born / 1421 / Julfar — write / many books about the sea — guide / sailors in the Indian Ocean — call / \"The Lion of the Sea\" — die / 1500.",
    "items": [
     {
-     "m": 5,
+     "m": 4,
      "paperNumber": 0,
      "q": "Write a paragraph about Ahmed bin Majid using all the information in the box.",
      "lines": 10,
@@ -736,10 +556,10 @@ window.PAPERS['g7-english-trial2-t1'] = {
   {
    "title": "WRITING 2",
    "newPage": true,
-   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Salim / Maha. Your English friend Alex / Sara wants to know about your favourite place in Oman. Write an email telling him / her: Where is this place? What do you do there? Why do you like it? Your writing should be clear and well organized.",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Salim / Maha. Your English friend Alex / Sara wants to know about your favourite place in Oman. Write an email telling him / her: Where is this place? What do you do there? Why do you like it? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
    "items": [
     {
-     "m": 5,
+     "m": 6,
      "paperNumber": 0,
      "q": "Write an email to Alex / Sara about your favourite place in Oman. You are Salim / Maha.",
      "lines": 14,

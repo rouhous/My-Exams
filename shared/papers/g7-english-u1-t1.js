@@ -1,6 +1,4 @@
-/* اختبار الوحدة الأولى — اللغة الإنجليزية، الصف السابع، الفصل الدراسي الأول
-   مبني على محتوى الوحدة الأولى (Entertainment) في تدريب الصف السابع نفسه؛
-   تسجيلات الاستماع هي تسجيلات تدريب الوحدة، وليست تسجيلات الوزارة. */
+window.PAPERS = window.PAPERS || {};
 window.PAPERS["g7-english-u1-t1"] = {
  "id": "g7-english-u1-t1",
  "grade": 7,
@@ -19,7 +17,7 @@ window.PAPERS["g7-english-u1-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -221,134 +219,133 @@ window.PAPERS["g7-english-u1-t1"] = {
    }
   },
   {
-   "title": "VOCABULARY (Items 1–5)",
-   "instruction": "Complete each sentence. For each item shade in the bubble next to the correct option.",
+   "title": "GRAMMAR/VOCABULARY (Items 1–10)",
+   "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
+   "text": {
+    "body": [
+     "Our school drama club is preparing a new play. The (1) _____ chose the actors in September, and the art teacher made the (2) _____ for the show. Before every performance the (3) _____ sits in the hall and watches carefully. Last week the club had a final (4) _____, and a young (5) _____ played the oud. The students (6) _____ here since September. My sister (7) _____ never performed before. We (8) _____ in the school hall next Friday. She has lived in Muscat (9) _____ 2019, and the actors felt (10) _____ after the applause."
+    ]
+   },
    "items": [
     {
      "m": 1,
      "paperNumber": 1,
-     "q": "The person who directs the actors in a play is the ______.",
+     "q": "",
      "o": [
       "director",
       "passenger",
       "destination"
      ],
      "a": 0,
-     "e": "director = مخرج العرض، وهو الذي يوجّه الممثلين. passenger مسافر وdestination وجهة."
+     "e": "الفراغ (1): director = مخرج العرض."
     },
     {
      "m": 1,
      "paperNumber": 2,
-     "q": "The actors wear special clothes, called ______, during the performance.",
+     "q": "",
      "o": [
       "costumes",
       "tickets",
       "posters"
      ],
      "a": 0,
-     "e": "costumes = أزياء التمثيل، وتُلبس على المسرح. tickets تذاكر الدخول وposters ملصقات دعائية."
+     "e": "الفراغ (2): costumes = أزياء التمثيل."
     },
     {
      "m": 1,
      "paperNumber": 3,
-     "q": "The people who watch a performance are called the ______.",
+     "q": "",
      "o": [
       "performers",
       "audience",
       "technicians"
      ],
      "a": 1,
-     "e": "audience = الجمهور المشاهد. performers المؤدّون وtechnicians الفنيون خلف الكواليس."
+     "e": "الفراغ (3): audience = الجمهور المشاهد."
     },
     {
      "m": 1,
      "paperNumber": 4,
-     "q": "The actors met every afternoon for a final ______ before the show.",
+     "q": "",
      "o": [
       "rehearsal",
       "journey",
       "festival"
      ],
      "a": 0,
-     "e": "rehearsal = بروفة، تمرين الممثلين قبل العرض."
+     "e": "الفراغ (4): rehearsal = بروفة."
     },
     {
      "m": 1,
      "paperNumber": 5,
-     "q": "A person who plays music in front of an audience is a ______.",
+     "q": "",
      "o": [
       "musician",
       "manager",
       "photographer"
      ],
      "a": 0,
-     "e": "musician = موسيقي يعزف أمام الجمهور. manager مدير وphotographer مصوّر."
-    }
-   ]
-  },
-  {
-   "title": "GRAMMAR (Items 6–10)",
-   "instruction": "Complete each sentence. For each item shade in the bubble next to the correct option.",
-   "items": [
+     "e": "الفراغ (5): musician = موسيقي."
+    },
     {
      "m": 1,
      "paperNumber": 6,
-     "q": "They ______ in this theatre since September.",
+     "q": "",
      "o": [
       "have practised",
       "has practised",
       "practised"
      ],
      "a": 0,
-     "e": "مع they نستخدم have + التصريف الثالث، وsince تحدّد بداية زمنية: have practised."
+     "e": "الفراغ (6): the students → have practised (المضارع التام)."
     },
     {
      "m": 1,
      "paperNumber": 7,
-     "q": "My sister ______ never performed on a stage before.",
+     "q": "",
      "o": [
       "have",
       "has",
       "had"
      ],
      "a": 1,
-     "e": "الفاعل مفرد (my sister) فيأخذ has في المضارع التام: has never performed."
+     "e": "الفراغ (7): my sister (مفرد) → has never performed."
     },
     {
      "m": 1,
      "paperNumber": 8,
-     "q": "We ______ in the school hall next Friday at seven.",
+     "q": "",
      "o": [
       "perform",
       "are performing",
       "performed"
      ],
      "a": 1,
-     "e": "المضارع المستمر are performing يعبّر عن ترتيب مستقبلي مؤكد مع وقت محدّد next Friday."
+     "e": "الفراغ (8): ترتيب مستقبلي مؤكد → are performing."
     },
     {
      "m": 1,
      "paperNumber": 9,
-     "q": "She has lived in Muscat ______ 2019.",
+     "q": "",
      "o": [
       "for",
       "since",
       "during"
      ],
      "a": 1,
-     "e": "since تأتي مع نقطة بداية زمنية (2019)، أما for فتأتي مع مدة مثل three years."
+     "e": "الفراغ (9): since + نقطة زمنية (2019)."
     },
     {
      "m": 1,
      "paperNumber": 10,
-     "q": "The actors felt ______ after the audience applauded.",
+     "q": "",
      "o": [
       "confidence",
       "confidently",
       "confident"
      ],
      "a": 2,
-     "e": "بعد feel نضع صفة: confident «واثق». confidence اسم وconfidently ظرف."
+     "e": "الفراغ (10): felt + صفة → confident."
     }
    ]
   },
@@ -427,10 +424,10 @@ window.PAPERS["g7-english-u1-t1"] = {
   },
   {
    "title": "READING 2 (Items 6–10)",
-   "instruction": "Read the text. Then for each question shade in the bubble next to the correct answer.",
+   "instruction": "Read the text. Answer the questions in the spaces provided.",
    "text": {
     "body": [
-     "Last Thursday our school held an arts evening in the main hall. The students had prepared for three weeks. The drama club opened the programme with a short comedy about a family moving house, and the audience laughed at every scene. After that, a group of pupils played the oud and the drum, and two girls sang a song in English.\n\nHanan, who had never performed before, was nervous before she went on stage. She said afterwards that the loud applause helped her feel confident. Her teacher explained that the performers had practised during their break times, and that the technicians had tested the microphones twice.\n\nThe evening raised one hundred and twenty Omani rials for the school library. The head teacher thanked the parents who had made the costumes and the pupils who had designed the posters. She also invited everyone to the next event, a poetry reading, which will take place in March.\n\nHanan's brother watched the show from the front row and now wants to join the drama club. The club will meet for the first time this year on Sunday at two o'clock."
+     "Last Thursday our school held an arts evening in the main hall. The students had prepared for three weeks. The drama club opened the programme with a short comedy about a family moving house, and the audience laughed at every scene. After that, a group of pupils played the oud and the drum, and two girls sang a song in English.\n\nHanan, who had never performed before, was nervous before she went on stage. She said afterwards that the loud applause helped her feel confident. Her teacher explained that the performers had practised during their break times, and that the technicians had tested the microphones twice.\n\nThe evening raised one hundred and twenty Omani rials for the school library. The head teacher thanked the parents who had made the costumes and the pupils who had designed the posters. She also invited everyone to the next event, a poetry reading, which will take place in March.\n\nHanan's brother watched the show from the front row and now wants to join the drama club. The club will meet for the first time this year on Sunday at two o'clock. Her parents took photographs of the whole group, and the head teacher promised that the photographs would go on the school website. The pupils went home late but happy."
     ]
    },
    "items": [
@@ -438,61 +435,66 @@ window.PAPERS["g7-english-u1-t1"] = {
      "m": 1,
      "paperNumber": 6,
      "q": "How long had the students prepared for the arts evening?",
-     "o": [
-      "one week",
-      "three weeks",
-      "three months"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "three weeks"
+      }
      ],
-     "a": 1,
-     "e": "«The students had prepared for three weeks» → ثلاثة أسابيع."
+     "e": "الإجابة النموذجية: three weeks."
     },
     {
      "m": 1,
      "paperNumber": 7,
      "q": "What did the drama club perform first?",
-     "o": [
-      "a short comedy",
-      "a song",
-      "a poem"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "a short comedy"
+      }
      ],
-     "a": 0,
-     "e": "«The drama club opened the programme with a short comedy»."
+     "e": "الإجابة النموذجية: a short comedy."
     },
     {
      "m": 1,
      "paperNumber": 8,
      "q": "How did Hanan feel after the applause?",
-     "o": [
-      "tired",
-      "confident",
-      "disappointed"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "confident"
+      }
      ],
-     "a": 1,
-     "e": "«the loud applause helped her feel confident» → واثقة."
+     "e": "الإجابة النموذجية: confident."
     },
     {
      "m": 1,
      "paperNumber": 9,
      "q": "What will the money raised be used for?",
-     "o": [
-      "the school library",
-      "new costumes",
-      "a school bus"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "the school library"
+      }
      ],
-     "a": 0,
-     "e": "«The evening raised one hundred and twenty Omani rials for the school library»."
+     "e": "الإجابة النموذجية: the school library."
     },
     {
      "m": 1,
      "paperNumber": 10,
      "q": "When will the drama club meet for the first time this year?",
-     "o": [
-      "on Sunday at two o'clock",
-      "on Thursday evening",
-      "in March"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "on Sunday at two o'clock"
+      }
      ],
-     "a": 0,
-     "e": "«The club will meet for the first time this year on Sunday at two o'clock»."
+     "e": "الإجابة النموذجية: on Sunday at two o'clock."
     }
    ]
   },

@@ -1,6 +1,4 @@
-/* اختبار الوحدة الثانية — اللغة الإنجليزية، الصف السابع، الفصل الدراسي الأول
-   مبني على محتوى الوحدة الثانية (Awesome animals) في تدريب الصف السابع نفسه؛
-   تسجيلات الاستماع هي تسجيلات تدريب الوحدة، وليست تسجيلات الوزارة. */
+window.PAPERS = window.PAPERS || {};
 window.PAPERS["g7-english-u2-t1"] = {
  "id": "g7-english-u2-t1",
  "grade": 7,
@@ -19,7 +17,7 @@ window.PAPERS["g7-english-u2-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -221,134 +219,133 @@ window.PAPERS["g7-english-u2-t1"] = {
    }
   },
   {
-   "title": "VOCABULARY (Items 1–5)",
-   "instruction": "Complete each sentence. For each item shade in the bubble next to the correct option.",
+   "title": "GRAMMAR/VOCABULARY (Items 1–10)",
+   "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
+   "text": {
+    "body": [
+     "Our class visited a nature (1) _____ last week. A (2) _____ showed us where each animal lives and said that an animal's (3) _____ must stay clean. We must not (4) _____ the animals by making noise. We saw a bird cleaning its (5) _____ near the water. Tracks near the fence (6) _____ belong to a fox, but nobody was certain. 'If visitors (7) _____ quiet, more animals will appear,' the ranger said. We (8) _____ not touch wild animals. A feather on the path (9) _____ be from an eagle. Animals protect (10) _____ in different ways."
+    ]
+   },
    "items": [
     {
      "m": 1,
      "paperNumber": 1,
-     "q": "A bird uses its ______ to fly.",
+     "q": "",
      "o": [
-      "wings",
-      "fins",
-      "shells"
+      "market",
+      "reserve",
+      "harbour"
      ],
-     "a": 0,
-     "e": "wings = أجنحة الطائر. fins زعانف السمك وshells أصداف."
+     "a": 1,
+     "e": "الفراغ (1): reserve."
     },
     {
      "m": 1,
      "paperNumber": 2,
-     "q": "A ______ is a place where wild animals are protected.",
+     "q": "",
      "o": [
-      "reserve",
-      "market",
-      "harbour"
+      "passenger",
+      "director",
+      "ranger"
      ],
-     "a": 0,
-     "e": "reserve = محمية طبيعية تُحمى فيها الحيوانات البرية."
+     "a": 2,
+     "e": "الفراغ (2): ranger."
     },
     {
      "m": 1,
      "paperNumber": 3,
-     "q": "We must not ______ wild animals by making noise.",
-     "o": [
-      "disturb",
-      "invite",
-      "collect"
-     ],
-     "a": 0,
-     "e": "disturb = يزعج. الضجيج يزعج الحيوانات البرية."
-    },
-    {
-     "m": 1,
-     "paperNumber": 4,
-     "q": "An animal's ______ is the natural place where it lives.",
+     "q": "",
      "o": [
       "habitat",
       "holiday",
       "harvest"
      ],
      "a": 0,
-     "e": "habitat = الموطن الطبيعي للحيوان."
+     "e": "الفراغ (3): habitat."
+    },
+    {
+     "m": 1,
+     "paperNumber": 4,
+     "q": "",
+     "o": [
+      "invite",
+      "collect",
+      "disturb"
+     ],
+     "a": 2,
+     "e": "الفراغ (4): disturb."
     },
     {
      "m": 1,
      "paperNumber": 5,
-     "q": "A ______ looks after animals in a nature reserve.",
+     "q": "",
      "o": [
-      "ranger",
-      "passenger",
-      "director"
+      "fins",
+      "wings",
+      "shells"
      ],
-     "a": 0,
-     "e": "ranger = حارس المحمية الذي يراقب الحيوانات ويحميها."
-    }
-   ]
-  },
-  {
-   "title": "GRAMMAR (Items 6–10)",
-   "instruction": "Complete each sentence. For each item shade in the bubble next to the correct option.",
-   "items": [
+     "a": 1,
+     "e": "الفراغ (5): wings."
+    },
     {
      "m": 1,
      "paperNumber": 6,
-     "q": "The tracks ______ belong to a fox, but nobody was certain.",
+     "q": "",
      "o": [
-      "must",
+      "can",
       "might",
-      "can"
+      "must"
      ],
      "a": 1,
-     "e": "might تعبّر عن الاحتمال غير المؤكد، وهذا ما تدلّ عليه جملة nobody was certain."
+     "e": "الفراغ (6): might."
     },
     {
      "m": 1,
      "paperNumber": 7,
-     "q": "If visitors ______ quiet, more animals will appear.",
+     "q": "",
      "o": [
-      "keep",
       "keeps",
+      "keep",
       "kept"
      ],
-     "a": 0,
-     "e": "في الشرط الأول نستخدم المضارع البسيط بعد if: If visitors keep quiet, … will appear."
+     "a": 1,
+     "e": "الفراغ (7): keep."
     },
     {
      "m": 1,
      "paperNumber": 8,
-     "q": "We ______ not touch or feed wild animals.",
+     "q": "",
      "o": [
       "must",
       "might",
       "could"
      ],
      "a": 0,
-     "e": "must not تعبّر عن المنع والقاعدة الواجبة، وهو المطلوب هنا."
+     "e": "الفراغ (8): must."
     },
     {
      "m": 1,
      "paperNumber": 9,
-     "q": "A feather ______ be from an eagle, but we are not sure.",
+     "q": "",
      "o": [
       "must",
       "might",
       "should"
      ],
      "a": 1,
-     "e": "عبارة we are not sure تدل على الاحتمال، فنستخدم might لا must."
+     "e": "الفراغ (9): might."
     },
     {
      "m": 1,
      "paperNumber": 10,
-     "q": "Animals protect ______ in different ways.",
+     "q": "",
      "o": [
-      "themselves",
+      "itself",
       "theirselves",
-      "itself"
+      "themselves"
      ],
-     "a": 0,
-     "e": "الفاعل جمع Animals فيعود الضمير الانعكاسي على الجمع: themselves."
+     "a": 2,
+     "e": "الفراغ (10): themselves."
     }
    ]
   },
@@ -427,7 +424,7 @@ window.PAPERS["g7-english-u2-t1"] = {
   },
   {
    "title": "READING 2 (Items 6–10)",
-   "instruction": "Read the text. Then for each question shade in the bubble next to the correct answer.",
+   "instruction": "Read the text. Answer the questions in the spaces provided.",
    "text": {
     "body": [
      "Last month our class visited a wadi with two rangers from the nature reserve. Before we left, the teacher told us to wear strong shoes and to carry water. She also reminded us that we would be guests in the animals' habitat.\n\nAt the wadi, the first ranger showed us tracks in the soft sand. Some pupils thought they belonged to a fox, but the ranger explained that they were probably made by a desert cat because the marks were small and close together. We wrote the differences in our notebooks instead of touching the tracks.\n\nLater, a boy found a young bird under a tree. It could not fly, so the ranger covered it gently with a cloth and put it in a box. She told us that the bird had probably fallen from its nest and that the reserve team would check it before returning it to the trees.\n\nOn the way back, we collected three plastic bottles that visitors had left beside the path. The ranger said that rubbish can trap small animals and can also make the water dirty. Our teacher asked us to write a short report for the school noticeboard so that other pupils would know how to behave during a visit."
@@ -438,61 +435,66 @@ window.PAPERS["g7-english-u2-t1"] = {
      "m": 1,
      "paperNumber": 6,
      "q": "What did the teacher tell the class to carry?",
-     "o": [
-      "water",
-      "a camera",
-      "a football"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "water"
+      }
      ],
-     "a": 0,
-     "e": "«the teacher told us to wear strong shoes and to carry water»."
+     "e": "الإجابة النموذجية: water."
     },
     {
      "m": 1,
      "paperNumber": 7,
      "q": "Why did the ranger think the tracks were made by a desert cat?",
-     "o": [
-      "they were very large",
-      "they were small and close together",
-      "they were near the water"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "they were small and close together"
+      }
      ],
-     "a": 1,
-     "e": "«they were probably made by a desert cat because the marks were small and close together»."
+     "e": "الإجابة النموذجية: they were small and close together."
     },
     {
      "m": 1,
      "paperNumber": 8,
      "q": "What did the pupils do with the tracks?",
-     "o": [
-      "they touched them",
-      "they wrote about them in their notebooks",
-      "they covered them with sand"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "they wrote about them in their notebooks"
+      }
      ],
-     "a": 1,
-     "e": "«We wrote the differences in our notebooks instead of touching the tracks»."
+     "e": "الإجابة النموذجية: they wrote about them in their notebooks."
     },
     {
      "m": 1,
      "paperNumber": 9,
      "q": "What did the ranger do with the young bird?",
-     "o": [
-      "she left it under the tree",
-      "she covered it and put it in a box",
-      "she gave it to the pupils"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "she covered it and put it in a box"
+      }
      ],
-     "a": 1,
-     "e": "«the ranger covered it gently with a cloth and put it in a box»."
+     "e": "الإجابة النموذجية: she covered it and put it in a box."
     },
     {
      "m": 1,
      "paperNumber": 10,
      "q": "Why did the class collect the plastic bottles?",
-     "o": [
-      "to sell them",
-      "because rubbish can harm animals and dirty the water",
-      "because the teacher asked for bottles"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "because rubbish can harm animals and dirty the water"
+      }
      ],
-     "a": 1,
-     "e": "«rubbish can trap small animals and can also make the water dirty»."
+     "e": "الإجابة النموذجية: because rubbish can harm animals and dirty the water."
     }
    ]
   },

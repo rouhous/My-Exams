@@ -1,6 +1,4 @@
-/* اختبار الوحدة الثالثة — اللغة الإنجليزية، الصف السابع، الفصل الدراسي الأول
-   مبني على محتوى الوحدة الثالثة (Travel) في تدريب الصف السابع نفسه؛
-   تسجيلات الاستماع هي تسجيلات تدريب الوحدة، وليست تسجيلات الوزارة. */
+window.PAPERS = window.PAPERS || {};
 window.PAPERS["g7-english-u3-t1"] = {
  "id": "g7-english-u3-t1",
  "grade": 7,
@@ -221,134 +219,133 @@ window.PAPERS["g7-english-u3-t1"] = {
    }
   },
   {
-   "title": "VOCABULARY (Items 1–5)",
-   "instruction": "Complete each sentence. For each item shade in the bubble next to the correct option.",
+   "title": "GRAMMAR/VOCABULARY (Items 1–10)",
+   "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
+   "text": {
+    "body": [
+     "Last month my family travelled to the interior. We checked the weather (1) _____ before we left. The bus stopped at the (2) _____, where visitors take a boat, and our guide showed us the (3) _____ to the village. The journey was comfortable because the (4) _____ was new. In Nizwa I bought a (5) _____ for my friend. The train (6) _____ at seven thirty tomorrow. If it rains, we (7) _____ take umbrellas. They (8) _____ going to visit the fort. The guide suggested (9) _____ the workshop first, and my friend (10) _____ her photographs with me."
+    ]
+   },
    "items": [
     {
      "m": 1,
      "paperNumber": 1,
-     "q": "We checked the weather ______ before we left home.",
+     "q": "",
      "o": [
-      "forecast",
       "festival",
+      "forecast",
       "folder"
      ],
-     "a": 0,
-     "e": "weather forecast = نشرة الطقس التي نتحقق منها قبل السفر."
+     "a": 1,
+     "e": "الفراغ (1): forecast."
     },
     {
      "m": 1,
      "paperNumber": 2,
-     "q": "The bus stopped at the ______ so the visitors could take a boat.",
+     "q": "",
      "o": [
-      "harbour",
       "fort",
-      "market"
+      "market",
+      "harbour"
      ],
-     "a": 0,
-     "e": "harbour = الميناء حيث ترسو القوارب والسفن."
+     "a": 2,
+     "e": "الفراغ (2): harbour."
     },
     {
      "m": 1,
      "paperNumber": 3,
-     "q": "Our guide showed us the correct ______ to the village.",
+     "q": "",
      "o": [
       "route",
       "root",
       "rate"
      ],
      "a": 0,
-     "e": "route = الطريق أو المسار إلى المكان. root جذر النبات وrate معدّل."
+     "e": "الفراغ (3): route."
     },
     {
      "m": 1,
      "paperNumber": 4,
-     "q": "The journey was comfortable because the ______ was new.",
+     "q": "",
      "o": [
-      "coach",
       "couch",
+      "coach",
       "catch"
      ],
-     "a": 0,
-     "e": "coach = حافلة كبيرة للسفر. couch أريكة وcatch يمسك."
+     "a": 1,
+     "e": "الفراغ (4): coach."
     },
     {
      "m": 1,
      "paperNumber": 5,
-     "q": "I bought a ______ to send to my friend from Nizwa.",
+     "q": "",
      "o": [
-      "postcard",
       "passport",
-      "packet"
+      "packet",
+      "postcard"
      ],
-     "a": 0,
-     "e": "postcard = بطاقة بريدية مصوّرة تُرسل من مكان بعيد."
-    }
-   ]
-  },
-  {
-   "title": "GRAMMAR (Items 6–10)",
-   "instruction": "Complete each sentence. For each item shade in the bubble next to the correct option.",
-   "items": [
+     "a": 2,
+     "e": "الفراغ (5): postcard."
+    },
     {
      "m": 1,
      "paperNumber": 6,
-     "q": "The train ______ at seven thirty tomorrow.",
+     "q": "",
      "o": [
       "leaves",
       "leave",
       "leaving"
      ],
      "a": 0,
-     "e": "مع الفاعل المفرد The train نستخدم leaves، والجدول الزمني يُعبَّر عنه بالمضارع البسيط."
+     "e": "الفراغ (6): leaves."
     },
     {
      "m": 1,
      "paperNumber": 7,
-     "q": "If it rains, we ______ take umbrellas.",
+     "q": "",
      "o": [
-      "will",
       "would",
-      "were"
+      "were",
+      "will"
      ],
-     "a": 0,
-     "e": "في الشرط الأول: If + مضارع بسيط, will + مصدر: we will take."
+     "a": 2,
+     "e": "الفراغ (7): will."
     },
     {
      "m": 1,
      "paperNumber": 8,
-     "q": "They ______ going to visit the fort after lunch.",
+     "q": "",
      "o": [
-      "are",
       "is",
+      "are",
       "am"
      ],
-     "a": 0,
-     "e": "مع they نستخدم are في التركيب be going to."
+     "a": 1,
+     "e": "الفراغ (8): are."
     },
     {
      "m": 1,
      "paperNumber": 9,
-     "q": "The market was crowded, so the guide suggested ______ the workshop first.",
+     "q": "",
      "o": [
-      "visiting",
       "visit",
+      "visiting",
       "visited"
      ],
-     "a": 0,
-     "e": "بعد suggest يأتي الفعل بـ ing: suggested visiting."
+     "a": 1,
+     "e": "الفراغ (9): visiting."
     },
     {
      "m": 1,
      "paperNumber": 10,
-     "q": "I had forgotten my camera, but my friend ______ her photographs with me.",
+     "q": "",
      "o": [
-      "shared",
       "share",
-      "sharing"
+      "sharing",
+      "shared"
      ],
-     "a": 0,
-     "e": "الجملة في الماضي (had forgotten)، فنستخدم الماضي البسيط shared."
+     "a": 2,
+     "e": "الفراغ (10): shared."
     }
    ]
   },
@@ -427,7 +424,7 @@ window.PAPERS["g7-english-u3-t1"] = {
   },
   {
    "title": "READING 2 (Items 6–10)",
-   "instruction": "Read the text. Then for each question shade in the bubble next to the correct answer.",
+   "instruction": "Read the text. Answer the questions in the spaces provided.",
    "text": {
     "body": [
      "Last month Rania and her family travelled to a mountain village for the weekend. Rania wanted to see an old fort, while her younger brother hoped to find a waterfall. Before they left, their father checked the weather forecast and the opening times of the fort on the internet.\n\nThey set off early on Friday morning. After an hour, they stopped at a small village to ask a shopkeeper about the best road. He told them that one road had been closed for repairs and suggested a safer route through a nearby valley. He also reminded them to drive slowly because the bends were narrow.\n\nBy midday they had reached the fort. Rania was disappointed to learn that the guided tour would not begin for another forty minutes. Instead of waiting in the sun, the family visited a small craft exhibition nearby, where Rania watched an artist making colourful baskets.\n\nFrom the upper courtyard of the fort, Rania could see the mountains and the winding road they had followed. Her brother took several photographs but decided not to visit the waterfall because it was getting late. On the way home, Rania wrote in her diary that checking information and being ready to change plans had helped her family enjoy the journey."
@@ -438,61 +435,66 @@ window.PAPERS["g7-english-u3-t1"] = {
      "m": 1,
      "paperNumber": 6,
      "q": "What did Rania want to see in the village?",
-     "o": [
-      "an old fort",
-      "a waterfall",
-      "a market"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "an old fort"
+      }
      ],
-     "a": 0,
-     "e": "«Rania wanted to see an old fort»."
+     "e": "الإجابة النموذجية: an old fort."
     },
     {
      "m": 1,
      "paperNumber": 7,
      "q": "What did the shopkeeper tell the family about the road?",
-     "o": [
-      "it was new",
-      "it had been closed for repairs",
-      "it was very short"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "it had been closed for repairs"
+      }
      ],
-     "a": 1,
-     "e": "«one road had been closed for repairs»."
+     "e": "الإجابة النموذجية: it had been closed for repairs."
     },
     {
      "m": 1,
      "paperNumber": 8,
      "q": "Why did the family visit the craft exhibition?",
-     "o": [
-      "to buy a postcard",
-      "to wait for the guided tour",
-      "to meet a guide"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "to wait for the guided tour"
+      }
      ],
-     "a": 1,
-     "e": "الأسرة انتظرت بدل الوقوف في الشمس: «Instead of waiting in the sun, the family visited a small craft exhibition»."
+     "e": "الإجابة النموذجية: to wait for the guided tour."
     },
     {
      "m": 1,
      "paperNumber": 9,
      "q": "Why did Rania's brother decide not to visit the waterfall?",
-     "o": [
-      "it was getting late",
-      "it was raining",
-      "the road was closed"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "it was getting late"
+      }
      ],
-     "a": 0,
-     "e": "«decided not to visit the waterfall because it was getting late»."
+     "e": "الإجابة النموذجية: it was getting late."
     },
     {
      "m": 1,
      "paperNumber": 10,
      "q": "What did Rania learn from the trip?",
-     "o": [
-      "that plans never change",
-      "that checking information and being flexible help",
-      "that forts are dangerous"
+     "lines": 2,
+     "points": [
+      {
+       "m": 1,
+       "t": "that checking information and being flexible help"
+      }
      ],
-     "a": 1,
-     "e": "«checking information and being ready to change plans had helped her family enjoy the journey»."
+     "e": "الإجابة النموذجية: that checking information and being flexible help."
     }
    ]
   },
