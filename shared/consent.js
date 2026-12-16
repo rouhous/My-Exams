@@ -163,37 +163,11 @@
     }
   } catch (e) {}
 
-  /* داخل التطبيق فقط: قسم «إعدادات الإعلانات» في نفس شاشة الإعدادات. */
+  /* داخل التطبيق: الإعلانات تظهر دائمًا و لا يوجد أي خيار لإيقافها أو تغييرها.
+     نُبقي فقط مزامنة لون الشريط العلوي مع بانر التطبيق. */
   (function () {
     var A = w.AndroidAds; if (!A) return;
-    var AKEY = 'MEX_ADS_PERSONALIZED_V1';
-    function pref() { try { return localStorage.getItem(AKEY) === '1'; } catch (e) { return false; } }
-    var _open = w.MexConsent.open;
-    w.MexConsent.open = function () {
-      _open.apply(null, arguments);
-      setTimeout(function () {
-        var box = d.querySelector('.mexc-box');
-        if (!box || d.getElementById('mex-ad-settings')) return;
-        var sec = d.createElement('div');
-        sec.id = 'mex-ad-settings';
-        sec.style.cssText = 'margin:10px 0;padding:10px;border-radius:12px;background:#eef7f8;border:1px solid #b9dde1;text-align:right';
-        sec.innerHTML = '<b>📢 إعدادات الإعلانات</b>'
-          + '<p style="margin:6px 0;font-size:13px;color:#41606a;line-height:1.7">بانر إعلاني يظهر في: الرئيسية، الإعدادات، و«نتائجي». لا إعلانات داخل الورقة أو أثناء الاختبار أو المراجعة.</p>'
-          + '<label style="display:flex;gap:8px;align-items:center;font-weight:800"><input type="checkbox" id="mex-ads-p" style="width:20px;height:20px"><span>السماح بالإعلانات المخصّصة</span></label>'
-          + '<button type="button" id="mex-ads-priv" style="margin-top:8px;padding:8px 12px;border-radius:10px;border:1px solid #0f4c55;background:#fff;color:#0f4c55;font-weight:800">🔒 خيارات الخصوصية</button>'
-;
-        var go = box.querySelector('.mexc-go');
-        if (go) box.insertBefore(sec, go); else box.appendChild(sec);
-        var cb = sec.querySelector('#mex-ads-p'); cb.checked = pref();
-        cb.addEventListener('change', function () {
-          try { localStorage.setItem(AKEY, cb.checked ? '1' : '0'); } catch (e) {}
-          try { A.setPersonalized(cb.checked); } catch (e) {}
-        });
-        sec.querySelector('#mex-ads-priv').addEventListener('click', function () { try { A.openPrivacyOptions(); } catch (e) {} });
-
-      }, 60);
-    };
-    try { A.setPersonalized(pref()); } catch (e) {}
+    try { if (A.setPersonalized) A.setPersonalized(false); } catch (e) {}
     (function reportTop() {
       try {
         var el = d.querySelector('.om-top') || d.body;
