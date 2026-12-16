@@ -536,7 +536,7 @@ window.PAPERS['g6-english-trial2-t1'] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Word box: football – window – broken – sorry – fixed. Write your story (at least 50 words).",
+     "q": "Word box: football – window – broken – sorry – fixed.",
      "f": "shared/ill/g6-english-trial2-t1-w1-3d.webp",
      "fc": "Pictures 1 – 3",
      "imgWidth": 720,

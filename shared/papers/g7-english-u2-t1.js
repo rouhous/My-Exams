@@ -537,7 +537,7 @@ window.PAPERS["g7-english-u2-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to your friend about your class visit to the turtle reserve (at least 80 words). You are Salim.",
+     "q": "Write an email to your friend about your class visit to the turtle reserve. You are Salim.",
      "lines": 14,
      "points": [
       {

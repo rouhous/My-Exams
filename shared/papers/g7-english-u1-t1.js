@@ -537,7 +537,7 @@ window.PAPERS["g7-english-u1-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to your friend about the evening when you performed on stage (at least 80 words). You are Hanan.",
+     "q": "Write an email to your friend about the evening when you performed on stage. You are Hanan.",
      "lines": 14,
      "points": [
       {

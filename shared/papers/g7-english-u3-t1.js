@@ -19,7 +19,7 @@ window.PAPERS["g7-english-u3-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -537,7 +537,7 @@ window.PAPERS["g7-english-u3-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to your friend about your school day trip to Nizwa (at least 80 words). You are Maha.",
+     "q": "Write an email to your friend about your school day trip to Nizwa. You are Maha.",
      "lines": 14,
      "points": [
       {

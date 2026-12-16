@@ -514,7 +514,7 @@ window.PAPERS["g6-english-u2-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Word box: laptop – homework – broken – shop – new. Write your story (at least 50 words).",
+     "q": "Word box: laptop – homework – broken – shop – new.",
      "f": "shared/ill/g6-english-u2-t1-w1-3d.webp",
      "fc": "Pictures 1 – 3",
      "imgWidth": 720,

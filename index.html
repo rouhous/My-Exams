@@ -65,7 +65,7 @@
   </section>
 
   <div class="ad-end" data-ad-end></div>
-  <section class="concept-section" id="install"><h2>ثبّت الموقع كتطبيق</h2><p>بعد فتح الصف مرة واحدة يعمل بلا إنترنت، ويفتح من أيقونته على شاشة الهاتف مثل أي تطبيق.</p><p id="mx-installed" hidden style="color:#0f4c55;font-weight:700">التطبيق مثبّت على هذا الجهاز ✓</p><button id="mx-install" type="button" hidden style="padding:12px 22px;border:0;border-radius:12px;background:#0f4c55;color:#fff;font-weight:800;font-size:16px;margin:6px 0 14px">تثبيت التطبيق</button><div class="mx-inst-grid" style="display:grid;gap:12px;grid-template-columns:1fr"><div style="background:#fff;border:1px solid #dfe6e6;border-radius:12px;padding:14px"><b>أندرويد — Chrome</b><ol style="margin:8px 18px 0;padding:0"><li>اضغط زر «تثبيت التطبيق» أعلاه إن ظهر.</li><li>أو اضغط القائمة ⋮ أعلى المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li></ol></div><div style="background:#fff;border:1px solid #dfe6e6;border-radius:12px;padding:14px" id="mx-ios-steps"><b>آيفون — Safari</b><ol style="margin:8px 18px 0;padding:0"><li>اضغط زر المشاركة في أسفل الشاشة.</li><li>اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة».</li></ol></div></div><p style="margin:12px 0 0;font-size:14px;color:#5a6b6e">الاختبارات الوزارية والتصحيح بالذكاء الاصطناعي يحتاجان اتصالًا بالإنترنت، ويظهر تنبيه بذلك عند فتحهما بلا نت.</p></section><section class="concept-archive" id="archive">
+  <section class="concept-archive" id="archive">
     <div class="concept-archive-intro"><span class="concept-kicker">بحث مباشر</span><h2>أرشيف الاختبارات السابقة</h2><p>تُحمّل قائمة المواد من فهرس الاختبارات الموجود في الموقع، حتى لا تظهر خيارات غير متاحة.</p></div>
     <form class="concept-archive-form" id="archive-form">
       <label>الصف الدراسي
@@ -81,7 +81,18 @@
     <div class="concept-archive-note" id="archive-status" role="status" aria-live="polite">تظهر فقط المواد المسجلة في فهرس الأرشيف. محتوى الوحدات والدروس يُستعرض من صفحة الصف.</div>
   </section>
 </main>
-<footer class="concept-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<footer class="concept-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span><span class="app-ver" id="app-ver" hidden></span></footer>
+<style>.app-ver{display:block;margin-top:6px;font-size:12px;font-weight:700;color:#5f7a7c;letter-spacing:.2px}</style>
+<script>/* App version line: shown only when the Android app tells us its version. */
+(function(){try{
+ var q=new URLSearchParams(location.search),name=q.get("appver")||"",code=q.get("appcode")||"";
+ if(!name&&window.MyExamsApp&&window.MyExamsApp.versionName)name=window.MyExamsApp.versionName();
+ if(!name&&window.AndroidApp&&window.AndroidApp.getVersionName)name=window.AndroidApp.getVersionName();
+ if(!name)return;
+ if(!code&&window.MyExamsApp&&window.MyExamsApp.versionCode)code=window.MyExamsApp.versionCode();
+ var el=document.getElementById("app-ver");if(!el)return;
+ el.textContent="الإصدار "+name+(code?" ("+code+")":"");el.hidden=false;
+}catch(e){}})();</script>
 
 <script src="./shared/zaw.js?v=d5bbd3ae"></script>
 <script>

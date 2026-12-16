@@ -741,7 +741,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to Alex / Sara about your favourite place in Oman (at least 80 words). You are Salim / Maha.",
+     "q": "Write an email to Alex / Sara about your favourite place in Oman. You are Salim / Maha.",
      "lines": 14,
      "points": [
       {
