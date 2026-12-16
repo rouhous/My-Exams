@@ -7,8 +7,9 @@
   var AR = '٠١٢٣٤٥٦٧٨٩';
   var routeName = (location.pathname.split('/').pop() || '').toLowerCase();
   var interfaceGrade = +(new URLSearchParams(location.search).get('grade') || 0);
-  var latinInterface = interfaceGrade >= 5 && interfaceGrade <= 12 &&
-    ['grade.html','subject.html','unit.html','lesson.html'].indexOf(routeName) >= 0;
+  /* الأرقام عربية-هندية في واجهات الصفوف. تبقى لاتينية في صفحة مادة اللغة الإنجليزية فقط. */
+  var interfaceSubject = new URLSearchParams(location.search).get('subject') || '';
+  var latinInterface = interfaceSubject === 'اللغة الإنجليزية';
   var ORDER = ['اللغة العربية','التربية الإسلامية','الدراسات الاجتماعية','الرياضيات','العلوم','اللغة الإنجليزية'];
   var GLYPH = {'اللغة العربية':'ع','التربية الإسلامية':'☾','الدراسات الاجتماعية':'▦','الرياضيات':'∑','العلوم':'⚗','اللغة الإنجليزية':'A'};
 
