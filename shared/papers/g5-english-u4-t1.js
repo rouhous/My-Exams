@@ -498,12 +498,12 @@ window.PAPERS["g5-english-u4-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a descriptive text of at least 40 words.",
+   "instruction": "Write a descriptive text of at least 40 words on the following topic.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a descriptive text of at least 40 words describing a small shop near your home. Mention the items it sells, their prices, and how customers ask for help.",
+     "q": "“A small shop near your home”. Use these questions to plan your writing: What does the shop sell? What are the prices like? How do customers ask for help? Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -532,12 +532,12 @@ window.PAPERS["g5-english-u4-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 40 words.",
+   "instruction": "Complete the following task. Write at least 40 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to a friend about your shopping trip (at least 40 words). Explain what you wanted to buy, how much it cost, what you chose and why. Start with Dear … and finish with your name.",
+     "q": "Situation: You went shopping with your family last week. Write an email to your friend telling him/her about your shopping trip. Use these questions to plan your writing: What did you want to buy? How much did it cost? Why did you choose it? Your writing should be clear and organised.",
      "lines": 12,
      "points": [
       {

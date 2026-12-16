@@ -498,12 +498,12 @@ window.PAPERS["g5-english-u3-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a descriptive text of at least 40 words.",
+   "instruction": "Write a descriptive text of at least 40 words on the following topic.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a descriptive text of at least 40 words describing a visit to a space exhibition. Mention the Moon, a rocket or a telescope, and what you hope to explore in the future.",
+     "q": "“A visit to a space exhibition”. Use these questions to plan your writing: Where did you go? What did you see there? What do you hope to explore in the future? Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -532,12 +532,12 @@ window.PAPERS["g5-english-u3-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 40 words.",
+   "instruction": "Complete the following task. Write at least 40 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail inviting your friend to a space discovery day (at least 40 words). Explain what you will see, what you will learn about planets and one question you want to ask. Start with Dear … and finish with your name.",
+     "q": "Situation: Your school is having a space discovery day. Write an email to your friend inviting him/her to it. Use these questions to plan your writing: What will you see? What will you learn about the planets? What question do you want to ask? Your writing should be clear and organised.",
      "lines": 12,
      "points": [
       {

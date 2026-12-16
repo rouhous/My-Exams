@@ -579,7 +579,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a short text of at least 40 words.",
+   "instruction": "Write a descriptive text of at least 40 words on the following topic.",
    "items": [
     {
      "m": 5,
@@ -587,24 +587,24 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "n": 1,
      "u": 1,
      "lv": "تطبيق",
-     "q": "Write about your family (at least 40 words). Say how many people are in your family, what your father and mother do, and what you like to do together.",
+     "q": "“A friend who took part in your school talent show”. Use these questions to plan your writing: Who are you writing about? What does he/she look like? What is he/she like? What is he/she like doing? Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 40 words about the family."
+       "t": "Writes at least 40 words about the friend."
       },
       {
        "m": 1,
-       "t": "Says how many people are in the family."
+       "t": "Describes what the friend looks like."
       },
       {
        "m": 1,
-       "t": "Says what the father and mother do."
+       "t": "Describes the friend's personality."
       },
       {
        "m": 1,
-       "t": "Says what the family likes to do together."
+       "t": "Describes the friend's hobby or talent."
       },
       {
        "m": 1,
@@ -616,7 +616,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write a short e-mail of at least 40 words.",
+   "instruction": "Complete the following task. Write at least 40 words.",
    "items": [
     {
      "m": 5,
@@ -624,24 +624,24 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "n": 1,
      "u": 1,
      "lv": "تطبيق",
-     "q": "Write a short e-mail to your friend about your school day (at least 40 words). Say what lessons you have, what you like best and what you do at break. Start with Dear … and finish with your name.",
+     "q": "Situation: Last week, you and your family went shopping in a new mall. Write an email to your friend telling him/her about the shopping trip. Use these questions to plan your writing: What shops did you visit? What special things did you buy? How did you feel about the trip? Your writing should be clear and organised.",
      "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 40 words and uses the e-mail frame (Dear … / your name)."
+       "t": "Writes at least 40 words and uses the email frame (Dear … / your name)."
       },
       {
        "m": 1,
-       "t": "Says what lessons the student has."
+       "t": "Says which shops the student visited."
       },
       {
        "m": 1,
-       "t": "Says what the student likes best."
+       "t": "Says what special things the student bought."
       },
       {
        "m": 1,
-       "t": "Says what the student does at break."
+       "t": "Says how the student felt about the trip."
       },
       {
        "m": 1,

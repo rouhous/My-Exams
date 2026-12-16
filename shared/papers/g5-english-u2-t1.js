@@ -498,12 +498,12 @@ window.PAPERS["g5-english-u2-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a descriptive text of at least 40 words.",
+   "instruction": "Write a descriptive text of at least 40 words on the following topic.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a descriptive text of at least 40 words describing how people communicated in Oman long ago and how they communicate today. Compare letters, telephones and mobile devices.",
+     "q": "“How people in Oman communicated long ago and how they communicate today”. Use these questions to plan your writing: What did people use long ago? What do they use today? Which do you prefer and why? Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -532,12 +532,12 @@ window.PAPERS["g5-english-u2-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 40 words.",
+   "instruction": "Complete the following task. Write at least 40 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to a cousin comparing school life in the past and today (at least 40 words). Mention two things children could or could not do before and explain which time you prefer. Start with Dear … and finish with your name.",
+     "q": "Situation: Your cousin wants to know about school life in the past and today. Write an email to your cousin telling him/her about it. Use these questions to plan your writing: What could children do before? What can they do now? Which time do you prefer and why? Your writing should be clear and organised.",
      "lines": 12,
      "points": [
       {

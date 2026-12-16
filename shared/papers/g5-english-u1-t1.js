@@ -498,12 +498,12 @@ window.PAPERS["g5-english-u1-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a descriptive text of at least 40 words.",
+   "instruction": "Write a descriptive text of at least 40 words on the following topic.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a descriptive text of at least 40 words about a friend who wants to take part in a talent show. Describe the friend's appearance, personality, hobbies and strongest talent.",
+     "q": "“A friend who wants to take part in the school talent show”. Use these questions to plan your writing: Who are you writing about? What does he/she look like? What is he/she like? What is his/her strongest talent? Your writing should be clear and well organised.",
      "lines": 12,
      "points": [
       {
@@ -532,12 +532,12 @@ window.PAPERS["g5-english-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 40 words.",
+   "instruction": "Complete the following task. Write at least 40 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to a friend inviting them to a school talent show (at least 40 words). Say where and when it is, what talents pupils will show, and why your friend should come. Start with Dear … and finish with your name.",
+     "q": "Situation: Your school is having a talent show next week. Write an email to your friend inviting him/her to it. Use these questions to plan your writing: Where and when is the show? What talents will the pupils show? Why should your friend come? Your writing should be clear and organised.",
      "lines": 12,
      "points": [
       {
