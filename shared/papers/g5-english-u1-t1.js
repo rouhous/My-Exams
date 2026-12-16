@@ -16,7 +16,7 @@ window.PAPERS["g5-english-u1-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
