@@ -51,6 +51,19 @@ body.pp{background:#e8eeec;margin:0}
 .pfig svg{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
 .pfig figcaption{margin-top:5px;font-size:11.5px;color:#6b7f7e}
 
+/* الشكل العريض (imgWidth ≥ 480 أو wide): على الشاشة يخرج لعرض الورقة كاملًا،
+   والطباعة تبقى كما هي (قواعد @media print تغلب بـ!important). لمس الصورة يكبّرها. */
+@media screen{
+  .pfig.fig-wide{margin-inline-start:-42px;margin-inline-end:-16px}
+  .pfig.fig-wide .svgbox{display:block;width:100%;max-width:100%;padding:4px;border-radius:8px}
+  .pfig.fig-wide img{width:100%!important;max-width:100%!important;height:auto}
+  .pfig img{cursor:zoom-in}
+  .figzoom{position:fixed;inset:0;z-index:90;background:#fff;overflow:auto;display:none;padding:10px}
+  .figzoom.on{display:block}
+  .figzoom img{display:block;width:auto;max-width:none;min-width:100%;height:auto}
+  .figzoom .fzclose{position:fixed;top:10px;inset-inline-end:10px;z-index:91;background:#111;color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+}
+
 /* options */
 .popts{display:flex;flex-direction:column;gap:6px;margin-top:6px}
 .popt{display:grid;grid-template-columns:22px 24px 1fr;direction:rtl;align-items:start;column-gap:6px;padding:7px 9px;border:1px solid #e3e9e8;border-radius:9px;background:#fbfdfd;font-size:clamp(12.5px,3.3vw,14.5px);line-height:1.75;cursor:pointer;text-align:start}

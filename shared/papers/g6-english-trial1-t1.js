@@ -380,9 +380,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "m": 1,
      "paperNumber": 1,
      "q": "Fahad rides his bicycle to school every morning. He puts his books in the basket in front of him.",
-     "f": "shared/ill/g6-english-trial1-t1-r1pics6.png",
+     "f": "shared/ill/g6-english-trial1-t1-r1pics6-3d.webp",
      "fc": "Pictures A – F",
      "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
       "A",
       "B",
@@ -524,59 +525,63 @@ window.PAPERS['g6-english-trial1-t1'] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write an informative text of at least 60 words.",
+   "instruction": "Write a story of at least 50 words based on the following pictures. You can use the words in the box to help you. You can also put in more details to make your story lively and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write about your school (at least 60 words). Say where it is, what you do there, which subject you like best and why.",
-     "lines": 14,
+     "q": "Word box: rain – cat – home – towel – happy. Write your story (at least 50 words).",
+     "f": "shared/ill/g6-english-trial1-t1-w1-3d.webp",
+     "fc": "Pictures 1 – 3",
+     "imgWidth": 720,
+     "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words about the school."
+       "t": "Writes at least 50 words about the three pictures."
       },
       {
        "m": 1,
-       "t": "Says where the school is and what the student does there."
+       "t": "Uses the words in the box correctly (rain – cat – home – towel – happy)."
       },
       {
        "m": 1,
-       "t": "Names the favourite subject and gives a reason."
+       "t": "Tells the story in order, picture by picture."
       },
       {
        "m": 1,
-       "t": "Grammar and vocabulary are mostly correct and appropriate."
+       "t": "Uses the past simple correctly most of the time."
       },
       {
        "m": 1,
        "t": "Spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ]
+     ],
+     "e": "Model story (about 55 words): Last Friday it rained all afternoon. On my way home I saw a small cat under a shop door. It was wet and cold, so I carried it home. My mother gave me a towel and I dried the cat by the fire. It drank some milk and slept on a chair. Now the cat lives with us and we are all very happy."
     }
    ]
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 60 words.",
+   "instruction": "Write a review about a game you like. Write at least 50 words. Your writing should be clear and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to your friend about a place you visited last holiday (at least 60 words). Say where you went, who was with you, what you did and what you liked best. Start with Dear … and finish with your name.",
-     "lines": 14,
+     "q": "Write a review about a game you like (at least 50 words).",
+     "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words in the form of an e-mail (greeting and closing)."
+       "t": "Writes at least 50 words about the topic."
       },
       {
        "m": 1,
-       "t": "Says where he or she went and who was there."
+       "t": "Says what it is and what it is used for / how it is played."
       },
       {
        "m": 1,
-       "t": "Describes what they did and what he or she liked best."
+       "t": "Gives good points and bad points (evaluation), not only a description."
       },
       {
        "m": 1,
@@ -586,7 +591,8 @@ window.PAPERS['g6-english-trial1-t1'] = {
        "m": 1,
        "t": "Spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ]
+     ],
+     "e": "Model review (about 55 words): I like a game called Chess Kids. Two players move the pieces on a board and try to take the other king. The good points are that it teaches you to think and you can play it with a friend. The bad point is that one game can take a long time. I like it because it is quiet and fun."
     }
    ]
   }

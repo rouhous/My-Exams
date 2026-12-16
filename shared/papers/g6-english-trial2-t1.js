@@ -20,7 +20,7 @@ window.PAPERS['g6-english-trial2-t1'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "revision": 2,
@@ -386,9 +386,10 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "m": 1,
      "paperNumber": 1,
      "q": "Noor borrows two books every week. She sits at a small table between the tall shelves and reads for an hour.",
-     "f": "shared/ill/g6-english-trial2-t1-r1pics6.png",
+     "f": "shared/ill/g6-english-trial2-t1-r1pics6-3d.webp",
      "fc": "Pictures A – F",
      "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
       "A",
       "B",
@@ -530,59 +531,63 @@ window.PAPERS['g6-english-trial2-t1'] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write an informative text of at least 60 words.",
+   "instruction": "Write a story of at least 50 words based on the following pictures. You can use the words in the box to help you. You can also put in more details to make your story lively and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write about a place in Oman that you would like to visit (at least 60 words). Say where it is, why you want to go there and what you would like to do.",
-     "lines": 14,
+     "q": "Word box: football – window – broken – sorry – fixed. Write your story (at least 50 words).",
+     "f": "shared/ill/g6-english-trial2-t1-w1-3d.webp",
+     "fc": "Pictures 1 – 3",
+     "imgWidth": 720,
+     "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words about a place in Oman."
+       "t": "Writes at least 50 words about the three pictures."
       },
       {
        "m": 1,
-       "t": "Says where the place is."
+       "t": "Uses the words in the box correctly (football – window – broken – sorry – fixed)."
       },
       {
        "m": 1,
-       "t": "Gives reasons for the visit and what he or she would like to do there."
+       "t": "Tells the story in order, picture by picture."
       },
       {
        "m": 1,
-       "t": "Grammar and vocabulary are mostly correct and appropriate."
+       "t": "Uses the past simple correctly most of the time."
       },
       {
        "m": 1,
        "t": "Spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ]
+     ],
+     "e": "Model story (about 55 words): Last Saturday my brother and I played football in the garden. I kicked the ball too hard and it broke the window of our house. We were very sorry. My father was not angry; he bought a new piece of glass and we helped him fix the window. Next time we will play in the park."
     }
    ]
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 60 words.",
+   "instruction": "Write a review about a phone app. Write at least 50 words. Your writing should be clear and organized.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to your friend inviting him or her to your birthday party (at least 60 words). Say when and where it is, what you will do and what your friend should bring. Start with Dear … and finish with your name.",
-     "lines": 14,
+     "q": "Write a review about a phone app (at least 50 words).",
+     "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words in the form of an e-mail (greeting and closing)."
+       "t": "Writes at least 50 words about the topic."
       },
       {
        "m": 1,
-       "t": "Says when and where the party is."
+       "t": "Says what it is and what it is used for / how it is played."
       },
       {
        "m": 1,
-       "t": "Says what they will do and what the friend should bring."
+       "t": "Gives good points and bad points (evaluation), not only a description."
       },
       {
        "m": 1,
@@ -592,7 +597,8 @@ window.PAPERS['g6-english-trial2-t1'] = {
        "m": 1,
        "t": "Spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ]
+     ],
+     "e": "Model review (about 55 words): I use an app called Duolingo. It teaches you new words in English with short games. The good points are that it is free and easy to use for ten minutes a day. The bad point is that it sends too many messages. I like it because my English is better now."
     }
    ]
   }

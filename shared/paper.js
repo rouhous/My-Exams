@@ -137,6 +137,32 @@
     if (i === rec.a) return true;
     return !!(rec.accept && rec.accept.indexOf(i) >= 0);
   }
+  /* لمس صورة شكل يفتحها بحجم كامل (شبكة صور A–F تبقى صغيرة على شاشة الهاتف). */
+  (function () {
+    var ov = null;
+    function close() { if (ov) ov.classList.remove('on'); }
+    document.addEventListener('click', function (e) {
+      var img = e.target && e.target.closest ? e.target.closest('.pfig img') : null;
+      if (!img) return;
+      e.preventDefault();
+      if (!ov) {
+        ov = document.createElement('div');
+        ov.className = 'figzoom';
+        var b = document.createElement('button');
+        b.className = 'fzclose'; b.type = 'button'; b.textContent = 'إغلاق';
+        ov.appendChild(b);
+        var big = document.createElement('img');
+        big.alt = '';
+        ov.appendChild(big);
+        document.body.appendChild(ov);
+        ov.addEventListener('click', function (ev) { if (ev.target === ov || ev.target === b) close(); });
+      }
+      ov.querySelector('img').src = img.getAttribute('src');
+      ov.classList.add('on');
+      ov.scrollTop = 0; ov.scrollLeft = 0;
+    }, true);
+  })();
+
   function boot(P) {
     shuffleOptions(P);
     document.body.classList.add('pid-' + pid);
@@ -161,10 +187,11 @@
       path = figPath(path);
       var cc = stripFigCap(cap);
       /* اسم الشكل: تجاوز اختياري من الورقة (figLabel مثل «الجدول ١-٥») وإلا «الشكل (n)». */
-      var figName = label ? richText(label) : (esc(P.figLabel || 'الشكل') + ' (' + toAr(n) + ')');
+      var enFig = (P.lang === 'en');
+      var figName = label ? richText(label) : (esc(P.figLabel || (enFig ? 'Figure' : 'الشكل')) + ' (' + (enFig ? n : toAr(n)) + ')');
       /* الشكل العريض اختياري لكل شكل: يُفعّل فقط إذا طلبه مؤلف الورقة صراحةً (imgWidth ≥ 480 أو wide:true). */
       var wideW = parseInt(w, 10) || 0;
-      var wide = (w === 'wide');
+      var wide = (w === 'wide') || wideW >= 480;
       /* نسخة الشكل من بصمة محتواه (shared/fig-versions.js): الشكل المصحَّح يُجلب فورًا
          بدل أن يبقى قديمًا في الكاش أربع ساعات. */
       var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
