@@ -503,12 +503,12 @@ window.PAPERS["g7-english-u1-t1"] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a paragraph about the school arts evening using all the information in the box (at least 80 words).",
+     "q": "Write a paragraph about the school arts evening using all the information in the box.",
      "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 80 words."
+       "t": "Writes at least 60 words."
       },
       {
        "m": 1,
@@ -542,7 +542,7 @@ window.PAPERS["g7-english-u1-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 80 words."
+       "t": "Writes at least 60 words."
       },
       {
        "m": 1,

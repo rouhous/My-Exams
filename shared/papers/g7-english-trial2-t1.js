@@ -708,7 +708,7 @@ window.PAPERS['g7-english-trial2-t1'] = {
    "instruction": "Write a paragraph about a famous Omani navigator called Ahmed bin Majid. Use ALL the information in the box. Your writing should be correct and well organized. Information box: Ahmed bin Majid — navigator — born / 1421 / Julfar — write / many books about the sea — guide / sailors in the Indian Ocean — call / \"The Lion of the Sea\" — die / 1500.",
    "items": [
     {
-     "m": 4,
+     "m": 5,
      "paperNumber": 0,
      "q": "Write a paragraph about Ahmed bin Majid using all the information in the box.",
      "lines": 10,
@@ -736,10 +736,10 @@ window.PAPERS['g7-english-trial2-t1'] = {
   {
    "title": "WRITING 2",
    "newPage": true,
-   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Salim / Maha. Your English friend Alex / Sara wants to know about your favourite place in Oman. Write an email telling him / her: Where is this place? What do you do there? Why do you like it? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Salim / Maha. Your English friend Alex / Sara wants to know about your favourite place in Oman. Write an email telling him / her: Where is this place? What do you do there? Why do you like it? Your writing should be clear and well organized.",
    "items": [
     {
-     "m": 6,
+     "m": 5,
      "paperNumber": 0,
      "q": "Write an email to Alex / Sara about your favourite place in Oman (at least 80 words). You are Salim / Maha.",
      "lines": 14,

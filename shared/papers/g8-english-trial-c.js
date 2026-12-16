@@ -15,7 +15,7 @@ window.PAPERS["g8-english-trial-c"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 11,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": null,
@@ -471,11 +471,11 @@ window.PAPERS["g8-english-trial-c"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a text including all the information in the diagrams below. Write at least 80 words. Your writing should be clear and organised.",
+   "instruction": "Write a text including all the information in the diagrams below. Write at least 80 words. Your writing should be clear and well-organised.",
    "items": [
     {
      "m": 5,
-     "q": "A survey asked 100 students two questions. Write a report of at least 80 words including all the information from both charts. Compare the results and give an overall conclusion.",
+     "q": "The two charts show the answers of 100 students to two questions.",
      "lines": 12,
      "points": [
       {
@@ -511,7 +511,7 @@ window.PAPERS["g8-english-trial-c"] = {
    "items": [
     {
      "m": 5,
-     "q": "Write an email to a friend giving advice about managing pocket money. Describe how to compare prices, avoid unnecessary spending and save for a goal. Write at least 80 words.",
+     "q": "Write an email to a friend giving advice about managing pocket money. Describe how to compare prices, avoid unnecessary spending and save for a goal.",
      "lines": 12,
      "points": [
       {

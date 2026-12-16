@@ -20,7 +20,7 @@ window.PAPERS['g7-english-trial1-t1'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 14,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "coverRows": [{"label":"LISTENING","branches":[{"label":"L1","max":5},{"label":"L2","max":5}],"total":10},{"label":"GRM/VCB","branches":[{"label":"VOC","max":2.5},{"label":"GRM","max":2.5},{"label":"GRM/VCB","max":5}],"total":10},{"label":"READING","branches":[{"label":"R1","max":4},{"label":"R2","max":6}],"total":10},{"label":"WRITING","branches":[{"label":"W1","max":4},{"label":"W2","max":6}],"total":10}],
@@ -134,7 +134,7 @@ window.PAPERS['g7-english-trial1-t1'] = {
    "instruction": "Write a paragraph about a great traveller called Ibn Battuta. Use ALL the information in the box. Your writing should be correct and well organized. Information box: Ibn Battuta — traveller — born / 1304 / Tangier — travel / 30 years — visit / many countries like Egypt and India — write / \"The Rihla\" book — died / 1369 / Morocco.",
    "items": [
     {
-     "m": 4,
+     "m": 5,
      "paperNumber": 0,
      "q": "Write a paragraph about Ibn Battuta using all the information in the box.",
      "lines": 10,
@@ -149,10 +149,10 @@ window.PAPERS['g7-english-trial1-t1'] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Nasser / Noora. Your English friend Emma / Tom wants to know about your school day. Write an email telling him / her: What time does your school start? Which subjects do you like? What do you do after school? Your writing should be clear and well organized. (One mark is deducted if the greeting or the closing is missing.)",
+   "instruction": "Complete the following task. Write at least 80 words. Situation: You are Nasser / Noora. Your English friend Emma / Tom wants to know about your school day. Write an email telling him / her: What time does your school start? Which subjects do you like? What do you do after school? Your writing should be clear and well organized.",
    "items": [
     {
-     "m": 6,
+     "m": 5,
      "paperNumber": 0,
      "q": "Write an email to Emma / Tom about your school day (at least 80 words). You are Nasser / Noora.",
      "lines": 14,
