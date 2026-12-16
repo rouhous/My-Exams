@@ -17,7 +17,7 @@ window.PAPERS["g8-english-trial-d"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 11,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -438,6 +438,7 @@ window.PAPERS["g8-english-trial-d"] = {
     },
     {
       "title": "WRITING 1",
+   "instruction": "Write a text including all the information in the diagrams below. Write at least 80 words. Your writing should be clear and organised.",
       "items": [
         {
           "m": 5,
@@ -473,6 +474,7 @@ window.PAPERS["g8-english-trial-d"] = {
     },
     {
       "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 80 words.",
       "items": [
         {
           "m": 5,

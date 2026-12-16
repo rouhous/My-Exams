@@ -17,7 +17,7 @@ window.PAPERS["g8-english-2526-s1-e"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 9,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g08-2526-s1-f2f48323.pdf",
@@ -459,6 +459,7 @@ window.PAPERS["g8-english-2526-s1-e"] = {
     },
     {
       "title": "WRITING 1",
+   "instruction": "Write a text including all the information in the diagrams below. Write at least 80 words. Your writing should be clear and organised.",
       "items": [
         {
           "m": 5,
@@ -495,6 +496,7 @@ window.PAPERS["g8-english-2526-s1-e"] = {
     },
     {
       "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 80 words.",
       "items": [
         {
           "m": 5,
