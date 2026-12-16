@@ -543,12 +543,12 @@ window.PAPERS["g6-english-u2-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 50 words.",
+   "instruction": "Write a review about an app you like. Write at least 50 words. Your writing should be clear and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to your friend about a technology project you did at school (at least 50 words). Say what you made, how you made it and what happened.",
+     "q": "Say what the app is, what you use it for and why you like it.",
      "lines": 12,
      "points": [
       {

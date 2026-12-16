@@ -543,12 +543,12 @@ window.PAPERS["g6-english-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 50 words.",
+   "instruction": "Write a review about a game you like. Write at least 50 words. Your writing should be clear and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to your friend about a free-time club at your school (at least 50 words). Say when it meets, what you did there and what you will do next week. Start with Dear … and finish with your name.",
+     "q": "Say what the game is, how you play it and why you like it.",
      "lines": 12,
      "points": [
       {

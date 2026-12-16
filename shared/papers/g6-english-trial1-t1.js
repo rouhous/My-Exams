@@ -380,10 +380,9 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "m": 1,
      "paperNumber": 1,
      "q": "Fahad rides his bicycle to school every morning. He puts his books in the basket in front of him.",
-     "f": "shared/ill/g6-english-trial1-t1-r1pics6-3d.webp",
+     "f": "shared/ill/g6-english-trial1-t1-r1pics6.png",
      "fc": "Pictures A – F",
      "imgWidth": 720,
-     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
       "A",
       "B",
@@ -525,39 +524,35 @@ window.PAPERS['g6-english-trial1-t1'] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a story of at least 50 words based on the following pictures. You can use the words in the box to help you. You can also put in more details to make your story lively and interesting.",
+   "instruction": "Write an informative text of at least 60 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Word box: rain – cat – home – towel – happy. Write your story (at least 50 words).",
-     "f": "shared/ill/g6-english-trial1-t1-w1-3d.webp",
-     "fc": "Pictures 1 – 3",
-     "imgWidth": 720,
-     "lines": 12,
+     "q": "Write about your school (at least 60 words). Say where it is, what you do there, which subject you like best and why.",
+     "lines": 14,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 50 words about the three pictures."
+       "t": "Writes at least 60 words about the school."
       },
       {
        "m": 1,
-       "t": "Uses the words in the box correctly (rain – cat – home – towel – happy)."
+       "t": "Says where the school is and what the student does there."
       },
       {
        "m": 1,
-       "t": "Tells the story in order, picture by picture."
+       "t": "Names the favourite subject and gives a reason."
       },
       {
        "m": 1,
-       "t": "Uses the past simple correctly most of the time."
+       "t": "Grammar and vocabulary are mostly correct and appropriate."
       },
       {
        "m": 1,
        "t": "Spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ],
-     "e": "Model story (about 55 words): Last Friday it rained all afternoon. On my way home I saw a small cat under a shop door. It was wet and cold, so I carried it home. My mother gave me a towel and I dried the cat by the fire. It drank some milk and slept on a chair. Now the cat lives with us and we are all very happy."
+     ]
     }
    ]
   },
@@ -568,31 +563,30 @@ window.PAPERS['g6-english-trial1-t1'] = {
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a review about a game you like (at least 50 words).",
-     "lines": 12,
+     "q": "Say what the game is, how you play it and why you like it.",
+     "lines": 14,
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 50 words about the topic."
+       "t": "Writes at least 50 words about the game."
       },
       {
        "m": 1,
-       "t": "Says what it is and what it is used for / how it is played."
+       "t": "Says what the game is."
       },
       {
        "m": 1,
-       "t": "Gives good points and bad points (evaluation), not only a description."
+       "t": "Explains how to play it."
       },
       {
        "m": 1,
-       "t": "Grammar and vocabulary are mostly correct and appropriate."
+       "t": "Gives reasons why he or she likes it."
       },
       {
        "m": 1,
-       "t": "Spelling and punctuation are mostly correct and the meaning is clear."
+       "t": "Grammar, spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ],
-     "e": "Model review (about 55 words): I like a game called Chess Kids. Two players move the pieces on a board and try to take the other king. The good points are that it teaches you to think and you can play it with a friend. The bad point is that one game can take a long time. I like it because it is quiet and fun."
+     ]
     }
    ]
   }

@@ -543,12 +543,12 @@ window.PAPERS["g6-english-u3-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write an e-mail of at least 50 words.",
+   "instruction": "Write a review about a place you visited. Write at least 50 words. Your writing should be clear and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an e-mail to your friend about a place you visited with your class (at least 50 words). Say where you went, what you saw and what you liked best.",
+     "q": "Say where the place is, what you did there and why you liked it.",
      "lines": 12,
      "points": [
       {
