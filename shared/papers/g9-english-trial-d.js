@@ -17,7 +17,7 @@ window.PAPERS["g9-english-trial-d"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 11,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -446,10 +446,11 @@ window.PAPERS["g9-english-trial-d"] = {
     },
     {
       "title": "WRITING 1",
+   "instruction": "Write a paragraph about a person called Marie Curie. Use ALL the information in the box. Your writing should be correct and well-organized.",
       "items": [
         {
           "m": 5,
-          "q": "Write a story about a small mistake that unexpectedly helped you learn something important. Describe the setting, the problem, and how it was resolved.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Marie Curie — born / 1867 / Poland — scientist — worked / in France — won / the Nobel Prize in Physics / 1903 — won / the Nobel Prize in Chemistry / 1911. Write your paragraph.",
           "lines": 14,
           "points": [
             {
@@ -478,10 +479,11 @@ window.PAPERS["g9-english-trial-d"] = {
     },
     {
       "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 80 words.",
       "items": [
         {
           "m": 5,
-          "q": "Write an email to a cousin about a useful skill you learned recently. Say how you learned it and how it could help in the future.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Situation: Write an email to a cousin about a useful skill you learned recently. Say how you learned it and how it could help in the future. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {

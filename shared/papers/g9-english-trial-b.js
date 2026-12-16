@@ -17,7 +17,7 @@ window.PAPERS["g9-english-trial-b"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 11,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -452,10 +452,11 @@ window.PAPERS["g9-english-trial-b"] = {
     },
     {
       "title": "WRITING 1",
+   "instruction": "Write a paragraph about a person called J. K. Rowling. Use ALL the information in the box. Your writing should be correct and well-organized.",
       "items": [
         {
           "m": 5,
-          "q": "Write a story beginning with: “The message arrived just as we were leaving.” Explain the unexpected event and its outcome.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "J. K. Rowling — British / writer — born / 1965 / England — wrote / the first Harry Potter book / 1997 — famous / all over the world. Write your paragraph.",
           "lines": 14,
           "points": [
             {
@@ -484,10 +485,11 @@ window.PAPERS["g9-english-trial-b"] = {
     },
     {
       "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 80 words.",
       "items": [
         {
           "m": 5,
-          "q": "Write an email to a cousin about a useful skill you learned recently. Say how you learned it and how it could help in the future.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Situation: Write an email to a cousin about a useful skill you learned recently. Say how you learned it and how it could help in the future. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {

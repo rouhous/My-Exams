@@ -17,7 +17,7 @@ window.PAPERS["g9-english-trial-f"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 11,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -452,10 +452,11 @@ window.PAPERS["g9-english-trial-f"] = {
     },
     {
       "title": "WRITING 1",
+   "instruction": "Write a paragraph about a person called Leonardo da Vinci. Use ALL the information in the box. Your writing should be correct and well-organized.",
       "items": [
         {
           "m": 5,
-          "q": "Write a story about a school event where a team had to change its plan at the last minute. Include a clear ending.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Leonardo da Vinci — Italian / artist and inventor — born / 1452 — painted / the Mona Lisa — designed / machines — died / 1519. Write your paragraph.",
           "lines": 14,
           "points": [
             {
@@ -484,10 +485,11 @@ window.PAPERS["g9-english-trial-f"] = {
     },
     {
       "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 80 words.",
       "items": [
         {
           "m": 5,
-          "q": "Write an email to a friend explaining a creative community project you joined, what you did there, and why you would recommend it.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Situation: Write an email to a friend explaining a creative community project you joined, what you did there, and why you would recommend it. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {

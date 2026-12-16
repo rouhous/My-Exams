@@ -17,7 +17,7 @@ window.PAPERS["g9-english-trial-a"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 11,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -452,10 +452,11 @@ window.PAPERS["g9-english-trial-a"] = {
     },
     {
       "title": "WRITING 1",
+   "instruction": "Write a paragraph about a person called Mohammed Salah. Use ALL the information in the box. Your writing should be correct and well-organized.",
       "items": [
         {
           "m": 5,
-          "q": "Write a story about a small mistake that unexpectedly helped you learn something important. Describe the setting, the problem, and how it was resolved.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Mohammed Salah — Egyptian / professional footballer — plays / Premier League club Liverpool — born / 1992 — joined / Liverpool / 2017 — won / FIFA Club World Cup / 2019. Write your paragraph.",
           "lines": 14,
           "points": [
             {
@@ -484,10 +485,11 @@ window.PAPERS["g9-english-trial-a"] = {
     },
     {
       "title": "WRITING 2",
+   "instruction": "Complete the following task. Write at least 80 words.",
       "items": [
         {
           "m": 5,
-          "q": "Write an email to a friend explaining a creative community project you joined, what you did there, and why you would recommend it.\n\nWrite at least 100 words. Your writing should be clear and well organised.",
+          "q": "Situation: Write an email to a friend explaining a creative community project you joined, what you did there, and why you would recommend it. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {
