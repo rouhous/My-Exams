@@ -35,6 +35,7 @@ public class MainActivity extends Activity {
     private static final int STATUS_BAR_COLOR = Color.rgb(49, 39, 110);
 
     private WebView web;
+    private AdsBanner ads;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -92,6 +93,11 @@ public class MainActivity extends Activity {
         setContentView(root);
         root.requestApplyInsets();
 
+        /* البانر الأصلي (AdMob) + جسر AndroidAds: وجود الجسر هو اللي يخلّي shared/ads.js
+           يتوقّف داخل التطبيق، فما يتحمّلش AdSense في الـWebView. */
+        ads = new AdsBanner(this, root, true);
+        web.addJavascriptInterface(ads, "AndroidAds");
+
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
@@ -108,6 +114,16 @@ public class MainActivity extends Activity {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
                 return local(req);
+            }
+
+            @Override
+            public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
+                if (ads != null) ads.setUrlAllowed(adAllowed(url));
+            }
+
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                if (ads != null) ads.setUrlAllowed(adAllowed(url));
             }
 
             @Override
@@ -132,6 +148,19 @@ public class MainActivity extends Activity {
         } catch (Throwable ignored) { }
 
         web.loadUrl(HOME);
+    }
+
+    /* البانر يظهر في كل شاشات الموقع داخل التطبيق، بما فيها صفحات الاختبار والأوراق،
+       مثل ما كان في 1.5.0–1.5.2. */
+    private static boolean adAllowed(String url) {
+        if (url == null) return false;
+        try {
+            Uri u = Uri.parse(url);
+            String host = u.getHost() == null ? "" : u.getHost();
+            return HOST.equals(host);
+        } catch (Exception e) {
+            return false;
+        }
     }
 
     private WebResourceResponse local(WebResourceRequest req) {

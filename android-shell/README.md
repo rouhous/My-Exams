@@ -118,3 +118,30 @@ node scripts/build-app-ver-json.mjs assets/www
 
 قبل `zip -r build/unsigned.apk assets`، وإلا كل الملفات تُعتبر غير مطابقة (تشتغل من الشبكة برك،
 بلا أوفلاين).
+
+## البانر الأصلي (AdMob) — 2026-12-16
+
+الشل صار فيه البانر الأصلي نفسه اللي كان في 1.5.0–1.5.2:
+
+- `java/com/rouhous/myexams/AdsBanner.java` — بانر AdView + موافقة UMP، و يظهر كان إذا
+  الصفحة طلبت (setBanner(true)) و الموافقة جاهزة و الرابط داخل اللائحة المسموحة.
+- `AndroidManifest.xml` — meta-data باسم `com.google.android.gms.ads.APPLICATION_ID`
+  بالقيمة `ca-app-pub-4398872382599598~8611428545`.
+- `MainActivity` — `new AdsBanner(this, root, true)` + `addJavascriptInterface(ads, "AndroidAds")`
+  + `setUrlAllowed` في onPageStarted/onPageFinished. معرّف البانر
+  `ca-app-pub-4398872382599598/7106775183` ثابت في AdsBanner (كان يوصل من BuildConfig في بناء Gradle).
+- وجود جسر AndroidAds هو اللي يخلّي `shared/ads.js` في الموقع يتوقّف داخل التطبيق،
+  فما يتحمّلش AdSense في الـWebView.
+
+### أثر ذلك على البناء اليدوي
+
+البناء اليدوي (aapt2/javac/d8) ما كانش يحتاج مكتبات إعلانات. تو يحتاج:
+
+- `com.google.android.gms:play-services-ads:24.9.0`
+- `com.google.android.ump:user-messaging-platform:3.2.0`
+- و التبعيات: play-services-ads-api، play-services-ads-identifier، play-services-basement،
+  play-services-base، play-services-tasks، play-services-measurement-sdk-api، annotation.
+
+الطريقة: `classes.jar` من كل AAR في `-cp` لـ javac، و نفس الملفات في d8، و موارد الـAAR
+في `aapt2 link -R`، و دمج مانيفستات الـAAR (الأنشطة و الـproviders) مع مانيفستنا.
+أسهل طريق: بناء Gradle، لأنه يحلّ التبعيات و يدمج المانيفستات وحده.
