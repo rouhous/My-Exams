@@ -17,7 +17,7 @@ window.PAPERS["g9-english-trial-g"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 12,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -452,11 +452,11 @@ window.PAPERS["g9-english-trial-g"] = {
     },
     {
       "title": "WRITING 1",
-   "instruction": "Write a paragraph about a person called Serena Williams. Use ALL the information in the box. Your writing should be correct and well-organized.",
+      "instruction": "Write a text of at least 100 words.",
       "items": [
         {
           "m": 5,
-          "q": "Serena Williams — American / tennis player — born / 1981 — won / 23 Grand Slam singles titles — famous / for her strong serve — lives / in the USA. Write your paragraph.",
+          "q": "Write a story about finding an unusual object while helping someone. Explain what happened and what you learned. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {
@@ -485,11 +485,11 @@ window.PAPERS["g9-english-trial-g"] = {
     },
     {
       "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 80 words.",
+      "instruction": "Write a text of at least 100 words.",
       "items": [
         {
           "m": 5,
-          "q": "Situation: Write an email to a friend about a public place you visited for the first time. Describe what interested you and suggest a visit together. Your writing should be clear and well organised.",
+          "q": "Write an email to a friend about a public place you visited for the first time. Describe what interested you and suggest a visit together. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {

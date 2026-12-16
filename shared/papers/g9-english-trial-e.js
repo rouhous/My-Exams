@@ -17,7 +17,7 @@ window.PAPERS["g9-english-trial-e"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 12,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -452,11 +452,11 @@ window.PAPERS["g9-english-trial-e"] = {
     },
     {
       "title": "WRITING 1",
-   "instruction": "Write a paragraph about a person called Ahmed bin Majid. Use ALL the information in the box. Your writing should be correct and well-organized.",
+      "instruction": "Write a text of at least 100 words.",
       "items": [
         {
           "m": 5,
-          "q": "Ahmed bin Majid — Omani / navigator — born / 1421 — famous / for his knowledge of the seas — wrote / books about navigation — helped / sailors to find their way. Write your paragraph.",
+          "q": "Write a story beginning with: “The message arrived just as we were leaving.” Explain the unexpected event and its outcome. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {
@@ -485,11 +485,11 @@ window.PAPERS["g9-english-trial-e"] = {
     },
     {
       "title": "WRITING 2",
-   "instruction": "Complete the following task. Write at least 80 words.",
+      "instruction": "Write a text of at least 100 words.",
       "items": [
         {
           "m": 5,
-          "q": "Situation: Write an email to a friend suggesting an environmentally friendly activity for your school. Explain the steps and expected benefits. Your writing should be clear and well organised.",
+          "q": "Write an email to a friend suggesting an environmentally friendly activity for your school. Explain the steps and expected benefits. Your writing should be clear and well organised.",
           "lines": 14,
           "points": [
             {

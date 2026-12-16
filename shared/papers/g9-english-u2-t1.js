@@ -477,12 +477,12 @@ window.PAPERS["g9-english-u2-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write at least 100 words.",
+   "instruction": "Write a text of at least 100 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a story about a message that caused a misunderstanding while you were preparing a school event. Use past simple and past continuous, include a clear solution and write at least 100 words.\n\nWrite at least 100 words.",
+     "q": "Write a story about a message that caused a misunderstanding while you were preparing a school event. Use past simple and past continuous, include a clear solution and write at least 100 words.",
      "lines": 14,
      "points": [
       {
@@ -511,12 +511,12 @@ window.PAPERS["g9-english-u2-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write at least 100 words.",
+   "instruction": "Write a text of at least 100 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to a friend describing a language or communication project in which you took part. Explain what you learned about listening, speaking, translation or technology. Write at least 100 words.\n\nWrite at least 100 words.",
+     "q": "Write an email to a friend describing a language or communication project in which you took part. Explain what you learned about listening, speaking, translation or technology.",
      "lines": 14,
      "points": [
       {

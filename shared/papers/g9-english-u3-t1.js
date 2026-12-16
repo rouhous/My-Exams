@@ -477,12 +477,12 @@ window.PAPERS["g9-english-u3-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write at least 100 words.",
+   "instruction": "Write a text of at least 100 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a story about a school technology demonstration that went wrong at first but was improved through teamwork and careful testing. Include a clear ending and write at least 100 words.\n\nWrite at least 100 words.",
+     "q": "Write a story about a school technology demonstration that went wrong at first but was improved through teamwork and careful testing. Include a clear ending and write at least 100 words.",
      "lines": 14,
      "points": [
       {
@@ -511,12 +511,12 @@ window.PAPERS["g9-english-u3-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write at least 100 words.",
+   "instruction": "Write a text of at least 100 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to your science teacher proposing an invention that helps people with technology. Explain how it will work, when you are going to test it and what advice you need. Write at least 100 words.\n\nWrite at least 100 words.",
+     "q": "Write an email to your science teacher proposing an invention that helps people with technology. Explain how it will work, when you are going to test it and what advice you need.",
      "lines": 14,
      "points": [
       {

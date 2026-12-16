@@ -477,12 +477,12 @@ window.PAPERS["g9-english-u1-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write at least 100 words.",
+   "instruction": "Write a text of at least 100 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write a story about joining a new class and discovering that one of your classmates shares an unexpected interest with you. Describe how you felt at first, what happened and how the friendship developed. Write at least 100 words.\n\nWrite at least 100 words.",
+     "q": "Write a story about joining a new class and discovering that one of your classmates shares an unexpected interest with you. Describe how you felt at first, what happened and how the friendship developed.",
      "lines": 14,
      "points": [
       {
@@ -511,12 +511,12 @@ window.PAPERS["g9-english-u1-t1"] = {
   },
   {
    "title": "WRITING 2",
-   "instruction": "Write at least 100 words.",
+   "instruction": "Write a text of at least 100 words.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write an email to a new school friend introducing your hobbies, personality, family traditions and the activities you are enjoying this month. Use present simple and present continuous appropriately. Write at least 100 words.\n\nWrite at least 100 words.",
+     "q": "Write an email to a new school friend introducing your hobbies, personality, family traditions and the activities you are enjoying this month. Use present simple and present continuous appropriately.",
      "lines": 14,
      "points": [
       {
