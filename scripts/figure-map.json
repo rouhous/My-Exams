@@ -2,9 +2,9 @@
  "generated": "2026-12-16",
  "totals": {
   "papers": 0,
-  "papersWithFigures": 413,
-  "figures": 3280,
-  "image": 2546,
+  "papersWithFigures": 415,
+  "figures": 3282,
+  "image": 2548,
   "chart": 19,
   "equation": 319,
   "picture-svg": 396,
@@ -10037,6 +10037,36 @@
    ],
    "counts": {
     "image": 2
+   },
+   "missing": 0,
+   "needsReplacement": 0
+  },
+  "g6-english-u2-t1": {
+   "type": "unit",
+   "figures": [
+    {
+     "ref": "shared/ill/g6-english-u2-t1-w1-3d.webp",
+     "kind": "image",
+     "state": "present"
+    }
+   ],
+   "counts": {
+    "image": 1
+   },
+   "missing": 0,
+   "needsReplacement": 0
+  },
+  "g6-english-u3-t1": {
+   "type": "unit",
+   "figures": [
+    {
+     "ref": "shared/ill/g6-english-u3-t1-w1-3d.webp",
+     "kind": "image",
+     "state": "present"
+    }
+   ],
+   "counts": {
+    "image": 1
    },
    "missing": 0,
    "needsReplacement": 0

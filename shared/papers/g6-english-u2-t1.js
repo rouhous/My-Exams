@@ -16,7 +16,7 @@ window.PAPERS["g6-english-u2-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "coverPages": 7,
  "lang": "en",
  "letters": "ABC",
@@ -509,35 +509,39 @@ window.PAPERS["g6-english-u2-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write an informative text of at least 50 words.",
+   "instruction": "Write a story of at least 50 words based on the following pictures. You can use the words in the box to help you. You can also put in more details to make your story lively and interesting.",
    "items": [
     {
      "m": 5,
      "paperNumber": 0,
-     "q": "Write about a device you use at home or at school (at least 50 words). Say what it is, how you use it and why it is useful.",
+     "q": "Word box: laptop – homework – broken – shop – new. Write your story (at least 50 words).",
+     "f": "shared/ill/g6-english-u2-t1-w1-3d.webp",
+     "fc": "Pictures 1 – 3",
+     "imgWidth": 720,
      "lines": 12,
      "points": [
       {
        "m": 1,
-       "t": "يكتب العدد المطلوب من الكلمات على الأقل."
+       "t": "Writes at least 50 words about the three pictures."
       },
       {
        "m": 1,
-       "t": "يذكر التفاصيل المطلوبة في السؤال كلها."
+       "t": "Uses the words in the box correctly (laptop – homework – broken – shop – new)."
       },
       {
        "m": 1,
-       "t": "يستخدم مفردات الوحدة وتراكيبها استخدامًا صحيحًا."
+       "t": "Tells the story in order, picture by picture."
       },
       {
        "m": 1,
-       "t": "قواعد اللغة والإملاء وعلامات الترقيم سليمة في الأغلب."
+       "t": "Uses the past simple correctly most of the time."
       },
       {
        "m": 1,
-       "t": "المعنى واضح والفقرة مترابطة."
+       "t": "Spelling and punctuation are mostly correct and the meaning is clear."
       }
-     ]
+     ],
+     "e": "Model story (about 55 words): Last week Aisha used her father's laptop to do her homework. Suddenly the screen went black and she was sad, because the laptop was broken. Her father took her to the shop in the afternoon. They bought a new laptop, and now she can do her homework again every evening."
     }
    ]
   },
