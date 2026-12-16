@@ -211,7 +211,8 @@
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
-      return mathText(bdi(esc(s)).replace(/__([^_]+)__/g, '<u>$1</u>'));
+      /* سطر جديد داخل نصّ المفردة يبقى سطرًا على الورقة: خيارات A/B وغيرها تُطبع كل واحدة في سطرها. */
+      return mathText(bdi(esc(s)).replace(/__([^_]+)__/g, '<u>$1</u>')).replace(/\r?\n/g, '<br>');
     }
     function textHtml(t) {
       var h = '<div class="ptext">';
@@ -876,3 +877,4 @@
     paintScore();
   }
 })();
+
