@@ -584,7 +584,7 @@ window.PAPERS["g10-english-trial-e"] = {
     },
     {
       "title": "WRITING 1",
-      "instruction": "Write a text including all the information in the chart below. Write at least 80 words. Your writing should be clear and well-organised.",
+      "instruction": "Write a text including all the information in the chart below. Write at least 100 words. Your writing should be clear and well-organised.",
       "items": [
         {
           "m": 5,
