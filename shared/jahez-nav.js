@@ -38,8 +38,8 @@
     const st = nav.querySelector('[data-jz-settings]');
     if (st) st.addEventListener('click', e => {
       e.preventDefault();
-      if (window.MexConsent) { window.MexConsent.open(); return; }
-      setTimeout(() => { if (window.MexConsent) window.MexConsent.open(); }, 500);
+      if (window.MexConsent) { (window.MexConsent.openSettings||window.MexConsent.open)(); return; }
+      setTimeout(() => { if (window.MexConsent) (window.MexConsent.openSettings||window.MexConsent.open)(); }, 500);
     });
     if (!window.MexConsent && !document.getElementById('mex-consent-script')) {
       const cs = document.createElement('script'); cs.id = 'mex-consent-script'; cs.src = root + 'shared/consent.js?v=a255f6e6'; (document.head || document.documentElement).appendChild(cs);

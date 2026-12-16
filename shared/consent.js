@@ -10,7 +10,7 @@
     ai: 'أوافق على تصحيح إجاباتي الكتابية بالذكاء الاصطناعي',
     aiNote: 'اختياري. عند الموافقة يُرسل نص كتابتك وموضوع المهمة ونوعها وصفك إلى خدمة Groq (نموذج gpt-oss-20b) للتصحيح. لا يُخزَّن النص على هذا الموقع، وGroq لا تحتفظ به افتراضيًا؛ قد يُسجَّل الطلب مؤقتًا لحماية الخدمة من إساءة الاستخدام. لا تكتب اسمك أو عنوانك أو رقم هاتفك. يمكنك تغيير الاختيار في أي وقت من الإعدادات.',
     priv: 'أوافق على سياسة الخصوصية لهذا الموقع',
-    go: 'متابعة',
+    go: 'استمر',
     on: 'تم تفعيل التصحيح بالذكاء الاصطناعي على هذا الجهاز.',
     off: 'التصحيح بالذكاء الاصطناعي متوقف.',
     offLink: 'لتفعيله اضغط هنا.',
@@ -143,7 +143,7 @@
 
   w.MexConsent = {
     aiOn: aiOn, accepted: accepted, setAi: setAi, setPriv: setPriv,
-    open: function () { showScreen(true); }, paint: paint, offBlock: offBlock, inlineAsk: inlineAsk, TXT: TXT, KEY: KEY
+    open: function () { showScreen(); }, openSettings: function () { showScreen(true); }, paint: paint, offBlock: offBlock, inlineAsk: inlineAsk, TXT: TXT, KEY: KEY
   };
 
   /* Hard stop at the send: no writing text leaves the device while the AI consent is off,
