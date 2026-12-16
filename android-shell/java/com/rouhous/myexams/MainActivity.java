@@ -142,6 +142,14 @@ public class MainActivity extends Activity {
         String path = u.getPath();
         if (path == null || path.length() == 0 || "/".equals(path)) path = "/index.html";
         String p = path.startsWith("/") ? path.substring(1) : path;
+        /* بصمة الملف: الصفحة تطلب «ملف.js?v=<بصمة المحتوى>». كان البصمة المطلوبة تختلف عن
+           البصمة المحفوظة في الحزمة (_ver.json وقت البناء) فالملف تبدّل على السيرفر،
+           فنرجّع null ليُجلب من الشبكة. بلا بصمة (أو بلا مدخل) نكمل من الحزمة كما هو. */
+        String want = u.getQueryParameter("v");
+        if (want != null && !want.isEmpty()) {
+            String have = bundledVer(p);
+            if (have == null || !have.equals(want)) return null;
+        }
         InputStream in = open(p);
         if (in == null && p.indexOf('.') < 0) {
             InputStream d = open(p + "/index.html");
@@ -149,6 +157,27 @@ public class MainActivity extends Activity {
         }
         if (in == null) return null;
         return new WebResourceResponse(mime(p), charset(p), in);
+    }
+
+    /* بصمات ملفات الحزمة (path → بصمة) تُولَّد وقت البناء في assets/www/_ver.json. */
+    private java.util.Map<String, String> verMap = null;
+
+    private String bundledVer(String p) {
+        if (verMap == null) {
+            verMap = new java.util.HashMap<String, String>();
+            try {
+                java.io.InputStream is = getAssets().open("www/_ver.json");
+                java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+                byte[] buf = new byte[8192];
+                int n;
+                while ((n = is.read(buf)) > 0) bo.write(buf, 0, n);
+                is.close();
+                org.json.JSONObject o = new org.json.JSONObject(bo.toString("UTF-8"));
+                java.util.Iterator<String> it = o.keys();
+                while (it.hasNext()) { String k = it.next(); verMap.put(k, o.optString(k, "")); }
+            } catch (Exception ignored) { }
+        }
+        return verMap.get(p);
     }
 
     private InputStream open(String p) {
