@@ -17,7 +17,8 @@ window.PAPERS["g9-english-trial-e"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 12,
+  "hideItemMarks": true,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -36,8 +37,8 @@ window.PAPERS["g9-english-trial-e"] = {
           ],
           "a": 0,
           "f": "shared/ill/g9-english-trial-e-l1q1.png",
-          "fc": "Trial picture options A–C",
-          "imgWidth": 600,
+          "picOpts": true,
+          "imgWidth": 480,
           "paperNumber": 1
         },
         {
@@ -50,8 +51,8 @@ window.PAPERS["g9-english-trial-e"] = {
           ],
           "a": 1,
           "f": "shared/ill/g9-english-trial-e-l1q2.png",
-          "fc": "Trial picture options A–C",
-          "imgWidth": 600,
+          "picOpts": true,
+          "imgWidth": 480,
           "paperNumber": 2
         },
         {
@@ -64,8 +65,8 @@ window.PAPERS["g9-english-trial-e"] = {
           ],
           "a": 2,
           "f": "shared/ill/g9-english-trial-e-l1q3.png",
-          "fc": "Trial picture options A–C",
-          "imgWidth": 600,
+          "picOpts": true,
+          "imgWidth": 480,
           "paperNumber": 3
         },
         {
@@ -78,8 +79,8 @@ window.PAPERS["g9-english-trial-e"] = {
           ],
           "a": 1,
           "f": "shared/ill/g9-english-trial-e-l1q4.png",
-          "fc": "Trial picture options A–C",
-          "imgWidth": 600,
+          "picOpts": true,
+          "imgWidth": 480,
           "paperNumber": 4
         },
         {
@@ -92,8 +93,8 @@ window.PAPERS["g9-english-trial-e"] = {
           ],
           "a": 1,
           "f": "shared/ill/g9-english-trial-e-l1q5.png",
-          "fc": "Trial picture options A–C",
-          "imgWidth": 600,
+          "picOpts": true,
+          "imgWidth": 480,
           "paperNumber": 5
         }
       ],

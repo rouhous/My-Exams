@@ -675,3 +675,22 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .svgbox.figov{position:relative;display:inline-block;max-width:100%}
 .svgbox.figov .fmark{position:absolute;transform:translate(-50%,-50%);min-width:21px;height:21px;padding:0 3px;border-radius:50%;background:#fff;border:1.6px solid #111;color:#111;font:700 12px/18px system-ui,Tahoma,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff;z-index:2}
 @media print{.svgbox.figov .fmark{background:#fff!important;color:#000!important;border-color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.picset{position:relative;margin:4px 0 0;max-width:100%;line-height:0}
+.picset img{display:block;width:100%;height:auto;border-radius:6px}
+.picset .pcell{position:absolute;top:0;bottom:0;display:block;cursor:pointer;border:0;background:none;padding:0}
+.picset .pcell input{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+.picset .pdot{position:absolute;left:50%;top:7.5%;transform:translate(-50%,-50%);width:13px;height:13px;border-radius:50%;border:0;background:transparent}
+.picset .pcell.sel .pdot{background:#111;box-shadow:0 0 0 2px #fff inset}
+.picset .pcell.ok .pdot{background:#2e7d32;box-shadow:0 0 0 2px #fff inset}
+.picset .pcell.bad .pdot{background:#c62828;box-shadow:0 0 0 2px #fff inset}
+@media print{.picset .pdot{display:none}}
+.picset .pcell.fa{width:56px;height:56px;transform:translate(-50%,-50%)}
+.picset .pcell.fa .pdot{left:50%;top:50%;transform:translate(-50%,-50%)}
+@media print{
+  .wr{border:0;border-radius:0;background:none}
+  .wr .rules{background-image:radial-gradient(circle,#9aa8a7 .8px,transparent .9px);background-size:5px 30px;background-position:0 26px}
+}
+.lrow{display:flex;flex-wrap:wrap;gap:6px 16px;margin:4px 0 0}
+.lrow .lcell{border:0;background:none;padding:2px 4px;grid-template-columns:20px auto;direction:ltr}
+.lrow .lcell .bub{margin-top:3px}
+@media print{.lrow{gap:4px 14px}}

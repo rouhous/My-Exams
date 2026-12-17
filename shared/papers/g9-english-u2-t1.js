@@ -16,7 +16,8 @@ window.PAPERS["g9-english-u2-t1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 12,
+  "hideItemMarks": true,
+ "pages": 11,
  "coverPages": 10,
  "lang": "en",
  "letters": "ABCDE",
@@ -42,8 +43,8 @@ window.PAPERS["g9-english-u2-t1"] = {
      ],
      "a": 2,
      "f": "shared/ill/g9-english-u2-t1-l1q1.png",
-     "fc": "Pictures A – C",
-     "imgWidth": 620,
+     "picOpts": true,
+     "imgWidth": 480,
      "e": "الإجابة الصحيحة هي الصورة C (video call)."
     },
     {
@@ -57,8 +58,8 @@ window.PAPERS["g9-english-u2-t1"] = {
      ],
      "a": 1,
      "f": "shared/ill/g9-english-u2-t1-l1q2.png",
-     "fc": "Pictures A – C",
-     "imgWidth": 620,
+     "picOpts": true,
+     "imgWidth": 480,
      "e": "الإجابة الصحيحة هي الصورة B (video camera)."
     },
     {
@@ -72,8 +73,8 @@ window.PAPERS["g9-english-u2-t1"] = {
      ],
      "a": 0,
      "f": "shared/ill/g9-english-u2-t1-l1q3.png",
-     "fc": "Pictures A – C",
-     "imgWidth": 620,
+     "picOpts": true,
+     "imgWidth": 480,
      "e": "الإجابة الصحيحة هي الصورة A (sign language)."
     },
     {
@@ -87,8 +88,8 @@ window.PAPERS["g9-english-u2-t1"] = {
      ],
      "a": 2,
      "f": "shared/ill/g9-english-u2-t1-l1q4.png",
-     "fc": "Pictures A – C",
-     "imgWidth": 620,
+     "picOpts": true,
+     "imgWidth": 480,
      "e": "الإجابة الصحيحة هي الصورة C (a grandmother telling a story)."
     },
     {
@@ -102,8 +103,8 @@ window.PAPERS["g9-english-u2-t1"] = {
      ],
      "a": 1,
      "f": "shared/ill/g9-english-u2-t1-l1q5.png",
-     "fc": "Pictures A – C",
-     "imgWidth": 620,
+     "picOpts": true,
+     "imgWidth": 480,
      "e": "الإجابة الصحيحة هي الصورة B (translation app)."
     }
    ]

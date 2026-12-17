@@ -183,7 +183,7 @@
     }
     /* بعض الأوراق تكتب مسار الشكل «ill/x.svg» بدل «shared/ill/x.svg»، فنصحّحه هنا. */
     function figPath(p) { p = String(p == null ? '' : p); return p.replace(/^\/?(?:shared\/)?(ill\/)/, 'shared/$1'); }
-    function figHtml(path, n, cap, w, label, marks) {
+    function figHtml(path, n, cap, w, label, marks, noCap) {
       path = figPath(path);
       var cc = stripFigCap(cap);
       /* اسم الشكل: تجاوز اختياري من الورقة (figLabel مثل «الجدول ١-٥») وإلا «الشكل (n)». */
@@ -207,7 +207,7 @@
       }
       var boxCls = 'svgbox' + (marksHtml ? ' figov' : '');
       return '<figure class="pfig' + (wide ? ' fig-wide' : '') + (appxMode ? ' fig-appx' : '') + '"><span class="' + boxCls + '"><img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(cc || 'شكل') + '" style="display:block;max-width:' + (appxMode ? '100%' : (wide ? 620 : (wideW || 340)) + 'px') + ';width:100%;height:auto">' + marksHtml + '</span>' +
-        '<figcaption>' + figName + (cc ? ': ' + richText(cc) : '') + '</figcaption></figure>';
+        (noCap ? '' : '<figcaption>' + figName + (cc ? ': ' + richText(cc) : '') + '</figcaption>') + '</figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
     function under(s) {
@@ -324,6 +324,55 @@
       return h;
     }
 
+    /* أسئلة الصور: ورقة الوزارة فيها ثلاث صور ودائرة فوق كل صورة (الدوائر مرسومة داخل الصورة).
+       الاختيار يصير بالضغط على الصورة نفسها، وما تُطبع خيارات نصّية تحتها. */
+    /* مفردة «اختر الصورة»: شكل + خيارات حروف فقط. تُرسم بدوائر فوق الصور بدل قائمة حروف. */
+    function isPicItem(it) {
+      if (!it || !it.f || it.picOpts === false) return false;
+      if (!Array.isArray(it.o) || !it.o.length) return false;
+      if (!it.o.every(function (t) { var s = (t && typeof t === 'object') ? String(t.t || '') : String(t); return /^[A-Za-z]$/.test(s.trim()); })) return false;
+      return true;
+    }
+    /* صف حروف تحت ورقة الصور: التلميذ يظلّل حرفًا واحدًا لكل بند (A–F). */
+    function letterRowHtml(it, key, letters) {
+      var out = '<div class="lrow" dir="ltr">';
+      letters.forEach(function (L, i) {
+        var idx = it.o.indexOf(L);
+        var val = idx >= 0 ? idx : (1000 + i);
+        out += '<label class="popt lcell" data-item="' + key + '" data-opt="' + val + '"><input type="radio" name="' + key + '" value="' + val + '"><span class="bub"></span><span class="ol">' + esc(L) + '</span></label>';
+      });
+      out += '</div><div class="fb" data-fb="' + key + '"></div>';
+      return out;
+    }
+    function picRowHtml(it, key, m) {
+      var path = figPath(it.f);
+      var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
+      var w = parseInt(it.imgWidth, 10) || 480;
+      var out = '<div class="picset" style="max-width:' + w + 'px">';
+      out += '<img src="./' + esc(path) + (fv ? '?v=' + fv : '') + '" alt="' + esc(it.alt || '') + '">';
+      /* مواضع الدوائر: إن كانت الورقة تعرف مواضع الحروف (fa) نستعملها كما هي،
+         وإلا نقسم الصورة صفًّا واحدًا بالتساوي (صور الوزارة الثلاث). */
+      if (Array.isArray(it.fa) && it.fa.length) {
+        it.fa.forEach(function (mk, fi) {
+          var lbl = String(mk[0]), idx = it.o.indexOf(lbl);
+          /* صورة مشتّتة (حرف غير موجود في الخيارات): قيمتها خارج المدى فتُحتسب خطأ دائمًا. */
+          var val = idx >= 0 ? idx : (1000 + fi);
+          out += '<label class="pcell fa" data-item="' + key + '" data-opt="' + val + '" style="left:' + mk[1] + '%;top:' + mk[2] + '%">' +
+            '<input type="radio" name="' + key + '" value="' + val + '"><span class="pdot"></span></label>';
+        });
+      } else {
+        it.o.forEach(function (t, oi) {
+          out += '<label class="pcell" data-item="' + key + '" data-opt="' + oi + '" style="left:' + (oi * 100 / it.o.length) + '%;width:' + (100 / it.o.length) + '%">' +
+            '<input type="radio" name="' + key + '" value="' + oi + '"><span class="pdot"></span></label>';
+        });
+      }
+      out += '</div><div class="fb" data-fb="' + key + '"></div>';
+      if (it.a != null && it.o && it.o[it.a] != null) {
+        var lbl2 = (it.optionLabels && it.optionLabels[it.a] != null) ? it.optionLabels[it.a] : letterAt(P, it.a);
+        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + esc(lbl2) + '.</span></li></ul></div>';
+      }
+      return out;
+    }
     function mcqHtml(it, key, m) {
       var out = '';
       function optionLabel(i) { return it.optionLabels && it.optionLabels[i] != null ? esc(it.optionLabels[i]) : letterAt(P, i); }
@@ -393,6 +442,10 @@
       /* قسم استماع بلا تسجيل: تنبيه ظاهر مكان المشغّل، لا صفحة صامتة. */
       else if (sec.listen === true || /listening|استماع/i.test(String(sec.title || ''))) body += listenMissingHtml(P, sec);
       if (tmSec && sec.teacherNote) body += '<p class="ins tnote">' + esc(sec.teacherNote) + '</p>';
+      var secPicLetters = null;
+      (sec.items || []).forEach(function (x) {
+        if (!secPicLetters && Array.isArray(x.fa) && x.fa.length) secPicLetters = x.fa.map(function (m) { return String(m[0]); });
+      });
       sec.items.forEach(function (it) {
         num++;
         allItems.push(it);
@@ -424,7 +477,7 @@
           return out;
         }
 
-        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk">' + (m > 0 ? '<b>[' + numText(it.q, m) + ']</b>' : '') + '<span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
+        body += '<div class="pq' + (kind === 'mcq' ? '' : ' pqw') + (it.pageBreakBefore ? ' pbrk' : '') + '" id="' + key + '"><div class="pmk">' + (m > 0 && P.showItemMarks ? '<b>[' + numText(it.q, m) + ']</b>' : '') + '<span class="got" data-mk="' + key + '"></span></div><div class="pbody">';
         var qt = String(it.q || '');
         if (isLatinText(qt)) {
           /* لا نكرّر رقم السؤال إذا كان مكتوبًا في نص السؤال نفسه */
@@ -447,7 +500,7 @@
         /* ملاحظة صغيرة أسفل نص المفردة (اختيارية): تُطبع رمادية صغيرة، ولا تُغيّر نص الورقة. */
         if (it.note) body += '<p class="pitemnote">' + esc(it.note) + '</p>';
         /* الخريطة ترسم شكلها داخل منطقة الضغط (.pmap) نفسها؛ لا نطبع الشكل مرتين. */
-        if (it.f && kind !== 'map') { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth, it.figLabel || it.figName, it.fa); }
+        if (it.f && kind !== 'map' && !it.picOpts && !isPicItem(it)) { if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; } body += figHtml(it.f, figs[it.f], it.fc, it.wide === true ? 'wide' : it.imgWidth, it.figLabel || it.figName, it.fa); }
 
         if (kind === 'map') {
           var bx = (it.map && it.map.box) || [0, 0, 100, 100];
@@ -459,7 +512,15 @@
         } else if (kind === 'mcq') {
           /* جدول المفردة يُرسم قبل خياراتها: مفردة اختيار من متعدد قد تحمل جدولًا (rows). */
           if (it.rows && it.rows.length) body += tableHtml(it, key + '.t');
-          body += mcqHtml(it, key, m);
+          if (it.f && (it.picOpts || isPicItem(it))) {
+            if (Array.isArray(it.fa) && it.fa.length) {
+              if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; }
+              body += figHtml(it.f, figs[it.f], '', it.imgWidth, null, it.fa, true);
+              body += letterRowHtml(it, key, secPicLetters || it.fa.map(function (m) { return String(m[0]); }));
+            } else body += picRowHtml(it, key, m);
+          }
+          else if (!it.f && secPicLetters && it.o && it.o.every(function (t) { var s2 = (t && typeof t === 'object') ? String(t.t || '') : String(t); return /^[A-Za-z]$/.test(s2.trim()); })) body += letterRowHtml(it, key, secPicLetters);
+          else body += mcqHtml(it, key, m);
         } else if (kind === 'table' && !hasSub) {
           body += tableHtml(it, key);
           body += modelHtml(key, m, it.points, rec, it);
@@ -761,7 +822,7 @@
     }
     function paintMcq(rec) {
       var it = rec.it || allItems[+rec.key.slice(1) - 1];
-      document.querySelectorAll('.popt[data-item="' + rec.key + '"]').forEach(function (o) {
+      document.querySelectorAll('.popt[data-item="' + rec.key + '"], .pcell[data-item="' + rec.key + '"]').forEach(function (o) {
         var oi = +o.getAttribute('data-opt');
         o.classList.add('lock');
         if (acceptIdx(rec, oi)) o.classList.add('ok');
@@ -801,18 +862,18 @@
     }
     eachMcq(function (rec) {
       if (state.c[rec.key] == null) return;
-      var opt = document.querySelector('.popt[data-item="' + rec.key + '"][data-opt="' + state.c[rec.key] + '"]');
+      var opt = document.querySelector('.popt[data-item="' + rec.key + '"][data-opt="' + state.c[rec.key] + '"], .pcell[data-item="' + rec.key + '"][data-opt="' + state.c[rec.key] + '"]');
       if (opt) opt.classList.add('sel');
     });
 
     app.addEventListener('click', function (ev) {
-      var lab = ev.target.closest ? ev.target.closest('.popt') : null;
+      var lab = ev.target.closest ? (ev.target.closest('.popt') || ev.target.closest('.pcell')) : null;
       if (!lab) return;
       ev.preventDefault();
       if (state.done) return;
       var key = lab.getAttribute('data-item'), oi = +lab.getAttribute('data-opt');
       state.c[key] = oi;
-      document.querySelectorAll('.popt[data-item="' + key + '"]').forEach(function (o) { o.classList.remove('sel'); });
+      document.querySelectorAll('.popt[data-item="' + key + '"], .pcell[data-item="' + key + '"]').forEach(function (o) { o.classList.remove('sel'); });
       lab.classList.add('sel');
       save(); paintScore();
     });
