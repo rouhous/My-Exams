@@ -16,7 +16,7 @@ window.PAPERS["g5-english-u3-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -358,78 +358,135 @@ window.PAPERS["g5-english-u3-t1"] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
-   "text": {
-    "body": [
-     "A — Mariam's class will make a model of the solar system for the science fair. They will put eight planets around the Sun and check that every planet has the correct name.",
-     "B — My uncle has a telescope. Last night we looked at the Moon and the stars, and we saw a comet with a long bright tail.",
-     "C — The rocket flew into space on Thursday. Many people watched it on TV, and a satellite now goes round the Earth and helps us use maps."
+ "title": "READING 1 (Items 1–5)",
+ "instruction": "Read the five short texts. Match each text with the correct picture. For each item, shade in the bubble under the correct letter.",
+ "text": {
+  "body": [
+   "1 — In the science room, the pupils made a model of the planets and put the sun in the middle.",
+   "2 — Yousif packed his clothes in a suitcase on the bed while his sister held a jumper near the window.",
+   "3 — Salim climbed the mountain with his backpack and looked down at the blue sea and islands.",
+   "4 — The old man took honey from the tree and put it in a big pot near the sea.",
+   "5 — The astronaut looked out of the spacecraft window and saw the blue Earth far below him."
+  ]
+ },
+ "items": [
+  {
+   "m": 1,
+   "paperNumber": 1,
+   "q": "Text 1",
+   "f": "shared/ill/g5-english-u3-t1-r1pics6-3d.png",
+   "fc": "Pictures A – F",
+   "imgWidth": 720,
+   "fa": [
+    [
+     "A",
+     5,
+     4
+    ],
+    [
+     "B",
+     38,
+     4
+    ],
+    [
+     "C",
+     71,
+     4
+    ],
+    [
+     "D",
+     5,
+     53
+    ],
+    [
+     "E",
+     38,
+     53
+    ],
+    [
+     "F",
+     71,
+     53
     ]
-   },
-   "items": [
-    {
-     "m": 1,
-     "q": "Which text is about a school project?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: نموذج المجموعة الشمسية لمعرض العلوم.",
-     "paperNumber": 1
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a comet?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «we saw a comet».",
-     "paperNumber": 2
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions something people watched on TV?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 2,
-     "e": "النص C: «Many people watched it on TV».",
-     "paperNumber": 3
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions eight planets?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: «eight planets around the Sun».",
-     "paperNumber": 4
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions looking at the Moon?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «we looked at the Moon and the stars».",
-     "paperNumber": 5
-    }
-   ]
+   ],
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 3,
+   "e": "النص 1 يوصف الصورة D."
   },
+  {
+   "m": 1,
+   "paperNumber": 2,
+   "q": "Text 2",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 0,
+   "e": "النص 2 يوصف الصورة A."
+  },
+  {
+   "m": 1,
+   "paperNumber": 3,
+   "q": "Text 3",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 5,
+   "e": "النص 3 يوصف الصورة F."
+  },
+  {
+   "m": 1,
+   "paperNumber": 4,
+   "q": "Text 4",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 4,
+   "e": "النص 4 يوصف الصورة E."
+  },
+  {
+   "m": 1,
+   "paperNumber": 5,
+   "q": "Text 5",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 2,
+   "e": "النص 5 يوصف الصورة C."
+  }
+ ]
+},
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",

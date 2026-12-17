@@ -16,7 +16,7 @@ window.PAPERS["g5-english-u2-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -358,78 +358,135 @@ window.PAPERS["g5-english-u2-t1"] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
-   "text": {
-    "body": [
-     "A — My grandfather walked to school every day. He wrote his lessons with a pencil in a paper exercise book, and there were only three classrooms.",
-     "B — Today I travel to school by bus. We have a computer in our classroom, and I use it to find pictures for my projects.",
-     "C — Fatma carries her tablet everywhere. She reads stories on it on the bus, and she sends emails to her cousin from it."
+ "title": "READING 1 (Items 1–5)",
+ "instruction": "Read the five short texts. Match each text with the correct picture. For each item, shade in the bubble under the correct letter.",
+ "text": {
+  "body": [
+   "1 — Salma and her brother found a box of old photographs in the attic and looked at every picture.",
+   "2 — At the beach, Ahmed ate a sandwich while his sister bought a big ice cream near the lifeguard.",
+   "3 — Nasser asked the woman at the museum desk for a map, then walked to the dinosaur.",
+   "4 — Saeed put the cardboard boxes on the floor and made a small table with a flat sheet.",
+   "5 — Bilal sat at the desk in the school library and typed a story about his weekend on the tablet."
+  ]
+ },
+ "items": [
+  {
+   "m": 1,
+   "paperNumber": 1,
+   "q": "Text 1",
+   "f": "shared/ill/g5-english-u2-t1-r1pics6-3d.png",
+   "fc": "Pictures A – F",
+   "imgWidth": 720,
+   "fa": [
+    [
+     "A",
+     5,
+     4
+    ],
+    [
+     "B",
+     38,
+     4
+    ],
+    [
+     "C",
+     71,
+     4
+    ],
+    [
+     "D",
+     5,
+     53
+    ],
+    [
+     "E",
+     38,
+     53
+    ],
+    [
+     "F",
+     71,
+     53
     ]
-   },
-   "items": [
-    {
-     "m": 1,
-     "q": "Which text is about a school in the past?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: المدرسة القديمة والسير إليها.",
-     "paperNumber": 1
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a bus?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «I travel to school by bus».",
-     "paperNumber": 2
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions reading on the bus?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 2,
-     "e": "النص C: «She reads stories on it on the bus».",
-     "paperNumber": 3
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions three classrooms?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: «only three classrooms».",
-     "paperNumber": 4
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions finding pictures for projects?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «find pictures for my projects».",
-     "paperNumber": 5
-    }
-   ]
+   ],
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 1,
+   "e": "النص 1 يوصف الصورة B."
   },
+  {
+   "m": 1,
+   "paperNumber": 2,
+   "q": "Text 2",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 2,
+   "e": "النص 2 يوصف الصورة C."
+  },
+  {
+   "m": 1,
+   "paperNumber": 3,
+   "q": "Text 3",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 3,
+   "e": "النص 3 يوصف الصورة D."
+  },
+  {
+   "m": 1,
+   "paperNumber": 4,
+   "q": "Text 4",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 4,
+   "e": "النص 4 يوصف الصورة E."
+  },
+  {
+   "m": 1,
+   "paperNumber": 5,
+   "q": "Text 5",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 5,
+   "e": "النص 5 يوصف الصورة F."
+  }
+ ]
+},
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",

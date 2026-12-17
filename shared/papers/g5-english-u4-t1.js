@@ -16,7 +16,7 @@ window.PAPERS["g5-english-u4-t1"] = {
  "timeAr": "ساعة واحدة",
  "timeMinutes": 60,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 9,
  "lang": "en",
  "letters": "ABC",
  "coverRows": [
@@ -358,78 +358,135 @@ window.PAPERS["g5-english-u4-t1"] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
-   "text": {
-    "body": [
-     "A — My mother sent me to the pharmacy to buy medicine for my cough. The assistant asked me to read the label carefully.",
-     "B — There is a small kiosk near our school. I buy juice and crisps there after school, and the shopkeeper knows my name.",
-     "C — Last Saturday I went to the toy shop with my pocket money. I bought a kite and a board game, and I kept the receipt."
+ "title": "READING 1 (Items 1–5)",
+ "instruction": "Read the five short texts. Match each text with the correct picture. For each item, shade in the bubble under the correct letter.",
+ "text": {
+  "body": [
+   "1 — Hamad and his sister went up the escalator in the big mall to the shops on the top floor.",
+   "2 — Ali put a coin in his red money box because he is saving for a new football.",
+   "3 — The boy gave the bookseller some money and took home a book with colourful pictures.",
+   "4 — Maha looked at the silver necklace in the glass case at the jewellery shop counter.",
+   "5 — Lina opened the blue box and found a pair of new blue shoes inside it."
+  ]
+ },
+ "items": [
+  {
+   "m": 1,
+   "paperNumber": 1,
+   "q": "Text 1",
+   "f": "shared/ill/g5-english-u4-t1-r1pics6-3d.png",
+   "fc": "Pictures A – F",
+   "imgWidth": 720,
+   "fa": [
+    [
+     "A",
+     5,
+     4
+    ],
+    [
+     "B",
+     38,
+     4
+    ],
+    [
+     "C",
+     71,
+     4
+    ],
+    [
+     "D",
+     5,
+     53
+    ],
+    [
+     "E",
+     38,
+     53
+    ],
+    [
+     "F",
+     71,
+     53
     ]
-   },
-   "items": [
-    {
-     "m": 1,
-     "q": "Which text is about buying medicine?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: «to the pharmacy to buy medicine».",
-     "paperNumber": 1
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a kite?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 2,
-     "e": "النص C: «I bought a kite and a board game».",
-     "paperNumber": 2
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a shopkeeper who knows a name?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «the shopkeeper knows my name».",
-     "paperNumber": 3
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a receipt?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 2,
-     "e": "النص C: «I kept the receipt».",
-     "paperNumber": 4
-    },
-    {
-     "m": 1,
-     "q": "Which text is about a small shop near a school?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «a small kiosk near our school».",
-     "paperNumber": 5
-    }
-   ]
+   ],
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 2,
+   "e": "النص 1 يوصف الصورة C."
   },
+  {
+   "m": 1,
+   "paperNumber": 2,
+   "q": "Text 2",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 1,
+   "e": "النص 2 يوصف الصورة B."
+  },
+  {
+   "m": 1,
+   "paperNumber": 3,
+   "q": "Text 3",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 4,
+   "e": "النص 3 يوصف الصورة E."
+  },
+  {
+   "m": 1,
+   "paperNumber": 4,
+   "q": "Text 4",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 5,
+   "e": "النص 4 يوصف الصورة F."
+  },
+  {
+   "m": 1,
+   "paperNumber": 5,
+   "q": "Text 5",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 3,
+   "e": "النص 5 يوصف الصورة D."
+  }
+ ]
+},
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
