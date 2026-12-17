@@ -18,7 +18,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "revision": 2,
@@ -83,77 +83,76 @@ window.PAPERS["g5-english-trial1-t1"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",
-   "instruction": "You are going to hear five short texts about Noor's school day. Listen, and for each sentence shade in the bubble under TRUE or FALSE.",
+   "instruction": "You are going to hear five short dialogues. For each dialogue, choose the correct picture. Shade in the bubble under the correct letter.",
+   "audio": {
+    "src": "shared/audio/past/g5-english-trial1-t1-listening1.mp3",
+    "label": "تسجيل الاستماع ١",
+    "note": "هذا التسجيل بصوتنا نحن، قراءة للحوارات الخمسة التي كتبناها لهذا الاختبار، وليس تسجيل الوزارة."
+   },
    "items": [
     {
      "m": 1,
-     "n": 1,
-      "paperNumber": 1,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "Noor goes to school by bus.",
+     "paperNumber": 1,
+     "q": "Dialogue 1 — Which place are they talking about?",
+     "f": "shared/ill/g5-english-trial1-t1-l1pics-3d.png",
+     "fc": "Pictures A – F",
+     "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
-      "TRUE",
-      "FALSE"
+      "A",
+      "C",
+      "F"
      ],
      "a": 0,
-     "e": "نور تقول إنها تذهب إلى المدرسة بالحافلة → صح."
+     "e": "الحوار 1 يتحدث عن الحافلة والمدرسة → الصورة A."
     },
     {
      "m": 1,
-     "n": 2,
-      "paperNumber": 2,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "Noor has six lessons every day.",
+     "paperNumber": 2,
+     "q": "Dialogue 2 — Which place are they talking about?",
      "o": [
-      "TRUE",
-      "FALSE"
+      "D",
+      "B",
+      "E"
      ],
      "a": 1,
-     "e": "النص: عندها خمسة دروس كل يوم → خطأ."
+     "e": "الحوار 2 يتحدث عن المكتبة → الصورة B."
     },
     {
      "m": 1,
-     "n": 3,
-      "paperNumber": 3,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "Her favourite subject is English.",
+     "paperNumber": 3,
+     "q": "Dialogue 3 — Which place are they talking about?",
      "o": [
-      "TRUE",
-      "FALSE"
+      "C",
+      "A",
+      "F"
      ],
      "a": 0,
-     "e": "النص: مادتها المفضلة هي الإنجليزية → صح."
+     "e": "الحوار 3 يتحدث عن الملعب وكرة القدم → الصورة C."
     },
     {
      "m": 1,
-     "n": 4,
-      "paperNumber": 4,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "She eats her lunch at home.",
+     "paperNumber": 4,
+     "q": "Dialogue 4 — Which place are they talking about?",
      "o": [
-      "TRUE",
-      "FALSE"
+      "B",
+      "E",
+      "D"
      ],
-     "a": 1,
-     "e": "النص: تأكل غداءها في المدرسة مع صديقاتها → خطأ."
+     "a": 2,
+     "e": "الحوار 4 يتحدث عن المطبخ والطبخ → الصورة D."
     },
     {
      "m": 1,
-     "n": 5,
-      "paperNumber": 5,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "Noor plays with her friends in the playground.",
+     "paperNumber": 5,
+     "q": "Dialogue 5 — Which place are they talking about?",
      "o": [
-      "TRUE",
-      "FALSE"
+      "E",
+      "B",
+      "F"
      ],
      "a": 0,
-     "e": "النص: تلعب مع صديقاتها في ساحة المدرسة → صح."
+     "e": "الحوار 5 يتحدث عن الحديقة والأزهار → الصورة E."
     }
    ]
   },
