@@ -391,7 +391,9 @@ window.PAPERS["g9-english-u2-t1"] = {
      "Last term, Mariam's class made a short film about how people communicate in their town. They talked to grandparents, who remembered sending news by letter, and to younger people, who use messaging apps every day.",
      "While they were editing the film, something went wrong. One of the interviews disappeared from the shared folder, and everybody thought it had been deleted. Mariam was searching the computer when she saw a message from Bilal. He had moved the recording to another folder to protect it from accidental changes, but he had forgotten to tell the team.",
      "Everyone laughed with relief. Still, the students had learned something: a good idea can cause confusion if nobody explains it. They agreed to write down every time a file is moved, and to listen carefully when someone has a worry.",
-     "The finished film was about more than technology. It showed that clear messages and careful listening matter in every generation."
+     "The finished film was about more than technology. It showed that clear messages and careful listening matter in every generation.",
+     "The class discussed the incident for a long time, and they agreed on three rules. First, when you move a file, write a short message to the group. Second, when something seems lost, ask before you blame. Third, when a person says that something is wrong, listen to the whole story before you answer. These rules sound simple, but the students discovered that they are not always easy to follow.",
+     "In my opinion, this is the real value of the project. The class began by studying communication in the town, and they finished by learning how to communicate with each other. Technology gave them the camera and the editing programme, but it could not give them patience or trust. Those came from the way they spoke to one another."
     ]
    },
    "items": [

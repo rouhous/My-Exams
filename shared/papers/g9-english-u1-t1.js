@@ -391,7 +391,9 @@ window.PAPERS["g9-english-u1-t1"] = {
      "When Aisha moved to a new school in Sohar, she was sure nobody would share her interests. She loved astronomy and spent most Friday evenings on the roof with a small telescope. Her desk partner, Salma, was very different: she was always drawing, and for the first week the two girls hardly spoke.",
      "Then their teacher announced a display for identity week. Aisha suggested a model of the solar system, and Salma immediately offered to design the posters. Two more classmates joined them. Hamad was happy to talk to visitors, while Noura preferred to organise the details quietly in the background.",
      "On the day, the display was a success. Visitors enjoyed the model, the posters were colourful and nothing was forgotten. Afterwards, Aisha said that she had been wrong about identity. \"I used to think it was where you come from and what you look like,\" she explained. \"Now I think it is also your values, your habits and the way you treat other people.\"",
-     "She still talks about astronomy all the time, but she has learned to listen first. It makes it much easier to understand other people, and Salma is now her best friend."
+     "She still talks about astronomy all the time, but she has learned to listen first. It makes it much easier to understand other people, and Salma is now her best friend.",
+     "Looking back, the project taught the class more than the subject of identity. The four students had very different habits: one loved astronomy, one loved drawing, one loved talking and one loved planning. Nobody was asked to change, and nobody was left out. That, the teacher explained, is what a good team looks like. A group works best when each person brings something different and when everybody listens.",
+     "In my opinion, this is the most useful lesson a school can teach. Students often believe that friendship depends on being the same, but the display showed the opposite."
     ]
    },
    "items": [

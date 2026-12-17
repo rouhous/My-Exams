@@ -391,7 +391,9 @@ window.PAPERS["g9-english-u3-t1"] = {
      "A group of students at a school in Nizwa is planning a smart garden. Sensors will measure the moisture in the soil, and a simple app will show the results on a phone. The students are going to test their first prototype next month.",
      "Their science teacher has given them some advice. A sensor cannot decide everything, she says. If the app reports that the soil is dry, the students should still look at the plants before they turn on the water. Some pupils are excited about using artificial intelligence in the garden, but others worry that a broken sensor could waste a lot of water.",
      "On Tuesday the group is meeting a local engineer to talk about these problems. Then, on Thursday, the school exhibition opens at nine o'clock, and they hope to show the garden to visitors. After that, they will collect opinions, improve the design and, if everything works, build a bigger garden.",
-     "\"Good inventions need clever technology and good human judgement,\" their teacher says."
+     "\"Good inventions need clever technology and good human judgement,\" their teacher says.",
+     "The teacher's advice is worth thinking about. A sensor is a machine, and a machine only measures what it was built to measure. It can tell the students that the soil is dry, but it cannot see that a plant is young, that the wind is strong, or that rain is coming in an hour. The pupils must combine the numbers on the phone with what their eyes and their experience tell them.",
+     "In my opinion, this is the right way to use new technology in a school. The smart garden is not a machine that replaces the gardener; it is a helper that gives the gardener better information."
     ]
    },
    "items": [
