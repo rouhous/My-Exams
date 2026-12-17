@@ -17,7 +17,7 @@ window.PAPERS["g10-english-u1-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
- "pages": 10,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -455,128 +455,37 @@ window.PAPERS["g10-english-u1-t1"] = {
    "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
    "text": {
     "body": [
-     "New media has changed the way young people communicate and find information. Teenagers can use phones, websites and social-media platforms to share ideas quickly. However, spending too much time online can affect study and sleep. Students should check reliable sources, protect their privacy and think carefully before posting."
+     "Yousuf lived in Sur, where his father sold fish in the morning market. When the school announced a radio club, Yousuf joined because he liked the idea of speaking to the whole building. The club had no studio, only a cupboard, one old microphone and four phones that the teacher brought from home. New media had changed the way the pupils communicated: a message about a football match reached every class in two minutes.",
+     "The first programmes were simple. The team read the school news, interviewed the cook and played music between lessons. Teenagers who had never spoken in class began to use websites and social-media platforms to share ideas quickly, and a girl who was too shy to raise her hand wrote three scripts in one week.",
+     "Then the trouble started. Yousuf's cousin sent a photograph of a broken bus and wrote that the school bus had crashed. The story was false, but it travelled faster than the truth. Parents telephoned the head teacher, and two families kept their children at home. The head teacher called the club and asked a hard question: who checks what you publish?",
+     "The pupils created three rules and wrote them on the studio wall. First, check reliable sources before you believe a story; a photograph is not proof. Second, protect your privacy and the privacy of others, and never publish a telephone number or a home address. Third, think carefully before posting, because a message that takes ten seconds to write can take a year to repair.",
+     "They also learned something about time. Yousuf had begun to keep his phone beside his pillow and to read messages until midnight. His marks in mathematics fell, and he was sleepy in the first lesson. Too much time online was affecting his study and his sleep. He started to leave the phone in the kitchen after ten o'clock.",
+     "By the end of the year the club had three thousand listeners inside the school and a waiting list of twenty pupils. Yousuf's advice to the new members is the advice of the whole team: new media is a powerful tool, so use it responsibly."
     ]
    }
   },
   {
    "title": "READING 2 (Items 11–20)",
    "items": [
-    {
-     "m": 1,
-     "q": "11. What can teenagers use to share ideas?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "phones"
-      }
-     ],
-     "paperNumber": 11
-    },
-    {
-     "m": 1,
-     "q": "12. What can too much time online affect?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "study and sleep"
-      }
-     ],
-     "paperNumber": 12
-    },
-    {
-     "m": 1,
-     "q": "13. What sort of information sources should students check?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "reliable sources"
-      }
-     ],
-     "paperNumber": 13
-    },
-    {
-     "m": 1,
-     "q": "14. What should students protect on the internet?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "privacy"
-      }
-     ],
-     "paperNumber": 14
-    },
-    {
-     "m": 1,
-     "q": "15. What should students do before posting?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "think carefully"
-      }
-     ],
-     "paperNumber": 15
-    },
-    {
-     "m": 1,
-     "q": "16. New media can help people communicate quickly.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 1,
-     "paperNumber": 16
-    },
-    {
-     "m": 1,
-     "q": "17. Too much screen time can never affect sleep.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 0,
-     "paperNumber": 17
-    },
-    {
-     "m": 1,
-     "q": "18. Students should check reliable sources.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 1,
-     "paperNumber": 18
-    },
-    {
-     "m": 1,
-     "q": "19. The passage says privacy is unimportant.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 0,
-     "paperNumber": 19
-    },
-    {
-     "m": 1,
-     "q": "20. Students should think before posting.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 1,
-     "paperNumber": 20
-    }
-   ],
+     {"m": 1, "q": "11. What do some teachers say phones do in class?", "lines": 2, "points": [{"m": 1, "t": "they distract pupils"}], "paperNumber": 11, "e": "النص: they distract pupils."},
+     {"m": 1, "q": "12. How much time do teenagers spend on their phones each day?", "lines": 2, "points": [{"m": 1, "t": "about four hours"}], "paperNumber": 12, "e": "النص: about four hours."},
+     {"m": 1, "q": "13. What can pupils photograph in a science lesson?", "lines": 2, "points": [{"m": 1, "t": "a plant"}], "paperNumber": 13, "e": "النص: a plant."},
+     {"m": 1, "q": "14. What can a map on a phone replace?", "lines": 2, "points": [{"m": 1, "t": "twenty paper maps"}], "paperNumber": 14, "e": "النص: twenty paper maps."},
+     {"m": 1, "q": "15. What do schools ask pupils to leave at the gate?", "lines": 2, "points": [{"m": 1, "t": "their phones"}], "paperNumber": 15, "e": "النص: their phones."},
+     {"m": 1, "q": "16. What does the writer recommend instead of a ban?", "lines": 2, "points": [{"m": 1, "t": "clear rules"}], "paperNumber": 16, "e": "النص: clear rules."},
+     {"m": 1, "q": "17. The writer says phones have no use in lessons.", "o": ["True", "False"], "a": 1, "paperNumber": 17, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "18. Some schools keep phones in numbered boxes.", "o": ["True", "False"], "a": 0, "paperNumber": 18, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "19. Parents never worry about their children's safety.", "o": ["True", "False"], "a": 1, "paperNumber": 19, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "20. The writer recommends a total ban on phones.", "o": ["True", "False"], "a": 1, "paperNumber": 20, "e": "النص يدعم ذلك."}
+    ],
    "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
    "text": {
     "body": [
-     "Read the text in READING 1 again. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER)."
+     "Almost every pupil in a secondary school now carries a phone, and almost every school argues about it. Some teachers say that phones distract pupils in class, that they damage concentration and that they make cheating easy. Other teachers answer that a phone is a small computer, a camera and a library, and that a school which forbids it prepares pupils for a world that no longer exists. In my opinion, a total ban is the wrong answer, but a school without clear rules is worse.",
+     "The first argument against phones is well known. A study of 1,200 pupils found that teenagers spend about four hours a day on their phones, and that the pupils who used them during lessons remembered less of what the teacher said. A phone that vibrates in a bag pulls attention away from the board even when the pupil does not answer it. In an examination room the same phone can carry answers into the hall.",
+     "However, a phone is also a tool. In a science lesson, pupils can use a phone to take photographs of a plant every day for a month, or to measure the time of a falling object. In a geography project, a map on a phone can replace twenty paper maps. A pupil who is ill at home can follow the lesson from bed. Used with a purpose, the same device that distracts can teach.",
+     "Some schools have found a middle way. At the gate, pupils leave their phones in a numbered box, and they collect them at the end of the day; in one school in Nizwa the boxes are used only during lessons and the phones return at break. Parents approve because they can still reach their children before and after school, and a parent who is worried about safety is not being unreasonable.",
+     "In my opinion, three rules would be enough. Phones should be silent and out of sight during a lesson unless the teacher asks for them. The school should publish a clear list of the lessons in which a phone is allowed and the reason for it. And every pupil should be taught, in a real lesson, how to check a source, protect a password and recognise a false message. A rule that pupils understand is a rule that they keep. Teachers need support too: a school that asks a teacher to plan a lesson with phones must give that teacher the time to prepare it properly."
     ]
    }
   },
