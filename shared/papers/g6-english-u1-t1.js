@@ -373,9 +373,9 @@ window.PAPERS["g6-english-u1-t1"] = {
    "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
    "text": {
     "body": [
-     "A — Every Friday, Hamad plays football with his team at the school pitch. After the match, the coach asks the players to drink water and rest. Hamad also helps the younger players with their boots.",
-     "B — Mariam collects sea shells from the beach near her house. She washes them and keeps them in a box. On rainy days, she draws pictures of the shells in her notebook.",
-     "C — Yousuf goes cycling with his cousins every Saturday morning. They ride along the coast road and stop at the harbour. Yousuf always wears a helmet and checks his brakes before he starts."
+     "A — Every Friday, Hamad plays football with his team at the school pitch. After the match, the coach asks the players to drink water and rest. Hamad also helps the younger players with their boots. He carries the water bottles to the changing room after every match.",
+     "B — Mariam collects sea shells from the beach near her house. She washes them carefully and keeps them in a small wooden box on her desk at home. On rainy days, she draws pictures of the shells in her notebook and writes their names.",
+     "C — Yousuf goes cycling with his cousins every Saturday morning. They ride along the coast road and stop at the harbour. Yousuf always wears a helmet and checks his brakes before he starts. He never rides in the dark or on the busy main road."
     ]
    },
    "items": [

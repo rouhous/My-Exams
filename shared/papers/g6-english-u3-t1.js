@@ -373,9 +373,9 @@ window.PAPERS["g6-english-u3-t1"] = {
    "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
    "text": {
     "body": [
-     "A — The new museum is near the bridge. It has a large hall with old coins, and a small room for children. On Sundays, families can join a free tour. Visitors must not touch the coins, but they can take photographs.",
-     "B — The harbour in our town is busy early in the morning. Fishermen bring their boats back at six o'clock and sell fresh fish. My mother buys fish there every Friday before school.",
-     "C — The park behind the hospital is a quiet place. Children play under the trees, and old men sit and talk on the benches. There is a small shop near the gate that sells water and ice cream."
+     "A — The new museum is near the bridge. It has a large hall with old coins, and a small room for children. On Sundays, families can join a free tour. Visitors must not touch the coins, but they can take photographs. A guide explains the history.",
+     "B — The harbour in our town is busy early in the morning. Fishermen bring their boats back at six o'clock in the morning and sell fresh fish. My mother buys fish there every Friday before school. The fish are very fresh, and the prices are good.",
+     "C — The park behind the hospital is a quiet place. Children play under the trees, and old men sit and talk on the benches. There is a small shop near the gate that sells water and ice cream. Families often bring a small picnic and stay for an hour."
     ]
    },
    "items": [

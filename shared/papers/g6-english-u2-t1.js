@@ -373,9 +373,9 @@ window.PAPERS["g6-english-u2-t1"] = {
    "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
    "text": {
     "body": [
-     "A — Our class made a video for the school assembly. We used a tablet to record the songs and a microphone to record the voices. Then we edited the video on the computer and showed it to the other classes.",
-     "B — The school library has new e-readers. Students can borrow one for a week and read many stories on it. The librarian shows every student how to change the page and how to make the letters bigger.",
-     "C — My brother fixed my old radio. He opened it, cleaned the buttons with a small brush and put in new batteries. Now it works well, and I listen to the news with my grandfather every morning."
+     "A — Our class made a video for the school assembly. We used a tablet to record the songs and a microphone to record the voices. Then we edited the video on the computer and showed it to the other classes. Our teacher said the sound was very clear.",
+     "B — The school library has new e-readers. Students can borrow one for a week and read many stories on it. The librarian shows every student how to change the page and how to make the letters bigger. Students must return the e-reader before the end of the week.",
+     "C — My brother fixed my old radio. He opened it, cleaned the buttons with a small brush and put in new batteries. Now it works well, and I listen to the news with my grandfather every morning. He says it is easy to fix small things at home."
     ]
    },
    "items": [
