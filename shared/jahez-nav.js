@@ -53,7 +53,10 @@
       if (!bk || !top || top.querySelector('.jz-back')) return;
       const b = document.createElement('a'); b.className = 'jz-back'; b.href = root + bk; b.textContent = '‹ رجوع';
       b.style.cssText = 'margin-inline-start:auto;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap';
-      b.addEventListener('click', e => { if (history.length > 1) { e.preventDefault(); history.back(); } });
+      /* الرجوع يتبع href نفسه (الصفحة الأب المنطقية من data-back) بلا أي اعتراض:
+         لا history.back() ولا preventDefault — في المتصفح قد يكون السجل فارغًا
+         أو على about:blank، فيبدو الزر ميتًا لو اعتمدنا عليه. */
+      b.setAttribute('data-jz-parent', bk);
       top.appendChild(b);
     };
     addBack();
