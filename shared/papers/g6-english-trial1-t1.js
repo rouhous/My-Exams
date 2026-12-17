@@ -20,7 +20,7 @@ window.PAPERS['g6-english-trial1-t1'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "revision": 2,
@@ -373,90 +373,78 @@ window.PAPERS['g6-english-trial1-t1'] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the five short texts. Match each text with the correct picture. For each text, shade in the bubble under the correct option. One picture does not match any text.",
-   "items": [
-    {
-     "m": 1,
-     "paperNumber": 1,
-     "q": "Fahad rides his bicycle to school every morning. He puts his books in the basket in front of him.",
-     "f": "shared/ill/g6-english-trial1-t1-r1pics6-3d.webp",
-     "fc": "Pictures A – F",
-     "imgWidth": 720,
-     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 2,
-     "e": "الدراجة → الصورة C."
-    },
-    {
-     "m": 1,
-     "paperNumber": 2,
-     "q": "Every afternoon, Mariam waters the small plants in her garden. She likes the red flowers near the wall.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 4,
-     "e": "سقي النباتات → الصورة E."
-    },
-    {
-     "m": 1,
-     "paperNumber": 3,
-     "q": "On Friday, Ahmed and his family sat under a tree in the park and ate rice, fruit and cake together.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 5,
-     "e": "نزهة العائلة تحت الشجرة → الصورة F."
-    },
-    {
-     "m": 1,
-     "paperNumber": 4,
-     "q": "Nasser holds a long string and runs in the wind. His kite goes up into the blue sky.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 0,
-     "e": "الطائرة الورقية → الصورة A."
-    },
-    {
-     "m": 1,
-     "paperNumber": 5,
-     "q": "Salim and his grandfather sit at a small table. They move the white and black pieces and think a lot.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 3,
-     "e": "الشطرنج → الصورة D. الصورة B (موقف الحافلة) لا يطابقها أي نص."
-    }
-   ]
+ "title": "READING 1 (Items 1–5)",
+ "instruction": "Read the three short texts A, B and C. Match each statement with the correct text. For each item, shade in the bubble under A, B or C.",
+ "text": {
+  "body": [
+   "A — Fahad rides his bicycle to school every morning and puts his books in the basket in front of him. After school, Nasser holds a long string and runs in the wind until his kite goes up into the blue sky. Both boys love playing outside with their friends.",
+   "B — Every afternoon, Mariam waters the small plants in her garden because she likes the red flowers near the wall. On Friday, Ahmed and his family sat under a tree in the park and ate rice, fruit and cake together. Mariam and Ahmed both enjoy quiet days with their families.",
+   "C — Salim and his grandfather sit at a small table every evening. They move the white and black pieces and think a lot before they move a piece. Salim is learning to play chess well, and he says the game is quiet but very exciting for him."
+  ]
+ },
+ "items": [
+  {
+   "m": 1,
+   "paperNumber": 1,
+   "q": "Which text mentions a game with white and black pieces?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 2,
+   "e": "النص C: «the white and black pieces» = الشطرنج."
   },
+  {
+   "m": 1,
+   "paperNumber": 2,
+   "q": "Which text is about a family meal in the park?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 1,
+   "e": "النص B: «under a tree in the park and ate rice, fruit and cake»."
+  },
+  {
+   "m": 1,
+   "paperNumber": 3,
+   "q": "Which text mentions a bicycle?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 0,
+   "e": "النص A: «rides his bicycle to school»."
+  },
+  {
+   "m": 1,
+   "paperNumber": 4,
+   "q": "Which text mentions red flowers?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 1,
+   "e": "النص B: «the red flowers near the wall»."
+  },
+  {
+   "m": 1,
+   "paperNumber": 5,
+   "q": "Which text is about a toy that flies in the wind?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 0,
+   "e": "النص A: «his kite goes up into the blue sky»."
+  }
+ ]
+},
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the email. Then for each statement shade in the bubble under TRUE or FALSE.",
