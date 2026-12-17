@@ -182,8 +182,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "start"
           ],
           "a": 2,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "Past simple for a finished action: started."
+    },
         {
           "m": 1,
           "q": "",
@@ -194,8 +195,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "have examined"
           ],
           "a": 1,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "Past continuous after «while»: were examining."
+    },
         {
           "m": 1,
           "q": "",
@@ -206,8 +208,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "discover"
           ],
           "a": 0,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "Past simple: discovered."
+    },
         {
           "m": 1,
           "q": "",
@@ -218,8 +221,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "worked"
           ],
           "a": 3,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "Past simple: worked."
+    },
         {
           "m": 1,
           "q": "",
@@ -230,8 +234,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "ask"
           ],
           "a": 2,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "Past simple: asked."
+    },
         {
           "m": 1,
           "q": "",
@@ -242,8 +247,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "records"
           ],
           "a": 1,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Past continuous for an action interrupted by the bell: was recording."
+    },
         {
           "m": 1,
           "q": "",
@@ -254,8 +260,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "edits"
           ],
           "a": 0,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "Past simple: edited."
+    },
         {
           "m": 1,
           "q": "",
@@ -266,8 +273,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "checked"
           ],
           "a": 3,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "Past simple: checked."
+    },
         {
           "m": 1,
           "q": "",
@@ -278,8 +286,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "brings"
           ],
           "a": 2,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "The past simple of bring is brought."
+    },
         {
           "m": 1,
           "q": "",
@@ -290,8 +299,9 @@ window.PAPERS["g9-english-trial-b"] = {
             "building"
           ],
           "a": 1,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "After «to» use the base verb: to build."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {

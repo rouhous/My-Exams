@@ -176,8 +176,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "will open"
           ],
           "a": 3,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "«Next year» takes will + base verb: will open."
+    },
         {
           "m": 1,
           "q": "",
@@ -188,8 +189,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "built last year"
           ],
           "a": 2,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "«going to» expresses a plan: are going to build."
+    },
         {
           "m": 1,
           "q": "",
@@ -200,8 +202,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "invitation"
           ],
           "a": 1,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "A «sensor» is a device that detects dry soil."
+    },
         {
           "m": 1,
           "q": "",
@@ -212,8 +215,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "being"
           ],
           "a": 0,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "Future with will + be: the invention will be useful."
+    },
         {
           "m": 1,
           "q": "",
@@ -224,8 +228,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "must"
           ],
           "a": 3,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "After «must» use the base verb, never «must to»."
+    },
         {
           "m": 1,
           "q": "",
@@ -236,8 +241,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "don't work"
           ],
           "a": 2,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Present simple negative with a singular subject: doesn't work."
+    },
         {
           "m": 1,
           "q": "",
@@ -248,8 +254,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "wasn't"
           ],
           "a": 1,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "The future negative is won't + base verb."
+    },
         {
           "m": 1,
           "q": "",
@@ -260,8 +267,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "noisy"
           ],
           "a": 0,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "«renewable» energy can be replaced naturally."
+    },
         {
           "m": 1,
           "q": "",
@@ -272,8 +280,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "can"
           ],
           "a": 3,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "After «can» use the base verb, never «can to»."
+    },
         {
           "m": 1,
           "q": "",
@@ -284,8 +293,9 @@ window.PAPERS["g9-english-trial-d"] = {
             "explored yesterday"
           ],
           "a": 2,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "After «can» use the base verb: can explore."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {

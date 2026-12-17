@@ -182,8 +182,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "organised"
           ],
           "a": 3,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "Past simple: organised."
+    },
         {
           "m": 1,
           "q": "",
@@ -194,8 +195,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "builds"
           ],
           "a": 2,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "The past simple of build is built."
+    },
         {
           "m": 1,
           "q": "",
@@ -206,8 +208,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "explained"
           ],
           "a": 3,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "Past simple: explained."
+    },
         {
           "m": 1,
           "q": "",
@@ -218,8 +221,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "rather"
           ],
           "a": 0,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "«whether» introduces a yes/no question in reported speech."
+    },
         {
           "m": 1,
           "q": "",
@@ -230,8 +234,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "tests"
           ],
           "a": 1,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "After «need» use a noun: careful testing."
+    },
         {
           "m": 1,
           "q": "",
@@ -242,8 +247,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "conducts"
           ],
           "a": 2,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Past simple: conducted."
+    },
         {
           "m": 1,
           "q": "",
@@ -254,8 +260,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "better"
           ],
           "a": 3,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "The comparative of good is better."
+    },
         {
           "m": 1,
           "q": "",
@@ -266,8 +273,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "delightful"
           ],
           "a": 0,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "Adjective after «were»: delighted."
+    },
         {
           "m": 1,
           "q": "",
@@ -278,8 +286,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "planning"
           ],
           "a": 1,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "After «need to» use the base verb: plan."
+    },
         {
           "m": 1,
           "q": "",
@@ -290,8 +299,9 @@ window.PAPERS["g9-english-trial-g"] = {
             "hosts"
           ],
           "a": 2,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "After «to» use the base verb: to host."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {

@@ -182,8 +182,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "has"
           ],
           "a": 3,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "Present simple with «everyone» (singular) takes has."
+    },
         {
           "m": 1,
           "q": "",
@@ -194,8 +195,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "sharing"
           ],
           "a": 2,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "Present simple with «Huda» takes -s: shares."
+    },
         {
           "m": 1,
           "q": "",
@@ -206,8 +208,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "is making"
           ],
           "a": 3,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "The words «today» and «at the moment» show an action now: is making."
+    },
         {
           "m": 1,
           "q": "",
@@ -218,8 +221,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "is"
           ],
           "a": 0,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "The plural subject «we» takes are."
+    },
         {
           "m": 1,
           "q": "",
@@ -230,8 +234,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "confidently"
           ],
           "a": 1,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "After «is very» use an adjective: confident."
+    },
         {
           "m": 1,
           "q": "",
@@ -242,8 +247,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "explained"
           ],
           "a": 2,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Present simple with «she» takes -s: explains."
+    },
         {
           "m": 1,
           "q": "",
@@ -254,8 +260,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "judges"
           ],
           "a": 3,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "Present simple with «she» takes -s: judges."
+    },
         {
           "m": 1,
           "q": "",
@@ -266,8 +273,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "asked"
           ],
           "a": 0,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "Present continuous for an action happening now: are asking."
+    },
         {
           "m": 1,
           "q": "",
@@ -278,8 +286,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "brought"
           ],
           "a": 1,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "After «to» use the base verb: to bring."
+    },
         {
           "m": 1,
           "q": "",
@@ -290,8 +299,9 @@ window.PAPERS["g9-english-trial-e"] = {
             "developed"
           ],
           "a": 2,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "After «to» use the base verb: to develop."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {
