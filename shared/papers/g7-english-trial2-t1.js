@@ -16,7 +16,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "coverRows": [
@@ -57,11 +57,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
    "branches": [
     {
      "label": "R1",
-     "max": 4
+     "max": 5
     },
     {
      "label": "R2",
-     "max": 6
+     "max": 5
     }
    ],
    "total": 10
@@ -84,74 +84,73 @@ window.PAPERS["g7-english-trial2-t1"] = {
  "sections": [
   {
    "title": "LISTENING 1 (Items 1–5)",
-   "instruction": "You are going to hear five people talking about the places they visited in their town. Listen, and for each item choose the correct place. Your teacher will read the text to you twice.",
+   "instruction": "You are going to hear five short dialogues. For each dialogue, choose the correct picture. Shade in the bubble under the correct letter.",
    "items": [
     {
      "m": 1,
      "paperNumber": 1,
-     "q": "Where did the first speaker go?",
+     "q": "Dialogue 1 — Where are they?",
+     "f": "shared/ill/g7-english-trial2-t1-l1pics-3d.png",
+     "fc": "Pictures A – F",
+     "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
-      "the library",
-      "the supermarket",
-      "the airport"
+      "B",
+      "A",
+      "F"
      ],
-     "a": 0,
-     "e": "التسجيل: استعار كتابين عن الحيوانات، والموظفة عند المكتب ساعدته في إيجادهما → المكتبة."
+     "a": 1,
+     "e": "الحوار 1 يدور في المكتبة → الصورة A."
     },
     {
      "m": 1,
      "paperNumber": 2,
-     "q": "Where did the second speaker go?",
+     "q": "Dialogue 2 — Where are they?",
      "o": [
-      "the hospital",
-      "the supermarket",
-      "the mosque"
+      "B",
+      "D",
+      "E"
      ],
-     "a": 1,
-     "e": "التسجيل: اشتروا أرزًا وحليبًا وفاكهة، وأمها دفعت، وحملت الأكياس الثقيلة → السوق/الجمعية."
+     "a": 0,
+     "e": "الحوار 2 يدور في الجمعية → الصورة B."
     },
     {
      "m": 1,
      "paperNumber": 3,
-     "q": "Where did the third speaker go?",
+     "q": "Dialogue 3 — Where are they?",
      "o": [
-      "the mosque",
-      "the library",
-      "the airport"
+      "C",
+      "A",
+      "F"
      ],
-     "a": 2,
-     "e": "التسجيل: عمّه وصل من الهند، وانتظروه عند النافذة الزجاجية الكبيرة → المطار."
+     "a": 0,
+     "e": "الحوار 3 يدور في المطار → الصورة C."
     },
     {
      "m": 1,
      "paperNumber": 4,
-     "q": "Where did the fourth speaker go?",
+     "q": "Dialogue 4 — Where are they?",
      "o": [
-      "the hospital",
-      "the supermarket",
-      "the airport"
+      "E",
+      "D",
+      "B"
      ],
-     "a": 0,
-     "e": "التسجيل: كان يؤلمه ضرسه، فأخذه أبوه ليرى الطبيب هناك → المستشفى."
+     "a": 1,
+     "e": "الحوار 4 يدور في المستشفى → الصورة D."
     },
     {
      "m": 1,
      "paperNumber": 5,
-     "q": "Where did the fifth speaker go?",
+     "q": "Dialogue 5 — Where are they?",
      "o": [
-      "the library",
-      "the mosque",
-      "the petrol station"
+      "C",
+      "E",
+      "F"
      ],
      "a": 1,
-     "e": "التسجيل: يوم الجمعة صلّوا هناك مع الجد، ثم زاروا مزرعته → المسجد."
+     "e": "الحوار 5 يدور في المسجد → الصورة E."
     }
-   ],
-   "audio": {
-    "src": "shared/audio/past/g7-english-trial2-t1-listening1.mp3",
-    "label": "تسجيل الاستماع ١",
-    "note": "هذا التسجيل بصوتنا نحن، قراءة لنصّ استماع كتبناه لهذا الاختبار التجريبي، وليس تسجيل الوزارة."
-   }
+   ]
   },
   {
    "title": "LISTENING 2 (Items 6–10)",
@@ -361,32 +360,23 @@ window.PAPERS["g7-english-trial2-t1"] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–4)",
-   "instruction": "Match the texts with the places A – F in the pictures. For each text, choose the correct place.",
+   "title": "READING 1 (Items 1–5)",
+   "instruction": "Read the five short texts. Match each text with the correct text A – F in the second column. For each text, shade in the bubble under the correct letter. One text does not match any excerpt.",
+   "text": {
+    "body": [
+     "A  This is the town library. You can borrow books here for two weeks, and the woman at the desk helps you to find what you want.",
+     "B  This is the supermarket. Families buy rice, milk, fruit and juice here, and they pay at the till near the door.",
+     "C  This is the airport. Travellers arrive from other countries, and families wait for them near the big glass doors.",
+     "D  This is the hospital. Doctors and nurses work here day and night, and they give people medicine.",
+     "E  This is the mosque. People pray here together, and on Friday the garden is full of families.",
+     "F  This is the petrol station. Cars stop here to take petrol and water before a long journey."
+    ]
+   },
    "items": [
     {
+     "m": 1,
      "paperNumber": 1,
-     "m": 1,
-     "q": "My father drove us there early in the morning because our uncle arrived from India. We waited near the big glass doors, and then we carried his heavy bags to the car.",
-     "f": "shared/ill/g7-english-trial2-t1-r1pics-3d.png",
-     "fc": "Pictures A – F",
-     "imgWidth": 720,
-     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 3,
-     "e": "وصول عمّ من الهند وحمل الحقائب → المطار (D)."
-    },
-    {
-     "paperNumber": 2,
-     "m": 1,
-     "q": "On Friday my mother took me there because my tooth hurt. The doctor looked at my tooth and gave me some medicine to take at home.",
+     "q": "My uncle arrived from India in the morning. We waited near the big glass doors and carried his heavy bags to the car.",
      "o": [
       "A",
       "B",
@@ -396,12 +386,12 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "F"
      ],
      "a": 2,
-     "e": "ألم في السن وطبيب ودواء → المستشفى (C)."
+     "e": "وصول العم من الهند عند الأبواب الزجاجية → المطار، النص C."
     },
     {
-     "paperNumber": 3,
      "m": 1,
-     "q": "We went there in the evening to see the sea. The children played with the sand, and we all bought ice cream from a small shop.",
+     "paperNumber": 2,
+     "q": "On Friday we prayed with our grandfather, then we visited his farm and ate lunch together.",
      "o": [
       "A",
       "B",
@@ -411,12 +401,27 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "F"
      ],
      "a": 4,
-     "e": "البحر والرمل والمثلجات → الشاطئ (E)."
+     "e": "الصلاة مع الجد يوم الجمعة → المسجد، النص E."
     },
     {
-     "paperNumber": 4,
      "m": 1,
-     "q": "I took my book back and found two more books about animals. The woman at the desk helped me to choose them, and I took them home for two weeks.",
+     "paperNumber": 3,
+     "q": "My tooth hurt, so my father took me there. The doctor looked at it and gave me medicine for one week.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 3,
+     "e": "ألم السن والطبيب والدواء → المستشفى، النص D."
+    },
+    {
+     "m": 1,
+     "paperNumber": 4,
+     "q": "I took my book back and found two more about animals. The woman at the desk helped me to choose them.",
      "o": [
       "A",
       "B",
@@ -426,12 +431,27 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "F"
      ],
      "a": 0,
-     "e": "إعادة كتاب واستعارة كتابين → المكتبة (A)."
+     "e": "إعادة كتاب واستعارة كتب → المكتبة، النص A."
+    },
+    {
+     "m": 1,
+     "paperNumber": 5,
+     "q": "We bought rice, milk and fruit, and my mother paid at the till near the door.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 1,
+     "e": "شراء الأرز والحليب والدفع عند الصندوق → الجمعية، النص B."
     }
    ]
   },
   {
-   "title": "READING 2 (Items 5–10)",
+   "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Answer the questions in the spaces provided.",
    "text": {
     "body": [
@@ -445,7 +465,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
    "items": [
     {
      "m": 1,
-     "paperNumber": 5,
+     "paperNumber": 6,
      "q": "What is the name of the project?",
      "lines": 2,
      "points": [
@@ -458,7 +478,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 6,
+     "paperNumber": 7,
      "q": "Why did the students start the project?",
      "lines": 2,
      "points": [
@@ -471,7 +491,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 7,
+     "paperNumber": 8,
      "q": "Where did every class put the box?",
      "lines": 2,
      "points": [
@@ -484,7 +504,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 8,
+     "paperNumber": 9,
      "q": "How often did the students take the boxes to the store room?",
      "lines": 2,
      "points": [
@@ -497,7 +517,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 9,
+     "paperNumber": 10,
      "q": "What was the money from the paper and plastic used for?",
      "lines": 2,
      "points": [
@@ -508,19 +528,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
      ],
      "e": "الإجابة النموذجية: to buy new books for the library."
     },
-    {
-     "m": 1,
-     "paperNumber": 10,
-     "q": "What did Mr Said teach the students?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "How to make small boxes from old paper."
-      }
-     ],
-     "e": "الإجابة النموذجية: How to make small boxes from old paper.."
-    }
+
    ]
   },
   {
