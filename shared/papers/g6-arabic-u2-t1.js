@@ -15,7 +15,7 @@ window.PAPERS["g6-arabic-u2-t1"] = {
  "totalMarks": 15,
  "timeMinutes": 45,
  "timeAr": "حصة دراسية واحدة",
- "pages": 3,
+ "pages": 4,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول (٧ درجات)",

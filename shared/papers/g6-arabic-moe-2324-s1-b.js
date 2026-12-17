@@ -18,7 +18,7 @@ window.PAPERS['g6-arabic-moe-2324-s1-b'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
-  "pages": 6,
+  "pages": 7,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية (١٠ درجات)",

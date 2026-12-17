@@ -17,7 +17,7 @@ window.PAPERS["g6-maths-moe-2425-s1"] = {
  "year": "٢٠٢٤/٢٠٢٥",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
- "totalMarks": 40,
+ "totalMarks": 40, "pages": 12,
   pages: 13,
  "sections": [
   {

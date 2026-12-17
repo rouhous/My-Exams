@@ -17,7 +17,7 @@ window.PAPERS['g6-islamic-moe-2324-s2-b'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
-  "pages": 6,
+  "pages": 8,
  "sections": [
   {
    "title": "السؤال الأول",

@@ -18,7 +18,7 @@ window.PAPERS["g6-science-t2-u5"] = {
  "totalMarks": 15,
  "timeMinutes": 45,
  "timeAr": "خمس وأربعون دقيقة",
- "pages": 4,
+ "pages": 5,
  "sections": [
   {
    "title": "الأسئلة ١ – ٥",

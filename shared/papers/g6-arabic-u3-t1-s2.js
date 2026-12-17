@@ -15,7 +15,7 @@ window.PAPERS["g6-arabic-u3-t1-s2"] = {
  "totalMarks": 15,
  "timeMinutes": 45,
  "timeAr": "حصة دراسية واحدة",
- "pages": 3,
+ "pages": 4,
  "sections": [
   {
    "title": "أولًا: النصوص الأدبية: السؤال الأول (٤ درجات)",

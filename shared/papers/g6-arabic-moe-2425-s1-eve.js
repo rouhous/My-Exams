@@ -17,7 +17,7 @@ window.PAPERS["g6-arabic-moe-2425-s1-eve"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 6,
+ "pages": 8,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول (١٠ درجات)",

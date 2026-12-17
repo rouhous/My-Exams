@@ -19,7 +19,7 @@ window.PAPERS["g6-islamic-moe-2526-s1-r1"] = {
  "totalMarks": 40,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 6,
+ "pages": 8,
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sections": [
   {

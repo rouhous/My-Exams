@@ -18,7 +18,7 @@ window.PAPERS["g6-math-t2-u2"] = {
  "totalMarks": 10,
  "timeMinutes": 40,
  "timeAr": "أربعون دقيقة",
- "pages": 3,
+ "pages": 4,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",

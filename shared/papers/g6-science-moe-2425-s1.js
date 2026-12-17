@@ -18,7 +18,7 @@ window.PAPERS["g6-science-moe-2425-s1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
-  "pages": 9,
+  "pages": 12,
  "sections": [
   {
    "title": "الأسئلة ١ – ٢ (الوحدة الأولى: جسم الإنسان)",
