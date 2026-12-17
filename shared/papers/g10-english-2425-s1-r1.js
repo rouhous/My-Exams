@@ -18,7 +18,7 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g10-2425-s1-275fdcbb.pdf",
@@ -340,7 +340,7 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
      "In short, AI is an amazing resource for learning English! It makes practice more interactive and fun. I'm thinking of doing a presentation to my class next week about this topic. Let me know if you want to join me! We could motivate each other and exchange our experiences.",
      "Looking forward to hearing from you soon!",
      "Best regards,",
-     "Ali"
+     "Best wishes,","Ali"
     ]
    },
    "items": [
@@ -470,7 +470,7 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
      "However, the transition to digital magazine has not been easy. Many print magazines have experienced a decline in sales. As a result, some magazines have had to close down, and others have printed fewer copies. For the magazines that are still printed, they focus on high-quality content that is different from what you can find online. Specialised print magazines that target young audiences, focusing on hobbies, lifestyle, or professional interests, have remained popular.",
      "Despite these challenges, print magazines offer some advantages over other forms of media. They provide detailed articles which can be more reliable than quick online articles. Many readers also appreciate the physical experience of flipping pages through a print magazine which cannot be found in digital forms.",
      "In terms of advertising, magazines still hold value. Advertisements in print magazines are often seen as more valuable compared to online advertisements. Additionally, magazine readers tend to spend more time reading and engaging with the content, which means they are more likely to see and respond to advertisements.",
-     "In conclusion, even though magazines have faced challenges in the digital age, they are still important. Both print and digital magazines have their own unique benefits, and readers continue to enjoy them for various reasons. As technology continues to develop, magazines will likely adapt further, offering new ways to engage and inform their audiences."
+     "In conclusion, even though magazines have faced challenges in the digital age, they are still important. Both print and digital magazines have their own unique benefits, and readers continue to enjoy them for various reasons. As technology continues to develop, magazines will likely adapt further in the future, offering new ways to engage and inform their audiences."
     ]
    },
    "items": [
