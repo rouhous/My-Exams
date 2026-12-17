@@ -274,7 +274,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-     "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps new students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas, while others enjoy working with classmates on shared (4) _____. Students who need advice can contact an academic (5) _____ at any time. Applicants should also visit the campus in person if this is possible."
+     "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps new students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas in the library, while others enjoy working with classmates on shared (4) _____. Students who need advice can contact an academic (5) _____ at any time. Applicants should also visit the campus in person before the deadline if this is possible."
     ]
       }
     },
@@ -335,7 +335,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Huda: I (1) _____ the university website when you called me.\nSalim: (2) _____ you visited the campus yet?\nHuda: Not yet, but I (3) _____ the open day next week.\nSalim: You (4) _____ check the entry requirements carefully.\nHuda: If I find more information, I (5) _____ my comparison table before the deadline."
+          "Huda: I (1) _____ the university website on my laptop when you called me.\nSalim: (2) _____ you visited the main campus yet?\nHuda: Not yet, but I (3) _____ the open day with my cousin next week.\nSalim: You (4) _____ check the entry requirements and the deadlines carefully.\nHuda: If I find more information, I (5) _____ my comparison table before the deadline."
         ]
       }
     },

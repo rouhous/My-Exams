@@ -274,7 +274,7 @@ window.PAPERS["g12-english-trial-core-u3"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-     "Planning a tourism and hospitality event requires accurate information. The (1) _____ describes the arrangements and explains when guests may arrive. A friendly (2) _____ should listen carefully and answer questions politely. Staff must check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for guests to find their way. A respectful attitude improves the overall guest (5) _____. Event planners should keep a written record of every booking and of every change that guests request during the week."
+     "Planning a tourism and hospitality event requires accurate information. The (1) _____ describes the arrangements and explains when guests may arrive. A friendly (2) _____ should listen carefully and answer questions politely. Staff must check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for guests to find their way. A calm and respectful attitude improves the overall guest (5) _____. Event planners should keep a written record of every booking and of every change that guests request during the week, including late changes."
     ]
       }
     },
@@ -335,7 +335,7 @@ window.PAPERS["g12-english-trial-core-u3"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Maha: I (1) _____ about the new hotel when you phoned me yesterday.\nSalim: (2) _____ you checked the official details yet?\nMaha: Yes. The supervisor (3) _____ the document carefully this morning.\nSalim: You (4) _____ tell visitors about any correction as soon as possible.\nMaha: If another mistake appears, I (5) _____ it to the organisers immediately."
+          "Maha: I (1) _____ about the new hotel in the office when you phoned me yesterday.\nSalim: (2) _____ you checked the official details on the website yet?\nMaha: Yes. The supervisor (3) _____ the document carefully this morning before the meeting.\nSalim: You (4) _____ tell visitors about any correction as soon as possible.\nMaha: If another mistake appears, I (5) _____ it to the organisers immediately."
         ]
       }
     },

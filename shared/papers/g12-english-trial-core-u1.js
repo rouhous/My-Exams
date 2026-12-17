@@ -274,7 +274,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Buying something at a discount can feel exciting, but customers should read the full (1) _____ before they pay. A colourful (2) _____ may attract attention without explaining every condition. Shoppers should compare the final price, ask about the product's (3) _____ and keep the (4) _____ as proof of payment. If an item is faulty, a clear return (5) _____ helps both the customer and the seller. Responsible shopping is about avoiding waste as well as finding the lowest price."
+          "Buying something at a discount can feel exciting, but customers should read the full (1) _____ before they pay. A colourful (2) _____ may attract attention without explaining every condition on the label. Shoppers should compare the final price, ask about the product's (3) _____ and keep the (4) _____ as proof of payment. If an item is faulty, a clear return (5) _____ helps both the customer and the seller. Responsible shopping is about avoiding waste and planning carefully, as well as finding the lowest price."
         ]
       }
     },

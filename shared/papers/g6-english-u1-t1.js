@@ -446,7 +446,7 @@ window.PAPERS["g6-english-u1-t1"] = {
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
     "body": [
-     "From: hamad@school.example\nTo: salim@school.example\nSubject: Our new free-time club\n\nDear Salim,\nLast Thursday I joined the free-time club at our school. We meet in the activity room every Thursday after lessons. First, the teacher showed us how to make a kite with paper and thin wood. Then we flew our kites on the school field. My kite went very high, but it fell on the roof of the library. A guard helped me get it back. Next week we will make paper boats and test them in a small pool. The club finishes at four o'clock, so I can still do my homework at home. Please ask your father if you can come with me next Thursday.\nBest wishes,\nHamad"
+     "From: hamad@school.example\nTo: salim@school.example\nSubject: Our new free-time club\n\nDear Salim,\nLast Thursday I joined the free-time club at our school. We meet in the activity room every Thursday after lessons. First, the teacher showed us how to make a kite with paper and thin wood. Then we flew our kites on the school field near the gate. My kite went very high, but it fell on the roof of the library. A kind guard helped me get it back from the roof. Next week we will make paper boats and test them in a small pool. The club finishes at four o'clock, so I can still do my homework at home before dinner. Please ask your father if you can come with me next Thursday after school.\nBest wishes,\nHamad"
     ]
    },
    "items": [

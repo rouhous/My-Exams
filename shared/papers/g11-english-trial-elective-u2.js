@@ -573,7 +573,7 @@ window.PAPERS["g11-english-trial-elective-u2"] = {
         {
           "m": 10,
           "paperNumber": 0,
-          "q": "Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help. Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a practical workshop on memory strategies and managing exam worries. Explain its aims, two activities, how students could give feedback and why it would benefit the school. • Informal email: Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help. Your writing should be clear and well organised.",
+          "q": "Choose ONE of the following tasks:\n• Formal email: Write a formal email to your school principal proposing a practical workshop on memory strategies and managing exam worries. Explain its aims, two activities, how students could give feedback and why it would benefit the school. • Informal email: Your friend emails you: 'I get nervous before exams and I forget what I have studied. Can you help?' Write a reply email of at least 100 words. Suggest two memory strategies, explain how to manage worries before exams and say why these ideas help. Your writing should be clear and well organised.",
           "lines": 18,
           "points": [
             {

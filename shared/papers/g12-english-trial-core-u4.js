@@ -335,7 +335,7 @@ window.PAPERS["g12-english-trial-core-u4"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Ali: I (1) _____ for the airport bus when you sent me the message.\nSara: (2) _____ the flight been delayed again?\nAli: Yes. We (3) _____ at the gate for two hours now.\nSara: The airline said that passengers (4) _____ to the hotel by coach.\nAli: If the delay lasts any longer, I (5) _____ the booking."
+          "Ali: I (1) _____ for the airport bus when you sent me the message this morning.\nSara: (2) _____ the flight to Muscat been delayed again?\nAli: Yes. We (3) _____ at the gate for two hours now, and nobody has told us anything.\nSara: The airline said that passengers (4) _____ to the hotel by coach.\nAli: If the delay lasts any longer, I (5) _____ the booking."
         ]
       }
     },

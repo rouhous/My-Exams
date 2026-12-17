@@ -446,7 +446,7 @@ window.PAPERS["g6-english-u2-t1"] = {
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
     "body": [
-     "From: mariam@school.example\nTo: fatma@school.example\nSubject: Our class project\n\nDear Fatma,\nLast week our teacher asked us to make a short video about saving water. My group met in the computer room on Sunday and Monday. We wrote a plan on paper first, and then we recorded three short scenes with a tablet. The sound was not clear at first because the window was open. We closed the window and recorded the scenes again. On Wednesday we showed the video to our class, and the teacher said it was useful. Next week we will put the video on the school website. I can send you the link when it is ready.\nBest wishes,\nMariam"
+     "From: mariam@school.example\nTo: fatma@school.example\nSubject: Our class project\n\nDear Fatma,\nLast week our teacher asked us to make a short video about saving water. My group met in the computer room on Sunday and Monday. We wrote a plan on paper first, and then we recorded three short scenes with a tablet in the school garden. The sound was not clear at first because the window was open and the room was noisy. We closed the window and recorded the scenes again. On Wednesday we showed the video to our class, and the teacher said it was useful and asked us to share it. Next week we will put the video on the school website. I can send you the link when it is ready next week.\nBest wishes,\nMariam"
     ]
    },
    "items": [

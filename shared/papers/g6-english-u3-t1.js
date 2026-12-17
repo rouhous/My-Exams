@@ -446,7 +446,7 @@ window.PAPERS["g6-english-u3-t1"] = {
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
     "body": [
-     "From: salim@school.example\nTo: hamad@school.example\nSubject: Our visit to the fort\n\nDear Hamad,\nOn Sunday our class visited the old fort in Nizwa. We left school at seven in the morning and arrived after one hour. A guide met us at the gate and showed us the big walls and the old rooms. He told us that soldiers lived in the fort many years ago. Then we climbed to the top of the tower. From there we could see the market and the mountains. My friend dropped his cap on the stairs, and a guard found it for him. We ate our lunch under the trees and returned to school in the afternoon.\nBest wishes,\nSalim"
+     "From: salim@school.example\nTo: hamad@school.example\nSubject: Our visit to the fort\n\nDear Hamad,\nOn Sunday our class visited the old fort in Nizwa. We left school at seven in the morning and arrived after one hour by bus. A guide met us at the gate and showed us the big walls, the towers and the old rooms. He told us that soldiers lived in the fort many years ago. Then we climbed to the top of the tower. From there we could see the market, the palm gardens and the mountains. My friend dropped his cap on the stairs, and a guard found it for him. We ate our lunch under the trees and returned to school in the afternoon before three o'clock.\nBest wishes,\nSalim"
     ]
    },
    "items": [
