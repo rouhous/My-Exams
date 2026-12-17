@@ -54,21 +54,41 @@
     const ptop = document.querySelector('.om-top');
     if (ptop && !ptop.querySelector('.jz-priv')) { const pl = document.createElement('a'); pl.className = 'jz-priv'; pl.href = root + 'privacy.html'; pl.textContent = 'الخصوصية';
       pl.style.cssText = 'margin-inline-start:8px;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap'; ptop.appendChild(pl); }
+    /* الصفحة الأب المنطقية: اختيار النوع (تدريب/مراجعة/اختبار) للصف والمادة نفسيهما.
+       تُستنتج من رابط الصفحة، وإلا من الورقة المحمّلة نفسها (paper.html). */
+    const parentUrl = () => {
+      try {
+        const q = new URLSearchParams(location.search);
+        let g = q.get('grade'), s = q.get('subject'), t = q.get('term');
+        const pid = q.get('paper');
+        if ((!g || !s) && pid && window.PAPERS && window.PAPERS[pid]) {
+          const pp = window.PAPERS[pid];
+          g = pp.grade; s = pp.subject; t = t || pp.term;
+        }
+        if (g && s) {
+          const url = root + 'subject.html?grade=' + encodeURIComponent(g) + '&subject=' + encodeURIComponent(s) + (t ? '&term=' + encodeURIComponent(t) : '');
+          /* إذا كنا في صفحة اختيار النوع نفسها، الأب هو صفحة الصف */
+          const u2 = new URL(url);
+          if (u2.pathname === location.pathname && String(u2.searchParams.get('grade')) === String(g) && u2.searchParams.get('subject') === s) {
+            return root + 'grade.html?grade=' + encodeURIComponent(g);
+          }
+          return url;
+        }
+      } catch (_) {}
+      return null;
+    };
     /* الشريط العلوي قد يعيد بناء نفسه بعد التحميل، فنضيف زر الرجوع ونعيد إضافته لو اختفى. */
     const addBack = () => {
       const bk = document.body.getAttribute('data-back'), top = document.querySelector('.om-top');
       if (!bk || !top || top.querySelector('.jz-back')) return;
-      const b = document.createElement('a'); b.className = 'jz-back'; b.href = root + bk; b.textContent = '‹ رجوع';
+      const b = document.createElement('a'); b.className = 'jz-back'; b.href = parentUrl() || root + bk; b.textContent = '‹ رجوع';
       b.style.cssText = 'margin-inline-start:auto;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap';
       b.addEventListener('click', e => {
-        /* نرجّع للصفحة اللي جاء منها المستخدم بالضبط (المهارة/الوحدة)، ماشي لصفحة عشوائية في التاريخ */
-        try {
-          const ref = document.referrer ? new URL(document.referrer) : null;
-          if (ref && ref.origin === location.origin && (ref.pathname + ref.search) !== (location.pathname + location.search)) {
-            e.preventDefault(); location.href = ref.href; return;
-          }
-        } catch (_) {}
-        if (history.length > 1) { e.preventDefault(); history.back(); }
+        /* رجوع = الصفحة الأب المنطقية دائمًا (اختيار النوع للصف/المادة نفسيهما).
+           لا نستعمل تاريخ المتصفح، ولا نخرج من الموقع، ولا نرجع للرئيسية. */
+        const par = parentUrl() || (bk && !/^index\.html$/.test(bk) ? root + bk : null);
+        if (par) { e.preventDefault(); location.href = par; }
+        else { e.preventDefault(); location.href = root + 'exams.html'; }
       });
       top.appendChild(b);
     };
