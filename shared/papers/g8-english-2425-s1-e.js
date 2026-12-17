@@ -228,7 +228,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "product"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«invention» means something new that is created."
     },
     {
      "m": 1,
@@ -239,7 +240,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "are seeing"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "After «have» use the past participle: have seen."
     },
     {
      "m": 1,
@@ -250,7 +252,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "some"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "«sometimes» fits the contrast: but sometimes these tools create problems."
     },
     {
      "m": 1,
@@ -261,7 +264,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "While"
      ],
      "a": 2,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«While» introduces a contrast: while we enjoy the benefits…"
     },
     {
      "m": 1,
@@ -272,7 +276,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "excellent"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«negative» means bad or harmful: negative effects."
     },
     {
      "m": 1,
@@ -283,7 +288,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "board games"
      ],
      "a": 1,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "«species» means a group of animals or plants."
     },
     {
      "m": 1,
@@ -294,7 +300,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "camp"
      ],
      "a": 0,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "After «must» use the base verb: must protect."
     },
     {
      "m": 1,
@@ -305,7 +312,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "too"
      ],
      "a": 1,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "The phrase is be careful about: be careful about the effects."
     },
     {
      "m": 1,
@@ -316,7 +324,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "important"
      ],
      "a": 2,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "«important» means of great value: an important invention."
     },
     {
      "m": 1,
@@ -327,7 +336,8 @@ window.PAPERS["g8-english-2425-s1-e"] = {
       "use"
      ],
      "a": 1,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "«save» is the opposite of destroy: save wildlife."
     }
    ]
   },

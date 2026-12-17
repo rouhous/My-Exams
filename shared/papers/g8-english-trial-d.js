@@ -17,7 +17,7 @@ window.PAPERS["g8-english-trial-d"] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
-  "pages": 12,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -169,8 +169,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "cyclone"
           ],
           "a": 0,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "A customer is a person who buys something."
+    },
         {
           "m": 1,
           "q": "",
@@ -180,8 +181,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "refund"
           ],
           "a": 2,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "«refund» means money returned for a broken product."
+    },
         {
           "m": 1,
           "q": "",
@@ -191,8 +193,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "recite"
           ],
           "a": 1,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "«receipt» is the paper proving you paid."
+    },
         {
           "m": 1,
           "q": "",
@@ -202,8 +205,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "managed"
           ],
           "a": 0,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "With the plural «people», use the base verb: if people manage."
+    },
         {
           "m": 1,
           "q": "",
@@ -213,8 +217,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "second-hand"
           ],
           "a": 2,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "«second-hand» means used, not new."
+    },
         {
           "m": 1,
           "q": "",
@@ -224,8 +229,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "has"
           ],
           "a": 1,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Second conditional: if he had more money, he would donate."
+    },
         {
           "m": 1,
           "q": "",
@@ -235,8 +241,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "does"
           ],
           "a": 0,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "Reported question: what she would do if she won."
+    },
         {
           "m": 1,
           "q": "",
@@ -246,8 +253,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "card"
           ],
           "a": 2,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "«card» means a bank card used to pay."
+    },
         {
           "m": 1,
           "q": "",
@@ -257,8 +265,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "falls"
           ],
           "a": 1,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "After «if» use the present simple: if prices fall."
+    },
         {
           "m": 1,
           "q": "",
@@ -268,8 +277,9 @@ window.PAPERS["g8-english-trial-d"] = {
             "am"
           ],
           "a": 0,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "Second conditional result takes would + base verb."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {

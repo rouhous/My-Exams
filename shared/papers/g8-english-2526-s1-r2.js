@@ -182,7 +182,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "sports"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«disasters» means very bad events: natural disasters."
     },
     {
      "m": 1,
@@ -193,7 +194,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "at"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«because» gives the reason."
     },
     {
      "m": 1,
@@ -204,7 +206,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "papers"
      ],
      "a": 0,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "«warnings» are messages that tell people about danger."
     },
     {
      "m": 1,
@@ -215,7 +218,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "himself"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Reflexive pronoun for «people»: protect themselves."
     },
     {
      "m": 1,
@@ -226,7 +230,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "have"
      ],
      "a": 1,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«must» expresses strong necessity: you must move."
     },
     {
      "m": 1,
@@ -237,7 +242,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "on"
      ],
      "a": 0,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "The phrasal verb is turn off: turn off the electricity."
     },
     {
      "m": 1,
@@ -248,7 +254,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "water"
      ],
      "a": 2,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "Flood water covers the streets."
     },
     {
      "m": 1,
@@ -259,7 +266,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "flood"
      ],
      "a": 2,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "«flood» means a lot of water over dry land."
     },
     {
      "m": 1,
@@ -270,7 +278,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "listen"
      ],
      "a": 2,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "The phrase is listen to the news."
     },
     {
      "m": 1,
@@ -281,7 +290,8 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
       "over"
      ],
      "a": 2,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "«over» means during a period: over the next days."
     }
    ]
   },

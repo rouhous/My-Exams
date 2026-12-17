@@ -175,8 +175,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "sleeping"
           ],
           "a": 1,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "«went shopping» is the fixed phrase."
+    },
         {
           "m": 1,
           "q": "",
@@ -186,8 +187,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "school"
           ],
           "a": 0,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "«on sale» means at a lower price."
+    },
         {
           "m": 1,
           "q": "",
@@ -197,8 +199,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "queue"
           ],
           "a": 2,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "«queue» means a line of people waiting."
+    },
         {
           "m": 1,
           "q": "",
@@ -208,8 +211,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "ticket"
           ],
           "a": 0,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "A bank card is used to pay in shops."
+    },
         {
           "m": 1,
           "q": "",
@@ -235,8 +239,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "refund"
           ],
           "a": 2,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "«refund» means money returned for a faulty item."
+    },
         {
           "m": 1,
           "q": "",
@@ -246,8 +251,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "saying"
           ],
           "a": 0,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "The past simple of say is said."
+    },
         {
           "m": 1,
           "q": "",
@@ -257,8 +263,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "but"
           ],
           "a": 0,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "«if» introduces a condition."
+    },
         {
           "m": 1,
           "q": "",
@@ -284,8 +291,9 @@ window.PAPERS["g8-english-2526-s1-e"] = {
             "were"
           ],
           "a": 2,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "With a plural subject in the past, use were."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {

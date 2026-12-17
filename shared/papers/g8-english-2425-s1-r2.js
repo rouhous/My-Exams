@@ -222,7 +222,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "were"
      ],
      "a": 0,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "Present simple with a singular subject: television is the most important invention."
     },
     {
      "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "invent"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "Passive voice needs be + past participle: it was invented."
     },
     {
      "m": 1,
@@ -244,7 +246,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "through"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "After «to» use the base verb: to receive information."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "by"
      ],
      "a": 2,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Passive voice uses by + the doer: created by John Logie Baird."
     },
     {
      "m": 1,
@@ -266,7 +270,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "special"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«available» means able to be bought or used."
     },
     {
      "m": 1,
@@ -277,7 +282,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "stressful"
      ],
      "a": 1,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "«social» means connected with people together: social life."
     },
     {
      "m": 1,
@@ -288,7 +294,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "have"
      ],
      "a": 2,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "With the plural subject «families», use have."
     },
     {
      "m": 1,
@@ -299,7 +306,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "wasted"
      ],
      "a": 1,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "After «don't» use the base verb: don't waste."
     },
     {
      "m": 1,
@@ -310,7 +318,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "the"
      ],
      "a": 2,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "Superlative needs «the»: the most important."
     },
     {
      "m": 1,
@@ -321,7 +330,8 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
       "a"
      ],
      "a": 0,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "«and» joins two similar nouns."
     }
    ]
   },

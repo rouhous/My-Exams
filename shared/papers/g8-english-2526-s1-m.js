@@ -175,8 +175,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "was"
           ],
           "a": 1,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "The plural subject «sports» takes are."
+    },
         {
           "m": 1,
           "q": "",
@@ -186,8 +187,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "skateboarding"
           ],
           "a": 0,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "«mountain biking» is the fixed phrase."
+    },
         {
           "m": 1,
           "q": "",
@@ -197,8 +199,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "sadness"
           ],
           "a": 1,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "«fun» means enjoyment: joy and fun."
+    },
         {
           "m": 1,
           "q": "",
@@ -208,8 +211,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "adventure"
           ],
           "a": 2,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "«adventure» means an exciting experience."
+    },
         {
           "m": 1,
           "q": "",
@@ -219,8 +223,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "did"
           ],
           "a": 0,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "Past perfect: I had never tried it before."
+    },
         {
           "m": 1,
           "q": "",
@@ -230,8 +235,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "helmets"
           ],
           "a": 2,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "«helmets» protect the head: wear helmets for protection."
+    },
         {
           "m": 1,
           "q": "",
@@ -241,8 +247,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "small"
           ],
           "a": 1,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "«dangerous» means likely to hurt you."
+    },
         {
           "m": 1,
           "q": "",
@@ -252,8 +259,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "themselves"
           ],
           "a": 0,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "Reflexive pronoun for «I»: I enjoyed myself."
+    },
         {
           "m": 1,
           "q": "",
@@ -263,8 +271,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "winning"
           ],
           "a": 1,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "After «to» use the base verb: to win."
+    },
         {
           "m": 1,
           "q": "",
@@ -274,8 +283,9 @@ window.PAPERS["g8-english-2526-s1-m"] = {
             "will"
           ],
           "a": 1,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "Second conditional result takes would + base verb."
+    }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
       "text": {
