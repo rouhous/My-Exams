@@ -19,7 +19,7 @@ window.PAPERS["g11-geoeco-2526-s1-r2"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
- "pages": 8,
+ "pages": 15,
  "sections": [
   {
    "title": "أولًا: الأسئلة الموضوعية (١ – ١٢)",

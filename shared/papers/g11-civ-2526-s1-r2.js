@@ -19,7 +19,7 @@ window.PAPERS["g11-civ-2526-s1-r2"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
- "pages": 11,
+ "pages": 14,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g11-2526-s1-9d056f03.pdf",
  "pastFile": "zw-g11-2526-s1-9d056f03.pdf",
  "pastLabel": "الدور الثاني",

@@ -12,7 +12,7 @@ window.PAPERS["g11-arabic-moe-2324-s1-r2"] = {
   "totalMarks": 60,
   "timeMinutes": 180,
   "timeAr": "ثلاث ساعات",
-  "pages": 9,
+  "pages": 12,
   "round": "الدور الثاني",
   "year": "٢٠٢٣/٢٠٢٤",
   "badge": "(اختبار وزاري سابق)",

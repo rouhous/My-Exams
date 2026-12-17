@@ -19,7 +19,7 @@ window.PAPERS["g11-env-2425-s1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 12,
+ "pages": 20,
  "sections": [
   {
    "title": "الأسئلة ١ – ٢",

@@ -17,7 +17,7 @@ window.PAPERS["g11-env-trial1-t1"] = {
  "totalMarks": 60,
  "timeMinutes": 150,
  "timeAr": "ساعتان ونصف",
- "pages": 13,
+ "pages": 14,
  "sections": [
   {
    "title": "السؤال الأول",

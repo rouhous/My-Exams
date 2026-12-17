@@ -20,7 +20,7 @@ window.PAPERS["g10-social-moe-2526-s1-r1"] = {
  "totalMarks": 60,
  "timeMinutes": 120,
  "timeAr": "ساعتان",
- "pages": 9,
+ "pages": 11,
  "coverPages": 9,
  "sections": [
   {

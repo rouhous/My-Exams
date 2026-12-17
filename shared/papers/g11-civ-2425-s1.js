@@ -19,7 +19,7 @@ window.PAPERS["g11-civ-2425-s1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
- "pages": 11,
+ "pages": 16,
  "sections": [
   {
    "title": "أولًا: الأسئلة الموضوعية (١ – ١٢)",
