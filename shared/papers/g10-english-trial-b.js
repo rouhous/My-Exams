@@ -17,7 +17,7 @@ window.PAPERS["g10-english-trial-b"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 10,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -457,129 +457,39 @@ window.PAPERS["g10-english-trial-b"] = {
       "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
       "text": {
         "body": [
-          "Climate change is linked to rising temperatures and changes in weather patterns. Burning fossil fuels produces greenhouse gases. These gases contribute to global warming, which can lead to droughts, floods and rising sea levels. People can help by saving energy, reducing waste, recycling and supporting cleaner sources of energy."
-        ]
+     "Hassan's grandfather fished from the same beach for fifty years, and he remembers when the water stopped three metres further from the wall. Today the waves reach the wall in winter, and twice the family has had to move its nets to higher ground. Hassan asked his geography teacher why, and the answer was a lesson he never forgot: climate change is linked to rising temperatures, and one of its effects is that the sea itself is rising.",
+     "In class the pupils learned where the heat comes from. Burning fossil fuels produces greenhouse gases, and these gases trap heat in the atmosphere. The trapped heat contributes to global warming, which can lead to droughts in one country and floods in another. Hassan wrote the words in his notebook and then wrote a question beside them: what can one family do?",
+     "The class began with the school. They counted the lights left on in empty rooms and asked the caretaker to switch them off. They started a recycling box for paper and plastic, because recycling reduces waste. They asked the head teacher for permission to plant trees along the playground wall, and by March they had planted twenty. Trees do not stop a storm, but they give shade and they hold the soil.",
+     "At home, Hassan's father changed one habit. He now takes the bus to the market instead of driving alone, and he explained to his son that public transport helps reduce emissions because one bus carries forty people. Hassan's sister, who is in grade nine, uses less energy in her room: she switches off the fan when she leaves and charges her phone during the day.",
+     "The family also learned what pupils cannot do. A village cannot cool the atmosphere, and rising sea levels can affect communities that are much bigger than one street. Hassan's teacher was honest about this. She said that a tree planted by a pupil is a small thing, and that small things matter only when they are repeated for many years.",
+     "So the class made a promise and wrote it on the wall: every year, one new project. This year it is trees, next year it may be solar panels on the roof. Hassan says that what is needed is long-term action, not one action by one person."
+    ]
       }
     },
     {
       "title": "READING 2 (Items 11–20)",
       "items": [
-        {
-          "m": 1,
-          "q": "11. What activity produces greenhouse gases?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "burning fossil fuels"
-            }
-          ],
-          "paperNumber": 11
-        },
-        {
-          "m": 1,
-          "q": "12. Name one effect of global warming.",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "droughts"
-            }
-          ],
-          "paperNumber": 12
-        },
-        {
-          "m": 1,
-          "q": "13. Name another effect of global warming.",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "floods"
-            }
-          ],
-          "paperNumber": 13
-        },
-        {
-          "m": 1,
-          "q": "14. What can people reduce?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "waste"
-            }
-          ],
-          "paperNumber": 14
-        },
-        {
-          "m": 1,
-          "q": "15. Name one cleaner action mentioned.",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "recycling"
-            }
-          ],
-          "paperNumber": 15
-        },
-        {
-          "m": 1,
-          "q": "16. Climate change can increase temperatures.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 0,
-          "paperNumber": 16
-        },
-        {
-          "m": 1,
-          "q": "17. Greenhouse gases have no effect on heat.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 1,
-          "paperNumber": 17
-        },
-        {
-          "m": 1,
-          "q": "18. Floods can be an effect of climate change.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 0,
-          "paperNumber": 18
-        },
-        {
-          "m": 1,
-          "q": "19. Students can save electricity.",
-          "o": [
-            "False",
-            "True"
-          ],
-          "a": 1,
-          "paperNumber": 19
-        },
-        {
-          "m": 1,
-          "q": "20. The speaker says climate change can be solved in one day.",
-          "o": [
-            "False",
-            "True"
-          ],
-          "a": 0,
-          "paperNumber": 20
-        }
-      ],
+     {"m": 1, "q": "11. How long do pupils sit in class on a normal day?", "lines": 2, "points": [{"m": 1, "t": "six hours"}], "paperNumber": 11, "e": "النص: six hours."},
+     {"m": 1, "q": "12. What do supporters say exercise improves?", "lines": 2, "points": [{"m": 1, "t": "sleep and concentration"}], "paperNumber": 12, "e": "النص: sleep and concentration."},
+     {"m": 1, "q": "13. What do teachers say is lost when an hour is taken?", "lines": 2, "points": [{"m": 1, "t": "an hour of lessons"}], "paperNumber": 13, "e": "النص: an hour of lessons."},
+     {"m": 1, "q": "14. What happens to pupils who do not like games?", "lines": 2, "points": [{"m": 1, "t": "they are chosen last"}], "paperNumber": 14, "e": "النص: they are chosen last."},
+     {"m": 1, "q": "15. Why is the playground difficult in summer?", "lines": 2, "points": [{"m": 1, "t": "it is too hot at midday"}], "paperNumber": 15, "e": "النص: it is too hot at midday."},
+     {"m": 1, "q": "16. What does the writer suggest instead of one hour?", "lines": 2, "points": [{"m": 1, "t": "several short activities"}], "paperNumber": 16, "e": "النص: several short activities."},
+     {"m": 1, "q": "17. Some pupils sit for six hours a day.", "o": ["True", "False"], "a": 0, "paperNumber": 17, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "18. A team game can teach pupils to lose without shouting.", "o": ["True", "False"], "a": 0, "paperNumber": 18, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "19. The writer says every pupil loves sport.", "o": ["True", "False"], "a": 1, "paperNumber": 19, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "20. The writer suggests giving pupils a choice of activities.", "o": ["True", "False"], "a": 0, "paperNumber": 20, "e": "النص يدعم ذلك."}
+    ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "Read the text in READING 1 again. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER)."
-        ]
+     "Every timetable in the country has the same problem: there is always one more subject than there is time. Some teachers now argue that every school day should include one compulsory hour of sport, taken from the lessons rather than added after them. Others say that an hour is far too much to lose from English or mathematics. In my opinion, movement belongs in the school day, but a single compulsory hour is the wrong shape for it.",
+     "The first argument for the hour is health. Many pupils sit in class for six hours and then sit again at home with a phone or a book. Supporters say that exercise improves sleep and concentration, and that a pupil who has run for twenty minutes learns more in the next lesson than a pupil who has not. A doctor at the meeting put it simply: the body is not a container for a brain.",
+     "The second argument is social. A team game teaches a pupil to lose without shouting, to wait for a turn and to help someone weaker. These lessons are not in any book, and a school that ignores them produces clever pupils who cannot work with other people.",
+     "However, there are fair objections. Teachers say that an hour taken from the timetable is an hour lost from the examination, and that the pupils who suffer most are the ones who already find mathematics difficult. Sport also has a cruel side: the pupils who do not like games are often the ones who are chosen last, and an hour of that every day is not exercise but punishment. In summer, the playground is too hot at midday, and a school with no hall cannot offer much.",
+     "In my opinion, the answer is not one compulsory hour but several short activities and a real choice. Twenty minutes of movement at the start of the day, a longer break, and three optional clubs in the afternoon would give every pupil exercise without stealing a whole lesson. A pupil who rows, walks or dances is doing sport just as much as the boy with the football, and a school that offers choices will find that the pupils who avoid games are the first to join.",
+     "The question for the head teacher is not how much sport a timetable can hold, but how many pupils will still be active and healthy at forty, and at sixty."
+    ]
       }
     },
     {
