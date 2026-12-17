@@ -233,6 +233,8 @@ window.PAPERS["g10-english-u3-t1"] = {
      ],
      "a": 0,
      "paperNumber": 2,
+     "e": "The adjective from «sustain» is sustainable.",
+     "e": "The adjective from «sustain» is sustainable.",
      "e": "A wind turbine generates power from wind."
     },
     {
@@ -259,6 +261,8 @@ window.PAPERS["g10-english-u3-t1"] = {
      ],
      "a": 2,
      "paperNumber": 4,
+     "e": "The adjective from «economy» is economic.",
+     "e": "The adjective from «economy» is economic.",
      "e": "A battery stores electrical energy."
     },
     {
@@ -303,7 +307,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "sustainingly"
      ],
      "a": 1,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "The adjective from «sustain» is sustainable."
     },
     {
      "m": 1,
@@ -328,7 +333,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "economic"
      ],
      "a": 3,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "The adjective from «economy» is economic."
     },
     {
      "m": 1,

@@ -221,7 +221,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "solar panel"
           ],
           "a": 3,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "«but» contrasts two ideas: clean but depends on sunlight."
         },
         {
           "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "camera tripod"
           ],
           "a": 0,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The adjective from «sustain» is sustainable."
         },
         {
           "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "seawater salt"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "«when» introduces the time condition: useful when the wind is strong."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "headline"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "The adjective from «economy» is economic."
         },
         {
           "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "grid"
           ],
           "a": 3,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "«so that» expresses purpose: stores energy so that it can be used at night."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -287,7 +292,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "so that it"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "«but» contrasts two ideas: clean but depends on sunlight."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "sustainingly"
           ],
           "a": 1,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The adjective from «sustain» is sustainable."
         },
         {
           "m": 1,
@@ -311,7 +318,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "despite"
           ],
           "a": 2,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "«when» introduces the time condition: useful when the wind is strong."
         },
         {
           "m": 1,
@@ -323,7 +331,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "economic"
           ],
           "a": 3,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "The adjective from «economy» is economic."
         },
         {
           "m": 1,
@@ -335,7 +344,8 @@ window.PAPERS["g10-english-trial-c"] = {
             "despite of"
           ],
           "a": 0,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "«so that» expresses purpose: stores energy so that it can be used at night."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."

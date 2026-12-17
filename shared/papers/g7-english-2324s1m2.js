@@ -63,11 +63,11 @@ window.PAPERS['g7-english-2324s1m2'] = {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kitchen. [½ mark each]",
    "items": [
-    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) feeling you need to take rest. e.g. She was ti _ _ _ after a long day at the school.", "lines": 1, "points": [{ "m": 0.5, "t": "tired" }] },
-    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) to be in the same place for a period of time. e.g. I prefer to st _ _ at home to watch T.V in the evening.", "lines": 1, "points": [{ "m": 0.5, "t": "stay" }] },
-    { "paperNumber": 3, "m": 0.5, "q": "3. (noun) a form of entertainment which has funny clowns and wild animals' acts. e.g. Did you go to the cir _ _ _ to watch the lion show?", "lines": 1, "points": [{ "m": 0.5, "t": "circus" }] },
-    { "paperNumber": 4, "m": 0.5, "q": "4. (verb) to dislike something or someone. e.g. I ha _ _ reading horror stories.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }] },
-    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) not quickly / not fast. e.g. Fatma walked sl _ _ _ _ because she injured her leg yesterday.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) feeling you need to take rest. e.g. She was ti _ _ _ after a long day at the school.", "lines": 1, "points": [{ "m": 0.5, "t": "tired" }], "e": "«tired» means needing rest." },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) to be in the same place for a period of time. e.g. I prefer to st _ _ at home to watch T.V in the evening.", "lines": 1, "points": [{ "m": 0.5, "t": "stay" }], "e": "To stay is to be in the same place for a period of time." },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (noun) a form of entertainment which has funny clowns and wild animals' acts. e.g. Did you go to the cir _ _ _ to watch the lion show?", "lines": 1, "points": [{ "m": 0.5, "t": "circus" }], "e": "A circus is a show with clowns and animal acts." },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (verb) to dislike something or someone. e.g. I ha _ _ reading horror stories.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }], "e": "To hate is to dislike something a lot." },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) not quickly / not fast. e.g. Fatma walked sl _ _ _ _ because she injured her leg yesterday.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }], "e": "«slowly» means not fast." }
    ]
   },
   {

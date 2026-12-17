@@ -62,11 +62,11 @@ window.PAPERS['g7-english-2324s2'] = {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
    "items": [
-    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) not wet. e.g. The weather in the deserts is almost d _ _ and very hot.", "lines": 1, "points": [{ "m": 0.5, "t": "dry" }] },
-    { "paperNumber": 2, "m": 0.5, "q": "2. (noun) silver and gold jewellery women wear in their fingers. e.g. This is the r _ _ _ my father gave me on my last birthday.", "lines": 1, "points": [{ "m": 0.5, "t": "ring" }] },
-    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) something makes you laugh. e.g. I watched a comedy movie about Joha, it was fu _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "funny" }] },
-    { "paperNumber": 4, "m": 0.5, "q": "4. (adverb) not quickly. e.g. The rabbit runs fast, but the turtle moves sl _ _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] },
-    { "paperNumber": 5, "m": 0.5, "q": "5. (verb) to make things for the first time. e.g. Edison was the first one to in _ _ _ _ the electric light.", "lines": 1, "points": [{ "m": 0.5, "t": "invent" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) not wet. e.g. The weather in the deserts is almost d _ _ and very hot.", "lines": 1, "points": [{ "m": 0.5, "t": "dry" }], "e": "«dry» means not wet." },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (noun) silver and gold jewellery women wear in their fingers. e.g. This is the r _ _ _ my father gave me on my last birthday.", "lines": 1, "points": [{ "m": 0.5, "t": "ring" }], "e": "A ring is jewellery worn on a finger." },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) something makes you laugh. e.g. I watched a comedy movie about Joha, it was fu _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "funny" }], "e": "«funny» means something makes you laugh." },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (adverb) not quickly. e.g. The rabbit runs fast, but the turtle moves sl _ _ _ _.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }], "e": "«slowly» means not fast." },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (verb) to make things for the first time. e.g. Edison was the first one to in _ _ _ _ the electric light.", "lines": 1, "points": [{ "m": 0.5, "t": "invent" }], "e": "To invent is to make something for the first time." }
    ]
   },
   {

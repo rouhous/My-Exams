@@ -226,7 +226,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "to"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«go on a tour»: we went on a tour to Paris."
     },
     {
      "m": 1,
@@ -237,7 +238,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "disappointing"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«amazing» means very good: the tour was amazing."
     },
     {
      "m": 1,
@@ -248,7 +250,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "was"
      ],
      "a": 2,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "Singular subject «our first stop» takes «was»."
     },
     {
      "m": 1,
@@ -259,7 +262,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "who"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«where» refers to a place: the Eiffel Tower, where we took pictures."
     },
     {
      "m": 1,
@@ -270,7 +274,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "visited"
      ],
      "a": 2,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "Past simple for a finished action: we visited the Louvre."
     },
     {
      "m": 1,
@@ -281,7 +286,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "saw"
      ],
      "a": 2,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "Past simple of «see»: we saw iconic paintings."
     },
     {
      "m": 1,
@@ -292,7 +298,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "in"
      ],
      "a": 1,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "«along» a river means beside it: walked along the Seine."
     },
     {
      "m": 1,
@@ -303,7 +310,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "paintings"
      ],
      "a": 1,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "«scenery» means the natural views of a place."
     },
     {
      "m": 1,
@@ -314,7 +322,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "quite"
      ],
      "a": 0,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "«delicious» means tasting very good: delicious French food."
     },
     {
      "m": 1,
@@ -325,7 +334,8 @@ window.PAPERS["g8-english-2425-s1-m"] = {
       "more"
      ],
      "a": 2,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "Comparative with «even»: even more interesting."
     }
    ]
   },

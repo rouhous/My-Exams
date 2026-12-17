@@ -235,6 +235,8 @@ window.PAPERS["g10-english-trial-e"] = {
           ],
           "a": 3,
           "paperNumber": 2,
+          "e": "The adjective from «sustain» is sustainable.",
+          "e": "The adjective from «sustain» is sustainable.",
      "e": "An extremely hot period is a heatwave."
         },
         {
@@ -261,6 +263,8 @@ window.PAPERS["g10-english-trial-e"] = {
           ],
           "a": 3,
           "paperNumber": 4,
+          "e": "The adjective from «economy» is economic.",
+          "e": "The adjective from «economy» is economic.",
      "e": "Your carbon footprint is the carbon released by an activity."
         },
         {
@@ -305,7 +309,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "sustainable"
           ],
           "a": 3,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The adjective from «sustain» is sustainable."
         },
         {
           "m": 1,
@@ -330,7 +335,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "economically"
           ],
           "a": 1,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "The adjective from «economy» is economic."
         },
         {
           "m": 1,

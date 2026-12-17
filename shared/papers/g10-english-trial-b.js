@@ -221,7 +221,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "turbine"
           ],
           "a": 2,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "«because» gives the reason: the regions are drier because temperatures are rising."
         },
         {
           "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "heatwave"
           ],
           "a": 3,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The compound noun is carbon footprint: the carbon an activity releases."
         },
         {
           "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "microphone"
           ],
           "a": 0,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "First conditional: if emissions grow, the sea level will rise."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "data cable"
           ],
           "a": 1,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«therefore» shows the result: the reservoir was low, therefore the town reduced water use."
         },
         {
           "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "signal strength"
           ],
           "a": 2,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "«to help» expresses purpose: plant trees to help reduce the footprint."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -287,7 +292,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "because"
           ],
           "a": 3,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "«because» gives the reason: the regions are drier because temperatures are rising."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "carboning foot"
           ],
           "a": 0,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The compound noun is carbon footprint: the carbon an activity releases."
         },
         {
           "m": 1,
@@ -311,7 +318,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "were"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "First conditional: if emissions grow, the sea level will rise."
         },
         {
           "m": 1,
@@ -323,7 +331,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "although"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«therefore» shows the result: the reservoir was low, therefore the town reduced water use."
         },
         {
           "m": 1,
@@ -335,7 +344,8 @@ window.PAPERS["g10-english-trial-b"] = {
             "to help"
           ],
           "a": 3,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "«to help» expresses purpose: plant trees to help reduce the footprint."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."

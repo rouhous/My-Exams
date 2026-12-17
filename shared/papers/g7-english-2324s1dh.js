@@ -63,11 +63,11 @@ window.PAPERS['g7-english-2324s1dh'] = {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kitchen. [½ mark each]",
    "items": [
-    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) opposite of sad. e.g. Nada feels h _ _ _ _ because she helped her mother in the kitchen.", "lines": 1, "points": [{ "m": 0.5, "t": "happy" }] },
-    { "paperNumber": 2, "m": 0.5, "q": "2. (noun) a hot and dry place covered with sand and rocks. e.g. Camels, lizards and oryx live in the d _ _ _ _ _ .", "lines": 1, "points": [{ "m": 0.5, "t": "desert" }] },
-    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) can't see. e.g. Helen Keller was a deaf and a b _ _ _ _ writer.", "lines": 1, "points": [{ "m": 0.5, "t": "blind" }] },
-    { "paperNumber": 4, "m": 0.5, "q": "4. (verb) to go from one place to another. e.g. Waleed wants to tr _ _ _ _ to Australia to complete his study.", "lines": 1, "points": [{ "m": 0.5, "t": "travel" }] },
-    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) at a fast speed. e.g. Salma ran qu _ _ _ _ _ to help an old man crossing the road.", "lines": 1, "points": [{ "m": 0.5, "t": "quickly" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (adjective) opposite of sad. e.g. Nada feels h _ _ _ _ because she helped her mother in the kitchen.", "lines": 1, "points": [{ "m": 0.5, "t": "happy" }], "e": "«happy» is the opposite of sad." },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (noun) a hot and dry place covered with sand and rocks. e.g. Camels, lizards and oryx live in the d _ _ _ _ _ .", "lines": 1, "points": [{ "m": 0.5, "t": "desert" }], "e": "A desert is a hot dry place covered with sand and rocks." },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adjective) can't see. e.g. Helen Keller was a deaf and a b _ _ _ _ writer.", "lines": 1, "points": [{ "m": 0.5, "t": "blind" }], "e": "«blind» means not able to see." },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (verb) to go from one place to another. e.g. Waleed wants to tr _ _ _ _ to Australia to complete his study.", "lines": 1, "points": [{ "m": 0.5, "t": "travel" }], "e": "To travel is to go from one place to another." },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (adverb) at a fast speed. e.g. Salma ran qu _ _ _ _ _ to help an old man crossing the road.", "lines": 1, "points": [{ "m": 0.5, "t": "quickly" }], "e": "«quickly» means at a fast speed." }
    ]
   },
   {

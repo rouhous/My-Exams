@@ -221,7 +221,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "web designer"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "Past simple passive: the harbour was used by traders."
         },
         {
           "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "evaporation"
           ],
           "a": 1,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "«extremely» + adverb «well»: extremely well preserved."
         },
         {
           "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "advert"
           ],
           "a": 2,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Past simple passive: the inscription was discovered in 2019."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "trade route"
           ],
           "a": 3,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«particularly» means especially: particularly important."
         },
         {
           "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "temperature"
           ],
           "a": 0,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "Past simple passive, plural: the tools were displayed in a museum."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -287,7 +292,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "were using"
           ],
           "a": 1,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "Past simple passive: the harbour was used by traders."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "extreme good"
           ],
           "a": 2,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "«extremely» + adverb «well»: extremely well preserved."
         },
         {
           "m": 1,
@@ -311,7 +318,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "was discovered"
           ],
           "a": 3,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Past simple passive: the inscription was discovered in 2019."
         },
         {
           "m": 1,
@@ -323,7 +331,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "particulars"
           ],
           "a": 0,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«particularly» means especially: particularly important."
         },
         {
           "m": 1,
@@ -335,7 +344,8 @@ window.PAPERS["g10-english-trial-d"] = {
             "are displaying yesterday"
           ],
           "a": 1,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "Past simple passive, plural: the tools were displayed in a museum."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."

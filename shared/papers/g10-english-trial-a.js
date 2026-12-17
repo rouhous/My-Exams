@@ -221,7 +221,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "glacier"
           ],
           "a": 1,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "Comparative with «than»: more reliable than the old one."
         },
         {
           "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "valley"
           ],
           "a": 2,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "«check out» means to verify: check out the information before forwarding."
         },
         {
           "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "upload"
           ],
           "a": 3,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Comparative adverb: loads more quickly than a very large one."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "fossil"
           ],
           "a": 0,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«stay away from» means avoid: stay away from suspicious links."
         },
         {
           "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "ruin"
           ],
           "a": 1,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The comparative of easy is easier: easier to read."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -287,7 +292,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "reliabler"
           ],
           "a": 2,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "Comparative with «than»: more reliable than the old one."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "check out"
           ],
           "a": 3,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "«check out» means to verify: check out the information before forwarding."
         },
         {
           "m": 1,
@@ -311,7 +318,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "quickliest"
           ],
           "a": 0,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Comparative adverb: loads more quickly than a very large one."
         },
         {
           "m": 1,
@@ -323,7 +331,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "run out of"
           ],
           "a": 1,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«stay away from» means avoid: stay away from suspicious links."
         },
         {
           "m": 1,
@@ -335,7 +344,8 @@ window.PAPERS["g10-english-trial-a"] = {
             "easy"
           ],
           "a": 2,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The comparative of easy is easier: easier to read."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."

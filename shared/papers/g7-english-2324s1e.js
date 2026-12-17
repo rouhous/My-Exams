@@ -62,11 +62,11 @@ window.PAPERS['g7-english-2324s1e'] = {
    "title": "VOCABULARY (Items 1–5)",
    "instruction": "For each item, read the definition and the example, then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct. Example: (noun) a room where food is prepared and cooked — e.g. They keep the fridge in the kit c h e n. [½ mark each]",
    "items": [
-    { "paperNumber": 1, "m": 0.5, "q": "1. (noun) a piece of paper with a picture and a message. e.g. Yesterday, I got a post _ _ _ _ from my friend who is having a holiday in Australia.", "lines": 1, "points": [{ "m": 0.5, "t": "postcard" }] },
-    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) dislike someone or something a lot. e.g. I ha _ _ snakes because they are dangerous.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }] },
-    { "paperNumber": 3, "m": 0.5, "q": "3. (adverb) not quickly / not fast. e.g. The father walked sl _ _ _ _ so the child could follow him.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }] },
-    { "paperNumber": 4, "m": 0.5, "q": "4. (adjective) not good and very bad. e.g. The rafflesia smells horr _ _ _ _. It smells like rotting meat.", "lines": 1, "points": [{ "m": 0.5, "t": "horrible" }] },
-    { "paperNumber": 5, "m": 0.5, "q": "5. (noun) a type of film, story or book that is funny. e.g. Hasan's favorite kind of story is com _ _ _. It always makes him laugh.", "lines": 1, "points": [{ "m": 0.5, "t": "comedy" }] }
+    { "paperNumber": 1, "m": 0.5, "q": "1. (noun) a piece of paper with a picture and a message. e.g. Yesterday, I got a post _ _ _ _ from my friend who is having a holiday in Australia.", "lines": 1, "points": [{ "m": 0.5, "t": "postcard" }], "e": "A postcard is a piece of paper with a picture and a message." },
+    { "paperNumber": 2, "m": 0.5, "q": "2. (verb) dislike someone or something a lot. e.g. I ha _ _ snakes because they are dangerous.", "lines": 1, "points": [{ "m": 0.5, "t": "hate" }], "e": "To hate is to dislike something a lot." },
+    { "paperNumber": 3, "m": 0.5, "q": "3. (adverb) not quickly / not fast. e.g. The father walked sl _ _ _ _ so the child could follow him.", "lines": 1, "points": [{ "m": 0.5, "t": "slowly" }], "e": "«slowly» means not fast." },
+    { "paperNumber": 4, "m": 0.5, "q": "4. (adjective) not good and very bad. e.g. The rafflesia smells horr _ _ _ _. It smells like rotting meat.", "lines": 1, "points": [{ "m": 0.5, "t": "horrible" }], "e": "«horrible» means very bad." },
+    { "paperNumber": 5, "m": 0.5, "q": "5. (noun) a type of film, story or book that is funny. e.g. Hasan's favorite kind of story is com _ _ _. It always makes him laugh.", "lines": 1, "points": [{ "m": 0.5, "t": "comedy" }], "e": "A comedy is a funny film, story or book." }
    ]
   },
   {
