@@ -21,7 +21,7 @@ window.PAPERS["g8-social-moe-2526-s1-eve"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 9,
+ "pages": 14,
  "sections": [
   {
    "title": "أولًا: الأسئلة الموضوعية (١٢ درجة)",

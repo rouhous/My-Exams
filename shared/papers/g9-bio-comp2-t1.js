@@ -13,7 +13,7 @@ window.PAPERS["g9-bio-comp2-t1"] = {
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
- "totalMarks": 40,
+ "totalMarks": 40, "pages": 8,
   pages: 8,
  "sections": [
   {

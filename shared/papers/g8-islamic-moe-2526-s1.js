@@ -15,7 +15,7 @@ window.PAPERS['g8-islamic-moe-2526-s1'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 7,
+ "pages": 8,
  "keepOptionOrder": true,
  "sections": [
   {

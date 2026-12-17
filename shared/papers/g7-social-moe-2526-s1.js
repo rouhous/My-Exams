@@ -21,7 +21,7 @@ window.PAPERS["g7-social-moe-2526-s1"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 8,
+ "pages": 14,
  "closingLine": "انتهت الأسئلة مع الدعاء للجميع بالتوفيق والنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g07-2526-s1-211fffe4.pdf",
  "pastFile": "zw-g07-2526-s1-211fffe4.pdf",

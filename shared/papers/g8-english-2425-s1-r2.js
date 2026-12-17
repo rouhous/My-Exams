@@ -17,7 +17,7 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-bdaa7e79.pdf",

@@ -17,7 +17,7 @@ window.PAPERS['g7-islamic-moe-2324-s1-c'] = {
  "year": "٢٠٢٣/٢٠٢٤",
  "timeAr": "ساعتان",
  "timeMinutes": 120,
- "totalMarks": 40,
+ "totalMarks": 40, "pages": 6,
   pages: 6,
  "sections": [
   {

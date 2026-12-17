@@ -17,7 +17,7 @@ window.PAPERS["g8-maths-u1-full-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 6,
  "coverRows": [
   {
    "label": "الأسئلة ١ – ٣",

@@ -36,7 +36,7 @@ window.PAPERS["g9-arabic-moe-2324-s1-r2"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
-  "pages": 6,
+  "pages": 9,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول:",

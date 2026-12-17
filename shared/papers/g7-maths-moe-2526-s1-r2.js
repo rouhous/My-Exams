@@ -18,7 +18,7 @@ window.PAPERS["g7-maths-moe-2526-s1-r2"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 7,
+ "pages": 10,
  "sections": [
   {
    "title": "الأسئلة ١ – ٤",

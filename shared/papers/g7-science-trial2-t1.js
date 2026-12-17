@@ -15,7 +15,7 @@ window.PAPERS["g7-science-trial2-t1"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 10,
+ "pages": 11,
  "sections": [
   {
    "title": "أجب عن جميع الأسئلة الآتية:",

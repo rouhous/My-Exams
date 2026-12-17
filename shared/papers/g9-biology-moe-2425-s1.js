@@ -16,7 +16,7 @@ window.PAPERS['g9-biology-moe-2425-s1'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g09-2425-s1-029f4036.pdf",
  "pastFile": "zw-g09-2425-s1-029f4036.pdf",

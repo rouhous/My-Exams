@@ -16,7 +16,7 @@ window.PAPERS["g7-social-moe-2425-s1"] = {
  "totalMarks": 40,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 13,
+ "pages": 14,
  "sections": [
   {
    "title": "أولاً: الأسئلة الموضوعية",
