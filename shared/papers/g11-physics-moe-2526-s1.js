@@ -16,7 +16,7 @@ window.PAPERS["g11-physics-moe-2526-s1"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
-  "pages": 12,
+  "pages": 14,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g11-2526-s1-8456daa9.pdf",
  "pastFile": "zw-g11-2526-s1-8456daa9.pdf",
  "pastLabel": "الدور الأول",

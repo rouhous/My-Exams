@@ -13,7 +13,7 @@ window.PAPERS["g12-arabic-comp2-t1"] = {
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
- "totalMarks": 70,
+ "totalMarks": 70, "pages": 14,
   pages: 14,
  "sections": [
   {

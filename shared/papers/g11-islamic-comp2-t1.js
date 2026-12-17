@@ -13,7 +13,7 @@ window.PAPERS["g11-islamic-comp2-t1"] = {
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
- "totalMarks": 60,
+ "totalMarks": 60, "pages": 9,
   pages: 9,
  "sections": [
   {

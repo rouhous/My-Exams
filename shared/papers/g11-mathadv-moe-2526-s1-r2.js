@@ -19,7 +19,7 @@ window.PAPERS["g11-mathadv-moe-2526-s1-r2"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 13,
+ "pages": 16,
  "keepOptionOrder": true,
  "coverRows": [
   {
