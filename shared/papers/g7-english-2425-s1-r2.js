@@ -225,7 +225,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "shopping"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«summer holiday» is the fixed phrase."
     },
     {
      "m": 1,
@@ -236,7 +237,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "were"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "Past simple with a singular subject: the weather was hot."
     },
     {
      "m": 1,
@@ -247,7 +249,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "stops"
      ],
      "a": 0,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "After «didn't» use the base verb: didn't stop."
     },
     {
      "m": 1,
@@ -258,7 +261,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "cinema"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "The place where you ride a horse and swim: the beach."
     },
     {
      "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "swim"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "After «like» use -ing: I like swimming."
     },
     {
      "m": 1,
@@ -280,7 +285,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "barbecue"
      ],
      "a": 2,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "«we had a barbecue» means a meal cooked outside."
     },
     {
      "m": 1,
@@ -291,7 +297,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "for"
      ],
      "a": 2,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "Fixed phrase: famous for its places."
     },
     {
      "m": 1,
@@ -302,7 +309,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "most"
      ],
      "a": 0,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "Superlative needs «the»: the happiest person."
     },
     {
      "m": 1,
@@ -313,7 +321,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "forget"
      ],
      "a": 1,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "After «hope to» use the base verb: hope to visit."
     },
     {
      "m": 1,
@@ -324,7 +333,8 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
       "after"
      ],
      "a": 1,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "«next year» refers to the coming year."
     }
    ]
   },

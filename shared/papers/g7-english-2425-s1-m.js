@@ -223,7 +223,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "discovered"
      ],
      "a": 0,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "Adjective after «most»: the most famous explorers."
     },
     {
      "m": 1,
@@ -234,7 +235,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "and"
      ],
      "a": 2,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«and» joins two similar nouns: explorers and navigators."
     },
     {
      "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "centre"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "«century» means a period of 100 years."
     },
     {
      "m": 1,
@@ -256,7 +259,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "show"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Past simple: he showed a deep interest."
     },
     {
      "m": 1,
@@ -267,7 +271,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "navigated"
      ],
      "a": 1,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "After «liked» use a noun: liked navigation."
     },
     {
      "m": 1,
@@ -278,7 +283,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "fought"
      ],
      "a": 0,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "Past simple: he wrote many guides."
     },
     {
      "m": 1,
@@ -289,7 +295,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "his"
      ],
      "a": 2,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "Possessive adjective for «he»: in his lifetime."
     },
     {
      "m": 1,
@@ -300,7 +307,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "guiding"
      ],
      "a": 1,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "Noun after «his»: his knowledge of the Indian Ocean."
     },
     {
      "m": 1,
@@ -311,7 +319,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "in"
      ],
      "a": 2,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "Use «in» with a year: died in 1500."
     },
     {
      "m": 1,
@@ -322,7 +331,8 @@ window.PAPERS["g7-english-2425-s1-m"] = {
       "than"
      ],
      "a": 1,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "Superlative needs «the»: one of the greatest legacies."
     }
    ]
   },

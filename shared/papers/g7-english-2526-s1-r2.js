@@ -169,8 +169,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "bowling alley"
           ],
           "a": 0,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "A place with clowns and animals: circus."
+    },
         {
           "m": 1,
           "q": "",
@@ -180,8 +181,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "clown"
           ],
           "a": 2,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "A funny performer who makes people laugh: clown."
+    },
         {
           "m": 1,
           "q": "",
@@ -191,8 +193,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "animator"
           ],
           "a": 0,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "A brave person who jumps through fire: stunt performer."
+    },
         {
           "m": 1,
           "q": "",
@@ -202,8 +205,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "beak"
           ],
           "a": 1,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "A camel has a hump on its back."
+    },
         {
           "m": 1,
           "q": "",
@@ -213,8 +217,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "bite"
           ],
           "a": 2,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "The monkey tries to bite a banana."
+    },
         {
           "m": 1,
           "q": "",
@@ -224,8 +229,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "hasn’t been"
           ],
           "a": 0,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Present perfect negative with «I»: I haven't been."
+    },
         {
           "m": 1,
           "q": "",
@@ -235,8 +241,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "went"
           ],
           "a": 0,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "«are going to» for a plan: we are going to visit."
+    },
         {
           "m": 1,
           "q": "",
@@ -246,8 +253,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "have"
           ],
           "a": 1,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "First conditional: if it's sunny, we will go."
+    },
         {
           "m": 1,
           "q": "",
@@ -257,8 +265,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "after"
           ],
           "a": 1,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "«already» is used with the present perfect: I've already packed."
+    },
         {
           "m": 1,
           "q": "",
@@ -268,8 +277,9 @@ window.PAPERS["g7-english-2526-s1-r2"] = {
             "for"
           ],
           "a": 2,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "«for the trip» shows purpose."
+    }
       ]
     },
     {

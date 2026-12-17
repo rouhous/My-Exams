@@ -169,8 +169,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "writer"
           ],
           "a": 1,
-          "paperNumber": 1
-        },
+          "paperNumber": 1,
+     "e": "A person who works on TV shows is a presenter."
+    },
         {
           "m": 1,
           "q": "",
@@ -180,8 +181,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "do"
           ],
           "a": 0,
-          "paperNumber": 2
-        },
+          "paperNumber": 2,
+     "e": "After «has» use the past participle: has done."
+    },
         {
           "m": 1,
           "q": "",
@@ -191,8 +193,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "will"
           ],
           "a": 0,
-          "paperNumber": 3
-        },
+          "paperNumber": 3,
+     "e": "Present continuous for a future arrangement: she is meeting."
+    },
         {
           "m": 1,
           "q": "",
@@ -202,8 +205,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "comedian"
           ],
           "a": 2,
-          "paperNumber": 4
-        },
+          "paperNumber": 4,
+     "e": "A person who makes people laugh: comedian."
+    },
         {
           "m": 1,
           "q": "",
@@ -213,8 +217,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "at"
           ],
           "a": 0,
-          "paperNumber": 5
-        },
+          "paperNumber": 5,
+     "e": "«for» + a period of time: for two years."
+    },
         {
           "m": 1,
           "q": "",
@@ -224,8 +229,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "starting"
           ],
           "a": 1,
-          "paperNumber": 6
-        },
+          "paperNumber": 6,
+     "e": "Present simple with «it» takes -s: it starts."
+    },
         {
           "m": 1,
           "q": "",
@@ -235,8 +241,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "theatre"
           ],
           "a": 2,
-          "paperNumber": 7
-        },
+          "paperNumber": 7,
+     "e": "A place where shows are performed: theatre."
+    },
         {
           "m": 1,
           "q": "",
@@ -246,8 +253,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "puppeteer"
           ],
           "a": 2,
-          "paperNumber": 8
-        },
+          "paperNumber": 8,
+     "e": "A person who acts on a children's show: puppeteer."
+    },
         {
           "m": 1,
           "q": "",
@@ -257,8 +265,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "actor"
           ],
           "a": 1,
-          "paperNumber": 9
-        },
+          "paperNumber": 9,
+     "e": "A person who manages sound for TV: sound editor."
+    },
         {
           "m": 1,
           "q": "",
@@ -268,8 +277,9 @@ window.PAPERS["g7-english-2526-s1-e"] = {
             "seen"
           ],
           "a": 0,
-          "paperNumber": 10
-        }
+          "paperNumber": 10,
+     "e": "After «will» use the base verb: will see."
+    }
       ]
     },
     {

@@ -226,7 +226,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "the"
      ],
      "a": 2,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "Superlative needs «the»: one of the greatest scientists."
     },
     {
      "m": 1,
@@ -237,7 +238,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "bought"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "Fixed expression: he was born in 1210."
     },
     {
      "m": 1,
@@ -248,7 +250,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "moving"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "Past simple for a finished action: he moved to Egypt."
     },
     {
      "m": 1,
@@ -259,7 +262,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "travelled"
      ],
      "a": 1,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Past simple: he studied medicine."
     },
     {
      "m": 1,
@@ -270,7 +274,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "detective"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "Adjective before a noun: a famous doctor."
     },
     {
      "m": 1,
@@ -281,7 +286,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "treating"
      ],
      "a": 2,
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "Past continuous after «was»: he was treating sick people."
     },
     {
      "m": 1,
@@ -292,7 +298,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "has"
      ],
      "a": 1,
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "Past simple of be with «he»: he was the first person."
     },
     {
      "m": 1,
@@ -303,7 +310,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "visited"
      ],
      "a": 0,
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "Past simple: he wrote many books."
     },
     {
      "m": 1,
@@ -314,7 +322,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "spent"
      ],
      "a": 1,
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "Past simple: he died in 1288."
     },
     {
      "m": 1,
@@ -325,7 +334,8 @@ window.PAPERS["g7-english-2425-s1-e"] = {
       "of"
      ],
      "a": 2,
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "Fixed phrase: at the age of 78."
     }
    ]
   },
