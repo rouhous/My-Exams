@@ -370,12 +370,12 @@ window.PAPERS["g9-english-trial-e"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-     {"m": 1, "q": "5. What objects can families borrow from these libraries?", "lines": 2, "points": [{"m": 1, "t": "tools, cameras, sewing machines"}], "paperNumber": 5, "e": "الإجابة النموذجية: tools, cameras, sewing machines."},
-     {"m": 1, "q": "6. Why does the writer say that buying such objects wastes money?", "lines": 2, "points": [{"m": 1, "t": "families use them only once"}], "paperNumber": 6, "e": "الإجابة النموذجية: families use them only once."},
-     {"m": 1, "q": "7. What do families save when they share one object?", "lines": 2, "points": [{"m": 1, "t": "money and materials"}], "paperNumber": 7, "e": "الإجابة النموذجية: money and materials."},
-     {"m": 1, "q": "8. What must staff be trained to do?", "lines": 2, "points": [{"m": 1, "t": "check each machine"}], "paperNumber": 8, "e": "الإجابة النموذجية: check each machine."},
-     {"m": 1, "q": "9. What should members leave when they borrow an object?", "lines": 2, "points": [{"m": 1, "t": "a small deposit"}], "paperNumber": 9, "e": "الإجابة النموذجية: a small deposit."},
-     {"m": 1, "q": "10. What does the writer say a library can become?", "lines": 2, "points": [{"m": 1, "t": "a place teaching skills"}], "paperNumber": 10, "e": "الإجابة النموذجية: a place teaching skills."}
+     {"m": 1, "q": "What objects can families borrow from these libraries?", "lines": 2, "points": [{"m": 1, "t": "tools, cameras, sewing machines"}], "paperNumber": 5, "e": "الإجابة النموذجية: tools, cameras, sewing machines."},
+     {"m": 1, "q": "Why does the writer say that buying such objects wastes money?", "lines": 2, "points": [{"m": 1, "t": "families use them only once"}], "paperNumber": 6, "e": "الإجابة النموذجية: families use them only once."},
+     {"m": 1, "q": "What do families save when they share one object?", "lines": 2, "points": [{"m": 1, "t": "money and materials"}], "paperNumber": 7, "e": "الإجابة النموذجية: money and materials."},
+     {"m": 1, "q": "What must staff be trained to do?", "lines": 2, "points": [{"m": 1, "t": "check each machine"}], "paperNumber": 8, "e": "الإجابة النموذجية: check each machine."},
+     {"m": 1, "q": "What should members leave when they borrow an object?", "lines": 2, "points": [{"m": 1, "t": "a small deposit"}], "paperNumber": 9, "e": "الإجابة النموذجية: a small deposit."},
+     {"m": 1, "q": "What does the writer say a library can become?", "lines": 2, "points": [{"m": 1, "t": "a place teaching skills"}], "paperNumber": 10, "e": "الإجابة النموذجية: a place teaching skills."}
     ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {

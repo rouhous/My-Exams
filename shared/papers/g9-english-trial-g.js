@@ -370,12 +370,12 @@ window.PAPERS["g9-english-trial-g"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-     {"m": 1, "q": "5. What time did some parents want lessons to begin?", "lines": 2, "points": [{"m": 1, "t": "eight o'clock"}], "paperNumber": 5, "e": "الإجابة النموذجية: eight o'clock."},
-     {"m": 1, "q": "6. Why were pupils arriving tired?", "lines": 2, "points": [{"m": 1, "t": "they sleep too little"}], "paperNumber": 6, "e": "الإجابة النموذجية: they sleep too little."},
-     {"m": 1, "q": "7. What did pupils who started one hour later get?", "lines": 2, "points": [{"m": 1, "t": "better marks"}], "paperNumber": 7, "e": "الإجابة النموذجية: better marks."},
-     {"m": 1, "q": "8. Why is the change cheap?", "lines": 2, "points": [{"m": 1, "t": "no new buildings needed"}], "paperNumber": 8, "e": "الإجابة النموذجية: no new buildings needed."},
-     {"m": 1, "q": "9. What could the school do for pupils who arrive early?", "lines": 2, "points": [{"m": 1, "t": "open its gate early"}], "paperNumber": 9, "e": "الإجابة النموذجية: open its gate early."},
-     {"m": 1, "q": "10. How should the school decide after one term?", "lines": 2, "points": [{"m": 1, "t": "by counting absences"}], "paperNumber": 10, "e": "الإجابة النموذجية: by counting absences."}
+     {"m": 1, "q": "What time did some parents want lessons to begin?", "lines": 2, "points": [{"m": 1, "t": "eight o'clock"}], "paperNumber": 5, "e": "الإجابة النموذجية: eight o'clock."},
+     {"m": 1, "q": "Why were pupils arriving tired?", "lines": 2, "points": [{"m": 1, "t": "they sleep too little"}], "paperNumber": 6, "e": "الإجابة النموذجية: they sleep too little."},
+     {"m": 1, "q": "What did pupils who started one hour later get?", "lines": 2, "points": [{"m": 1, "t": "better marks"}], "paperNumber": 7, "e": "الإجابة النموذجية: better marks."},
+     {"m": 1, "q": "Why is the change cheap?", "lines": 2, "points": [{"m": 1, "t": "no new buildings needed"}], "paperNumber": 8, "e": "الإجابة النموذجية: no new buildings needed."},
+     {"m": 1, "q": "What could the school do for pupils who arrive early?", "lines": 2, "points": [{"m": 1, "t": "open its gate early"}], "paperNumber": 9, "e": "الإجابة النموذجية: open its gate early."},
+     {"m": 1, "q": "How should the school decide after one term?", "lines": 2, "points": [{"m": 1, "t": "by counting absences"}], "paperNumber": 10, "e": "الإجابة النموذجية: by counting absences."}
     ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {

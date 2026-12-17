@@ -370,12 +370,12 @@ window.PAPERS["g9-english-trial-f"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-     {"m": 1, "q": "5. What did the council plan to build in place of the park?", "lines": 2, "points": [{"m": 1, "t": "a car park"}], "paperNumber": 5, "e": "الإجابة النموذجية: a car park."},
-     {"m": 1, "q": "6. Who asked for a meeting with the council?", "lines": 2, "points": [{"m": 1, "t": "many residents"}], "paperNumber": 6, "e": "الإجابة النموذجية: many residents."},
-     {"m": 1, "q": "7. When would a car park be used?", "lines": 2, "points": [{"m": 1, "t": "mainly in the morning"}], "paperNumber": 7, "e": "الإجابة النموذجية: mainly in the morning."},
-     {"m": 1, "q": "8. What do trees do in a hot country?", "lines": 2, "points": [{"m": 1, "t": "cool the air"}], "paperNumber": 8, "e": "الإجابة النموذجية: cool the air."},
-     {"m": 1, "q": "9. Why do the small shopkeepers lose money?", "lines": 2, "points": [{"m": 1, "t": "customers cannot park"}], "paperNumber": 9, "e": "الإجابة النموذجية: customers cannot park."},
-     {"m": 1, "q": "10. What compromise does the writer suggest?", "lines": 2, "points": [{"m": 1, "t": "keep half the park"}], "paperNumber": 10, "e": "الإجابة النموذجية: keep half the park."}
+     {"m": 1, "q": "What did the council plan to build in place of the park?", "lines": 2, "points": [{"m": 1, "t": "a car park"}], "paperNumber": 5, "e": "الإجابة النموذجية: a car park."},
+     {"m": 1, "q": "Who asked for a meeting with the council?", "lines": 2, "points": [{"m": 1, "t": "many residents"}], "paperNumber": 6, "e": "الإجابة النموذجية: many residents."},
+     {"m": 1, "q": "When would a car park be used?", "lines": 2, "points": [{"m": 1, "t": "mainly in the morning"}], "paperNumber": 7, "e": "الإجابة النموذجية: mainly in the morning."},
+     {"m": 1, "q": "What do trees do in a hot country?", "lines": 2, "points": [{"m": 1, "t": "cool the air"}], "paperNumber": 8, "e": "الإجابة النموذجية: cool the air."},
+     {"m": 1, "q": "Why do the small shopkeepers lose money?", "lines": 2, "points": [{"m": 1, "t": "customers cannot park"}], "paperNumber": 9, "e": "الإجابة النموذجية: customers cannot park."},
+     {"m": 1, "q": "What compromise does the writer suggest?", "lines": 2, "points": [{"m": 1, "t": "keep half the park"}], "paperNumber": 10, "e": "الإجابة النموذجية: keep half the park."}
     ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {

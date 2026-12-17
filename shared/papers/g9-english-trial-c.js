@@ -370,12 +370,12 @@ window.PAPERS["g9-english-trial-c"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-     {"m": 1, "q": "5. How many plastic bottles were thrown away in one week?", "lines": 2, "points": [{"m": 1, "t": "more than two thousand"}], "paperNumber": 5, "e": "الإجابة النموذجية: more than two thousand."},
-     {"m": 1, "q": "6. What did the team suggest the school should do?", "lines": 2, "points": [{"m": 1, "t": "stop selling bottled water"}], "paperNumber": 6, "e": "الإجابة النموذجية: stop selling bottled water."},
-     {"m": 1, "q": "7. How long do plastic bottles stay in the ground?", "lines": 2, "points": [{"m": 1, "t": "hundreds of years"}], "paperNumber": 7, "e": "الإجابة النموذجية: hundreds of years."},
-     {"m": 1, "q": "8. What can the school install instead of buying bottles?", "lines": 2, "points": [{"m": 1, "t": "two water fountains"}], "paperNumber": 8, "e": "الإجابة النموذجية: two water fountains."},
-     {"m": 1, "q": "9. What should the school keep in the office for emergencies?", "lines": 2, "points": [{"m": 1, "t": "some bottled water"}], "paperNumber": 9, "e": "الإجابة النموذجية: some bottled water."},
-     {"m": 1, "q": "10. How does the writer suggest the school should begin?", "lines": 2, "points": [{"m": 1, "t": "one month of teaching"}], "paperNumber": 10, "e": "الإجابة النموذجية: one month of teaching."}
+     {"m": 1, "q": "How many plastic bottles were thrown away in one week?", "lines": 2, "points": [{"m": 1, "t": "more than two thousand"}], "paperNumber": 5, "e": "الإجابة النموذجية: more than two thousand."},
+     {"m": 1, "q": "What did the team suggest the school should do?", "lines": 2, "points": [{"m": 1, "t": "stop selling bottled water"}], "paperNumber": 6, "e": "الإجابة النموذجية: stop selling bottled water."},
+     {"m": 1, "q": "How long do plastic bottles stay in the ground?", "lines": 2, "points": [{"m": 1, "t": "hundreds of years"}], "paperNumber": 7, "e": "الإجابة النموذجية: hundreds of years."},
+     {"m": 1, "q": "What can the school install instead of buying bottles?", "lines": 2, "points": [{"m": 1, "t": "two water fountains"}], "paperNumber": 8, "e": "الإجابة النموذجية: two water fountains."},
+     {"m": 1, "q": "What should the school keep in the office for emergencies?", "lines": 2, "points": [{"m": 1, "t": "some bottled water"}], "paperNumber": 9, "e": "الإجابة النموذجية: some bottled water."},
+     {"m": 1, "q": "How does the writer suggest the school should begin?", "lines": 2, "points": [{"m": 1, "t": "one month of teaching"}], "paperNumber": 10, "e": "الإجابة النموذجية: one month of teaching."}
     ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
