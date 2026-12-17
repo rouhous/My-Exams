@@ -21,7 +21,7 @@ window.PAPERS["g11-english-elective-2526-s1-r3"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 11,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFG",
   "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g11-2526-s1-72595c4d.pdf",
@@ -287,7 +287,7 @@ window.PAPERS["g11-english-elective-2526-s1-r3"] = {
           "4  This small, dusty garage became their first office, warehouse, and shipping center. Jeff built the first website on computers set up on cheap desks made from old doors. The couple used their own money and invested their savings to help the business grow. They also received financial help from Jeff’s parents. At this stage, there were no employees or advanced systems.",
           "5  Jeff chose the name “Amazon” because it reminded him of the largest river in the world. He wanted his company to represent size, strength, and endless choice. On July 16, 1995, the website officially launched. Within one month, they received orders from all fifty American states and many foreign countries. Every book was packed and shipped from the same garage, surprising many people.",
           "6  The daily work at Amazon was physically demanding. Team members had to work very hard, packing and wrapping orders by hand while sitting on the floor for many hours. A computer sound signalled each new order, and everyone stopped to check where it came from. Customers enjoyed the convenience of shopping from home and finding books that were not available in local shops. This positive response encouraged Jeff to think beyond his original idea.",
-          "7  From the beginning, Jeff planned to create more than just a bookshop or a computer store. He described his vision as “The Everything Store.” He wanted to build a global business with endless choices. Over time, Amazon added music, electronics, clothing, and other products. What began in a small garage became a success, proving that strong vision and determination can transform a simple idea into lasting results."
+          "7  From the beginning, Jeff planned to create more than just a bookshop or a computer store. He described his vision as “The Everything Store.” He wanted to build a global business with endless choices. Over time, Amazon added music, electronics, clothing, and other products. What began in a small garage became a success, proving that strong vision can transform a simple idea into lasting results."
         ],
         "note": "صندوق العناوين الفرعية لمهمة المطابقة (فيه ثلاثة عناوين زائدة): A. Choosing the product — B. The garage office — C. The internet revolution — D. A Name with meaning — E. Customers positive feedback — F. A cross-country drive — G. The Everything Store"
       },
