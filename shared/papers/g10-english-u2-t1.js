@@ -442,7 +442,7 @@ window.PAPERS["g10-english-u2-t1"] = {
     },
     {
      "m": 1,
-     "q": "10. What does the speaker say is needed?",
+     "q": "10. What does the writer say is needed?",
      "o": [
       "No action",
       "Long-term action",
