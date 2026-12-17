@@ -404,7 +404,7 @@ window.PAPERS["g8-english-2425-s1-e"] = {
      "The printing press, invented by Johannes Gutenberg in 1440, is one of the most important inventions ever made. Before it existed, books and documents had to be copied by hand, which was slow and costly.",
      "This meant only rich people or scholars could afford books. Gutenberg’s press changed that by allowing books to be made quickly and cheaply. Using movable metal letters, the press made it possible to print many copies of the same book, which makes books spread very quickly.",
      "This invention made a big difference. Books became affordable and cheaper, helping more people learn to read and discover new ideas. The printing press helped spark important movements like the Reformation by making it easier to share knowledge and different opinions.",
-     "Some people worried it might spread new different ideas they didn’t agree with, but in the end, the printing press led to huge growth in learning and culture. Gutenberg’s press didn’t only change reading and writing, it changed the world."
+     "Some people worried it might spread new different ideas they didn’t agree with, but in the end, the printing press led to huge growth in learning and culture. Gutenberg’s press didn’t only change reading and writing, it changed the world. Today, a pupil can print a page in a minute, and a newspaper can reach a reader on the other side of the world before breakfast. The machine that made this possible was built more than five hundred years ago, yet its idea is still with us."
     ]
    },
    "items": [

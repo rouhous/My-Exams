@@ -448,13 +448,12 @@ window.PAPERS["g8-english-2526-s1-e"] = {
       "instruction": "Read the text. Then complete the task.",
       "text": {
         "body": [
-          "My name is Huda. Last year, my friends and I decided to spend our holiday doing useful things, so we joined a summer school that organized different and enjoyable activities for students. The school arranged a special camping trip to the mountains. The aim of the trip was to encourage teachers and students to work together and plan many exciting activities.",
-          "On the first day, we climbed the mountain. Although it was hard, it was also fun because we worked as a team to help each other reach the top. The view was amazing, and we could see the forest and the river below.",
-          "On the second day, we went on a nature walk to look for animals. We were surprised to see birds, rabbits, and even some foxes. We took notes about our findings because the teacher asked us to submit a report at the end of the trip.",
-          "On the third day, we explored the area around the camp and discovered a small village to the east. The people there welcomed us warmly. They offered us food and water and showed us how life in simple houses could be. They also taught us how they planted their own vegetables. They even gave us some carrots, which were very delicious.",
-          "At the end of the trip, we submitted our reports to the school. The manager was very pleased with our findings. We won the prize for the best report. We loved this wonderful experience, which was full of teamwork, learning, and joy.",
-          "For each question, write a short answer (not more than FOUR WORDS or a NUMBER)"
-        ]
+     "My name is Huda. Last year, my friends and I decided to spend our holiday doing useful things, so we joined a summer school that organized different and enjoyable activities for students. The school arranged a special camping trip to the mountains. The aim of the trip was to encourage teachers and students to work together and plan many exciting activities.",
+     "On the first day, we climbed the mountain. Although it was hard, it was also fun because we worked as a team to help each other reach the top. The view was amazing, and we could see the forest and the river below.",
+     "On the second day, we went on a nature walk to look for animals. We were surprised to see birds, rabbits, and even some foxes. We took notes about our findings because the teacher asked us to submit a report at the end of the trip.",
+     "On the third day, we explored the area around the camp and discovered a small village to the east. The people there welcomed us warmly. They offered us food and water and showed us how life in simple houses could be. They also taught us how they planted their own vegetables. They even gave us some carrots, which were very delicious.",
+     "At the end of the trip, we submitted our reports to the school. The manager was pleased with our findings. We won the prize for the best report. We loved this experience, which was full of teamwork and joy."
+    ]
       }
     },
     {

@@ -378,10 +378,10 @@ window.PAPERS["g8-english-2526-s1-r2"] = {
    "text": {
     "body": [
      "Ali loved football more than anything else. Since he was a little boy, he dreamed of playing for his school team. He started playing football when he was five years old. Every afternoon, after finishing his homework, Ali would run to the dusty field near his house. He practiced for hours, kicking the ball against a wall, learning how to control it, and imagining himself scoring goals in front of cheering fans.",
-     "Ali was not the best player. He was younger than other boys and sometimes missed easy shots. But he never gave up. He watched football matches on TV to improve his football skills. He enjoyed watching football games with his brother every weekend. Sometimes his father took him to real football matches.",
+     "Ali was not the best player. He was younger than the others and sometimes missed easy shots. But he never gave up. He watched football matches on TV to improve his football skills. He enjoyed watching football games with his brother every weekend. Sometimes his father took him to real football matches.",
      "One day, the school announced selection of the football team. Ali was nervous, but he remembered all the hours he had practiced. During the selections, he ran fast, passed the ball well, and even scored a goal. The coach noticed his skills and chose him for the team. Ali was so happy! He trained with his teammates three days a week and made new friends.",
-     "In their first match, Ali felt nervous, but when he got the ball, he remembered his practice. He skipped past two defenders. Ali scored the winning goal and became a hero at his school. The crowd cheered, and his teammates lifted him up.",
-     "Ali learned that hard work and practicing are the keys to success. Ali’s story shows that with passion anyone can achieve their dreams."
+     "In the first match, Ali felt nervous, but when he got the ball, he remembered his practice. He skipped past two defenders. Ali scored the winning goal and became a hero at his school. The crowd cheered, and his teammates lifted him up.",
+     "Ali learned that hard work is the key to success. His story shows that passion can help anyone succeed."
     ]
    },
    "items": [

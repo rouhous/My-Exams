@@ -403,7 +403,7 @@ window.PAPERS["g8-english-2425-s1-m"] = {
      "Keeping pets can be a wonderful experience for many families. Pets like dogs, cats, and even small animals such as hamsters bring joy and friendship. They can help reduce feelings of loneliness and provide comfort during tough times. Studies show that having a pet can improve mental health by lowering stress and worry. For example, owning a dog or cat can make you feel happier.",
      "However, keeping a pet also comes with important responsibilities. Pets need regular care, including feeding, grooming, and exercise. This can take a lot of time and may not fit everyone’s lifestyle. Additionally, pets can be expensive, with costs for food, veterinary care, and foods adding up quickly.",
      "Another factor to consider is the long-term commitment. Many pets can live for several years, so owners need to plan for their care over time. It’s important to think carefully about whether a pet is a good fit for your home and lifestyle.",
-     "In conclusion, while keeping pets can bring joy and company, it also requires time, loyalty, and money. Likely pet owners should consider these factors before deciding to get a pet."
+     "In conclusion, while keeping pets can bring joy and company, it also requires time, loyalty, and money. Likely pet owners should consider these factors before deciding to get a pet. A pet is a friend for many years, and a friend needs attention every day."
     ]
    },
    "items": [

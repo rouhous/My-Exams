@@ -438,13 +438,12 @@ window.PAPERS["g8-english-2526-s1-m"] = {
       "instruction": "Read the text. Then complete the task.",
       "text": {
         "body": [
-          "One bright Saturday morning, Ahmed and his sister Mariam decided to go for a walk in the woods near their village. The air was fresh, and the sun was shining through the tall trees. They carried a small backpack filled with fruits and sandwiches.",
-          "As they walked along the narrow path, they saw tall trees and colourful butterflies. Birds were singing on the branches. They also noticed a deer stepped carefully between the trees, stopping to drink water from a small lake. Mariam quickly took a photo, while Ahmed collected a few colourful leaves for his school project.",
-          "After some time, they reached a wide river. The water was clear, and tiny fish moved between the rocks. They sat on a large stone to enjoy their lunch, and shared stories about school, hobbies, and dreams for the future.",
-          "Few minutes later, they heard a sudden strange sound behind the trees. They were very afraid. They stopped talking and looked at the bushes thinking of the danger that might come from there, but then a rabbit jumped out. They both laughed loudly. Just as they were about to leave, they were very surprised to see something shining. Ahmed walked closer and found a golden key under the water. They wondered what secret the key would unlock.",
-          "As the sun began to set, Ahmed and Mariam walked home. Their hearts were full of joy. It had been a wonderful day.",
-          "For each question, write a short answer (not more than FOUR WORDS or a NUMBER)"
-        ]
+     "One bright Saturday morning, Ahmed and his sister Mariam decided to go for a walk in the woods near their village. The air was fresh, and the sun was shining through the tall trees. They carried a small backpack filled with fruits and sandwiches.",
+     "As they walked along the narrow path, they saw tall trees and colourful butterflies. Birds were singing on the branches. They also noticed a deer stepped carefully between the trees, stopping to drink water from a small lake. Mariam quickly took a photo, while Ahmed collected a few colourful leaves for his school project.",
+     "After some time, they reached a wide river. The water was clear, and tiny fish moved between the rocks. They sat on a large stone to enjoy their lunch, and shared stories about school, hobbies, and dreams for the future.",
+     "Few minutes later, they heard a sudden strange sound behind the trees. They were very afraid. They stopped talking and looked at the bushes thinking of the danger that might come from there, but then a rabbit jumped out. They both laughed loudly. Just as they were about to leave, they were very surprised to see something shining. Ahmed walked closer and found a golden key under the water. They wondered what secret the key would unlock.",
+     "As the sun began to set, Ahmed and Mariam walked home. Their hearts were full of joy. It had been a wonderful day."
+    ]
       }
     },
     {

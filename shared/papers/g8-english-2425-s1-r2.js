@@ -397,7 +397,7 @@ window.PAPERS["g8-english-2425-s1-r2"] = {
     "body": [
      "Mobile phones have become a big part of our daily lives. They offer many benefits, but there are also some downsides. One advantage of using a mobile phone is that it keeps us connected. We can easily call or text our friends and family anytime and anywhere. This is especially helpful when we need to share important news or need help.",
      "Another benefit is access to information. With a smartphone, we can find answers to our questions quickly or learn new things through apps and the internet. However, there are some disadvantages. First, spending too much time on our phones can affect our health. We may get headaches or feel tired. Second, using phones too much can lead to less face-to-face interaction with friends and family. It is important to find a balance between using our phones and enjoying real-life connections.",
-     "In conclusion, mobile phones can be very useful if we use them wisely and do not let them control our time."
+     "In conclusion, mobile phones can be very useful if we use them wisely and do not let them control our time. A phone that is switched off during a lesson and put away at dinner helps a student more than a phone full of games. The tool is useful only when the person decides when to use it, and when to leave it in the bag."
     ]
    },
    "items": [
