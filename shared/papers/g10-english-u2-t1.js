@@ -219,7 +219,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "turbine"
      ],
      "a": 2,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "A long period without enough rain is a drought."
     },
     {
      "m": 1,
@@ -231,7 +232,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "heatwave"
      ],
      "a": 3,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "An extremely hot period is a heatwave."
     },
     {
      "m": 1,
@@ -243,7 +245,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "microphone"
      ],
      "a": 0,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "A greenhouse gas traps heat in the atmosphere."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "data cable"
      ],
      "a": 1,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Your carbon footprint is the carbon released by an activity."
     },
     {
      "m": 1,
@@ -267,7 +271,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "signal strength"
      ],
      "a": 2,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "Melting ice raises the sea level along coasts."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."
@@ -285,7 +290,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "because"
      ],
      "a": 3,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«because» gives the reason: drier because temperatures are rising."
     },
     {
      "m": 1,
@@ -297,7 +303,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "carboning foot"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "The correct compound noun is carbon footprint."
     },
     {
      "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "were"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "First conditional: if emissions grow, the sea level will rise."
     },
     {
      "m": 1,
@@ -321,7 +329,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "although"
      ],
      "a": 2,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«therefore» shows a result: the reservoir was low; therefore the town reduced use."
     },
     {
      "m": 1,
@@ -333,7 +342,8 @@ window.PAPERS["g10-english-u2-t1"] = {
       "to help"
      ],
      "a": 3,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«to help» expresses purpose: plant trees to help reduce the footprint."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."

@@ -219,7 +219,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "archaeologist"
      ],
      "a": 3,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "A specialist who studies ancient remains is an archaeologist."
     },
     {
      "m": 1,
@@ -231,7 +232,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "excavation"
      ],
      "a": 3,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "The careful digging of a historic site is an excavation."
     },
     {
      "m": 1,
@@ -243,7 +245,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "artefact"
      ],
      "a": 3,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "An object made or used long ago is an artefact."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "trade route"
      ],
      "a": 3,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "A historic path used to exchange goods is a trade route."
     },
     {
      "m": 1,
@@ -267,7 +271,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "heritage"
      ],
      "a": 3,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "The culture and historic places we inherit are our heritage."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."
@@ -285,7 +290,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "were using"
      ],
      "a": 2,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "Passive past: the harbour was used by traders centuries ago."
     },
     {
      "m": 1,
@@ -297,7 +303,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "extremely well"
      ],
      "a": 3,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "Adverb + adverb: extremely well preserved."
     },
     {
      "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "discovered was"
      ],
      "a": 0,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "Passive past: the inscription was discovered in 2019."
     },
     {
      "m": 1,
@@ -321,7 +329,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "particulars"
      ],
      "a": 1,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Adverb before an adjective: particularly important."
     },
     {
      "m": 1,
@@ -333,7 +342,8 @@ window.PAPERS["g10-english-u4-t1"] = {
       "are displaying yesterday"
      ],
      "a": 2,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "Passive past with a plural subject: were displayed in a museum."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."

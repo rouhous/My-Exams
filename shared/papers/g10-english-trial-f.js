@@ -221,7 +221,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "solar panel"
           ],
           "a": 3,
-          "paperNumber": 1
+          "paperNumber": 1,
+     "e": "A solar panel changes sunlight into electricity."
         },
         {
           "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "camera tripod"
           ],
           "a": 0,
-          "paperNumber": 2
+          "paperNumber": 2,
+     "e": "A wind turbine generates power from wind."
         },
         {
           "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "seawater salt"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+     "e": "Electricity made from moving water is hydropower."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "headline"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+     "e": "A battery stores electrical energy."
         },
         {
           "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "grid"
           ],
           "a": 3,
-          "paperNumber": 5
+          "paperNumber": 5,
+     "e": "The power grid is the network that distributes electricity."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -287,7 +292,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "because"
           ],
           "a": 3,
-          "paperNumber": 1
+          "paperNumber": 1,
+     "e": "«because» gives the reason: drier because temperatures are rising."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "carboning foot"
           ],
           "a": 0,
-          "paperNumber": 2
+          "paperNumber": 2,
+     "e": "The correct compound noun is carbon footprint."
         },
         {
           "m": 1,
@@ -311,7 +318,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "were"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+     "e": "First conditional: if emissions grow, the sea level will rise."
         },
         {
           "m": 1,
@@ -323,7 +331,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "although"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+     "e": "«therefore» shows a result: the reservoir was low; therefore the town reduced use."
         },
         {
           "m": 1,
@@ -335,7 +344,8 @@ window.PAPERS["g10-english-trial-f"] = {
             "to help"
           ],
           "a": 3,
-          "paperNumber": 5
+          "paperNumber": 5,
+     "e": "«to help» expresses purpose: plant trees to help reduce the footprint."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."

@@ -219,7 +219,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "solar panel"
      ],
      "a": 3,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "A solar panel changes sunlight into electricity."
     },
     {
      "m": 1,
@@ -231,7 +232,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "camera tripod"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "A wind turbine generates power from wind."
     },
     {
      "m": 1,
@@ -243,7 +245,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "seawater salt"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "Electricity made from moving water is hydropower."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "headline"
      ],
      "a": 2,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "A battery stores electrical energy."
     },
     {
      "m": 1,
@@ -267,7 +271,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "grid"
      ],
      "a": 3,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "The power grid is the network that distributes electricity."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."
@@ -285,7 +290,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "so that it"
      ],
      "a": 0,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«but» contrasts two ideas: clean but depends on sunlight."
     },
     {
      "m": 1,
@@ -309,7 +315,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "despite"
      ],
      "a": 2,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "«when» introduces the time condition: useful when the wind is strong."
     },
     {
      "m": 1,
@@ -333,7 +340,8 @@ window.PAPERS["g10-english-u3-t1"] = {
       "despite of"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«so that» expresses purpose: stores energy so that it can be used at night."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."

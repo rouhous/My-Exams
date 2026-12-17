@@ -219,7 +219,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "glacier"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "A website that publishes regular articles is a blog."
     },
     {
      "m": 1,
@@ -231,7 +232,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "valley"
      ],
      "a": 2,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "An online place where students share work is a platform."
     },
     {
      "m": 1,
@@ -243,7 +245,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "upload"
      ],
      "a": 3,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "To put a video onto a website is to upload."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "fossil"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Personal information should be kept private."
     },
     {
      "m": 1,
@@ -267,7 +271,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "ruin"
      ],
      "a": 1,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "A trustworthy article identifies its source."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."
@@ -285,7 +290,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "reliabler"
      ],
      "a": 2,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "Comparative with «than»: more reliable than the old one."
     },
     {
      "m": 1,
@@ -297,7 +303,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "check out"
      ],
      "a": 3,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«check out» means to verify: check out the information before forwarding."
     },
     {
      "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "quickliest"
      ],
      "a": 0,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "Comparative adverb: loads more quickly than a very large one."
     },
     {
      "m": 1,
@@ -321,7 +329,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "run out of"
      ],
      "a": 1,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«stay away from» means avoid: stay away from suspicious links."
     },
     {
      "m": 1,
@@ -333,7 +342,8 @@ window.PAPERS["g10-english-u1-t1"] = {
       "easy"
      ],
      "a": 2,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "The comparative of easy is easier: easier to read."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."

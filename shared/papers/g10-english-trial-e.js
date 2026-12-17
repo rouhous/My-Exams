@@ -221,7 +221,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "drought"
           ],
           "a": 3,
-          "paperNumber": 1
+          "paperNumber": 1,
+     "e": "A long period without enough rain is a drought."
         },
         {
           "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "heatwave"
           ],
           "a": 3,
-          "paperNumber": 2
+          "paperNumber": 2,
+     "e": "An extremely hot period is a heatwave."
         },
         {
           "m": 1,
@@ -245,7 +247,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "greenhouse gas"
           ],
           "a": 3,
-          "paperNumber": 3
+          "paperNumber": 3,
+     "e": "A greenhouse gas traps heat in the atmosphere."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "carbon footprint"
           ],
           "a": 3,
-          "paperNumber": 4
+          "paperNumber": 4,
+     "e": "Your carbon footprint is the carbon released by an activity."
         },
         {
           "m": 1,
@@ -269,7 +273,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "sea level"
           ],
           "a": 3,
-          "paperNumber": 5
+          "paperNumber": 5,
+     "e": "Melting ice raises the sea level along coasts."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -287,7 +292,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "so that it"
           ],
           "a": 2,
-          "paperNumber": 1
+          "paperNumber": 1,
+     "e": "«but» contrasts two ideas: clean but depends on sunlight."
         },
         {
           "m": 1,
@@ -311,7 +317,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "despite"
           ],
           "a": 0,
-          "paperNumber": 3
+          "paperNumber": 3,
+     "e": "«when» introduces the time condition: useful when the wind is strong."
         },
         {
           "m": 1,
@@ -335,7 +342,8 @@ window.PAPERS["g10-english-trial-e"] = {
             "despite of"
           ],
           "a": 2,
-          "paperNumber": 5
+          "paperNumber": 5,
+     "e": "«so that» expresses purpose: stores energy so that it can be used at night."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
