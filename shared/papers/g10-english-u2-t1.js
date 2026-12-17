@@ -17,7 +17,7 @@ window.PAPERS["g10-english-u2-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
- "pages": 10,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -455,128 +455,37 @@ window.PAPERS["g10-english-u2-t1"] = {
    "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
    "text": {
     "body": [
-     "Climate change is linked to rising temperatures and changes in weather patterns. Burning fossil fuels produces greenhouse gases. These gases contribute to global warming, which can lead to droughts, floods and rising sea levels. People can help by saving energy, reducing waste, recycling and supporting cleaner sources of energy."
+     "In Al Buraimi, a science teacher asked her class a simple question: where does our electricity come from? The pupils guessed, argued and finally wrote to the power company. The answer surprised them. Most of the electricity arrived from stations that burn gas, and burning fossil fuels produces greenhouse gases. Those gases trap heat, and the trapped heat is one reason why climate change is linked to rising temperatures.",
+     "The class decided to measure what the school itself used. For one month, two pupils read the electricity meter every morning and wrote the number on the board. They found that the air conditioners in three empty rooms ran all day, and that the lights in the corridor were never switched off. The school was paying for energy that nobody needed.",
+     "The project grew. The pupils asked the caretaker to close two unused rooms, and they put small notices beside every switch. They asked the canteen to stop selling water in plastic cups, because reducing waste was cheaper than collecting it. They started a recycling box for paper, and the art teacher used the paper for posters. In the same month, the school planted twelve trees along the wall where the sun was strongest.",
+     "The biggest change was transport. Forty pupils used to come to school in cars that carried one person. After a survey, the school arranged two buses, and public transport helped reduce emissions and the traffic at the gate. The head teacher also invited an engineer who explained that cleaner sources of energy, such as solar panels on the roof, could supply part of the school's needs.",
+     "At the end of the year the school had used 18% less electricity than in the year before, and the saving paid for new books. But the teacher warned the class against easy optimism. One month of work does not repair a climate. Global warming can still bring droughts, floods and rising sea levels, and it will not be stopped by a single project or by one person. What is needed is long-term action, repeated every year by every school and every family.",
+     "Students can use less energy, walk or take the bus, plant a tree and ask their parents to do the same. Small actions matter, but only when they continue."
     ]
    }
   },
   {
    "title": "READING 2 (Items 11–20)",
    "items": [
-    {
-     "m": 1,
-     "q": "11. What activity produces greenhouse gases?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "burning fossil fuels"
-      }
-     ],
-     "paperNumber": 11
-    },
-    {
-     "m": 1,
-     "q": "12. Name one effect of global warming.",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "droughts"
-      }
-     ],
-     "paperNumber": 12
-    },
-    {
-     "m": 1,
-     "q": "13. Name another effect of global warming.",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "floods"
-      }
-     ],
-     "paperNumber": 13
-    },
-    {
-     "m": 1,
-     "q": "14. What can people reduce?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "waste"
-      }
-     ],
-     "paperNumber": 14
-    },
-    {
-     "m": 1,
-     "q": "15. Name one cleaner action mentioned.",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "recycling"
-      }
-     ],
-     "paperNumber": 15
-    },
-    {
-     "m": 1,
-     "q": "16. Climate change can increase temperatures.",
-     "o": [
-      "True",
-      "False"
-     ],
-     "a": 0,
-     "paperNumber": 16
-    },
-    {
-     "m": 1,
-     "q": "17. Greenhouse gases have no effect on heat.",
-     "o": [
-      "True",
-      "False"
-     ],
-     "a": 1,
-     "paperNumber": 17
-    },
-    {
-     "m": 1,
-     "q": "18. Floods can be an effect of climate change.",
-     "o": [
-      "True",
-      "False"
-     ],
-     "a": 0,
-     "paperNumber": 18
-    },
-    {
-     "m": 1,
-     "q": "19. Students can save electricity.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 1,
-     "paperNumber": 19
-    },
-    {
-     "m": 1,
-     "q": "20. The speaker says climate change can be solved in one day.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 0,
-     "paperNumber": 20
-    }
-   ],
+     {"m": 1, "q": "11. What do supporters say happens to a family's electricity bill?", "lines": 2, "points": [{"m": 1, "t": "it falls"}], "paperNumber": 11, "e": "النص: it falls."},
+     {"m": 1, "q": "12. How long does a good solar panel work?", "lines": 2, "points": [{"m": 1, "t": "about 25 years"}], "paperNumber": 12, "e": "النص: about 25 years."},
+     {"m": 1, "q": "13. When does a solar panel produce nothing?", "lines": 2, "points": [{"m": 1, "t": "at night"}], "paperNumber": 13, "e": "النص: at night."},
+     {"m": 1, "q": "14. What do builders say about the price?", "lines": 2, "points": [{"m": 1, "t": "it is expensive at the start"}], "paperNumber": 14, "e": "النص: it is expensive at the start."},
+     {"m": 1, "q": "15. Which country is mentioned as sunny?", "lines": 2, "points": [{"m": 1, "t": "Oman"}], "paperNumber": 15, "e": "النص: Oman."},
+     {"m": 1, "q": "16. What could the government offer small houses?", "lines": 2, "points": [{"m": 1, "t": "a grant"}], "paperNumber": 16, "e": "النص: a grant."},
+     {"m": 1, "q": "17. A solar panel produces electricity at night.", "o": ["True", "False"], "a": 1, "paperNumber": 17, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "18. The writer thinks the rule is a good idea with help.", "o": ["True", "False"], "a": 0, "paperNumber": 18, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "19. Builders never complain about the price.", "o": ["True", "False"], "a": 1, "paperNumber": 19, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "20. The writer says sunshine is wasted when gas is bought.", "o": ["True", "False"], "a": 0, "paperNumber": 20, "e": "النص يدعم ذلك."}
+    ],
    "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
    "text": {
     "body": [
-     "Read the text in READING 1 again. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER)."
+     "Every new building in a hot country needs electricity for cooling, light and water. Some engineers now argue that every new building should be required to carry solar panels on its roof. Others say that the rule would make houses too expensive for young families. In my opinion, the rule is a good idea, but only if the government helps with the cost.",
+     "The first argument in favour is that the sun is free and the panels last. A good solar panel works for about 25 years, and during that time it produces electricity without fuel and without smoke. In a country like Oman, where the sun shines on most days of the year, a roof is a surface that is already paid for. Supporters say that a family which installs panels sees its electricity bill fall, and that the saving slowly repays the price of the equipment.",
+     "However, there is a serious problem with the timing of that electricity. A panel produces nothing at night, and it produces less on a dusty or cloudy day. A house that needs air conditioning at two in the morning still depends on the grid. A second objection is the price: the equipment is expensive at the start, and a family that is saving for a wedding or a car will not thank a law that adds thousands of rials to the cost of its home.",
+     "These objections can be answered without abandoning the idea. The rule could begin with large buildings, such as schools, factories and shops, where the roof is big and the owner can borrow money. For small houses, the government could offer a grant that covers part of the price, or allow the owner to pay the equipment over ten years through the electricity bill. Builders who say that the price is too high are not wrong, but a cost that is paid once is different from a bill that is paid every month for ever.",
+     "In my opinion, a country that gives away its sunshine and buys gas instead is making a poor bargain. Clear rules, a fair grant and a promise that the rules will not change every year would persuade most builders. The panels are not a luxury for the rich; with the right help, they are the cheapest roof a family can own, and they make the whole country stronger and less dependent on imported gas."
     ]
    }
   },
