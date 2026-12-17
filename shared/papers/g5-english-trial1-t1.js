@@ -239,107 +239,91 @@ window.PAPERS["g5-english-trial1-t1"] = {
   },
   {
    "title": "VOCABULARY (Items 1–5)",
-   "instruction": "Complete each sentence with ONE word from the box. For each item, shade in the bubble under the correct word.",
+   "instruction": "Look at the five pictures. Match each picture with the correct word from the list. Shade in the bubble under the correct letter. One word does not match any picture.",
+   "text": {
+    "body": [
+     "Word list:  A  teacher   B  bus   C  kitchen   D  rainy   E  garden   F  sunny"
+    ]
+   },
    "items": [
     {
      "m": 1,
-     "n": 1,
-      "paperNumber": 1,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "We cook our food in the ______.",
+     "paperNumber": 1,
+     "q": "Picture A — Which word is correct?",
+     "f": "shared/ill/g5-english-trial1-t1-vcbpics5-3d.png",
+     "fc": "Pictures A – E",
+     "imgWidth": 720,
+     "fa": [["A",1,3],["B",21,3],["C",41,3],["D",61,3],["E",81,3]],
      "o": [
-      "garden",
-      "teacher",
-      "sunny",
-      "kitchen",
-      "doctor",
-      "rainy",
-      "bus",
-      "school"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
      ],
-     "a": 3,
-     "e": "المكان الذي نطبخ فيه هو المطبخ → kitchen."
+     "a": 2,
+     "e": "الصورة A تدل على kitchen."
     },
     {
      "m": 1,
-     "n": 2,
-      "paperNumber": 2,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "My mother is a ______. She teaches English.",
+     "paperNumber": 2,
+     "q": "Picture B — Which word is correct?",
      "o": [
-      "kitchen",
-      "doctor",
-      "sunny",
-      "garden",
-      "teacher",
-      "rainy",
-      "bus",
-      "school"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
      ],
-     "a": 4,
-     "e": "المعلمة → teacher."
+     "a": 0,
+     "e": "الصورة B تدل على teacher."
     },
     {
      "m": 1,
-     "n": 3,
-      "paperNumber": 3,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "It is ______ today, so we can play outside.",
+     "paperNumber": 3,
+     "q": "Picture C — Which word is correct?",
      "o": [
-      "kitchen",
-      "teacher",
-      "rainy",
-      "garden",
-      "doctor",
-      "sunny",
-      "bus",
-      "school"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
      ],
      "a": 5,
-     "e": "الجو مشمس → sunny."
+     "e": "الصورة C تدل على sunny."
     },
     {
      "m": 1,
-     "n": 4,
-      "paperNumber": 4,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "There are many flowers in our ______.",
+     "paperNumber": 4,
+     "q": "Picture D — Which word is correct?",
      "o": [
-      "kitchen",
-      "teacher",
-      "sunny",
-      "bus",
-      "doctor",
-      "rainy",
-      "garden",
-      "school"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
      ],
-     "a": 6,
-     "e": "الحديقة → garden."
+     "a": 4,
+     "e": "الصورة D تدل على garden."
     },
     {
      "m": 1,
-     "n": 5,
-      "paperNumber": 5,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "I go to school by ______ every morning.",
+     "paperNumber": 5,
+     "q": "Picture E — Which word is correct?",
      "o": [
-      "kitchen",
-      "teacher",
-      "sunny",
-      "garden",
-      "doctor",
-      "rainy",
-      "school",
-      "bus"
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
      ],
-     "a": 7,
-     "e": "الحافلة → bus."
+     "a": 1,
+     "e": "الصورة E تدل على bus."
     }
    ]
   },
