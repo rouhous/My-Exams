@@ -222,7 +222,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "temporary"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«sustainable» energy can continue without harming the planet."
     },
     {
      "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "information"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "An invention is a new thing that someone creates."
     },
     {
      "m": 1,
@@ -244,7 +246,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "produces"
      ],
      "a": 2,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "A machine that makes electricity produces it."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "expect"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "To decrease is to make less: decrease pollution."
     },
     {
      "m": 1,
@@ -266,7 +270,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "supply"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«low cost» means cheap to use and keep."
     }
    ]
   },
@@ -282,7 +287,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "difficult"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "After «as … as» use the adjective, not the noun: not as difficult as."
     },
     {
      "m": 1,
@@ -292,7 +298,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "offer"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "Present perfect passive: have been offered."
     },
     {
      "m": 1,
@@ -302,7 +309,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "depends"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "Third person singular takes -s: it depends on my schedule."
     },
     {
      "m": 1,
@@ -312,7 +320,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "have"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«learning» is uncountable, so it takes «has»."
     },
     {
      "m": 1,
@@ -322,7 +331,8 @@ window.PAPERS["g10-english-2425-s1-r2"] = {
       "improves"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "After «will» use the base form: will improve."
     }
    ]
   },

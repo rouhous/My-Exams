@@ -220,7 +220,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "entrepreneur"
           ],
           "a": 2,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "An entrepreneur is a person who starts new projects or businesses."
         },
         {
           "m": 1,
@@ -231,7 +232,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "stressful"
           ],
           "a": 0,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "«eco-friendly» means not harmful to the environment."
         },
         {
           "m": 1,
@@ -242,7 +244,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "look for"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "«run out» means to have nothing left: the resources will run out."
         },
         {
           "m": 1,
@@ -253,7 +256,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "economy"
           ],
           "a": 1,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«waste» is material or energy thrown away: avoid making waste."
         },
         {
           "m": 1,
@@ -264,7 +268,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "reduce"
           ],
           "a": 0,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "To trust is to believe that something is reliable: people can trust it."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
@@ -285,7 +290,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "watched"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "After «did» use the base form: did you watch."
         },
         {
           "m": 1,
@@ -295,7 +301,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "the most"
           ],
           "a": 0,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "Comparative with «than»: more interesting than the last one."
         },
         {
           "m": 1,
@@ -305,7 +312,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "were"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Plural subject «many experiments» takes «were»."
         },
         {
           "m": 1,
@@ -315,7 +323,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "shown"
           ],
           "a": 1,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "Passive: was the experiment shown in the video?"
         },
         {
           "m": 1,
@@ -325,7 +334,8 @@ window.PAPERS["g10-english-2526-s1-r1"] = {
             "so"
           ],
           "a": 0,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "«because» gives the reason: surprised because the plants grew faster."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",

@@ -223,7 +223,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "launch"
      ],
      "a": 3,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "To launch is to start something new: launch their own website."
     },
     {
      "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "charge"
      ],
      "a": 3,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "To charge is to put electricity into a device: charge their tablets."
     },
     {
      "m": 1,
@@ -247,7 +249,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "exhibition"
      ],
      "a": 3,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "An exhibition is a public show of art or objects."
     },
     {
      "m": 1,
@@ -259,7 +262,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "reduce"
      ],
      "a": 3,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "To reduce is to make less: reduce the amount of carbon."
     },
     {
      "m": 1,
@@ -271,7 +275,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "interview"
      ],
      "a": 3,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "To interview is to ask someone questions: interview the shopkeepers."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -292,7 +297,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "made"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "Past simple passive: the documentary was made by three students."
     },
     {
      "m": 1,
@@ -302,7 +308,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "received"
      ],
      "a": 1,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Past simple for a finished time: we received a letter yesterday."
     },
     {
      "m": 1,
@@ -312,7 +319,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "for"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "«since» + starting point with the present perfect: have lived here since 2015."
     },
     {
      "m": 1,
@@ -322,7 +330,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "more useful"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "Comparative with «than»: more useful than people think."
     },
     {
      "m": 1,
@@ -332,7 +341,8 @@ window.PAPERS["g10-english-trial-final2"] = {
       "Because"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "«despite» + noun shows contrast: despite the rain, the trip continued."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

@@ -222,7 +222,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "convert"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "To exchange ideas with people is to communicate."
     },
     {
      "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "limit"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«access» means to reach or get something: access information online."
     },
     {
      "m": 1,
@@ -244,7 +246,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "comment"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "To share is to give others a part of what you have: share our lives."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "attention"
      ],
      "a": 2,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«attention span» is the length of time you can concentrate."
     },
     {
      "m": 1,
@@ -266,7 +270,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "powered"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«addicted to» means unable to stop: addicted to devices."
     }
    ]
   },
@@ -282,7 +287,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "better than"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "Comparative with «than»: better than the old one."
     },
     {
      "m": 1,
@@ -292,7 +298,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "goes"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "After «used to» use the base form: used to go."
     },
     {
      "m": 1,
@@ -302,7 +309,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "but"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "«but» contrasts two ideas: never been there, but I have seen photos."
     },
     {
      "m": 1,
@@ -312,7 +320,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "was"
      ],
      "a": 0,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "Plural subject «they» takes «were»: they were made."
     },
     {
      "m": 1,
@@ -322,7 +331,8 @@ window.PAPERS["g10-english-2425-s1-r1"] = {
       "will"
      ],
      "a": 1,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "«will» + base form for the future: many people will visit."
     }
    ]
   },

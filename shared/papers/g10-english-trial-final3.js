@@ -223,7 +223,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "record"
      ],
      "a": 3,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "To record is to make a video or a sound file: record short videos."
     },
     {
      "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "repair"
      ],
      "a": 3,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "To repair is to mend something broken: repair any old radio."
     },
     {
      "m": 1,
@@ -247,7 +249,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "proud"
      ],
      "a": 3,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«proud of» means pleased about something you have: proud of the new signs."
     },
     {
      "m": 1,
@@ -259,7 +262,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "habit"
      ],
      "a": 3,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "A habit is something you do regularly: a small daily habit."
     },
     {
      "m": 1,
@@ -271,7 +275,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "shade"
      ],
      "a": 3,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "Shade is a cool place out of the sun: the tree gives shade."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -292,7 +297,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "yet"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "«ever» is used in questions with the present perfect: have you ever been."
     },
     {
      "m": 1,
@@ -302,7 +308,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "are uploaded"
      ],
      "a": 1,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Present simple passive, plural: the photos are uploaded every week."
     },
     {
      "m": 1,
@@ -312,7 +319,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "edits"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "Past continuous for an action in progress: she was editing when I called."
     },
     {
      "m": 1,
@@ -322,7 +330,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "more efficient"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "Comparative with «than»: more efficient than the old one."
     },
     {
      "m": 1,
@@ -332,7 +341,8 @@ window.PAPERS["g10-english-trial-final3"] = {
       "Although"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "«because» gives the reason: because it rained heavily, the trip was cancelled."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

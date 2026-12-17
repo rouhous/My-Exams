@@ -222,7 +222,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "citizenship"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«the greenhouse effect» is the warming of the Earth's surface."
     },
     {
      "m": 1,
@@ -233,7 +234,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "danger"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "The atmosphere is the layer of air around the Earth."
     },
     {
      "m": 1,
@@ -244,7 +246,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "increased"
      ],
      "a": 2,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "To increase is to become more: activities have increased these gases."
     },
     {
      "m": 1,
@@ -255,7 +258,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "Expensive"
      ],
      "a": 1,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«excessive» means more than is needed or safe."
     },
     {
      "m": 1,
@@ -266,7 +270,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "reducing"
      ],
      "a": 2,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "To reduce is to make less: reducing harmful emissions."
     }
    ]
   },
@@ -282,7 +287,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "as"
      ],
      "a": 1,
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«not as … as» compares two things: not as exciting as."
     },
     {
      "m": 1,
@@ -292,7 +298,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "were"
      ],
      "a": 0,
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "Singular subject «the sound system» takes «was»."
     },
     {
      "m": 1,
@@ -302,7 +309,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "so"
      ],
      "a": 1,
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "«so» shows the result: the lights did not work, so the show became boring."
     },
     {
      "m": 1,
@@ -312,7 +320,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "earlier"
      ],
      "a": 1,
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "The comparative of «early» is «earlier»: left earlier than expected."
     },
     {
      "m": 1,
@@ -322,7 +331,8 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
       "stayed"
      ],
      "a": 0,
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "After «did» use the base form: did you stay."
     }
    ]
   },
