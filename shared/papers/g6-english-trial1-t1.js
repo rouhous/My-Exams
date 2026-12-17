@@ -459,10 +459,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
   },
   {
    "title": "READING 2 (Items 6–10)",
-   "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
+   "instruction": "Read the email. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
     "body": [
-     "Salma is twelve years old and she lives in Sohar with her parents and her two brothers. She goes to a big school near her house and she walks there every morning with her friends. Salma loves reading. Every evening, she reads for one hour before she sleeps, and she always takes a book with her when the family travels. Her favourite books are stories about animals and travel. Last month, she finished a book about camels in the desert and she told her brothers about it. Salma also likes writing short stories. She writes them in a small notebook with a blue cover, and on Fridays she reads them to her brothers in the garden. In the future, Salma wants to be a writer. Her teacher says her stories are interesting and funny. Salma’s father bought her a new dictionary last week because she asked him for one, and she uses it every day to look up new words."
+     "From: salma@school.example\nTo: maha@school.example\nSubject: My reading and my stories\n\nDear Maha,\nI live in Sohar with my parents and my two brothers, and I walk to a big school near our house every morning.\nEvery evening I read for one hour before I sleep, and I always take a book with me when we travel. My favourite books are stories about animals and travel. Last month I finished a book about camels in the desert.\nI also write short stories in a small notebook with a blue cover, and on Fridays I read them to my brothers in the garden.\nMy father bought me a new dictionary last week, and I use it every day to look up new words.\nI want to be a writer. My teacher says my stories are interesting and funny.\nBest wishes,\nSalma"
     ]
    },
    "items": [

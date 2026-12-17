@@ -465,10 +465,10 @@ window.PAPERS['g6-english-trial2-t1'] = {
   },
   {
    "title": "READING 2 (Items 6–10)",
-   "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
+   "instruction": "Read the email. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
     "body": [
-     "Khalid is eleven years old. He lives in a small village near Nizwa with his family. His father has a farm with twenty goats and five cows, and there are many palm trees near the farm. Every morning before school, Khalid helps his father to give the animals food and water. He walks to school with his cousin because the school is near, and they talk about football on the way. Khalid's favourite subject is maths, and he is very good with numbers. After school, he likes to ride his bicycle in the village with his friends. On Fridays, the family eats lunch together under a big tree, and Khalid's mother cooks rice and chicken. In the evening, Khalid reads a book or plays with his small sister. Khalid wants to be a farmer like his father when he grows up, because he loves animals and he loves the quiet life of the village."
+     "From: khalid@school.example\nTo: salim@school.example\nSubject: My life in the village\n\nDear Salim,\nI am eleven years old and I live in a small village near Nizwa with my family. My father has a farm with twenty goats and five cows, and there are many palm trees near the farm.\nEvery morning before school I help my father to give the animals food and water. I walk to school with my cousin because the school is near, and we talk about football on the way.\nMy favourite subject is maths, and I am very good with numbers.\nOn Fridays the family eats lunch together under a big tree, and my mother cooks rice and chicken. In the evening I read a book or play with my small sister.\nI want to be a farmer like my father when I grow up, because I love animals.\nBest wishes,\nKhalid"
     ]
    },
    "items": [
