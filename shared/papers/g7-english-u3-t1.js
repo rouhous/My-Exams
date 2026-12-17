@@ -237,7 +237,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "forecast"
      ],
      "a": 2,
-     "e": "الفراغ (1): forecast."
+     "e": "A forecast tells you the weather: we checked the weather forecast."
     },
     {
      "m": 1,
@@ -249,7 +249,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "fort"
      ],
      "a": 0,
-     "e": "الفراغ (2): harbour."
+     "e": "A harbour is a place where boats stop: visitors take a boat there."
     },
     {
      "m": 1,
@@ -261,7 +261,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "rate"
      ],
      "a": 1,
-     "e": "الفراغ (3): route."
+     "e": "A route is the way from one place to another: the guide showed us the route."
     },
     {
      "m": 1,
@@ -273,7 +273,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "coach"
      ],
      "a": 2,
-     "e": "الفراغ (4): coach."
+     "e": "A coach is a comfortable bus for long journeys."
     },
     {
      "m": 1,
@@ -285,7 +285,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "passport"
      ],
      "a": 0,
-     "e": "الفراغ (5): postcard."
+     "e": "A postcard is a card with a picture that you send: I bought one for my friend."
     },
     {
      "m": 1,
@@ -297,7 +297,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "leaving"
      ],
      "a": 1,
-     "e": "الفراغ (6): leaves."
+     "e": "Present simple for a timetable: the train leaves at seven thirty tomorrow."
     },
     {
      "m": 1,
@@ -309,7 +309,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "will"
      ],
      "a": 2,
-     "e": "الفراغ (7): will."
+     "e": "First conditional: if it rains, we will take umbrellas."
     },
     {
      "m": 1,
@@ -321,7 +321,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "am"
      ],
      "a": 0,
-     "e": "الفراغ (8): are."
+     "e": "Plural subject «they» takes «are going to»."
     },
     {
      "m": 1,
@@ -333,7 +333,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "visited"
      ],
      "a": 1,
-     "e": "الفراغ (9): visiting."
+     "e": "After «suggest» use the -ing form: the guide suggested visiting the workshop."
     },
     {
      "m": 1,
@@ -345,7 +345,7 @@ window.PAPERS["g7-english-u3-t1"] = {
       "shared"
      ],
      "a": 2,
-     "e": "الفراغ (10): shared."
+     "e": "Past simple for a finished action: my friend shared her photographs."
     }
    ]
   },

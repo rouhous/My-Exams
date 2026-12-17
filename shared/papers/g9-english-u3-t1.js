@@ -199,7 +199,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "are going to hold"
      , "will hold"],
      "a": 2,
-     "e": "الفراغ (1): are going to hold."
+     "e": "«are going to» for a plan: the club is going to hold an exhibition next month."
     },
     {
      "m": 1,
@@ -211,7 +211,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "meet yesterday"
      , "will meet"],
      "a": 0,
-     "e": "الفراغ (2): are meeting."
+     "e": "Present continuous for a fixed arrangement: we are meeting an engineer on Wednesday."
     },
     {
      "m": 1,
@@ -223,7 +223,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "starting yesterday"
      , "has started"],
      "a": 1,
-     "e": "الفراغ (3): starts."
+     "e": "Present simple for a timetable: the programme starts at nine on Thursday."
     },
     {
      "m": 1,
@@ -235,7 +235,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "will"
      , "are"],
      "a": 2,
-     "e": "الفراغ (4): will."
+     "e": "«will» for a general future statement: families will use helpful technology."
     },
     {
      "m": 1,
@@ -247,7 +247,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "is going"
      , "goes to"],
      "a": 0,
-     "e": "الفراغ (5): is going to."
+     "e": "«is going to» for a prediction with evidence: the light flashes, so it is going to need checking."
     },
     {
      "m": 1,
@@ -259,7 +259,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "checked yesterday"
      , "checks"],
      "a": 1,
-     "e": "الفراغ (6): will check."
+     "e": "First conditional: if a test fails, we will check the measurements."
     },
     {
      "m": 1,
@@ -271,7 +271,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "design"
      , "to design"],
      "a": 2,
-     "e": "الفراغ (7): design."
+     "e": "After «why don't we» use the base form: why don't we design a clearer guide?"
     },
     {
      "m": 1,
@@ -283,7 +283,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "improved"
      , "to improve"],
      "a": 0,
-     "e": "الفراغ (8): improve."
+     "e": "After «will» use the base form: the group will improve the software later."
     },
     {
      "m": 1,
@@ -295,7 +295,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "turned"
      , "to turn"],
      "a": 1,
-     "e": "الفراغ (9): turn."
+     "e": "After «must» use the base form: we must turn off equipment safely."
     },
     {
      "m": 1,
@@ -307,7 +307,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "look"
      , "to look"],
      "a": 2,
-     "e": "الفراغ (10): look."
+     "e": "After «and» keep the same base form: turn off and look up new words."
     }
    ]
   },

@@ -199,7 +199,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "made"
      , "are making"],
      "a": 2,
-     "e": "الفراغ (1): made."
+     "e": "Past simple with «last month»: our class made a short film."
     },
     {
      "m": 1,
@@ -211,7 +211,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "are interviewing"
      , "interviewed"],
      "a": 0,
-     "e": "الفراغ (2): were interviewing."
+     "e": "Past continuous after «while»: while we were interviewing older relatives."
     },
     {
      "m": 1,
@@ -223,7 +223,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "was noticing now"
      , "is noticing"],
      "a": 1,
-     "e": "الفراغ (3): noticed."
+     "e": "Past simple for a finished action: one student noticed an unfamiliar expression."
     },
     {
      "m": 1,
@@ -235,7 +235,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "to"
      , "about"],
      "a": 2,
-     "e": "الفراغ (4): to."
+     "e": "«ask someone to do something»: we asked the speaker to explain it."
     },
     {
      "m": 1,
@@ -247,7 +247,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "talk"
      , "to talk"],
      "a": 0,
-     "e": "الفراغ (5): talking."
+     "e": "After «enjoyed» use the -ing form: they enjoyed talking about messages."
     },
     {
      "m": 1,
@@ -259,7 +259,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "is stopping"
      , "has stopped"],
      "a": 1,
-     "e": "الفراغ (6): stopped."
+     "e": "Past simple for a finished action: the microphone stopped working."
     },
     {
      "m": 1,
@@ -271,7 +271,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "repeated"
      , "repeats"],
      "a": 2,
-     "e": "الفراغ (7): repeated."
+     "e": "Past simple in a sequence: we checked the batteries and repeated the question."
     },
     {
      "m": 1,
@@ -283,7 +283,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "about"
      , "for"],
      "a": 0,
-     "e": "الفراغ (8): to."
+     "e": "«listen to» is the fixed phrase: listen to every answer."
     },
     {
      "m": 1,
@@ -295,7 +295,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "on"
      , "with"],
      "a": 1,
-     "e": "الفراغ (9): to."
+     "e": "«speak to» someone: speak to visitors politely."
     },
     {
      "m": 1,
@@ -307,7 +307,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "had learned"
      , "have learned"],
      "a": 2,
-     "e": "الفراغ (10): had learned."
+     "e": "Past perfect for an earlier action: by the end, we had learned several new words."
     }
    ]
   },

@@ -237,7 +237,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "reserve"
      ],
      "a": 2,
-     "e": "الفراغ (1): reserve."
+     "e": "A reserve is a protected area for animals and plants: we visited a nature reserve."
     },
     {
      "m": 1,
@@ -249,7 +249,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "passenger"
      ],
      "a": 0,
-     "e": "الفراغ (2): ranger."
+     "e": "A ranger is a person who looks after a nature reserve."
     },
     {
      "m": 1,
@@ -261,7 +261,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "harvest"
      ],
      "a": 1,
-     "e": "الفراغ (3): habitat."
+     "e": "A habitat is the place where an animal lives."
     },
     {
      "m": 1,
@@ -273,7 +273,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "disturb"
      ],
      "a": 2,
-     "e": "الفراغ (4): disturb."
+     "e": "To disturb is to interrupt or upset: we must not disturb the animals."
     },
     {
      "m": 1,
@@ -285,7 +285,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "shells"
      ],
      "a": 0,
-     "e": "الفراغ (5): wings."
+     "e": "Wings are the parts a bird uses to fly: the bird cleaned its wings."
     },
     {
      "m": 1,
@@ -297,7 +297,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "must"
      ],
      "a": 1,
-     "e": "الفراغ (6): might."
+     "e": "«might» shows a possibility: the tracks might belong to a fox."
     },
     {
      "m": 1,
@@ -309,7 +309,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "keep"
      ],
      "a": 2,
-     "e": "الفراغ (7): keep."
+     "e": "First conditional: if visitors keep quiet, more animals will appear."
     },
     {
      "m": 1,
@@ -321,7 +321,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "could"
      ],
      "a": 0,
-     "e": "الفراغ (8): must."
+     "e": "«must not» expresses a strong rule: we must not touch wild animals."
     },
     {
      "m": 1,
@@ -333,7 +333,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "should"
      ],
      "a": 1,
-     "e": "الفراغ (9): might."
+     "e": "«might» shows a possibility: the feather might be from an eagle."
     },
     {
      "m": 1,
@@ -345,7 +345,7 @@ window.PAPERS["g7-english-u2-t1"] = {
       "themselves"
      ],
      "a": 2,
-     "e": "الفراغ (10): themselves."
+     "e": "Reflexive pronoun for «animals»: animals protect themselves."
     }
    ]
   },

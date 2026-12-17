@@ -199,7 +199,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "holding"
      , "is holding"],
      "a": 0,
-     "e": "الفراغ (1): holds."
+     "e": "Present simple with «every autumn»: our school holds an identity week."
     },
     {
      "m": 1,
@@ -211,7 +211,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "shared"
      , "is sharing"],
      "a": 1,
-     "e": "الفراغ (2): shares."
+     "e": "Present simple, third person singular: Huda shares family stories."
     },
     {
      "m": 1,
@@ -223,7 +223,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "is creating"
      , "has created"],
      "a": 2,
-     "e": "الفراغ (3): is creating."
+     "e": "Present continuous for «this month»: she is creating a photo board."
     },
     {
      "m": 1,
@@ -235,7 +235,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "be"
      , "was"],
      "a": 0,
-     "e": "الفراغ (4): are."
+     "e": "Plural subject «her classmates» takes «are»."
     },
     {
      "m": 1,
@@ -247,7 +247,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "confidently"
      , "confiding"],
      "a": 1,
-     "e": "الفراغ (5): confident."
+     "e": "Adjective after «becomes»: Huda becomes confident."
     },
     {
      "m": 1,
@@ -259,7 +259,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "enjoys"
      , "is enjoying"],
      "a": 2,
-     "e": "الفراغ (6): enjoys."
+     "e": "Present simple, third person singular: she enjoys learning about traditions."
     },
     {
      "m": 1,
@@ -271,7 +271,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "judge"
      , "judged"],
      "a": 0,
-     "e": "الفراغ (7): judges."
+     "e": "Present simple with «never»: she never judges a new pupil by appearance."
     },
     {
      "m": 1,
@@ -283,7 +283,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "is interviewing"
      , "interviewed"],
      "a": 2,
-     "e": "الفراغ (8): is interviewing."
+     "e": "Present continuous with «today»: she is interviewing classmates."
     },
     {
      "m": 1,
@@ -295,7 +295,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "remember"
      , "remembered"],
      "a": 1,
-     "e": "الفراغ (9): remembers."
+     "e": "Present simple, third person singular: she remembers answers carefully."
     },
     {
      "m": 1,
@@ -307,7 +307,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "in"
      , "for"],
      "a": 2,
-     "e": "الفراغ (10): in."
+     "e": "«interested in» is the fixed phrase."
     }
    ]
   },

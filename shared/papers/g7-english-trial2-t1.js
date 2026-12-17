@@ -252,7 +252,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "supermarket"
      ],
      "a": 2,
-     "e": "الفراغ (1): supermarket."
+     "e": "A supermarket is a shop that sells food: my mother goes every Friday."
     },
     {
      "m": 1,
@@ -264,7 +264,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "delighted"
      ],
      "a": 0,
-     "e": "الفراغ (2): difficult."
+     "e": "«difficult» means not easy: the last question was difficult."
     },
     {
      "m": 1,
@@ -276,7 +276,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "remove"
      ],
      "a": 1,
-     "e": "الفراغ (3): improve."
+     "e": "To improve is to become better: I read every day to improve my English."
     },
     {
      "m": 1,
@@ -288,7 +288,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "student"
      ],
      "a": 2,
-     "e": "الفراغ (4): student."
+     "e": "A student is a person who studies: every student must bring a pencil."
     },
     {
      "m": 1,
@@ -300,7 +300,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "careful"
      ],
      "a": 0,
-     "e": "الفراغ (5): carefully."
+     "e": "Adverb of manner: she crossed the road carefully."
     },
     {
      "m": 1,
@@ -312,7 +312,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "who"
      ],
      "a": 1,
-     "e": "الفراغ (6): whose."
+     "e": "«whose» shows possession: my cousin whose home is in Sohar."
     },
     {
      "m": 1,
@@ -324,7 +324,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "many"
      ],
      "a": 2,
-     "e": "الفراغ (7): many."
+     "e": "«many» + countable plural: he brought many books about space."
     },
     {
      "m": 1,
@@ -336,7 +336,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "during"
      ],
      "a": 0,
-     "e": "الفراغ (8): after."
+     "e": "«after» shows the order of events: we read them after dinner."
     },
     {
      "m": 1,
@@ -348,7 +348,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "although"
      ],
      "a": 1,
-     "e": "الفراغ (9): but."
+     "e": "«but» contrasts two ideas: we did not finish all of them, but we read the best parts."
     },
     {
      "m": 1,
@@ -360,7 +360,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
       "few"
      ],
      "a": 2,
-     "e": "الفراغ (10): few."
+     "e": "«a few» + countable plural: he stayed for a few days."
     }
    ]
   },

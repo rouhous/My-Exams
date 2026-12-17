@@ -262,7 +262,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "laboratory"
      ],
      "a": 0,
-     "e": "الفراغ (1): library."
+     "e": "A library is a place where you borrow books: we went to the library near our school."
     },
     {
      "m": 1,
@@ -274,7 +274,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "delighted"
      ],
      "a": 1,
-     "e": "الفراغ (2): delicious."
+     "e": "«delicious» means tasting very good: the fish we ate was delicious."
     },
     {
      "m": 1,
@@ -286,7 +286,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "travel"
      ],
      "a": 2,
-     "e": "الفراغ (3): travel."
+     "e": "To travel is to go to new places: we like to travel every summer."
     },
     {
      "m": 1,
@@ -298,7 +298,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "plumber"
      ],
      "a": 0,
-     "e": "الفراغ (4): pilot."
+     "e": "A pilot flies planes: my uncle is a pilot for Oman Air."
     },
     {
      "m": 1,
@@ -310,7 +310,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "lightly"
      ],
      "a": 1,
-     "e": "الفراغ (5): loudly."
+     "e": "Adverb of manner: the children played loudly in the garden."
     },
     {
      "m": 1,
@@ -322,7 +322,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "and"
      ],
      "a": 2,
-     "e": "الفراغ (6): and."
+     "e": "«and» joins two past actions: my brother and I went to the beach."
     },
     {
      "m": 1,
@@ -334,7 +334,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "were"
      ],
      "a": 0,
-     "e": "الفراغ (7): was."
+     "e": "Singular subject «the water» takes «was»."
     },
     {
      "m": 1,
@@ -346,7 +346,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "than"
      ],
      "a": 1,
-     "e": "الفراغ (8): until."
+     "e": "«until» shows when the action stopped: we stayed until four o'clock."
     },
     {
      "m": 1,
@@ -358,7 +358,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "if"
      ],
      "a": 2,
-     "e": "الفراغ (9): if."
+     "e": "«if» introduces a yes/no question: he asked me if I wanted to swim."
     },
     {
      "m": 1,
@@ -370,7 +370,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "until"
      ],
      "a": 0,
-     "e": "الفراغ (10): because."
+     "e": "«because» gives the reason: I said no because I was tired."
     }
    ]
   },
