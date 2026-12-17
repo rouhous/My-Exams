@@ -32,8 +32,15 @@
     document.body.appendChild(nav); document.body.classList.add('jz-has-bn');
     /* ارتفاع شريط التنقل الفعلي إلى المتغيّر --bn-h، فترتفع عنه الشريطان الثابتان
        على أي جهاز (خط كبير، حافة آمنة، تكبير المتصفح) بدل رقم ثابت يخطئ. */
-    const setBnH = () => { const h = Math.round(nav.getBoundingClientRect().height || nav.offsetHeight || 0); if (h) document.documentElement.style.setProperty('--bn-h', h + 'px'); };
-    setBnH(); requestAnimationFrame(setBnH); window.addEventListener('resize', setBnH);
+    let _bnMax = 0;
+    const setBnH = () => {
+      const h = Math.round(nav.getBoundingClientRect().height || nav.offsetHeight || 0);
+      /* نأخذ أكبر ارتفاع نشوفوه: أول قياس قد يجي قبل ما تترتّب الأيقونات والخط */
+      if (h > _bnMax) { _bnMax = h; document.documentElement.style.setProperty('--bn-h', h + 'px'); }
+    };
+    setBnH(); requestAnimationFrame(setBnH); window.addEventListener('resize', () => { _bnMax = 0; setBnH(); });
+    window.addEventListener('load', setBnH); setTimeout(setBnH, 400); setTimeout(setBnH, 1200);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setBnH).catch(function(){}); }
     if (window.ResizeObserver) { try { new ResizeObserver(setBnH).observe(nav); } catch (e) {} }
     const st = nav.querySelector('[data-jz-settings]');
     if (st) st.addEventListener('click', e => {
@@ -53,7 +60,16 @@
       if (!bk || !top || top.querySelector('.jz-back')) return;
       const b = document.createElement('a'); b.className = 'jz-back'; b.href = root + bk; b.textContent = '‹ رجوع';
       b.style.cssText = 'margin-inline-start:auto;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap';
-      b.addEventListener('click', e => { if (history.length > 1) { e.preventDefault(); history.back(); } });
+      b.addEventListener('click', e => {
+        /* نرجّع للصفحة اللي جاء منها المستخدم بالضبط (المهارة/الوحدة)، ماشي لصفحة عشوائية في التاريخ */
+        try {
+          const ref = document.referrer ? new URL(document.referrer) : null;
+          if (ref && ref.origin === location.origin && (ref.pathname + ref.search) !== (location.pathname + location.search)) {
+            e.preventDefault(); location.href = ref.href; return;
+          }
+        } catch (_) {}
+        if (history.length > 1) { e.preventDefault(); history.back(); }
+      });
       top.appendChild(b);
     };
     addBack();
