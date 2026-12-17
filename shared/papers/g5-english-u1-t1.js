@@ -358,78 +358,135 @@ window.PAPERS["g5-english-u1-t1"] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each item, shade in the bubble under A, B or C.",
-   "text": {
-    "body": [
-     "A — Every Friday, Hana bakes a cake with her mother. They use eggs, flour and sugar, and Hana puts candles on the cake for her grandmother's birthday.",
-     "B — Salem practises juggling three balls after school. He will juggle at the school talent show next week, and he is the funniest performer in our class.",
-     "C — In the science room we do experiments with water and salt. After school I fix toys for my little brother when his teddy has a broken arm."
+ "title": "READING 1 (Items 1–5)",
+ "instruction": "Read the five short texts. Match each text with the correct picture. For each item, shade in the bubble under the correct letter.",
+ "text": {
+  "body": [
+   "1 — Salem practises juggling three balls in the school playground. He will juggle at the talent show next week.",
+   "2 — Huda sings a song on the school stage. Her friends clap, and an orange cat walks across the stage.",
+   "3 — Mariam holds her new green notebook. She draws a white flower on the cover with her colouring pens.",
+   "4 — Ahmed stands against the classroom wall. His sister measures how tall he is, and he smiles.",
+   "5 — A detective looks at a big blue diamond through his magnifying glass in the sitting room."
+  ]
+ },
+ "items": [
+  {
+   "m": 1,
+   "paperNumber": 1,
+   "q": "Text 1",
+   "f": "shared/ill/g5-english-u1-t1-r1pics6-3d.png",
+   "fc": "Pictures A – F",
+   "imgWidth": 720,
+   "fa": [
+    [
+     "A",
+     5,
+     4
+    ],
+    [
+     "B",
+     38,
+     4
+    ],
+    [
+     "C",
+     71,
+     4
+    ],
+    [
+     "D",
+     5,
+     53
+    ],
+    [
+     "E",
+     38,
+     53
+    ],
+    [
+     "F",
+     71,
+     53
     ]
-   },
-   "items": [
-    {
-     "m": 1,
-     "q": "Which text is about baking for a birthday?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: خبز كعكة لعيد ميلاد الجدة.",
-     "paperNumber": 1
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a talent show?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «at the school talent show next week».",
-     "paperNumber": 2
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions a teddy with a broken arm?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 2,
-     "e": "النص C: «his teddy has a broken arm».",
-     "paperNumber": 3
-    },
-    {
-     "m": 1,
-     "q": "Which text says someone practises after school?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B: «practises juggling three balls after school».",
-     "paperNumber": 4
-    },
-    {
-     "m": 1,
-     "q": "Which text mentions eggs, flour and sugar?",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 0,
-     "e": "النص A: «They use eggs, flour and sugar».",
-     "paperNumber": 5
-    }
-   ]
+   ],
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 4,
+   "e": "النص ١: كرات ومسرح المواهب → صورة E."
   },
+  {
+   "m": 1,
+   "paperNumber": 2,
+   "q": "Text 2",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 1,
+   "e": "النص ٢: الغناء على المسرح والقطة → صورة B."
+  },
+  {
+   "m": 1,
+   "paperNumber": 3,
+   "q": "Text 3",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 5,
+   "e": "النص ٣: دفتر أخضر ووردة بيضاء → صورة F."
+  },
+  {
+   "m": 1,
+   "paperNumber": 4,
+   "q": "Text 4",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 2,
+   "e": "النص ٤: قياس الطول عند الحائط → صورة C."
+  },
+  {
+   "m": 1,
+   "paperNumber": 5,
+   "q": "Text 5",
+   "compactOpts": true,
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "a": 3,
+   "e": "النص ٥: المحقّق والجوهرة والعدسة → صورة D."
+  }
+ ]
+},
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Then for each statement shade in the bubble under TRUE or FALSE.",
