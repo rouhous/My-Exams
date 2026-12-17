@@ -16,7 +16,7 @@ window.PAPERS["g9-english-u2-t1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 11,
+ "pages": 12,
  "coverPages": 10,
  "lang": "en",
  "letters": "ABCDE",
@@ -196,7 +196,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "were making tomorrow",
       "make",
       "made"
-     ],
+     , "are making"],
      "a": 2,
      "e": "الفراغ (1): made."
     },
@@ -208,7 +208,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "were interviewing",
       "interview",
       "are interviewing"
-     ],
+     , "interviewed"],
      "a": 0,
      "e": "الفراغ (2): were interviewing."
     },
@@ -220,7 +220,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "notices",
       "noticed",
       "was noticing now"
-     ],
+     , "is noticing"],
      "a": 1,
      "e": "الفراغ (3): noticed."
     },
@@ -232,7 +232,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "at",
       "for",
       "to"
-     ],
+     , "about"],
      "a": 2,
      "e": "الفراغ (4): to."
     },
@@ -244,7 +244,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "talking",
       "talked",
       "talk"
-     ],
+     , "to talk"],
      "a": 0,
      "e": "الفراغ (5): talking."
     },
@@ -256,7 +256,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "stops",
       "stopped",
       "is stopping"
-     ],
+     , "has stopped"],
      "a": 1,
      "e": "الفراغ (6): stopped."
     },
@@ -268,7 +268,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "repeating",
       "repeat",
       "repeated"
-     ],
+     , "repeats"],
      "a": 2,
      "e": "الفراغ (7): repeated."
     },
@@ -280,7 +280,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "to",
       "at",
       "about"
-     ],
+     , "for"],
      "a": 0,
      "e": "الفراغ (8): to."
     },
@@ -292,7 +292,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "in",
       "to",
       "on"
-     ],
+     , "with"],
      "a": 1,
      "e": "الفراغ (9): to."
     },
@@ -304,7 +304,7 @@ window.PAPERS["g9-english-u2-t1"] = {
       "learns",
       "learning",
       "had learned"
-     ],
+     , "have learned"],
      "a": 2,
      "e": "الفراغ (10): had learned."
     }

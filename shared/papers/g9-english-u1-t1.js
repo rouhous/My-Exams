@@ -16,7 +16,7 @@ window.PAPERS["g9-english-u1-t1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 11,
+ "pages": 12,
  "coverPages": 10,
  "lang": "en",
  "letters": "ABCDE",
@@ -196,7 +196,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "holds",
       "hold",
       "holding"
-     ],
+     , "is holding"],
      "a": 0,
      "e": "الفراغ (1): holds."
     },
@@ -208,7 +208,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "share",
       "shares",
       "shared"
-     ],
+     , "is sharing"],
      "a": 1,
      "e": "الفراغ (2): shares."
     },
@@ -220,7 +220,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "created",
       "creates",
       "is creating"
-     ],
+     , "has created"],
      "a": 2,
      "e": "الفراغ (3): is creating."
     },
@@ -232,7 +232,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "are",
       "is",
       "be"
-     ],
+     , "was"],
      "a": 0,
      "e": "الفراغ (4): are."
     },
@@ -244,7 +244,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "confidence",
       "confident",
       "confidently"
-     ],
+     , "confiding"],
      "a": 1,
      "e": "الفراغ (5): confident."
     },
@@ -256,7 +256,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "enjoy",
       "enjoyed",
       "enjoys"
-     ],
+     , "is enjoying"],
      "a": 2,
      "e": "الفراغ (6): enjoys."
     },
@@ -268,7 +268,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "judges",
       "judging",
       "judge"
-     ],
+     , "judged"],
      "a": 0,
      "e": "الفراغ (7): judges."
     },
@@ -280,7 +280,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "interview",
       "interviews",
       "is interviewing"
-     ],
+     , "interviewed"],
      "a": 2,
      "e": "الفراغ (8): is interviewing."
     },
@@ -292,7 +292,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "remembering",
       "remembers",
       "remember"
-     ],
+     , "remembered"],
      "a": 1,
      "e": "الفراغ (9): remembers."
     },
@@ -304,7 +304,7 @@ window.PAPERS["g9-english-u1-t1"] = {
       "at",
       "on",
       "in"
-     ],
+     , "for"],
      "a": 2,
      "e": "الفراغ (10): in."
     }

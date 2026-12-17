@@ -16,7 +16,7 @@ window.PAPERS["g9-english-u3-t1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 11,
+ "pages": 12,
  "coverPages": 10,
  "lang": "en",
  "letters": "ABCDE",
@@ -196,7 +196,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "is hold",
       "held yesterday",
       "are going to hold"
-     ],
+     , "will hold"],
      "a": 2,
      "e": "الفراغ (1): are going to hold."
     },
@@ -208,7 +208,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "are meeting",
       "met last week",
       "meet yesterday"
-     ],
+     , "will meet"],
      "a": 0,
      "e": "الفراغ (2): are meeting."
     },
@@ -220,7 +220,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "is started",
       "starts",
       "starting yesterday"
-     ],
+     , "has started"],
      "a": 1,
      "e": "الفراغ (3): starts."
     },
@@ -232,7 +232,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "were",
       "would have",
       "will"
-     ],
+     , "are"],
      "a": 2,
      "e": "الفراغ (4): will."
     },
@@ -244,7 +244,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "is going to",
       "going to",
       "is going"
-     ],
+     , "goes to"],
      "a": 0,
      "e": "الفراغ (5): is going to."
     },
@@ -256,7 +256,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "checking",
       "will check",
       "checked yesterday"
-     ],
+     , "checks"],
      "a": 1,
      "e": "الفراغ (6): will check."
     },
@@ -268,7 +268,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "designed",
       "designing",
       "design"
-     ],
+     , "to design"],
      "a": 2,
      "e": "الفراغ (7): design."
     },
@@ -280,7 +280,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "improve",
       "improving",
       "improved"
-     ],
+     , "to improve"],
      "a": 0,
      "e": "الفراغ (8): improve."
     },
@@ -292,7 +292,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "turning",
       "turn",
       "turned"
-     ],
+     , "to turn"],
      "a": 1,
      "e": "الفراغ (9): turn."
     },
@@ -304,7 +304,7 @@ window.PAPERS["g9-english-u3-t1"] = {
       "looked",
       "looking",
       "look"
-     ],
+     , "to look"],
      "a": 2,
      "e": "الفراغ (10): look."
     }
