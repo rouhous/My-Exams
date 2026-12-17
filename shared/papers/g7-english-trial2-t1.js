@@ -16,7 +16,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
- "pages": 10,
+ "pages": 9,
  "lang": "en",
  "letters": "ABCDEF",
  "coverRows": [

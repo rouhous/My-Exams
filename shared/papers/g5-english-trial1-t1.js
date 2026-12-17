@@ -18,7 +18,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 10,
+ "pages": 8,
  "lang": "en",
  "letters": "ABCDEF",
  "revision": 2,
