@@ -222,7 +222,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "salary"
      ],
      "a": 1,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "A schedule is the timetable of buses or trains."
     },
     {
      "m": 0.5,
@@ -233,7 +234,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "passport"
      ],
      "a": 2,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "A passport is the document you need to enter a country."
     },
     {
      "m": 0.5,
@@ -244,7 +246,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "budgets"
      ],
      "a": 0,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "Customs are the local traditions of a place: food, dress and greetings."
     },
     {
      "m": 0.5,
@@ -255,7 +258,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "journal"
      ],
      "a": 1,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "A break is a short holiday: a short break costs less."
     },
     {
      "m": 0.5,
@@ -266,7 +270,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "heritage"
      ],
      "a": 2,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "Heritage is the history and traditions a country keeps: heritage sites."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -287,7 +292,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "went"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "Present perfect for experience: I have been to the mountains twice."
     },
     {
      "m": 0.5,
@@ -297,7 +303,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "were staying"
      ],
      "a": 1,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Past continuous for a background action: we were staying in a hotel when the storm began."
     },
     {
      "m": 0.5,
@@ -307,7 +314,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "will start"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "Reported speech: the guide told us the tour would start at eight."
     },
     {
      "m": 0.5,
@@ -317,7 +325,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "must not"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "«must not» means it is forbidden: tourists must not leave rubbish."
     },
     {
      "m": 0.5,
@@ -327,7 +336,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "would need"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "First conditional: if more visitors come, the town will need more guides."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -350,7 +360,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "attraction"
      ],
      "a": 3,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "An attraction is a place tourists like to visit."
     },
     {
      "m": 0.5,
@@ -362,7 +373,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "will"
      ],
      "a": 3,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "«will» for a prediction about the future: tourism will grow."
     },
     {
      "m": 0.5,
@@ -374,7 +386,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "going"
      ],
      "a": 3,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "«be going to» for plans: we are going to visit Nizwa tomorrow."
     },
     {
      "m": 0.5,
@@ -386,7 +399,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "are travelling"
      ],
      "a": 3,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "Present continuous for a fixed future arrangement: we are travelling on Thursday."
     },
     {
      "m": 0.5,
@@ -398,7 +412,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "itinerary"
      ],
      "a": 3,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "An itinerary is the plan of a trip."
     },
     {
      "m": 0.5,
@@ -410,7 +425,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "local attractions"
      ],
      "a": 3,
-     "paperNumber": 31
+     "paperNumber": 31,
+     "e": "A tourist guide gives information about the places visitors can see."
     },
     {
      "m": 0.5,
@@ -422,7 +438,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "Why don't we visit the fort?"
      ],
      "a": 3,
-     "paperNumber": 32
+     "paperNumber": 32,
+     "e": "«Why don't we …?» makes a suggestion."
     },
     {
      "m": 0.5,
@@ -434,7 +451,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "destination"
      ],
      "a": 3,
-     "paperNumber": 33
+     "paperNumber": 33,
+     "e": "A brochure gives information about a destination."
     },
     {
      "m": 0.5,
@@ -446,7 +464,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "remember"
      ],
      "a": 3,
-     "paperNumber": 34
+     "paperNumber": 34,
+     "e": "A souvenir is something you buy to remember a trip."
     },
     {
      "m": 0.5,
@@ -458,7 +477,8 @@ window.PAPERS["g11-english-core-u3-t1"] = {
       "natural views"
      ],
      "a": 3,
-     "paperNumber": 35
+     "paperNumber": 35,
+     "e": "«scenery» means the natural views of a place."
     }
    ]
   },

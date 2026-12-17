@@ -224,7 +224,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "ambition"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "Independence is freedom to decide for yourself."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "respect"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "Respect is showing that you value someone: a friend shows respect by listening."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "fortune"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "Pressure is a feeling of stress from expectations: unnecessary pressure."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "catalogue"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "A timetable is a plan of times: a study timetable."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "support"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "Support is help and encouragement: ask a trusted adult for support."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "have done"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "Past continuous for an action in progress: I was doing my homework when the phone rang."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "went to sleep"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "Past simple for a finished action: I went to sleep late last night."
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "ought"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "«should» gives advice: you should take a short break."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "gave"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "Past simple with «yesterday»: my brother gave me useful advice."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g11-english-trial-core-u2"] = {
             "would"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "First conditional: if we organise our time, we will feel more confident."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

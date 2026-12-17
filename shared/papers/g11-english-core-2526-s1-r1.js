@@ -227,7 +227,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "blog"
             }
           ],
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "A blog is a record of news and opinions on the internet."
         },
         {
           "m": 0.5,
@@ -239,7 +240,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "reveal"
             }
           ],
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "To reveal is to make something known: she did not want to reveal her secret."
         },
         {
           "m": 0.5,
@@ -251,7 +253,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "conflict"
             }
           ],
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "A conflict is a fight or disagreement between people."
         },
         {
           "m": 0.5,
@@ -263,7 +266,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "available"
             }
           ],
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "«available» means able to be obtained or used: available in bookstores."
         },
         {
           "m": 0.5,
@@ -275,7 +279,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "stunning"
             }
           ],
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "«stunning» means very beautiful: the view from the mountain was stunning."
         }
       ],
       "instruction": "For each item, read the definition and the example. Then complete the word in the space provided. You are given the first letter(s) of the word. Make sure your spelling is correct.",
@@ -298,7 +303,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "is"
             }
           ],
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "Present continuous: she is playing the piano now."
         },
         {
           "m": 0.5,
@@ -310,7 +316,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "was"
             }
           ],
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "Past continuous with «when»: she was reading when I called her."
         },
         {
           "m": 0.5,
@@ -322,7 +329,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "Did"
             }
           ],
-          "paperNumber": 8
+          "paperNumber": 8,
+          "e": "Past simple question: Did you go to school yesterday?"
         },
         {
           "m": 0.5,
@@ -334,7 +342,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "were"
             }
           ],
-          "paperNumber": 9
+          "paperNumber": 9,
+          "e": "Past simple passive, plural: the students were given gifts."
         },
         {
           "m": 0.5,
@@ -346,7 +355,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
               "t": "am. The official marking guide says “will”, but “I will going” is ungrammatical. The correct answer is “am”."
             }
           ],
-          "paperNumber": 10
+          "paperNumber": 10,
+          "e": "«am going to» for plans with «I»: I am going to visit my friend next week."
         }
       ],
       "instruction": "Complete each sentence with ONE word only."
@@ -364,7 +374,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "destination"
           ],
           "a": 1,
-          "paperNumber": 11
+          "paperNumber": 11,
+          "e": "«communication» is the exchange of information: an important part of communication."
         },
         {
           "m": 0.5,
@@ -376,7 +387,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "where"
           ],
           "a": 0,
-          "paperNumber": 12
+          "paperNumber": 12,
+          "e": "«who» refers to people: people who use different gestures."
         },
         {
           "m": 0.5,
@@ -388,7 +400,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "devices"
           ],
           "a": 0,
-          "paperNumber": 13
+          "paperNumber": 13,
+          "e": "«messages» are pieces of information sent to others."
         },
         {
           "m": 0.5,
@@ -400,7 +413,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "ideas"
           ],
           "a": 1,
-          "paperNumber": 14
+          "paperNumber": 14,
+          "e": "«signs» are movements that carry meaning: some signs are easy to understand."
         },
         {
           "m": 0.5,
@@ -412,7 +426,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "when"
           ],
           "a": 2,
-          "paperNumber": 15
+          "paperNumber": 15,
+          "e": "«while» sets two ideas side by side: while others might have different meanings."
         },
         {
           "m": 0.5,
@@ -424,7 +439,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "from"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "«in» with countries: in the USA."
         },
         {
           "m": 0.5,
@@ -436,7 +452,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "shyness"
           ],
           "a": 0,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "«confidence» is belief in yourself: eye contact shows confidence."
         },
         {
           "m": 0.5,
@@ -448,7 +465,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "was"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "«will» for the future: technology will help us understand body language."
         },
         {
           "m": 0.5,
@@ -460,7 +478,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "valuable"
           ],
           "a": 2,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "«online talks» happen over the internet."
         },
         {
           "m": 0.5,
@@ -472,7 +491,8 @@ window.PAPERS["g11-english-core-2526-s1-r1"] = {
             "expresses"
           ],
           "a": 0,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "After «allows people to» use the base form: express emotions."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",

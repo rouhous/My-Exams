@@ -224,7 +224,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "salary"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "A schedule is the timetable of buses or trains."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "passport"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "A passport is the document you need to enter a country."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "budgets"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "Customs are the local traditions of a place: food, dress and greetings."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "journal"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "A break is a short holiday: a short break costs less."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "heritage"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "Heritage is the history and traditions a country keeps: heritage sites."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "went"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "Present perfect for experience: I have been to the mountains twice."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "were staying"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "Past continuous for a background action: we were staying in a hotel when the storm began."
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "will start"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "Reported speech: the guide told us the tour would start at eight."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "must not"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "«must not» means it is forbidden: tourists must not leave rubbish."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g11-english-trial-core-u3"] = {
             "would need"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "First conditional: if more visitors come, the town will need more guides."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

@@ -224,7 +224,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "instruction"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "An invention is a new idea, tool or method."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "prototype"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "A prototype is an early working model used for testing."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "announcement"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "A measurement is a recorded size or amount."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "height"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "The cost is the money needed to buy something."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "environment"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "The environment is the natural world around us."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "designing"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "Present perfect for a recent result: our team has designed a solar-powered lamp."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "Has"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "Present perfect passive question: Has the prototype been tested yet?"
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "tested"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "Past simple passive with «yesterday»: it was tested in the laboratory."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "could"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "Reported speech after «said»: the engineer said we could use a stronger battery."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g11-english-trial-core-u4"] = {
             "might winning"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "«might» + base form for a possibility: we might win the first prize."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

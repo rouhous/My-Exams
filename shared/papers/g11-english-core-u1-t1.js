@@ -222,7 +222,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "microphone"
      ],
      "a": 1,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "The audience is the group of people who listen or watch."
     },
     {
      "m": 0.5,
@@ -233,7 +234,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "Feedback"
      ],
      "a": 2,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "Feedback is the response that shows how a message was received."
     },
     {
      "m": 0.5,
@@ -244,7 +246,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "slogan"
      ],
      "a": 0,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "A source is where information comes from: check each source carefully."
     },
     {
      "m": 0.5,
@@ -255,7 +258,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "signature"
      ],
      "a": 1,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "A connection is the link between devices: a weak internet connection."
     },
     {
      "m": 0.5,
@@ -266,7 +270,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "information"
      ],
      "a": 2,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "Information is facts and details: private information such as passwords."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -287,7 +292,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "have written"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "Past continuous for an action in progress: I was writing when you called."
     },
     {
      "m": 0.5,
@@ -297,7 +303,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "Have"
      ],
      "a": 1,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Present perfect question: Have you sent the announcement yet?"
     },
     {
      "m": 0.5,
@@ -307,7 +314,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "checked"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "Past simple passive: the message was checked by our teacher."
     },
     {
      "m": 0.5,
@@ -317,7 +325,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "should not"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "«should not» gives advice: we should not share unverified information."
     },
     {
      "m": 0.5,
@@ -327,7 +336,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "would"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "First conditional: if we make a mistake, we will correct it."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -349,7 +359,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "poster"
      ],
      "a": 0,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "A microphone is the device you speak into."
     },
     {
      "m": 0.5,
@@ -360,7 +371,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "invoice"
      ],
      "a": 1,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "Your audience is the people you are speaking to."
     },
     {
      "m": 0.5,
@@ -371,7 +383,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "speech"
      ],
      "a": 2,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "A speech is a short talk given to a group."
     },
     {
      "m": 0.5,
@@ -382,7 +395,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "headache"
      ],
      "a": 0,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "A headline is the title of a news report."
     },
     {
      "m": 0.5,
@@ -393,7 +407,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "voyage"
      ],
      "a": 1,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "A message is a short piece of information you send."
     },
     {
      "m": 0.5,
@@ -404,7 +419,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "had already started"
      ],
      "a": 2,
-     "paperNumber": 31
+     "paperNumber": 31,
+     "e": "Past perfect for an earlier past action: by the time we arrived, the talk had already started."
     },
     {
      "m": 0.5,
@@ -415,7 +431,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "was reading"
      ],
      "a": 0,
-     "paperNumber": 32
+     "paperNumber": 32,
+     "e": "Reported question with the past perfect: she asked whether I had read it before."
     },
     {
      "m": 0.5,
@@ -426,7 +443,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "has wrote"
      ],
      "a": 1,
-     "paperNumber": 33
+     "paperNumber": 33,
+     "e": "Past simple passive: the article was written by a student."
     },
     {
      "m": 0.5,
@@ -437,7 +455,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "should not"
      ],
      "a": 2,
-     "paperNumber": 34
+     "paperNumber": 34,
+     "e": "«should not» gives advice or a rule: you should not interrupt the speaker."
     },
     {
      "m": 0.5,
@@ -448,7 +467,8 @@ window.PAPERS["g11-english-core-u1-t1"] = {
       "am"
      ],
      "a": 0,
-     "paperNumber": 35
+     "paperNumber": 35,
+     "e": "Second conditional: if I had more time, I would prepare a longer report."
     }
    ],
    "instruction": "For each item, shade in the bubble next to the correct option."

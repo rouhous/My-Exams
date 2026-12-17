@@ -227,7 +227,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "cool"
       }
      ],
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "«cool» means attractive and fashionable: cool and confident."
     },
     {
      "m": 0.5,
@@ -239,7 +240,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "essay"
       }
      ],
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "An essay is a short piece of writing about one topic."
     },
     {
      "m": 0.5,
@@ -251,7 +253,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "complained"
       }
      ],
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "To complain is to say you are not happy: he complained about the service."
     },
     {
      "m": 0.5,
@@ -263,7 +266,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "moody"
       }
      ],
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "«moody» means having sudden changes of mood."
     },
     {
      "m": 0.5,
@@ -275,7 +279,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "discovered"
       }
      ],
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "To discover is to find something for the first time: the first diamond was discovered in India."
     }
    ]
   },
@@ -293,7 +298,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "am"
       }
      ],
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "«am going to» for plans with «I»: I am going to have a piano lesson."
     },
     {
      "m": 0.5,
@@ -305,7 +311,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "was"
       }
      ],
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "Past continuous after «while»: while he was driving."
     },
     {
      "m": 0.5,
@@ -317,7 +324,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "will"
       }
      ],
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "«will» for a prediction: I do not think it will rain today."
     },
     {
      "m": 0.5,
@@ -329,7 +337,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "did"
       }
      ],
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "Past simple question: Where did you go last week?"
     },
     {
      "m": 0.5,
@@ -341,7 +350,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
        "t": "in / at"
       }
      ],
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "Preposition of place: she is helping in the kitchen."
     }
    ]
   },
@@ -364,7 +374,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "or"
      ],
      "a": 3,
-     "paperNumber": 11
+     "paperNumber": 11,
+     "e": "«or» gives another name for the same thing: digital journals or websites."
     },
     {
      "m": 0.5,
@@ -376,7 +387,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "by"
      ],
      "a": 1,
-     "paperNumber": 12
+     "paperNumber": 12,
+     "e": "«a way for people to share»: «for» + person."
     },
     {
      "m": 0.5,
@@ -388,7 +400,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "after"
      ],
      "a": 0,
-     "paperNumber": 13
+     "paperNumber": 13,
+     "e": "«write about» a subject: write about their experiences."
     },
     {
      "m": 0.5,
@@ -400,7 +413,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "forms"
      ],
      "a": 2,
-     "paperNumber": 14
+     "paperNumber": 14,
+     "e": "«topics» are subjects: a variety of topics like travel and food."
     },
     {
      "m": 0.5,
@@ -412,7 +426,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "attract"
      ],
      "a": 0,
-     "paperNumber": 15
+     "paperNumber": 15,
+     "e": "«follow a blog» means read it regularly."
     },
     {
      "m": 0.5,
@@ -424,7 +439,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "operations"
      ],
      "a": 2,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "Comments encourage «discussions», exchanges of opinions."
     },
     {
      "m": 0.5,
@@ -436,7 +452,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "quickly"
      ],
      "a": 3,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "Adverb of manner: their popularity is growing quickly."
     },
     {
      "m": 0.5,
@@ -448,7 +465,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "harmful"
      ],
      "a": 2,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«valuable» means useful and important: a valuable communication tool."
     },
     {
      "m": 0.5,
@@ -460,7 +478,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "continuing"
      ],
      "a": 0,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "After «will» use the base form: blogging will continue to exist."
     },
     {
      "m": 0.5,
@@ -472,7 +491,8 @@ window.PAPERS["g11-english-core-2425-s1-r2"] = {
       "why"
      ],
      "a": 1,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "«which» refers to a thing: social media which most people use."
     }
    ]
   },

@@ -227,7 +227,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "connect"
       }
      ],
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "To connect is to join two things: connect the charger to the phone."
     },
     {
      "m": 0.5,
@@ -239,7 +240,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "harmful"
       }
      ],
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«harmful» means causing damage: screens can be harmful for your eyes."
     },
     {
      "m": 0.5,
@@ -251,7 +253,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "message"
       }
      ],
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "A message is a piece of information you send to someone."
     },
     {
      "m": 0.5,
@@ -263,7 +266,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "repair"
       }
      ],
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "To repair is to fix something broken: repair my laptop."
     },
     {
      "m": 0.5,
@@ -275,7 +279,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "liar"
       }
      ],
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "A liar is a person who says things that are not true."
     }
    ]
   },
@@ -293,7 +298,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "are / aren't"
       }
      ],
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "Present continuous: they are watching a movie at the moment."
     },
     {
      "m": 0.5,
@@ -305,7 +311,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "to"
       }
      ],
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "«going to» + base form for plans: I am going to visit my grandparents."
     },
     {
      "m": 0.5,
@@ -317,7 +324,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "Do / Don't"
       }
      ],
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "Present simple question with «you»: Do you think Brazil will win?"
     },
     {
      "m": 0.5,
@@ -329,7 +337,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "by"
       }
      ],
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "Passive with the doer: designed by a famous architect."
     },
     {
      "m": 0.5,
@@ -341,7 +350,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
        "t": "was"
       }
      ],
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "Past continuous after «while»: while I was walking home."
     }
    ]
   },
@@ -364,7 +374,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "how"
      ],
      "a": 0,
-     "paperNumber": 11
+     "paperNumber": 11,
+     "e": "«who» refers to a person: the boy who ran away."
     },
     {
      "m": 0.5,
@@ -376,7 +387,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "has"
      ],
      "a": 2,
-     "paperNumber": 12
+     "paperNumber": 12,
+     "e": "Past continuous after «was»: was having family problems."
     },
     {
      "m": 0.5,
@@ -388,7 +400,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "plans"
      ],
      "a": 1,
-     "paperNumber": 13
+     "paperNumber": 13,
+     "e": "«grades» are marks in subjects: his grades were low."
     },
     {
      "m": 0.5,
@@ -400,7 +413,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "trying"
      ],
      "a": 0,
-     "paperNumber": 14
+     "paperNumber": 14,
+     "e": "Past simple for a finished action: he tried to keep up."
     },
     {
      "m": 0.5,
@@ -412,7 +426,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "scared"
      ],
      "a": 3,
-     "paperNumber": 15
+     "paperNumber": 15,
+     "e": "«scared» means afraid: scared to tell his parents."
     },
     {
      "m": 0.5,
@@ -424,7 +439,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "it"
      ],
      "a": 1,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "Object pronoun for a male: they would call him lazy."
     },
     {
      "m": 0.5,
@@ -436,7 +452,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "decided"
      ],
      "a": 2,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "«noticed» means became aware of: the teacher noticed the change."
     },
     {
      "m": 0.5,
@@ -448,7 +465,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "wisdom"
      ],
      "a": 1,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«peer pressure» is influence from people of the same age."
     },
     {
      "m": 0.5,
@@ -460,7 +478,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "confidently"
      ],
      "a": 2,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "«definitely» means certainly: he definitely felt lonely."
     },
     {
      "m": 0.5,
@@ -472,7 +491,8 @@ window.PAPERS["g11-english-core-2425-s1-r1"] = {
       "didn't"
      ],
      "a": 3,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "Negative past simple with «show»: they did not show up."
     }
    ]
   },

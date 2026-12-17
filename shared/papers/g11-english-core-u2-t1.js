@@ -222,7 +222,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "ambition"
      ],
      "a": 1,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "Independence is freedom to decide for yourself."
     },
     {
      "m": 0.5,
@@ -233,7 +234,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "respect"
      ],
      "a": 2,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "Respect is showing that you value someone: a friend shows respect by listening."
     },
     {
      "m": 0.5,
@@ -244,7 +246,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "fortune"
      ],
      "a": 0,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "Pressure is a feeling of stress from expectations: unnecessary pressure."
     },
     {
      "m": 0.5,
@@ -255,7 +258,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "catalogue"
      ],
      "a": 1,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "A timetable is a plan of times: a study timetable."
     },
     {
      "m": 0.5,
@@ -266,7 +270,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "support"
      ],
      "a": 2,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "Support is help and encouragement: ask a trusted adult for support."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -287,7 +292,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "have done"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "Past continuous for an action in progress: I was doing my homework when the phone rang."
     },
     {
      "m": 0.5,
@@ -297,7 +303,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "went to sleep"
      ],
      "a": 1,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Past simple for a finished action: I went to sleep late last night."
     },
     {
      "m": 0.5,
@@ -307,7 +314,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "ought"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "«should» gives advice: you should take a short break."
     },
     {
      "m": 0.5,
@@ -317,7 +325,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "gave"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "Past simple with «yesterday»: my brother gave me useful advice."
     },
     {
      "m": 0.5,
@@ -327,7 +336,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "would"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "First conditional: if we organise our time, we will feel more confident."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -350,7 +360,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "adolescence"
      ],
      "a": 3,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "Adolescence is the period between childhood and adulthood."
     },
     {
      "m": 0.5,
@@ -362,7 +373,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "was talking to"
      ],
      "a": 3,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "Past continuous: I was talking to my friend when the teacher entered."
     },
     {
      "m": 0.5,
@@ -374,7 +386,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "went"
      ],
      "a": 3,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "Past simple with «last weekend»: we went to the beach."
     },
     {
      "m": 0.5,
@@ -386,7 +399,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "play"
      ],
      "a": 3,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "After «used to» use the base form: I used to play football."
     },
     {
      "m": 0.5,
@@ -398,7 +412,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "supportive"
      ],
      "a": 3,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "«supportive» means giving help and encouragement."
     },
     {
      "m": 0.5,
@@ -410,7 +425,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "self-conscious"
      ],
      "a": 3,
-     "paperNumber": 31
+     "paperNumber": 31,
+     "e": "«self-conscious» means worried about how others see you."
     },
     {
      "m": 0.5,
@@ -422,7 +438,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "worried"
      ],
      "a": 3,
-     "paperNumber": 32
+     "paperNumber": 32,
+     "e": "«worried» is closest in meaning to «anxious»."
     },
     {
      "m": 0.5,
@@ -434,7 +451,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "argument"
      ],
      "a": 3,
-     "paperNumber": 33
+     "paperNumber": 33,
+     "e": "An argument is a disagreement between two people."
     },
     {
      "m": 0.5,
@@ -446,7 +464,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "was studying"
      ],
      "a": 3,
-     "paperNumber": 34
+     "paperNumber": 34,
+     "e": "Past continuous after «while»: while I was studying, my sister was reading."
     },
     {
      "m": 0.5,
@@ -458,7 +477,8 @@ window.PAPERS["g11-english-core-u2-t1"] = {
       "I used to walk to school."
      ],
      "a": 3,
-     "paperNumber": 35
+     "paperNumber": 35,
+     "e": "«used to» + base form describes a past habit: I used to walk to school."
     }
    ]
   },

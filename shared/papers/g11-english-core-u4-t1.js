@@ -222,7 +222,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "instruction"
      ],
      "a": 1,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "An invention is a new idea, tool or method."
     },
     {
      "m": 0.5,
@@ -233,7 +234,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "prototype"
      ],
      "a": 2,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "A prototype is an early working model used for testing."
     },
     {
      "m": 0.5,
@@ -244,7 +246,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "announcement"
      ],
      "a": 0,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "A measurement is a recorded size or amount."
     },
     {
      "m": 0.5,
@@ -255,7 +258,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "height"
      ],
      "a": 1,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "The cost is the money needed to buy something."
     },
     {
      "m": 0.5,
@@ -266,7 +270,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "environment"
      ],
      "a": 2,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "The environment is the natural world around us."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -287,7 +292,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "designing"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "Present perfect for a recent result: our team has designed a solar-powered lamp."
     },
     {
      "m": 0.5,
@@ -297,7 +303,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "Has"
      ],
      "a": 1,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Present perfect passive question: Has the prototype been tested yet?"
     },
     {
      "m": 0.5,
@@ -307,7 +314,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "tested"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "Past simple passive with «yesterday»: it was tested in the laboratory."
     },
     {
      "m": 0.5,
@@ -317,7 +325,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "could"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "Reported speech after «said»: the engineer said we could use a stronger battery."
     },
     {
      "m": 0.5,
@@ -327,7 +336,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "might winning"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "«might» + base form for a possibility: we might win the first prize."
     }
    ],
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -350,7 +360,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "was displayed"
      ],
      "a": 3,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "Past simple passive: the device was displayed at the exhibition."
     },
     {
      "m": 0.5,
@@ -362,7 +373,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "were presented"
      ],
      "a": 3,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "Past simple passive, plural: ideas were presented by young inventors."
     },
     {
      "m": 0.5,
@@ -374,7 +386,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "built"
      ],
      "a": 3,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "The past participle of «build» is «built»: has built three designs."
     },
     {
      "m": 0.5,
@@ -386,7 +399,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "conducted"
      ],
      "a": 3,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "Past participle in the passive: the experiment was conducted by two researchers."
     },
     {
      "m": 0.5,
@@ -398,7 +412,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "charged"
      ],
      "a": 3,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "Past participle in the passive: the batteries were charged."
     },
     {
      "m": 0.5,
@@ -410,7 +425,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "inventor"
      ],
      "a": 3,
-     "paperNumber": 31
+     "paperNumber": 31,
+     "e": "An inventor is a person who creates something new."
     },
     {
      "m": 0.5,
@@ -422,7 +438,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "prototype"
      ],
      "a": 3,
-     "paperNumber": 32
+     "paperNumber": 32,
+     "e": "A prototype is an early working version of an invention."
     },
     {
      "m": 0.5,
@@ -434,7 +451,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "testing"
      ],
      "a": 3,
-     "paperNumber": 33
+     "paperNumber": 33,
+     "e": "Testing is the checking of an invention before it is sold."
     },
     {
      "m": 0.5,
@@ -446,7 +464,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "improved"
      ],
      "a": 3,
-     "paperNumber": 34
+     "paperNumber": 34,
+     "e": "Past participle in the passive: the design was improved after several trials."
     },
     {
      "m": 0.5,
@@ -458,7 +477,8 @@ window.PAPERS["g11-english-core-u4-t1"] = {
       "breakthrough"
      ],
      "a": 3,
-     "paperNumber": 35
+     "paperNumber": 35,
+     "e": "A breakthrough is an important scientific change."
     }
    ]
   },

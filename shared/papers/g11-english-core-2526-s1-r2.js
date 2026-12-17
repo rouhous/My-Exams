@@ -232,7 +232,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "dune"
       }
      ],
-     "paperNumber": 1
+     "paperNumber": 1,
+     "e": "A dune is a hill of sand: the children ran down the sand dune."
     },
     {
      "m": 0.5,
@@ -244,7 +245,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "faulty"
       }
      ],
-     "paperNumber": 2
+     "paperNumber": 2,
+     "e": "«faulty» means not working correctly: the new phone was faulty."
     },
     {
      "m": 0.5,
@@ -256,7 +258,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "edit"
       }
      ],
-     "paperNumber": 3
+     "paperNumber": 3,
+     "e": "To edit is to correct errors in a piece of writing."
     },
     {
      "m": 0.5,
@@ -268,7 +271,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "download"
       }
      ],
-     "paperNumber": 4
+     "paperNumber": 4,
+     "e": "To download is to move information from the internet to a computer."
     },
     {
      "m": 0.5,
@@ -280,7 +284,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "connect"
       }
      ],
-     "paperNumber": 5
+     "paperNumber": 5,
+     "e": "To connect is to join: technology helps us connect with people."
     }
    ]
   },
@@ -298,7 +303,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "did"
       }
      ],
-     "paperNumber": 6
+     "paperNumber": 6,
+     "e": "Past simple question: Where did Salim go yesterday?"
     },
     {
      "m": 0.5,
@@ -310,7 +316,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "are"
       }
      ],
-     "paperNumber": 7
+     "paperNumber": 7,
+     "e": "Present continuous: they are sleeping now."
     },
     {
      "m": 0.5,
@@ -322,7 +329,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "by"
       }
      ],
-     "paperNumber": 8
+     "paperNumber": 8,
+     "e": "Passive with the doer: the room was cleaned by Amna."
     },
     {
      "m": 0.5,
@@ -334,7 +342,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "were"
       }
      ],
-     "paperNumber": 9
+     "paperNumber": 9,
+     "e": "Past continuous after «when»: we were walking when it started raining."
     },
     {
      "m": 0.5,
@@ -346,7 +355,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
        "t": "am"
       }
      ],
-     "paperNumber": 10
+     "paperNumber": 10,
+     "e": "Future invitation with «will» + base form: will you come to the party?"
     }
    ]
   },
@@ -369,7 +379,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "repair"
      ],
      "a": 2,
-     "paperNumber": 11
+     "paperNumber": 11,
+     "e": "To wander is to walk around without a clear direction."
     },
     {
      "m": 0.5,
@@ -381,7 +392,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "anyone"
      ],
      "a": 1,
-     "paperNumber": 12
+     "paperNumber": 12,
+     "e": "«someone» refers to an unknown person: she felt someone was following her."
     },
     {
      "m": 0.5,
@@ -393,7 +405,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "at"
      ],
      "a": 3,
-     "paperNumber": 13
+     "paperNumber": 13,
+     "e": "«look at» someone: a man looking at her."
     },
     {
      "m": 0.5,
@@ -405,7 +418,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "confused"
      ],
      "a": 0,
-     "paperNumber": 14
+     "paperNumber": 14,
+     "e": "«suspicious» means thinking someone may do harm: she was suspicious of the man."
     },
     {
      "m": 0.5,
@@ -417,7 +431,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "was sold"
      ],
      "a": 2,
-     "paperNumber": 15
+     "paperNumber": 15,
+     "e": "Past continuous for a background action: a woman who was selling fruits."
     },
     {
      "m": 0.5,
@@ -429,7 +444,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "isn’t"
      ],
      "a": 2,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "«couldn't» expresses inability in the past: the woman couldn't understand her."
     },
     {
      "m": 0.5,
@@ -441,7 +457,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "pressures"
      ],
      "a": 0,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "«gestures» are hand movements that carry meaning."
     },
     {
      "m": 0.5,
@@ -453,7 +470,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "where"
      ],
      "a": 1,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«which» refers to a thing: her handbag which she had dropped."
     },
     {
      "m": 0.5,
@@ -465,7 +483,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "him"
      ],
      "a": 3,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "Object pronoun for the man: Salma thanked him."
     },
     {
      "m": 0.5,
@@ -477,7 +496,8 @@ window.PAPERS["g11-english-core-2526-s1-r2"] = {
       "forgotten"
      ],
      "a": 1,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "After «will never» use the base form: she will never forget this story."
     }
    ]
   },
