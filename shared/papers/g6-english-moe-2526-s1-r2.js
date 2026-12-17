@@ -330,7 +330,8 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
       "was",
       "were"
      ],
-     "a": 0
+     "a": 0,
+     "e": "Past continuous: with he/she/it use was, so «he was cycling»."
     },
     {
      "m": 1,
@@ -340,7 +341,8 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
       "do",
       "doing"
      ],
-     "a": 0
+     "a": 0,
+     "e": "The present simple with «I» takes the base verb: I do gymnastics."
     },
     {
      "m": 1,
@@ -350,7 +352,8 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
       "who",
       "where"
      ],
-     "a": 1
+     "a": 1,
+     "e": "«where» refers to a place: a place where we can enjoy the view."
     },
     {
      "m": 1,
@@ -360,7 +363,8 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
       "has",
       "have"
      ],
-     "a": 1
+     "a": 1,
+     "e": "With the plural subject «they», use have: they have to do."
     },
     {
      "m": 1,
@@ -370,7 +374,8 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
       "hard",
       "harder"
      ],
-     "a": 1
+     "a": 1,
+     "e": "With «than» we use the comparative form: harder."
     }
    ]
   },
