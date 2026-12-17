@@ -87,8 +87,12 @@
         /* رجوع = الصفحة الأب المنطقية دائمًا (اختيار النوع للصف/المادة نفسيهما).
            لا نستعمل تاريخ المتصفح، ولا نخرج من الموقع، ولا نرجع للرئيسية. */
         const par = parentUrl() || (bk && !/^index\.html$/.test(bk) ? root + bk : null);
-        if (par) { e.preventDefault(); location.href = par; }
-        else { e.preventDefault(); location.href = root + 'exams.html'; }
+        /* لو كان الأب المحسوب هو الصفحة نفسها (صفحة الاختبارات مثلًا) نرجع للرئيسية،
+           بدل إعادة تحميل الصفحة نفسها فيبدو الزر ميتًا. */
+        const fallback = (here === 'exams.html') ? root + 'index.html' : root + 'exams.html';
+        const target = par || fallback;
+        e.preventDefault();
+        if (target !== location.href) location.href = target;
       });
       top.appendChild(b);
     };
