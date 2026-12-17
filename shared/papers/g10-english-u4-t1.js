@@ -17,7 +17,7 @@ window.PAPERS["g10-english-u4-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
- "pages": 10,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -459,8 +459,13 @@ window.PAPERS["g10-english-u4-t1"] = {
    "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
    "text": {
     "body": [
-     "Oman has a long history connected with trade, seafaring and important settlements. Archaeological sites provide evidence about earlier communities. Historians study buildings, objects and written records to understand the past. Preserving heritage is important because it helps people understand their identity and share their history with future generations."
-    ]
+       "Last winter, Salim spent a week with his grandfather in the old quarter of Muscat. The houses there are close together, and the streets are so narrow that two cars cannot pass. His grandfather has lived in the same house for fifty years, and he knows the story of every wall.",
+       "On the first morning, they walked to the beach. Grandfather pointed at the sea and said that Oman's long history is connected with trade and seafaring. Long before cars and planes, Omani sailors crossed the ocean in wooden ships. They carried dates, fish and cloth to other countries and brought back rice, spices and ideas. Trade made the ports of Oman famous, and seafaring gave the people courage and knowledge of the stars. Even today, the old harbours show where those ships stopped.",
+       "Later, they visited an old fort near the market. Archaeologists have worked there for many years. Grandfather explained that archaeological sites provide evidence about earlier communities. When scientists dig in the ground, they find pots, tools and coins, and these objects tell us how people cooked, worked and built their homes.",
+       "Salim asked how historians know about the people who could not write. His grandfather said that historians study buildings, objects and written records. A building shows how people built, an object shows what they used, and a written record shows what they thought. Together, the three kinds of evidence help historians to understand the past.",
+       "In the afternoon, they sat in the courtyard of the old house and drank coffee. Grandfather said that preserving heritage is important for two reasons. First, it helps people to understand their identity: when we know what our families did, we know who we are. Second, it allows people to share their history with future generations. A country that forgets its past cannot plan well for its future, because it cannot see what worked and what failed before.",
+       "Salim wrote in his notebook that protecting the past helps communities to understand the future better. Old buildings, old objects and old stories are not only for tourists. They are lessons for the young, and they belong to everyone."
+     ]
    }
   },
   {
@@ -580,8 +585,13 @@ window.PAPERS["g10-english-u4-t1"] = {
    "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
    "text": {
     "body": [
-     "Read the text in READING 1 again. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER)."
-    ]
+       "Every year, more old buildings in Oman are pulled down to make space for new shops and car parks. Some people say that this is the price of progress, and that old houses are too expensive to repair. In my opinion, this is a mistake. Old buildings and old objects should be protected, because they carry the history of the country and the identity of its people.",
+       "First, heritage connects us to the long history of Oman. For hundreds of years, Omani families lived from trade and seafaring. They sailed to India and to Africa, they sold dates and fish, and they brought back new ideas. When we protect the old houses, the forts and the harbours, we keep that story alive. Without them, the story of trade and seafaring becomes only a page in a book.",
+       "Second, heritage gives us evidence about the past. Archaeological sites provide evidence about earlier communities. A small pot or an old coin can show what people ate, what they traded and how they lived together. Historians study buildings, objects and written records, and each of these tells a different part of the story. If we destroy the sites, we destroy the evidence before anyone has read it.",
+       "Third, heritage helps people to understand their identity. A young person who visits his grandfather's old house learns something about his own family. He sees where his grandparents slept, cooked and talked, and he feels that he belongs to a long story. This feeling is important, because it makes people proud of their country and careful about its future. A person who knows his history is less likely to damage the places that belong to everyone.",
+       "Some people argue that a modern city needs modern buildings. This is true, but it is not a reason to destroy everything old. A new hospital can stand next to an old fort. A new road can go around an old mosque. A new school can be built on empty land instead of on a site where people lived a thousand years ago. Other countries protect their old towns and earn money from visitors who come to see them. Oman can do the same.",
+       "In conclusion, heritage can include places and objects, and both deserve protection. Students should respect archaeological sites and never damage them. Protecting the past can help future understanding, and future generations have the right to see what their grandparents built. A country that keeps its old buildings keeps its memory, and a country with a memory can build a better future."
+     ]
    }
   },
   {

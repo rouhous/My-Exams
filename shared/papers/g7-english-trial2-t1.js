@@ -85,6 +85,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
   {
    "title": "LISTENING 1 (Items 1–5)",
    "instruction": "You are going to hear five short dialogues. For each dialogue, choose the correct picture. Shade in the bubble under the correct letter.",
+   "audio": {
+    "src": "shared/audio/past/g7-english-trial2-t1-listening1.mp3",
+    "label": "تسجيل الاستماع ١",
+    "note": "هذا التسجيل بصوتنا نحن، قراءة للحوارات الخمسة التي كتبناها لهذا الاختبار، وليس تسجيل الوزارة."
+   },
    "items": [
     {
      "m": 1,
