@@ -20,7 +20,7 @@ window.PAPERS['g6-english-trial2-t1'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 9,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "revision": 2,
@@ -379,90 +379,78 @@ window.PAPERS['g6-english-trial2-t1'] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the five short texts. Match each text with the correct picture. For each text, shade in the bubble under the correct option. One picture does not match any text.",
-   "items": [
-    {
-     "m": 1,
-     "paperNumber": 1,
-     "q": "Noor borrows two books every week. She sits at a small table between the tall shelves and reads for an hour.",
-     "f": "shared/ill/g6-english-trial2-t1-r1pics6-3d.webp",
-     "fc": "Pictures A – F",
-     "imgWidth": 720,
-     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 2,
-     "e": "المكتبة → الصورة C."
-    },
-    {
-     "m": 1,
-     "paperNumber": 2,
-     "q": "Every Thursday, Mariam takes a trolley and buys milk, bread and fruit for the family. She pays at the desk near the door.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 5,
-     "e": "السوق → الصورة F."
-    },
-    {
-     "m": 1,
-     "paperNumber": 3,
-     "q": "On the school trip, the children saw a tall animal with a very long neck eating leaves from a tree.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 0,
-     "e": "حديقة الحيوانات → الصورة A."
-    },
-    {
-     "m": 1,
-     "paperNumber": 4,
-     "q": "Ahmed and his family put their heavy bags on the belt and waited for the plane to London. They were going to visit their uncle.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 3,
-     "e": "المطار → الصورة D."
-    },
-    {
-     "m": 1,
-     "paperNumber": 5,
-     "q": "The nurse gives the man his medicine and writes on a small white paper. She works here every day.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E",
-      "F"
-     ],
-     "a": 4,
-     "e": "المستشفى → الصورة E. الصورة B (صيد السمك) لا يطابقها أي نص."
-    }
-   ]
+ "title": "READING 1 (Items 1–5)",
+ "instruction": "Read the three short texts A, B and C. Match each statement with the correct text. For each item, shade in the bubble under A, B or C.",
+ "text": {
+  "body": [
+   "A — Noor borrows two books every week and sits at a small table between the tall shelves to read for an hour. Her sister Mariam goes to the supermarket every Thursday before school, takes a trolley and buys milk, bread, fruit and vegetables for the family.",
+   "B — On the school trip, the children saw a tall animal with a very long neck eating leaves from a tree. Later, Ahmed and his family put their heavy bags on the belt and waited for the plane to London because they were going to visit their uncle.",
+   "C — The nurse at the town hospital gives the man his medicine and writes on a small white paper in the morning. She works there every day and helps many people. She says her job is busy, but she likes talking to the patients and their families."
+  ]
+ },
+ "items": [
+  {
+   "m": 1,
+   "paperNumber": 1,
+   "q": "Which text mentions a nurse?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 2,
+   "e": "النص C: «The nurse at the town hospital»."
   },
+  {
+   "m": 1,
+   "paperNumber": 2,
+   "q": "Which text is about borrowing books?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 0,
+   "e": "النص A: «borrows two books every week»."
+  },
+  {
+   "m": 1,
+   "paperNumber": 3,
+   "q": "Which text mentions a plane?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 1,
+   "e": "النص B: «waited for the plane to London»."
+  },
+  {
+   "m": 1,
+   "paperNumber": 4,
+   "q": "Which text mentions buying milk and bread?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 0,
+   "e": "النص A: «buys milk, bread, fruit and vegetables»."
+  },
+  {
+   "m": 1,
+   "paperNumber": 5,
+   "q": "Which text is about a school trip to see animals?",
+   "o": [
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 1,
+   "e": "النص B: «On the school trip … a tall animal with a very long neck»."
+  }
+ ]
+},
   {
    "title": "READING 2 (Items 6–10)",
    "instruction": "Read the email. Then for each statement shade in the bubble under TRUE or FALSE.",
