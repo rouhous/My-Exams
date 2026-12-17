@@ -13,7 +13,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
   "badge": "(نموذج تجريبي)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE TWELVE",
   "scope": "Semester One — Core, Unit 1: Retail Therapy",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,

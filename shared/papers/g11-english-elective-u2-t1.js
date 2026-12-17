@@ -13,7 +13,7 @@ window.PAPERS["g11-english-elective-u2-t1"] = {
  "badge": "",
  "h1": "GRADE ELEVEN — ELECTIVE (UNIT 2)",
  "scope": "اختبار على محتوى الوحدة الثانية · The Mind",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,

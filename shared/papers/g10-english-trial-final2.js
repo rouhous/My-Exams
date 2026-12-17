@@ -13,7 +13,7 @@ window.PAPERS["g10-english-trial-final2"] = {
  "badge": "(نموذج تجريبي)",
  "h1": "ENGLISH LANGUAGE TEST — GRADE TEN",
  "scope": "Semester One — Comprehensive Final 2",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,

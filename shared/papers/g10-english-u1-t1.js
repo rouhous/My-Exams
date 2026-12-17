@@ -13,7 +13,7 @@ window.PAPERS["g10-english-u1-t1"] = {
  "badge": "",
  "h1": "ENGLISH LANGUAGE TEST — GRADE TEN (UNIT 1)",
  "scope": "اختبار على محتوى الوحدة الأولى · New Media",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,

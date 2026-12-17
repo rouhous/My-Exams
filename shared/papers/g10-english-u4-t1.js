@@ -13,7 +13,7 @@ window.PAPERS["g10-english-u4-t1"] = {
  "badge": "",
  "h1": "ENGLISH LANGUAGE TEST — GRADE TEN (UNIT 4)",
  "scope": "اختبار على محتوى الوحدة الرابعة · Civilisation",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,

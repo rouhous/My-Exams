@@ -13,7 +13,7 @@ window.PAPERS["g8-english-trial-d"] = {
   "badge": "(نموذج تجريبي)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE EIGHT",
   "scope": "Semester One — Trial Model D",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,

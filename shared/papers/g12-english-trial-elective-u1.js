@@ -13,7 +13,7 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
   "badge": "(نموذج تجريبي)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE TWELVE",
   "scope": "Semester One — Elective, Unit 1: The arts",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,

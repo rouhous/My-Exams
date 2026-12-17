@@ -13,7 +13,7 @@ window.PAPERS["g11-english-trial-core-u4"] = {
   "badge": "(نموذج تجريبي)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE ELEVEN",
   "scope": "Semester One — Core, Unit 4: Innovation",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,

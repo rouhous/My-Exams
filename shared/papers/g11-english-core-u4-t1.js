@@ -13,7 +13,7 @@ window.PAPERS["g11-english-core-u4-t1"] = {
  "badge": "",
  "h1": "GRADE ELEVEN — CORE (UNIT 4)",
  "scope": "اختبار على محتوى الوحدة الرابعة · Innovation",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,

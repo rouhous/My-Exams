@@ -13,7 +13,7 @@ window.PAPERS["g11-english-core-u3-t1"] = {
  "badge": "",
  "h1": "GRADE ELEVEN — CORE (UNIT 3)",
  "scope": "اختبار على محتوى الوحدة الثالثة · Travellers and Tourists",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,

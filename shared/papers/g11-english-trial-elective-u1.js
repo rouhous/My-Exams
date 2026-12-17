@@ -13,7 +13,7 @@ window.PAPERS["g11-english-trial-elective-u1"] = {
   "badge": "(نموذج تجريبي)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE ELEVEN",
   "scope": "Semester One — Elective, Unit 1: Fame",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,

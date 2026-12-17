@@ -13,7 +13,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
  "badge": "",
  "h1": "GRADE ELEVEN — CORE (UNIT 2)",
  "scope": "اختبار على محتوى الوحدة الثانية · Those Teenage Things",
- "year": "٢٠٢٥/٢٠٢٦",
+ "year": "٢٠٢٦/٢٠٢٧",
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,

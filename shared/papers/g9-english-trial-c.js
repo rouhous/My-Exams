@@ -13,7 +13,7 @@ window.PAPERS["g9-english-trial-c"] = {
   "badge": "(نموذج تجريبي)",
   "h1": "ENGLISH LANGUAGE TEST — GRADE NINE",
   "scope": "Semester One — Trial Model C",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 40,
