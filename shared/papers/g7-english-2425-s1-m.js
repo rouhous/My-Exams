@@ -399,7 +399,7 @@ window.PAPERS["g7-english-2425-s1-m"] = {
      "Social media has become a part of daily life for many people around the world. It allows people to stay in touch with friends, share photos, and learn new things. There are both advantages and disadvantages of using social media.",
      "One advantage of social media is that it helps people stay connected, even if they live far apart. People can share news, updates, and photos with friends and family. Social media also allows people to join communities where they can discuss shared interests or find support. Additionally, social media can be a source of news and information, helping people stay informed about the world.",
      "However, social media has its downsides. Spending too much time on social media can lead to addiction or feelings of loneliness. Some people feel pressured to post only positive things, which can create a false image. Furthermore, social media can sometimes expose users to inappropriate content.",
-     "In my opinion, social media can be positive if used wisely. Setting time limits and being careful about what you post and view can make social media a healthier experience."
+     "In my opinion, social media can be positive if used wisely. Setting time limits and being careful about what you post and view can make social media a healthier experience. Parents can also help by putting their own phones away at dinner, because children copy what they see. A short conversation every evening is worth more than a long argument."
     ]
    },
    "items": [

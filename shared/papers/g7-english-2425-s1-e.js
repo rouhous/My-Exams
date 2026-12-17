@@ -402,7 +402,7 @@ window.PAPERS["g7-english-2425-s1-e"] = {
      "Playing video games has become a popular hobby for children and adults alike. Many people enjoy playing games because they are fun and challenging. There are both positive and negative aspects of playing video games.",
      "One good side of video games is that, they help improve problem-solving skills. Many games require players to think critically and make decisions quickly. Video games can also teach players about teamwork, as many games are designed for groups. Additionally, some video games can be educational, teaching kids about history, science, or even languages.",
      "However, video games can have some negative effects. Spending too much time playing video games can lead to health issues like eye strain or lack of physical activity. Some games contain violence, which may influence children’s behavior. Moreover, playing games for long periods can distract children from studying or socializing with friends.",
-     "In my opinion, parents should control the time their children spend playing video games and choose games that are age-appropriate and non-violent. This way, children can enjoy video games while also staying healthy and balanced."
+     "In my opinion, parents should control the time their children spend playing video games and choose games that are age-appropriate and non-violent. This way, children can enjoy video games while also staying healthy and balanced. They should also play with their children outside, because a family walk is healthier than an evening in front of a screen. A clear rule, agreed by everyone at home, works better than an argument."
     ]
    },
    "items": [

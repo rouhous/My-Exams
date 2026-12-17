@@ -400,7 +400,7 @@ window.PAPERS["g7-english-2425-s1-r2"] = {
     "body": [
      "Many students think working in groups is better than working alone in class. They like sharing ideas and helping each other. In group work, students can solve problems faster because everyone works together. Also, it’s more fun to study with friends. However, working in groups has both good and bad sides.",
      "Group work helps students learn from each other. They can share different ideas and understand things better. It also improves speaking and communication skills, which are important in life. Moreover, working in groups makes big tasks easier because the work is divided among team members. Also, group work saves time because each member can do part of a given task.",
-     "On the other hand, group work can sometimes be difficult. I think some students might be lazy, and this can make others feel stressed. Also, it can be hard to focus if the group is too noisy or wastes time talking to each other instead of working. Additionally, not everyone agrees all the time, and this can lead to arguments."
+     "On the other hand, group work can sometimes be difficult. I think some students might be lazy, and this can make others feel stressed. Also, it can be hard to focus if the group is too noisy or wastes time talking to each other instead of working. Additionally, not everyone agrees all the time, and this can lead to arguments. In my opinion, the teacher should give each student a clear job, and the group should agree on a plan before they begin. A short meeting at the start saves hours of confusion later."
     ]
    },
    "items": [
