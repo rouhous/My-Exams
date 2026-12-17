@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "totals": {
   "papers": 0,
   "papersWithFigures": 416,
   "figures": 3283,
-  "image": 2549,
+  "image": 2550,
   "chart": 19,
   "equation": 319,
-  "picture-svg": 396,
+  "picture-svg": 395,
   "missing": 0,
   "papersWithMissing": 0,
-  "papersNeedingReplacement": 91
+  "papersNeedingReplacement": 90
  },
  "papers": {
   "g10-bio-trial1-t1": {
@@ -14197,12 +14197,12 @@
    "type": "trial",
    "figures": [
     {
-     "ref": "shared/ill/g7-english-trial1-t1-l1pics.png",
+     "ref": "shared/ill/g7-english-trial1-t1-l1pics-3d.png",
      "kind": "image",
      "state": "present"
     },
     {
-     "ref": "shared/ill/g7-english-trial1-t1-r1pics.png",
+     "ref": "shared/ill/g7-english-trial1-t1-r1pics-3d.png",
      "kind": "image",
      "state": "present"
     }
@@ -14217,16 +14217,16 @@
    "type": "trial",
    "figures": [
     {
-     "ref": "shared/ill/g7-english-trial2-t1-r1pics.svg",
-     "kind": "picture-svg",
+     "ref": "shared/ill/g7-english-trial2-t1-r1pics-3d.png",
+     "kind": "image",
      "state": "present"
     }
    ],
    "counts": {
-    "picture-svg": 1
+    "image": 1
    },
    "missing": 0,
-   "needsReplacement": 1
+   "needsReplacement": 0
   },
   "g7-islamic-moe-2526-s1-r1m": {
    "type": "moe",

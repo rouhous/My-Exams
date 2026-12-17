@@ -95,9 +95,10 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 1,
      "m": 1,
      "q": "Item 1 — What did the first speaker do at the weekend?",
-     "f": "shared/ill/g7-english-trial1-t1-l1pics.png",
+     "f": "shared/ill/g7-english-trial1-t1-l1pics-3d.png",
      "fc": "Pictures A – F",
      "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
       "A",
       "B",
@@ -381,9 +382,10 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 1,
      "m": 1,
      "q": "1. Last Friday, Salim and his father went to the sea early in the morning. They sat on the rocks and waited. After two hours Salim caught a big fish.",
-     "f": "shared/ill/g7-english-trial1-t1-r1pics.png",
+     "f": "shared/ill/g7-english-trial1-t1-r1pics-3d.png",
      "fc": "Pictures A – F",
      "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
       "A",
       "B",

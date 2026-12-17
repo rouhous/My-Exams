@@ -368,9 +368,10 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 1,
      "m": 1,
      "q": "My father drove us there early in the morning because our uncle arrived from India. We waited near the big glass doors, and then we carried his heavy bags to the car.",
-     "f": "shared/ill/g7-english-trial2-t1-r1pics.svg",
+     "f": "shared/ill/g7-english-trial2-t1-r1pics-3d.png",
      "fc": "Pictures A – F",
-     "imgWidth": 690,
+     "imgWidth": 720,
+     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
      "o": [
       "A",
       "B",
