@@ -370,84 +370,22 @@ window.PAPERS["g9-english-trial-c"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-        {
-          "m": 1,
-          "q": "5. What were students asked to record?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "new clothes bought in one month"
-            }
-          ],
-          "paperNumber": 5
-        },
-        {
-          "m": 1,
-          "q": "6. Where was the exchange organised?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "the school hall"
-            }
-          ],
-          "paperNumber": 6
-        },
-        {
-          "m": 1,
-          "q": "7. Why did some parents worry?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "students might feel embarrassed"
-            }
-          ],
-          "paperNumber": 7
-        },
-        {
-          "m": 1,
-          "q": "8. How many garments found new owners?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "more than eighty"
-            }
-          ],
-          "paperNumber": 8
-        },
-        {
-          "m": 1,
-          "q": "9. What repair skill was demonstrated?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "repairing loose buttons and tears"
-            }
-          ],
-          "paperNumber": 9
-        },
-        {
-          "m": 1,
-          "q": "10. What does the head teacher recommend?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "making thoughtful purchasing decisions"
-            }
-          ],
-          "paperNumber": 10
-        }
-      ],
+     {"m": 1, "q": "5. How many plastic bottles were thrown away in one week?", "lines": 2, "points": [{"m": 1, "t": "more than two thousand"}], "paperNumber": 5, "e": "الإجابة النموذجية: more than two thousand."},
+     {"m": 1, "q": "6. What did the team suggest the school should do?", "lines": 2, "points": [{"m": 1, "t": "stop selling bottled water"}], "paperNumber": 6, "e": "الإجابة النموذجية: stop selling bottled water."},
+     {"m": 1, "q": "7. How long do plastic bottles stay in the ground?", "lines": 2, "points": [{"m": 1, "t": "hundreds of years"}], "paperNumber": 7, "e": "الإجابة النموذجية: hundreds of years."},
+     {"m": 1, "q": "8. What can the school install instead of buying bottles?", "lines": 2, "points": [{"m": 1, "t": "two water fountains"}], "paperNumber": 8, "e": "الإجابة النموذجية: two water fountains."},
+     {"m": 1, "q": "9. What should the school keep in the office for emergencies?", "lines": 2, "points": [{"m": 1, "t": "some bottled water"}], "paperNumber": 9, "e": "الإجابة النموذجية: some bottled water."},
+     {"m": 1, "q": "10. How does the writer suggest the school should begin?", "lines": 2, "points": [{"m": 1, "t": "one month of teaching"}], "paperNumber": 10, "e": "الإجابة النموذجية: one month of teaching."}
+    ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "A student environmental team wanted to understand why so many usable clothes were being discarded. They asked classmates to record the number of new items they bought during one month and explain what happened to older clothes. The results surprised them. Several students replaced perfectly good items simply because a different style was fashionable. Others donated clothes that no longer fitted, while a few repaired damaged items at home.\n\nThe team organised an exchange event in the school hall. Students could bring clean clothes in good condition and choose something another person had donated. Volunteers checked items carefully and sorted them by size. The event was free, but some parents worried that exchanging clothes might embarrass students who could not afford new ones. Organisers responded by avoiding labels about who had donated each item and presenting the event as a creative way to reduce waste for everyone.\n\nBy the end of the week, more than eighty garments had found new owners. The organisers also ran a short workshop showing how to repair loose buttons and small tears. One participant said she felt more confident after repairing her school bag without buying a replacement. Nevertheless, the team recognised that clothing exchange could not solve every environmental problem. Producing textiles still requires water and energy, and some items are difficult to reuse.\n\nThe head teacher argued that the most important lesson was not to stop buying clothes completely, but to make thoughtful decisions. Students should consider quality, need, repair, and donation before throwing things away. The project encouraged discussion rather than telling families what they must purchase. It showed that practical steps can help, especially when everyone is treated with respect."
-        ]
+     "Last term a student team at a school in Sohar counted the plastic bottles thrown away in one week. The number was more than two thousand. The team suggested that the school should stop selling bottled water and give every pupil a metal bottle instead. Some teachers supported the idea; others said it would cost too much and cause problems. In my opinion, the school should reduce plastic, but it should do so in stages.",
+     "First, the problem is serious. Plastic bottles are used for a few minutes and then stay in the ground for hundreds of years. Some of them reach the sea, where fish and turtles eat small pieces. A school that teaches pupils about the environment should not fill its bins with plastic every day.",
+     "Second, the solution saves money. If families buy a metal bottle once, they do not buy water every day. The school can install two water fountains, which cost less than the bottles it buys in a year.",
+     "However, there are fair objections. Some pupils forget their bottles, and on a hot day they need water. A few families cannot afford a metal bottle, and they should not be punished. The school must therefore keep some bottled water in the office for emergencies and give a bottle to any pupil who needs one.",
+     "In conclusion, a complete ban on the first day would be unwise, but a clear plan is possible. The school could begin with one month of teaching, then install the fountains, then stop selling bottles in the canteen. Pupils should help to write the rules, because a rule that students understand is a rule that they follow."
+    ]
       }
     },
     {

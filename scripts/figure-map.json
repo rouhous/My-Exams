@@ -2,9 +2,9 @@
  "generated": "2026-12-17",
  "totals": {
   "papers": 0,
-  "papersWithFigures": 416,
-  "figures": 3283,
-  "image": 2550,
+  "papersWithFigures": 417,
+  "figures": 3285,
+  "image": 2552,
   "chart": 19,
   "equation": 319,
   "picture-svg": 395,
@@ -7303,6 +7303,31 @@
    "missing": 0,
    "needsReplacement": 0
   },
+  "g5-english-trial1-t1": {
+   "type": "trial",
+   "figures": [
+    {
+     "ref": "shared/ill/g5-english-trial1-t1-l1pics-3d.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g5-english-trial1-t1-vcbpics5-3d.png",
+     "kind": "image",
+     "state": "present"
+    },
+    {
+     "ref": "shared/ill/g5-english-trial1-t1-r1pics5-3d.png",
+     "kind": "image",
+     "state": "present"
+    }
+   ],
+   "counts": {
+    "image": 3
+   },
+   "missing": 0,
+   "needsReplacement": 0
+  },
   "g5-islamic-moe-2526-s1-r1": {
    "type": "moe",
    "figures": [
@@ -14200,15 +14225,10 @@
      "ref": "shared/ill/g7-english-trial1-t1-l1pics-3d.png",
      "kind": "image",
      "state": "present"
-    },
-    {
-     "ref": "shared/ill/g7-english-trial1-t1-r1pics-3d.png",
-     "kind": "image",
-     "state": "present"
     }
    ],
    "counts": {
-    "image": 2
+    "image": 1
    },
    "missing": 0,
    "needsReplacement": 0
@@ -14217,7 +14237,7 @@
    "type": "trial",
    "figures": [
     {
-     "ref": "shared/ill/g7-english-trial2-t1-r1pics-3d.png",
+     "ref": "shared/ill/g7-english-trial2-t1-l1pics-3d.png",
      "kind": "image",
      "state": "present"
     }

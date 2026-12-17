@@ -370,84 +370,22 @@ window.PAPERS["g9-english-trial-g"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-        {
-          "m": 1,
-          "q": "5. What problem occurred near the school gate?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "heavy traffic"
-            }
-          ],
-          "paperNumber": 5
-        },
-        {
-          "m": 1,
-          "q": "6. How long did students count vehicles?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "one week"
-            }
-          ],
-          "paperNumber": 6
-        },
-        {
-          "m": 1,
-          "q": "7. Who donated reflective signs?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "a local business"
-            }
-          ],
-          "paperNumber": 7
-        },
-        {
-          "m": 1,
-          "q": "8. How long was the route trial?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "six weeks"
-            }
-          ],
-          "paperNumber": 8
-        },
-        {
-          "m": 1,
-          "q": "9. What problem appeared during rain?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "the path became slippery"
-            }
-          ],
-          "paperNumber": 9
-        },
-        {
-          "m": 1,
-          "q": "10. When will the school review the data?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "next term"
-            }
-          ],
-          "paperNumber": 10
-        }
-      ],
+     {"m": 1, "q": "5. What time did some parents want lessons to begin?", "lines": 2, "points": [{"m": 1, "t": "eight o'clock"}], "paperNumber": 5, "e": "الإجابة النموذجية: eight o'clock."},
+     {"m": 1, "q": "6. Why were pupils arriving tired?", "lines": 2, "points": [{"m": 1, "t": "they sleep too little"}], "paperNumber": 6, "e": "الإجابة النموذجية: they sleep too little."},
+     {"m": 1, "q": "7. What did pupils who started one hour later get?", "lines": 2, "points": [{"m": 1, "t": "better marks"}], "paperNumber": 7, "e": "الإجابة النموذجية: better marks."},
+     {"m": 1, "q": "8. Why is the change cheap?", "lines": 2, "points": [{"m": 1, "t": "no new buildings needed"}], "paperNumber": 8, "e": "الإجابة النموذجية: no new buildings needed."},
+     {"m": 1, "q": "9. What could the school do for pupils who arrive early?", "lines": 2, "points": [{"m": 1, "t": "open its gate early"}], "paperNumber": 9, "e": "الإجابة النموذجية: open its gate early."},
+     {"m": 1, "q": "10. How should the school decide after one term?", "lines": 2, "points": [{"m": 1, "t": "by counting absences"}], "paperNumber": 10, "e": "الإجابة النموذجية: by counting absences."}
+    ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "In a town outside Muscat, parents and students began discussing the journey to school. Heavy traffic near the main gate made mornings stressful, and some families felt that walking was unsafe. A student group counted vehicles for a week and interviewed classmates about their usual travel choices. The figures showed that many pupils lived close enough to walk, but parents worried about crossing a busy road.\n\nThe school proposed a marked walking route with volunteers supervising the busiest crossings. The municipality agreed to paint clearer road markings, while a local business donated reflective signs. Not everyone supported the plan. Some parents questioned whether volunteers could keep pupils safe in bad weather, and shop owners feared losing parking spaces. The organisers therefore introduced the route as a six-week trial instead of making a permanent change immediately.\n\nDuring the trial, teachers recorded arrival times and volunteers reported dangerous situations. The school also asked pupils to describe how they felt about the journey. More students began walking in small groups, and congestion near the gate decreased on several mornings. However, rain on two days exposed a problem: parts of the path became slippery. The organisers added temporary warning signs and asked the municipality to improve the surface before expanding the route.\n\nThe trial did not prove that walking is the best choice for every family. Some children live far away or need transport for personal reasons. Still, the project showed that collecting evidence can improve everyday decisions. The school plans to review the figures next term before asking the council for permanent changes. In my opinion, safer routes are worth exploring, provided that families have choices and safety concerns are taken seriously."
-        ]
+     "In a town outside Muscat, parents and students began a campaign last year to change the time when the school day starts. Some wanted lessons to begin at eight o'clock instead of half past seven, because pupils were arriving tired. Others said that a later start would make traffic worse and would not help families who go to work early. In my opinion, a later start is worth trying, but the school must prepare carefully.",
+     "First, there is a medical argument. Teenagers need about nine hours of sleep, but many go to bed late and wake at six. Doctors say that a tired pupil cannot concentrate, and that sleep affects memory and mood. A study in another country found that pupils who started one hour later got better marks in the morning subjects and were absent less often.",
+     "Second, the change is cheap. It does not need new buildings or new books. The school simply moves the timetable by thirty minutes and informs the bus company.",
+     "However, the objections are fair. Many parents start work at seven, and they need to leave home early. If the school opens later, they must find someone to stay with their children. Traffic near the gate may also become worse, because the school buses and the cars of office workers would arrive at the same time.",
+     "These problems can be reduced. The school could open its gate early and let pupils wait in the library, and the buses could keep their old times for the families who need them. After one term, the school should count the absences and ask pupils and teachers what they think. In this way the decision would be based on evidence and not on opinion alone."
+    ]
       }
     },
     {

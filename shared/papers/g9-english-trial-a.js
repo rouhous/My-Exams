@@ -370,84 +370,21 @@ window.PAPERS["g9-english-trial-a"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-        {
-          "m": 1,
-          "q": "5. Why did the library introduce the new service?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "families bought equipment for one use"
-            }
-          ],
-          "paperNumber": 5
-        },
-        {
-          "m": 1,
-          "q": "6. How long may people borrow an item?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "one week"
-            }
-          ],
-          "paperNumber": 6
-        },
-        {
-          "m": 1,
-          "q": "7. What do users attend before borrowing?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "a short safety introduction"
-            }
-          ],
-          "paperNumber": 7
-        },
-        {
-          "m": 1,
-          "q": "8. What problem affected weekends?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "popular tools were unavailable"
-            }
-          ],
-          "paperNumber": 8
-        },
-        {
-          "m": 1,
-          "q": "9. How did the library respond to inconvenient collection hours?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "extended opening hours"
-            }
-          ],
-          "paperNumber": 9
-        },
-        {
-          "m": 1,
-          "q": "10. What will determine whether the project expands?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "donations and community involvement"
-            }
-          ],
-          "paperNumber": 10
-        }
-      ],
+     {"m": 1, "q": "5. What objects can families borrow from these libraries?", "lines": 2, "points": [{"m": 1, "t": "tools, cameras, sewing machines"}], "paperNumber": 5, "e": "الإجابة النموذجية: tools, cameras, sewing machines."},
+     {"m": 1, "q": "6. Why does the writer say that buying such objects wastes money?", "lines": 2, "points": [{"m": 1, "t": "families use them only once"}], "paperNumber": 6, "e": "الإجابة النموذجية: families use them only once."},
+     {"m": 1, "q": "7. What do families save when they share one object?", "lines": 2, "points": [{"m": 1, "t": "money and materials"}], "paperNumber": 7, "e": "الإجابة النموذجية: money and materials."},
+     {"m": 1, "q": "8. What must staff be trained to do?", "lines": 2, "points": [{"m": 1, "t": "check each machine"}], "paperNumber": 8, "e": "الإجابة النموذجية: check each machine."},
+     {"m": 1, "q": "9. What should members leave when they borrow an object?", "lines": 2, "points": [{"m": 1, "t": "a small deposit"}], "paperNumber": 9, "e": "الإجابة النموذجية: a small deposit."},
+     {"m": 1, "q": "10. What does the writer say a library can become?", "lines": 2, "points": [{"m": 1, "t": "a place teaching skills"}], "paperNumber": 10, "e": "الإجابة النموذجية: a place teaching skills."}
+    ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "The town library recently began lending useful objects as well as books. The idea came from volunteers who noticed that families sometimes purchased equipment for a single project and never used it again. The new service offers tools for repairing furniture, simple measuring devices, and small kits for science activities. Users can borrow an item for one week after attending a short safety introduction. Some residents welcomed the scheme because it reduces unnecessary spending and encourages people to reuse resources. Others worried that borrowed equipment might be damaged or returned late. To address these concerns, the library introduced a booking system, clear instructions, and a team that checks every item when it comes back.\n\nAfter three months, the organisers collected feedback from sixty families. Most said they had completed a task they would otherwise have delayed. Several parents also reported working more closely with their children when using the science kits. Yet the project was not perfect. Popular tools were often unavailable during weekends, and some borrowers found the collection hours inconvenient. The library responded by extending opening hours on one afternoon and accepting suggestions for future equipment.\n\nThe coordinator believes that a library should offer more than objects to borrow. She wants residents to share practical knowledge, ask questions, and help one another. Next year, volunteers hope to provide repair demonstrations led by local experts. The council has not promised additional funding, so expansion will depend on donations and community involvement. The project illustrates how a small change to a familiar public service can encourage cooperation, but it also shows why organisers must listen carefully to users before deciding how to grow."
-        ]
+     "Many towns are now lending objects as well as books. A family can borrow a drill, a camera or a sewing machine for a few days, just as they borrow a novel. Some people welcome this change and say that a library should serve the whole life of a neighbourhood. Others answer that a library is a place for reading, and that tools and machines have nothing to do with books. In my opinion, lending objects is a sensible idea, but only when it is planned carefully.",
+     "The first argument in favour is practical. Most families need an expensive object only once or twice: a drill for one afternoon, a cake tin for a birthday, a projector for a school talk. Buying these things wastes money, and after a few years they sit unused in a cupboard. If several families share one object, everybody saves money and fewer materials are thrown away. Young people also learn that an object can be repaired instead of replaced, which is an important lesson.",
+     "However, there are real problems. Objects break, and repairs cost money and time. Staff must be trained to check a machine before it leaves and after it returns. Some items, such as power tools, are dangerous, so the library must write clear rules and lend them only to adults.",
+     "These problems have simple answers. Members should leave a small deposit, borrow for a short period and return the object clean. Clear instructions should be printed in Arabic and English, and a volunteer could teach a short workshop every month. With rules like these, a library becomes a place where people learn skills, not only a place where they read."
+    ]
       }
     },
     {

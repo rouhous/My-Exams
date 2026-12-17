@@ -370,84 +370,22 @@ window.PAPERS["g9-english-trial-f"] = {
     {
       "title": "READING 2 (Items 5–10)",
       "items": [
-        {
-          "m": 1,
-          "q": "5. Who invited teenagers to suggest changes?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "the council"
-            }
-          ],
-          "paperNumber": 5
-        },
-        {
-          "m": 1,
-          "q": "6. What did pupils first suggest?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "an expensive new playground"
-            }
-          ],
-          "paperNumber": 6
-        },
-        {
-          "m": 1,
-          "q": "7. Why was the first proposal rejected?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "the budget could not cover it"
-            }
-          ],
-          "paperNumber": 7
-        },
-        {
-          "m": 1,
-          "q": "8. Who helped pupils estimate costs?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "a local architect"
-            }
-          ],
-          "paperNumber": 8
-        },
-        {
-          "m": 1,
-          "q": "9. How long did the council test the plan?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "two months"
-            }
-          ],
-          "paperNumber": 9
-        },
-        {
-          "m": 1,
-          "q": "10. Why does the writer support student involvement?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "young people notice overlooked problems"
-            }
-          ],
-          "paperNumber": 10
-        }
-      ],
+     {"m": 1, "q": "5. What did the council plan to build in place of the park?", "lines": 2, "points": [{"m": 1, "t": "a car park"}], "paperNumber": 5, "e": "الإجابة النموذجية: a car park."},
+     {"m": 1, "q": "6. Who asked for a meeting with the council?", "lines": 2, "points": [{"m": 1, "t": "many residents"}], "paperNumber": 6, "e": "الإجابة النموذجية: many residents."},
+     {"m": 1, "q": "7. When would a car park be used?", "lines": 2, "points": [{"m": 1, "t": "mainly in the morning"}], "paperNumber": 7, "e": "الإجابة النموذجية: mainly in the morning."},
+     {"m": 1, "q": "8. What do trees do in a hot country?", "lines": 2, "points": [{"m": 1, "t": "cool the air"}], "paperNumber": 8, "e": "الإجابة النموذجية: cool the air."},
+     {"m": 1, "q": "9. Why do the small shopkeepers lose money?", "lines": 2, "points": [{"m": 1, "t": "customers cannot park"}], "paperNumber": 9, "e": "الإجابة النموذجية: customers cannot park."},
+     {"m": 1, "q": "10. What compromise does the writer suggest?", "lines": 2, "points": [{"m": 1, "t": "keep half the park"}], "paperNumber": 10, "e": "الإجابة النموذجية: keep half the park."}
+    ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "When a neighbourhood planned to improve its small square, the council invited teenagers to contribute ideas. Some adults were surprised because young people are rarely asked to comment on local planning. A group of pupils visited the site at different times of day. They recorded where people walked, which benches were used, and where shade was missing. Their first suggestion was an expensive new playground, but the council explained that the budget could not cover it.\n\nThe students then interviewed shopkeepers, parents, and older residents. Several adults preferred more seating, while children wanted room to play safely. The pupils revised their design, adding a shaded reading corner and keeping an open space for community events. A local architect helped them estimate costs, and they presented their work at a public meeting. Many residents praised the revised plan for considering people of different ages. However, others questioned whether teenagers understood the long-term costs of maintaining the site.\n\nThe council decided to test the plan using temporary benches and removable shade structures for two months. Volunteers collected comments during the trial, including reports about accessibility and cleanliness. The trial showed that the reading corner was popular, but its location blocked a busy pathway. The students moved it to a quieter area and prepared a second proposal.\n\nIn my view, young people should help design public spaces because they use them and notice problems that adults may overlook. Their ideas should not automatically become final decisions, though. Collaboration with engineers, local residents, and decision-makers helps turn enthusiasm into realistic improvements. The project was valuable because students learned to change their plans when new evidence appeared."
-        ]
+     "The neighbourhood of Al Wadi has a small park with four trees, two benches and a football area. Last month the council announced a plan to replace the park with a car park, because the shops need more spaces for customers. Many residents disagreed, and they asked for a meeting. In my opinion, the park should stay, although the parking problem is real.",
+     "First, the park is used every day by many people. Children play football there after school, mothers walk with small children in the shade, and older men sit on the benches in the evening. A car park would be used mainly in the morning, when customers come to the shops, and it would be empty for the rest of the day. Land that is used all day by families gives more value than land that is used for two hours.",
+     "Second, the trees matter. In a hot country, trees cool the air and give shade, and they make the street look pleasant. Doctors say that people who walk and play outside are healthier. If the trees are cut, the neighbourhood will be hotter and noisier, and children will play in the street instead.",
+     "However, the shops also need help. Customers who cannot find a place to park drive to a bigger supermarket, and the small shopkeepers lose money. This is a fair worry, and it should not be ignored.",
+     "A compromise is possible. The council could keep half of the land as a park, with the trees and the benches, and build a small parking area behind the shops on the empty land near the school. Residents could also ask for two more trees and a water fountain. In this way the neighbourhood keeps its green space and the shops get the customers they need."
+    ]
       }
     },
     {
