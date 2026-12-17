@@ -17,7 +17,7 @@ window.PAPERS["g10-english-u3-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 60,
- "pages": 10,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sections": [
@@ -455,128 +455,36 @@ window.PAPERS["g10-english-u3-t1"] = {
    "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
    "text": {
     "body": [
-     "Oman has strong potential for renewable energy because of its sunny climate and suitable areas for wind power. Solar and wind projects can generate electricity without burning fossil fuels. Renewable energy can reduce emissions and support a more sustainable future. Large projects require investment, technology and careful planning."
+     "Salma's village sits on a wide plain where the sun shines on almost every day of the year. When a company came to measure the wind, the neighbours were curious, and Salma, who was sixteen, asked the engineers what they were doing. They explained that Oman has strong potential for renewable energy for two reasons: it has a sunny climate with many sunny days, and it has wide open areas where the wind blows steadily. Solar panels use sunlight, and wind turbines use moving air, and both can generate electricity without burning gas.",
+     "The engineers stayed for a month. They put up a small tower with a spinning instrument and a box that recorded the wind every hour. Salma helped them write the numbers in a notebook. She learned that a machine does not work equally well in every place, so engineers must consider location and supply before they build. A turbine on a hill would catch more wind than one in the valley, but the valley was closer to the houses.",
+     "At school, Salma's class began a project on energy. They found that renewable energy can reduce fossil-fuel use and emissions, and that it can support a more sustainable future. They also found a harder truth: large projects require investment, technology and careful planning, and they do not appear in a year. The teacher asked the class to compare two plans, one for a wind farm and one for a field of solar panels, and the pupils discovered that the cheapest plan was not the one that produced the most electricity.",
+     "Salma's father was not convinced at first. He said that the village had managed without machines for a hundred years. Then the electricity bill for the summer arrived, and he sat with the numbers for a long time. In July the air conditioners worked all day, and the bill was more than his monthly salary. He asked Salma to explain the engineer's plan again.",
+     "Today the village has a small solar station that supplies the school and twelve houses, and the people have learned to use energy efficiently: they switch off what they do not need and they wash clothes in the morning. Salma wants to study engineering. She tells her friends that well-planned renewable projects can support Oman's future energy needs, but that a project without a plan is only a drawing."
     ]
    }
   },
   {
    "title": "READING 2 (Items 11–20)",
    "items": [
-    {
-     "m": 1,
-     "q": "11. Which climate feature makes Oman suitable for solar energy?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "sunny climate"
-      }
-     ],
-     "paperNumber": 11
-    },
-    {
-     "m": 1,
-     "q": "12. What can solar and wind projects generate?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "electricity"
-      }
-     ],
-     "paperNumber": 12
-    },
-    {
-     "m": 1,
-     "q": "13. What can renewable energy reduce?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "emissions"
-      }
-     ],
-     "paperNumber": 13
-    },
-    {
-     "m": 1,
-     "q": "14. What is one requirement of large projects?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "investment"
-      }
-     ],
-     "paperNumber": 14
-    },
-    {
-     "m": 1,
-     "q": "15. What kind of future can renewable energy support?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "sustainable future"
-      }
-     ],
-     "paperNumber": 15
-    },
-    {
-     "m": 1,
-     "q": "16. Oman has strong solar potential.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 1,
-     "paperNumber": 16
-    },
-    {
-     "m": 1,
-     "q": "17. Wind turbines use sunlight.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 0,
-     "paperNumber": 17
-    },
-    {
-     "m": 1,
-     "q": "18. Large projects need planning.",
-     "o": [
-      "False",
-      "True"
-     ],
-     "a": 1,
-     "paperNumber": 18
-    },
-    {
-     "m": 1,
-     "q": "19. Renewable energy can reduce fossil-fuel use.",
-     "o": [
-      "True",
-      "False"
-     ],
-     "a": 0,
-     "paperNumber": 19
-    },
-    {
-     "m": 1,
-     "q": "20. Renewable energy has no challenges at all.",
-     "o": [
-      "True",
-      "False"
-     ],
-     "a": 1,
-     "paperNumber": 20
-    }
-   ],
+     {"m": 1, "q": "11. What does the sports centre give pupils a place to do?", "lines": 2, "points": [{"m": 1, "t": "play after school"}], "paperNumber": 11, "e": "النص: play after school."},
+     {"m": 1, "q": "12. How many signatures did the supporters collect?", "lines": 2, "points": [{"m": 1, "t": "300 / three hundred"}], "paperNumber": 12, "e": "النص: 300 / three hundred."},
+     {"m": 1, "q": "13. What do library supporters say reading improves?", "lines": 2, "points": [{"m": 1, "t": "writing"}], "paperNumber": 13, "e": "النص: writing."},
+     {"m": 1, "q": "14. Where can a pupil from a large family study?", "lines": 2, "points": [{"m": 1, "t": "a quiet room"}], "paperNumber": 14, "e": "النص: a quiet room."},
+     {"m": 1, "q": "15. Which plan is expensive to keep?", "lines": 2, "points": [{"m": 1, "t": "the sports centre"}], "paperNumber": 15, "e": "النص: the sports centre."},
+     {"m": 1, "q": "16. What should the school do before choosing?", "lines": 2, "points": [{"m": 1, "t": "ask the pupils / write a survey"}], "paperNumber": 16, "e": "النص: ask the pupils / write a survey."},
+     {"m": 1, "q": "17. The library is more expensive to keep than the sports centre.", "o": ["True", "False"], "a": 1, "paperNumber": 17, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "18. Three hundred pupils signed for the sports centre.", "o": ["True", "False"], "a": 0, "paperNumber": 18, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "19. The library can open in the evening for adult classes.", "o": ["True", "False"], "a": 0, "paperNumber": 19, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "20. The writer says a signature is the same as a plan.", "o": ["True", "False"], "a": 1, "paperNumber": 20, "e": "النص يدعم ذلك."}
+    ],
    "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
    "text": {
     "body": [
-     "Read the text in READING 1 again. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER)."
+     "At the end of the school year, the head teacher of a school in Muscat received two proposals. One group of pupils asked for a new sports centre with two courts and a small swimming pool. Another group asked for a bigger library with computers, quiet tables and a room for study after lessons. There was enough money for one of them, and the argument lasted for three weeks. In my opinion, the library is the better choice, but the pupils themselves should decide, and they should decide with numbers.",
+     "The first argument for the sports centre is health. Supporters say that pupils sit for six hours a day, that many of them walk less than a kilometre, and that a court would give them a place to play after school. They collected 300 signatures from pupils who promised to use the centre three times a week. A doctor who spoke at the meeting agreed that exercise improves sleep and concentration.",
+     "The argument for the library is different but just as strong. Supporters say that reading improves writing, that research is impossible without books and computers, and that a quiet room is the only place where a pupil from a large family can study. They point out that a library serves every subject, while a sports centre serves one hour of the timetable.",
+     "However, both plans have problems. The sports centre is expensive to build and expensive to keep: water, electricity and a coach must be paid every year. The library is cheaper, but a library that is not used is only a room with shelves. One parent asked a fair question: how many pupils would actually come in the evening?",
+     "In my opinion, the school should not choose by counting signatures, because a signature is easy and a promise is not a plan. It should first ask the pupils to write a short survey, and it should count how many would use each place and when. My own view is that the library should come first, because it can be used by every pupil in every subject, and because it can open in the evening for adult classes, which would bring money back to the school. A library also teaches a habit that no building can teach by itself: patience. A sports centre can follow next year, when the land beside the gate is ready and the school has saved part of the cost."
     ]
    }
   },
