@@ -184,7 +184,7 @@ window.PAPERS["g9-english-u1-t1"] = {
    "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
    "text": {
     "body": [
-     "Every autumn, our school (1) _____ an identity week. My friend Huda usually (2) _____ family stories with her grandmother, but this month she (3) _____ a photo board about her interests. Her classmates (4) _____ helping her choose captions in Arabic and English. Huda is sometimes shy, yet she becomes (5) _____ when she describes her favourite subjects. She (6) _____ learning about other people's traditions and never (7) _____ a new pupil by appearance alone. Today she (8) _____ her classmates about their hobbies, and she always (9) _____ the answers carefully. She is particularly interested (10) _____ the different skills that help people work together."
+     "Every autumn, our school (1) _____ an identity week. My friend Huda usually (2) _____ family stories with her grandmother, but this month she (3) _____ a photo board. Her classmates (4) _____ helping her choose captions. Huda becomes (5) _____ when she describes her subjects. She (6) _____ learning about traditions and never (7) _____ a new pupil by appearance. Today she (8) _____ classmates about hobbies and (9) _____ answers carefully. She is interested (10) _____ the skills that help people work together."
     ]
    },
    "items": [

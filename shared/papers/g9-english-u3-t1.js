@@ -184,7 +184,7 @@ window.PAPERS["g9-english-u3-t1"] = {
    "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
    "text": {
     "body": [
-     "Our science club (1) _____ a smart-home exhibition next month. We have already agreed on the plan, and we (2) _____ an engineer on Wednesday to check the prototypes. The official programme (3) _____ at nine o'clock on Thursday morning. I think more families (4) _____ use helpful technology in the future, but a device should not make every decision for people. Look at the new soil sensor; its warning light is flashing, so it (5) _____ need checking. If a test fails, we (6) _____ the measurements before making changes. Why don't we (7) _____ a clearer guide? The group is going to (8) _____ the software after collecting feedback. We must remember to (9) _____ off equipment safely and (10) _____ up unfamiliar technical words before presenting them."
+     "Our science club (1) _____ a smart-home exhibition next month. We (2) _____ an engineer on Wednesday. The programme (3) _____ at nine on Thursday. More families (4) _____ use helpful technology, but devices should not decide everything. Look at the sensor; its light flashes, so it (5) _____ need checking. If a test fails, we (6) _____ the measurements. Why don't we (7) _____ a clearer guide? The group will (8) _____ the software later. We must (9) _____ off equipment safely and (10) _____ up new words."
     ]
    },
    "items": [

@@ -184,7 +184,7 @@ window.PAPERS["g9-english-u2-t1"] = {
    "instruction": "Read the text. For each gap, shade in the bubble under the correct option.",
    "text": {
     "body": [
-     "Last month, our class (1) _____ a short film about different ways of communicating. While we (2) _____ older relatives, one student (3) _____ an unfamiliar expression in the recording. We asked the speaker (4) _____ explain its meaning rather than guessing. The grandparents enjoyed (5) _____ about the messages they had sent in the past. When the microphone (6) _____ working, we checked its batteries and (7) _____ the question. Our teacher reminded us to listen (8) _____ every answer carefully and to speak (9) _____ visitors politely. By the end of the project, we (10) _____ several words that younger pupils had not known before."
+     "Last month, our class (1) _____ a short film about ways of communicating. While we (2) _____ older relatives, one student (3) _____ an unfamiliar expression. We asked the speaker (4) _____ explain it. The grandparents enjoyed (5) _____ about messages they had sent. When the microphone (6) _____ working, we checked the batteries and (7) _____ the question. Our teacher told us to listen (8) _____ every answer and speak (9) _____ visitors politely. By the end, we (10) _____ several new words."
     ]
    },
    "items": [
