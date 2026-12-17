@@ -274,8 +274,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Planning a tourism and hospitality event requires accurate information. The (1) _____ describes the arrangements and explains when guests may arrive. A friendly (2) _____ should listen carefully and answer questions politely. Staff must check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for guests to find their way. A respectful attitude improves the overall guest (5) _____."
-        ]
+     "Planning a tourism and hospitality event requires accurate information. The (1) _____ describes the arrangements and explains when guests may arrive. A friendly (2) _____ should listen carefully and answer questions politely. Staff must check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for guests to find their way. A respectful attitude improves the overall guest (5) _____. Event planners should keep a written record of every booking and of every change that guests request during the week."
+    ]
       }
     },
     {

@@ -274,8 +274,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Public transport helps cities reduce traffic. A passenger who is late for a flight should contact the airline about a new (1) _____. At a busy station, clear (2) _____ tell travellers which platform to use. Drivers must follow the speed (3) _____ on every road. Cyclists wear a helmet for (4) _____, and cities build special lanes for them. Many people choose trains because the (5) _____ is usually cheaper than a taxi."
-        ]
+     "Public transport helps cities reduce traffic. A passenger who is late for a flight should contact the airline about a new (1) _____. At a busy station, clear (2) _____ tell travellers which platform to use. Drivers must follow the speed (3) _____ on every road. Cyclists wear a helmet for (4) _____, and cities build special lanes for them. Many people choose trains because the (5) _____ is usually cheaper than a taxi. Regular services also reduce the number of cars in the city centre."
+    ]
       }
     },
     {

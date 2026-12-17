@@ -333,7 +333,7 @@ window.PAPERS["g11-english-core-u2-t1"] = {
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
    "text": {
     "body": [
-     "Mariam: I (1) _____ my homework when the phone rang.\nHuda: Did you finish it?\nMariam: Yes, but I (2) _____ late last night because of the exam.\nHuda: You (3) _____ take a short break if you feel tired.\nMariam: My brother (4) _____ me some useful advice yesterday.\nHuda: If we organise our time well, we (5) _____ feel more confident."
+     "Mariam: I (1) _____ my homework when the phone rang.\nHuda: Did you finish it?\nMariam: I (2) _____ late last night because of the exam.\nHuda: You (3) _____ take a short break if you feel tired.\nMariam: My brother (4) _____ me useful advice yesterday.\nHuda: If we organise our time well, we (5) _____ feel more confident."
     ]
    }
   },

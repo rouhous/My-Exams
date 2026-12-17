@@ -274,8 +274,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
       "text": {
         "body": [
-          "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps new students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas, while others enjoy working with classmates on shared (4) _____. Students who need advice can contact an academic (5) _____ at any time."
-        ]
+     "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps new students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas, while others enjoy working with classmates on shared (4) _____. Students who need advice can contact an academic (5) _____ at any time. Applicants should also visit the campus in person if this is possible."
+    ]
       }
     },
     {

@@ -272,7 +272,7 @@ window.PAPERS["g11-english-core-u1-t1"] = {
    "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
    "text": {
     "body": [
-     "Good communication starts with listening. A speaker should think about the (1) _____ before choosing words, because a message for young children is different from one for teachers. (2) _____ from listeners shows whether the message was understood. People who share news online must check each (3) _____ carefully, because a false claim can spread quickly. A video call can fail if the internet (4) _____ is weak. Finally, everyone should avoid sharing private (5) _____ such as passwords or home addresses."
+     "Good communication starts with listening. A speaker should think about the (1) _____ before choosing words, because a message for children is different from one for teachers. (2) _____ from listeners shows whether the message was understood. People who share news online must check each (3) _____ carefully, because a false claim can spread quickly. A video call fails if the internet (4) _____ is weak. Finally, everyone should avoid sharing private (5) _____ such as passwords or home addresses."
     ]
    }
   },
