@@ -19,7 +19,7 @@ window.PAPERS["g10-maths-moe-2425-s1-r2"] = {
  "timeAr": "ساعتان ونصف",
  "timeMinutes": 150,
  "totalMarks": 60,
- "pages": 7,
+ "pages": 13,
  "coverPages": 7,
  "sections": [
   {

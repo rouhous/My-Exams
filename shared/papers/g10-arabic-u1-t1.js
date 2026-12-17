@@ -16,7 +16,7 @@ window.PAPERS["g10-arabic-u1-t1"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 30,
- "pages": 4,
+ "pages": 5,
  "closingLine": "انتهت الأسئلة مع الدعاء للجميع بالتوفيق والنجاح.",
  "sections": [
   {

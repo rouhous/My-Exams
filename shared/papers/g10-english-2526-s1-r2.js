@@ -18,7 +18,7 @@ window.PAPERS["g10-english-2526-s1-r2"] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
- "pages": 13,
+ "pages": 12,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g10-2526-s1-ae06b7eb.pdf",

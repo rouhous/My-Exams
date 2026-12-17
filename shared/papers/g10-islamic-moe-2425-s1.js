@@ -17,7 +17,7 @@ window.PAPERS['g10-islamic-moe-2425-s1'] = {
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 60,
-  "pages": 7,
+  "pages": 9,
  "sections": [
   {
    "title": "السؤال الأول",

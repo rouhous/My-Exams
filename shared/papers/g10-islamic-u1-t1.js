@@ -18,7 +18,7 @@ window.PAPERS["g10-islamic-u1-t1"] = {
  "totalMarks": 30,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 6,
+ "pages": 7,
  "sections": [
   {
    "title": "السؤال الأول: التلاوة والحفظ",
