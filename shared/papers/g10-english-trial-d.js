@@ -17,7 +17,7 @@ window.PAPERS["g10-english-trial-d"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 10,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -457,129 +457,38 @@ window.PAPERS["g10-english-trial-d"] = {
       "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
       "text": {
         "body": [
-          "Oman has a long history connected with trade, seafaring and important settlements. Archaeological sites provide evidence about earlier communities. Historians study buildings, objects and written records to understand the past. Preserving heritage is important because it helps people understand their identity and share their history with future generations."
-        ]
+     "On a school trip to Nizwa, Salim found a small green coin in the dust beside a wall. He put it in his pocket, and he did not mention it until his teacher asked the class to empty their bags at the gate. The teacher did not shout. She explained that archaeological sites provide evidence about earlier communities, and that a coin in a pocket is a coin that no historian can study.",
+     "The next week the class visited the fort with an archaeologist. She showed them a room where merchants once slept, and she explained that Oman's history is connected with trade and seafaring. Boats left the coast with copper and dried fish and returned with cloth, spices and ideas. Merchants exchanged goods and ideas, and both changed the country. The pupils wrote notes, and Salim drew the coin he had found, this time on paper.",
+     "The archaeologist also taught them what heritage means. It includes buildings, objects and written records, but it also includes cultural and historical traditions: a song sung at a wedding, a way of building a roof, the words a fisherman uses for the wind. Historians study buildings and records together, she said, because one without the other is only half a story.",
+     "At the end of the visit she asked the pupils why heritage should be preserved. The answers came slowly, and then quickly. Heritage should be preserved because it helps people understand their identity, because a town that forgets its past cannot explain itself to its children, and because future generations have as much right to see the fort as this class has.",
+     "She gave the class three rules. Respect historical places: never climb on a wall that is older than your grandfather. Share accurate information: do not repeat a story that you have not checked. And if you find an object, leave it where it is and tell an adult, because the place of an object is part of its meaning.",
+     "Salim returned the coin the following Sunday. It was recorded, photographed and placed in a small box in the museum. Protecting the past, his teacher said, helps communities understand the future better, because a community that knows where it came from can decide where it is going."
+    ]
       }
     },
     {
       "title": "READING 2 (Items 11–20)",
       "items": [
-        {
-          "m": 1,
-          "q": "11. Which activity connects Oman to its long history?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "trade"
-            }
-          ],
-          "paperNumber": 11
-        },
-        {
-          "m": 1,
-          "q": "12. What can archaeological sites provide?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "evidence"
-            }
-          ],
-          "paperNumber": 12
-        },
-        {
-          "m": 1,
-          "q": "13. What do historians study?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "buildings"
-            }
-          ],
-          "paperNumber": 13
-        },
-        {
-          "m": 1,
-          "q": "14. What does preserving heritage help people understand?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "identity"
-            }
-          ],
-          "paperNumber": 14
-        },
-        {
-          "m": 1,
-          "q": "15. Who can learn from preserved heritage?",
-          "lines": 2,
-          "points": [
-            {
-              "m": 1,
-              "t": "future generations"
-            }
-          ],
-          "paperNumber": 15
-        },
-        {
-          "m": 1,
-          "q": "16. Historians can study written records.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 0,
-          "paperNumber": 16
-        },
-        {
-          "m": 1,
-          "q": "17. Oman had no trade connections.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 1,
-          "paperNumber": 17
-        },
-        {
-          "m": 1,
-          "q": "18. Heritage can include places and objects.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 0,
-          "paperNumber": 18
-        },
-        {
-          "m": 1,
-          "q": "19. Students should damage archaeological sites.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 1,
-          "paperNumber": 19
-        },
-        {
-          "m": 1,
-          "q": "20. Protecting the past can help future understanding.",
-          "o": [
-            "True",
-            "False"
-          ],
-          "a": 0,
-          "paperNumber": 20
-        }
-      ],
+     {"m": 1, "q": "11. How old is the covered market?", "lines": 2, "points": [{"m": 1, "t": "120 years"}], "paperNumber": 11, "e": "النص: 120 years."},
+     {"m": 1, "q": "12. What do supporters say the old building brings?", "lines": 2, "points": [{"m": 1, "t": "people and tourists"}], "paperNumber": 12, "e": "النص: people and tourists."},
+     {"m": 1, "q": "13. How much would restoration cost?", "lines": 2, "points": [{"m": 1, "t": "twice the price"}], "paperNumber": 13, "e": "النص: twice the price."},
+     {"m": 1, "q": "14. What do shopkeepers say there is nowhere to do?", "lines": 2, "points": [{"m": 1, "t": "park"}], "paperNumber": 14, "e": "النص: park."},
+     {"m": 1, "q": "15. Who should the council ask first?", "lines": 2, "points": [{"m": 1, "t": "the residents"}], "paperNumber": 15, "e": "النص: the residents."},
+     {"m": 1, "q": "16. What does the writer recommend?", "lines": 2, "points": [{"m": 1, "t": "restore the front and build behind"}], "paperNumber": 16, "e": "النص: restore the front and build behind."},
+     {"m": 1, "q": "17. The market is 120 years old.", "o": ["True", "False"], "a": 0, "paperNumber": 17, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "18. Restoration is cheaper than a new building.", "o": ["True", "False"], "a": 1, "paperNumber": 18, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "19. Shopkeepers want more parking.", "o": ["True", "False"], "a": 0, "paperNumber": 19, "e": "النص يدعم ذلك."},
+     {"m": 1, "q": "20. The writer suggests pulling the market down.", "o": ["True", "False"], "a": 1, "paperNumber": 20, "e": "النص يدعم ذلك."}
+    ],
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "Read the text in READING 1 again. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER)."
-        ]
+     "In the centre of a small city stands a covered market that is 120 years old. The wooden roof leaks, the walls are cracked, and the toilets have not changed since 1980. The council has two plans. The first is to restore the market as it was, with new wood and the same shape. The second is to pull it down and build a modern shopping centre with two floors of parking. The argument has divided the shopkeepers, and it has divided families.",
+     "The argument for restoration is that the building brings people. Tourists photograph the wooden roof, school classes visit it, and the coffee shops around it live from the visitors. Supporters say that a modern centre would look like every other centre in the country, and that a city which loses its market loses the reason visitors come. They also argue that the old building is a record: the way it was built tells us how our grandparents worked.",
+     "The argument for rebuilding is money and comfort. Restoration would cost about twice the price of a new building, and the work would close the market for a year. Shopkeepers say that the old building is too small, that there is nowhere to park, and that customers in July want air conditioning, not a wooden roof. They are not being disloyal to the past; they are trying to earn a living in the present.",
+     "Both sides have a fair point, and the council made one mistake at the start: it decided before it asked. A proper plan would begin with a survey of the residents, the shopkeepers and the pupils of the two nearest schools, and it would publish the cost of each option in a language that everyone can read.",
+     "In my opinion, the answer is not one plan or the other but a third: restore the front and the wooden roof, keep the old market where it is, and build the parking and the cold storage behind it on the empty land beside the school. The visitors keep the photograph they came for, the shopkeepers get the space they need, and the city keeps a building that no money can replace. A market is not a museum, and it is not a car park either; it is a place where people meet, and it should be planned for the people who will meet there in twenty years."
+    ]
       }
     },
     {
