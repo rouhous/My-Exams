@@ -359,12 +359,12 @@ window.PAPERS["g9-english-trial-a"] = {
       "text": {
         "title": "Activities in the box",
         "body": [
-          "A. This reading club welcomes patient teenagers who want to help younger children. Members choose enjoyable books, listen as pupils practise reading and encourage them to talk about their favourite characters.",
-          "B. At the rooftop garden workshop, visitors learn how to grow vegetables and flowers in pots. A gardener demonstrates how to prepare soil, choose suitable plants and water them without wasting water.",
-          "C. The community repair hub offers practical demonstrations on looking after bicycles. Volunteers explain how lights and brakes work and help beginners carry out small repairs while following safety rules.",
-          "D. Members of this recording club use microphones to interview family members and neighbours. They learn how to ask respectful questions, save their audio files and organise personal stories into an archive.",
-          "E. At this sports centre, teams practise football and basketball with qualified coaches. The club welcomes confident athletes who want to improve fitness and prepare for competitions on Friday mornings."
-        ]
+     "A. This reading club welcomes patient teenagers who want to help younger children. Members choose enjoyable books, listen as pupils practise reading and encourage them to talk about their favourite characters. Sessions take place in the school library every Tuesday, and new volunteers are always paired with an experienced member during their first month.",
+     "B. At the rooftop garden workshop, visitors learn how to grow vegetables and flowers in pots. A gardener demonstrates how to prepare soil, choose suitable plants and water them without wasting water. The workshop meets on Saturday mornings, and each visitor takes home a small pot with a young plant for a few weeks.",
+     "C. The community repair hub offers practical demonstrations on looking after bicycles. Volunteers explain how lights and brakes work and help beginners carry out small repairs while following safety rules. The hub is open after school on Thursdays, and visitors may bring their own bicycle or practise on one of the centre's machines under supervision.",
+     "D. Members of this recording club use microphones to interview family members and neighbours. They learn how to ask respectful questions, save their audio files and organise personal stories into an archive. The club meets in a quiet room, and members learn how to ask permission before recording and how to store files safely.",
+     "E. At this sports centre, teams practise football and basketball with qualified coaches. The club welcomes confident athletes who want to improve fitness and prepare for competitions on Friday mornings. Training sessions last ninety minutes, and members are expected to attend at least one session each week to keep their place in the team."
+    ]
       }
     },
     {

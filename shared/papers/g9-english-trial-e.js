@@ -359,12 +359,12 @@ window.PAPERS["g9-english-trial-e"] = {
       "text": {
         "title": "Activities in the box",
         "body": [
-          "A. The local heritage circle explores traditional homes and interviews older residents. Members compare old photographs with the present day and learn how daily routines, buildings and transport have changed.",
-          "B. This energy-saving team tests simple ways to reduce electricity use in homes and schools. Volunteers measure power consumption, explain efficient lighting and suggest changes that families can try.",
-          "C. In the puzzle laboratory, small groups work together on logic challenges and games. Members discuss possible solutions, test different approaches and learn that a difficult problem may have more than one method.",
-          "D. The sketching workshop teaches students how to draw streets and buildings using perspective. Participants practise with pencil and paper, compare architectural features and improve their drawings through feedback.",
-          "E. At the community music room, learners explore rhythms using drums and simple instruments. The programme focuses on keeping time, performing together and preparing short musical pieces for local events."
-        ]
+     "A. The local heritage circle explores traditional homes and interviews older residents. Members compare old photographs with the present day and learn how daily routines, buildings and transport have changed. The circle meets on Saturday mornings, and members record their interviews carefully so that the stories can be kept for the future.",
+     "B. This energy-saving team tests simple ways to reduce electricity use in homes and schools. Volunteers measure power consumption, explain efficient lighting and suggest changes that families can try. The team meets once a week to read the meters and to write a short report for the school about the electricity that was saved.",
+     "C. In the puzzle laboratory, small groups work together on logic challenges and games. Members discuss possible solutions, test different approaches and learn that a difficult problem may have more than one method. The laboratory is open on Tuesday afternoons, and each group presents its best solution at the end of the session.",
+     "D. The sketching workshop teaches students how to draw streets and buildings using perspective. Participants practise with pencil and paper, compare architectural features and improve their drawings through feedback. Classes are held in the art room every Thursday, and students keep a folder of their drawings to show how their skills have improved.",
+     "E. At the community music room, learners explore rhythms using drums and simple instruments. The programme focuses on keeping time, performing together and preparing short musical pieces for local events. Rehearsals take place on Monday evenings, and the group performs at school celebrations and at least one community event each term."
+    ]
       }
     },
     {

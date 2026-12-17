@@ -359,12 +359,12 @@ window.PAPERS["g9-english-trial-b"] = {
       "text": {
         "title": "Activities in the box",
         "body": [
-          "A. In these public-speaking circles, students prepare short talks, practise using clear voices and receive supportive feedback. The atmosphere is relaxed, so even shy participants can develop confidence through regular practice.",
-          "B. Members of the astronomy society observe stars and planets from a safe outdoor location. They record changes in the sky, use simple maps and compare observations with information from science books.",
-          "C. The media literacy workshop teaches students to check photographs and compare information from different sources. Participants investigate misleading headlines and learn when they should question a story they find online.",
-          "D. At the reuse design studio, members collect unwanted objects and give them a new purpose. They plan products, select suitable materials and explain how creative recycling can protect the environment.",
-          "E. The beginners' swimming programme includes water-safety demonstrations and short supervised lessons in an indoor pool. Participants work on basic swimming movements and learn how to stay safe near water."
-        ]
+     "A. In these public-speaking circles, students prepare short talks, practise using clear voices and receive supportive feedback. The atmosphere is relaxed, so even shy participants can develop confidence through regular practice. Meetings are held in a small hall every Sunday, and each member speaks for three minutes before receiving written comments from the group.",
+     "B. Members of the astronomy society observe stars and planets from a safe outdoor location. They record changes in the sky, use simple maps and compare observations with information from science books. The society meets twice a month when the sky is clear, and experienced members bring telescopes and star maps for beginners to use.",
+     "C. The media literacy workshop teaches students to check photographs and compare information from different sources. Participants investigate misleading headlines and learn when they should question a story they find online. Workshops take place in the computer room on Wednesdays, and participants work in pairs to compare two reports of the same event.",
+     "D. At the reuse design studio, members collect unwanted objects and give them a new purpose. They plan products, select suitable materials and explain how creative recycling can protect the environment. The studio is open on Friday afternoons, and members keep a small exhibition of their finished objects in the school entrance hall.",
+     "E. The beginners' swimming programme includes water-safety demonstrations and short supervised lessons in an indoor pool. Participants work on basic swimming movements and learn how to stay safe near water. Lessons run for six weeks in small groups, and a qualified instructor checks that every participant can float and call for help."
+    ]
       }
     },
     {

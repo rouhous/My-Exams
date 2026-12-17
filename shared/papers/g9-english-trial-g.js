@@ -359,12 +359,12 @@ window.PAPERS["g9-english-trial-g"] = {
       "text": {
         "title": "Activities in the box",
         "body": [
-          "A. This beginners' coding club teaches students to create simple animations and interactive games. Members practise giving clear instructions to a computer and work together to discover and fix errors.",
-          "B. Coastal volunteers visit beaches to collect litter and monitor areas used by sea animals. They learn about marine ecosystems and encourage families to prevent plastic waste from reaching the water.",
-          "C. The family cooking project brings young people together with older relatives. Members prepare traditional dishes, discuss local ingredients and write recipe cards to preserve family knowledge.",
-          "D. At the student newsroom, young reporters interview members of the school community and check their facts. They learn how to write clear, balanced articles for a magazine and online noticeboard.",
-          "E. Members of the cycling group practise safe journeys on local roads. They learn about bicycle maintenance, plan routes and build confidence by completing supervised rides with other students."
-        ]
+     "A. This beginners' coding club teaches students to create simple animations and interactive games. Members practise giving clear instructions to a computer and work together to discover and fix errors. Club meetings are held in the computer room twice a week, and members share their games with the class each term.",
+     "B. Coastal volunteers visit beaches to collect litter and monitor areas used by sea animals. They learn about marine ecosystems and encourage families to prevent plastic waste from reaching the water. Volunteers meet on Friday mornings, and they record what they find so that the school can report the results to the local council.",
+     "C. The family cooking project brings young people together with older relatives. Members prepare traditional dishes, discuss local ingredients and write recipe cards to preserve family knowledge. The project meets in the school kitchen once a month, and the recipe cards are collected in a small book for the families to keep.",
+     "D. At the student newsroom, young reporters interview members of the school community and check their facts. They learn how to write clear, balanced articles for a magazine and online noticeboard. The newsroom meets on Tuesdays after school, and reporters must check every fact with two sources before an article is published.",
+     "E. Members of the cycling group practise safe journeys on local roads. They learn about bicycle maintenance, plan routes and build confidence by completing supervised rides with other students. The group rides on Saturday mornings along quiet roads, and every member must bring a helmet and a bicycle in good condition."
+    ]
       }
     },
     {
