@@ -57,11 +57,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
    "branches": [
     {
      "label": "R1",
-     "max": 4
+     "max": 5
     },
     {
      "label": "R2",
-     "max": 6
+     "max": 5
     }
    ],
    "total": 10
@@ -375,17 +375,38 @@ window.PAPERS["g7-english-trial1-t1"] = {
    ]
   },
   {
-   "title": "READING 1 (Items 1–4)",
-   "instruction": "Match the texts with the pictures A – F. For each text, choose the correct picture.",
+   "title": "READING 1 (Items 1–5)",
+   "instruction": "Read the five short texts. Match each text with the correct text A – F in the second column. For each text, shade in the bubble under the correct letter. One text does not match any excerpt.",
+   "text": {
+    "body": [
+     "A  This is the school library. It has hundreds of books, and the librarian helps you to find the story you want.",
+     "B  This is the canteen. Students have their lunch here every day, and they can buy juice and sandwiches.",
+     "C  This is the science room. It has a big table, water, and many small things to look at and write about.",
+     "D  This is the playground. It is behind the classrooms, and there is a small football pitch with two goals.",
+     "E  This is the school assembly. All the students stand together in the hall and listen to the head teacher.",
+     "F  This is the art room. Students paint pictures here and leave them on the wall to dry."
+    ]
+   },
    "items": [
     {
-     "paperNumber": 1,
      "m": 1,
-     "q": "1. Last Friday, Salim and his father went to the sea early in the morning. They sat on the rocks and waited. After two hours Salim caught a big fish.",
-     "f": "shared/ill/g7-english-trial1-t1-r1pics-3d.png",
-     "fc": "Pictures A – F",
-     "imgWidth": 720,
-     "fa": [["A",5,4],["B",38,4],["C",71,4],["D",5,53],["E",38,53],["F",71,53]],
+     "paperNumber": 1,
+     "q": "We meet in the school hall every Monday. Students from all classes talk about their news and plans for the week.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "a": 4,
+     "e": "الاجتماع الصباحي في القاعة → النص E."
+    },
+    {
+     "m": 1,
+     "paperNumber": 2,
+     "q": "My favourite place is quiet and full of books. I go there at break to look for a story.",
      "o": [
       "A",
       "B",
@@ -395,12 +416,12 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "F"
      ],
      "a": 0,
-     "e": "صيد السمك → الصورة A."
+     "e": "مكان هادئ مليء بالكتب → المكتبة، النص A."
     },
     {
-     "paperNumber": 2,
      "m": 1,
-     "q": "2. Our school started a new club this year. Every Tuesday, the students of the club go to the school garden and put small trees in the ground.",
+     "paperNumber": 3,
+     "q": "We play there after the last lesson. The ground is green and there is a goal at each end.",
      "o": [
       "A",
       "B",
@@ -409,13 +430,13 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "E",
       "F"
      ],
-     "a": 1,
-     "e": "زراعة الأشجار → الصورة B."
+     "a": 3,
+     "e": "ملعب أخضر بمرميين → النص D."
     },
     {
-     "paperNumber": 3,
      "m": 1,
-     "q": "3. Fatma loves animals. Every weekend she goes to her uncle's farm in Al Khoudh and rides her favourite animal there.",
+     "paperNumber": 4,
+     "q": "Our teacher shows us plants and stones in this lesson. We write what we see in a small notebook.",
      "o": [
       "A",
       "B",
@@ -425,12 +446,12 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "F"
      ],
      "a": 2,
-     "e": "ركوب الحصان → الصورة C."
+     "e": "درس العلوم والنباتات → النص C."
     },
     {
-     "paperNumber": 4,
      "m": 1,
-     "q": "4. Aisha helped her mother in the kitchen. They made bread and a chocolate cake for the family.",
+     "paperNumber": 5,
+     "q": "I go there at twelve o'clock with my friends. We eat rice and fruit and drink water.",
      "o": [
       "A",
       "B",
@@ -439,13 +460,13 @@ window.PAPERS["g7-english-trial1-t1"] = {
       "E",
       "F"
      ],
-     "a": 5,
-     "e": "الخبز والكيك في المطبخ → الصورة F."
+     "a": 1,
+     "e": "الغداء مع الأصدقاء → المقصف، النص B."
     }
    ]
   },
   {
-   "title": "READING 2 (Items 5–10)",
+   "title": "READING 2 (Items 6–10)",
    "instruction": "Read the text. Answer the questions in the spaces provided.",
    "text": {
     "body": [
@@ -460,7 +481,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
    "items": [
     {
      "m": 1,
-     "paperNumber": 5,
+     "paperNumber": 6,
      "q": "What is a diary?",
      "lines": 2,
      "points": [
@@ -473,7 +494,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 6,
+     "paperNumber": 7,
      "q": "Why is writing about a trip useful?",
      "lines": 2,
      "points": [
@@ -486,7 +507,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 7,
+     "paperNumber": 8,
      "q": "What does writing every day make better?",
      "lines": 2,
      "points": [
@@ -499,7 +520,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 8,
+     "paperNumber": 9,
      "q": "What does a diary help you to organise?",
      "lines": 2,
      "points": [
@@ -512,7 +533,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
     },
     {
      "m": 1,
-     "paperNumber": 9,
+     "paperNumber": 10,
      "q": "How does writing about a problem make you feel?",
      "lines": 2,
      "points": [
@@ -523,19 +544,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
      ],
      "e": "الإجابة النموذجية: calm."
     },
-    {
-     "m": 1,
-     "paperNumber": 10,
-     "q": "How long should you write each day?",
-     "lines": 2,
-     "points": [
-      {
-       "m": 1,
-       "t": "about ten minutes"
-      }
-     ],
-     "e": "الإجابة النموذجية: about ten minutes."
-    }
+
    ]
   },
   {
