@@ -422,89 +422,81 @@ window.PAPERS["g5-english-trial1-t1"] = {
   },
   {
    "title": "READING 1 (Items 1–5)",
-   "instruction": "Read the three short texts A, B and C. Match each sentence with the correct text. For each sentence, shade in the bubble under the correct letter.",
-   "text": {
-     "body": [
-       "A  This is a small shop near my house. You can buy bread, milk and eggs here every day.",
-       "B  This is the town library. You can read and borrow books here. Children can play football on the small pitch next to it.",
-       "C  This is the clinic in our town. You go here when you are ill. The doctor works in the day and at night, too."
-     ]
-   },
+   "instruction": "Read the five short texts. Match each text with the correct picture. For each text, shade in the bubble under the correct picture.",
    "items": [
     {
      "m": 1,
-     "n": 1,
-      "paperNumber": 1,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "You can buy bread, milk and eggs here.",
+     "paperNumber": 1,
+     "q": "In the library we choose a book, sit at the table and read quietly for twenty minutes.",
+     "f": "shared/ill/g5-english-trial1-t1-r1pics5-3d.png",
+     "fc": "Pictures A – E",
+     "imgWidth": 720,
+     "fa": [["A",1,3],["B",21,3],["C",41,3],["D",61,3],["E",81,3]],
      "o": [
       "A",
       "B",
-      "C"
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 1,
+     "e": "النص عن المكتبة → الصورة B."
+    },
+    {
+     "m": 1,
+     "paperNumber": 2,
+     "q": "After school I help my mother in the kitchen, then I finish my homework before dinner.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 4,
+     "e": "النص عن المطبخ → الصورة E."
+    },
+    {
+     "m": 1,
+     "paperNumber": 3,
+     "q": "At break time we play football in the playground and share our water bottles with the team.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 2,
+     "e": "النص عن الملعب والكرة → الصورة C."
+    },
+    {
+     "m": 1,
+     "paperNumber": 4,
+     "q": "Every morning I catch the bus at seven o'clock and meet my friends at the school gate.",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
      ],
      "a": 0,
-     "e": "النص A يتحدث عن السوق/الدكان → شراء الطعام."
+     "e": "النص عن الحافلة عند بوابة المدرسة → الصورة A."
     },
     {
      "m": 1,
-     "n": 2,
-      "paperNumber": 2,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "You go here when you are ill.",
+     "paperNumber": 5,
+     "q": "Our science teacher shows us how plants drink water, and we write the results in a small notebook.",
      "o": [
       "A",
       "B",
-      "C"
+      "C",
+      "D",
+      "E"
      ],
-     "a": 2,
-     "e": "النص C يتحدث عن العيادة/المستشفى → عند المرض."
-    },
-    {
-     "m": 1,
-     "n": 3,
-      "paperNumber": 3,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "You can read and borrow books here.",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B يتحدث عن المكتبة → قراءة واستعارة الكتب."
-    },
-    {
-     "m": 1,
-     "n": 4,
-      "paperNumber": 4,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "The people here work at night.",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 2,
-     "e": "النص C: الطبيب يعمل في الليل أيضًا."
-    },
-    {
-     "m": 1,
-     "n": 5,
-      "paperNumber": 5,
-     "u": 1,
-     "lv": "معرفة",
-     "q": "Children can play football here.",
-     "o": [
-      "A",
-      "B",
-      "C"
-     ],
-     "a": 1,
-     "e": "النص B يذكر ملعبًا صغيرًا بجانب المكتبة."
+     "a": 3,
+     "e": "النص عن درس العلوم والنبتة → الصورة D."
     }
    ]
   },
