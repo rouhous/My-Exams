@@ -18,7 +18,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 30,
- "pages": 6,
+ "pages": 10,
  "lang": "en",
  "letters": "ABCD",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-cab82377.pdf",

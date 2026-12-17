@@ -21,7 +21,7 @@ window.PAPERS["g12-hist-moe-2526-s1-r1"] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 14,
+ "pages": 18,
  "coverPages": 14,
  "sections": [
   {

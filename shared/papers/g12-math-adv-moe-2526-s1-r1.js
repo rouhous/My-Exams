@@ -19,7 +19,7 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
  "timeAr": "ثلاث ساعات",
  "timeMinutes": 180,
  "totalMarks": 70,
- "pages": 16,
+ "pages": 14,
  "questionPages": 15,
  "keepOptionOrder": true,
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",

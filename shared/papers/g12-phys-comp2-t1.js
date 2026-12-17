@@ -13,7 +13,7 @@ window.PAPERS["g12-phys-comp2-t1"] = {
  "scope": "شامل جميع الوحدات (الفصل الدراسي الأول)",
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
- "totalMarks": 70,
+ "totalMarks": 70, "pages": 13,
   pages: 13,
  "sections": [
   {

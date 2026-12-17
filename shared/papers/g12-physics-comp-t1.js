@@ -14,7 +14,7 @@ window.PAPERS['g12-physics-comp-t1'] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 6,
+ "pages": 7,
  "sections": [
   {
    "title": "أجب عن جميع الأسئلة الآتية:",

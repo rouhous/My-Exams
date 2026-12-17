@@ -15,7 +15,7 @@ window.PAPERS['g12-art-comp-t1'] = {
   "timeAr": "ساعتان",
   "timeMinutes": 120,
   "totalMarks": 30,
-  "pages": 6,
+  "pages": 7,
   "sections": [
     {
       "title": "الوحدة الأولى: الرسم الكاريكاتيري",

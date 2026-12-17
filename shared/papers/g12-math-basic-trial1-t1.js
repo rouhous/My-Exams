@@ -14,7 +14,7 @@ window.PAPERS["g12-math-basic-trial1-t1"] = {
   "totalMarks": 70,
   "timeMinutes": 180,
   "timeAr": "ثلاث ساعات",
-  "pages": 8,
+  "pages": 9,
   "sections": [
     {
       "title": "الأسئلة (1 - 4)",

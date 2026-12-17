@@ -14,7 +14,7 @@ window.PAPERS["g12-mathadv-trial1-t1"] = {
   "totalMarks": 70,
   "timeMinutes": 180,
   "timeAr": "ثلاث ساعات",
-  "pages": 9,
+  "pages": 10,
   "sections": [
     {
       "title": "الأسئلة (1 - 4)",
