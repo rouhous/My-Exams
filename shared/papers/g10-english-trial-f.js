@@ -17,7 +17,7 @@ window.PAPERS["g10-english-trial-f"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 10,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -457,8 +457,13 @@ window.PAPERS["g10-english-trial-f"] = {
       "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
       "text": {
         "body": [
-          "New media has changed the way young people communicate and find information. Teenagers can use phones, websites and social-media platforms to share ideas quickly. However, spending too much time online can affect study and sleep. Students should check reliable sources, protect their privacy and think carefully before posting."
-        ]
+     "Maha was seventeen when her school in Ibri received thirty tablets. Until that year she had done her homework with library books and a pen, and she had written letters to her cousin in Salalah. Within a month, new media had changed the way she and her friends communicated. They sent messages, shared photographs and joined groups about school projects.",
+     "At first Maha was delighted. Teenagers in her class could use phones, websites and social-media platforms to share ideas quickly, and a question about a mathematics problem was answered in minutes. Her teacher, Miss Amal, noticed that the class worked faster and that quiet students wrote more when they typed.",
+     "Then the problems began. Maha started to keep her tablet under her pillow and read messages until two in the morning. Her marks in science fell from 85 to 71 in one term, and she fell asleep during the first lesson. Too much time online was affecting both her study and her sleep.",
+     "Miss Amal called the class together and asked them to record their screen time for a week. The results shocked the students: the average was five hours a day, and one boy admitted eight. The teacher did not forbid the tablets. Instead she asked three questions that the class discussed for a whole lesson. Where does the information come from? Who can see what you write? Would you say this to a person's face?",
+     "The class made a list of rules and hung it on the wall. Students should check reliable sources before they believe a story, because false news travels as quickly as true news. They should protect their privacy by keeping their home address, their telephone number and photographs of their family away from strangers. Above all, they should think carefully before posting, because a message written in ten seconds may stay online for years.",
+     "Six months later Maha's marks had returned to 88, and she slept before eleven. She still uses new media every day, and she says that the tablets were a good gift. Her advice to younger pupils is simple: new media is a powerful tool, so use it responsibly."
+    ]
       }
     },
     {
@@ -578,8 +583,13 @@ window.PAPERS["g10-english-trial-f"] = {
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "Oman has a long history connected with trade, seafaring and important settlements. Archaeological sites provide evidence about earlier communities. Historians study buildings, objects and written records to understand the past. Preserving heritage is important because it helps people understand their identity and share their history with future generations."
-        ]
+     "Every year new roads, shops and houses cover more land in Oman, and every year archaeologists discover sites that nobody knew about. Some people say that building must come first and that old walls should not stand in the way of a new road. Others answer that a country which loses its past loses part of itself. In my opinion, heritage protection and development can live together, but the law must be applied before the machines arrive.",
+     "The first argument for protection is that heritage explains who we are. Oman's long history is connected with trade, seafaring and important settlements on the coast and in the interior. Archaeological sites provide evidence about earlier communities: a coin, a fishing hook, a wall of a house, the bones of an animal. Without such evidence, history becomes a story that anybody can change. Historians study buildings, objects and written records to understand the past, and their work is only possible when the places they study still exist.",
+     "The second argument is practical. Old villages, forts and markets attract visitors, and visitors bring work for guides, drivers, shopkeepers and craftsmen. A restored village can employ more people than a car park built on the same land. Heritage, in other words, is not only a memory; it is also an income.",
+     "However, there are fair objections. Land in the cities is limited and expensive, and a family waiting for a house does not want to wait another year because of an old wall. Some builders say that studying a site costs money and stops work for months, and that the money would be better spent on schools. This worry should not be ignored.",
+     "Yet the answer is not to stop building but to plan earlier. A survey carried out before a project begins costs little compared with the delay it prevents, and engineers can often move a road by twenty metres without changing its purpose. Schools can help too. Students should visit sites and learn to record what they see, and they should never take objects home or damage walls, because a site is a page of a book that cannot be reprinted.",
+     "Preserving heritage is important because it helps people understand their identity and share their history with future generations. In my opinion, a country that keeps its past does not slow its future; it simply knows where it is going, and it knows why."
+    ]
       }
     },
     {
