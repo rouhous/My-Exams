@@ -89,7 +89,8 @@
         const par = parentUrl() || (bk && !/^index\.html$/.test(bk) ? root + bk : null);
         /* لو كان الأب المحسوب هو الصفحة نفسها (صفحة الاختبارات مثلًا) نرجع للرئيسية،
            بدل إعادة تحميل الصفحة نفسها فيبدو الزر ميتًا. */
-        const fallback = (here === 'exams.html') ? root + 'index.html' : root + 'exams.html';
+        const curName = String(here || '').replace(/\.html$/, '');
+        const fallback = (curName === 'exams') ? root + 'index.html' : root + 'exams.html';
         const target = par || fallback;
         e.preventDefault();
         if (target !== location.href) location.href = target;
