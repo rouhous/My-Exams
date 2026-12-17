@@ -110,7 +110,7 @@ window.PAPERS['g6-english-2324sh1'] = {
    "text": {
     "body": [
      "Last week, Asma, her parents and her two brothers went to visit her grandparents. Her grandparents live in Sohar. They have a beautiful farm. It has a falaj and they grow many trees such as mango, lemon, and dates.",
-     "They arrived at the farm at ten o'clock. Asma and her brothers ran happily greeting their grandparents. At 10:15, they had a walk in the farm and ate some dates. At half past one, they ate lunch. It was rice, chicken, and salad. In the afternoon, her brothers played hide and seek. Asma sat with her grandmother listening to her stories. At half past eight, they had dinner outside near a fire camp. It was barbeque. Then they had a delicious cake as a dessert. Her grandfather told them some stories about Omani history.",
+     "They arrived at the farm at ten o'clock. Asma and her brothers ran happily greeting their grandparents. At 10:15, they had a walk in the farm and ate some dates. At half past one, they ate lunch. It was rice, chicken, and salad. Asma sat with her grandmother listening to her stories. At half past eight, they had dinner outside near a fire camp. It was barbeque. Then they had a delicious cake as a dessert. Her grandfather told them some stories about Omani history.",
      "At ten o'clock, Asma and her family went back home. They arrived at half past ten. It was a beautiful and unforgettable day."
     ]
    },

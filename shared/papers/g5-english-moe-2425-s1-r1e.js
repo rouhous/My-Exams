@@ -133,7 +133,7 @@ window.PAPERS["g5-english-moe-2425-s1-r1e"] = {
    "instruction": "Read the text. Are the statements True or False? For each item, shade in the bubble under the correct option.",
    "text": {
     "body": [
-     "When I was five, my family and I went on a holiday to Bali Island. It was a wonderful holiday! We stayed in a hotel near the beach. In the morning, we went to swim in the sea. My father and my brother went on a fishing trip. They caught a big fish which mum cooked for lunch. In the afternoon, my father took us to a horse farm. There were hundreds of horses of different colours such as white, black and brown. We had an amazing horse race in the farm. It was fun. In the last day, we went to a water park where we played many water games. It was the best holiday I had ever. We hope to go back there again."
+     "When I was five, my family and I went on a holiday to Bali Island. It was a wonderful holiday! We stayed in a hotel near the beach. In the morning, we went to swim in the sea. My father and my brother went on a fishing trip. They caught a big fish which mum cooked for lunch. In the afternoon, my father took us to a horse farm. There were hundreds of horses of different colours such as white, black and brown. We had an amazing horse race in the farm. In the last day, we went to a water park where we played many water games. It was the best holiday I had ever. We hope to go back there again."
     ]
    },
    "items": [

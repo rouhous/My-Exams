@@ -488,7 +488,7 @@ window.PAPERS["g5-english-trial1-t1"] = {
    "instruction": "Read the text about Salim. Then for each statement shade in the bubble under TRUE or FALSE.",
    "text": {
      "body": [
-       "Salim is ten years old. He lives in a small village near Nizwa with his family. Every morning he goes to school with his sister. He likes English and he reads a book every evening. His father works on a farm, and his mother works in a small shop. Salim has one brother and two sisters. His brother is six and his sisters are four and two. After school, Salim helps his father on the farm. On Fridays, he plays football with his friends in the park. He likes football very much and he plays it every day."
+       "Salim is ten years old. He lives in a small village near Nizwa with his family. Every morning he goes to school with his sister. He likes English and he reads a book every evening. His father works on a farm, and his mother works in a small shop. Salim has one brother and two sisters. His brother is six and his sisters are four and two. After school, Salim helps his father on the farm. On Fridays, he plays football with his friends in the park. He likes football very much and he plays it every day with his friends after school."
      ]
    },
    "items": [
