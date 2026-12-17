@@ -910,7 +910,7 @@ window.PAPERS["g12-arabic-trial-2526-s1-r2"] = {
     }
   ],
   "round": "",
-  "year": "٢٠٢٥/٢٠٢٦",
+  "year": "٢٠٢٦/٢٠٢٧",
   "badge": "",
   "paperLabel": "ورقة تجريبية",
   "keepOptionOrder": true,
