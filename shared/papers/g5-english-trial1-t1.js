@@ -169,11 +169,11 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "lv": "معرفة",
      "q": "Where does Hamad live?",
      "o": [
-      "In a village near Nizwa",
+      "In Salalah",
       "In Muscat",
-      "In Salalah"
+      "In a village near Nizwa"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص: يعيش حمد في قرية قريبة من نزوى."
     },
     {
@@ -185,10 +185,10 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "q": "How many goats does his family have?",
      "o": [
       "Five",
-      "Ten",
-      "Two"
+      "Two",
+      "Ten"
      ],
-     "a": 1,
+     "a": 2,
      "e": "النص: لدى أسرته عشر ماعز."
     },
     {
@@ -199,11 +199,11 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "lv": "معرفة",
      "q": "What does Hamad help his father to do?",
      "o": [
-      "Feed the animals",
       "Wash the car",
+      "Feed the animals",
       "Cook the food"
      ],
-     "a": 0,
+     "a": 1,
      "e": "النص: يساعد والده في إطعام الحيوانات."
     },
     {
@@ -214,11 +214,11 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "lv": "معرفة",
      "q": "When does Hamad go to the farm?",
      "o": [
-      "After school",
+      "On Friday only",
       "Before school",
-      "On Friday only"
+      "After school"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص: يذهب إلى المزرعة بعد المدرسة."
     },
     {
@@ -250,16 +250,16 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "lv": "معرفة",
      "q": "We cook our food in the ______.",
      "o": [
-      "kitchen",
+      "garden",
       "teacher",
       "sunny",
-      "garden",
+      "kitchen",
       "doctor",
       "rainy",
       "bus",
       "school"
      ],
-     "a": 0,
+     "a": 3,
      "e": "المكان الذي نطبخ فيه هو المطبخ → kitchen."
     },
     {
@@ -271,15 +271,15 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "q": "My mother is a ______. She teaches English.",
      "o": [
       "kitchen",
-      "teacher",
+      "doctor",
       "sunny",
       "garden",
-      "doctor",
+      "teacher",
       "rainy",
       "bus",
       "school"
      ],
-     "a": 1,
+     "a": 4,
      "e": "المعلمة → teacher."
     },
     {
@@ -292,14 +292,14 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "o": [
       "kitchen",
       "teacher",
-      "sunny",
+      "rainy",
       "garden",
       "doctor",
-      "rainy",
+      "sunny",
       "bus",
       "school"
      ],
-     "a": 2,
+     "a": 5,
      "e": "الجو مشمس → sunny."
     },
     {
@@ -313,13 +313,13 @@ window.PAPERS["g5-english-trial1-t1"] = {
       "kitchen",
       "teacher",
       "sunny",
-      "garden",
+      "bus",
       "doctor",
       "rainy",
-      "bus",
+      "garden",
       "school"
      ],
-     "a": 3,
+     "a": 6,
      "e": "الحديقة → garden."
     },
     {
@@ -336,10 +336,10 @@ window.PAPERS["g5-english-trial1-t1"] = {
       "garden",
       "doctor",
       "rainy",
-      "bus",
-      "school"
+      "school",
+      "bus"
      ],
-     "a": 6,
+     "a": 7,
      "e": "الحافلة → bus."
     }
    ]
@@ -370,10 +370,10 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "lv": "معرفة",
      "q": "Ali: I ______ reading a story.",
      "o": [
-      "am",
-      "is"
+      "is",
+      "am"
      ],
-     "a": 0,
+     "a": 1,
      "e": "مع I نستخدم am: I am reading."
     },
     {
@@ -398,10 +398,10 @@ window.PAPERS["g5-english-trial1-t1"] = {
      "lv": "معرفة",
      "q": "Ali: Yes, I ______ . I read every day.",
      "o": [
-      "do",
-      "does"
+      "does",
+      "do"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الجواب القصير مع I هو do."
     },
     {

@@ -110,11 +110,11 @@ window.PAPERS["g9-english-trial-e"] = {
           "m": 1,
           "q": "6. What was their first activity?",
           "o": [
-            "a football tournament",
             "a quiet reading corner",
+            "a football tournament",
             "a computer competition"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 6
         },
         {
@@ -133,21 +133,21 @@ window.PAPERS["g9-english-trial-e"] = {
           "q": "8. Where do members come from?",
           "o": [
             "Grade Five only",
-            "several Grade Nine classes",
-            "one teacher’s family"
+            "one teacher’s family",
+            "several Grade Nine classes"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 8
         },
         {
           "m": 1,
           "q": "9. When do they meet?",
           "o": [
-            "Sunday night",
+            "Wednesday lunch",
             "Friday afternoon",
-            "Wednesday lunch"
+            "Sunday night"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 9
         },
         {
@@ -155,10 +155,10 @@ window.PAPERS["g9-english-trial-e"] = {
           "q": "10. What have members learned?",
           "o": [
             "building robots",
-            "cooking rice",
-            "respectful listening"
+            "respectful listening",
+            "cooking rice"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 10
         }
       ],
@@ -176,47 +176,47 @@ window.PAPERS["g9-english-trial-e"] = {
           "q": "",
           "o": [
             "had",
-            "has",
+            "having",
             "have",
-            "having"
+            "has"
           ],
-          "a": 1,
+          "a": 3,
           "paperNumber": 1
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "shares",
-            "share",
             "shared",
+            "share",
+            "shares",
             "sharing"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 2
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "is making",
+            "makes",
             "made",
             "make",
-            "makes"
+            "is making"
           ],
-          "a": 0,
+          "a": 3,
           "paperNumber": 3
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "was",
-            "be",
             "are",
+            "be",
+            "was",
             "is"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 4
         },
         {
@@ -235,12 +235,12 @@ window.PAPERS["g9-english-trial-e"] = {
           "m": 1,
           "q": "",
           "o": [
-            "explains",
-            "explain",
             "explaining",
+            "explain",
+            "explains",
             "explained"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 6
         },
         {
@@ -259,12 +259,12 @@ window.PAPERS["g9-english-trial-e"] = {
           "m": 1,
           "q": "",
           "o": [
-            "asked",
+            "are asking",
             "asks",
             "ask",
-            "are asking"
+            "asked"
           ],
-          "a": 3,
+          "a": 0,
           "paperNumber": 8
         },
         {
@@ -283,12 +283,12 @@ window.PAPERS["g9-english-trial-e"] = {
           "m": 1,
           "q": "",
           "o": [
-            "develop",
-            "develops",
             "developing",
+            "develops",
+            "develop",
             "developed"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 10
         }
       ],

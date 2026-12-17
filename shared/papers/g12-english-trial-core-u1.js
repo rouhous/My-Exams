@@ -31,21 +31,21 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "1. Where will the fair be held?",
           "o": [
             "At the school sports hall",
-            "In the old market courtyard",
-            "In a shopping centre"
+            "In a shopping centre",
+            "In the old market courtyard"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 1
         },
         {
           "m": 1,
           "q": "2. Which goods will students sell?",
           "o": [
-            "Repaired lamps and reusable bags",
+            "Imported jewellery",
             "New mobile phones",
-            "Imported jewellery"
+            "Repaired lamps and reusable bags"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 2
         },
         {
@@ -53,10 +53,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "3. Who checked the lamps before the sale?",
           "o": [
             "Younger pupils",
-            "A bank manager",
-            "A trained technician"
+            "A trained technician",
+            "A bank manager"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 3
         },
         {
@@ -64,32 +64,32 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "4. How much is admission to the event?",
           "o": [
             "One rial",
-            "Free",
-            "Two rials"
+            "Two rials",
+            "Free"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 4
         },
         {
           "m": 1,
           "q": "5. How will a reduced price be explained?",
           "o": [
-            "By hiding the original price",
+            "By showing both original and reduced prices",
             "By using only a colourful slogan",
-            "By showing both original and reduced prices"
+            "By hiding the original price"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 5
         },
         {
           "m": 1,
           "q": "6. What will happen to useful unsold items?",
           "o": [
-            "They will be donated",
             "They will be destroyed",
+            "They will be donated",
             "They will be sent to an airport"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 6
         },
         {
@@ -97,10 +97,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "7. What is the planned use of the proceeds?",
           "o": [
             "Paying celebrities",
-            "Buying school design-club equipment",
-            "Funding a football trip"
+            "Funding a football trip",
+            "Buying school design-club equipment"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 7
         }
       ],
@@ -165,22 +165,22 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "12. Who encouraged the narrator to compare local shops?",
           "o": [
-            "Her science teacher",
             "Her consumer-awareness teacher",
+            "Her science teacher",
             "The online seller"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 12
         },
         {
           "m": 1,
           "q": "13. Where did the narrator compare lamps in person?",
           "o": [
-            "At a traditional souq",
             "At an airport",
+            "At a traditional souq",
             "In a sports hall"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 13
         },
         {
@@ -198,11 +198,11 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "15. What did the narrator learn about advertising?",
           "o": [
-            "The lowest advertised price is always best",
             "Customers should check full conditions and total cost",
+            "The lowest advertised price is always best",
             "Advertisements never contain any true facts"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 15
         }
       ],
@@ -219,22 +219,22 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "16. Gap 1",
           "o": [
-            "description",
             "distance",
+            "description",
             "decoration"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 16
         },
         {
           "m": 1,
           "q": "17. Gap 2",
           "o": [
-            "advertisement",
+            "appointment",
             "argument",
-            "appointment"
+            "advertisement"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 17
         },
         {
@@ -252,22 +252,22 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "19. Gap 4",
           "o": [
-            "receipt",
             "recipe",
+            "receipt",
             "reception"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 19
         },
         {
           "m": 1,
           "q": "20. Gap 5",
           "o": [
-            "policy",
+            "pattern",
             "politician",
-            "pattern"
+            "policy"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 20
         }
       ],
@@ -295,10 +295,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "22. Gap 2",
           "o": [
-            "is",
-            "are"
+            "are",
+            "is"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 22
         },
         {
@@ -315,10 +315,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "24. Gap 4",
           "o": [
-            "are displayed",
-            "displays"
+            "displays",
+            "are displayed"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 24
         },
         {
@@ -466,44 +466,44 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "m": 1,
           "q": "36. What did Amal keep as evidence?",
           "o": [
-            "Only a photograph",
             "The receipt, packaging and advertisement",
+            "Only a photograph",
             "An old shopping list"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 36
         },
         {
           "m": 1,
           "q": "37. Where did the company say the cable was mentioned?",
           "o": [
-            "Under optional accessories",
             "On the shipping label only",
+            "Under optional accessories",
             "In an unrelated school notice"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 37
         },
         {
           "m": 1,
           "q": "38. What did the company offer?",
           "o": [
-            "A free compatible cable or a return",
+            "No assistance",
             "A second lamp at full price",
-            "No assistance"
+            "A free compatible cable or a return"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 38
         },
         {
           "m": 1,
           "q": "39. Within how many days of delivery could Amal return the lamp?",
           "o": [
-            "Seven",
             "Fourteen",
+            "Seven",
             "Thirty"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 39
         },
         {
@@ -605,10 +605,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "47. What is the writer's main point?",
           "o": [
             "Shopping is wrong",
-            "Shoppers should stay in control of their buying",
-            "Bargains do not exist"
+            "Bargains do not exist",
+            "Shoppers should stay in control of their buying"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 47
         },
         {
@@ -627,10 +627,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "49. Why does a countdown clock make buyers hurry?",
           "o": [
             "It shows the time in shops",
-            "It stops the queue",
-            "It shows the offer will end soon"
+            "It shows the offer will end soon",
+            "It stops the queue"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 49
         },
         {
@@ -638,10 +638,10 @@ window.PAPERS["g12-english-trial-core-u1"] = {
           "q": "50. Why is online shopping more dangerous?",
           "o": [
             "Prices are higher",
-            "Paying takes only a moment",
-            "Shops are far away"
+            "Shops are far away",
+            "Paying takes only a moment"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 50
         }
       ],

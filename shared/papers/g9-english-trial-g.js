@@ -110,11 +110,11 @@ window.PAPERS["g9-english-trial-g"] = {
           "m": 1,
           "q": "6. What did students repair first?",
           "o": [
-            "a bicycle",
+            "a book shelf",
             "a school bus",
-            "a book shelf"
+            "a bicycle"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 6
         },
         {
@@ -122,10 +122,10 @@ window.PAPERS["g9-english-trial-g"] = {
           "q": "7. When did the workshop open?",
           "o": [
             "October",
-            "May",
-            "January"
+            "January",
+            "May"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 7
         },
         {
@@ -154,11 +154,11 @@ window.PAPERS["g9-english-trial-g"] = {
           "m": 1,
           "q": "10. What have they learned?",
           "o": [
-            "measuring carefully",
             "selling tickets",
+            "measuring carefully",
             "writing poems"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 10
         }
       ],
@@ -175,24 +175,24 @@ window.PAPERS["g9-english-trial-g"] = {
           "m": 1,
           "q": "",
           "o": [
-            "organised",
+            "organises",
             "organise",
             "organising",
-            "organises"
+            "organised"
           ],
-          "a": 0,
+          "a": 3,
           "paperNumber": 1
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "built",
-            "build",
             "building",
+            "build",
+            "built",
             "builds"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 2
         },
         {
@@ -211,12 +211,12 @@ window.PAPERS["g9-english-trial-g"] = {
           "m": 1,
           "q": "",
           "o": [
-            "weather",
-            "either",
             "whether",
+            "either",
+            "weather",
             "rather"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 4
         },
         {
@@ -224,11 +224,11 @@ window.PAPERS["g9-english-trial-g"] = {
           "q": "",
           "o": [
             "test",
-            "tested",
             "testing",
+            "tested",
             "tests"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 5
         },
         {
@@ -236,23 +236,23 @@ window.PAPERS["g9-english-trial-g"] = {
           "q": "",
           "o": [
             "conduct",
-            "conducted",
             "conducting",
+            "conducted",
             "conducts"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 6
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "better",
+            "well",
             "good",
             "best",
-            "well"
+            "better"
           ],
-          "a": 0,
+          "a": 3,
           "paperNumber": 7
         },
         {
@@ -272,11 +272,11 @@ window.PAPERS["g9-english-trial-g"] = {
           "q": "",
           "o": [
             "planned",
-            "planning",
+            "plan",
             "plans",
-            "plan"
+            "planning"
           ],
-          "a": 3,
+          "a": 1,
           "paperNumber": 9
         },
         {

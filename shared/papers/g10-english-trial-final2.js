@@ -30,22 +30,22 @@ window.PAPERS["g10-english-trial-final2"] = {
      "m": 1,
      "q": "1. Salim started the podcast because his ____________ suggested it.",
      "o": [
-      "teacher",
+      "neighbour",
       "brother",
-      "neighbour"
+      "teacher"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 1
     },
     {
      "m": 1,
      "q": "2. The first episode of the podcast was about ____________.",
      "o": [
-      "online safety",
+      "school sports",
       "exam dates",
-      "school sports"
+      "online safety"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 2
     },
     {
@@ -74,22 +74,22 @@ window.PAPERS["g10-english-trial-final2"] = {
      "m": 1,
      "q": "5. About ____________ people listen to the podcast each week.",
      "o": [
-      "80",
       "300",
+      "80",
       "900"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 5
     },
     {
      "m": 1,
      "q": "6. Most listeners hear the podcast on their ____________.",
      "o": [
-      "phones",
       "radios",
+      "phones",
       "school computers"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 6
     },
     {
@@ -97,10 +97,10 @@ window.PAPERS["g10-english-trial-final2"] = {
      "q": "7. Next week, Aisha will interview a ____________.",
      "o": [
       "footballer",
-      "journalist",
-      "musician"
+      "musician",
+      "journalist"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 7
     }
    ],
@@ -218,11 +218,11 @@ window.PAPERS["g10-english-trial-final2"] = {
      "q": "16. Gap 1",
      "o": [
       "catch",
-      "launch",
+      "sleep",
       "hide",
-      "sleep"
+      "launch"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 16
     },
     {
@@ -230,11 +230,11 @@ window.PAPERS["g10-english-trial-final2"] = {
      "q": "17. Gap 2",
      "o": [
       "break",
-      "charge",
+      "wash",
       "paint",
-      "wash"
+      "charge"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 17
     },
     {
@@ -243,10 +243,10 @@ window.PAPERS["g10-english-trial-final2"] = {
      "o": [
       "engine",
       "accident",
-      "exhibition",
-      "umbrella"
+      "umbrella",
+      "exhibition"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 18
     },
     {
@@ -254,11 +254,11 @@ window.PAPERS["g10-english-trial-final2"] = {
      "q": "19. Gap 4",
      "o": [
       "increase",
-      "reduce",
+      "paint",
       "waste",
-      "paint"
+      "reduce"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 19
     },
     {
@@ -266,11 +266,11 @@ window.PAPERS["g10-english-trial-final2"] = {
      "q": "20. Gap 5",
      "o": [
       "ignore",
-      "interview",
+      "dance",
       "invent",
-      "dance"
+      "interview"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 20
     }
    ],
@@ -288,50 +288,50 @@ window.PAPERS["g10-english-trial-final2"] = {
      "m": 1,
      "q": "21. Gap 1",
      "o": [
-      "made",
-      "was made"
+      "was made",
+      "made"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 21
     },
     {
      "m": 1,
      "q": "22. Gap 2",
      "o": [
-      "received",
-      "have received"
+      "have received",
+      "received"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 22
     },
     {
      "m": 1,
      "q": "23. Gap 3",
      "o": [
-      "for",
-      "since"
+      "since",
+      "for"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 23
     },
     {
      "m": 1,
      "q": "24. Gap 4",
      "o": [
-      "more useful",
-      "most useful"
+      "most useful",
+      "more useful"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 24
     },
     {
      "m": 1,
      "q": "25. Gap 5",
      "o": [
-      "Because",
-      "Despite"
+      "Despite",
+      "Because"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 25
     }
    ],
@@ -371,33 +371,33 @@ window.PAPERS["g10-english-trial-final2"] = {
      "m": 1,
      "q": "28. The club chose ____________ stops for the guide.",
      "o": [
-      "twelve",
+      "fifteen",
       "twenty",
-      "fifteen"
+      "twelve"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 28
     },
     {
      "m": 1,
      "q": "29. At first, many of the shopkeepers were ____________.",
      "o": [
-      "angry",
       "shy",
+      "angry",
       "busy"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 29
     },
     {
      "m": 1,
      "q": "30. Mr Hamad's tiny box was made for a bride in ____________.",
      "o": [
-      "1955",
       "1968",
+      "1955",
       "1975"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 30
     },
     {

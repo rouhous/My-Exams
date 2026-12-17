@@ -164,10 +164,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "q": "What did the Omani sailors take with them?",
      "o": [
       "Spices and wood",
-      "Dates, fish and cloth",
-      "Cars and machines"
+      "Cars and machines",
+      "Dates, fish and cloth"
      ],
-     "a": 1,
+     "a": 2,
      "e": "النص: أخذ البحّارة التمر والسمك والقماش."
     },
     {
@@ -175,11 +175,11 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "paperNumber": 7,
      "q": "Where did the dhows travel?",
      "o": [
-      "India, Zanzibar and China",
+      "America and France",
       "Egypt and Turkey",
-      "America and France"
+      "India, Zanzibar and China"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص: سافروا إلى الهند وزنجبار والصين."
     },
     {
@@ -229,16 +229,16 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "m": 1,
      "q": "We buy fruit and vegetables from the ______.",
      "o": [
-      "market",
+      "ladder",
       "library",
       "dentist",
-      "ladder",
+      "market",
       "umbrella",
       "rainy",
       "scissors",
       "brave"
      ],
-     "a": 0,
+     "a": 3,
      "e": "السوق → market."
     },
     {
@@ -250,12 +250,12 @@ window.PAPERS['g6-english-trial1-t1'] = {
       "library",
       "dentist",
       "ladder",
-      "umbrella",
       "rainy",
+      "umbrella",
       "scissors",
       "brave"
      ],
-     "a": 5,
+     "a": 4,
      "e": "الجو ممطر → rainy."
     },
     {
@@ -266,13 +266,13 @@ window.PAPERS['g6-english-trial1-t1'] = {
       "market",
       "library",
       "dentist",
-      "ladder",
-      "umbrella",
       "rainy",
+      "umbrella",
+      "ladder",
       "scissors",
       "brave"
      ],
-     "a": 3,
+     "a": 5,
      "e": "السلّم → ladder."
     },
     {
@@ -281,15 +281,15 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "q": "You can borrow books from the ______.",
      "o": [
       "market",
-      "library",
+      "scissors",
       "dentist",
       "ladder",
       "umbrella",
       "rainy",
-      "scissors",
+      "library",
       "brave"
      ],
-     "a": 1,
+     "a": 6,
      "e": "المكتبة → library."
     },
     {
@@ -299,14 +299,14 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "o": [
       "market",
       "library",
-      "dentist",
+      "brave",
       "ladder",
       "umbrella",
       "rainy",
       "scissors",
-      "brave"
+      "dentist"
      ],
-     "a": 2,
+     "a": 7,
      "e": "طبيب الأسنان → dentist."
     }
    ]
@@ -320,10 +320,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "paperNumber": 6,
      "q": "Ali: Where ______ you go last Friday?",
      "o": [
-      "do",
-      "did"
+      "did",
+      "do"
      ],
-     "a": 1,
+     "a": 0,
      "e": "السؤال عن الماضي: did."
     },
     {
@@ -331,10 +331,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "paperNumber": 7,
      "q": "Sami: I ______ to the beach with my father.",
      "o": [
-      "go",
-      "went"
+      "went",
+      "go"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الماضي من go هو went."
     },
     {
@@ -342,10 +342,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "paperNumber": 8,
      "q": "Ali: ______ you swim there?",
      "o": [
-      "Do",
-      "Did"
+      "Did",
+      "Do"
      ],
-     "a": 1,
+     "a": 0,
      "e": "سؤال في الماضي: Did you swim…?"
     },
     {
@@ -353,10 +353,10 @@ window.PAPERS['g6-english-trial1-t1'] = {
      "paperNumber": 9,
      "q": "Sami: Yes, I did. The water ______ warm.",
      "o": [
-      "was",
-      "were"
+      "were",
+      "was"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الماء مفرد: was."
     },
     {

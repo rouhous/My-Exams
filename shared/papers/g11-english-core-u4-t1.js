@@ -28,11 +28,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 1,
      "q": "1. What was the project?",
      "o": [
-      "electricity-saving classroom sensor",
+      "a shopping campaign",
       "a football tournament",
-      "a shopping campaign"
+      "electricity-saving classroom sensor"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 1
     },
     {
@@ -40,10 +40,10 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "2. Where did the team begin?",
      "o": [
       "At the airport",
-      "science laboratory",
-      "In a hospital"
+      "In a hospital",
+      "science laboratory"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 2
     },
     {
@@ -51,32 +51,32 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "3. When did they meet?",
      "o": [
       "Friday evening",
-      "Sunday midnight",
-      "Wednesday afternoon"
+      "Wednesday afternoon",
+      "Sunday midnight"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 3
     },
     {
      "m": 1,
      "q": "4. What item was used?",
      "o": [
-      "movement sensor",
+      "a football",
       "a suitcase",
-      "a football"
+      "movement sensor"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 4
     },
     {
      "m": 1,
      "q": "5. Who gave advice?",
      "o": [
-      "A singer",
       "the school engineer",
+      "A singer",
       "A taxi driver"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 5
     },
     {
@@ -84,21 +84,21 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "6. Which problem was corrected?",
      "o": [
       "A lost passport",
-      "A broken bus",
-      "unreliable movement detection"
+      "unreliable movement detection",
+      "A broken bus"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 6
     },
     {
      "m": 1,
      "q": "7. What is the main lesson?",
      "o": [
-      "safe and evidence-based invention",
+      "Avoiding all teamwork",
       "Ignoring information",
-      "Avoiding all teamwork"
+      "safe and evidence-based invention"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 7
     }
    ],
@@ -217,22 +217,22 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "16. Gap 1",
      "o": [
-      "invention",
       "invitation",
+      "invention",
       "instruction"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 16
     },
     {
      "m": 0.5,
      "q": "17. Gap 2",
      "o": [
-      "prototype",
+      "presentation",
       "reservation",
-      "presentation"
+      "prototype"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 17
     },
     {
@@ -250,22 +250,22 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "19. Gap 4",
      "o": [
-      "cost",
       "speed",
+      "cost",
       "height"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 19
     },
     {
      "m": 0.5,
      "q": "20. Gap 5",
      "o": [
-      "environment",
+      "advertisement",
       "competition",
-      "advertisement"
+      "environment"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 20
     }
    ],
@@ -293,10 +293,10 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "22. Gap 2",
      "o": [
-      "Has",
-      "Did have"
+      "Did have",
+      "Has"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 22
     },
     {
@@ -313,10 +313,10 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "24. Gap 4",
      "o": [
-      "could",
-      "able"
+      "able",
+      "could"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 24
     },
     {
@@ -344,12 +344,12 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "26. The first wind-powered device ____ at the exhibition last year.",
      "o": [
-      "was displayed",
+      "was display",
       "displayed is",
       "were displaying",
-      "was display"
+      "was displayed"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 26
     },
     {
@@ -357,11 +357,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "27. Many new ideas ____ by young inventors in the science fair.",
      "o": [
       "had present",
-      "were presented",
+      "are presenting yesterday",
       "was present",
-      "are presenting yesterday"
+      "were presented"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 27
     },
     {
@@ -370,10 +370,10 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "o": [
       "building",
       "builded",
-      "built",
-      "build"
+      "build",
+      "built"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 28
     },
     {
@@ -392,12 +392,12 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "30. The batteries were ____ before the demonstration.",
      "o": [
-      "charged",
+      "charges",
       "charge",
       "charging",
-      "charges"
+      "charged"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 30
     },
     {
@@ -405,11 +405,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "31. A student who creates something new is an ____.",
      "o": [
       "organiser of travel",
-      "inventor",
+      "passenger",
       "itinerary",
-      "passenger"
+      "inventor"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 31
     },
     {
@@ -418,10 +418,10 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "o": [
       "climate",
       "border",
-      "prototype",
-      "souvenir"
+      "souvenir",
+      "prototype"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 32
     },
     {
@@ -440,12 +440,12 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 0.5,
      "q": "34. The original design was ____ after several trials.",
      "o": [
-      "improved",
+      "improvement",
       "improving",
       "improve",
-      "improvement"
+      "improved"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 34
     },
     {
@@ -453,11 +453,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "35. An important scientific change can be called a ____.",
      "o": [
       "landmark",
-      "breakthrough",
+      "souvenir",
       "departure",
-      "souvenir"
+      "breakthrough"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 35
     }
    ]
@@ -578,11 +578,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 1,
      "q": "45. What problem do old phones and batteries cause?",
      "o": [
-      "They become waste that is hard to recycle",
       "They make a lot of noise",
+      "They become waste that is hard to recycle",
       "They are too heavy to carry"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 45
     },
     {
@@ -590,21 +590,21 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "46. What should schools teach, according to experts?",
      "o": [
       "How to repair machines",
-      "Problem solving and teamwork",
-      "How to avoid computers"
+      "How to avoid computers",
+      "Problem solving and teamwork"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 46
     },
     {
      "m": 1,
      "q": "47. What question should we ask about a new product?",
      "o": [
-      "Is it popular on the internet?",
       "Is it safe, fair and good for the planet?",
+      "Is it popular on the internet?",
       "Is it made abroad?"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 47
     }
    ],
@@ -670,11 +670,11 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "m": 1,
      "q": "52. What did Noor decide to build?",
      "o": [
-      "A machine to water the school garden",
       "A robot for her brother",
+      "A machine to water the school garden",
       "A solar car"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 52
     },
     {
@@ -682,32 +682,32 @@ window.PAPERS["g11-english-core-u4-t1"] = {
      "q": "53. What was the problem with the wire?",
      "o": [
       "It was too short",
-      "It was too thin",
-      "It was broken"
+      "It was broken",
+      "It was too thin"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 53
     },
     {
      "m": 1,
      "q": "54. How did Mr Anwar help Noor?",
      "o": [
-      "He built the pump for her",
+      "He asked her to explain every step",
       "He told her the answer",
-      "He asked her to explain every step"
+      "He built the pump for her"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 54
     },
     {
      "m": 1,
      "q": "55. What did Noor learn from the experience?",
      "o": [
-      "Mistakes can show you what to change",
       "Only the first prize matters",
+      "Mistakes can show you what to change",
       "Machines never fail"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 55
     }
    ],

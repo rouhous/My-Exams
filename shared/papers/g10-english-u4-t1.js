@@ -213,12 +213,12 @@ window.PAPERS["g10-english-u4-t1"] = {
      "m": 1,
      "q": "1. A specialist who studies ancient remains is an ____.",
      "o": [
-      "archaeologist",
+      "web designer",
       "engineer of turbines",
       "meteorologist",
-      "web designer"
+      "archaeologist"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 1
     },
     {
@@ -226,11 +226,11 @@ window.PAPERS["g10-english-u4-t1"] = {
      "q": "2. The careful digging of a historic site is an ____.",
      "o": [
       "emission",
-      "excavation",
+      "evaporation",
       "upload",
-      "evaporation"
+      "excavation"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 2
     },
     {
@@ -239,10 +239,10 @@ window.PAPERS["g10-english-u4-t1"] = {
      "o": [
       "attachment",
       "app",
-      "artefact",
-      "advert"
+      "advert",
+      "artefact"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 3
     },
     {
@@ -261,12 +261,12 @@ window.PAPERS["g10-english-u4-t1"] = {
      "m": 1,
      "q": "5. The culture and historic places we inherit are our ____.",
      "o": [
-      "heritage",
+      "temperature",
       "privacy",
       "bandwidth",
-      "temperature"
+      "heritage"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 5
     }
    ],
@@ -280,11 +280,11 @@ window.PAPERS["g10-english-u4-t1"] = {
      "q": "1. The ancient harbour ____ by traders centuries ago.",
      "o": [
       "used is",
-      "was used",
       "is use",
+      "was used",
       "were using"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 1
     },
     {
@@ -293,34 +293,34 @@ window.PAPERS["g10-english-u4-t1"] = {
      "o": [
       "extremity well",
       "extremely goodly",
-      "extremely well",
-      "extreme good"
+      "extreme good",
+      "extremely well"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 2
     },
     {
      "m": 1,
      "q": "3. The inscription ____ during an excavation in 2019.",
      "o": [
-      "discovered was",
+      "was discovered",
       "was discover",
       "is discovering",
-      "was discovered"
+      "discovered was"
      ],
-     "a": 3,
+     "a": 0,
      "paperNumber": 3
     },
     {
      "m": 1,
      "q": "4. The site is ____ important to local history.",
      "o": [
-      "particularly",
       "particular",
+      "particularly",
       "particularity",
       "particulars"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 4
     },
     {
@@ -328,11 +328,11 @@ window.PAPERS["g10-english-u4-t1"] = {
      "q": "5. The stone tools ____ in a museum last year.",
      "o": [
       "displaying were",
-      "were displayed",
       "was display",
+      "were displayed",
       "are displaying yesterday"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 5
     }
    ],
@@ -345,11 +345,11 @@ window.PAPERS["g10-english-u4-t1"] = {
      "m": 1,
      "q": "1. What can archaeological sites provide?",
      "o": [
-      "Evidence about the past",
       "Weather forecasts",
+      "Evidence about the past",
       "Mobile phones"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 1
     },
     {
@@ -357,21 +357,21 @@ window.PAPERS["g10-english-u4-t1"] = {
      "q": "2. What do historians study?",
      "o": [
       "Only games",
-      "Buildings and records",
-      "Only advertisements"
+      "Only advertisements",
+      "Buildings and records"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 2
     },
     {
      "m": 1,
      "q": "3. What was important to Oman’s history?",
      "o": [
-      "Space travel",
+      "Trade and seafaring",
       "Online shopping",
-      "Trade and seafaring"
+      "Space travel"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 3
     },
     {
@@ -402,11 +402,11 @@ window.PAPERS["g10-english-u4-t1"] = {
      "m": 1,
      "q": "6. Why should heritage be preserved?",
      "o": [
-      "To increase pollution",
+      "To understand identity and history",
       "To remove culture",
-      "To understand identity and history"
+      "To increase pollution"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 6
     },
     {
@@ -437,22 +437,22 @@ window.PAPERS["g10-english-u4-t1"] = {
      "m": 1,
      "q": "9. Who can learn from heritage?",
      "o": [
-      "Only merchants",
+      "Future generations",
       "Only archaeologists",
-      "Future generations"
+      "Only merchants"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 9
     },
     {
      "m": 1,
      "q": "10. What does protecting the past help communities do?",
      "o": [
-      "Understand the future better",
       "Forget history",
+      "Understand the future better",
       "Avoid learning"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 10
     }
    ],

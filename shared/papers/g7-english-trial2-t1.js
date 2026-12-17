@@ -127,11 +127,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 4,
      "q": "Where did the fourth speaker go?",
      "o": [
-      "the airport",
+      "the hospital",
       "the supermarket",
-      "the hospital"
+      "the airport"
      ],
-     "a": 2,
+     "a": 0,
      "e": "التسجيل: كان يؤلمه ضرسه، فأخذه أبوه ليرى الطبيب هناك → المستشفى."
     },
     {
@@ -243,11 +243,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 1,
      "q": "",
      "o": [
-      "supermarket",
+      "superpower",
       "supervisor",
-      "superpower"
+      "supermarket"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (1): supermarket."
     },
     {
@@ -255,11 +255,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 2,
      "q": "",
      "o": [
-      "different",
       "difficult",
+      "different",
       "delighted"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (2): difficult."
     },
     {
@@ -267,11 +267,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 3,
      "q": "",
      "o": [
-      "improve",
       "approve",
+      "improve",
       "remove"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (3): improve."
     },
     {
@@ -280,10 +280,10 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "q": "",
      "o": [
       "speaker",
-      "student",
-      "stranger"
+      "stranger",
+      "student"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (4): student."
     },
     {
@@ -291,11 +291,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 5,
      "q": "",
      "o": [
-      "careless",
       "carefully",
+      "careless",
       "careful"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (5): carefully."
     },
     {
@@ -303,11 +303,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 6,
      "q": "",
      "o": [
-      "whose",
       "which",
+      "whose",
       "who"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (6): whose."
     },
     {
@@ -316,10 +316,10 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "q": "",
      "o": [
       "much",
-      "many",
-      "few"
+      "few",
+      "many"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (7): many."
     },
     {
@@ -351,11 +351,11 @@ window.PAPERS["g7-english-trial2-t1"] = {
      "paperNumber": 10,
      "q": "",
      "o": [
-      "few",
+      "many",
       "little",
-      "many"
+      "few"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (10): few."
     }
    ]

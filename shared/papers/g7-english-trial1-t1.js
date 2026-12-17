@@ -256,11 +256,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 1,
      "q": "",
      "o": [
-      "gallery",
       "library",
+      "gallery",
       "laboratory"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (1): library."
     },
     {
@@ -269,10 +269,10 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "q": "",
      "o": [
       "different",
-      "delighted",
-      "delicious"
+      "delicious",
+      "delighted"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (2): delicious."
     },
     {
@@ -281,10 +281,10 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "q": "",
      "o": [
       "trouble",
-      "travel",
-      "tremble"
+      "tremble",
+      "travel"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (3): travel."
     },
     {
@@ -304,11 +304,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 5,
      "q": "",
      "o": [
-      "loudly",
       "lately",
+      "loudly",
       "lightly"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (5): loudly."
     },
     {
@@ -317,10 +317,10 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "q": "",
      "o": [
       "until",
-      "and",
-      "if"
+      "if",
+      "and"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (6): and."
     },
     {
@@ -328,11 +328,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 7,
      "q": "",
      "o": [
-      "and",
       "was",
+      "and",
       "were"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (7): was."
     },
     {
@@ -340,11 +340,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 8,
      "q": "",
      "o": [
-      "until",
       "and",
+      "until",
       "than"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (8): until."
     },
     {
@@ -352,11 +352,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 9,
      "q": "",
      "o": [
-      "if",
+      "because",
       "that",
-      "because"
+      "if"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (9): if."
     },
     {
@@ -364,11 +364,11 @@ window.PAPERS["g7-english-trial1-t1"] = {
      "paperNumber": 10,
      "q": "",
      "o": [
-      "and",
       "because",
+      "and",
       "until"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (10): because."
     }
    ]

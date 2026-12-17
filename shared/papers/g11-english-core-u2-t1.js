@@ -28,11 +28,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 1,
      "q": "1. What did many pupils find difficult?",
      "o": [
-      "Balancing study with rest",
+      "Choosing a sports uniform",
       "Finding a school bus",
-      "Choosing a sports uniform"
+      "Balancing study with rest"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 1
     },
     {
@@ -40,21 +40,21 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "q": "2. Who will lead the workshop?",
      "o": [
       "A visiting singer",
-      "A school counsellor",
-      "A travel guide"
+      "A travel guide",
+      "A school counsellor"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 2
     },
     {
      "m": 1,
      "q": "3. When does the main workshop start?",
      "o": [
-      "Tuesday at ten",
       "Thursday at eight",
+      "Tuesday at ten",
       "Friday at ten"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 3
     },
     {
@@ -196,11 +196,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 1,
      "q": "15. What new activity did the students propose?",
      "o": [
-      "An evening concert",
       "A lunchtime study club",
+      "An evening concert",
       "A sports tournament"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 15
     }
    ],
@@ -217,22 +217,22 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 0.5,
      "q": "16. Gap 1",
      "o": [
-      "independence",
       "isolation",
+      "independence",
       "ambition"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 16
     },
     {
      "m": 0.5,
      "q": "17. Gap 2",
      "o": [
-      "respect",
+      "revenge",
       "rumour",
-      "revenge"
+      "respect"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 17
     },
     {
@@ -250,22 +250,22 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 0.5,
      "q": "19. Gap 4",
      "o": [
-      "timetable",
       "souvenir",
+      "timetable",
       "catalogue"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 19
     },
     {
      "m": 0.5,
      "q": "20. Gap 5",
      "o": [
-      "support",
+      "silence",
       "suspicion",
-      "silence"
+      "support"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 20
     }
    ],
@@ -293,10 +293,10 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 0.5,
      "q": "22. Gap 2",
      "o": [
-      "went to sleep",
-      "was going to sleep"
+      "was going to sleep",
+      "went to sleep"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 22
     },
     {
@@ -313,10 +313,10 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 0.5,
      "q": "24. Gap 4",
      "o": [
-      "gave",
-      "has given"
+      "has given",
+      "gave"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 24
     },
     {
@@ -346,10 +346,10 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "o": [
       "innovation",
       "transport",
-      "adolescence",
-      "tourism"
+      "tourism",
+      "adolescence"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 26
     },
     {
@@ -368,12 +368,12 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 0.5,
      "q": "28. We ___ to the beach last weekend.",
      "o": [
-      "went",
+      "are going",
       "were going",
       "go",
-      "are going"
+      "went"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 28
     },
     {
@@ -381,11 +381,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "q": "29. I used to ___ football after school.",
      "o": [
       "plays",
-      "play",
+      "played",
       "playing",
-      "played"
+      "play"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 29
     },
     {
@@ -394,10 +394,10 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "o": [
       "historic",
       "wireless",
-      "supportive",
-      "faulty"
+      "faulty",
+      "supportive"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 30
     },
     {
@@ -416,12 +416,12 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 0.5,
      "q": "32. Which word is closest in meaning to 'anxious'?",
      "o": [
-      "worried",
+      "convenient",
       "relaxed",
       "ancient",
-      "convenient"
+      "worried"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 32
     },
     {
@@ -429,11 +429,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "q": "33. A disagreement between two people is an ___.",
      "o": [
       "attachment",
-      "argument",
+      "invention",
       "arrival",
-      "invention"
+      "argument"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 33
     },
     {
@@ -442,10 +442,10 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "o": [
       "study",
       "am studying",
-      "was studying",
-      "studied once"
+      "studied once",
+      "was studying"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 34
     },
     {
@@ -534,22 +534,22 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 1,
      "q": "41. What worries some parents and teachers about part-time jobs?",
      "o": [
-      "Shops are unsafe",
       "Work may damage school results",
+      "Shops are unsafe",
       "Teenagers earn too much"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 41
     },
     {
      "m": 1,
      "q": "42. What do teenagers learn from serving customers?",
      "o": [
-      "To be polite and arrive on time",
       "To write essays",
+      "To be polite and arrive on time",
       "To repair machines"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 42
     },
     {
@@ -567,11 +567,11 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 1,
      "q": "44. Why are exam years difficult for working students?",
      "o": [
-      "Shops close early",
       "Revision needs regular hours of quiet study",
+      "Shops close early",
       "Exams take place at weekends"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 44
     },
     {
@@ -579,32 +579,32 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "q": "45. What do most experts think matters most?",
      "o": [
       "The type of shop",
-      "The age of the employer",
-      "The number of hours worked"
+      "The number of hours worked",
+      "The age of the employer"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 45
     },
     {
      "m": 1,
      "q": "46. What can happen if a teenager works many hours every week?",
      "o": [
-      "Marks may fall",
+      "Homework disappears",
       "Wages rise",
-      "Homework disappears"
+      "Marks may fall"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 46
     },
     {
      "m": 1,
      "q": "47. What is the writer's opinion?",
      "o": [
-      "Teenagers should never work",
       "A short, sensible job can be valuable if education comes first",
+      "Teenagers should never work",
       "School is less important than money"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 47
     }
    ],
@@ -681,22 +681,22 @@ window.PAPERS["g11-english-core-u2-t1"] = {
      "m": 1,
      "q": "53. How did Omar feel after his parents said they would think about it?",
      "o": [
-      "Angry",
+      "Bored",
       "Excited",
-      "Bored"
+      "Angry"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 53
     },
     {
      "m": 1,
      "q": "54. What did Omar do differently the second time?",
      "o": [
-      "He asked his sister to speak for him",
+      "He wrote out a clear plan",
       "He refused to eat",
-      "He wrote out a clear plan"
+      "He asked his sister to speak for him"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 54
     },
     {

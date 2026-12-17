@@ -153,10 +153,10 @@ window.PAPERS["g5-english-u4-t1"] = {
      "q": "Who will receive the present?",
      "o": [
       "His cousin",
-      "His sister",
-      "His teacher"
+      "His teacher",
+      "His sister"
      ],
-     "a": 1,
+     "a": 2,
      "e": "المقابلة: «My sister. It is her birthday».",
      "paperNumber": 6
     },
@@ -164,11 +164,11 @@ window.PAPERS["g5-english-u4-t1"] = {
      "m": 1,
      "q": "How much has Ahmed saved?",
      "o": [
-      "Five rials",
+      "Eight rials",
       "Three rials",
-      "Eight rials"
+      "Five rials"
      ],
-     "a": 0,
+     "a": 2,
      "e": "المقابلة: «Five rials».",
      "paperNumber": 7
     },
@@ -177,10 +177,10 @@ window.PAPERS["g5-english-u4-t1"] = {
      "q": "Which shop will he visit?",
      "o": [
       "Bakery",
-      "Sports shop",
-      "Bookshop"
+      "Bookshop",
+      "Sports shop"
      ],
-     "a": 2,
+     "a": 1,
      "e": "المقابلة: «To the bookshop».",
      "paperNumber": 8
     },
@@ -189,10 +189,10 @@ window.PAPERS["g5-english-u4-t1"] = {
      "q": "How much is the book?",
      "o": [
       "Two rials",
-      "Three rials",
-      "Five rials"
+      "Five rials",
+      "Three rials"
      ],
-     "a": 1,
+     "a": 2,
      "e": "المقابلة: «Three rials».",
      "paperNumber": 9
     },
@@ -223,14 +223,14 @@ window.PAPERS["g5-english-u4-t1"] = {
      "m": 1,
      "q": "We buy medicine for a cough at the ______.",
      "o": [
-      "pharmacy",
+      "kiosk",
       "wallet",
       "purse",
-      "kiosk",
+      "pharmacy",
       "toy shop",
       "gift shop"
      ],
-     "a": 0,
+     "a": 3,
      "e": "شراء الدواء → pharmacy.",
      "paperNumber": 1
     },
@@ -239,13 +239,13 @@ window.PAPERS["g5-english-u4-t1"] = {
      "q": "Salim keeps his pocket money in his ______.",
      "o": [
       "pharmacy",
-      "wallet",
+      "toy shop",
       "purse",
       "kiosk",
-      "toy shop",
+      "wallet",
       "gift shop"
      ],
-     "a": 1,
+     "a": 4,
      "e": "محفظة النقود للولد → wallet.",
      "paperNumber": 2
     },
@@ -255,12 +255,12 @@ window.PAPERS["g5-english-u4-t1"] = {
      "o": [
       "pharmacy",
       "wallet",
-      "purse",
+      "gift shop",
       "kiosk",
       "toy shop",
-      "gift shop"
+      "purse"
      ],
-     "a": 2,
+     "a": 5,
      "e": "حافظة النقود الصغيرة → purse.",
      "paperNumber": 3
     },

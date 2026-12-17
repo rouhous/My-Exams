@@ -28,11 +28,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 1,
      "q": "1. What was the project?",
      "o": [
-      "heritage walking route",
+      "a shopping campaign",
       "a football tournament",
-      "a shopping campaign"
+      "heritage walking route"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 1
     },
     {
@@ -40,10 +40,10 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "2. Where did the team begin?",
      "o": [
       "At the airport",
-      "old souq",
-      "In a hospital"
+      "In a hospital",
+      "old souq"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 2
     },
     {
@@ -51,32 +51,32 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "3. When did they meet?",
      "o": [
       "Friday evening",
-      "Sunday midnight",
-      "Saturday morning"
+      "Saturday morning",
+      "Sunday midnight"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 3
     },
     {
      "m": 1,
      "q": "4. What item was used?",
      "o": [
-      "printed map",
+      "a football",
       "a suitcase",
-      "a football"
+      "printed map"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 4
     },
     {
      "m": 1,
      "q": "5. Who gave advice?",
      "o": [
-      "A singer",
       "a local guide",
+      "A singer",
       "A taxi driver"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 5
     },
     {
@@ -84,21 +84,21 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "6. Which problem was corrected?",
      "o": [
       "A lost passport",
-      "A broken bus",
-      "a wrong street name"
+      "a wrong street name",
+      "A broken bus"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 6
     },
     {
      "m": 1,
      "q": "7. What is the main lesson?",
      "o": [
-      "respectful tourism",
+      "Avoiding all teamwork",
       "Ignoring information",
-      "Avoiding all teamwork"
+      "respectful tourism"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 7
     }
    ],
@@ -217,22 +217,22 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "16. Gap 1",
      "o": [
-      "schedule",
       "landscape",
+      "schedule",
       "salary"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 16
     },
     {
      "m": 0.5,
      "q": "17. Gap 2",
      "o": [
-      "passport",
+      "postcard",
       "souvenir",
-      "postcard"
+      "passport"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 17
     },
     {
@@ -250,22 +250,22 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "19. Gap 4",
      "o": [
-      "break",
       "delay",
+      "break",
       "journal"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 19
     },
     {
      "m": 0.5,
      "q": "20. Gap 5",
      "o": [
-      "heritage",
+      "accent",
       "vehicle",
-      "accent"
+      "heritage"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 20
     }
    ],
@@ -293,10 +293,10 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "22. Gap 2",
      "o": [
-      "were staying",
-      "have stayed"
+      "have stayed",
+      "were staying"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 22
     },
     {
@@ -313,10 +313,10 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "24. Gap 4",
      "o": [
-      "must not",
-      "don't have to"
+      "don't have to",
+      "must not"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 24
     },
     {
@@ -356,12 +356,12 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "27. I think tourism ___ grow in Oman.",
      "o": [
-      "will",
+      "is",
       "was",
       "has",
-      "is"
+      "will"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 27
     },
     {
@@ -369,11 +369,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "28. We are ___ to visit Nizwa tomorrow.",
      "o": [
       "gone",
-      "going",
+      "goes",
       "went",
-      "goes"
+      "going"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 28
     },
     {
@@ -382,10 +382,10 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "o": [
       "travel every day",
       "travels",
-      "are travelling",
-      "travelled yesterday"
+      "travelled yesterday",
+      "are travelling"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 29
     },
     {
@@ -404,12 +404,12 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "31. A tourist guide can give visitors information about ___.",
      "o": [
-      "local attractions",
+      "email attachments",
       "mobile batteries",
       "school deadlines",
-      "email attachments"
+      "local attractions"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 31
     },
     {
@@ -417,11 +417,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "32. Which phrase makes a suggestion?",
      "o": [
       "The fort is old.",
-      "Why don't we visit the fort?",
+      "We visited the fort.",
       "Where did you visit it?",
-      "We visited the fort."
+      "Why don't we visit the fort?"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 32
     },
     {
@@ -430,10 +430,10 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "o": [
       "friendship",
       "device",
-      "destination",
-      "grammar rule"
+      "grammar rule",
+      "destination"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 33
     },
     {
@@ -452,12 +452,12 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 0.5,
      "q": "35. The word 'scenery' refers to ___.",
      "o": [
-      "natural views",
+      "online messages",
       "hotel staff",
       "travel documents",
-      "online messages"
+      "natural views"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 35
     }
    ]
@@ -556,22 +556,22 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 1,
      "q": "43. What can ticket money be used for?",
      "o": [
-      "Repairing forts and old markets",
+      "Paying for school trips",
       "Building new airports",
-      "Paying for school trips"
+      "Repairing forts and old markets"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 43
     },
     {
      "m": 1,
      "q": "44. What is one problem for residents in tourist towns?",
      "o": [
-      "There are no visitors in winter",
       "Prices and rents may rise",
+      "There are no visitors in winter",
       "Guides are very expensive"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 44
     },
     {
@@ -579,32 +579,32 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "45. How do wild animals suffer from tourism?",
      "o": [
       "They are fed too much",
-      "They are moved to the zoo",
-      "Noise and crowds frighten them"
+      "Noise and crowds frighten them",
+      "They are moved to the zoo"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 45
     },
     {
      "m": 1,
      "q": "46. What does the writer say about signs that say \"Forbidden\"?",
      "o": [
-      "Friendly explanations from guides work better",
+      "They should be written in English only",
       "They are the best solution",
-      "They should be written in English only"
+      "Friendly explanations from guides work better"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 46
     },
     {
      "m": 1,
      "q": "47. What is the writer's final opinion?",
      "o": [
-      "Tourism should be stopped",
       "Tourism is worth supporting if it is carefully managed",
+      "Tourism should be stopped",
       "Only rich visitors should be allowed"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 47
     }
    ],
@@ -670,11 +670,11 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "m": 1,
      "q": "52. Why was Hamad disappointed at the fort?",
      "o": [
-      "His camera battery was almost empty",
       "He lost his ticket",
+      "His camera battery was almost empty",
       "He missed the bus"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 52
     },
     {
@@ -682,32 +682,32 @@ window.PAPERS["g11-english-core-u3-t1"] = {
      "q": "53. What did Hamad do when Yusuf felt dizzy?",
      "o": [
       "He ignored the problem",
-      "He gave him water and called the teacher",
-      "He sent him back to the bus alone"
+      "He sent him back to the bus alone",
+      "He gave him water and called the teacher"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 53
     },
     {
      "m": 1,
      "q": "54. Why did the group have less time in the market?",
      "o": [
-      "The market was closed",
+      "Helping Yusuf caused a delay",
       "The guide was late",
-      "Helping Yusuf caused a delay"
+      "The market was closed"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 54
     },
     {
      "m": 1,
      "q": "55. What did Mr Said suggest at the end?",
      "o": [
-      "Using the photograph on the magazine cover",
       "Visiting the fort again next week",
+      "Using the photograph on the magazine cover",
       "Buying a new camera"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 55
     }
    ],

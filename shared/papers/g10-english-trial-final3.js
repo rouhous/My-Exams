@@ -30,22 +30,22 @@ window.PAPERS["g10-english-trial-final3"] = {
      "m": 1,
      "q": "1. Salim started the podcast because his ____________ suggested it.",
      "o": [
-      "teacher",
+      "neighbour",
       "brother",
-      "neighbour"
+      "teacher"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 1
     },
     {
      "m": 1,
      "q": "2. The first episode of the podcast was about ____________.",
      "o": [
-      "online safety",
+      "school sports",
       "exam dates",
-      "school sports"
+      "online safety"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 2
     },
     {
@@ -74,22 +74,22 @@ window.PAPERS["g10-english-trial-final3"] = {
      "m": 1,
      "q": "5. About ____________ people listen to the podcast each week.",
      "o": [
-      "80",
       "300",
+      "80",
       "900"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 5
     },
     {
      "m": 1,
      "q": "6. Most listeners hear the podcast on their ____________.",
      "o": [
-      "phones",
       "radios",
+      "phones",
       "school computers"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 6
     },
     {
@@ -97,10 +97,10 @@ window.PAPERS["g10-english-trial-final3"] = {
      "q": "7. Next week, Aisha will interview a ____________.",
      "o": [
       "footballer",
-      "journalist",
-      "musician"
+      "musician",
+      "journalist"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 7
     }
    ],
@@ -218,11 +218,11 @@ window.PAPERS["g10-english-trial-final3"] = {
      "q": "16. Gap 1",
      "o": [
       "delete",
-      "record",
+      "sleep",
       "invent",
-      "sleep"
+      "record"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 16
     },
     {
@@ -231,22 +231,22 @@ window.PAPERS["g10-english-trial-final3"] = {
      "o": [
       "drop",
       "waste",
-      "repair",
-      "shout"
+      "shout",
+      "repair"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 17
     },
     {
      "m": 1,
      "q": "18. Gap 3",
      "o": [
-      "proud",
+      "hungry",
       "afraid",
       "tired",
-      "hungry"
+      "proud"
      ],
-     "a": 0,
+     "a": 3,
      "paperNumber": 18
     },
     {
@@ -254,11 +254,11 @@ window.PAPERS["g10-english-trial-final3"] = {
      "q": "19. Gap 4",
      "o": [
       "machine",
-      "habit",
+      "island",
       "accident",
-      "island"
+      "habit"
      ],
-     "a": 1,
+     "a": 3,
      "paperNumber": 19
     },
     {
@@ -267,10 +267,10 @@ window.PAPERS["g10-english-trial-final3"] = {
      "o": [
       "noise",
       "smoke",
-      "shade",
-      "music"
+      "music",
+      "shade"
      ],
-     "a": 2,
+     "a": 3,
      "paperNumber": 20
     }
    ],
@@ -318,20 +318,20 @@ window.PAPERS["g10-english-trial-final3"] = {
      "m": 1,
      "q": "24. Gap 4",
      "o": [
-      "more efficient",
-      "most efficient"
+      "most efficient",
+      "more efficient"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 24
     },
     {
      "m": 1,
      "q": "25. Gap 5",
      "o": [
-      "Although",
-      "Because"
+      "Because",
+      "Although"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 25
     }
    ],
@@ -382,22 +382,22 @@ window.PAPERS["g10-english-trial-final3"] = {
      "m": 1,
      "q": "29. ____________ students applied for the club.",
      "o": [
-      "Fifteen",
       "Forty",
+      "Fifteen",
       "Sixty"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 29
     },
     {
      "m": 1,
      "q": "30. Salma's first bowl ____________ on the wheel.",
      "o": [
-      "collapsed",
       "broke the wheel",
+      "collapsed",
       "flew away"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 30
     },
     {

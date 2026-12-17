@@ -30,11 +30,11 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "m": 1,
           "q": "1. What is the project's main topic?",
           "o": [
-            "safer school travel and public transport",
+            "a music competition",
             "a football championship",
-            "a music competition"
+            "safer school travel and public transport"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 1
         },
         {
@@ -42,10 +42,10 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "q": "2. Where did students meet visitors?",
           "o": [
             "At a shopping mall",
-            "transport information centre",
-            "At the airport runway"
+            "At the airport runway",
+            "transport information centre"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 2
         },
         {
@@ -53,32 +53,32 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "q": "3. When did the training session take place?",
           "o": [
             "Saturday midnight",
-            "Sunday evening",
-            "Tuesday morning"
+            "Tuesday morning",
+            "Sunday evening"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 3
         },
         {
           "m": 1,
           "q": "4. What document helped with preparation?",
           "o": [
-            "route timetable",
+            "an examination certificate",
             "a sports ticket",
-            "an examination certificate"
+            "route timetable"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 4
         },
         {
           "m": 1,
           "q": "5. Who provided professional advice?",
           "o": [
-            "A famous singer",
             "transport coordinator",
+            "A famous singer",
             "A football manager"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 5
         },
         {
@@ -86,21 +86,21 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "q": "6. Which problem required correction?",
           "o": [
             "A missing uniform",
-            "A broken television",
-            "a changed bus departure time"
+            "a changed bus departure time",
+            "A broken television"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 6
         },
         {
           "m": 1,
           "q": "7. What did the team value most?",
           "o": [
-            "reliable travel information",
+            "Making unsupported guesses",
             "Ignoring feedback",
-            "Making unsupported guesses"
+            "reliable travel information"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 7
         }
       ],
@@ -219,22 +219,22 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "m": 1,
           "q": "16. Gap 1",
           "o": [
-            "departure",
             "decoration",
+            "departure",
             "description"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 16
         },
         {
           "m": 1,
           "q": "17. Gap 2",
           "o": [
-            "announcements",
+            "arguments",
             "accommodations",
-            "arguments"
+            "announcements"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 17
         },
         {
@@ -252,22 +252,22 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "m": 1,
           "q": "19. Gap 4",
           "o": [
-            "safety",
             "salary",
+            "safety",
             "silence"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 19
         },
         {
           "m": 1,
           "q": "20. Gap 5",
           "o": [
-            "fare",
+            "fame",
             "farm",
-            "fame"
+            "fare"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 20
         }
       ],
@@ -295,10 +295,10 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "m": 1,
           "q": "22. Gap 2",
           "o": [
-            "Has",
-            "Is"
+            "Is",
+            "Has"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 22
         },
         {
@@ -315,10 +315,10 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "m": 1,
           "q": "24. Gap 4",
           "o": [
-            "would be taken",
-            "would take"
+            "would take",
+            "would be taken"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 24
         },
         {
@@ -510,11 +510,11 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "m": 1,
           "q": "40. What is the writer's final opinion?",
           "o": [
-            "Cities need several solutions, including safe walking and cycling",
             "Buses are the only answer",
+            "Cities need several solutions, including safe walking and cycling",
             "Cars should be forbidden"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 40
         }
       ],
@@ -605,43 +605,43 @@ window.PAPERS["g12-english-trial-core-u4"] = {
           "q": "47. Why could Mrs Amna not understand her ticket?",
           "o": [
             "She had lost it",
-            "She could not read the small print",
-            "It was in another language"
+            "It was in another language",
+            "She could not read the small print"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 47
         },
         {
           "m": 1,
           "q": "48. Why did Mrs Amna often take the bus?",
           "o": [
-            "It was cheaper than a taxi",
+            "She liked watching the desert change colour",
             "She did not have a passport",
-            "She liked watching the desert change colour"
+            "It was cheaper than a taxi"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 48
         },
         {
           "m": 1,
           "q": "49. What did Sara promise at the end?",
           "o": [
-            "To write to Mrs Amna on her birthday",
             "To take the train next time",
+            "To write to Mrs Amna on her birthday",
             "To visit the station again"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 49
         },
         {
           "m": 1,
           "q": "50. How did Sara feel about the delay at the end of the story?",
           "o": [
-            "It had not spoiled her trip",
+            "She wanted to go home",
             "It had ruined her holiday",
-            "She wanted to go home"
+            "It had not spoiled her trip"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 50
         }
       ],

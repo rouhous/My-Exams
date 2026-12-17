@@ -88,11 +88,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 1,
      "q": "How will the class travel to Nizwa?",
      "o": [
-      "by plane",
+      "by school bus",
       "by train",
-      "by school bus"
+      "by plane"
      ],
-     "a": 2,
+     "a": 0,
      "e": "النص الأول: «We will travel together on a school bus and return in the evening»."
     },
     {
@@ -100,11 +100,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 2,
      "q": "What will the group visit first in the town?",
      "o": [
-      "the old fort",
       "the beach",
+      "the old fort",
       "the library"
      ],
-     "a": 0,
+     "a": 1,
      "e": "النص الثاني: «our first stop will be the old fort»."
     },
     {
@@ -113,10 +113,10 @@ window.PAPERS["g7-english-u3-t1"] = {
      "q": "Which item did Sara leave at home?",
      "o": [
       "her camera",
-      "her football",
-      "her hat"
+      "her hat",
+      "her football"
      ],
-     "a": 1,
+     "a": 2,
      "e": "النص الثالث: «She left her football at home but remembered her camera»."
     },
     {
@@ -124,11 +124,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 4,
      "q": "What weather is expected after lunch?",
      "o": [
-      "heavy rain",
       "strong winds",
+      "heavy rain",
       "snow"
      ],
-     "a": 1,
+     "a": 0,
      "e": "النص الرابع: «Strong winds are expected after lunch»."
     },
     {
@@ -136,11 +136,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 5,
      "q": "How will the visitors reach the small island?",
      "o": [
-      "by boat",
       "by train",
+      "by boat",
       "by bus"
      ],
-     "a": 0,
+     "a": 1,
      "e": "النص الخامس: «they will board a small boat and travel with a local guide»."
     }
    ],
@@ -233,10 +233,10 @@ window.PAPERS["g7-english-u3-t1"] = {
      "q": "",
      "o": [
       "festival",
-      "forecast",
-      "folder"
+      "folder",
+      "forecast"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (1): forecast."
     },
     {
@@ -244,11 +244,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 2,
      "q": "",
      "o": [
-      "fort",
+      "harbour",
       "market",
-      "harbour"
+      "fort"
      ],
-     "a": 2,
+     "a": 0,
      "e": "الفراغ (2): harbour."
     },
     {
@@ -256,11 +256,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 3,
      "q": "",
      "o": [
-      "route",
       "root",
+      "route",
       "rate"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (3): route."
     },
     {
@@ -269,10 +269,10 @@ window.PAPERS["g7-english-u3-t1"] = {
      "q": "",
      "o": [
       "couch",
-      "coach",
-      "catch"
+      "catch",
+      "coach"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (4): coach."
     },
     {
@@ -280,11 +280,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 5,
      "q": "",
      "o": [
-      "passport",
+      "postcard",
       "packet",
-      "postcard"
+      "passport"
      ],
-     "a": 2,
+     "a": 0,
      "e": "الفراغ (5): postcard."
     },
     {
@@ -292,11 +292,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 6,
      "q": "",
      "o": [
-      "leaves",
       "leave",
+      "leaves",
       "leaving"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (6): leaves."
     },
     {
@@ -316,11 +316,11 @@ window.PAPERS["g7-english-u3-t1"] = {
      "paperNumber": 8,
      "q": "",
      "o": [
-      "is",
       "are",
+      "is",
       "am"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (8): are."
     },
     {

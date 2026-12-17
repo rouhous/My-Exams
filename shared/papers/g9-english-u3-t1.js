@@ -122,11 +122,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 6,
      "q": "What is the science club’s device designed to do?",
      "o": [
-      "Check how much exercise people get",
       "Remind older people to drink water",
+      "Check how much exercise people get",
       "Measure the temperature of a drink"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الإجابة الصحيحة: Remind older people to drink water."
     },
     {
@@ -134,11 +134,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 7,
      "q": "How does the device tell someone it is time to drink?",
      "o": [
-      "A timer switches on a light and a sound",
       "A phone sends a written reminder",
+      "A timer switches on a light and a sound",
       "A sensor shakes the water bottle"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الإجابة الصحيحة: A timer switches on a light and a sound."
     },
     {
@@ -158,11 +158,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 9,
      "q": "What problem did the first version have?",
      "o": [
-      "The light stayed on all day",
+      "The sound was too quiet",
       "It was too difficult to carry",
-      "The sound was too quiet"
+      "The light stayed on all day"
      ],
-     "a": 2,
+     "a": 0,
      "e": "الإجابة الصحيحة: The sound was too quiet."
     },
     {
@@ -170,11 +170,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 10,
      "q": "What does Noura recommend before designing technology for families?",
      "o": [
-      "Ask people about their needs and test ideas carefully",
       "Add more features before talking to anyone",
+      "Ask people about their needs and test ideas carefully",
       "Let the device make all the decisions"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الإجابة الصحيحة: Ask people about their needs and test ideas carefully."
     }
    ]
@@ -193,11 +193,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 1,
      "q": "",
      "o": [
-      "are going to hold",
+      "is hold",
       "held yesterday",
-      "is hold"
+      "are going to hold"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (1): are going to hold."
     },
     {
@@ -205,11 +205,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 2,
      "q": "",
      "o": [
-      "met last week",
       "are meeting",
+      "met last week",
       "meet yesterday"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (2): are meeting."
     },
     {
@@ -218,10 +218,10 @@ window.PAPERS["g9-english-u3-t1"] = {
      "q": "",
      "o": [
       "is started",
-      "starting yesterday",
-      "starts"
+      "starts",
+      "starting yesterday"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (3): starts."
     },
     {
@@ -229,11 +229,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 4,
      "q": "",
      "o": [
-      "will",
+      "were",
       "would have",
-      "were"
+      "will"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (4): will."
     },
     {
@@ -241,11 +241,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 5,
      "q": "",
      "o": [
-      "going to",
       "is going to",
+      "going to",
       "is going"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (5): is going to."
     },
     {
@@ -254,10 +254,10 @@ window.PAPERS["g9-english-u3-t1"] = {
      "q": "",
      "o": [
       "checking",
-      "checked yesterday",
-      "will check"
+      "will check",
+      "checked yesterday"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (6): will check."
     },
     {
@@ -265,11 +265,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 7,
      "q": "",
      "o": [
-      "design",
+      "designed",
       "designing",
-      "designed"
+      "design"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (7): design."
     },
     {
@@ -277,11 +277,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 8,
      "q": "",
      "o": [
-      "improving",
       "improve",
+      "improving",
       "improved"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (8): improve."
     },
     {
@@ -290,10 +290,10 @@ window.PAPERS["g9-english-u3-t1"] = {
      "q": "",
      "o": [
       "turning",
-      "turned",
-      "turn"
+      "turn",
+      "turned"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (9): turn."
     },
     {
@@ -301,11 +301,11 @@ window.PAPERS["g9-english-u3-t1"] = {
      "paperNumber": 10,
      "q": "",
      "o": [
-      "look",
+      "looked",
       "looking",
-      "looked"
+      "look"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (10): look."
     }
    ]

@@ -153,10 +153,10 @@ window.PAPERS["g5-english-u3-t1"] = {
      "q": "What will the class make?",
      "o": [
       "A bus model",
-      "A model solar system",
-      "A painting of the sea"
+      "A painting of the sea",
+      "A model solar system"
      ],
-     "a": 1,
+     "a": 2,
      "e": "المقابلة: «A large model of the solar system».",
      "paperNumber": 6
     },
@@ -164,11 +164,11 @@ window.PAPERS["g5-english-u3-t1"] = {
      "m": 1,
      "q": "How many planets will be shown?",
      "o": [
-      "Eight",
+      "Ten",
       "Seven",
-      "Ten"
+      "Eight"
      ],
-     "a": 0,
+     "a": 2,
      "e": "المقابلة: «Eight planets».",
      "paperNumber": 7
     },
@@ -177,10 +177,10 @@ window.PAPERS["g5-english-u3-t1"] = {
      "q": "Where do we live?",
      "o": [
       "Mars",
-      "Venus",
-      "Earth"
+      "Earth",
+      "Venus"
      ],
-     "a": 2,
+     "a": 1,
      "e": "المقابلة: «Earth».",
      "paperNumber": 8
     },
@@ -189,10 +189,10 @@ window.PAPERS["g5-english-u3-t1"] = {
      "q": "What will they use to see the Moon?",
      "o": [
       "A camera",
-      "A telescope",
-      "A clock"
+      "A clock",
+      "A telescope"
      ],
-     "a": 1,
+     "a": 2,
      "e": "المقابلة: «A telescope on the school roof».",
      "paperNumber": 9
     },
@@ -225,12 +225,12 @@ window.PAPERS["g5-english-u3-t1"] = {
      "o": [
       "telescope",
       "rocket",
-      "spacesuit",
       "satellite",
+      "spacesuit",
       "comet",
       "planet"
      ],
-     "a": 2,
+     "a": 3,
      "e": "البدلة الفضائية → spacesuit.",
      "paperNumber": 1
     },
@@ -238,14 +238,14 @@ window.PAPERS["g5-english-u3-t1"] = {
      "m": 1,
      "q": "We look at the Moon and the stars with my uncle's ______.",
      "o": [
-      "telescope",
+      "comet",
       "rocket",
       "spacesuit",
       "satellite",
-      "comet",
+      "telescope",
       "planet"
      ],
-     "a": 0,
+     "a": 4,
      "e": "النظر إلى النجوم → telescope.",
      "paperNumber": 2
     },
@@ -256,11 +256,11 @@ window.PAPERS["g5-english-u3-t1"] = {
       "telescope",
       "rocket",
       "spacesuit",
-      "satellite",
+      "planet",
       "comet",
-      "planet"
+      "satellite"
      ],
-     "a": 3,
+     "a": 5,
      "e": "القمر الصناعي → satellite.",
      "paperNumber": 3
     },
@@ -269,13 +269,13 @@ window.PAPERS["g5-english-u3-t1"] = {
      "q": "The ______ flew into space on Thursday.",
      "o": [
       "telescope",
-      "rocket",
-      "spacesuit",
       "satellite",
+      "spacesuit",
+      "rocket",
       "comet",
       "planet"
      ],
-     "a": 1,
+     "a": 3,
      "e": "الصاروخ → rocket.",
      "paperNumber": 4
     },

@@ -88,11 +88,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 1,
      "q": "When is the school music show?",
      "o": [
-      "next Monday",
       "next Friday",
+      "next Monday",
       "next month"
      ],
-     "a": 1,
+     "a": 0,
      "e": "النص الأول: «Our school is organising a music show next Friday» → الجمعة القادمة."
     },
     {
@@ -101,10 +101,10 @@ window.PAPERS["g7-english-u1-t1"] = {
      "q": "What will the speaker play on stage?",
      "o": [
       "the guitar",
-      "the piano",
-      "the drum"
+      "the drum",
+      "the piano"
      ],
-     "a": 2,
+     "a": 1,
      "e": "النص الأول: «I have joined the percussion group, so I will play the drum on stage»."
     },
     {
@@ -112,11 +112,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 3,
      "q": "What did the stage manager ask someone to collect?",
      "o": [
-      "the microphone",
+      "the camera",
       "the scripts",
-      "the camera"
+      "the microphone"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص الثاني: «the microphone was still in the classroom, so she asked someone to collect it»."
     },
     {
@@ -124,11 +124,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 4,
      "q": "Who showed the speaker how to play a few chords?",
      "o": [
-      "a music teacher",
       "a cousin",
+      "a music teacher",
       "a neighbour"
      ],
-     "a": 1,
+     "a": 0,
      "e": "النص الرابع: «My cousin showed me how to play a few chords»."
     },
     {
@@ -137,10 +137,10 @@ window.PAPERS["g7-english-u1-t1"] = {
      "q": "How will the class travel to the music festival?",
      "o": [
       "by train",
-      "by plane",
-      "by bus"
+      "by bus",
+      "by plane"
      ],
-     "a": 2,
+     "a": 1,
      "e": "النص الخامس: «the school had already booked a bus for everyone to travel together»."
     }
    ],
@@ -232,11 +232,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 1,
      "q": "",
      "o": [
-      "director",
+      "destination",
       "passenger",
-      "destination"
+      "director"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (1): director = مخرج العرض."
     },
     {
@@ -268,11 +268,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 4,
      "q": "",
      "o": [
-      "rehearsal",
+      "festival",
       "journey",
-      "festival"
+      "rehearsal"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (4): rehearsal = بروفة."
     },
     {
@@ -292,11 +292,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 6,
      "q": "",
      "o": [
-      "have practised",
       "has practised",
+      "have practised",
       "practised"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (6): the students → have practised (المضارع التام)."
     },
     {
@@ -305,10 +305,10 @@ window.PAPERS["g7-english-u1-t1"] = {
      "q": "",
      "o": [
       "have",
-      "has",
-      "had"
+      "had",
+      "has"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (7): my sister (مفرد) → has never performed."
     },
     {
@@ -316,11 +316,11 @@ window.PAPERS["g7-english-u1-t1"] = {
      "paperNumber": 8,
      "q": "",
      "o": [
-      "perform",
       "are performing",
+      "perform",
       "performed"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (8): ترتيب مستقبلي مؤكد → are performing."
     },
     {

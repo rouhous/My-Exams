@@ -110,11 +110,11 @@ window.PAPERS["g9-english-trial-f"] = {
           "m": 1,
           "q": "6. Where was the first episode recorded?",
           "o": [
-            "the library",
+            "the old science classroom",
             "the sports hall",
-            "the old science classroom"
+            "the library"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 6
         },
         {
@@ -122,10 +122,10 @@ window.PAPERS["g9-english-trial-f"] = {
           "q": "7. When did the team start?",
           "o": [
             "September",
-            "January",
-            "October"
+            "October",
+            "January"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 7
         },
         {
@@ -154,11 +154,11 @@ window.PAPERS["g9-english-trial-f"] = {
           "m": 1,
           "q": "10. What skill did they learn?",
           "o": [
-            "checking facts",
             "painting walls",
+            "checking facts",
             "playing football"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 10
         }
       ],
@@ -177,10 +177,10 @@ window.PAPERS["g9-english-trial-f"] = {
           "o": [
             "starting",
             "starts",
-            "started",
-            "start"
+            "start",
+            "started"
           ],
-          "a": 2,
+          "a": 3,
           "paperNumber": 1
         },
         {
@@ -188,35 +188,35 @@ window.PAPERS["g9-english-trial-f"] = {
           "q": "",
           "o": [
             "examines",
-            "were examining",
             "examine",
+            "were examining",
             "have examined"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 2
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "discovered",
+            "discover",
             "discovers",
             "discovering",
-            "discover"
+            "discovered"
           ],
-          "a": 0,
+          "a": 3,
           "paperNumber": 3
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "works",
+            "worked",
             "working",
             "work",
-            "worked"
+            "works"
           ],
-          "a": 3,
+          "a": 0,
           "paperNumber": 4
         },
         {
@@ -224,11 +224,11 @@ window.PAPERS["g9-english-trial-f"] = {
           "q": "",
           "o": [
             "asking",
-            "asks",
             "asked",
+            "asks",
             "ask"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 5
         },
         {
@@ -236,35 +236,35 @@ window.PAPERS["g9-english-trial-f"] = {
           "q": "",
           "o": [
             "recorded",
-            "was recording",
             "record",
+            "was recording",
             "records"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 6
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "edited",
+            "edits",
             "editing",
             "edit",
-            "edits"
+            "edited"
           ],
-          "a": 0,
+          "a": 3,
           "paperNumber": 7
         },
         {
           "m": 1,
           "q": "",
           "o": [
-            "checking",
+            "checked",
             "checks",
             "check",
-            "checked"
+            "checking"
           ],
-          "a": 3,
+          "a": 0,
           "paperNumber": 8
         },
         {
@@ -272,11 +272,11 @@ window.PAPERS["g9-english-trial-f"] = {
           "q": "",
           "o": [
             "bring",
-            "bringing",
             "brought",
+            "bringing",
             "brings"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 9
         },
         {
@@ -284,11 +284,11 @@ window.PAPERS["g9-english-trial-f"] = {
           "q": "",
           "o": [
             "builds",
-            "build",
             "built",
+            "build",
             "building"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 10
         }
       ],

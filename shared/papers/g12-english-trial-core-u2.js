@@ -30,11 +30,11 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "1. Which subject does Sara hope to study?",
           "o": [
-            "Engineering",
+            "History",
             "Medicine",
-            "History"
+            "Engineering"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 1
         },
         {
@@ -42,10 +42,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "2. Where should Sara check entry requirements?",
           "o": [
             "Social media rumours",
-            "Official course pages",
-            "Old advertisements"
+            "Old advertisements",
+            "Official course pages"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 2
         },
         {
@@ -53,32 +53,32 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "3. What might university courses include?",
           "o": [
             "Only online games",
-            "No practical work",
-            "Laboratories and projects"
+            "Laboratories and projects",
+            "No practical work"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 3
         },
         {
           "m": 1,
           "q": "4. What does the counsellor say independence includes?",
           "o": [
-            "Asking for appropriate help",
+            "Avoiding responsibility",
             "Refusing advice",
-            "Avoiding responsibility"
+            "Asking for appropriate help"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 4
         },
         {
           "m": 1,
           "q": "5. What could help Sara experience a university campus?",
           "o": [
-            "A school concert",
             "An open day",
+            "A school concert",
             "A sports competition"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 5
         },
         {
@@ -86,21 +86,21 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "6. Which costs should Sara consider?",
           "o": [
             "Only the price of books",
-            "Only tuition fees",
-            "Accommodation and transport"
+            "Accommodation and transport",
+            "Only tuition fees"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 6
         },
         {
           "m": 1,
           "q": "7. What does Sara plan to prepare?",
           "o": [
-            "A comparison table",
+            "A television interview",
             "A travel advertisement",
-            "A television interview"
+            "A comparison table"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 7
         }
       ],
@@ -165,22 +165,22 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "12. What did the lecturer say students need for independent study?",
           "o": [
-            "A private car",
             "Good planning",
+            "A private car",
             "No teamwork"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 12
         },
         {
           "m": 1,
           "q": "13. What did the librarian demonstrate?",
           "o": [
-            "How to find reliable sources",
             "How to purchase tickets",
+            "How to find reliable sources",
             "How to avoid assignments"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 13
         },
         {
@@ -198,11 +198,11 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "15. What does Hamed plan to prepare before applying?",
           "o": [
-            "A sports programme",
             "A realistic budget",
+            "A sports programme",
             "An advertising campaign"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 15
         }
       ],
@@ -219,22 +219,22 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "16. Gap 1",
           "o": [
-            "research",
             "revenge",
+            "research",
             "reaction"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 16
         },
         {
           "m": 1,
           "q": "17. Gap 2",
           "o": [
-            "requirements",
+            "reductions",
             "refreshments",
-            "reductions"
+            "requirements"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 17
         },
         {
@@ -252,22 +252,22 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "19. Gap 4",
           "o": [
-            "assignments",
             "ornaments",
+            "assignments",
             "ingredients"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 19
         },
         {
           "m": 1,
           "q": "20. Gap 5",
           "o": [
-            "adviser",
+            "adventurer",
             "advertiser",
-            "adventurer"
+            "adviser"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 20
         }
       ],
@@ -295,10 +295,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "22. Gap 2",
           "o": [
-            "Have",
-            "Did"
+            "Did",
+            "Have"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 22
         },
         {
@@ -315,10 +315,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "24. Gap 4",
           "o": [
-            "should",
-            "ought"
+            "ought",
+            "should"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 24
         },
         {
@@ -433,22 +433,22 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "33. What does Salim say about his first month?",
           "o": [
-            "It has been boring",
             "It has been busy but good",
+            "It has been boring",
             "It has been very easy"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 33
         },
         {
           "m": 1,
           "q": "34. What does Salim do now with the empty hours on Mondays?",
           "o": [
-            "He studies in the library",
             "He sleeps in his room",
+            "He studies in the library",
             "He goes home"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 34
         },
         {
@@ -466,11 +466,11 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "m": 1,
           "q": "36. What does Mariam's father think she should study?",
           "o": [
-            "Biology",
             "Engineering",
+            "Biology",
             "Art"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 36
         },
         {
@@ -478,32 +478,32 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "37. Why did the open day make Mariam feel better?",
           "o": [
             "She met her future roommate",
-            "She won a prize",
-            "She learned that students can change course"
+            "She learned that students can change course",
+            "She won a prize"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 37
         },
         {
           "m": 1,
           "q": "38. What happened to the boy in Salim's group?",
           "o": [
-            "He changed from engineering to computer science",
+            "He failed an exam",
             "He left university",
-            "He failed an exam"
+            "He changed from engineering to computer science"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 38
         },
         {
           "m": 1,
           "q": "39. How does Salim keep control of his money?",
           "o": [
-            "He asks his parents",
             "He writes down what he spends and adds it up on Fridays",
+            "He asks his parents",
             "He uses only cash"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 39
         },
         {
@@ -511,10 +511,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "40. Why does Salim recommend joining a club?",
           "o": [
             "It is free",
-            "It helps with exams",
-            "It makes university feel smaller and friendlier"
+            "It makes university feel smaller and friendlier",
+            "It helps with exams"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 40
         }
       ],
@@ -605,10 +605,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "47. What is the main idea of the text?",
           "o": [
             "University is easier than school",
-            "Students face several surprises when they start university",
-            "Students should not leave home"
+            "Students should not leave home",
+            "Students face several surprises when they start university"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 47
         },
         {
@@ -627,10 +627,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "49. What happens to students who join an activity?",
           "o": [
             "They fail exams",
-            "They stay in their rooms",
-            "They usually feel at home sooner"
+            "They usually feel at home sooner",
+            "They stay in their rooms"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 49
         },
         {
@@ -638,10 +638,10 @@ window.PAPERS["g12-english-trial-core-u2"] = {
           "q": "50. How does the writer describe asking for advice?",
           "o": [
             "A waste of time",
-            "A sign of good sense",
-            "Embarrassing"
+            "Embarrassing",
+            "A sign of good sense"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 50
         }
       ],

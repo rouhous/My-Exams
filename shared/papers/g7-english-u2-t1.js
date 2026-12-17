@@ -112,11 +112,11 @@ window.PAPERS["g7-english-u2-t1"] = {
      "paperNumber": 3,
      "q": "Where did the ranger release the young bird?",
      "o": [
-      "near the forest",
+      "in the garden",
       "at the visitor centre",
-      "in the garden"
+      "near the forest"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص الثالث: «the ranger released it near the forest»."
     },
     {
@@ -124,11 +124,11 @@ window.PAPERS["g7-english-u2-t1"] = {
      "paperNumber": 4,
      "q": "Why did the animals disappear during the school visit?",
      "o": [
-      "because of loud music",
       "because heavy rain began",
+      "because of loud music",
       "because the students shouted"
      ],
-     "a": 1,
+     "a": 0,
      "e": "النص الرابع: «Suddenly, heavy rain began, so the animals disappeared under rocks and plants»."
     },
     {
@@ -233,10 +233,10 @@ window.PAPERS["g7-english-u2-t1"] = {
      "q": "",
      "o": [
       "market",
-      "reserve",
-      "harbour"
+      "harbour",
+      "reserve"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (1): reserve."
     },
     {
@@ -244,11 +244,11 @@ window.PAPERS["g7-english-u2-t1"] = {
      "paperNumber": 2,
      "q": "",
      "o": [
-      "passenger",
+      "ranger",
       "director",
-      "ranger"
+      "passenger"
      ],
-     "a": 2,
+     "a": 0,
      "e": "الفراغ (2): ranger."
     },
     {
@@ -256,11 +256,11 @@ window.PAPERS["g7-english-u2-t1"] = {
      "paperNumber": 3,
      "q": "",
      "o": [
-      "habitat",
       "holiday",
+      "habitat",
       "harvest"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الفراغ (3): habitat."
     },
     {
@@ -280,11 +280,11 @@ window.PAPERS["g7-english-u2-t1"] = {
      "paperNumber": 5,
      "q": "",
      "o": [
-      "fins",
       "wings",
+      "fins",
       "shells"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (5): wings."
     },
     {
@@ -305,10 +305,10 @@ window.PAPERS["g7-english-u2-t1"] = {
      "q": "",
      "o": [
       "keeps",
-      "keep",
-      "kept"
+      "kept",
+      "keep"
      ],
-     "a": 1,
+     "a": 2,
      "e": "الفراغ (7): keep."
     },
     {

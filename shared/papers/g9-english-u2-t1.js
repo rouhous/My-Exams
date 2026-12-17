@@ -193,11 +193,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 1,
      "q": "",
      "o": [
-      "made",
+      "were making tomorrow",
       "make",
-      "were making tomorrow"
+      "made"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (1): made."
     },
     {
@@ -205,11 +205,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 2,
      "q": "",
      "o": [
-      "interview",
       "were interviewing",
+      "interview",
       "are interviewing"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (2): were interviewing."
     },
     {
@@ -218,10 +218,10 @@ window.PAPERS["g9-english-u2-t1"] = {
      "q": "",
      "o": [
       "notices",
-      "was noticing now",
-      "noticed"
+      "noticed",
+      "was noticing now"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (3): noticed."
     },
     {
@@ -229,11 +229,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 4,
      "q": "",
      "o": [
-      "to",
+      "at",
       "for",
-      "at"
+      "to"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (4): to."
     },
     {
@@ -241,11 +241,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 5,
      "q": "",
      "o": [
-      "talked",
       "talking",
+      "talked",
       "talk"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (5): talking."
     },
     {
@@ -254,10 +254,10 @@ window.PAPERS["g9-english-u2-t1"] = {
      "q": "",
      "o": [
       "stops",
-      "is stopping",
-      "stopped"
+      "stopped",
+      "is stopping"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (6): stopped."
     },
     {
@@ -265,11 +265,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 7,
      "q": "",
      "o": [
-      "repeated",
+      "repeating",
       "repeat",
-      "repeating"
+      "repeated"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (7): repeated."
     },
     {
@@ -277,11 +277,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 8,
      "q": "",
      "o": [
-      "at",
       "to",
+      "at",
       "about"
      ],
-     "a": 1,
+     "a": 0,
      "e": "الفراغ (8): to."
     },
     {
@@ -290,10 +290,10 @@ window.PAPERS["g9-english-u2-t1"] = {
      "q": "",
      "o": [
       "in",
-      "on",
-      "to"
+      "to",
+      "on"
      ],
-     "a": 2,
+     "a": 1,
      "e": "الفراغ (9): to."
     },
     {
@@ -301,11 +301,11 @@ window.PAPERS["g9-english-u2-t1"] = {
      "paperNumber": 10,
      "q": "",
      "o": [
-      "had learned",
+      "learns",
       "learning",
-      "learns"
+      "had learned"
      ],
-     "a": 0,
+     "a": 2,
      "e": "الفراغ (10): had learned."
     }
    ]

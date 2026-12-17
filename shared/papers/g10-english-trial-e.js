@@ -217,10 +217,10 @@ window.PAPERS["g10-english-trial-e"] = {
           "o": [
             "excavation",
             "monument",
-            "drought",
-            "turbine"
+            "turbine",
+            "drought"
           ],
-          "a": 2,
+          "a": 3,
           "paperNumber": 1
         },
         {
@@ -239,12 +239,12 @@ window.PAPERS["g10-english-trial-e"] = {
           "m": 1,
           "q": "3. A gas that traps heat in the atmosphere is a ____.",
           "o": [
-            "greenhouse gas",
+            "microphone",
             "photovoltaic cell",
             "artifact",
-            "microphone"
+            "greenhouse gas"
           ],
-          "a": 0,
+          "a": 3,
           "paperNumber": 3
         },
         {
@@ -252,11 +252,11 @@ window.PAPERS["g10-english-trial-e"] = {
           "q": "4. The amount of carbon released by an activity is its ____.",
           "o": [
             "headline",
-            "carbon footprint",
+            "data cable",
             "river bank",
-            "data cable"
+            "carbon footprint"
           ],
-          "a": 1,
+          "a": 3,
           "paperNumber": 4
         },
         {
@@ -265,10 +265,10 @@ window.PAPERS["g10-english-trial-e"] = {
           "o": [
             "screen time",
             "heritage site",
-            "sea level",
-            "signal strength"
+            "signal strength",
+            "sea level"
           ],
-          "a": 2,
+          "a": 3,
           "paperNumber": 5
         }
       ],
@@ -281,12 +281,12 @@ window.PAPERS["g10-english-trial-e"] = {
           "m": 1,
           "q": "1. Solar energy is clean, ____ it depends on sunlight.",
           "o": [
-            "but",
-            "because of",
             "although of",
+            "because of",
+            "but",
             "so that it"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 1
         },
         {
@@ -294,23 +294,23 @@ window.PAPERS["g10-english-trial-e"] = {
           "q": "2. The adjective from \"sustain\" is ____.",
           "o": [
             "sustainment",
-            "sustainable",
+            "sustainingly",
             "sustainful",
-            "sustainingly"
+            "sustainable"
           ],
-          "a": 1,
+          "a": 3,
           "paperNumber": 2
         },
         {
           "m": 1,
           "q": "3. Wind turbines are useful ____ the wind is strong.",
           "o": [
-            "unless of",
-            "although of",
             "when",
+            "although of",
+            "unless of",
             "despite"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 3
         },
         {
@@ -318,23 +318,23 @@ window.PAPERS["g10-english-trial-e"] = {
           "q": "4. The adjective from \"economy\" is ____.",
           "o": [
             "economize",
-            "economically",
+            "economic",
             "economics",
-            "economic"
+            "economically"
           ],
-          "a": 3,
+          "a": 1,
           "paperNumber": 4
         },
         {
           "m": 1,
           "q": "5. The battery stores energy ____ it can be used at night.",
           "o": [
-            "so that",
-            "because of",
             "although of",
+            "because of",
+            "so that",
             "despite of"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 5
         }
       ],
@@ -347,11 +347,11 @@ window.PAPERS["g10-english-trial-e"] = {
           "m": 1,
           "q": "1. What can archaeological sites provide?",
           "o": [
-            "Evidence about the past",
             "Weather forecasts",
+            "Evidence about the past",
             "Mobile phones"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 1
         },
         {
@@ -359,21 +359,21 @@ window.PAPERS["g10-english-trial-e"] = {
           "q": "2. What do historians study?",
           "o": [
             "Only games",
-            "Buildings and records",
-            "Only advertisements"
+            "Only advertisements",
+            "Buildings and records"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 2
         },
         {
           "m": 1,
           "q": "3. What was important to Oman’s history?",
           "o": [
-            "Space travel",
+            "Trade and seafaring",
             "Online shopping",
-            "Trade and seafaring"
+            "Space travel"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 3
         },
         {
@@ -404,11 +404,11 @@ window.PAPERS["g10-english-trial-e"] = {
           "m": 1,
           "q": "6. Why should heritage be preserved?",
           "o": [
-            "To increase pollution",
+            "To understand identity and history",
             "To remove culture",
-            "To understand identity and history"
+            "To increase pollution"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 6
         },
         {
@@ -439,22 +439,22 @@ window.PAPERS["g10-english-trial-e"] = {
           "m": 1,
           "q": "9. Who can learn from heritage?",
           "o": [
-            "Only merchants",
+            "Future generations",
             "Only archaeologists",
-            "Future generations"
+            "Only merchants"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 9
         },
         {
           "m": 1,
           "q": "10. What does protecting the past help communities do?",
           "o": [
-            "Understand the future better",
             "Forget history",
+            "Understand the future better",
             "Avoid learning"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 10
         }
       ],

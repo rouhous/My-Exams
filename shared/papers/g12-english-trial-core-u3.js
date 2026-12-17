@@ -31,10 +31,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "1. What did Hamad do during his summer holiday?",
           "o": [
             "He studied engineering",
-            "He worked at a small hotel",
-            "He travelled to Canada"
+            "He travelled to Canada",
+            "He worked at a small hotel"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 1
         },
         {
@@ -52,11 +52,11 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "3. What did Hamad find hardest?",
           "o": [
-            "Using the telephone",
             "Carrying bags",
+            "Using the telephone",
             "Learning German"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 3
         },
         {
@@ -74,22 +74,22 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "5. When was the hotel busiest?",
           "o": [
-            "In the early morning",
             "In the evening",
+            "In the early morning",
             "At lunchtime"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 5
         },
         {
           "m": 1,
           "q": "6. What did Hamad buy with his savings?",
           "o": [
-            "A laptop",
             "A phone",
+            "A laptop",
             "A watch"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 6
         },
         {
@@ -165,11 +165,11 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "12. What was Noura asked to look after?",
           "o": [
-            "The kitchen",
             "The information desk",
+            "The kitchen",
             "The garden"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 12
         },
         {
@@ -177,32 +177,32 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "13. How did Mrs Fatma behave when the guesthouse was busy?",
           "o": [
             "She shouted at the students",
-            "She closed the courtyard",
-            "She stayed calm and found solutions"
+            "She stayed calm and found solutions",
+            "She closed the courtyard"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 13
         },
         {
           "m": 1,
           "q": "14. What did the family write in the guest book?",
           "o": [
-            "They remembered how warmly they were treated",
+            "They asked for a cheaper room",
             "They complained about the bread",
-            "They asked for a cheaper room"
+            "They remembered how warmly they were treated"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 14
         },
         {
           "m": 1,
           "q": "15. What does Noura believe good service is mostly about?",
           "o": [
-            "Working very fast",
+            "Noticing what a person needs",
             "Speaking many languages",
-            "Noticing what a person needs"
+            "Working very fast"
           ],
-          "a": 2,
+          "a": 0,
           "paperNumber": 15
         }
       ],
@@ -219,22 +219,22 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "16. Gap 1",
           "o": [
-            "schedule",
             "souvenir",
+            "schedule",
             "scenery"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 16
         },
         {
           "m": 1,
           "q": "17. Gap 2",
           "o": [
-            "receptionist",
+            "recipe",
             "reception",
-            "recipe"
+            "receptionist"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 17
         },
         {
@@ -252,22 +252,22 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "19. Gap 4",
           "o": [
-            "signage",
             "scenery",
+            "signage",
             "silence"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 19
         },
         {
           "m": 1,
           "q": "20. Gap 5",
           "o": [
-            "experience",
+            "exercise",
             "expense",
-            "exercise"
+            "experience"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 20
         }
       ],
@@ -295,10 +295,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "22. Gap 2",
           "o": [
-            "Have",
-            "Does"
+            "Does",
+            "Have"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 22
         },
         {
@@ -315,10 +315,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "24. Gap 4",
           "o": [
-            "should",
-            "ought"
+            "ought",
+            "should"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 24
         },
         {
@@ -433,22 +433,22 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "33. Why does Sara write to the lodge?",
           "o": [
-            "To complain about a bill",
             "To ask about a family stay",
+            "To complain about a bill",
             "To apply for a job"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 33
         },
         {
           "m": 1,
           "q": "34. Why does Sara want ground-floor rooms?",
           "o": [
-            "Her grandmother finds stairs difficult",
             "They are cheaper",
+            "Her grandmother finds stairs difficult",
             "They have a sea view"
           ],
-          "a": 0,
+          "a": 1,
           "paperNumber": 34
         },
         {
@@ -466,11 +466,11 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "m": 1,
           "q": "36. What does the lodge offer for the cousin who is allergic to nuts?",
           "o": [
-            "A separate kitchen",
             "Meals prepared without nuts",
+            "A separate kitchen",
             "A doctor on call"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 36
         },
         {
@@ -478,32 +478,32 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "37. What happens if the family arrives before two o'clock?",
           "o": [
             "They must wait outside",
-            "They pay extra",
-            "Their luggage will be kept safely"
+            "Their luggage will be kept safely",
+            "They pay extra"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 37
         },
         {
           "m": 1,
           "q": "38. Why does Khalid mention warm clothes?",
           "o": [
-            "Evenings are cool at that height",
+            "The rooms have no heating",
             "It rains every day",
-            "The rooms have no heating"
+            "Evenings are cool at that height"
           ],
-          "a": 0,
+          "a": 2,
           "paperNumber": 38
         },
         {
           "m": 1,
           "q": "39. What does Sara ask about in her second email?",
           "o": [
-            "Airport transfer",
             "Walks with a guide",
+            "Airport transfer",
             "A swimming pool"
           ],
-          "a": 1,
+          "a": 0,
           "paperNumber": 39
         },
         {
@@ -511,10 +511,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "40. Why do the guided walks start at seven?",
           "o": [
             "The guide is busy later",
-            "Breakfast ends at eight",
-            "It is cooler before the sun gets hot"
+            "It is cooler before the sun gets hot",
+            "Breakfast ends at eight"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 40
         }
       ],
@@ -605,10 +605,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "47. What is the main idea of the first paragraph?",
           "o": [
             "Hotels are always empty",
-            "Hospitality workers are often unnoticed by guests",
-            "Tourists prefer to cook"
+            "Tourists prefer to cook",
+            "Hospitality workers are often unnoticed by guests"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 47
         },
         {
@@ -627,10 +627,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "49. Why is the industry attractive to school leavers?",
           "o": [
             "The pay is very high",
-            "The hours are short",
-            "They can start in simple jobs and receive training"
+            "They can start in simple jobs and receive training",
+            "The hours are short"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 49
         },
         {
@@ -638,10 +638,10 @@ window.PAPERS["g12-english-trial-core-u3"] = {
           "q": "50. What does a guest returning and asking for a member of staff by name show?",
           "o": [
             "The hotel is cheap",
-            "A small act of kindness was remembered",
-            "The staff are new"
+            "The staff are new",
+            "A small act of kindness was remembered"
           ],
-          "a": 1,
+          "a": 2,
           "paperNumber": 50
         }
       ],

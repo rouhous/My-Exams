@@ -164,10 +164,10 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "q": "Where does the water in a falaj come from?",
      "o": [
       "From the sea",
-      "From a spring in the mountains",
-      "From the rain in the desert"
+      "From the rain in the desert",
+      "From a spring in the mountains"
      ],
-     "a": 1,
+     "a": 2,
      "e": "النص: من نبع في الجبال."
     },
     {
@@ -175,11 +175,11 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 7,
      "q": "What does a falaj carry?",
      "o": [
-      "Water",
+      "Fish",
       "Sand",
-      "Fish"
+      "Water"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص: قناة ضيقة تحمل الماء إلى القرية."
     },
     {
@@ -199,11 +199,11 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 9,
      "q": "Who cleans the falaj?",
      "o": [
-      "Men and women from the village",
+      "Visitors from other countries",
       "Only the children",
-      "Visitors from other countries"
+      "Men and women from the village"
      ],
-     "a": 0,
+     "a": 2,
      "e": "النص: رجال القرية ونساؤها ينظّفونه معًا."
     },
     {
@@ -211,11 +211,11 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 10,
      "q": "Why are five Omani falajs famous?",
      "o": [
-      "Because they are new",
       "Because they are very old and important",
+      "Because they are new",
       "Because they are very big"
      ],
-     "a": 1,
+     "a": 0,
      "e": "النص: لأنها قديمة جدًا ومهمة لتاريخ البلد."
     }
    ]
@@ -238,13 +238,13 @@ window.PAPERS['g6-english-trial2-t1'] = {
       "bakery",
       "museum",
       "harbour",
-      "stadium",
       "library",
+      "stadium",
       "airport",
       "farm",
       "hospital"
      ],
-     "a": 4,
+     "a": 3,
      "e": "library — المكتبة."
     },
     {
@@ -256,12 +256,12 @@ window.PAPERS['g6-english-trial2-t1'] = {
       "museum",
       "harbour",
       "stadium",
-      "library",
       "airport",
+      "library",
       "farm",
       "hospital"
      ],
-     "a": 5,
+     "a": 4,
      "e": "airport — المطار."
     },
     {
@@ -270,15 +270,15 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "q": "You can see old things from the past in the ______.",
      "o": [
       "bakery",
-      "museum",
+      "airport",
       "harbour",
       "stadium",
       "library",
-      "airport",
+      "museum",
       "farm",
       "hospital"
      ],
-     "a": 1,
+     "a": 5,
      "e": "museum — المتحف."
     },
     {
@@ -286,16 +286,16 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 4,
      "q": "My mother buys bread from the ______ every morning.",
      "o": [
-      "bakery",
+      "farm",
       "museum",
       "harbour",
       "stadium",
       "library",
       "airport",
-      "farm",
+      "bakery",
       "hospital"
      ],
-     "a": 0,
+     "a": 6,
      "e": "bakery — المخبز."
     },
     {
@@ -305,14 +305,14 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "o": [
       "bakery",
       "museum",
-      "harbour",
+      "hospital",
       "stadium",
       "library",
       "airport",
       "farm",
-      "hospital"
+      "harbour"
      ],
-     "a": 2,
+     "a": 7,
      "e": "harbour — الميناء. الكلمات الباقية: stadium / farm / hospital."
     }
    ]
@@ -326,10 +326,10 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 6,
      "q": "Maha: Where ______ you go on Friday?",
      "o": [
-      "do",
-      "did"
+      "did",
+      "do"
      ],
-     "a": 1,
+     "a": 0,
      "e": "سؤال عن الماضي: did."
     },
     {
@@ -337,10 +337,10 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 7,
      "q": "Sami: I ______ to the zoo with my sister.",
      "o": [
-      "go",
-      "went"
+      "went",
+      "go"
      ],
-     "a": 0,
+     "a": 1,
      "e": "الماضي من go هو went."
     },
     {
@@ -348,10 +348,10 @@ window.PAPERS['g6-english-trial2-t1'] = {
      "paperNumber": 8,
      "q": "Maha: ______ you see the lions?",
      "o": [
-      "Do",
-      "Did"
+      "Did",
+      "Do"
      ],
-     "a": 1,
+     "a": 0,
      "e": "سؤال في الماضي: Did you see…?"
     },
     {

@@ -152,11 +152,11 @@ window.PAPERS["g5-english-u1-t1"] = {
      "m": 1,
      "q": "When is the talent show?",
      "o": [
-      "Thursday afternoon",
+      "Tuesday evening",
       "Sunday morning",
-      "Tuesday evening"
+      "Thursday afternoon"
      ],
-     "a": 0,
+     "a": 2,
      "e": "المقابلة: «On Thursday afternoon».",
      "paperNumber": 6
     },
@@ -165,10 +165,10 @@ window.PAPERS["g5-english-u1-t1"] = {
      "q": "Where is the stage?",
      "o": [
       "In the library",
-      "In the school hall",
-      "At the beach"
+      "At the beach",
+      "In the school hall"
      ],
-     "a": 1,
+     "a": 2,
      "e": "المقابلة: «In the school hall».",
      "paperNumber": 7
     },
@@ -177,10 +177,10 @@ window.PAPERS["g5-english-u1-t1"] = {
      "q": "What is Salma's talent?",
      "o": [
       "Football",
-      "Painting",
-      "Playing the piano"
+      "Playing the piano",
+      "Painting"
      ],
-     "a": 2,
+     "a": 1,
      "e": "المقابلة: «Play the piano with my brother».",
      "paperNumber": 8
     },
@@ -188,11 +188,11 @@ window.PAPERS["g5-english-u1-t1"] = {
      "m": 1,
      "q": "Who introduces the groups?",
      "o": [
-      "Ms Aisha",
+      "A shopkeeper",
       "The driver",
-      "A shopkeeper"
+      "Ms Aisha"
      ],
-     "a": 0,
+     "a": 2,
      "e": "المقابلة: «Our English teacher, Ms Aisha».",
      "paperNumber": 9
     },
@@ -200,11 +200,11 @@ window.PAPERS["g5-english-u1-t1"] = {
      "m": 1,
      "q": "What should families do?",
      "o": [
-      "Bring footballs",
       "Arrive early",
+      "Bring footballs",
       "Leave before the end"
      ],
-     "a": 1,
+     "a": 0,
      "e": "المقابلة: «Arrive ten minutes early».",
      "paperNumber": 10
     }
@@ -242,10 +242,10 @@ window.PAPERS["g5-english-u1-t1"] = {
       "bake a cake",
       "throw a ball",
       "do experiments",
-      "fix toys",
-      "juggle"
+      "juggle",
+      "fix toys"
      ],
-     "a": 5,
+     "a": 4,
      "e": "الجَجلَرة بثلاث كرات → juggle.",
      "paperNumber": 2
     },
@@ -253,14 +253,14 @@ window.PAPERS["g5-english-u1-t1"] = {
      "m": 1,
      "q": "My mother and I ______ with cheese and tomatoes on Fridays.",
      "o": [
-      "make a pizza",
+      "juggle",
       "bake a cake",
       "throw a ball",
       "do experiments",
       "fix toys",
-      "juggle"
+      "make a pizza"
      ],
-     "a": 0,
+     "a": 5,
      "e": "البيتزا بالجبن والطماطم → make a pizza.",
      "paperNumber": 3
     },
@@ -271,11 +271,11 @@ window.PAPERS["g5-english-u1-t1"] = {
       "make a pizza",
       "bake a cake",
       "throw a ball",
-      "do experiments",
       "fix toys",
+      "do experiments",
       "juggle"
      ],
-     "a": 4,
+     "a": 3,
      "e": "إصلاح ألعاب الأخ الصغير → fix toys.",
      "paperNumber": 4
     },
@@ -284,13 +284,13 @@ window.PAPERS["g5-english-u1-t1"] = {
      "q": "For my grandmother's birthday we ______ with candles on top.",
      "o": [
       "make a pizza",
-      "bake a cake",
+      "fix toys",
       "throw a ball",
       "do experiments",
-      "fix toys",
+      "bake a cake",
       "juggle"
      ],
-     "a": 1,
+     "a": 4,
      "e": "كعكة عيد الميلاد بالشموع → bake a cake.",
      "paperNumber": 5
     }

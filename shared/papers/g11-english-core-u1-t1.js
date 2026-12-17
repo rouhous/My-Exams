@@ -28,11 +28,11 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 1,
      "q": "1. What was the project?",
      "o": [
-      "weekly school news bulletin",
+      "a shopping campaign",
       "a football tournament",
-      "a shopping campaign"
+      "weekly school news bulletin"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 1
     },
     {
@@ -40,10 +40,10 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "q": "2. Where did the team begin?",
      "o": [
       "At the airport",
-      "media room",
-      "In a hospital"
+      "In a hospital",
+      "media room"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 2
     },
     {
@@ -51,32 +51,32 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "q": "3. When did they meet?",
      "o": [
       "Friday evening",
-      "Sunday midnight",
-      "Monday afternoon"
+      "Monday afternoon",
+      "Sunday midnight"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 3
     },
     {
      "m": 1,
      "q": "4. What item was used?",
      "o": [
-      "microphone",
+      "a football",
       "a suitcase",
-      "a football"
+      "microphone"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 4
     },
     {
      "m": 1,
      "q": "5. Who gave advice?",
      "o": [
-      "A singer",
       "two teachers",
+      "A singer",
       "A taxi driver"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 5
     },
     {
@@ -84,21 +84,21 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "q": "6. Which problem was corrected?",
      "o": [
       "A lost passport",
-      "A broken bus",
-      "an incorrect activity date"
+      "an incorrect activity date",
+      "A broken bus"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 6
     },
     {
      "m": 1,
      "q": "7. What is the main lesson?",
      "o": [
-      "clear communication",
+      "Avoiding all teamwork",
       "Ignoring information",
-      "Avoiding all teamwork"
+      "clear communication"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 7
     }
    ],
@@ -217,22 +217,22 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "16. Gap 1",
      "o": [
-      "audience",
       "headline",
+      "audience",
       "microphone"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 16
     },
     {
      "m": 0.5,
      "q": "17. Gap 2",
      "o": [
-      "Feedback",
+      "Punctuation",
       "Equipment",
-      "Punctuation"
+      "Feedback"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 17
     },
     {
@@ -250,22 +250,22 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "19. Gap 4",
      "o": [
-      "connection",
       "translation",
+      "connection",
       "signature"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 19
     },
     {
      "m": 0.5,
      "q": "20. Gap 5",
      "o": [
-      "information",
+      "discussion",
       "exercise",
-      "discussion"
+      "information"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 20
     }
    ],
@@ -293,10 +293,10 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "22. Gap 2",
      "o": [
-      "Have",
-      "Do"
+      "Do",
+      "Have"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 22
     },
     {
@@ -313,10 +313,10 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "24. Gap 4",
      "o": [
-      "should not",
-      "not should"
+      "not should",
+      "should not"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 24
     },
     {
@@ -344,33 +344,33 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "26. The radio presenter adjusted the __ before speaking to her guest.",
      "o": [
-      "studio",
       "microphone",
+      "studio",
       "poster"
      ],
-     "a": 1,
+     "a": 0,
      "paperNumber": 26
     },
     {
      "m": 0.5,
      "q": "27. Good speakers pay attention to their __ and watch how listeners react.",
      "o": [
-      "audience",
       "deadline",
+      "audience",
       "invoice"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 27
     },
     {
      "m": 0.5,
      "q": "28. He gave a short __ to thank the team for their work.",
      "o": [
-      "speech",
+      "scent",
       "shelf",
-      "scent"
+      "speech"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 28
     },
     {
@@ -388,22 +388,22 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "30. She sent a brief __ to confirm the meeting time.",
      "o": [
-      "message",
       "massage",
+      "message",
       "voyage"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 30
     },
     {
      "m": 0.5,
      "q": "31. By the time we arrived, the talk __ .",
      "o": [
-      "had already started",
+      "already starts",
       "has already started",
-      "already starts"
+      "had already started"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 31
     },
     {
@@ -421,22 +421,22 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 0.5,
      "q": "33. The article __ by a student last week.",
      "o": [
-      "was written",
       "wrote",
+      "was written",
       "has wrote"
      ],
-     "a": 0,
+     "a": 1,
      "paperNumber": 33
     },
     {
      "m": 0.5,
      "q": "34. You __ interrupt the speaker while she is answering.",
      "o": [
-      "should not",
+      "do not should",
       "not should",
-      "do not should"
+      "should not"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 34
     },
     {
@@ -536,22 +536,22 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "m": 1,
      "q": "42. Why might essays lack clear structure, according to some teachers?",
      "o": [
-      "Pupils are used to writing quick, short messages",
+      "Essays are too long",
       "Pupils do not own phones",
-      "Essays are too long"
+      "Pupils are used to writing quick, short messages"
      ],
-     "a": 0,
+     "a": 2,
      "paperNumber": 42
     },
     {
      "m": 1,
      "q": "43. What did the study of schoolchildren find?",
      "o": [
-      "Texting made spelling worse",
+      "Those who sent more messages did slightly better in spelling",
       "Messages had no connection with school",
-      "Those who sent more messages did slightly better in spelling"
+      "Texting made spelling worse"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 43
     },
     {
@@ -662,10 +662,10 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "q": "52. Why did Huda reply with only one word?",
      "o": [
       "She was angry about the dentist",
-      "She was tired",
-      "She had no phone credit"
+      "She had no phone credit",
+      "She was tired"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 52
     },
     {
@@ -684,10 +684,10 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "q": "54. What does Rana say a message cannot show?",
      "o": [
       "The time of day",
-      "Where you are",
-      "Your voice or your smile"
+      "Your voice or your smile",
+      "Where you are"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 54
     },
     {
@@ -695,10 +695,10 @@ window.PAPERS["g11-english-core-u1-t1"] = {
      "q": "55. What lesson does the story suggest?",
      "o": [
       "Never use a phone",
-      "Important things are best said in person",
-      "Friends should not study together"
+      "Friends should not study together",
+      "Important things are best said in person"
      ],
-     "a": 1,
+     "a": 2,
      "paperNumber": 55
     }
    ],
