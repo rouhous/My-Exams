@@ -17,7 +17,7 @@ window.PAPERS["g10-english-trial-e"] = {
   "timeAr": "ساعتان ونصف",
   "timeMinutes": 150,
   "totalMarks": 60,
-  "pages": 10,
+  "pages": 12,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,
@@ -345,123 +345,136 @@ window.PAPERS["g10-english-trial-e"] = {
       "items": [
         {
           "m": 1,
-          "q": "1. What can archaeological sites provide?",
+          "q": "1. Where did the class go?",
           "o": [
-            "Weather forecasts",
-            "Evidence about the past",
-            "Mobile phones"
+            "A beach near Muscat",
+            "A heritage village near Nizwa",
+            "A farm in Salalah"
           ],
           "a": 1,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "النص: «visited a heritage village near Nizwa»."
         },
         {
           "m": 1,
-          "q": "2. What do historians study?",
+          "q": "2. How long was the journey?",
           "o": [
-            "Only games",
-            "Only advertisements",
-            "Buildings and records"
-          ],
-          "a": 2,
-          "paperNumber": 2
-        },
-        {
-          "m": 1,
-          "q": "3. What was important to Oman’s history?",
-          "o": [
-            "Trade and seafaring",
-            "Online shopping",
-            "Space travel"
+            "Two hours",
+            "One hour",
+            "Three hours"
           ],
           "a": 0,
-          "paperNumber": 3
+          "paperNumber": 2,
+          "e": "النص: «travelled for two hours by school bus»."
         },
         {
           "m": 1,
-          "q": "4. What do written records help historians to do?",
+          "q": "3. What were the old houses built of?",
           "o": [
-            "Build new roads",
-            "Understand the past",
-            "Predict the weather"
+            "Wood and glass",
+            "Stone and mud",
+            "Iron and cement"
           ],
           "a": 1,
+          "paperNumber": 3,
+          "e": "النص: «built of stone and mud»."
+        },
+        {
+          "m": 1,
+          "q": "4. Why did the rooms stay cool?",
+          "o": [
+            "The windows were big",
+            "The roofs were white",
+            "The walls were thick"
+          ],
+          "a": 2,
           "paperNumber": 4,
-          "e": "النص: «Historians study buildings, objects and written records to understand the past»."
+          "e": "النص: «The walls of these houses were very thick, so the rooms stayed cool»."
         },
         {
           "m": 1,
-          "q": "5. What does heritage help people understand?",
+          "q": "5. What does the falaj carry?",
           "o": [
-            "The weather",
-            "The price of goods",
-            "Their identity"
+            "Sand",
+            "Water",
+            "Dates"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 5,
-          "e": "النص: «it helps people understand their identity»."
+          "e": "النص: «a narrow channel of water»."
         },
         {
           "m": 1,
-          "q": "6. Why should heritage be preserved?",
+          "q": "6. Where does the falaj bring water from?",
           "o": [
-            "To understand identity and history",
-            "To remove culture",
-            "To increase pollution"
+            "The mountains",
+            "The sea",
+            "The village shop"
           ],
           "a": 0,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "النص: «carries water from the mountains to the farms»."
         },
         {
           "m": 1,
-          "q": "7. What provides evidence about earlier communities?",
+          "q": "7. What did Salim find most interesting?",
           "o": [
-            "Tourist shops",
-            "Modern factories",
-            "Archaeological sites"
+            "The clay pot",
+            "The wooden door",
+            "The postcards"
           ],
-          "a": 2,
+          "a": 1,
           "paperNumber": 7,
-          "e": "النص: «Archaeological sites provide evidence about earlier communities»."
+          "e": "النص: «the door was the most interesting thing he saw all day»."
         },
         {
           "m": 1,
-          "q": "8. What do people share with future generations?",
+          "q": "8. What did the teacher ask the students to write notes about?",
           "o": [
-            "Their history",
-            "Their passwords",
-            "Their cars"
+            "Three objects",
+            "Five pictures",
+            "Two farmers"
           ],
           "a": 0,
           "paperNumber": 8,
-          "e": "النص: «share their history with future generations»."
+          "e": "النص: «write notes about three objects in the village»."
         },
         {
           "m": 1,
-          "q": "9. Who can learn from heritage?",
+          "q": "9. What did each student make in the workshop?",
           "o": [
-            "Future generations",
-            "Only archaeologists",
-            "Only merchants"
-          ],
-          "a": 0,
-          "paperNumber": 9
-        },
-        {
-          "m": 1,
-          "q": "10. What does protecting the past help communities do?",
-          "o": [
-            "Forget history",
-            "Understand the future better",
-            "Avoid learning"
+            "A wooden door",
+            "A clay pot",
+            "A postcard"
           ],
           "a": 1,
-          "paperNumber": 10
+          "paperNumber": 9,
+          "e": "النص: بعد ذكر صنع القدر الطيني: «each student made one»."
+        },
+        {
+          "m": 1,
+          "q": "10. When will the students collect their pots?",
+          "o": [
+            "Next year",
+            "Next week",
+            "Next month"
+          ],
+          "a": 2,
+          "paperNumber": 10,
+          "e": "النص: «the students will collect them next month»."
         }
       ],
       "instruction": "Read the text. Then, shade in the bubble next to the correct answer for each item.",
       "text": {
         "body": [
-          "Oman has a long history connected with trade, seafaring and important settlements. Archaeological sites provide evidence about earlier communities. Historians study buildings, objects and written records to understand the past. Preserving heritage is important because it helps people understand their identity and share their history with future generations."
+          "Last month, the students of Grade Ten at Al Noor School visited a heritage village near Nizwa. They left the school early in the morning and travelled for two hours by school bus. Their teacher, Mr Hamed, told them to look carefully because they would write a report about the trip.",
+          "When they arrived, a guide met them at the gate. He explained how people lived in the past, when there were no cars and no electricity. He showed them the old houses, which were built of stone and mud. The walls of these houses were very thick, so the rooms stayed cool in the hot summer.",
+          "Next, the guide took the class to the falaj. This is a narrow channel of water that runs under the ground for many kilometres. The falaj carries water from the mountains to the farms and to the houses. Salim was surprised that the falaj is still working today, and that farmers still use it to water their palm trees.",
+          "After the falaj, the students visited an old fort with a high tower. They climbed the stairs to the top and looked at the date farms below. The guide told them that in the past, people used the fort to protect the village. At the entrance, Salim noticed a big wooden door with iron nails. He said that the door was the most interesting thing he saw all day.",
+          "At midday the class sat under a tree and ate their lunch. Then the teacher gave them a small notebook and asked each student to write notes about three objects in the village and to draw a simple picture of one of them.",
+          "In the afternoon, the students went to a small workshop. A woman showed them how to make a clay pot, and each student made one. The pots were left in the workshop to dry, and the students will collect them next month.",
+          "Before they left, the class stopped at the village shop. Salim bought three postcards to send to his cousins in Salalah.",
+          "On the bus home, Mr Hamed asked the students what they had learned. Salim said that he understood why people keep old buildings: they show us how our families lived, and they help us to be proud of our country."
         ]
       }
     },
@@ -582,7 +595,12 @@ window.PAPERS["g10-english-trial-e"] = {
       "instruction": "Read the text. Then answer the questions in SHORT answers (not more than FOUR WORDS or a NUMBER).",
       "text": {
         "body": [
-          "New media has changed the way young people communicate and find information. Teenagers can use phones, websites and social-media platforms to share ideas quickly. However, spending too much time online can affect study and sleep. Students should check reliable sources, protect their privacy and think carefully before posting."
+          "New media has changed the way young people learn, talk and spend their free time. Today, most teenagers carry a phone that can send a message, watch a lesson and read the news in a few seconds. Some people say that this is a wonderful change. Others believe that it brings serious problems. In my opinion, new media is useful, but only when young people use it carefully.",
+          "First, new media helps students to share ideas. A student who does not understand a lesson can watch a short video, read an explanation or ask a friend in a group chat. In the past, a student had to wait until the next day to ask the teacher. Now the answer is often available in a few minutes. New media also gives young people a chance to be creative: they can record a video about a school project or write a short story and publish it for other students to read.",
+          "However, there are real dangers. Many teenagers spend several hours every day looking at their phones. This can affect their sleep, because the light from the screen keeps the brain active at night. It can also affect their school work, since a student who is tired cannot concentrate in class. Some students also compare their lives with the perfect pictures that other people publish, and this can make them feel unhappy.",
+          "A second danger is false information. Anyone can write a message and send it to thousands of people, and not every message is true. Students should check two or three reliable sources before they believe a story. They should also look at the date of the information, because old news is sometimes shared again as if it were new.",
+          "Privacy is another serious matter. Young people often publish photos of their homes, their school and their families without thinking about who can see them. Personal information such as an address, a phone number or a password should stay private. A good rule is simple: if you would not show it to everyone in the street, do not publish it online.",
+          "In conclusion, new media is a powerful tool, and it can help students to learn and to communicate. But it needs good habits. Students should limit their screen time, check their sources and protect their private information. Before they post anything, they should stop and think about the person who will read it. With these habits, new media becomes a friend to learning instead of an enemy to it."
         ]
       }
     },
