@@ -224,7 +224,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "reaction"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "«research» means careful study of a subject."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "requirements"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "«requirements» are things you must have."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "factories"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "«facilities» are buildings and services provided."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "ingredients"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "«assignments» are work given to students."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "adviser"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "«adviser» is a person who gives advice."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "have checked"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "The past continuous describes an action in progress: was checking."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Have"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "The present perfect question starts with Have you…?"
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "attended"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "The present continuous describes a current arrangement: am attending."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "should"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "«should» is used to give advice."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "would update"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "A future action takes will + base verb: will update."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

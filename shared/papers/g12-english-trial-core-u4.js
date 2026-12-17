@@ -224,7 +224,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "description"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "«departure» means the act of leaving."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "announcements"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "«announcements» are official public statements."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "lesson"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "«limit» means the most that is allowed."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "silence"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "«safety» means being free from danger."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "fare"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "«fare» is the money you pay for travel."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "have waited"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "The past continuous describes an action in progress: was waiting."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Has"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "With a singular subject, the perfect question starts with Has."
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "waited"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "The present perfect continuous (have been + -ing) shows an action still going on."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "would be taken"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "Reported passive uses would be + past participle: would be taken."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "would cancelling"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "A future action takes will + base verb: will cancel."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

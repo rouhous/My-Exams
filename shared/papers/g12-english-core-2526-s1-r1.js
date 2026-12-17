@@ -225,7 +225,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "revised"
           ],
           "a": 2,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "The past participle of mislead is misled: were misled by adverts."
         },
         {
           "m": 0.5,
@@ -237,7 +238,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "wise"
           ],
           "a": 0,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "«excessive» means more than is right, so saving was hard."
         },
         {
           "m": 0.5,
@@ -249,7 +251,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "campaign"
           ],
           "a": 3,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "A social media campaign promotes something online."
         },
         {
           "m": 0.5,
@@ -261,7 +264,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "direction"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "«architecture» means the design of buildings."
         },
         {
           "m": 0.5,
@@ -273,7 +277,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "dramatically"
           ],
           "a": 0,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "An adverb describes how you drive: drive carefully."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option."
@@ -289,7 +294,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "me"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "Use the subject pronoun I before a verb."
         },
         {
           "m": 0.5,
@@ -299,7 +305,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "signed"
           ],
           "a": 0,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "After «can», use the base verb: can sign."
         },
         {
           "m": 0.5,
@@ -309,7 +316,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "for"
           ],
           "a": 1,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "«for» + a period of time: for two years."
         },
         {
           "m": 0.5,
@@ -319,7 +327,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "called"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "The passive needs the past participle: is called."
         },
         {
           "m": 0.5,
@@ -329,7 +338,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "which"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "«that» introduces a defining relative clause after a thing."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",
@@ -357,7 +367,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "comfortable"
           ],
           "a": 0,
-          "paperNumber": 26
+          "paperNumber": 26,
+          "e": "«homesick» means sad because you are away from home."
         },
         {
           "m": 1,
@@ -369,7 +380,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "at"
           ],
           "a": 2,
-          "paperNumber": 27
+          "paperNumber": 27,
+          "e": "The verb is agree with someone."
         },
         {
           "m": 1,
@@ -381,7 +393,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "compared"
           ],
           "a": 1,
-          "paperNumber": 28
+          "paperNumber": 28,
+          "e": "«reduced» means made smaller: reduced the number."
         },
         {
           "m": 1,
@@ -393,7 +406,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "campus"
           ],
           "a": 3,
-          "paperNumber": 29
+          "paperNumber": 29,
+          "e": "«campus» means the land and buildings of a university."
         },
         {
           "m": 1,
@@ -405,7 +419,8 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "helping"
           ],
           "a": 0,
-          "paperNumber": 30
+          "paperNumber": 30,
+          "e": "After «can», use the base verb: can help."
         }
       ],
       "instruction": "For each item, shade in the bubble next to the correct option.",

@@ -227,7 +227,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "inform"
      ],
      "a": 2,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "«promote» means to encourage the use of something."
     },
     {
      "m": 0.5,
@@ -239,7 +240,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "coordinators"
      ],
      "a": 0,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "«consumers» are people who buy goods."
     },
     {
      "m": 0.5,
@@ -251,7 +253,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "smooth"
      ],
      "a": 1,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«inedible» means too bad to eat."
     },
     {
      "m": 0.5,
@@ -263,7 +266,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "attraction"
      ],
      "a": 3,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "A tourist attraction is a place visitors like to see."
     },
     {
      "m": 0.5,
@@ -275,7 +279,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "recently"
      ],
      "a": 3,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "«recently» means a short time ago, used with the present perfect."
     }
    ]
   },
@@ -291,7 +296,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "Those"
      ],
      "a": 1,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "Use Those with a plural noun: those brown shoes."
     },
     {
      "m": 0.5,
@@ -301,7 +307,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "fits"
      ],
      "a": 0,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "After «will», use the base verb: will fit."
     },
     {
      "m": 0.5,
@@ -311,7 +318,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "brought"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "After «could», use the base verb: could bring."
     },
     {
      "m": 0.5,
@@ -321,7 +329,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "at"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "Use at with clock times: at 5 o'clock."
     },
     {
      "m": 0.5,
@@ -331,7 +340,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "sent"
      ],
      "a": 1,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "With «two hours ago», use the past simple: sent."
     }
    ]
   },
@@ -354,7 +364,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "selling"
      ],
      "a": 2,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "The passive needs the past participle: was sold."
     },
     {
      "m": 1,
@@ -366,7 +377,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "on"
      ],
      "a": 0,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "«since» + a starting point in time."
     },
     {
      "m": 1,
@@ -378,7 +390,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "least"
      ],
      "a": 0,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "The comparative of much and many is more."
     },
     {
      "m": 1,
@@ -390,7 +403,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "products"
      ],
      "a": 3,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "«products» are things made or sold."
     },
     {
      "m": 1,
@@ -402,7 +416,8 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "wild"
      ],
      "a": 1,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "«long» describes a length of time: a long time."
     }
    ]
   },

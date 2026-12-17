@@ -227,7 +227,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "costs"
      ],
      "a": 1,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "«emits» means gives out gas: a car emits carbon dioxide."
     },
     {
      "m": 0.5,
@@ -239,7 +240,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "ritual"
      ],
      "a": 0,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "«advertising» means paid promotion: the mall needs advertising campaigns."
     },
     {
      "m": 0.5,
@@ -251,7 +253,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "challenging"
      ],
      "a": 3,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«challenging» means difficult but useful: studying there can be challenging."
     },
     {
      "m": 0.5,
@@ -263,7 +266,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "aviation"
      ],
      "a": 2,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "«congestion» means heavy traffic: lights reduce congestion on the roads."
     },
     {
      "m": 0.5,
@@ -275,7 +279,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "carefully"
      ],
      "a": 1,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "«currently» means now: tourism is currently the main industry."
     }
    ]
   },
@@ -291,7 +296,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "watched"
      ],
      "a": 0,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "After did + you, use the base verb: did you watch."
     },
     {
      "m": 0.5,
@@ -301,7 +307,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "with"
      ],
      "a": 0,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "Passive voice uses by + the doer: produced by Roman Polanski."
     },
     {
      "m": 0.5,
@@ -311,7 +318,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "had"
      ],
      "a": 1,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "I wish + past perfect: I wish I had chosen another movie."
     },
     {
      "m": 0.5,
@@ -321,7 +329,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "read"
      ],
      "a": 1,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "With «last week», use the past simple: I read many reviews."
     },
     {
      "m": 0.5,
@@ -331,7 +340,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "in"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "The verb is depend on: you can't depend on the reviews."
     }
    ]
   },
@@ -354,7 +364,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "freight"
      ],
      "a": 2,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "«attraction» means a place people want to visit."
     },
     {
      "m": 1,
@@ -366,7 +377,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "enjoying"
      ],
      "a": 0,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "After «going to», use the base verb: going to enjoy."
     },
     {
      "m": 1,
@@ -378,7 +390,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "on"
      ],
      "a": 1,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "The fixed phrase is aware of: aware of the problem."
     },
     {
      "m": 1,
@@ -390,7 +403,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "who"
      ],
      "a": 0,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "«where» refers to a place: the place where they meet."
     },
     {
      "m": 1,
@@ -402,7 +416,8 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "memorable"
      ],
      "a": 3,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "«memorable» means easy to remember: a memorable visit."
     }
    ]
   },

@@ -224,7 +224,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "scenery"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "«schedule» is a plan of times."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "receptionist"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "«receptionist» is the person at a hotel or office desk."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "revolution"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "«reservation» means a booking."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "silence"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "«signage» means signs that give directions."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "experience"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "«experience» means knowledge gained by doing."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "have read"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "The past continuous describes a longer past action: was reading."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Have"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "Present perfect question: Have you…?"
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "has checking"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "The past simple reports a finished action: checked."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "should"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "«should» is used to give advice."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "would reported"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "A future action takes will + base verb: will report."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",

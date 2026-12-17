@@ -227,7 +227,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "cruises"
      ],
      "a": 2,
-     "paperNumber": 16
+     "paperNumber": 16,
+     "e": "A shopping mall is a large building with many shops."
     },
     {
      "m": 0.5,
@@ -239,7 +240,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "risk"
      ],
      "a": 0,
-     "paperNumber": 17
+     "paperNumber": 17,
+     "e": "«benefit» means an advantage: one benefit of university."
     },
     {
      "m": 0.5,
@@ -251,7 +253,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "revealed"
      ],
      "a": 1,
-     "paperNumber": 18
+     "paperNumber": 18,
+     "e": "«lost their jobs» means they were made unemployed."
     },
     {
      "m": 0.5,
@@ -263,7 +266,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "scary"
      ],
      "a": 3,
-     "paperNumber": 19
+     "paperNumber": 19,
+     "e": "«scary» means frightening: the film is too scary."
     },
     {
      "m": 0.5,
@@ -275,7 +279,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "frustrating"
      ],
      "a": 0,
-     "paperNumber": 20
+     "paperNumber": 20,
+     "e": "«delicious» means very tasty, so the food is recommended."
     }
    ]
   },
@@ -291,7 +296,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "to"
      ],
      "a": 1,
-     "paperNumber": 21
+     "paperNumber": 21,
+     "e": "The verb is listen to: I wish I had listened to."
     },
     {
      "m": 0.5,
@@ -301,7 +307,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "does"
      ],
      "a": 0,
-     "paperNumber": 22
+     "paperNumber": 22,
+     "e": "With «you» in a present simple question, use do."
     },
     {
      "m": 0.5,
@@ -311,7 +318,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "writing"
      ],
      "a": 0,
-     "paperNumber": 23
+     "paperNumber": 23,
+     "e": "After «have to», use the base verb: have to write."
     },
     {
      "m": 0.5,
@@ -321,7 +329,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "while"
      ],
      "a": 0,
-     "paperNumber": 24
+     "paperNumber": 24,
+     "e": "«how to begin» means the way to start."
     },
     {
      "m": 0.5,
@@ -331,7 +340,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "by"
      ],
      "a": 0,
-     "paperNumber": 25
+     "paperNumber": 25,
+     "e": "«since» + a point in time (Tuesday) with the present perfect."
     }
    ]
   },
@@ -354,7 +364,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "prefer"
      ],
      "a": 1,
-     "paperNumber": 26
+     "paperNumber": 26,
+     "e": "«mislead» means to make someone believe something false."
     },
     {
      "m": 1,
@@ -366,7 +377,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "hasn't"
      ],
      "a": 0,
-     "paperNumber": 27
+     "paperNumber": 27,
+     "e": "With «they», the present simple negative is don't."
     },
     {
      "m": 1,
@@ -378,7 +390,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "where"
      ],
      "a": 2,
-     "paperNumber": 28
+     "paperNumber": 28,
+     "e": "«if» introduces a condition: I don't know if…"
     },
     {
      "m": 1,
@@ -390,7 +403,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "campaigns"
      ],
      "a": 3,
-     "paperNumber": 29
+     "paperNumber": 29,
+     "e": "«campaigns» are organised efforts to promote something."
     },
     {
      "m": 1,
@@ -402,7 +416,8 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "excessive"
      ],
      "a": 2,
-     "paperNumber": 30
+     "paperNumber": 30,
+     "e": "«careful» describes a person who takes care."
     }
    ]
   },

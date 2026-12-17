@@ -224,7 +224,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "decoration"
           ],
           "a": 1,
-          "paperNumber": 16
+          "paperNumber": 16,
+          "e": "«description» means words that describe something."
         },
         {
           "m": 1,
@@ -235,7 +236,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "advertisement"
           ],
           "a": 2,
-          "paperNumber": 17
+          "paperNumber": 17,
+          "e": "«advertisement» is a public notice promoting something."
         },
         {
           "m": 1,
@@ -246,7 +248,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "salary"
           ],
           "a": 0,
-          "paperNumber": 18
+          "paperNumber": 18,
+          "e": "«warranty» is a written promise to repair a product."
         },
         {
           "m": 1,
@@ -257,7 +260,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "reception"
           ],
           "a": 1,
-          "paperNumber": 19
+          "paperNumber": 19,
+          "e": "«receipt» is the paper proving you paid."
         },
         {
           "m": 1,
@@ -268,7 +272,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "policy"
           ],
           "a": 2,
-          "paperNumber": 20
+          "paperNumber": 20,
+          "e": "«policy» is an official set of rules."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
@@ -289,7 +294,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "have bought"
           ],
           "a": 0,
-          "paperNumber": 21
+          "paperNumber": 21,
+          "e": "With «yesterday», use the past simple: bought."
         },
         {
           "m": 1,
@@ -299,7 +305,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "is"
           ],
           "a": 1,
-          "paperNumber": 22
+          "paperNumber": 22,
+          "e": "A singular subject takes is."
         },
         {
           "m": 1,
@@ -309,7 +316,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "have not"
           ],
           "a": 0,
-          "paperNumber": 23
+          "paperNumber": 23,
+          "e": "A finished past action takes did not + base verb."
         },
         {
           "m": 1,
@@ -319,7 +327,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "are displayed"
           ],
           "a": 1,
-          "paperNumber": 24
+          "paperNumber": 24,
+          "e": "Passive voice is be + past participle: are displayed."
         },
         {
           "m": 1,
@@ -329,7 +338,8 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "would take"
           ],
           "a": 0,
-          "paperNumber": 25
+          "paperNumber": 25,
+          "e": "A future plan takes will + base verb: will take."
         }
       ],
       "instruction": "Read the text. For each gap, shade in the bubble next to the correct option.",
