@@ -66,11 +66,11 @@ window.PAPERS['g6-english-2324rs'] = {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "How old ______ you? Twelve.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "There is ______ apple in the fridge.", "lines": 2, "points": [{ "m": 0.5, "t": "an" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "She likes cooking, but she ______ like music.", "lines": 2, "points": [{ "m": 0.5, "t": "doesn't" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "Ali is taller ______ Ahmed.", "lines": 2, "points": [{ "m": 0.5, "t": "than" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "______ is that boy? Omar.", "lines": 2, "points": [{ "m": 0.5, "t": "who" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "How old ______ you? Twelve.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }], "e": "«you» takes «are»: how old are you?" },
+    { "paperNumber": 7, "m": 0.5, "q": "There is ______ apple in the fridge.", "lines": 2, "points": [{ "m": 0.5, "t": "an" }], "e": "«an» before a vowel sound: an apple." },
+    { "paperNumber": 8, "m": 0.5, "q": "She likes cooking, but she ______ like music.", "lines": 2, "points": [{ "m": 0.5, "t": "doesn't" }], "e": "Negative present simple: she doesn't like music." },
+    { "paperNumber": 9, "m": 0.5, "q": "Ali is taller ______ Ahmed.", "lines": 2, "points": [{ "m": 0.5, "t": "than" }], "e": "Comparative with «than»: taller than Ahmed." },
+    { "paperNumber": 10, "m": 0.5, "q": "______ is that boy? Omar.", "lines": 2, "points": [{ "m": 0.5, "t": "who" }], "e": "«who» asks about a person: who is that boy?" }
    ]
   },
   {

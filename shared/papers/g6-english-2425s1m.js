@@ -120,6 +120,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     {
      "m": 1,
      "paperNumber": 1,
+     "e": "A puzzle is a game made of pieces that fit together.",
      "q": "Picture 1 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v1.png",
      "fc": "Picture 1",
@@ -129,6 +130,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     {
      "m": 1,
      "paperNumber": 2,
+     "e": "A tower is a tall narrow building.",
      "q": "Picture 2 — write the word (5 letters): _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v2.png",
      "fc": "Picture 2",
@@ -138,6 +140,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     {
      "m": 1,
      "paperNumber": 3,
+     "e": "A website is a set of pages on the internet.",
      "q": "Picture 3 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v3.png",
      "fc": "Picture 3",
@@ -147,6 +150,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     {
      "m": 1,
      "paperNumber": 4,
+     "e": "A wall is the side of a room or a building.",
      "q": "Picture 4 — write the word (4 letters): _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v4.png",
      "fc": "Picture 4",
@@ -156,6 +160,7 @@ window.PAPERS['g6-english-2425s1m'] = {
     {
      "m": 1,
      "paperNumber": 5,
+     "e": "Karate is a Japanese fighting sport.",
      "q": "Picture 5 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s1m-v5.png",
      "fc": "Picture 5",

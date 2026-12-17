@@ -66,11 +66,11 @@ window.PAPERS['g6-english-2324ev'] = {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "Ahmad is from Oman. ______ is Omani.", "lines": 2, "points": [{ "m": 0.5, "t": "He" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "Look! There ______ six books in the bag.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "I have got a new bike. I ______ happy now!", "lines": 2, "points": [{ "m": 0.5, "t": "am" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "Where ______ you go yesterday? I went to Muscat.", "lines": 2, "points": [{ "m": 0.5, "t": "did" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "Who ______ the e-mail from? It's from Maha.", "lines": 2, "points": [{ "m": 0.5, "t": "is" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "Ahmad is from Oman. ______ is Omani.", "lines": 2, "points": [{ "m": 0.5, "t": "He" }], "e": "«He» replaces a male name: Ahmad is Omani, he is Omani." },
+    { "paperNumber": 7, "m": 0.5, "q": "Look! There ______ six books in the bag.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }], "e": "Plural subject «six books» takes «are»." },
+    { "paperNumber": 8, "m": 0.5, "q": "I have got a new bike. I ______ happy now!", "lines": 2, "points": [{ "m": 0.5, "t": "am" }], "e": "«I» takes «am»: I am happy now." },
+    { "paperNumber": 9, "m": 0.5, "q": "Where ______ you go yesterday? I went to Muscat.", "lines": 2, "points": [{ "m": 0.5, "t": "did" }], "e": "Past simple question: where did you go yesterday?" },
+    { "paperNumber": 10, "m": 0.5, "q": "Who ______ the e-mail from? It's from Maha.", "lines": 2, "points": [{ "m": 0.5, "t": "is" }], "e": "Singular subject «who» takes «is»: who is the e-mail from?" }
    ]
   },
   {

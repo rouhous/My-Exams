@@ -120,6 +120,7 @@ window.PAPERS['g6-english-2425s2'] = {
     {
      "m": 1,
      "paperNumber": 1,
+     "e": "A phone is a device used to call people.",
      "q": "Picture 1 — write the word (5 letters): _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v1.png",
      "fc": "Picture 1",
@@ -129,6 +130,7 @@ window.PAPERS['g6-english-2425s2'] = {
     {
      "m": 1,
      "paperNumber": 2,
+     "e": "A camera is a device used to take photos.",
      "q": "Picture 2 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v2.png",
      "fc": "Picture 2",
@@ -138,6 +140,7 @@ window.PAPERS['g6-english-2425s2'] = {
     {
      "m": 1,
      "paperNumber": 3,
+     "e": "A laptop is a small computer you can carry.",
      "q": "Picture 3 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v3.png",
      "fc": "Picture 3",
@@ -147,6 +150,7 @@ window.PAPERS['g6-english-2425s2'] = {
     {
      "m": 1,
      "paperNumber": 4,
+     "e": "A screen is the flat part of a device that shows pictures.",
      "q": "Picture 4 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v4.png",
      "fc": "Picture 4",
@@ -156,6 +160,7 @@ window.PAPERS['g6-english-2425s2'] = {
     {
      "m": 1,
      "paperNumber": 5,
+     "e": "A printer is a machine that puts text on paper.",
      "q": "Picture 5 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2425s2-v5.png",
      "fc": "Picture 5",

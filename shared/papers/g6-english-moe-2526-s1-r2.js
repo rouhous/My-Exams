@@ -248,6 +248,7 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
     {
      "m": 1,
      "paperNumber": 1,
+     "e": "A speaker is a device that plays sound.",
      "q": "Picture 1 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-r2-v1.png",
      "fc": "Picture 1",
@@ -262,6 +263,7 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
     {
      "m": 1,
      "paperNumber": 2,
+     "e": "Karate is a Japanese fighting sport.",
      "q": "Picture 2 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-r2-v2.png",
      "fc": "Picture 2",
@@ -276,6 +278,7 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
     {
      "m": 1,
      "paperNumber": 3,
+     "e": "A wall is the side of a room or a building.",
      "q": "Picture 3 — write the word (4 letters): _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-r2-v3.png",
      "fc": "Picture 3",
@@ -290,6 +293,7 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
     {
      "m": 1,
      "paperNumber": 4,
+     "e": "A puzzle is a game made of pieces that fit together.",
      "q": "Picture 4 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-r2-v4.png",
      "fc": "Picture 4",
@@ -304,6 +308,7 @@ window.PAPERS['g6-english-moe-2526-s1-r2'] = {
     {
      "m": 1,
      "paperNumber": 5,
+     "e": "A roof is the top cover of a building.",
      "q": "Picture 5 — write the word (4 letters): _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-r2-v5.png",
      "fc": "Picture 5",

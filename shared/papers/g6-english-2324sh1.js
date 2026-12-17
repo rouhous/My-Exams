@@ -65,11 +65,11 @@ window.PAPERS['g6-english-2324sh1'] = {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "Hello, I ______ Salma. I live in Muscat.", "lines": 2, "points": [{ "m": 0.5, "t": "am" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "She has ______ brown hair.", "lines": 2, "points": [{ "m": 0.5, "t": "got" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "______ did you go in the holiday? I went to Salalah.", "lines": 2, "points": [{ "m": 0.5, "t": "Where" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "Did they watch television? No, they ______", "lines": 2, "points": [{ "m": 0.5, "t": "didn't" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "Huda is ______ teacher.", "lines": 2, "points": [{ "m": 0.5, "t": "a" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "Hello, I ______ Salma. I live in Muscat.", "lines": 2, "points": [{ "m": 0.5, "t": "am" }], "e": "«I» takes «am»: I am Salma." },
+    { "paperNumber": 7, "m": 0.5, "q": "She has ______ brown hair.", "lines": 2, "points": [{ "m": 0.5, "t": "got" }], "e": "«has got» describes possession: she has got brown hair." },
+    { "paperNumber": 8, "m": 0.5, "q": "______ did you go in the holiday? I went to Salalah.", "lines": 2, "points": [{ "m": 0.5, "t": "Where" }], "e": "«where» asks about a place: where did you go?" },
+    { "paperNumber": 9, "m": 0.5, "q": "Did they watch television? No, they ______", "lines": 2, "points": [{ "m": 0.5, "t": "didn't" }], "e": "Short negative answer to a past question: no, they didn't." },
+    { "paperNumber": 10, "m": 0.5, "q": "Huda is ______ teacher.", "lines": 2, "points": [{ "m": 0.5, "t": "a" }], "e": "«a» before a consonant sound: a teacher." }
    ]
   },
   {

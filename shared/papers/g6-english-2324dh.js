@@ -66,11 +66,11 @@ window.PAPERS['g6-english-2324dh'] = {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "She likes reading books but she ______ like cooking.", "lines": 2, "points": [{ "m": 0.5, "t": "doesn't" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "Rugs are made ______ wool.", "lines": 2, "points": [{ "m": 0.5, "t": "of" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "Last week, we went ______ Nizwa.", "lines": 2, "points": [{ "m": 0.5, "t": "to" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "She goes to work ______ 7 o'clock.", "lines": 2, "points": [{ "m": 0.5, "t": "at" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "I live ______ Qatar.", "lines": 2, "points": [{ "m": 0.5, "t": "in" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "She likes reading books but she ______ like cooking.", "lines": 2, "points": [{ "m": 0.5, "t": "doesn't" }], "e": "«but» after «likes» takes the negative «doesn't»: she doesn't like cooking." },
+    { "paperNumber": 7, "m": 0.5, "q": "Rugs are made ______ wool.", "lines": 2, "points": [{ "m": 0.5, "t": "of" }], "e": "«made of» names the material: made of wool." },
+    { "paperNumber": 8, "m": 0.5, "q": "Last week, we went ______ Nizwa.", "lines": 2, "points": [{ "m": 0.5, "t": "to" }], "e": "«go to» + place: we went to Nizwa." },
+    { "paperNumber": 9, "m": 0.5, "q": "She goes to work ______ 7 o'clock.", "lines": 2, "points": [{ "m": 0.5, "t": "at" }], "e": "«at» + clock time: at 7 o'clock." },
+    { "paperNumber": 10, "m": 0.5, "q": "I live ______ Qatar.", "lines": 2, "points": [{ "m": 0.5, "t": "in" }], "e": "«in» + country: I live in Qatar." }
    ]
   },
   {

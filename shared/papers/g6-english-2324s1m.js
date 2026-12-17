@@ -66,11 +66,11 @@ window.PAPERS['g6-english-2324s1m'] = {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "How ______ is this bag? It is 10 rials.", "lines": 2, "points": [{ "m": 0.5, "t": "much" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "This bowl is ______ Palestine.", "lines": 2, "points": [{ "m": 0.5, "t": "from" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "Where ______ you go? I went to Muscat.", "lines": 2, "points": [{ "m": 0.5, "t": "did" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "They get up ______ six o'clock.", "lines": 2, "points": [{ "m": 0.5, "t": "at" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "I like playing basketball ______ tennis.", "lines": 2, "points": [{ "m": 0.5, "t": "and" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "How ______ is this bag? It is 10 rials.", "lines": 2, "points": [{ "m": 0.5, "t": "much" }], "e": "«how much» asks about price: how much is this bag?" },
+    { "paperNumber": 7, "m": 0.5, "q": "This bowl is ______ Palestine.", "lines": 2, "points": [{ "m": 0.5, "t": "from" }], "e": "«from» + origin: this bowl is from Palestine." },
+    { "paperNumber": 8, "m": 0.5, "q": "Where ______ you go? I went to Muscat.", "lines": 2, "points": [{ "m": 0.5, "t": "did" }], "e": "Past simple question: where did you go?" },
+    { "paperNumber": 9, "m": 0.5, "q": "They get up ______ six o'clock.", "lines": 2, "points": [{ "m": 0.5, "t": "at" }], "e": "«at» + clock time: they get up at six o'clock." },
+    { "paperNumber": 10, "m": 0.5, "q": "I like playing basketball ______ tennis.", "lines": 2, "points": [{ "m": 0.5, "t": "and" }], "e": "«and» joins two things you like: basketball and tennis." }
    ]
   },
   {

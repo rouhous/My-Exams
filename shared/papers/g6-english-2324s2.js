@@ -66,11 +66,11 @@ window.PAPERS['g6-english-2324s2'] = {
    "title": "GRAMMAR (Items 6–10)",
    "instruction": "Complete each sentence with ONE word only.",
    "items": [
-    { "paperNumber": 6, "m": 0.5, "q": "I ______ from Oman.", "lines": 2, "points": [{ "m": 0.5, "t": "am" }] },
-    { "paperNumber": 7, "m": 0.5, "q": "It is ______ necklace.", "lines": 2, "points": [{ "m": 0.5, "t": "a" }] },
-    { "paperNumber": 8, "m": 0.5, "q": "How ______ books do you have?", "lines": 2, "points": [{ "m": 0.5, "t": "many" }] },
-    { "paperNumber": 9, "m": 0.5, "q": "These ______ origami birds.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }] },
-    { "paperNumber": 10, "m": 0.5, "q": "She came ______ Sunday.", "lines": 2, "points": [{ "m": 0.5, "t": "on" }] }
+    { "paperNumber": 6, "m": 0.5, "q": "I ______ from Oman.", "lines": 2, "points": [{ "m": 0.5, "t": "am" }], "e": "«I» takes «am»: I am from Oman." },
+    { "paperNumber": 7, "m": 0.5, "q": "It is ______ necklace.", "lines": 2, "points": [{ "m": 0.5, "t": "a" }], "e": "«a» before a consonant sound: a necklace." },
+    { "paperNumber": 8, "m": 0.5, "q": "How ______ books do you have?", "lines": 2, "points": [{ "m": 0.5, "t": "many" }], "e": "«how many» asks about a countable number: how many books?" },
+    { "paperNumber": 9, "m": 0.5, "q": "These ______ origami birds.", "lines": 2, "points": [{ "m": 0.5, "t": "are" }], "e": "Plural subject «these» takes «are»." },
+    { "paperNumber": 10, "m": 0.5, "q": "She came ______ Sunday.", "lines": 2, "points": [{ "m": 0.5, "t": "on" }], "e": "«on» + day: she came on Sunday." }
    ]
   },
   {

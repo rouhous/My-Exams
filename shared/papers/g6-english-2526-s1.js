@@ -130,6 +130,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     {
      "m": 1,
      "paperNumber": 1,
+     "e": "A camera is a device used to take photos.",
      "q": "Picture 1 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v1.png",
      "fc": "Picture 1",
@@ -139,6 +140,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     {
      "m": 1,
      "paperNumber": 2,
+     "e": "A roof is the top cover of a building.",
      "q": "Picture 2 — write the word (4 letters): _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v2.png",
      "fc": "Picture 2",
@@ -148,6 +150,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     {
      "m": 1,
      "paperNumber": 3,
+     "e": "A factory is a building where goods are made.",
      "q": "Picture 3 — write the word (7 letters): _ _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v3.png",
      "fc": "Picture 3",
@@ -157,6 +160,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     {
      "m": 1,
      "paperNumber": 4,
+     "e": "A laptop is a small computer you can carry.",
      "q": "Picture 4 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v4.png",
      "fc": "Picture 4",
@@ -166,6 +170,7 @@ window.PAPERS['g6-english-2526-s1'] = {
     {
      "m": 1,
      "paperNumber": 5,
+     "e": "Tennis is a game played with rackets and a ball.",
      "q": "Picture 5 — write the word (6 letters): _ _ _ _ _ _",
      "f": "shared/ill/moe-g6-english-2526-s1-v5.png",
      "fc": "Picture 5",
