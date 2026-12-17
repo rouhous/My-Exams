@@ -124,7 +124,7 @@ window.PAPERS['g7-english-2324s2'] = {
      "Watching cartoon is enjoyable. Not only kids like cartoon shows, but most people like to watch them. There are some good sides about watching cartoon shows and some bad sides.",
      "Cartoon shows help children to understand ideas and to develop their memories. They can help kids to see the world with colours. The cartoons can take the child on journeys in the world of reality and imagination. Cartoon shows carry many good things like friendship, hard work and helping others. They help children to improve their language. They can learn words in Arabic or English. They can also memorize sentences.",
      "However, some cartoons have some bad sides, for example, fighting. Children can fight others like their friends and their family members as well. Watching cartoon shows can make children sitting in front of the television for long time and not to play outside with their friends. This also can cause some health problems like eye pain.",
-     "Personally, I advise parents to select the best cartoon shows for their kids. They should also specify short time for them to watch these shows. Children can watch only three shows a week."
+     "Personally, I advise parents to select the best cartoon shows for their kids. They should also specify short time for them to watch these shows. Children can watch only three shows a week. Parents should watch the shows with their children and talk about them."
     ]
    },
    "items": [

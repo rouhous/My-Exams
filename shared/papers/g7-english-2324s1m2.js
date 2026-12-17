@@ -125,7 +125,7 @@ window.PAPERS['g7-english-2324s1m2'] = {
      "Nowadays, most people like spending their free time watching videos in the social media sites like YouTube, Instagram and Snapchat for entertainment and education. In general, parents like watching news and comedy shows, but children love watching cartoons and famous youTubers' shows. However, spending time watching videos in internet has both good and bad sides.",
      "Watching online videos is a great way to know what is happening in the world immediately. Students can use YouTube to learn more about their lessons. Teachers can find useful educational videos for their classes. In addition, people can watch their favourite movies at each time they like even after a week or a month of broadcasting them.",
      "However, watching a lot of videos can cause health problems such as obesity. People get overweight because of eating junk food while they are watching online videos. They never do exercises. Social media video sites also can waste students' time. They spend a lot of time watching and they forget to do their homework.",
-     "I think that parents should specify not more than two hours a day for their children to watch online videos. They also need to choose suitable videos for their children to watch."
+     "I think that parents should specify not more than two hours a day for their children to watch online videos. They also need to choose suitable videos for their children to watch. They should also watch the videos with them."
     ]
    },
    "items": [

@@ -125,7 +125,7 @@ window.PAPERS['g7-english-2324s1e'] = {
      "First, it helps you to know about cultures, arts, and some other aspects of life. It has different types. For example, science fiction stories are about life in the future or other planets. Detective stories are about people who try to solve crimes. The writer Agatha Christie wrote 90 stories of this type. They are all amazing stories.",
      "Second, it develops language skills and vocabulary. You will learn many new words and improve your vocabulary list. By reading stories, you will learn different adjectives. For example, the words in horror stories are different than the words used in adventure stories.",
      "Third, it helps you reduce stress. You are building new and creative thoughts, pictures, and opinions in your mind. You will relax and calm.",
-     "In conclusion, you must read daily for at least 30 minutes. It is a great pleasure to sit in a quiet place and enjoy reading. Reading a good story book is the most enjoyable experience readers can have."
+     "In conclusion, you must read daily for at least 30 minutes. It is a great pleasure to sit in a quiet place and enjoy reading. Reading a good story book is the most enjoyable experience readers can have. A small book in your bag is enough to begin."
     ]
    },
    "items": [

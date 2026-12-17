@@ -126,7 +126,7 @@ window.PAPERS['g7-english-2324s1dh'] = {
      "Firstly, fast food may taste great, but it does not provide enough nutrition to our bodies. It has too much fat, sugar and carbohydrates that do not give us the energy we need throughout the day. After eating fast food, people may feel lazy and even still hungry.",
      "Also, eating fast food can cause obesity which means being very fat over time. Most fast food is deep fried in oil and has many calories. Fast food also has a lot of carbohydrates that get converted to sugar and make people fat. Being fat is not good as one cannot have an active life.",
      "Finally, being on a fast food diet can lead to poor health. Fast food is known to cause heart disease, high blood pressure, diabetes, and other health problems.",
-     "To conclude, people must avoid fast food as it can lead to many health problems. They should eat healthy food such as meat, vegetables, and diary."
+     "To conclude, people must avoid fast food as it can lead to many health problems. They should eat healthy food such as meat, vegetables, and diary. They should also drink enough water every day."
     ]
    },
    "items": [
