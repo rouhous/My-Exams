@@ -17,7 +17,7 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
   "timeAr": "ثلاث ساعات",
   "timeMinutes": 180,
   "totalMarks": 70,
-  "pages": 13,
+  "pages": 14,
   "lang": "en",
   "letters": "ABCDEFGH",
   "sourcePdf": null,

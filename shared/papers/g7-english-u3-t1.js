@@ -500,7 +500,7 @@ window.PAPERS["g7-english-u3-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a paragraph about the family trip to the mountain village. Use ALL the information in the box. Your writing should be correct and well organised. Information box: Journey — a weekend trip to a mountain village · Travelled — by car, early on Friday · Problem — one road was closed for repairs · What the family did — visited a craft exhibition and climbed the fort · Advice from the shopkeeper — drive slowly because the bends are narrow.",
+   "instruction": "Write a paragraph about the family trip to the mountain village. Use ALL the information in the box. Write at least 80 words. Your writing should be correct and well organised. Information box: Journey — a weekend trip to a mountain village · Travelled — by car, early on Friday · Problem — one road was closed for repairs · What the family did — visited a craft exhibition and climbed the fort · Advice from the shopkeeper — drive slowly because the bends are narrow.",
    "items": [
     {
      "m": 5,
@@ -510,7 +510,7 @@ window.PAPERS["g7-english-u3-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,
@@ -544,7 +544,7 @@ window.PAPERS["g7-english-u3-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,

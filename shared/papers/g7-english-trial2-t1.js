@@ -525,7 +525,7 @@ window.PAPERS["g7-english-trial2-t1"] = {
   {
    "title": "WRITING 1",
    "newPage": true,
-   "instruction": "Write a paragraph about a famous Omani navigator called Ahmed bin Majid. Use ALL the information in the box. Your writing should be correct and well organized. Information box: Ahmed bin Majid — navigator — born / 1421 / Julfar — write / many books about the sea — guide / sailors in the Indian Ocean — call / \"The Lion of the Sea\" — die / 1500.",
+   "instruction": "Write a paragraph about a famous Omani navigator called Ahmed bin Majid. Use ALL the information in the box. Write at least 80 words. Your writing should be correct and well organized. Information box: Ahmed bin Majid — navigator — born / 1421 / Julfar — write / many books about the sea — guide / sailors in the Indian Ocean — call / \"The Lion of the Sea\" — die / 1500.",
    "items": [
     {
      "m": 4,

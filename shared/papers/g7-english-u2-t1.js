@@ -500,7 +500,7 @@ window.PAPERS["g7-english-u2-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a paragraph about the class visit to the wadi. Use ALL the information in the box. Your writing should be correct and well organised. Information box: Place — a wadi near a nature reserve · Guides — two rangers · What the class saw — animal tracks and a young bird · What the class did — wrote notes and collected three plastic bottles · Next step — a report for the school noticeboard.",
+   "instruction": "Write a paragraph about the class visit to the wadi. Use ALL the information in the box. Write at least 80 words. Your writing should be correct and well organised. Information box: Place — a wadi near a nature reserve · Guides — two rangers · What the class saw — animal tracks and a young bird · What the class did — wrote notes and collected three plastic bottles · Next step — a report for the school noticeboard.",
    "items": [
     {
      "m": 5,
@@ -510,7 +510,7 @@ window.PAPERS["g7-english-u2-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,
@@ -544,7 +544,7 @@ window.PAPERS["g7-english-u2-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,

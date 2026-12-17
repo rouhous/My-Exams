@@ -500,7 +500,7 @@ window.PAPERS["g7-english-u1-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a paragraph about the school arts evening. Use ALL the information in the box. Your writing should be correct and well organised. Information box: Event — School Arts Evening · Day — last Thursday · Place — main hall · Performances — a short comedy, music and a song · Money raised — 120 Omani rials for the library · Next event — poetry reading in March.",
+   "instruction": "Write a paragraph about the school arts evening. Use ALL the information in the box. Write at least 80 words. Your writing should be correct and well organised. Information box: Event — School Arts Evening · Day — last Thursday · Place — main hall · Performances — a short comedy, music and a song · Money raised — 120 Omani rials for the library · Next event — poetry reading in March.",
    "items": [
     {
      "m": 5,
@@ -510,7 +510,7 @@ window.PAPERS["g7-english-u1-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,
@@ -544,7 +544,7 @@ window.PAPERS["g7-english-u1-t1"] = {
      "points": [
       {
        "m": 1,
-       "t": "Writes at least 60 words."
+       "t": "Writes at least 80 words."
       },
       {
        "m": 1,

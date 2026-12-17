@@ -376,25 +376,27 @@ window.PAPERS["g10-english-u4-t1"] = {
     },
     {
      "m": 1,
-     "q": "4. What did merchants exchange?",
+     "q": "4. What do written records help historians to do?",
      "o": [
-      "Goods and ideas",
-      "Passwords",
-      "Apps"
+      "Build new roads",
+      "Understand the past",
+      "Predict the weather"
      ],
-     "a": 0,
-     "paperNumber": 4
+     "a": 1,
+     "paperNumber": 4,
+     "e": "النص: «Historians study buildings, objects and written records to understand the past»."
     },
     {
      "m": 1,
-     "q": "5. What does heritage include?",
+     "q": "5. What does heritage help people understand?",
      "o": [
-      "Only phones",
-      "Cultural and historical traditions",
-      "Only new buildings"
+      "The weather",
+      "The price of goods",
+      "Their identity"
      ],
-     "a": 1,
-     "paperNumber": 5
+     "a": 2,
+     "paperNumber": 5,
+     "e": "النص: «it helps people understand their identity»."
     },
     {
      "m": 1,
@@ -409,25 +411,27 @@ window.PAPERS["g10-english-u4-t1"] = {
     },
     {
      "m": 1,
-     "q": "7. How can students help?",
+     "q": "7. What provides evidence about earlier communities?",
      "o": [
-      "Respect historical places",
-      "Damage sites",
-      "Remove objects"
+      "Tourist shops",
+      "Modern factories",
+      "Archaeological sites"
      ],
-     "a": 0,
-     "paperNumber": 7
+     "a": 2,
+     "paperNumber": 7,
+     "e": "النص: «Archaeological sites provide evidence about earlier communities»."
     },
     {
      "m": 1,
-     "q": "8. What should students share?",
+     "q": "8. What do people share with future generations?",
      "o": [
-      "Private passwords",
-      "Accurate information",
-      "Rumours"
+      "Their history",
+      "Their passwords",
+      "Their cars"
      ],
-     "a": 1,
-     "paperNumber": 8
+     "a": 0,
+     "paperNumber": 8,
+     "e": "النص: «share their history with future generations»."
     },
     {
      "m": 1,

@@ -538,7 +538,7 @@ window.PAPERS["g7-english-trial1-t1"] = {
   },
   {
    "title": "WRITING 1",
-   "instruction": "Write a paragraph about a great traveller called Ibn Battuta. Use ALL the information in the box. Your writing should be correct and well organized. Information box: Ibn Battuta — traveller — born / 1304 / Tangier — travel / 30 years — visit / many countries like Egypt and India — write / \"The Rihla\" book — died / 1369 / Morocco.",
+   "instruction": "Write a paragraph about a great traveller called Ibn Battuta. Use ALL the information in the box. Write at least 80 words. Your writing should be correct and well organized. Information box: Ibn Battuta — traveller — born / 1304 / Tangier — travel / 30 years — visit / many countries like Egypt and India — write / \"The Rihla\" book — died / 1369 / Morocco.",
    "items": [
     {
      "m": 4,
