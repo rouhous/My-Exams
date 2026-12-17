@@ -317,71 +317,19 @@ window.PAPERS["g9-english-u3-t1"] = {
     "title": "Activities",
     "body": [
      "Match four learners to five activities. One extra.",
-     "A: Interactive media club: explore how a story or film can change in response to what an audience chooses.",
-     "B: Health design workshop: create and test simple reminder devices that support people's everyday routines.",
-     "C: Image technology group: learn how software identifies patterns and why humans must verify results.",
-     "D: Sports technology workshop: compare distance and movement information from safe wearable sensors.",
-     "E: Cooking club: learn to prepare simple, healthy meals for the family."
+     "A: Interactive media club: explore how a story or film can change in response to what an audience chooses. Members meet on Monday afternoons, plan two or three different endings and test them on classmates to see which choices keep the story clear and interesting. Visitors are welcome to watch a test.",
+     "B: Health design workshop: create and test simple reminder devices that support people's everyday routines. Students meet on Tuesday afternoons, talk to older relatives about the help they need and build a small working model before testing it carefully. The best models are shown to the school nurse for advice.",
+     "C: Image technology group: learn how software identifies patterns and why humans must verify results. Members meet on Wednesday afternoons, test a simple program with photographs and discuss the mistakes it makes and the checks a person must still do. They also write a short list of rules for safe use.",
+     "D: Sports technology workshop: compare distance and movement information from safe wearable sensors. The group meets on Thursday afternoons, records the results of short runs and compares them, then explains what the numbers do and do not show. They also compare the data with their own observations on the track.",
+     "E: Cooking club: learn to prepare simple, healthy meals for the family. Members meet in the school kitchen on Sunday mornings, follow safe instructions, prepare a meal in small groups and take the recipe home to cook again. Every member washes the equipment and writes a shopping list for next week."
     ]
    },
    "items": [
-    {
-     "m": 1,
-     "paperNumber": 1,
-     "q": "Person 1: Amal is designing a reminder system and wants to learn how safe technology can assist older relatives at home.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 1,
-     "e": "يناسب النشاط B."
-    },
-    {
-     "m": 1,
-     "paperNumber": 2,
-     "q": "Person 2: Rashid wants to understand how computer programs recognise patterns in photographs without replacing human decisions.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 2,
-     "e": "يناسب النشاط C."
-    },
-    {
-     "m": 1,
-     "paperNumber": 3,
-     "q": "Person 3: Huda enjoys filming and hopes to create interactive entertainment that responds to the viewer's choices.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 0,
-     "e": "يناسب النشاط A."
-    },
-    {
-     "m": 1,
-     "paperNumber": 4,
-     "q": "Person 4: Salim wants to predict his team's performance by using sensor readings collected during running practice.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 3,
-     "e": "يناسب النشاط D."
-    }
-   ]
+     {"m": 1, "paperNumber": 1, "q": "Person 1: Amal is designing a reminder system and wants to learn how safe technology can assist older relatives at home, and she would like to test a simple model.", "o": ["A", "B", "C", "D", "E"], "a": 1, "e": "يناسب النشاط B."},
+     {"m": 1, "paperNumber": 2, "q": "Person 2: Rashid wants to understand how computer programs recognise patterns in photographs without replacing human decisions, and he asks good questions about mistakes. and he wants to test a program with real photographs.", "o": ["A", "B", "C", "D", "E"], "a": 2, "e": "يناسب النشاط C."},
+     {"m": 1, "paperNumber": 3, "q": "Person 3: Huda enjoys filming and hopes to create interactive entertainment that responds to the viewer's choices, and she has already planned two endings. and she has already filmed a short scene with her cousin.", "o": ["A", "B", "C", "D", "E"], "a": 0, "e": "يناسب النشاط A."},
+     {"m": 1, "paperNumber": 4, "q": "Person 4: Salim wants to predict his team's performance by using sensor readings collected during running practice, and he enjoys comparing the numbers. and he wants to learn how to explain results to the team.", "o": ["A", "B", "C", "D", "E"], "a": 3, "e": "يناسب النشاط D."}
+    ]
   },
   {
    "title": "READING 2 (Items 5–10)",

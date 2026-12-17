@@ -317,71 +317,19 @@ window.PAPERS["g9-english-u1-t1"] = {
     "title": "Activities",
     "body": [
      "Match four learners to five activities. One extra.",
-     "A: Meet a group of young astronomers who explore the night sky and share discoveries through short presentations.",
-     "B: Learn to paint and design personal posters that show your ideas, interests and individual style.",
-     "C: Join a football team that welcomes new players and values teamwork, respect and regular practice.",
-     "D: Listen to students share family traditions and create a short bilingual collection of personal memories.",
-     "E: Chess club: learn new openings and play friendly matches every Wednesday after school."
+     "A: Meet a group of young astronomers who explore the night sky and share discoveries through short presentations. The club meets on Monday evenings, and members use the school telescope and simple star maps to record what they see each week. New members are welcome, and no experience is needed.",
+     "B: Learn to paint and design personal posters that show your ideas, interests and individual style. The art room is open every Tuesday afternoon, and a teacher shows beginners how to mix colours and to plan a clear, attractive layout. All materials are provided, and the best posters go on the school wall.",
+     "C: Join a football team that welcomes new players and values teamwork, respect and regular practice. Training takes place on Sunday and Wednesday afternoons, and the coach asks every player to arrive on time and to support the others. New players may join a trial session before they decide to stay.",
+     "D: Listen to students share family traditions and create a short bilingual collection of personal memories. Members meet on Thursday afternoons, and each student prepares three questions to ask an older relative before writing the story in two languages. The collection is printed and given to every family at the end of the term.",
+     "E: Chess club: learn new openings and play friendly matches every Wednesday after school. The club has a quiet room, several boards and a coach who explains mistakes, and beginners are paired with older students during their first month. Members may also play a friendly match against another school each term."
     ]
    },
    "items": [
-    {
-     "m": 1,
-     "paperNumber": 1,
-     "q": "Person 1: Hamad enjoys designing posters that express his personality through colours, shapes and drawings. He wants to practise creative techniques.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 1,
-     "e": "يناسب النشاط B."
-    },
-    {
-     "m": 1,
-     "paperNumber": 2,
-     "q": "Person 2: Salma has moved to a new town and wants to learn about classmates' family traditions and the stories behind them.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 3,
-     "e": "يناسب النشاط D."
-    },
-    {
-     "m": 1,
-     "paperNumber": 3,
-     "q": "Person 3: Rashid is shy when speaking to strangers but enjoys astronomy and hopes to meet others who share this interest.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 0,
-     "e": "يناسب النشاط A."
-    },
-    {
-     "m": 1,
-     "paperNumber": 4,
-     "q": "Person 4: Amal enjoys sport and wants to work with a small team while improving her football skills.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 2,
-     "e": "يناسب النشاط C."
-    }
-   ]
+     {"m": 1, "paperNumber": 1, "q": "Person 1: Hamad enjoys designing posters that express his personality through colours, shapes and drawings. He wants to practise creative techniques. He also wants his work to be clear for other people to read.", "o": ["A", "B", "C", "D", "E"], "a": 1, "e": "يناسب النشاط B."},
+     {"m": 1, "paperNumber": 2, "q": "Person 2: Salma has moved to a new town and wants to learn about classmates' family traditions and the stories behind them. She would like to practise writing in both languages as well.", "o": ["A", "B", "C", "D", "E"], "a": 3, "e": "يناسب النشاط D."},
+     {"m": 1, "paperNumber": 3, "q": "Person 3: Rashid is shy when speaking to strangers but enjoys astronomy and hopes to meet others who share this interest. He hopes to meet students who share this interest and to learn from them.", "o": ["A", "B", "C", "D", "E"], "a": 0, "e": "يناسب النشاط A."},
+     {"m": 1, "paperNumber": 4, "q": "Person 4: Amal enjoys sport and wants to work with a small team while improving her football skills. She wants to train regularly with a coach and to improve her fitness.", "o": ["A", "B", "C", "D", "E"], "a": 2, "e": "يناسب النشاط C."}
+    ]
   },
   {
    "title": "READING 2 (Items 5–10)",

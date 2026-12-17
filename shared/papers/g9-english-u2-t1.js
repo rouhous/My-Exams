@@ -317,71 +317,19 @@ window.PAPERS["g9-english-u2-t1"] = {
     "title": "Activities",
     "body": [
      "Match four learners to five activities. One extra.",
-     "A: Audio skills club: learn to record, edit and check interviews without changing what speakers meant.",
-     "B: Pronunciation circle: practise listening carefully and saying unfamiliar words with friendly feedback.",
-     "C: Family memories: plan respectful questions and record older relatives telling stories about the past.",
-     "D: Translation workshop: compare messages in two languages and learn how to explain a meaning accurately.",
-     "E: Sports day committee: help to plan the races, the prizes and the timetable for sports day."
+     "A: Audio skills club: learn to record, edit and check interviews without changing what speakers meant. Members meet in the media room on Tuesday afternoons, and they practise with simple recorders before they edit a short interview on a computer and check the sound. Members also record a short programme for the school.",
+     "B: Pronunciation circle: practise listening carefully and saying unfamiliar words with friendly feedback. The group meets at lunchtime on Wednesdays in a quiet room, and every session begins with short listening games before members repeat new words in pairs and record themselves. Each member keeps a recording to hear the change.",
+     "C: Family memories: plan respectful questions and record older relatives telling stories about the past. Members meet on Thursday afternoons, write down three careful questions and record an older relative at home, then save the file with the speaker's permission. The group listens to one story together at the end.",
+     "D: Translation workshop: compare messages in two languages and learn how to explain a meaning accurately. Students bring short texts from home, work in pairs to compare two versions and discuss which words keep the meaning and which change it. A teacher checks the final versions before they are shared.",
+     "E: Sports day committee: help to plan the races, the prizes and the timetable for sports day. Members meet on Sunday mornings, contact the teachers and the older students, and prepare a clear programme that is printed and given to every class. The committee also checks the equipment before the day."
     ]
    },
    "items": [
-    {
-     "m": 1,
-     "paperNumber": 1,
-     "q": "Person 1: Maryam would like to interview elderly relatives about the words and expressions they used when they were younger.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 2,
-     "e": "يناسب النشاط C."
-    },
-    {
-     "m": 1,
-     "paperNumber": 2,
-     "q": "Person 2: Salim finds English pronunciation difficult and wants patient practice speaking and listening.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 1,
-     "e": "يناسب النشاط B."
-    },
-    {
-     "m": 1,
-     "paperNumber": 3,
-     "q": "Person 3: Nasser wants to learn how cameras and microphones capture conversations without losing the speaker's meaning.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 0,
-     "e": "يناسب النشاط A."
-    },
-    {
-     "m": 1,
-     "paperNumber": 4,
-     "q": "Person 4: Fatma has prepared a bilingual project and needs advice on expressing the same idea clearly in different languages.",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D",
-      "E"
-     ],
-     "a": 3,
-     "e": "يناسب النشاط D."
-    }
-   ]
+     {"m": 1, "paperNumber": 1, "q": "Person 1: Maryam would like to interview elderly relatives about the words and expressions they used when they were younger, and she wants to record their voices clearly. and to save them safely.", "o": ["A", "B", "C", "D", "E"], "a": 2, "e": "يناسب النشاط C."},
+     {"m": 1, "paperNumber": 2, "q": "Person 2: Salim finds English pronunciation difficult and wants patient practice speaking and listening, especially with words that he has never seen before. and he would like a group where mistakes are not a problem.", "o": ["A", "B", "C", "D", "E"], "a": 1, "e": "يناسب النشاط B."},
+     {"m": 1, "paperNumber": 3, "q": "Person 3: Nasser wants to learn how cameras and microphones capture conversations without losing the speaker's meaning, and he would like to edit a short interview. and he wants to try the editing software himself.", "o": ["A", "B", "C", "D", "E"], "a": 0, "e": "يناسب النشاط A."},
+     {"m": 1, "paperNumber": 4, "q": "Person 4: Fatma has prepared a bilingual project and needs advice on expressing the same idea clearly in different languages without changing it. so that both versions sound natural and correct.", "o": ["A", "B", "C", "D", "E"], "a": 3, "e": "يناسب النشاط D."}
+    ]
   },
   {
    "title": "READING 2 (Items 5–10)",
