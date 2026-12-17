@@ -16,7 +16,7 @@ window.PAPERS["g5-arabic-train-t1"] = {
  "totalMarks": 32,
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
- "pages": 5,
+ "pages": 6,
  "sections": [
   {
    "title": "المحور الأول: قيمي الإنسانية",

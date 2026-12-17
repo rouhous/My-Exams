@@ -20,7 +20,7 @@ window.PAPERS["g5-english-moe-2526-s1-r2"] = {
   "totalMarks": 40,
   "timeMinutes": 90,
   "timeAr": "ساعة ونصف",
-  "pages": 9,
+  "pages": 11,
   "lang": "en",
   "letters": "ABCDEF",
   "figLabel": "Pictures",

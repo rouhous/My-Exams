@@ -16,7 +16,7 @@ window.PAPERS["g5-arabic-trial1-t1"] = {
   "totalMarks": 40,
   "timeMinutes": 120,
   "timeAr": "ساعتان",
-  "pages": 9,
+  "pages": 8,
   "paperNumber": 2,
   "sections": [
     {

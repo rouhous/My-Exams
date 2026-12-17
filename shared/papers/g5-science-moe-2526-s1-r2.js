@@ -20,7 +20,7 @@ window.PAPERS["g5-science-moe-2526-s1-r2"] = {
  "timeAr": "ساعة ونصف",
  "timeMinutes": 90,
  "totalMarks": 40,
- "pages": 8,
+ "pages": 14,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g05-2526-s1-8e03d6c1.pdf",
  "pastFile": "zw-g05-2526-s1-8e03d6c1.pdf",

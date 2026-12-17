@@ -21,7 +21,7 @@ window.PAPERS["g12-social-moe-2526-s1-r1"] = {
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
- "pages": 14,
+ "pages": 20,
  "coverPages": 14,
  "sections": [
   {

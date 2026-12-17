@@ -17,7 +17,7 @@ window.PAPERS["g5-arabic-u4-t1"] = {
   "totalMarks": 15,
   "timeMinutes": 45,
   "timeAr": "حصة دراسية واحدة",
-  "pages": 3,
+  "pages": 4,
   "type": "short",
   "sections": [
     {
