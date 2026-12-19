@@ -16,20 +16,20 @@
     var dir = './grade' + grade + (upper ? '/' + t : '') + '/units/';
     var out = [];
     if (grade <= 9) {
-      out.push({ t: 'اختبار شامل', d: 'مراجعة من عدة وحدات', href: base + '&mode=exam' });
-      out.push({ t: 'الامتحان النهائي ٢', d: 'نموذج نهائي كامل بمحتوى جديد', href: base + '&mode=exam&final=2' });
-      out.push({ t: 'الامتحان النهائي ٣', d: 'نموذج نهائي كامل بمحتوى جديد', href: base + '&mode=exam&final=3' });
-      out.push({ t: 'اختبار شامل عشوائي', d: 'أسئلة تتغير عند كل بداية', href: base + '&mode=random' });
+      out.push({ t: 'شامل ١', d: 'مراجعة من عدة وحدات', href: base + '&mode=exam' });
+      out.push({ t: 'نهائي ١', d: 'نموذج نهائي كامل بمحتوى جديد', href: base + '&mode=exam&final=2' });
+      out.push({ t: 'نهائي ٢', d: 'نموذج نهائي كامل بمحتوى جديد', href: base + '&mode=exam&final=3' });
+      out.push({ t: 'شامل عشوائي', d: 'أسئلة تتغير عند كل بداية', href: base + '&mode=random' });
       return out;
     }
     var d2 = grade === 10 ? './grade10/units/' : dir;
-    out.push({ t: 'اختبار شامل ١', d: 'مراجعة من عدة وحدات', href: d2 + 'comprehensive-1-preview.html?mode=full&open=1' });
+    out.push({ t: 'شامل ١', d: 'مراجعة من عدة وحدات', href: d2 + 'comprehensive-1-preview.html?mode=full&open=1' });
     if (grade === 10 || (grade === 12 && t === 'elective')) {
-      out.push({ t: 'اختبار شامل ٢', d: 'مراجعة من عدة وحدات', href: d2 + 'comprehensive-2-preview.html?mode=full&open=1' });
+      out.push({ t: 'شامل ٢', d: 'مراجعة من عدة وحدات', href: d2 + 'comprehensive-2-preview.html?mode=full&open=1' });
     }
-    out.push({ t: 'الامتحان النهائي ٢', d: 'نموذج نهائي كامل بمحتوى جديد', href: d2 + 'final-2-preview.html?mode=full&open=1' });
-    out.push({ t: 'الامتحان النهائي ٣', d: 'نموذج نهائي كامل بمحتوى جديد', href: d2 + 'final-3-preview.html?mode=full&open=1' });
-    out.push({ t: 'اختبار شامل عشوائي', d: 'أسئلة تتغير عند كل بداية', href: d2 + 'random-comprehensive.html?mode=full&open=1' });
+    out.push({ t: 'نهائي ١', d: 'نموذج نهائي كامل بمحتوى جديد', href: d2 + 'final-2-preview.html?mode=full&open=1' });
+    out.push({ t: 'نهائي ٢', d: 'نموذج نهائي كامل بمحتوى جديد', href: d2 + 'final-3-preview.html?mode=full&open=1' });
+    out.push({ t: 'شامل عشوائي', d: 'أسئلة تتغير عند كل بداية', href: d2 + 'random-comprehensive.html?mode=full&open=1' });
     return out;
   }
 
