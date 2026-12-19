@@ -107,7 +107,8 @@ function legacyRevURL(term){
  if(term==='2')return '';
  if(!/إنجليزية/.test(n))return '';
  if(g<5||g>12)return '';
- return './revision/g'+g; /* بلا .html: الموقع يخدم الروابط بلا امتداد، والتحويل 308 يربك التطبيق */
+ /* نمرّر المادة: صفحة المراجعة كانت تعرض كل المواد (انجليزي و علوم مع بعض). */
+ return './revision/g'+g+'?s='+encodeURIComponent(n); /* بلا .html: الموقع يخدم الروابط بلا امتداد، والتحويل 308 يربك التطبيق */
 }
 function revURL(term){var lg=hasRevPaper(term)?'':legacyRevURL(term);return lg||secURL(term,'rev')}
 window.jzRevURL=revURL;
