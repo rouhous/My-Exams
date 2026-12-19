@@ -207,7 +207,7 @@ if(['skill','full','random'].includes(requestedMode))$('mode').value=requestedMo
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}return a}
 function title(k){return {'lst1':'Listening 1','lst2':'Listening 2','grammar':'Grammar','vocabulary':'Vocabulary','grm':'Grammar','vcb':'Vocabulary','rdg1':'Reading 1','rdg2':'Reading 2','rdg3':'Reading 3','wrt1':'Writing 1','wrt2':'Writing 2'}[k]||k}
-function sourceModels(){return (bank[$('track').value]||[])}
+function sourceModels(){return (bank[$('track').value]||[]).filter(function(x){return x.id!=='E'&&x.id!=='F'})} /* الشاملة و النهائية في تبويب «اختبارات شاملة» */
 function sourcePart(model,key){return (model.parts||[]).find(function(p){return p.key===key})}
 function examName(model) {
  return {E:'اختبار شامل',F:'اختبار شامل إضافي'}[model.id] || model.theme || 'مراجعة عامة';

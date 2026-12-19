@@ -29,6 +29,7 @@
 <script src="./shared/jahez-nav.js?v=4f92b3b2"></script>
 <script src="./shared/site-identity.js?v=c96e04db" defer></script>
 <script src="./shared/papers-list.js?v=060ee211"></script>
+<script src="./shared/interactive-catalogue.js?v=fdeebf4d"></script>
 <script>
 var q=new URLSearchParams(location.search),g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1',kind=q.get('kind')||'unit';
 var KIND={unit:['unit','short'],trial:['trial','moe']};
@@ -41,9 +42,25 @@ var box=document.getElementById('list');
 var arr=(((window.PAPERS_LIST||{})[g]||{})[sub]||{})[tm]||[];
 var want=KIND[kind]||[];
 var rows=arr.filter(function(p){return want.indexOf(p.ty)>=0});
-if(!rows.length){box.innerHTML='<div class="pv-empty">لا توجد اختبارات منشورة في هذا القسم بعد.</div>';}
+/* الاختبارات التفاعلية الكاملة (شاملة و نهائية) كانت مدفونة داخل الوحدات،
+   فصارت تظهر هنا مع بقية الاختبارات. */
+var extra='';
+try{
+ if(kind==='trial'&&/الإنجليزية|English/i.test(sub)&&window.InteractiveCatalogue){
+   var trk=window.InteractiveCatalogue.trackFor(g,sub);
+   extra=(window.InteractiveCatalogue.items(g,trk)||[]).map(function(x){
+     return '<a class="lp-card" href="'+x.href+'">'
+       +'<div class="pv-ico">◈</div>'
+       +'<div class="lp-txt"><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+' · تفاعلي</p></div>'
+       +'<div class="lp-arrow">‹</div></a>';
+   }).join('');
+ }else if(kind==='trial'&&window.InteractiveCatalogue){
+   /* المواد الأخرى: ما فيهاش اختبارات تفاعلية كاملة، نخلّيو القائمة كيما هي. */
+ }
+}catch(e){}
+if(!rows.length&&!extra){box.innerHTML='<div class="pv-empty">لا توجد اختبارات منشورة في هذا القسم بعد.</div>';}
 else{
- box.innerHTML=rows.map(function(p){
+ box.innerHTML=extra+rows.map(function(p){
    return '<a class="lp-card" href="/paper.html?paper='+encodeURIComponent(p.i)+'">'
      +'<div class="pv-ico">▤</div>'
      +'<div class="lp-txt"><h3>'+esc(p.t)+'</h3><p>'+(p.m?p.m+' درجة':'')+'</p></div>'

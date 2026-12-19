@@ -112,30 +112,8 @@
     $('units').append(card(unitLink(index), title, topic));
     $('unit').add(new Option(title + ' · ' + topic, index));
   });
-  const mixed = card(mixedLink(false), 'اختبار شامل', 'مراجعة من عدة وحدات');
-  mixed.classList.add('om-card-comprehensive');
-  if (grade <= 9) {
-    const final2 = card(mixedLink(false) + '&final=2', 'الامتحان النهائي 2', 'نموذج نهائي كامل بمحتوى جديد');
-    const final3 = card(mixedLink(false) + '&final=3', 'الامتحان النهائي 3', 'نموذج نهائي كامل بمحتوى جديد');
-    final2.classList.add('om-card-comprehensive');
-    final3.classList.add('om-card-comprehensive');
-    $('units').append(mixed, final2, final3);
-  } else if (grade === 10) {
-    const final2 = card('./grade10/units/final-2-preview.html?mode=full&open=1', 'الامتحان النهائي 2', 'نموذج نهائي كامل بمحتوى جديد');
-    const final3 = card('./grade10/units/final-3-preview.html?mode=full&open=1', 'الامتحان النهائي 3', 'نموذج نهائي كامل بمحتوى جديد');
-    final2.classList.add('om-card-comprehensive');
-    final3.classList.add('om-card-comprehensive');
-    $('units').append(mixed, final2, final3);
-  } else {
-    const final2 = card('./grade' + grade + '/' + track + '/units/final-2-preview.html?mode=full&open=1', 'الامتحان النهائي 2', 'نموذج نهائي كامل بمحتوى جديد');
-    const final3 = card('./grade' + grade + '/' + track + '/units/final-3-preview.html?mode=full&open=1', 'الامتحان النهائي 3', 'نموذج نهائي كامل بمحتوى جديد');
-    final2.classList.add('om-card-comprehensive');
-    final3.classList.add('om-card-comprehensive');
-    const random = card(mixedLink(true), 'اختبار عشوائي', 'أسئلة تتغير عند بدء اختبار جديد');
-    random.classList.add('om-card-comprehensive');
-    $('units').append(mixed, final2, final3, random);
-  }
-
+  /* الاختبارات الشاملة و النهائية و العشوائية ما بقاتش هنا: خرجت من الوحدات و ولّات
+     في تبويب «اختبارات شاملة» (shared/interactive-catalogue.js + papers-list.html). */
   const requestedUnit = Number(params.get('unit')) || 'ABCD'.indexOf(params.get('model') || '-') + 1;
   if (requestedUnit >= 1 && requestedUnit <= topics.length) $('unit').value = requestedUnit - 1;
   const skills = isUpper ? (track === 'core' ? upperCore : upperElective) : gradeSkills[grade];
