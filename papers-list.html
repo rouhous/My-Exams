@@ -29,10 +29,10 @@
 <script src="./shared/jahez-nav.js?v=4f92b3b2"></script>
 <script src="./shared/site-identity.js?v=c96e04db" defer></script>
 <script src="./shared/papers-list.js?v=060ee211"></script>
-<script src="./shared/interactive-catalogue.js?v=fdeebf4d"></script>
+<script src="./shared/interactive-catalogue.js?v=f5881ab6"></script>
 <script>
 var q=new URLSearchParams(location.search),g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1',kind=q.get('kind')||'unit';
-var KIND={unit:['unit','short'],trial:['trial','moe']};
+var KIND={unit:['unit','short'],trial:['trial']};
 var NAME={unit:'اختبارات وحدات',trial:'اختبارات شاملة'};
 document.getElementById('lname').textContent=NAME[kind]||'الاختبارات';
 document.getElementById('lsub').textContent=(sub?sub+' · ':'')+'الفصل '+(tm==='2'?'الثاني':'الأول');
@@ -87,4 +87,3 @@ else{
 <script src="/shared/ar-digits.js?v=c45bcb74" defer></script>
 </body>
 </html>
-
