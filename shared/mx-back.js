@@ -9,17 +9,17 @@
   function enc(v) { return encodeURIComponent(v == null ? '' : v); }
   function pageName() {
     var raw = location.pathname;
-    var p = raw.replace(/\\/+$/, '');
+    var p = raw.replace(/\/+$/, '');
     var parts = p.split('/').filter(function (x) { return x; });
     var n = parts.length ? parts[parts.length - 1] : 'index.html';
     /* صفحة داخل مجلد: نُرجع «المجلد/index.html» حتى تُعرف من جدول الصفحات */
     if (raw.charAt(raw.length - 1) === '/' && parts.length) {
-      return n.replace(/\\.html$/, '') + '/index.html';
+      return n.replace(/\.html$/, '') + '/index.html';
     }
     if (n === 'index.html' && parts.length > 1) {
       return parts[parts.length - 2] + '/index.html';
     }
-    return (n || 'index.html').replace(/\\.html$/, '');
+    return (n || 'index.html').replace(/\.html$/, '');
   }
   function link(name, params) { return '/' + name + (params ? '?' + params : ''); }
 
