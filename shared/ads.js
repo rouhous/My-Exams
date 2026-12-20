@@ -20,7 +20,8 @@
       + '.ad-end[hidden]{display:none!important}'
       + '.om-footer{display:none!important}'
       + '.mexc-foot{position:fixed;left:0;right:0;bottom:calc(var(--bn-h,57px) + var(--ad-end-h,0px));z-index:49;margin:0;padding:3px 8px;white-space:normal;overflow:visible;line-height:1.45;text-align:center}'
-      + '.mexc-foot a{color:inherit;text-decoration:underline}';
+      + '.mexc-foot a{color:inherit;text-decoration:underline}'
+      + '.mexc-foot.mexc-foot.mexc-foot{bottom:calc(var(--bn-h,57px) + var(--ad-end-h,0px))!important;margin:0!important;padding:2px 8px!important}';
     document.head.appendChild(s);
   }
 
