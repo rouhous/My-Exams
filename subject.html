@@ -229,7 +229,7 @@ function patchBack(target){
  var nb=b.cloneNode(true);b.parentNode.replaceChild(nb,b);
  nb.addEventListener('click',function(e){e.preventDefault();location.href=target});
 }
-var backTarget='./grade.html?grade='+g;
+var backTarget='./term.html?grade='+encodeURIComponent(g)+'&term='+encodeURIComponent(Q('term')||'1');
 window.addEventListener('click',function(e){
  var a=e.target&&e.target.closest?e.target.closest('.om-top .jz-back'):null;
  if(!a)return;
@@ -240,7 +240,7 @@ function render(){
  var en=!ZU&&/إنجليزية/.test(n);if(en)document.body.classList.add('jz-en-page');
  var ready=!!(ZU&&(hasT1||hasT2));
  /* بلا صفحة وسطية: المادة تفتح مباشرة على مراجعتها للفصل المختار. */
- var st=parse(),term=st.t||'1',sec=st.sec||Q('sec')||'rev';
+ var st=parse(),term=st.t||'1',hasSection=!!(st.sec||Q('sec')),sec=st.sec||Q('sec')||'rev';
  var cur=ready?(term==='2'?t2:t1):null;
  var paps=[],o='<div class="cg">';
  if(sec){var _sec=sectionHTML(term,sec,cur,paps,en);
@@ -255,7 +255,7 @@ function render(){
  else{o+=mainHTML(term,ready)}
  document.getElementById('app').innerHTML=o+'</div>'+footHTML(term,sec);window.scrollTo(0,0);
  probe(paps);
- backTarget='./grade.html?grade='+g; /* رجوع من صفحة اختيار النوع = صفحة الصف، لا الرئيسية */
+ backTarget=hasSection?homeURL(term):'./term.html?grade='+encodeURIComponent(g)+'&term='+encodeURIComponent(term); /* Back follows the parent in the site tree. */
  patchBack(backTarget);
 }
 window.addEventListener('hashchange',function(){render()});
@@ -324,4 +324,3 @@ show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);s
 <script src="./shared/ads.js?v=6e1b78aa" defer></script>
 <script src="/shared/ar-digits.js?v=c45bcb74" defer></script>
 </body></html>
-
