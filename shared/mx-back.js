@@ -17,7 +17,7 @@
     }
     return n || 'index.html';
   }
-  function link(name, params) { return './' + name + (params ? '?' + params : ''); }
+  function link(name, params) { return '/' + name + (params ? '?' + params : ''); }
 
   function parentHref() {
     var g = P.get('grade') || '';
@@ -25,35 +25,35 @@
     var t = P.get('term') || '';
     var u = P.get('unit') || '';
     var subj = 'grade=' + enc(g) + '&subject=' + enc(s) + '&term=' + enc(t || '1');
-    var grade = g ? link('grade.html', 'grade=' + enc(g)) : 'index.html';
+    var grade = g ? link('grade.html', 'grade=' + enc(g)) : '/index.html';
 
     switch (pageName()) {
       /* صفحات التدريب والمراجعة والامتحانات: الأب هو صفحة المادة */
-      case 'interactive.html':
-      case 'exams.html':
-      case 'summaries.html':
-      case 'unit.html':
+      case 'interactive':
+      case 'exams':
+      case 'summaries':
+      case 'unit':
         return (g && s) ? link('subject.html', subj) : grade;
-      case 'lesson.html':
+      case 'lesson':
         if (g && s && u) return link('unit.html', subj + '&unit=' + enc(u));
         return (g && s) ? link('subject.html', subj) : grade;
-      case 'results.html': {
+      case 'results': {
         var pp = P.get('paper') || P.get('id') || '';
         if (pp) return link('paper.html', 'paper=' + enc(pp));
         return (g && s) ? link('subject.html', subj) : grade;
       }
       case 'mixed-exams':
       case 'mixed-exams/index.html':
-        return (g && s) ? link('exams.html', subj) : grade;
+        return (g && s) ? link('exams.html', subj) : '/exams.html';
       /* صفحات المستوى الأعلى */
-      case 'subject.html':
-      case 'term.html':
-      case 'english.html':
+      case 'subject':
+      case 'term':
+      case 'english':
         return grade;
-      case 'grade-skills.html':
-      case 'grade12-skills.html':
+      case 'grade-skills':
+      case 'grade12-skills':
         return g ? grade : link('exams.html');
-      case 'paper.html':
+      case 'paper':
         /* paper.js يبني زر الرجوع بنفسه؛ لا نتدخّل */
         return null;
       default:
