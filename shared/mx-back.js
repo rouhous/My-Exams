@@ -8,14 +8,18 @@
   var P = new URLSearchParams(location.search);
   function enc(v) { return encodeURIComponent(v == null ? '' : v); }
   function pageName() {
-    var p = location.pathname.replace(/\/+$/, '');
+    var raw = location.pathname;
+    var p = raw.replace(/\\/+$/, '');
     var parts = p.split('/').filter(function (x) { return x; });
     var n = parts.length ? parts[parts.length - 1] : 'index.html';
     /* صفحة داخل مجلد: نُرجع «المجلد/index.html» حتى تُعرف من جدول الصفحات */
-    if ((n === 'index.html' || n === '') && parts.length > 1) {
+    if (raw.charAt(raw.length - 1) === '/' && parts.length) {
+      return n.replace(/\\.html$/, '') + '/index.html';
+    }
+    if (n === 'index.html' && parts.length > 1) {
       return parts[parts.length - 2] + '/index.html';
     }
-    return n || 'index.html';
+    return (n || 'index.html').replace(/\\.html$/, '');
   }
   function link(name, params) { return '/' + name + (params ? '?' + params : ''); }
 
