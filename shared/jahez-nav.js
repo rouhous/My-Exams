@@ -42,6 +42,61 @@
     window.addEventListener('load', setBnH); setTimeout(setBnH, 400); setTimeout(setBnH, 1200);
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setBnH).catch(function(){}); }
     if (window.ResizeObserver) { try { new ResizeObserver(setBnH).observe(nav); } catch (e) {} }
+    /* الشريطان الثابتان فوق شريط التنقل (سطر الحقوق وسطر الموافقة): نقيس ارتفاع كل واحد
+       في متغيّر، فيبقى المحتوى فوقهما دائمًا. وعلى الشاشات الضيقة (≤430px) نجمعهما في
+       شريط واحد بدل شريطين يأكلان ثلث الشاشة. */
+    const MERGE_MAX = 430;
+    let rightsText = '';
+    const setFootH = () => {
+      const root = document.documentElement;
+      const foot = document.querySelector('.mexc-foot');
+      const rights = document.querySelector('.om-footer');
+      if (!foot && !rights) return false;
+      const rightsShown = rights && getComputedStyle(rights).display !== 'none';
+      const narrow = window.innerWidth <= MERGE_MAX;
+      /* الجمع: نص الحقوق يدخل في شريط الموافقة نفسه، ويُخفى الشريط الثاني */
+      let tag = foot ? foot.querySelector('.jz-foot-rights') : null;
+      if (foot && rights) {
+        if (!rightsText) {
+          const sp = rights.querySelector('.site-rights');
+          rightsText = (sp ? sp.textContent : rights.textContent).trim();
+        }
+        if (narrow && rightsShown && foot.getAttribute('data-jz-merged') !== '1') {
+          if (!tag) {
+            tag = document.createElement('span'); tag.className = 'jz-foot-rights';
+            tag.textContent = rightsText + ' · ';
+            foot.insertBefore(tag, foot.firstChild);
+          }
+          rights.style.setProperty('display', 'none', 'important');
+          foot.setAttribute('data-jz-merged', '1');
+        } else if (tag && (!narrow || !rightsShown)) {
+          tag.remove(); tag = null;
+          if (foot.getAttribute('data-jz-merged') === '1') foot.removeAttribute('data-jz-merged');
+          if (!rights.getAttribute('data-jz-orig-display')) rights.style.removeProperty('display');
+        }
+      }
+      const hf = foot ? Math.round(foot.getBoundingClientRect().height || 0) : 0;
+      if (hf) root.style.setProperty('--mex-foot-h', hf + 'px');
+      const hr = rights && getComputedStyle(rights).display !== 'none' ? Math.round(rights.getBoundingClientRect().height || 0) : 0;
+      root.style.setProperty('--mex-rights-h', hr + 'px');
+      return true;
+    };
+    setFootH();
+    [200, 600, 1200, 2000, 3200].forEach(t => setTimeout(setFootH, t));
+    window.addEventListener('load', setFootH);
+    window.addEventListener('resize', setFootH);
+    window.addEventListener('orientationchange', setFootH);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setFootH).catch(function(){}); }
+    if (window.ResizeObserver) { try {
+      const ro = new ResizeObserver(setFootH);
+      const watch = () => {
+        const foot = document.querySelector('.mexc-foot'), rights = document.querySelector('.om-footer');
+        if (foot) { try { ro.observe(foot); } catch (e) {} }
+        if (rights) { try { ro.observe(rights); } catch (e) {} }
+        return !!(foot && rights);
+      };
+      if (!watch()) { let n = 0; const iv = setInterval(() => { if (watch() || ++n > 20) clearInterval(iv); }, 250); }
+    } catch (e) {} }
     const st = nav.querySelector('[data-jz-settings]');
     if (st) st.addEventListener('click', e => {
       e.preventDefault();

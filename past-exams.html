@@ -9,7 +9,7 @@
 <link rel="icon" href="./favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
 <title>اختبارات سابقة | جاهز للاختبارات</title>
-<link rel="stylesheet" href="./shared/oman-theme.css?v=f5c1f68d">
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
 <link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
 <link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
@@ -28,7 +28,7 @@ function fopen(p,mode,pg){var u=pastFileUrl(p);if(pg&&mode!=='save')u+='#page='+
 function render(){var h=location.hash.replace(/^#/,'').split('/');if(!h[4]){location.replace('./index.html');return}window.PAST_FIXED=true;var g=+h[1],n=decodeURIComponent(h[4]);var GN={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};document.querySelector('.om-hero h1').textContent=n+' · الاختبارات السابقة';document.querySelector('.om-hero p').textContent='الصف '+(GN[g]||'');document.getElementById('app').innerHTML=pastHTML(h)}
 window.addEventListener('hashchange',render);render();
 </script>
-<script src="./shared/jahez-nav.js?v=4f92b3b2"></script>
+<script src="./shared/jahez-nav.js?v=6b5480e7"></script>
 <script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="./shared/visits-config.js?v=c8c96b98"></script><script src="./shared/visits.js?v=edb46e51"></script>
 <script src="./shared/site-identity.js?v=c96e04db" defer></script>
