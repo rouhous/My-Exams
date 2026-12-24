@@ -14,7 +14,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
  "badge": "(اختبار وزاري سابق)",
  "h1": "ENGLISH LANGUAGE TEST — GENERAL EDUCATION DIPLOMA ‘CORE’",
  "scope": "Semester One — First Session",
- "year": "٢٠٢ل/٢٠٢٥",
+ "year": "٢٠٢٤/٢٠٢٥",
  "timeAr": "ثلاث ساعات",
  "timeMinutes": 180,
  "totalMarks": 70,
