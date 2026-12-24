@@ -44,7 +44,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
       "title": "Hören 1 (Aufgaben 1 – 4)",
       "instruction": "Du hörst vier kurze Texte. Vier verschiedene Personen sprechen. Wo sind sie? Markiere die richtige Antwort: ( ).",
       "audio": {
-        "src": "shared/audio/g12-de-moe-2324-s1-r1.mp3",
+        "src": "shared/audio/g12-de-moe-2324-s1-r1-listen.mp3",
         "label": "تسجيل الاستماع الكامل (الأقسام ١–٣)",
         "note": "التسجيل الرسمي للدور الأول ٢٠٢٣/٢٠٢٤ — ١١:٣٧ دقيقة"
       },
@@ -131,7 +131,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
       "title": "Hören 2 (Aufgaben 5 – 10)",
       "instruction": "Du hörst zwei Texte. Zu jedem Text gibt es drei Aussagen. Sind diese Aussagen Richtig oder Falsch? Markiere die richtige Antwort ( ).",
       "audio": {
-        "src": "shared/audio/g12-de-moe-2324-s1-r1.mp3",
+        "src": "shared/audio/g12-de-moe-2324-s1-r1-listen.mp3",
         "label": "نفس التسجيل — أعِد الاستماع من أوله"
       },
       "items": [
@@ -231,7 +231,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
       "title": "Hören 3 (Aufgaben 11 – 15)",
       "instruction": "Du hörst einen Dialog im Schulhof. Markiere für jede Aufgabe die richtige Antwort: ( ).",
       "audio": {
-        "src": "shared/audio/g12-de-moe-2324-s1-r1.mp3",
+        "src": "shared/audio/g12-de-moe-2324-s1-r1-listen.mp3",
         "label": "نفس التسجيل — الحوار الأخير"
       },
       "items": [
@@ -605,7 +605,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
               "t": "يُصحَّح بسُلَّم الوزارة للكتابة الأولى (٤ درجات): ٤ = معنى المعلومات واضح تمامًا وأخطاء نحوية وإملائية تكاد تكون معدومة؛ ٣ = المعنى واضح في الأغلب وأخطاء قليلة؛ ٢ = المعنى واضح جزئيًا وأخطاء أحيانًا؛ ١ = المعنى غير واضح في الأغلب وأخطاء كثيرة؛ ٠ = لا صلة بالمهمة أو ليس بالألمانية أو بلا معنى أو لم يكتب شيئًا."
             }
           ],
-          "f": "shared/ill/g12-de-moe-2324-s1-r1-fig1.png",
+          "f": "shared/ill/g12-de-moe-2324-s1-r1-fig2.png",
           "fc": "الصورة والكلمات الأربع كما في ورقة الوزارة",
           "imgWidth": 560
         }
