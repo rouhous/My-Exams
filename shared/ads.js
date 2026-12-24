@@ -18,7 +18,6 @@
       + '.ad-end .ad-end-label{display:none;margin:0 2px 6px;font-size:11.5px;font-weight:700;color:#7b8f8d;letter-spacing:.3px}'
       + '.ad-end[data-ad-filled="1"] .ad-end-label{display:block}'
       + '.ad-end[hidden]{display:none!important}'
-      + '.om-footer{display:none!important}'
       + '.mexc-foot{position:fixed;left:0;right:0;bottom:calc(var(--bn-h,57px) + var(--ad-end-h,0px));z-index:49;margin:0;padding:3px 8px;white-space:normal;overflow:visible;line-height:1.45;text-align:center}'
       + '.mexc-foot a{color:inherit;text-decoration:underline}'
       + 'html body .mexc-foot.mexc-foot.mexc-foot{bottom:calc(var(--bn-h,57px) + var(--ad-end-h,0px))!important;margin:0!important;padding:2px 8px!important}';
@@ -95,36 +94,10 @@
     for (var i = 0; i < boxes.length; i++) mount(boxes[i]);
   }
 
-  function mergeFooterLines() {
-    var foot = document.querySelector('.mexc-foot');
-    var rights = document.querySelector('.om-footer .site-rights');
-    if (!foot || !rights || foot.getAttribute('data-jz-merged') === '1') return;
-    var rightsText = rights.textContent.trim();
-    var privacyLink = foot.querySelector('a');
-    foot.textContent = '';
-    var rightsSpan = document.createElement('span');
-    rightsSpan.textContent = rightsText;
-    foot.appendChild(rightsSpan);
-    if (privacyLink) {
-      foot.appendChild(document.createTextNode(' · '));
-      foot.appendChild(privacyLink);
-    }
-    foot.setAttribute('data-jz-merged', '1');
-  }
-
-  function initFooter() {
-    style();
-    mergeFooterLines();
-    setTimeout(mergeFooterLines, 900);
-    setTimeout(mergeFooterLines, 2500);
-  }
-
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', mountAll);
-    document.addEventListener('DOMContentLoaded', initFooter);
   } else {
     mountAll();
-    initFooter();
   }
 
   window.addEventListener('offline', function () {

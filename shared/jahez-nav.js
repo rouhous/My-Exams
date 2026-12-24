@@ -46,40 +46,50 @@
        في متغيّر، فيبقى المحتوى فوقهما دائمًا. وعلى الشاشات الضيقة (≤430px) نجمعهما في
        شريط واحد بدل شريطين يأكلان ثلث الشاشة. */
     const MERGE_MAX = 430;
+    /* قرار الجمع من عرض الشاشة وحده. قبل، كان القرار يقرأ «هل شريط الحقوق ظاهر؟»
+       والسكربت نفسه هو اللي يخفيه، فكان يقلب حالته بلا توقف: شكلان يتبادلان
+       كل بضع مئات من الأجزاء من الثانية = خفقان. الحالة الآن محفوظة في متغيّر. */
     let rightsText = '';
-    const setFootH = () => {
-      const root = document.documentElement;
+    let mergedNow = false;
+    let footBusy = false;
+    const applyMerge = want => {
       const foot = document.querySelector('.mexc-foot');
       const rights = document.querySelector('.om-footer');
-      if (!foot && !rights) return false;
-      const rightsShown = rights && getComputedStyle(rights).display !== 'none';
-      const narrow = window.innerWidth <= MERGE_MAX;
-      /* الجمع: نص الحقوق يدخل في شريط الموافقة نفسه، ويُخفى الشريط الثاني */
-      let tag = foot ? foot.querySelector('.jz-foot-rights') : null;
-      if (foot && rights) {
+      if (!foot || !rights || want === mergedNow) return;
+      if (want) {
         if (!rightsText) {
           const sp = rights.querySelector('.site-rights');
           rightsText = (sp ? sp.textContent : rights.textContent).trim();
         }
-        if (narrow && rightsShown && foot.getAttribute('data-jz-merged') !== '1') {
-          if (!tag) {
-            tag = document.createElement('span'); tag.className = 'jz-foot-rights';
-            tag.textContent = rightsText + ' · ';
-            foot.insertBefore(tag, foot.firstChild);
-          }
-          rights.style.setProperty('display', 'none', 'important');
-          foot.setAttribute('data-jz-merged', '1');
-        } else if (tag && (!narrow || !rightsShown)) {
-          tag.remove(); tag = null;
-          if (foot.getAttribute('data-jz-merged') === '1') foot.removeAttribute('data-jz-merged');
-          if (!rights.getAttribute('data-jz-orig-display')) rights.style.removeProperty('display');
+        let tag = foot.querySelector('.jz-foot-rights');
+        if (!tag) {
+          tag = document.createElement('span');
+          tag.className = 'jz-foot-rights';
+          tag.textContent = rightsText;
+          tag.style.cssText = 'display:block;margin:0 0 5px;font-weight:700';
+          foot.insertBefore(tag, foot.firstChild);
         }
+        rights.style.setProperty('display', 'none', 'important');
+      } else {
+        const tag = foot.querySelector('.jz-foot-rights');
+        if (tag) tag.remove();
+        rights.style.removeProperty('display');
       }
-      const hf = foot ? Math.round(foot.getBoundingClientRect().height || 0) : 0;
-      if (hf) root.style.setProperty('--mex-foot-h', hf + 'px');
-      const hr = rights && getComputedStyle(rights).display !== 'none' ? Math.round(rights.getBoundingClientRect().height || 0) : 0;
-      root.style.setProperty('--mex-rights-h', hr + 'px');
-      return true;
+      mergedNow = want;
+    };
+    const setFootH = () => {
+      if (footBusy) return;
+      footBusy = true;
+      try {
+        const root = document.documentElement;
+        applyMerge(window.innerWidth <= MERGE_MAX);
+        const foot = document.querySelector('.mexc-foot');
+        const rights = document.querySelector('.om-footer');
+        const hf = foot ? Math.round(foot.getBoundingClientRect().height || 0) : 0;
+        if (hf) root.style.setProperty('--mex-foot-h', hf + 'px');
+        const hr = (rights && getComputedStyle(rights).display !== 'none') ? Math.round(rights.getBoundingClientRect().height || 0) : 0;
+        root.style.setProperty('--mex-rights-h', hr + 'px');
+      } finally { footBusy = false; }
     };
     setFootH();
     [200, 600, 1200, 2000, 3200].forEach(t => setTimeout(setFootH, t));
@@ -88,7 +98,7 @@
     window.addEventListener('orientationchange', setFootH);
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(setFootH).catch(function(){}); }
     if (window.ResizeObserver) { try {
-      const ro = new ResizeObserver(setFootH);
+      const ro = new ResizeObserver(() => setFootH());
       const watch = () => {
         const foot = document.querySelector('.mexc-foot'), rights = document.querySelector('.om-footer');
         if (foot) { try { ro.observe(foot); } catch (e) {} }
