@@ -106,7 +106,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
       ],
       "instruction": "You are going to hear a conversation between Omar and a travel agent. Listen, and shade in the bubble next to the correct option.",
       "audio": {
-        "src": "shared/audio/past/g12-english-core-2526-s1-r1-listening.mp3?v=20261215b",
+        "src": "https://home.moe.gov.om/images/zawity/file/book-1794816774-6003.mp3",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
@@ -208,7 +208,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
       ],
       "instruction": "You are going to hear a talk by Jack Lemley about the Channel Tunnel project. Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER).",
       "audio": {
-        "src": "shared/audio/past/g12-english-core-2526-s1-r1-listening.mp3?v=20261215b",
+        "src": "https://home.moe.gov.om/images/zawity/file/book-1794816774-6003.mp3",
         "label": "تسجيل الاستماع الرسمي للوزارة"
       }
     },
