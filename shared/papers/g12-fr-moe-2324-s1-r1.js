@@ -55,6 +55,7 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] = {
           "f": "shared/ill/g12-fr-moe-2324-s1-r1-fig1.png",
           "fc": "الصور A–F كما في ورقة الوزارة — منها صورتان زائدتان",
           "imgWidth": 620,
+          "picOpts": false,
           "o": [
             "A",
             "B",
@@ -330,6 +331,7 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] = {
           "f": "shared/ill/g12-fr-moe-2324-s1-r1-fig2.png",
           "fc": "الصور A–F كما في ورقة الوزارة — منها صورتان زائدتان",
           "imgWidth": 620,
+          "picOpts": false,
           "o": [
             "A",
             "B",
