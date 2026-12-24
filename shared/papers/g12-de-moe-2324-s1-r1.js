@@ -44,7 +44,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
       "title": "Hören 1 (Aufgaben 1 – 4)",
       "instruction": "Du hörst vier kurze Texte. Vier verschiedene Personen sprechen. Wo sind sie? Markiere die richtige Antwort: ( ).",
       "audio": {
-        "src": "https://home.moe.gov.om/images/zawity/file/book-1794817478-9834.mp3",
+        "src": "shared/audio/de-audio-48.mp3",
         "label": "تسجيل الاستماع الكامل (الأقسام ١–٣)",
         "note": "التسجيل الرسمي للدور الأول ٢٠٢٣/٢٠٢٤ — ١١:٣٧ دقيقة"
       },
@@ -131,7 +131,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
       "title": "Hören 2 (Aufgaben 5 – 10)",
       "instruction": "Du hörst zwei Texte. Zu jedem Text gibt es drei Aussagen. Sind diese Aussagen Richtig oder Falsch? Markiere die richtige Antwort ( ).",
       "audio": {
-        "src": "https://home.moe.gov.om/images/zawity/file/book-1794817478-9834.mp3",
+        "src": "shared/audio/de-audio-48.mp3",
         "label": "نفس التسجيل — أعِد الاستماع من أوله"
       },
       "items": [
@@ -231,7 +231,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] = {
       "title": "Hören 3 (Aufgaben 11 – 15)",
       "instruction": "Du hörst einen Dialog im Schulhof. Markiere für jede Aufgabe die richtige Antwort: ( ).",
       "audio": {
-        "src": "https://home.moe.gov.om/images/zawity/file/book-1794817478-9834.mp3",
+        "src": "shared/audio/de-audio-48.mp3",
         "label": "نفس التسجيل — الحوار الأخير"
       },
       "items": [
