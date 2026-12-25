@@ -23,19 +23,31 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
 .gs-top .brand img{width:30px;height:30px;display:block}
 .gs-top h1{margin:10px 0 4px;font-size:19px;line-height:1.5}
 .gs-top p{margin:0;font-size:13px;opacity:.9;font-weight:700}
-.gs-cover{max-width:520px;margin:14px auto 4px;padding:0 14px;text-align:center}
+.gs-cover{max-width:250px;margin:12px auto 2px;padding:0 8px;text-align:center}
 .gs-cover .frame{background:#fff;border:1px solid #e2ded2;border-radius:16px;padding:8px;box-shadow:0 10px 26px rgba(15,76,85,.12)}
 .gs-cover img{display:block;width:100%;height:auto;border-radius:10px;background:#0a1c3d}
-.gs-cover .cap{margin:10px 2px 0;font-weight:800;color:#0f4c55;font-size:14.5px;line-height:1.7}
-.gs-cover .cap small{display:block;color:#5b7271;font-weight:700;font-size:12.5px;margin-top:3px}
-.gs-cover .acts{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.gs-cover .cap{margin:8px 2px 0;font-weight:800;color:#0f4c55;font-size:12.5px;line-height:1.6}
+.gs-cover .cap small{display:block;color:#5b7271;font-weight:700;font-size:11px;margin-top:2px}
+.gs-cover .acts{display:flex;gap:6px;justify-content:center;margin-top:8px;flex-wrap:wrap}
+.gs-cover .gs-btn{padding:7px 12px;font-size:12.5px}
 .gs-tabs{position:sticky;top:0;z-index:30;display:flex;gap:6px;background:rgba(246,244,238,.97);padding:10px 12px;border-bottom:1px solid #e2ded2;overflow-x:auto}
 .gs-tab{flex:1 1 0;min-width:120px;border:1px solid #d9d3c4;background:#fff;color:#0f4c55;border-radius:999px;padding:9px 10px;font:inherit;font-weight:800;font-size:13.5px;cursor:pointer;white-space:nowrap}
 .gs-tab[aria-selected="true"]{background:var(--gs-c);border-color:var(--gs-c);color:#fff}
+.gs-cards{display:grid;gap:12px;max-width:620px;margin:14px auto 6px;padding:0 14px}
+.gs-bigcard{display:block;width:100%;text-align:right;background:#fff;border:1px solid #e2ded2;border-radius:20px;padding:18px 18px 16px;box-shadow:0 8px 22px rgba(15,76,85,.08);cursor:pointer;font:inherit;color:#0f4c55}
+.gs-bigcard .ic{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:#0f4c55;color:#fff;font-size:20px;font-weight:800;margin-bottom:10px}
+.gs-bigcard b{display:block;font-size:20px;font-weight:800}
+.gs-bigcard small{display:block;margin-top:6px;color:#5b7271;font-weight:700;font-size:13px;line-height:1.8}
+.gs-bigcard .go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;background:#0f4c55;color:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:13px}
+.gs-backbar{display:flex;align-items:center;gap:8px;padding:10px 14px 0;max-width:820px;margin:0 auto}
+.gs-back{border:1px solid #d9d3c4;background:#fff;color:#0f4c55;border-radius:999px;padding:7px 14px;font:inherit;font-weight:800;font-size:13px;cursor:pointer}
 .gs-pane{display:none}
 .gs-pane.on{display:block}
 .gs-frame{width:100%;border:0;display:block;background:#fff;height:calc(100vh - 150px);min-height:420px}
 .gs-pdfwrap{padding:14px 12px 30px}
+.gs-interactive{margin:0 0 14px}
+.gs-inthead{font-weight:800;color:#0f4c55;font-size:15px;margin:0 4px 8px}
+.gs-interactive iframe{width:100%;height:calc(100vh - 190px);min-height:420px;border:1px solid #e2ded2;border-radius:14px;background:#fff}
 .gs-pdfbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border:1px solid #e2ded2;border-radius:16px;padding:10px 12px;margin-bottom:12px}
 .gs-pdfbar .t{flex:1 1 150px;font-weight:800;font-size:13.5px;color:#0f4c55}
 .gs-btn{border:0;border-radius:999px;padding:9px 16px;font:inherit;font-weight:800;font-size:13.5px;cursor:pointer;background:var(--gs-c);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
@@ -76,16 +88,29 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   </div>
 </section>
 
-<nav class="gs-tabs" role="tablist" aria-label="أقسام الصفحة">
-  <button class="gs-tab" role="tab" id="tab-pdf" aria-controls="pane-pdf" aria-selected="true">المراجعة و التدريب</button>
-  <button class="gs-tab" role="tab" id="tab-moe" aria-controls="pane-moe" aria-selected="false">وزاري سابق</button>
-  <button class="gs-tab" role="tab" id="tab-trial" aria-controls="pane-trial" aria-selected="false">اختبارات تجريبية</button>
-  <button class="gs-tab" role="tab" id="tab-tests" aria-controls="pane-tests" aria-selected="false" hidden>اختبارات تفاعلية</button>
+<nav class="gs-cards" aria-label="أقسام المادة">
+  <button class="gs-bigcard" id="card-review" type="button">
+    <span class="ic">١</span>
+    <b>مراجعة شاملة</b>
+    <small>ملف المراجعة و التدريب — تنزيل و تصفّح أونلاين</small>
+    <span class="go">افتح ‹</span>
+  </button>
+  <button class="gs-bigcard" id="card-tests" type="button">
+    <span class="ic">٢</span>
+    <b>اختبارات تفاعلية</b>
+    <small>وزاري سابق و تجريبي — تنزيل و تصفّح و حل بتصحيح مباشر</small>
+    <span class="go">افتح ‹</span>
+  </button>
 </nav>
 
 <main>
-  <section class="gs-pane on" id="pane-pdf" role="tabpanel" aria-labelledby="tab-pdf">
+  <section class="gs-pane" id="pane-pdf" role="tabpanel">
+    <div class="gs-backbar"><button class="gs-back" type="button" data-back="1">› رجوع</button><span style="font-weight:800;color:#0f4c55;font-size:14px">مراجعة شاملة</span></div>
     <div class="gs-pdfwrap">
+      <div class="gs-interactive" id="interactive-block" hidden>
+        <div class="gs-inthead">المراجعة التفاعلية</div>
+        <iframe id="fr-interactive" title="المراجعة التفاعلية — العلوم الصف السادس" hidden></iframe>
+      </div>
       <div class="gs-pdfbar">
         <span class="t">ملف المراجعة (PDF) — ٤٢ صفحة</span>
         <button class="gs-btn ghost" id="pdf-prev" type="button" disabled>‹ السابق</button>
@@ -97,23 +122,23 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     </div>
   </section>
 
-  <section class="gs-pane" id="pane-moe" role="tabpanel" aria-labelledby="tab-moe">
+  <section class="gs-pane" id="pane-moe" role="tabpanel">
+    <div class="gs-backbar"><button class="gs-back" type="button" data-back="1">› رجوع</button><span style="font-weight:800;color:#0f4c55;font-size:14px">اختبارات تفاعلية — وزاري سابق</span></div>
     <div class="gs-listwrap">
       <p class="gs-note">اختبارات وزارة سابقة، الفصل الأول. كل ورقة تُفتح للتصفح و الحل التفاعلي مع تصحيح مباشر و شرح عند الخطأ.</p>
       <div class="gs-list" id="list-moe"><div class="gs-empty">جارٍ التحميل…</div></div>
     </div>
   </section>
 
-  <section class="gs-pane" id="pane-trial" role="tabpanel" aria-labelledby="tab-trial">
+  <section class="gs-pane" id="pane-trial" role="tabpanel">
+    <div class="gs-backbar"><button class="gs-back" type="button" data-back="1">› رجوع</button><span style="font-weight:800;color:#0f4c55;font-size:14px">اختبارات تفاعلية — تجريبي</span></div>
     <div class="gs-listwrap">
       <p class="gs-note">اختبارات تجريبية على هيكل الوزارة، الفصل الأول. كل ورقة تُفتح للتصفح و الحل التفاعلي مع تصحيح مباشر و شرح عند الخطأ.</p>
       <div class="gs-list" id="list-trial"><div class="gs-empty">جارٍ التحميل…</div></div>
     </div>
   </section>
 
-  <section class="gs-pane" id="pane-tests" role="tabpanel" aria-labelledby="tab-tests">
-    <iframe class="gs-frame" id="fr-tests" data-src="/review/g6-science-tests.html" title="اختبارات تفاعلية — العلوم الصف السادس" hidden></iframe>
-  </section>
+
 </main>
 
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
@@ -123,20 +148,19 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   'use strict';
   var PDF_URL='/review/g6-science-f1.pdf';
   var TESTS_URL='';
-  var tabs=[].slice.call(document.querySelectorAll('.gs-tab'));
-  function activate(id){
-    tabs.forEach(function(t){
-      var on=t.id===('tab-'+id);
-      t.setAttribute('aria-selected',on?'true':'false');
-      var pane=document.getElementById(t.getAttribute('aria-controls'));
-      if(pane)pane.classList.toggle('on',on);
-    });
+  var panes=[].slice.call(document.querySelectorAll('.gs-pane'));
+  var cards=document.querySelector('.gs-cards');
+  function show(id){
+    panes.forEach(function(p){p.classList.toggle('on',p.id==='pane-'+id)});
+    cards.style.display=(id==='home')?'':'none';
     if(id==='pdf')initPdf();
-    if(id==='tests')loadFrame();
+    window.scrollTo({top:0,behavior:'smooth'});
   }
-  tabs.forEach(function(t){t.addEventListener('click',function(){activate(t.id.replace('tab-',''))})});
+  document.getElementById('card-review').addEventListener('click',function(){show('pdf')});
+  document.getElementById('card-tests').addEventListener('click',function(){show('moe')});
+  [].forEach.call(document.querySelectorAll('[data-back]'),function(b){b.addEventListener('click',function(){show('home')})});
 
-  /* قسم الاختبارات التفاعلية يظهر فقط حين يذكر المفتاح ملفه (data/access.json -> tests) */
+  /* المراجعة التفاعلية تظهر فقط حين يذكر المفتاح ملفها (data/access.json -> tests) */
   fetch('/data/access.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(cfg){
     var items=cfg.open||[], mine=null;
     for(var i=0;i<items.length;i++){
@@ -144,17 +168,12 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     }
     mine=mine||items[0];
     if(mine&&mine.tests){
-      TESTS_URL=mine.tests;
-      var f=document.getElementById('fr-tests');
-      f.setAttribute('data-src',TESTS_URL);
-      document.getElementById('tab-tests').hidden=false;
+      var f=document.getElementById('fr-interactive');
+      f.src=mine.tests; f.hidden=false;
+      document.getElementById('interactive-block').hidden=false;
     }
   }).catch(function(){});
-  function loadFrame(){
-    var f=document.getElementById('fr-tests');
-    if(f.dataset.loaded)return;
-    f.dataset.loaded='1';f.src=f.getAttribute('data-src');f.hidden=false;
-  }
+
   /* عارض الملف: صور الصفحات (مولّدة من الـPDF نفسه) — تعمل على كل الأجهزة بلا مكتبات خارجية */
   var PAGES=42, PAD=function(n){return (n<10?'0':'')+n};
   var pagesBox=document.getElementById('pdf-pages');
@@ -226,7 +245,6 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
   loadPapers();
 
-  activate('pdf');
 })();
 </script>
 <script src="/shared/site-identity.js?v=c96e04db" defer></script>
