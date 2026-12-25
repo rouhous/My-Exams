@@ -164,7 +164,10 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     cards.style.display=(id==='home')?'':'none';
     window.scrollTo({top:0,behavior:'smooth'});
   }
-  document.getElementById('card-review').addEventListener('click',function(){show('pdf')});
+  document.getElementById('card-review').addEventListener('click',function(){
+    if(!document.getElementById('pdf-pages').children.length)buildPages();
+    show('pdf');
+  });
   document.getElementById('card-tests').addEventListener('click',function(){show('moe')});
   [].forEach.call(document.querySelectorAll('[data-back]'),function(b){b.addEventListener('click',function(){show('home')})});
 
@@ -219,7 +222,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     var tr=(CFG_OPEN&&CFG_OPEN.trials)||[];
     if(tr.length){
       document.getElementById('list-trial').innerHTML=tr.map(function(t){
-        return '<div class="gs-row"><div class="tt">'+t.title+'<small>'+(t.pages?('١١ صفحة'):'')+'</small></div>'
+        return '<div class="gs-row"><div class="tt">'+t.title+'<small>'+(t.pages?(arNum2(t.pages)+' صفحة'):'')+'</small></div>'
           +'<div class="btns">'
           +'<button class="gs-btn" type="button" data-open-trial="'+t.id+'">تصفح و حل تفاعلي</button>'
           +'<a class="gs-btn ghost" href="'+t.pdf+'" download>تنزيل PDF</a>'
