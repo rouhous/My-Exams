@@ -45,6 +45,15 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
 .gs-page{margin:0;width:100%;max-width:1000px}
 .gs-page img{display:block;width:100%;height:auto;background:#fff;border:1px solid #e2ded2;border-radius:10px;box-shadow:0 4px 14px rgba(15,76,85,.07)}
 .gs-pgnum{color:#5b7271;font-weight:800;font-size:12.5px}
+.gs-listwrap{padding:14px 12px 34px;max-width:820px;margin:0 auto}
+.gs-note{margin:0 4px 12px;color:#4b6462;font-weight:700;font-size:13px;line-height:1.9}
+.gs-list{display:grid;gap:10px}
+.gs-row{background:#fff;border:1px solid #e2ded2;border-radius:16px;padding:12px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.gs-row .tt{flex:1 1 190px;min-width:0;font-weight:800;color:#0f4c55;font-size:14.5px;line-height:1.7}
+.gs-row .tt small{display:block;color:#5b7271;font-weight:700;font-size:12px;margin-top:3px}
+.gs-row .btns{display:flex;gap:8px;flex-wrap:wrap}
+.gs-row .gs-btn{padding:8px 14px;font-size:13px}
+.gs-empty{background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:14px;padding:16px;color:#6d5c37;font-weight:800;text-align:center}
 .gs-msg{background:#fff;border:1px dashed #cdbf9e;border-radius:14px;padding:16px;color:#6d5c37;font-weight:800;text-align:center;line-height:1.9;font-size:13.5px}
 @media print{.gs-top,.gs-tabs{display:none}.gs-pane{display:block!important}}
 </style>
@@ -69,6 +78,8 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
 
 <nav class="gs-tabs" role="tablist" aria-label="أقسام الصفحة">
   <button class="gs-tab" role="tab" id="tab-pdf" aria-controls="pane-pdf" aria-selected="true">المراجعة و التدريب</button>
+  <button class="gs-tab" role="tab" id="tab-moe" aria-controls="pane-moe" aria-selected="false">وزاري سابق</button>
+  <button class="gs-tab" role="tab" id="tab-trial" aria-controls="pane-trial" aria-selected="false">اختبارات تجريبية</button>
   <button class="gs-tab" role="tab" id="tab-tests" aria-controls="pane-tests" aria-selected="false" hidden>اختبارات تفاعلية</button>
 </nav>
 
@@ -83,6 +94,20 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
         <a class="gs-btn" id="pdf-dl" href="/review/g6-science-f1.pdf" download>تنزيل الملف</a>
       </div>
       <div class="gs-pages" id="pdf-pages"></div>
+    </div>
+  </section>
+
+  <section class="gs-pane" id="pane-moe" role="tabpanel" aria-labelledby="tab-moe">
+    <div class="gs-listwrap">
+      <p class="gs-note">اختبارات وزارة سابقة، الفصل الأول. كل ورقة تُفتح للتصفح و الحل التفاعلي مع تصحيح مباشر و شرح عند الخطأ.</p>
+      <div class="gs-list" id="list-moe"><div class="gs-empty">جارٍ التحميل…</div></div>
+    </div>
+  </section>
+
+  <section class="gs-pane" id="pane-trial" role="tabpanel" aria-labelledby="tab-trial">
+    <div class="gs-listwrap">
+      <p class="gs-note">اختبارات تجريبية على هيكل الوزارة، الفصل الأول. كل ورقة تُفتح للتصفح و الحل التفاعلي مع تصحيح مباشر و شرح عند الخطأ.</p>
+      <div class="gs-list" id="list-trial"><div class="gs-empty">جارٍ التحميل…</div></div>
     </div>
   </section>
 
@@ -168,6 +193,38 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
   document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
   document.getElementById('cover-browse').addEventListener('click',function(){goPage(1)});
+
+  /* قوائم الأوراق: من فهرس الموقع نفسه (shared/papers-list.js) */
+  var PAPERS={};
+  function loadPapers(){
+    if(window.PAPERS_LIST){PAPERS=window.PAPERS_LIST;renderLists();return;}
+    var sc=document.createElement('script');
+    sc.src='/shared/papers-list.js?v='+Date.now();
+    sc.onload=function(){PAPERS=window.PAPERS_LIST||{};renderLists();};
+    document.head.appendChild(sc);
+  }
+  function arNum2(n){return String(n).split('').map(function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}).join('')}
+  function renderLists(){
+    var g6=(PAPERS['6']||{})['العلوم']||{};
+    var arr=g6['1']||g6[1]||[];
+    var moe=arr.filter(function(p){return p.ty==='moe'});
+    var trial=arr.filter(function(p){return p.ty==='trial'});
+    fill('list-moe',moe,'لا توجد أوراق وزارية منشورة بعد.');
+    fill('list-trial',trial,'الاختبارات التجريبية تُعاد بناؤها الآن على هيكل الوزارة، و تُضاف هنا فور نشرها.');
+  }
+  function fill(id,arr,emptyMsg){
+    var box=document.getElementById(id);
+    if(!arr.length){box.innerHTML='<div class="gs-empty">'+emptyMsg+'</div>';return;}
+    box.innerHTML=arr.map(function(p){
+      var u='/paper?paper='+encodeURIComponent(p.i);
+      return '<div class="gs-row"><div class="tt">'+p.t+'<small>'+arNum2(p.m)+' درجة</small></div>'
+        +'<div class="btns">'
+        +'<a class="gs-btn" href="'+u+'">تصفح و حل تفاعلي</a>'
+        +'<a class="gs-btn ghost" href="'+u+'" target="_blank" rel="noopener">طباعة / حفظ PDF</a>'
+        +'</div></div>';
+    }).join('');
+  }
+  loadPapers();
 
   activate('pdf');
 })();

@@ -9,7 +9,7 @@
   window.MEX_ACCESS_READY = true;
 
   var CFG_URL = '/data/access.json';
-  var CFG_VER = '8be8c234';
+  var CFG_VER = '63efefa1';
   var CACHE_KEY = 'mex_access_cfg_v1';
   var host = location.hostname;
   var force = /[?&]gate=1/.test(location.search); /* لفحص الإغلاق محليًا */
@@ -31,9 +31,28 @@
     return false;
   }
 
+  /* مسارات مقيّدة بمعامل: مثل صفحة الورقة، تُفتح فقط لأوراق مادة مفتوحة (بادئة المعرّف) */
+  function allowedQuery(cfg, p, search) {
+    var q = cfg && cfg.allowQuery;
+    if (!q || !q.paths || !q.param) return false;
+    for (var i = 0; i < q.paths.length; i++) {
+      if (same(p, q.paths[i])) {
+        var m = new RegExp('[?&]' + q.param + '=([^&]+)').exec(search);
+        if (!m) return false;
+        var val = decode(m[1]);
+        for (var j = 0; j < (q.prefix || []).length; j++) {
+          if (val.indexOf(q.prefix[j]) === 0) return true;
+        }
+        return false;
+      }
+    }
+    return false;
+  }
+
   function apply(cfg) {
     if (!cfg || cfg.siteOpen === true) return;
     if (allowed(cfg, path)) return;
+    if (allowedQuery(cfg, path, location.search)) return;
     var red = (cfg.redirects || []);
     for (var i = 0; i < red.length; i++) {
       if (same(full, red[i].from) || same(path, red[i].from)) { location.replace(red[i].to); return; }

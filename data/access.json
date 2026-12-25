@@ -56,5 +56,15 @@
       "from": "/index.html",
       "to": "/available"
     }
-  ]
+  ],
+  "allowQuery": {
+    "paths": [
+      "/paper",
+      "/paper.html"
+    ],
+    "param": "paper",
+    "prefix": [
+      "g6-science-"
+    ]
+  }
 }
