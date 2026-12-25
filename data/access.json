@@ -70,30 +70,38 @@
         {
           "id": "t1",
           "title": "اختبار تجريبي ١",
-          "html": "/review/g5-science-t/t1.html"
+          "html": "/review/g5-science-t/t1.html",
+          "pdf": "/review/g5-science-t/t1.pdf",
+          "pages": 12
         },
         {
           "id": "t2",
           "title": "اختبار تجريبي ٢",
-          "html": "/review/g5-science-t/t2.html"
+          "html": "/review/g5-science-t/t2.html",
+          "pdf": "/review/g5-science-t/t2.pdf",
+          "pages": 12
         },
         {
           "id": "t3",
           "title": "اختبار تجريبي ٣",
-          "html": "/review/g5-science-t/t3.html"
+          "html": "/review/g5-science-t/t3.html",
+          "pdf": "/review/g5-science-t/t3.pdf",
+          "pages": 12
         },
         {
           "id": "t4",
           "title": "اختبار تجريبي ٤",
-          "html": "/review/g5-science-t/t4.html"
+          "html": "/review/g5-science-t/t4.html",
+          "pdf": "/review/g5-science-t/t4.pdf",
+          "pages": 12
         }
       ],
       "cardReviewDesc": "ملف المراجعة و التدريب — تصفّح أونلاين و تنزيل PDF",
       "cover": "/review/g5-science-cover.webp",
       "coverCap": "جاهز للتعليم — مراجعة مادة العلوم — الصف الخامس",
-      "coverSub": "الفصل الدراسي الأول · الوحدات الثلاث كاملة · ٦٩ صفحة",
+      "coverSub": "الفصل الدراسي الأول · الوحدات الثلاث كاملة · ١٩ صفحة",
       "pdf": "/review/g5-science-f1.pdf",
-      "pages": 69,
+      "pages": 19,
       "pagesDir": "/review/g5-science-pages/g5-science-f1-",
       "moe": {
         "grade": "5",
