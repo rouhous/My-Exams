@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f4c55">
-<title>مراجعة العلوم — الصف السادس — الفصل الأول | جاهز للاختبارات</title>
-<meta name="description" content="ملف مراجعة و تدريب شامل في العلوم للصف السادس، الفصل الدراسي الأول: الوحدات الثلاث كاملة، أسئلة من اختبارات سابقة و تدريبات، مع اختبارات تفاعلية.">
+<title>مراجعة العلوم — الصف الثامن — الفصل الأول | جاهز للاختبارات</title>
+<meta name="description" content="ملف مراجعة و تدريب شامل في العلوم لللصف الثامن، الفصل الدراسي الأول: الوحدات الثلاث كاملة، أسئلة من اختبارات سابقة و تدريبات، مع اختبارات تفاعلية.">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/shared/oman-theme.css?v=40d83a65">
 <link rel="stylesheet" href="/shared/jahez-app.css?v=14930393">
@@ -74,18 +74,18 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
 <body class="gs">
 <div class="gs-top">
   <div class="brand"><img src="/shared/icons/jahez-logo-round.png" alt=""><span>جاهز للاختبارات</span></div>
-  <h1>مراجعة العلوم — الصف السادس — الفصل الأول</h1>
+  <h1>مراجعة العلوم — الصف الثامن — الفصل الأول</h1>
   <p>مراجعة و تدريب · اختبارات تفاعلية · ملف PDF</p>
 </div>
 
 <section class="gs-cover">
   <div class="frame">
-    <img id="cover-img" src="/review/g6-science-cover.webp" alt="غلاف مراجعة العلوم — الصف السادس — الفصل الأول" loading="eager">
+    <img id="cover-img" src="/review/g8-science-cover.webp" alt="غلاف مراجعة العلوم — الصف الثامن — الفصل الأول" loading="eager">
   </div>
-  <div class="cap">جاهز للتعليم — مراجعة مادة العلوم — الصف السادس<small>الفصل الدراسي الأول · الوحدات الثلاث كاملة · ٤٢ صفحة</small></div>
+  <div class="cap">جاهز للتعليم — مراجعة مادة العلوم — الصف الثامن<small>الفصل الدراسي الأول · الوحدات الثلاث كاملة · ١٨ صفحة</small></div>
   <div class="acts">
     <button class="gs-btn" id="cover-browse" type="button">تصفح الملف</button>
-    <a class="gs-btn ghost" id="cover-dl" href="/review/g6-science-f1.pdf" download>تنزيل الملف</a>
+    <a class="gs-btn ghost" id="cover-dl" href="/review/g8-science-f1.pdf" download>تنزيل الملف</a>
   </div>
 </section>
 
@@ -110,14 +110,14 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     <div class="gs-pdfwrap">
       <div class="gs-interactive" id="interactive-block" hidden>
         <div class="gs-inthead">المراجعة التفاعلية</div>
-        <iframe id="fr-interactive" title="المراجعة التفاعلية — العلوم الصف السادس" hidden></iframe>
+        <iframe id="fr-interactive" title="المراجعة التفاعلية — العلوم الصف الثامن" hidden></iframe>
       </div>
       <div class="gs-pdfbar">
-        <span class="t" id="pdf-title">ملف المراجعة (PDF) — ٤٢ صفحة</span>
+        <span class="t" id="pdf-title">ملف المراجعة (PDF) — ١٨ صفحة</span>
         <button class="gs-btn ghost" id="pdf-prev" type="button" disabled>‹ السابق</button>
-        <span class="gs-pgnum" id="pdf-num">١ / ٤٢</span>
+        <span class="gs-pgnum" id="pdf-num">١ / ١٨</span>
         <button class="gs-btn ghost" id="pdf-next" type="button">التالي ›</button>
-        <a class="gs-btn" id="pdf-dl" href="/review/g6-science-f1.pdf" download>تنزيل الملف</a>
+        <a class="gs-btn" id="pdf-dl" href="/review/g8-science-f1.pdf" download>تنزيل الملف</a>
       </div>
       <div class="gs-pages" id="pdf-pages"></div>
     </div>
@@ -154,7 +154,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
 <script>
 (function(){
   'use strict';
-  var PDF_URL='/review/g6-science-f1.pdf';
+  var PDF_URL='/review/g8-science-f1.pdf';
   var TESTS_URL='';
   var CFG_OPEN=null;
   var panes=[].slice.call(document.querySelectorAll('.gs-pane'));
@@ -215,8 +215,8 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   function arNum2(n){return String(n).split('').map(function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}).join('')}
   function renderLists(){
     var f=(CFG_OPEN&&CFG_OPEN.moe)||{grade:'6',subject:'العلوم',term:'1'};
-    var g6=(PAPERS[String(f.grade)]||{})[f.subject]||{};
-    var arr=g6[String(f.term)]||[];
+    var sub=(PAPERS[String(f.grade)]||{})[f.subject]||{};
+    var arr=sub[String(f.term)]||[];
     var moe=arr.filter(function(p){return p.ty==='moe'});
     fill('list-moe',moe,'لا توجد أوراق وزارية منشورة بعد.');
     var tr=(CFG_OPEN&&CFG_OPEN.trials)||[];
@@ -247,7 +247,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
 
   /* عارض الملف: صور الصفحات — يُعاد استخدامه للمراجعة و لكل اختبار تجريبي */
-  var VIEW={pdf:'/review/g6-science-f1.pdf',pages:42,dir:'/review/g6-science-pages/g6-science-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'};
+  var VIEW={pdf:'/review/g8-science-f1.pdf',pages:42,dir:'/review/g8-science-pages/g8-science-f1-',title:'ملف المراجعة (PDF) — ١٨ صفحة'};
   var pagesBox=document.getElementById('pdf-pages');
   var cur=1;
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
@@ -286,7 +286,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
   document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
   document.getElementById('cover-browse').addEventListener('click',function(){
-    openFile({pdf:'/review/g6-science-f1.pdf',pages:42,dir:'/review/g6-science-pages/g6-science-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'});
+    openFile({pdf:'/review/g8-science-f1.pdf',pages:42,dir:'/review/g8-science-pages/g8-science-f1-',title:'ملف المراجعة (PDF) — ١٨ صفحة'});
   });
   loadPapers();
 

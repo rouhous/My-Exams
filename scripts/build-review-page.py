@@ -11,7 +11,7 @@
 
 يُخرج: review/<slug>.html، review/<slug>/pdf + pages + trials، و يضيف السطر في data/access.json.
 """
-import argparse, json, os, shutil, subprocess, sys, tempfile
+import argparse, json, os, re, shutil, subprocess, sys, tempfile
 import pymupdf
 from PIL import Image
 
@@ -113,10 +113,26 @@ def main():
         trials.append({"id": 't' + tid, "title": ttitle, "pages": tpages,
                        "pdf": '/review/%s-t/t%s.pdf' % (slug, tid), "html": th})
 
-    # صفحة من القالب
+    # صفحة من القالب، مع استبدال كل ما يخصّ صف ٦ بقيم الصف الجديد
     html = open(TEMPLATE, encoding='utf-8').read()
+    GRADE_AR = {5: 'الخامس', 6: 'السادس', 7: 'السابع', 8: 'الثامن', 9: 'التاسع',
+                10: 'العاشر', 11: 'الحادي عشر', 12: 'الثاني عشر'}
+    AR = '٠١٢٣٤٥٦٧٨٩'
+    ard = lambda x: str(x).translate(str.maketrans('0123456789', AR))
+    ga = GRADE_AR.get(int(a.grade), a.grade)
+    html = html.replace('g6-science', slug)
+    html = html.replace('مراجعة العلوم — الصف السادس — الفصل الأول', a.title)
+    html = html.replace('العلوم الصف السادس', 'العلوم الصف ' + ga)
+    html = html.replace('الصف السادس', 'الصف ' + ga)
+    html = html.replace('لصف السادس', 'للصف ' + ga)
+    html = html.replace('٤٢ صفحة', '%s صفحة' % ard(n))
+    html = html.replace('٤٢', ard(n))
+    html = html.replace('var g6=(PAPERS', 'var sub=(PAPERS').replace('var arr=g6[String(f.term)]', 'var arr=sub[String(f.term)]')
     out_html = os.path.join(ROOT, 'review', slug + '.html')
     open(out_html, 'w', encoding='utf-8').write(html)
+    left = sorted(set(re.findall(r'g6|السادس', html)))
+    if left:
+        print('تحذير: بقايا صف ٦ في الصفحة:', left)
 
     cfg = json.load(open(CFG, encoding='utf-8'))
     entry = {
