@@ -86,8 +86,9 @@ def main():
 
     pdf_dst = os.path.join(ROOT, 'review', slug + '-f1.pdf')
     shutil.copy(a.review_pdf, pdf_dst)
-    pages_dir = os.path.join(base, 'pages')
-    n = render_pages(pdf_dst, pages_dir, 'p-')
+    pages_dir = os.path.join(ROOT, 'review', slug + '-pages')
+    os.makedirs(pages_dir, exist_ok=True)
+    n = render_pages(pdf_dst, pages_dir, slug + '-f1-')
     cover = os.path.join(ROOT, 'review', slug + '-cover.webp')
     cover_card = os.path.join(ROOT, 'review', slug + '-cover-card.webp')
     cover_from(pdf_dst, cover, cover_card)
@@ -100,15 +101,17 @@ def main():
     trials = []
     for spec in a.trial:
         tid, ttitle, tpdf, thtml = spec.split(':', 3)
-        tp = os.path.join(base, 't%s.pdf' % tid)
+        tbase = os.path.join(ROOT, 'review', slug + '-t')
+        os.makedirs(tbase, exist_ok=True)
+        tp = os.path.join(tbase, 't%s.pdf' % tid)
         shutil.copy(tpdf, tp)
         tpages = pymupdf.open(tp).page_count
         th = None
         if thtml:
-            th = '/review/%s/t%s.html' % (slug, tid)
-            inject_mobile(thtml, os.path.join(base, 't%s.html' % tid))
+            th = '/review/%s-t/t%s.html' % (slug, tid)
+            inject_mobile(thtml, os.path.join(tbase, 't%s.html' % tid))
         trials.append({"id": 't' + tid, "title": ttitle, "pages": tpages,
-                       "pdf": '/review/%s/t%s.pdf' % (slug, tid), "html": th})
+                       "pdf": '/review/%s-t/t%s.pdf' % (slug, tid), "html": th})
 
     # صفحة من القالب
     html = open(TEMPLATE, encoding='utf-8').read()
@@ -127,7 +130,7 @@ def main():
         "coverSub": "الفصل الدراسي الأول · %d صفحة" % n,
         "pdf": "/review/%s-f1.pdf" % slug,
         "pages": n,
-        "pagesDir": "/review/%s/pages/p-" % slug,
+        "pagesDir": "/review/%s-pages/%s-f1-" % (slug, slug),
         "moe": {"grade": str(a.grade), "subject": a.subject, "term": str(a.term)},
         "tests": tests,
         "trials": trials,
