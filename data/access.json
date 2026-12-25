@@ -1,0 +1,47 @@
+{
+  "version": "2026-12-25.1",
+  "siteOpen": false,
+  "title": "المحتوى المتاح الآن",
+  "notice": "الموقع قيد التجهيز صفًا صفًا. المفتوح للطلاب الآن: مراجعة العلوم — الصف السادس — الفصل الأول.",
+  "home": "/available.html",
+  "open": [
+    {
+      "grade": 6,
+      "subject": "العلوم",
+      "term": 1,
+      "title": "مراجعة العلوم — الصف السادس — الفصل الأول",
+      "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
+      "path": "/review/g6-science.html",
+      "img": "/review/g6-science-cover-card.webp"
+    }
+  ],
+  "allow": [
+    "/review/g6-science",
+    "/available.html",
+    "/shared/",
+    "/data/",
+    "/favicon.ico",
+    "/manifest.webmanifest",
+    "/img/",
+    "/icons/",
+    "/assets/"
+  ],
+  "redirects": [
+    {
+      "from": "/subject.html?grade=6&subject=العلوم&term=1",
+      "to": "/review/g6-science.html"
+    },
+    {
+      "from": "/subject.html?grade=6&subject=العلوم",
+      "to": "/review/g6-science.html"
+    },
+    {
+      "from": "/grade.html?grade=6",
+      "to": "/review/g6-science.html"
+    },
+    {
+      "from": "/",
+      "to": "/available.html"
+    }
+  ]
+}
