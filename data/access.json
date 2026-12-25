@@ -13,7 +13,37 @@
       "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
       "path": "/review/g6-science.html",
       "img": "/review/g6-science-cover-card.webp",
-      "tests": ""
+      "tests": "/review/g6-science-interactive.html",
+      "trials": [
+        {
+          "id": "t1",
+          "title": "اختبار تجريبي ١ — هيكل الوزارة",
+          "pages": 11,
+          "pdf": "/review/g6-science-t/t1.pdf",
+          "html": "/review/g6-science-t/t1.html"
+        },
+        {
+          "id": "t2",
+          "title": "اختبار تجريبي ٢ — هيكل الوزارة",
+          "pages": 11,
+          "pdf": "/review/g6-science-t/t2.pdf",
+          "html": "/review/g6-science-t/t2.html"
+        },
+        {
+          "id": "t3",
+          "title": "اختبار تجريبي ٣ — هيكل الوزارة",
+          "pages": 11,
+          "pdf": "/review/g6-science-t/t3.pdf",
+          "html": "/review/g6-science-t/t3.html"
+        },
+        {
+          "id": "t4",
+          "title": "اختبار تجريبي ٤ — هيكل الوزارة",
+          "pages": 11,
+          "pdf": "/review/g6-science-t/t4.pdf",
+          "html": "/review/g6-science-t/t4.html"
+        }
+      ]
     }
   ],
   "allow": [

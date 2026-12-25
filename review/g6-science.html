@@ -113,7 +113,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
         <iframe id="fr-interactive" title="المراجعة التفاعلية — العلوم الصف السادس" hidden></iframe>
       </div>
       <div class="gs-pdfbar">
-        <span class="t">ملف المراجعة (PDF) — ٤٢ صفحة</span>
+        <span class="t" id="pdf-title">ملف المراجعة (PDF) — ٤٢ صفحة</span>
         <button class="gs-btn ghost" id="pdf-prev" type="button" disabled>‹ السابق</button>
         <span class="gs-pgnum" id="pdf-num">١ / ٤٢</span>
         <button class="gs-btn ghost" id="pdf-next" type="button">التالي ›</button>
@@ -142,6 +142,11 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   </section>
 
 
+  <section class="gs-pane" id="pane-trialview" role="tabpanel">
+    <div class="gs-backbar"><button class="gs-back" type="button" data-back="1">› رجوع</button><span style="font-weight:800;color:#0f4c55;font-size:14px" id="trialview-title">اختبار</span>
+      <a class="gs-btn ghost" id="trialview-dl" href="#" download style="margin-inline-start:auto;padding:7px 14px;font-size:13px">تنزيل PDF</a></div>
+    <iframe id="fr-trialview" title="اختبار تجريبي" style="width:100%;height:calc(100vh - 150px);min-height:440px;border:0;background:#fff"></iframe>
+  </section>
 </main>
 
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
@@ -151,12 +156,12 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   'use strict';
   var PDF_URL='/review/g6-science-f1.pdf';
   var TESTS_URL='';
+  var CFG_OPEN=null;
   var panes=[].slice.call(document.querySelectorAll('.gs-pane'));
   var cards=document.querySelector('.gs-cards');
   function show(id){
     panes.forEach(function(p){p.classList.toggle('on',p.id==='pane-'+id)});
     cards.style.display=(id==='home')?'':'none';
-    if(id==='pdf')initPdf();
     window.scrollTo({top:0,behavior:'smooth'});
   }
   document.getElementById('card-review').addEventListener('click',function(){show('pdf')});
@@ -170,6 +175,8 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
       if((items[i].path||'').replace(/\.html$/,'')===location.pathname.replace(/\/$/,'')) mine=items[i];
     }
     mine=mine||items[0];
+    CFG_OPEN=mine;
+    if(typeof renderLists==='function')renderLists();
     if(mine&&mine.tests){
       var f=document.getElementById('fr-interactive');
       f.src=mine.tests; f.hidden=false;
@@ -177,46 +184,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     }
   }).catch(function(){});
 
-  /* عارض الملف: صور الصفحات (مولّدة من الـPDF نفسه) — تعمل على كل الأجهزة بلا مكتبات خارجية */
-  var PAGES=42, PAD=function(n){return (n<10?'0':'')+n};
-  var pagesBox=document.getElementById('pdf-pages');
-  var cur=1;
-  var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
-  function arNum(n){return String(n).split('').map(function(d){return AR[+d]}).join('')}
-  function buildPages(){
-    if(pagesBox.dataset.built)return;
-    pagesBox.dataset.built='1';
-    var html='';
-    for(var i=1;i<=PAGES;i++){
-      html+='<figure class="gs-page" id="pg-'+i+'" data-n="'+i+'">'
-          +'<img loading="lazy" decoding="async" src="/review/g6-science-pages/g6-science-f1-'+PAD(i)+'.webp" alt="صفحة '+i+' من الملف">'
-          +'</figure>';
-    }
-    pagesBox.innerHTML=html;
-    if(window.IntersectionObserver){
-      var io=new IntersectionObserver(function(entries){
-        entries.forEach(function(e){ if(e.isIntersecting){ setCur(+e.target.getAttribute('data-n')); } });
-      },{rootMargin:'-45% 0px -45% 0px'});
-      [].forEach.call(pagesBox.children,function(f){io.observe(f)});
-    }
-  }
-  function setCur(n){
-    cur=n;
-    document.getElementById('pdf-num').textContent=arNum(n)+' / '+arNum(PAGES);
-    document.getElementById('pdf-prev').disabled=n<=1;
-    document.getElementById('pdf-next').disabled=n>=PAGES;
-  }
-  function goPage(n){
-    n=Math.max(1,Math.min(PAGES,n));
-    var f=document.getElementById('pg-'+n);
-    if(f){f.scrollIntoView({behavior:'smooth',block:'start'});setCur(n);}
-  }
-  function initPdf(){ buildPages(); setCur(1); }
-  document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
-  document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
-  document.getElementById('cover-browse').addEventListener('click',function(){goPage(1)});
-
-  /* قوائم الأوراق: من فهرس الموقع نفسه (shared/papers-list.js) */
+  /* قوائم الاختبارات: وزاري من فهرس الموقع، تجريبي من المفتاح */
   var PAPERS={};
   function loadPapers(){
     if(window.PAPERS_LIST){PAPERS=window.PAPERS_LIST;renderLists();return;}
@@ -230,9 +198,20 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     var g6=(PAPERS['6']||{})['العلوم']||{};
     var arr=g6['1']||g6[1]||[];
     var moe=arr.filter(function(p){return p.ty==='moe'});
-    var trial=arr.filter(function(p){return p.ty==='trial'});
     fill('list-moe',moe,'لا توجد أوراق وزارية منشورة بعد.');
-    fill('list-trial',trial,'الاختبارات التجريبية تُعاد بناؤها الآن على هيكل الوزارة، و تُضاف هنا فور نشرها.');
+    var tr=(CFG_OPEN&&CFG_OPEN.trials)||[];
+    if(tr.length){
+      document.getElementById('list-trial').innerHTML=tr.map(function(t){
+        return '<div class="gs-row"><div class="tt">'+t.title+'<small>'+(t.pages?('١١ صفحة'):'')+'</small></div>'
+          +'<div class="btns">'
+          +'<button class="gs-btn" type="button" data-open-trial="'+t.id+'">تصفح و حل تفاعلي</button>'
+          +'<a class="gs-btn ghost" href="'+t.pdf+'" download>تنزيل PDF</a>'
+          +'</div></div>';
+      }).join('');
+      bindTrials(tr);
+    }else{
+      document.getElementById('list-trial').innerHTML='<div class="gs-empty">'+((CFG_OPEN&&CFG_OPEN.trialsNote)||'تُضاف الاختبارات التجريبية فور وصولها.')+'</div>';
+    }
   }
   function fill(id,arr,emptyMsg){
     var box=document.getElementById(id);
@@ -246,8 +225,74 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
         +'</div></div>';
     }).join('');
   }
+
+  /* عارض الملف: صور الصفحات — يُعاد استخدامه للمراجعة و لكل اختبار تجريبي */
+  var VIEW={pdf:'/review/g6-science-f1.pdf',pages:42,dir:'/review/g6-science-pages/g6-science-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'};
+  var pagesBox=document.getElementById('pdf-pages');
+  var cur=1;
+  var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function arNum(n){return String(n).split('').map(function(d){return AR[+d]}).join('')}
+  function pad2(n){return (n<10?'0':'')+n}
+  function buildPages(){
+    var html='';
+    for(var i=1;i<=VIEW.pages;i++){
+      html+='<figure class="gs-page" id="pg-'+i+'" data-n="'+i+'">'
+          +'<img loading="lazy" decoding="async" src="'+VIEW.dir+pad2(i)+'.webp" alt="صفحة '+i+'">'
+          +'</figure>';
+    }
+    pagesBox.innerHTML=html;
+    document.getElementById('pdf-title').textContent=VIEW.title;
+    document.getElementById('pdf-dl').href=VIEW.pdf;
+    if(window.IntersectionObserver){
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if(e.isIntersecting){ setCur(+e.target.getAttribute('data-n')); } });
+      },{rootMargin:'-45% 0px -45% 0px'});
+      [].forEach.call(pagesBox.children,function(f){io.observe(f)});
+    }
+    setCur(1);
+  }
+  function setCur(n){
+    cur=n;
+    document.getElementById('pdf-num').textContent=arNum(n)+' / '+arNum(VIEW.pages);
+    document.getElementById('pdf-prev').disabled=n<=1;
+    document.getElementById('pdf-next').disabled=n>=VIEW.pages;
+  }
+  function goPage(n){
+    n=Math.max(1,Math.min(VIEW.pages,n));
+    var f=document.getElementById('pg-'+n);
+    if(f){f.scrollIntoView({behavior:'smooth',block:'start'});setCur(n);}
+  }
+  function openFile(v){ VIEW=v; buildPages(); show('pdf'); }
+  document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
+  document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
+  document.getElementById('cover-browse').addEventListener('click',function(){
+    openFile({pdf:'/review/g6-science-f1.pdf',pages:42,dir:'/review/g6-science-pages/g6-science-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'});
+  });
   loadPapers();
 
+  /* روابط ثابتة للأقسام: #review و #tests */
+  function routeHash(){
+    var h=(location.hash||'').replace('#','');
+    if(h==='tests')show('moe');
+    else if(h==='review')show('pdf');
+  }
+  window.addEventListener('hashchange',routeHash);
+  if(location.hash)routeHash();
+
+  function bindTrials(tr){
+    [].forEach.call(document.querySelectorAll('[data-open-trial]'),function(b){
+      b.addEventListener('click',function(){
+        var id=b.getAttribute('data-open-trial'), t=null;
+        for(var i=0;i<tr.length;i++){ if(tr[i].id===id) t=tr[i]; }
+        if(!t)return;
+        var f=document.getElementById('fr-trialview');
+        f.src=t.html;
+        document.getElementById('trialview-dl').href=t.pdf;
+        document.getElementById('trialview-title').textContent=t.title;
+        show('trialview');
+      });
+    });
+  }
 })();
 </script>
 <script src="/shared/site-identity.js?v=c96e04db" defer></script>
