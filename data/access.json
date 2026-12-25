@@ -3,7 +3,7 @@
   "siteOpen": false,
   "title": "المحتوى المتاح الآن",
   "notice": "الموقع قيد التجهيز صفًا صفًا. المفتوح للطلاب الآن: مراجعة العلوم — الصف السادس — الفصل الأول.",
-  "home": "/available.html",
+  "home": "/available",
   "open": [
     {
       "grade": 6,
@@ -17,7 +17,7 @@
   ],
   "allow": [
     "/review/g6-science",
-    "/available.html",
+    "/available",
     "/shared/",
     "/data/",
     "/favicon.ico",
@@ -28,20 +28,32 @@
   ],
   "redirects": [
     {
-      "from": "/subject.html?grade=6&subject=العلوم&term=1",
-      "to": "/review/g6-science.html"
+      "from": "/subject?grade=6&subject=العلوم&term=1",
+      "to": "/review/g6-science"
     },
     {
-      "from": "/subject.html?grade=6&subject=العلوم",
-      "to": "/review/g6-science.html"
+      "from": "/subject.html?grade=6&subject=العلوم&term=1",
+      "to": "/review/g6-science"
+    },
+    {
+      "from": "/subject?grade=6&subject=العلوم",
+      "to": "/review/g6-science"
+    },
+    {
+      "from": "/grade?grade=6",
+      "to": "/review/g6-science"
     },
     {
       "from": "/grade.html?grade=6",
-      "to": "/review/g6-science.html"
+      "to": "/review/g6-science"
     },
     {
       "from": "/",
-      "to": "/available.html"
+      "to": "/available"
+    },
+    {
+      "from": "/index.html",
+      "to": "/available"
     }
   ]
 }
