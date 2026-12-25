@@ -97,7 +97,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
 (function(){
   'use strict';
   var PDF_URL='/review/g6-science-f1.pdf';
-  var TESTS_URL='/review/g6-science-tests.html';
+  var TESTS_URL='';
   var tabs=[].slice.call(document.querySelectorAll('.gs-tab'));
   function activate(id){
     tabs.forEach(function(t){
@@ -111,9 +111,19 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
   tabs.forEach(function(t){t.addEventListener('click',function(){activate(t.id.replace('tab-',''))})});
 
-  /* قسم الاختبارات التفاعلية يظهر من نفسه لحظة وجود ملفه */
-  fetch(TESTS_URL,{method:'HEAD'}).then(function(r){
-    if(r.ok){var t=document.getElementById('tab-tests');t.hidden=false;}
+  /* قسم الاختبارات التفاعلية يظهر فقط حين يذكر المفتاح ملفه (data/access.json -> tests) */
+  fetch('/data/access.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(cfg){
+    var items=cfg.open||[], mine=null;
+    for(var i=0;i<items.length;i++){
+      if((items[i].path||'').replace(/\.html$/,'')===location.pathname.replace(/\/$/,'')) mine=items[i];
+    }
+    mine=mine||items[0];
+    if(mine&&mine.tests){
+      TESTS_URL=mine.tests;
+      var f=document.getElementById('fr-tests');
+      f.setAttribute('data-src',TESTS_URL);
+      document.getElementById('tab-tests').hidden=false;
+    }
   }).catch(function(){});
   function loadFrame(){
     var f=document.getElementById('fr-tests');
