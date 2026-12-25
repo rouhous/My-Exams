@@ -755,12 +755,13 @@
     bar.innerHTML = '<div class="pscore" id="psc"></div><div class="prow">' +
       '<button id="pgo" class="gold">صحّح</button>' +
       '<button id="pkey">نموذج الإجابة</button>' +
-      '<button id="pprint">طباعة</button>' +
+      '<button id="pprint" class="gold">تنزيل PDF</button>' +
+      '<button id="pprint2">طباعة</button>' +
       '<button id="prs">إعادة</button>' +
       '<button id="pback" class="ghost">رجوع</button></div>';
     var printHint = document.createElement('p');
     printHint.className = 'pnote noprint';
-    printHint.textContent = 'لطباعة نظيفة، ألغِ علامة «رؤوس الصفحات وتذييلها» في نافذة الطباعة.';
+    printHint.textContent = 'زر «تنزيل PDF» يفتح نافذة الطباعة: اختر «حفظ كـ PDF». و لملف نظيف ألغِ «رؤوس الصفحات وتذييلها».';
     bar.parentNode.insertBefore(printHint, bar.nextSibling);
 
     function earnedOf(rec) {
@@ -920,6 +921,7 @@
       save();
     };
     document.getElementById('pprint').onclick = function () { window.print(); };
+    document.getElementById('pprint2').onclick = function () { window.print(); };
     /* رجوع الورقة يذهب إلى صفحة المادة نفسها، لا إلى سجل التصفح (التبويب السابق) */
     document.getElementById('pback').onclick = function () { location.href = paperBackHref(P); };
     document.getElementById('prs').onclick = function () {
