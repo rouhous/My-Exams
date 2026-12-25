@@ -175,7 +175,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   fetch('/data/access.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(cfg){
     var items=cfg.open||[], mine=null;
     for(var i=0;i<items.length;i++){
-      if((items[i].path||'').replace(/\.html$/,'')===location.pathname.replace(/\/$/,'')) mine=items[i];
+      if((items[i].path||'').replace(/\.html$/,'').replace(/\/$/,'')===location.pathname.replace(/\.html$/,'').replace(/\/$/,'')) mine=items[i];
     }
     mine=mine||items[0];
     CFG_OPEN=mine;

@@ -56,10 +56,55 @@
         "subject": "العلوم",
         "term": "1"
       }
+    },
+    {
+      "grade": 5,
+      "subject": "العلوم",
+      "term": 1,
+      "title": "مراجعة العلوم — الصف الخامس — الفصل الأول",
+      "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
+      "path": "/review/g5-science.html",
+      "img": "/review/g5-science-cover-card.webp",
+      "tests": "/review/g5-science-interactive.html",
+      "trials": [
+        {
+          "id": "t1",
+          "title": "اختبار تجريبي ١",
+          "html": "/review/g5-science-t/t1.html"
+        },
+        {
+          "id": "t2",
+          "title": "اختبار تجريبي ٢",
+          "html": "/review/g5-science-t/t2.html"
+        },
+        {
+          "id": "t3",
+          "title": "اختبار تجريبي ٣",
+          "html": "/review/g5-science-t/t3.html"
+        },
+        {
+          "id": "t4",
+          "title": "اختبار تجريبي ٤",
+          "html": "/review/g5-science-t/t4.html"
+        }
+      ],
+      "cardReviewDesc": "ملف المراجعة و التدريب — تصفّح أونلاين و تنزيل PDF",
+      "cover": "/review/g5-science-cover.webp",
+      "coverCap": "جاهز للتعليم — مراجعة مادة العلوم — الصف الخامس",
+      "coverSub": "الفصل الدراسي الأول · الوحدات الثلاث كاملة · ٦٩ صفحة",
+      "pdf": "/review/g5-science-f1.pdf",
+      "pages": 69,
+      "pagesDir": "/review/g5-science-pages/g5-science-f1-",
+      "moe": {
+        "grade": "5",
+        "subject": "العلوم",
+        "term": "1"
+      }
     }
   ],
   "allow": [
     "/review/g6-science",
+    "/review/g5-science",
     "/available",
     "/shared/",
     "/data/",
@@ -106,7 +151,8 @@
     ],
     "param": "paper",
     "prefix": [
-      "g6-science-"
+      "g6-science-",
+      "g5-science-"
     ]
   }
 }
