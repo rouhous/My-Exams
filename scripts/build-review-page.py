@@ -44,6 +44,30 @@ def cover_from(pdf_path, out_path, card_path):
     os.remove(png)
 
 
+VP = '<meta name="viewport" content="width=device-width, initial-scale=1">'
+FIX = ('<style id="mobile-fit">@media screen and (max-width:900px){'
+       '.page{width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important;'
+       'padding:6mm 4mm 8mm!important;margin:0 auto 4mm!important}'
+       'html,body{max-width:100%!important;overflow-x:hidden!important}'
+       'img,svg{max-width:100%!important;height:auto!important}'
+       'table{max-width:100%!important}td,th{word-break:break-word}}</style>')
+
+
+def inject_mobile(src, dst):
+    """ينسخ ملف HTML تفاعلي و يضيف viewport + قاعدة جوال إن كانت ناقصة."""
+    import re
+    s = open(src, encoding='utf-8', errors='replace').read()
+    if 'name="viewport"' not in s:
+        s = re.sub(r'(<meta[^>]*charset[^>]*>)', r'\1\n' + VP, s, count=1)
+        if 'name="viewport"' not in s:
+            s = s.replace('<head>', '<head>\n' + VP, 1)
+    if '<style id="mobile-fit">' in s:
+        s = re.sub(r'<style id="mobile-fit">.*?</style>', FIX, s, count=1, flags=re.S)
+    else:
+        s = s.replace('</head>', FIX + '\n</head>', 1)
+    open(dst, 'w', encoding='utf-8').write(s)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--slug', required=True)
@@ -71,7 +95,7 @@ def main():
     tests = None
     if a.review_html:
         tests = '/review/%s-interactive.html' % slug
-        shutil.copy(a.review_html, os.path.join(ROOT, 'review', slug + '-interactive.html'))
+        inject_mobile(a.review_html, os.path.join(ROOT, 'review', slug + '-interactive.html'))
 
     trials = []
     for spec in a.trial:
@@ -82,7 +106,7 @@ def main():
         th = None
         if thtml:
             th = '/review/%s/t%s.html' % (slug, tid)
-            shutil.copy(thtml, os.path.join(base, 't%s.html' % tid))
+            inject_mobile(thtml, os.path.join(base, 't%s.html' % tid))
         trials.append({"id": 't' + tid, "title": ttitle, "pages": tpages,
                        "pdf": '/review/%s/t%s.pdf' % (slug, tid), "html": th})
 
@@ -115,6 +139,9 @@ def main():
     for p in ('/review/%s' % slug,):
         if p not in allow:
             allow.append(p)
+    pre = cfg.setdefault('allowQuery', {}).setdefault('prefix', [])
+    if '%s-' % slug not in pre:
+        pre.append('%s-' % slug)
     json.dump(cfg, open(CFG, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 
     print('page  /review/%s.html  (%d pages, %d trials)' % (slug, n, len(trials)))
