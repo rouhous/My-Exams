@@ -176,6 +176,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     }
     mine=mine||items[0];
     CFG_OPEN=mine;
+    applyConfig(mine);
     if(typeof renderLists==='function')renderLists();
     if(mine&&mine.tests){
       var f=document.getElementById('fr-interactive');
@@ -183,6 +184,21 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
       document.getElementById('interactive-block').hidden=false;
     }
   }).catch(function(){});
+
+  function applyConfig(o){
+    if(!o)return;
+    if(o.title){
+      document.title=o.title+' | جاهز للاختبارات';
+      var h=document.querySelector('.gs-top h1'); if(h)h.textContent=o.title;
+    }
+    if(o.cover){var ci=document.getElementById('cover-img'); if(ci)ci.src=o.cover;}
+    if(o.coverCap){var c1=document.querySelector('.gs-cover .cap'); if(c1){c1.childNodes[0].nodeValue=o.coverCap+' ';}}
+    if(o.coverSub){var c2=document.querySelector('.gs-cover .cap small'); if(c2)c2.textContent=o.coverSub;}
+    if(o.cardReviewDesc){var d1=document.querySelector('#card-review small'); if(d1)d1.textContent=o.cardReviewDesc;}
+    if(o.pdf){VIEW.pdf=o.pdf; document.getElementById('pdf-dl').href=o.pdf;}
+    if(o.pages){VIEW.pages=o.pages;}
+    if(o.pagesDir){VIEW.dir=o.pagesDir;}
+  }
 
   /* قوائم الاختبارات: وزاري من فهرس الموقع، تجريبي من المفتاح */
   var PAPERS={};
@@ -195,8 +211,9 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
   function arNum2(n){return String(n).split('').map(function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}).join('')}
   function renderLists(){
-    var g6=(PAPERS['6']||{})['العلوم']||{};
-    var arr=g6['1']||g6[1]||[];
+    var f=(CFG_OPEN&&CFG_OPEN.moe)||{grade:'6',subject:'العلوم',term:'1'};
+    var g6=(PAPERS[String(f.grade)]||{})[f.subject]||{};
+    var arr=g6[String(f.term)]||[];
     var moe=arr.filter(function(p){return p.ty==='moe'});
     fill('list-moe',moe,'لا توجد أوراق وزارية منشورة بعد.');
     var tr=(CFG_OPEN&&CFG_OPEN.trials)||[];

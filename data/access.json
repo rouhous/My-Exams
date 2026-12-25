@@ -43,7 +43,19 @@
           "pdf": "/review/g6-science-t/t4.pdf",
           "html": "/review/g6-science-t/t4.html"
         }
-      ]
+      ],
+      "cardReviewDesc": "ملف المراجعة و التدريب — تنزيل و تصفّح أونلاين",
+      "cover": "/review/g6-science-cover.webp",
+      "coverCap": "جاهز للتعليم — مراجعة مادة العلوم — الصف السادس",
+      "coverSub": "الفصل الدراسي الأول · الوحدات الثلاث كاملة · ٤٢ صفحة",
+      "pdf": "/review/g6-science-f1.pdf",
+      "pages": 42,
+      "pagesDir": "/review/g6-science-pages/g6-science-f1-",
+      "moe": {
+        "grade": "6",
+        "subject": "العلوم",
+        "term": "1"
+      }
     }
   ],
   "allow": [

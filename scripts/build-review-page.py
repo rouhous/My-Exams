@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""يبني صفحة «مراجعة + اختبارات» لأي صف/مادة بنفس قالب علوم صف ٦.
+
+مثال:
+  python3 scripts/build-review-page.py \
+    --slug g7-science --grade 7 --subject "العلوم" --term 1 \
+    --title "مراجعة العلوم — الصف السابع — الفصل الأول" \
+    --review-pdf /downloads/rev7.pdf --review-html /downloads/rev7.html \
+    --trial "1:اختبار تجريبي ١:/downloads/t1.pdf:/downloads/t1.html" \
+    --trial "2:اختبار تجريبي ٢:/downloads/t2.pdf:/downloads/t2.html"
+
+يُخرج: review/<slug>.html، review/<slug>/pdf + pages + trials، و يضيف السطر في data/access.json.
+"""
+import argparse, json, os, shutil, subprocess, sys, tempfile
+import pymupdf
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEMPLATE = os.path.join(ROOT, 'review', 'g6-science.html')
+CFG = os.path.join(ROOT, 'data', 'access.json')
+
+
+def render_pages(pdf_path, out_dir, prefix):
+    os.makedirs(out_dir, exist_ok=True)
+    doc = pymupdf.open(pdf_path)
+    for i, page in enumerate(doc, start=1):
+        pix = page.get_pixmap(dpi=150)
+        png = os.path.join(tempfile.gettempdir(), 'rp%03d.png' % i)
+        pix.save(png)
+        im = Image.open(png).convert('RGB')
+        im.save(os.path.join(out_dir, '%s%02d.webp' % (prefix, i)), 'WEBP', quality=80, method=6)
+        os.remove(png)
+    return doc.page_count
+
+
+def cover_from(pdf_path, out_path, card_path):
+    doc = pymupdf.open(pdf_path)
+    png = os.path.join(tempfile.gettempdir(), 'cover_src.png')
+    doc[0].get_pixmap(dpi=150).save(png)
+    im = Image.open(png).convert('RGB')
+    im.save(out_path, 'WEBP', quality=88, method=6)
+    c = im.copy(); c.thumbnail((560, 560), Image.LANCZOS)
+    c.save(card_path, 'WEBP', quality=85, method=6)
+    os.remove(png)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--slug', required=True)
+    ap.add_argument('--grade', required=True)
+    ap.add_argument('--subject', required=True)
+    ap.add_argument('--term', default='1')
+    ap.add_argument('--title', required=True)
+    ap.add_argument('--review-pdf', required=True)
+    ap.add_argument('--review-html')
+    ap.add_argument('--trial', action='append', default=[])
+    a = ap.parse_args()
+
+    slug = a.slug
+    base = os.path.join(ROOT, 'review', slug)
+    os.makedirs(base, exist_ok=True)
+
+    pdf_dst = os.path.join(ROOT, 'review', slug + '-f1.pdf')
+    shutil.copy(a.review_pdf, pdf_dst)
+    pages_dir = os.path.join(base, 'pages')
+    n = render_pages(pdf_dst, pages_dir, 'p-')
+    cover = os.path.join(ROOT, 'review', slug + '-cover.webp')
+    cover_card = os.path.join(ROOT, 'review', slug + '-cover-card.webp')
+    cover_from(pdf_dst, cover, cover_card)
+
+    tests = None
+    if a.review_html:
+        tests = '/review/%s-interactive.html' % slug
+        shutil.copy(a.review_html, os.path.join(ROOT, 'review', slug + '-interactive.html'))
+
+    trials = []
+    for spec in a.trial:
+        tid, ttitle, tpdf, thtml = spec.split(':', 3)
+        tp = os.path.join(base, 't%s.pdf' % tid)
+        shutil.copy(tpdf, tp)
+        tpages = pymupdf.open(tp).page_count
+        th = None
+        if thtml:
+            th = '/review/%s/t%s.html' % (slug, tid)
+            shutil.copy(thtml, os.path.join(base, 't%s.html' % tid))
+        trials.append({"id": 't' + tid, "title": ttitle, "pages": tpages,
+                       "pdf": '/review/%s/t%s.pdf' % (slug, tid), "html": th})
+
+    # صفحة من القالب
+    html = open(TEMPLATE, encoding='utf-8').read()
+    out_html = os.path.join(ROOT, 'review', slug + '.html')
+    open(out_html, 'w', encoding='utf-8').write(html)
+
+    cfg = json.load(open(CFG, encoding='utf-8'))
+    entry = {
+        "grade": int(a.grade), "subject": a.subject, "term": int(a.term),
+        "title": a.title,
+        "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
+        "path": "/review/%s.html" % slug,
+        "img": "/review/%s-cover-card.webp" % slug,
+        "cover": "/review/%s-cover.webp" % slug,
+        "coverCap": a.title,
+        "coverSub": "الفصل الدراسي الأول · %d صفحة" % n,
+        "pdf": "/review/%s-f1.pdf" % slug,
+        "pages": n,
+        "pagesDir": "/review/%s/pages/p-" % slug,
+        "moe": {"grade": str(a.grade), "subject": a.subject, "term": str(a.term)},
+        "tests": tests,
+        "trials": trials,
+    }
+    opens = [o for o in cfg['open'] if o.get('path') != entry['path']]
+    opens.append(entry)
+    cfg['open'] = opens
+    allow = cfg.setdefault('allow', [])
+    for p in ('/review/%s' % slug,):
+        if p not in allow:
+            allow.append(p)
+    json.dump(cfg, open(CFG, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+
+    print('page  /review/%s.html  (%d pages, %d trials)' % (slug, n, len(trials)))
+    print('run: ./scripts/sync-access-gate.sh && git add -A && git commit && git push')
+
+
+if __name__ == '__main__':
+    main()
