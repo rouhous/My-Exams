@@ -99,15 +99,46 @@
       "cardReviewDesc": "ملف المراجعة و التدريب — تصفّح أونلاين و تنزيل PDF",
       "cover": "/review/g5-science-cover.webp",
       "coverCap": "جاهز للتعليم — مراجعة مادة العلوم — الصف الخامس",
-      "coverSub": "الفصل الدراسي الأول · الوحدات الثلاث كاملة · ١٩ صفحة",
+      "coverSub": "الفصل الدراسي الأول · غلاف و فهرس و مراجعة و أربعة اختبارات · ٦٩ صفحة",
       "pdf": "/review/g5-science-f1.pdf",
-      "pages": 19,
+      "pages": 69,
       "pagesDir": "/review/g5-science-pages/g5-science-f1-",
       "moe": {
         "grade": "5",
         "subject": "العلوم",
         "term": "1"
       }
+    },
+    {
+      "grade": 8,
+      "subject": "العلوم",
+      "term": 1,
+      "title": "مراجعة العلوم — الصف الثامن — الفصل الأول",
+      "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
+      "path": "/review/g8-science.html",
+      "img": "/review/g8-science-cover-card.webp",
+      "cover": "/review/g8-science-cover.webp",
+      "coverCap": "مراجعة العلوم — الصف الثامن — الفصل الأول",
+      "coverSub": "الفصل الدراسي الأول · الوحدات كاملة · ١٨ صفحة",
+      "pdf": "/review/g8-science-f1.pdf",
+      "pages": 18,
+      "pagesDir": "/review/g8-science/pages/p-",
+      "moe": {
+        "grade": "8",
+        "subject": "العلوم",
+        "term": "1"
+      },
+      "tests": null,
+      "trials": [
+        {
+          "id": "t1",
+          "title": "اختبار تجريبي ١",
+          "pages": 8,
+          "pdf": "/review/g8-science/t1.pdf",
+          "html": null
+        }
+      ],
+      "cardReviewDesc": "ملف المراجعة و التدريب — تصفّح أونلاين و تنزيل PDF"
     }
   ],
   "allow": [
@@ -120,7 +151,8 @@
     "/manifest.webmanifest",
     "/img/",
     "/icons/",
-    "/assets/"
+    "/assets/",
+    "/review/g8-science"
   ],
   "redirects": [
     {
@@ -160,7 +192,8 @@
     "param": "paper",
     "prefix": [
       "g6-science-",
-      "g5-science-"
+      "g5-science-",
+      "g8-science-"
     ]
   }
 }

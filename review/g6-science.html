@@ -224,7 +224,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
       document.getElementById('list-trial').innerHTML=tr.map(function(t){
         return '<div class="gs-row"><div class="tt">'+t.title+'<small>'+(t.pages?(arNum2(t.pages)+' صفحة'):'')+'</small></div>'
           +'<div class="btns">'
-          +'<button class="gs-btn" type="button" data-open-trial="'+t.id+'">تصفح و حل تفاعلي</button>'
+          +(t.html?('<button class="gs-btn" type="button" data-open-trial="'+t.id+'">تصفح و حل تفاعلي</button>'):'')
           +'<a class="gs-btn ghost" href="'+t.pdf+'" download>تنزيل PDF</a>'
           +'</div></div>';
       }).join('');
