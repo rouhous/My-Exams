@@ -18,6 +18,7 @@ window.PAPERS['g8-islamic-moe-2526-s1-r2'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
  "pages": 9,
+ "questionPages": 8,
  "sections": [
   {
    "title": "السؤال الأول",

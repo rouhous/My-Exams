@@ -19,6 +19,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
  "timeMinutes": 180,
  "totalMarks": 70,
  "pages": 15,
+ "questionPages": 14,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2425-s1-9ee5b5ac.pdf",

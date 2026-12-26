@@ -17,6 +17,7 @@ window.PAPERS['g9-islamic-moe-2425-s1'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
  "pages": 9,
+ "questionPages": 8,
  "sections": [
   {
    "title": "السؤال الأول: المحفوظات والتلاوة",

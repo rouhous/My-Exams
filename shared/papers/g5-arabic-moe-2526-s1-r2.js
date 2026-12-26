@@ -16,6 +16,7 @@ window.PAPERS["g5-arabic-moe-2526-s1-r2"] = {
  "year": "٢٠٢٥/٢٠٢٦",
  "totalMarks": 40,
  "pages": 9,
+ "questionPages": 8,
  "closingLine": "انتهت الأسئلة مع الدعاء للجميع بالتوفيق والنجاح.",
  "sections": [
   {

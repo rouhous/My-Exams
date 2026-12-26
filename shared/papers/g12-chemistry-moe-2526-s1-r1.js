@@ -18,6 +18,7 @@ window.PAPERS["g12-chemistry-moe-2526-s1-r1"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 18,
+ "questionPages": 14,
  "coverPages": 14,
  "sections": [
   {

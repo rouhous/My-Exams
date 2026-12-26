@@ -22,6 +22,7 @@ window.PAPERS["g12-geo-moe-2526-s1-r2"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 15,
+ "questionPages": 11,
  "coverPages": 11,
  "sections": [
   {

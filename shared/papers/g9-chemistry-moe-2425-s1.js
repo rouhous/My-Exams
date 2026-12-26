@@ -17,6 +17,7 @@ window.PAPERS['g9-chemistry-moe-2425-s1'] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 10,
+ "questionPages": 9,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع دعواتنا لكم بالتوفيق والنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g09-2425-s1-8cb525ef.pdf",

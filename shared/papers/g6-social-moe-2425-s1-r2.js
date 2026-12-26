@@ -18,6 +18,7 @@ window.PAPERS["g6-social-moe-2425-s1-r2"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 9,
+ "questionPages": 8,
  "coverRows": [
   {
    "label": "أولاً: الأسئلة الموضوعية (١-١٢)",

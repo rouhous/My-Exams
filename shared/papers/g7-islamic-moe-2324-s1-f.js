@@ -5,6 +5,7 @@
 window.PAPERS['g7-islamic-moe-2324-s1-f'] = {
  "id": "g7-islamic-moe-2324-s1-f",
  "pages": 6,
+ "questionPages": 5,
  "grade": 7,
  "gradeAr": "الصف السابع",
  "subject": "التربية الإسلامية",

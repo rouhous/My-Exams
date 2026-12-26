@@ -22,6 +22,7 @@ window.PAPERS["g12-bio-moe-2324-s1-r1"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 18,
+ "questionPages": 3,
  "coverPages": 3,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-eeb35f6c.pdf",
  "keyPdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-3907fe27.pdf",

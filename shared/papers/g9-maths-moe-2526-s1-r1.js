@@ -20,6 +20,7 @@ window.PAPERS["g9-maths-moe-2526-s1-r1"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 8,
+ "questionPages": 7,
  "sections": [
   {
    "title": "الأسئلة ١ – ٥",

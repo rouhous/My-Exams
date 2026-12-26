@@ -24,6 +24,7 @@ window.PAPERS["g5-maths-moe-2425-s1-r1m"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 10,
+ "questionPages": 9,
  "sections": [
   {
    "title": "الأسئلة ١ – ٣٣",

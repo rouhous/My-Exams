@@ -20,6 +20,7 @@ window.PAPERS["g11-math-basic-moe-2526-s1"] = {
  "timeMinutes": 150,
  "totalMarks": 60,
   "pages": 11,
+ "questionPages": 10,
  "keepOptionOrder": true,
  "coverRows": [
   {

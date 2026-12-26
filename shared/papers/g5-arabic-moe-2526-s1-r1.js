@@ -16,6 +16,7 @@ window.PAPERS["g5-arabic-moe-2526-s1-r1"] = {
  "scope": "الفصل الدراسي الأول — الدور الأول — الفترة الصباحية ٢٠٢٥/٢٠٢٦م",
  "totalMarks": 40,
  "pages": 9,
+ "questionPages": 8,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول:",

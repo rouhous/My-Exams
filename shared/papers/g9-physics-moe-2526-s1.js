@@ -17,6 +17,7 @@ window.PAPERS["g9-physics-moe-2526-s1"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 12,
+ "questionPages": 11,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع أمنياتنا للجميع بالنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g09-2526-s1-4b3fb0cf.pdf",

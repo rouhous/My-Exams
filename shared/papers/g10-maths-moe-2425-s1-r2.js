@@ -20,6 +20,7 @@ window.PAPERS["g10-maths-moe-2425-s1-r2"] = {
  "timeMinutes": 150,
  "totalMarks": 60,
  "pages": 13,
+ "questionPages": 7,
  "coverPages": 7,
  "sections": [
   {

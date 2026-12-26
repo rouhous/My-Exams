@@ -20,6 +20,7 @@ window.PAPERS["g11-env-2425-s1"] = {"keepOptionOrder": true,
  "timeMinutes": 150,
  "totalMarks": 60,
  "pages": 20,
+ "questionPages": 19,
  "sections": [
   {
    "title": "الأسئلة ١ – ٢",

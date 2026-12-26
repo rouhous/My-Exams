@@ -22,6 +22,7 @@ window.PAPERS["g7-science-moe-2526-s1"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 14,
+ "questionPages": 7,
  "coverPages": 7,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع دعواتنا لكم بالتوفيق والنجاح",

@@ -17,6 +17,7 @@ window.PAPERS["g9-biology-moe-2526-s1-r2"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 11,
+ "questionPages": 10,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g09-2526-s1-7f9cc6ce.pdf",

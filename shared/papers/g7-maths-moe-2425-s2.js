@@ -20,6 +20,7 @@ window.PAPERS["g7-maths-moe-2425-s2"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 12,
+ "questionPages": 11,
  "sections": [
   {"title": "الأسئلة ١ – ٦", "instruction": "أجب عن جميع الأسئلة الآتية", "items": [
    {"paperNumber": 1, "m": 1, "q": "المثلثان (ل م ن) و(د هـ و) متطابقان. حوّط على الضلع الذي يطابق هـ و.",

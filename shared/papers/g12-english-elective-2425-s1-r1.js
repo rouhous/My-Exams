@@ -19,6 +19,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
  "timeMinutes": 180,
  "totalMarks": 70,
  "pages": 14,
+ "questionPages": 13,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2425-s1-380e9bff.pdf",

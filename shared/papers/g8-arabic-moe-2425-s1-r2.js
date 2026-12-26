@@ -16,6 +16,7 @@ window.PAPERS["g8-arabic-moe-2425-s1-r2"] = {
  "timeMinutes": 120,
  "totalMarks": 40,
  "pages": 9,
+ "questionPages": 8,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول (١٤ درجة)",

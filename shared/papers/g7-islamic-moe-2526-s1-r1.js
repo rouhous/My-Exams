@@ -20,6 +20,7 @@ window.PAPERS["g7-islamic-moe-2526-s1-r1"] = {
  "timeMinutes": 120,
  "timeAr": "ساعتان",
  "pages": 8,
+ "questionPages": 5,
  "coverPages": 5,
  "sections": [
   {

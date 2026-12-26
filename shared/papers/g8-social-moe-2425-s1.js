@@ -17,6 +17,7 @@ window.PAPERS["g8-social-moe-2425-s1"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 12,
+ "questionPages": 11,
  "sections": [
   {
    "title": "أولاً: الأسئلة الموضوعية",

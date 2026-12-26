@@ -18,6 +18,7 @@ window.PAPERS['g12-islamic-moe-2526-s1'] = {
  "timeMinutes": 180,
  "totalMarks": 70,
  "pages": 12,
+ "questionPages": 11,
  "keepOptionOrder": true,
  "sections": [
   {

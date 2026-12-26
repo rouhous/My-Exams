@@ -18,6 +18,7 @@ window.PAPERS['g12-islamic-special-moe-2425-s1'] = {
  "timeMinutes": 180,
  "totalMarks": 69,
  "pages": 11,
+ "questionPages": 10,
  "keepOptionOrder": true,
  "keyBanner": "لا تنشر وزارة التربية والتعليم نموذج إجابة ولا توزيع درجات لهذه الورقة (التربية الخاصة)؛ الإجابات والدرجات المبيّنة هنا من إعداد السيد حسام روايبي، محسوبة على اصطلاحات ورقة الصف الثاني عشر العامة.",
  "sections": [

@@ -23,6 +23,7 @@ window.PAPERS["g8-english-2425-s1-m"] = {
  "timeMinutes": 120,
  "totalMarks": 40,
  "pages": 10,
+ "questionPages": 9,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-bdaa7e79.pdf",

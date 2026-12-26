@@ -21,6 +21,7 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] = {
   "timeMinutes": 120,
   "totalMarks": 40,
   "pages": 8,
+ "questionPages": 7,
   "lang": "en",
   "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-03c5df44.pdf",
   "keySourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-f1e9704f.pdf",

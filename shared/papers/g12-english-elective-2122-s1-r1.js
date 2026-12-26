@@ -19,6 +19,7 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
  "timeMinutes": 180,
  "totalMarks": 70,
  "pages": 12,
+ "questionPages": 11,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-ccf925a4.pdf",

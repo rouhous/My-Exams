@@ -21,6 +21,7 @@ window.PAPERS["g5-science-moe-2526-s1-r1m"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 14,
+ "questionPages": 13,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g05-2526-s1-8e03d6c1.pdf",
  "pastFile": "zw-g05-2526-s1-8e03d6c1.pdf",

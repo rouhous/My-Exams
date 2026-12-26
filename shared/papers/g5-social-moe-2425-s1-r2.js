@@ -21,6 +21,7 @@ window.PAPERS["g5-social-moe-2425-s1-r2"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 12,
+ "questionPages": 11,
  "closingLine": "انتهت الأسئلة مع الدعاء للجميع بالتوفيق والنجاح",
  "sections": [
   {

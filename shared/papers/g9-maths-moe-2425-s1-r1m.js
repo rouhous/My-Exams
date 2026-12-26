@@ -20,6 +20,7 @@ window.PAPERS["g9-maths-moe-2425-s1-r1m"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 11,
+ "questionPages": 10,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g09-2425-s1-bbbe7c74.pdf",
  "pastFile": "zw-g09-2425-s1-bbbe7c74.pdf",

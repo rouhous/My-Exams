@@ -36,6 +36,7 @@ window.PAPERS["g9-arabic-moe-2324-s1-r2b"] = {
  "timeMinutes": 120,
  "totalMarks": 40,
  "pages": 7,
+ "questionPages": 6,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول:",

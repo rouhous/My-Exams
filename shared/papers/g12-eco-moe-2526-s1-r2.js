@@ -22,6 +22,7 @@ window.PAPERS["g12-eco-moe-2526-s1-r2"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 19,
+ "questionPages": 19,
  "coverPages": 19,
  "sections": [
   {

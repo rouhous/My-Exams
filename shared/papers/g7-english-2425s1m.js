@@ -22,6 +22,7 @@ window.PAPERS['g7-english-2425s1m'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
   "pages": 10,
+ "questionPages": 9,
  "lang": "en",
  "letters": "ABCDEFGH",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g07-2425-s1-ca382d6b.pdf",

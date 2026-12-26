@@ -19,6 +19,7 @@ window.PAPERS['g7-islamic-moe-2324-s1-g'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
   "pages": 7,
+ "questionPages": 6,
  "sections": [
   {
    "title": "السؤال الأول (٨ درجات)",

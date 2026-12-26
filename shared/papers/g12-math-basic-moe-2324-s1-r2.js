@@ -22,6 +22,7 @@ window.PAPERS["g12-math-basic-moe-2324-s1-r2"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 12,
+ "questionPages": 2,
  "coverPages": 2,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-a5652ceb.pdf",
  "keyPdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-0168a153.pdf",

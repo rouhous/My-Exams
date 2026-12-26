@@ -17,6 +17,7 @@ window.PAPERS['g10-chemistry-moe-2526-s1-r2'] = {
  "timeMinutes": 120,
  "totalMarks": 60,
  "pages": 17,
+ "questionPages": 16,
  "keepOrder": true,
  "closingLine": "انتهت الأسئلة مع دعواتنا لكم بالتوفيق والنجاح",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g10-2526-s1-116b39d3.pdf",

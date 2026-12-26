@@ -16,6 +16,7 @@ window.PAPERS["g5-arabic-moe-2526-s1-r1m"] ={
  "year": "٢٠٢٥/٢٠٢٦",
  "totalMarks": 40,
  "pages": 9,
+ "questionPages": 8,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية: السؤال الأول (١٠ درجات)",

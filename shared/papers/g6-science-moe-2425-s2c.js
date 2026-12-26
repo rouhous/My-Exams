@@ -5,6 +5,7 @@
 window.PAPERS["g6-science-moe-2425-s2c"] = {
  "id": "g6-science-moe-2425-s2c",
  "pages": 12,
+ "questionPages": 11,
  "grade": 6,
  "gradeAr": "الصف السادس",
  "subject": "العلوم",

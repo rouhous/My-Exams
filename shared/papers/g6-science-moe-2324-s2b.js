@@ -19,6 +19,7 @@ window.PAPERS["g6-science-moe-2324-s2b"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 12,
+ "questionPages": 11,
  "sections": [
   {
    "title": "الأسئلة ١ – ٥",

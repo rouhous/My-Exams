@@ -20,6 +20,7 @@ window.PAPERS["g11-civ-2526-s1"] = {"keepOptionOrder": true,
  "timeMinutes": 120,
  "totalMarks": 60,
  "pages": 17,
+ "questionPages": 16,
  "sections": [
   {
    "title": "أولًا: الأسئلة الموضوعية (١ – ١٢)",

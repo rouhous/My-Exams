@@ -22,6 +22,7 @@ window.PAPERS["g11-english-elective-2526-s1-r3"] = {
   "timeMinutes": 150,
   "totalMarks": 60,
   "pages": 14,
+ "questionPages": 13,
   "lang": "en",
   "letters": "ABCDEFG",
   "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g11-2526-s1-72595c4d.pdf",

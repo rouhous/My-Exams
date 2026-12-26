@@ -20,6 +20,7 @@ window.PAPERS["g5-english-moe-2425-s1-r1"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 11,
+ "questionPages": 10,
  "lang": "en",
  "letters": "ABCDEF",
  "figLabel": "Pictures",

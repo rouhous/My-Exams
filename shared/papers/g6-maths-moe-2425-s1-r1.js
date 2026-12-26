@@ -23,6 +23,7 @@ window.PAPERS["g6-maths-moe-2425-s1-r1"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 11,
+ "questionPages": 10,
  "sections": [
   {
    "title": "الأسئلة ١ – ٣٣",

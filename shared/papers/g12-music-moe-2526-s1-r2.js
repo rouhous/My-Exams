@@ -19,6 +19,7 @@ window.PAPERS['g12-music-moe-2526-s1-r2'] = {
  "timeMinutes": 90,
  "totalMarks": 30,
  "pages": 9,
+ "questionPages": 8,
  "lang": "en",
  "letters": "ABCD",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-c02c239b.pdf",

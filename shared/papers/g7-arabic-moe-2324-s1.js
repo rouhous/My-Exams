@@ -19,6 +19,7 @@ window.PAPERS['g7-arabic-moe-2324-s1'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
   "pages": 7,
+ "questionPages": 6,
  "sections": [
   {
    "title": "أولًا: النصوص القرائية (١٠ درجات)",

@@ -20,6 +20,7 @@ window.PAPERS['g12-sport-moe-2324-s1-r1'] = {
   "timeMinutes": 120,
   "totalMarks": 30,
   "pages": 4,
+ "questionPages": 3,
   "lang": "ar",
   "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-e9b5ecc5.pdf",
   "keySourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-a2d4ea74.pdf",

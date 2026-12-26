@@ -28,6 +28,7 @@ window.PAPERS['g12-arabic-moe-2425-s1-m4'] = {
   "timeMinutes": 180,
   "totalMarks": 70,
   "pages": 10,
+ "questionPages": 9,
   "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2425-s1-96c96849.pdf",
   "sections": [
     {

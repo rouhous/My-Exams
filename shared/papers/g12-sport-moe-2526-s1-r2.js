@@ -19,6 +19,7 @@ window.PAPERS['g12-sport-moe-2526-s1-r2'] = {
  "timeMinutes": 120,
  "totalMarks": 30,
  "pages": 9,
+ "questionPages": 8,
  "lang": "en",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-f52abb75.pdf",
  "sections": [

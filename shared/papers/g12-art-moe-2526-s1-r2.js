@@ -19,6 +19,7 @@ window.PAPERS['g12-art-moe-2526-s1-r2'] = {
  "timeMinutes": 90,
  "totalMarks": 30,
  "pages": 10,
+ "questionPages": 9,
  "lang": "en",
  "letters": "ABCD",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-cab82377.pdf",

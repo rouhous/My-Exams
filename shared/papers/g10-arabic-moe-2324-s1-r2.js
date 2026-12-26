@@ -23,6 +23,7 @@ window.PAPERS["g10-arabic-moe-2324-s1-r2"] = {
  "timeMinutes": 180,
  "totalMarks": 60,
   "pages": 10,
+ "questionPages": 9,
  "sections": [
   {
    "title": "أولًا: المطالعة: السؤال الأول:",

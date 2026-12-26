@@ -20,6 +20,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r1"] = {
  "timeAr": "ثلاث ساعات",
  "timeMinutes": 180,
  "pages": 10,
+ "questionPages": 9,
  "totalMarks": 70,
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sections": [

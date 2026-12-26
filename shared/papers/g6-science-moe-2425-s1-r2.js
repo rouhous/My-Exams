@@ -22,6 +22,7 @@ window.PAPERS["g6-science-moe-2425-s1-r2"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 15,
+ "questionPages": 9,
  "coverPages": 9,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g06-2425-s1-beb2acfe.pdf",

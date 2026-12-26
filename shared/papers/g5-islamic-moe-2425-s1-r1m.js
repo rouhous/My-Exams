@@ -20,6 +20,7 @@ window.PAPERS["g5-islamic-moe-2425-s1-r1m"] = {
  "timeMinutes": 120,
  "timeAr": "ساعتان",
  "pages": 7,
+ "questionPages": 6,
  "sections": [
   {
    "title": "السؤال الأول (٨ درجات)",

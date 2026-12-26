@@ -20,6 +20,7 @@ window.PAPERS['g7-arabic-moe-2526-s1-r1m'] = {
  "timeMinutes": 120,
  "totalMarks": 40,
  "pages": 10,
+ "questionPages": 6,
  "coverPages": 6,
  "closingLine": "انتهت الأسئلة مع الدعاء للجميع بالتوفيق والنجاح",
  "sections": [

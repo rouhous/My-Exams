@@ -19,6 +19,7 @@ window.PAPERS["g6-maths-moe-2324-s1-dh2"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 10,
+ "questionPages": 9,
  "sections": [
   {
    "title": "الأسئلة ١ – ٥",

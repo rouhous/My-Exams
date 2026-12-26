@@ -21,6 +21,7 @@ window.PAPERS["g9-social-moe-2425-s1-r1m"] = {
  "timeMinutes": 90,
  "timeAr": "ساعة ونصف",
  "pages": 13,
+ "questionPages": 9,
  "coverPages": 9,
  "sections": [
   {

@@ -17,6 +17,7 @@ window.PAPERS["g8-science-moe-2425-s1"] = {
  "timeMinutes": 90,
  "totalMarks": 40,
  "pages": 11,
+ "questionPages": 10,
  "keepOrder": true,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g08-2425-s1-4bc23d99.pdf",
  "pastFile": "zw-g08-2425-s1-4bc23d99.pdf",

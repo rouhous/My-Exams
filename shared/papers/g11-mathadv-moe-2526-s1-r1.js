@@ -20,6 +20,7 @@ window.PAPERS["g11-mathadv-moe-2526-s1-r1"] = {
  "timeMinutes": 150,
  "totalMarks": 60,
  "pages": 15,
+ "questionPages": 14,
  "keepOptionOrder": true,
  "coverRows": [
   {

@@ -22,6 +22,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 16,
+ "questionPages": 12,
  "coverPages": 12,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-b1e35764.pdf",
  "keyPdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-afc6aaee.pdf",

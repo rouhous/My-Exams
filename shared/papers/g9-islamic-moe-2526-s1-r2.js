@@ -20,6 +20,7 @@ window.PAPERS["g9-islamic-moe-2526-s1-r2"] = {
  "timeMinutes": 120,
  "timeAr": "ساعتان",
  "pages": 7,
+ "questionPages": 6,
  "closingLine": "انتهت الأسئلة مع دعائنا لكم بالتوفيق والنجاح",
  "sections": [
   {
