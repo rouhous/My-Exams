@@ -131,10 +131,10 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r2"] = {
      "m": 1,
      "q": "(ظلّل الشكل المقترن بقيمة [[جا (٢π/٦)]])",
      "o": [
-      "[[١/٢]]",
-      "[[١/√٣]]",
-      "[[١/√٢]]",
-      "[[√٣/٢]]"
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r2-q3o1.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r2-q3o2.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r2-q3o3.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r2-q3o4.png"}
      ],
      "a": 3,
      "e": "[[٢π/٦ = π/٣ = ٦٠°]] و[[جا ٦٠° = √٣/٢]]."
