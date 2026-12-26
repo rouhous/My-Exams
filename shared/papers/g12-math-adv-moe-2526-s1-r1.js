@@ -94,10 +94,10 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
      "m": 1,
      "q": "(ظلّل الشكل المقترن بقياس الزاوية ٩٠° بالراديان)",
      "o": [
-      "[[π/٢]]",
-      "[[π/٣]]",
-      "[[٢π]]",
-      "[[٤π]]"
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o1.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o2.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o4.png"}
      ],
      "a": 0,
      "e": "تحويل الدرجات إلى راديان: [[٩٠° × π/١٨٠° = π/٢]]."

@@ -648,7 +648,11 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 /* بديل بصورة: الصورة فوق نصّ البديل، ودائرة الاختيار تبقى في مكانها. */
 .popt-fig{align-items:center;gap:4px}
 .popt .ofig{display:inline-flex;align-items:center;gap:6px}
-.popt .optimg{display:block;max-width:170px;max-height:52px;width:auto;height:auto;border:1px solid #d6ded9;border-radius:6px;background:#fff}
+.popt .optimg{display:block;max-width:170px;max-height:70px;width:auto;height:auto;object-fit:contain;border:1px solid #d6ded9;border-radius:6px;background:#fff}
+/* خيار مصوّر: صفّ أطول يتّسع للصورة، والمربّع والحرف على سطر الصورة نفسه */
+.popt:has(.optimg){align-items:center;min-height:82px}
+.popt:has(.optimg) .bub{margin-top:0}
+@media print{.popt:has(.optimg){align-items:center;min-height:82px}.popt:has(.optimg) .bub{margin-top:0}}
 .popt-fig .ol{align-self:flex-start}
 /* قسم استماع بلا تسجيل: تنبيه ظاهر مكان المشغّل بدل صفحة صامتة. */
 .plisten-missing{display:flex;flex-direction:column;gap:4px;margin:10px auto 14px;padding:12px 14px;max-width:640px;border:1px solid #e0b34a;border-radius:10px;background:#fff8e6;color:#6b4d10;font-size:13px;line-height:1.8;text-align:start}
