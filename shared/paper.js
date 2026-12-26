@@ -392,7 +392,9 @@
       function optText(t) { return t && typeof t === 'object' ? (t.t == null ? '' : String(t.t)) : String(t == null ? '' : t); }
       function optFig(t) { return t && typeof t === 'object' && t.f ? figPath(t.f) : null; }
       function optFigHtml(t) { var f = optFig(t); return f ? '<img class="optimg" src="./' + esc(f) + '" alt="">' : ''; }
-      out += '<div class="popts' + (it.compactOpts ? ' popts-row' : '') + '"' + (isLatinText(optText(it.o[0])) ? ' dir="ltr"' : '') + '>';
+      /* خيارات مصوّرة بلا نص (optText فارغ): لا تُعتبر لاتينية، وإلا انقلب ترتيب الخيارات إلى LTR
+         فصار «أ» على اليسار بدل اليمين في أوراق الوزارة. */
+      out += '<div class="popts' + (it.compactOpts ? ' popts-row' : '') + '"' + (String(optText(it.o[0])).trim() && isLatinText(optText(it.o[0])) ? ' dir="ltr"' : '') + '>';
       it.o.forEach(function (t, oi) {
         var txt = optText(t);
         out += '<label class="popt' + (optFig(t) ? ' popt-fig' : '') + '"' + (isLatinText(txt) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(txt) && String(txt).trim().length === 1 && String(txt).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + optFigHtml(t) + (txt ? '<span>' + under(optBody(txt, oi)) + '</span>' : '') + '</label>';
