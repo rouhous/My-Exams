@@ -94,12 +94,12 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
      "m": 1,
      "q": "(ظلّل الشكل المقترن بقياس الزاوية ٩٠° بالراديان)",
      "o": [
-      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o1.png"},
       {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o2.png"},
-      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3.png"},
-      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o4.png"}
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o1.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o4.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3.png"}
      ],
-     "a": 0,
+     "a": 1,
      "e": "تحويل الدرجات إلى راديان: [[٩٠° × π/١٨٠° = π/٢]]."
     },
     {
@@ -123,16 +123,15 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
     },
     {
      "m": 1,
-     "q": "(ظلّل الشكل المقترن بقيمة [[جتا (٣π/٤)]])",
+     "q": "(ظلّل الشكل المقترن بقيمة [[جتا² (π/٤)]])",
      "o": [
-      "[[−١/√٢]]",
-      "[[−١/٢]]",
-      "[[١/√٢]]",
-      "[[١/٢]]"
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3a.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3b.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3c.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3d.png"}
      ],
-     "a": 1,
-     "e": "الزاوية [[٣π/٤]] في الربع الثاني وجيب تمامها سالب: [[جتا (٣π/٤) = −جتا (π/٤) = −١/√٢ ≈ −٠٫٧٠٧]].",
-     "keyNote": "ظلّلت الوزارة الخيار [[−١/٢]] ، والصحيح رياضيًا [[−١/√٢]] لأن [[جتا (٣π/٤) = −√٢/٢ ≈ −٠٫٧٠٧]]. أُثبت ظلّ الوزارة كما هو في المفتاح مع هذا التوضيح."
+     "a": 3,
+     "e": "[[جتا (π/٤) = ١/√٢]] ⟵ [[جتا² (π/٤) = (١/√٢)² = ١/٢]]."
     }
    ]
   },
@@ -165,12 +164,12 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
      "f": "shared/ill/g12-math-adv-moe-2526-s1-r1-f05.png",
      "fc": "دائرة الوحدة: الزاوية هـ في الربع الثالث والزاوية المرجعية ب = ٣٠° بين الضلع النهائي والجزء السالب من محور السينات.",
      "o": [
-      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5a.png"},
       {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5b.png"},
-      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5c.png"},
-      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5d.png"}
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5a.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5d.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5c.png"}
      ],
-     "a": 0,
+     "a": 1,
      "e": "الزاوية هـ في الربع الثالث وقياسها [[١٨٠° + ٣٠° = ٢١٠°]] ⟵ [[جا هـ = −جا ٣٠° = −١/٢]]."
     }
    ]
