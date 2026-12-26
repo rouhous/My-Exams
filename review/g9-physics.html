@@ -275,7 +275,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
 
   /* عارض الملف: صور الصفحات — يُعاد استخدامه للمراجعة و لكل اختبار تجريبي */
-  var VIEW={pdf:'/review/g9-physics-f1.pdf',pages:42,dir:'/review/g9-physics-pages/g9-physics-f1-',title:'ملف المراجعة (PDF) — ٥٢ صفحة'};
+  var VIEW={pdf:'/review/g9-physics-f1.pdf',pages:52,dir:'/review/g9-physics-pages/g9-physics-f1-',title:'ملف المراجعة (PDF) — ٥٢ صفحة'};
   var pagesBox=document.getElementById('pdf-pages');
   var cur=1;
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
@@ -314,7 +314,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
   document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
   document.getElementById('cover-browse').addEventListener('click',function(){
-    openFile({pdf:'/review/g9-physics-f1.pdf',pages:42,dir:'/review/g9-physics-pages/g9-physics-f1-',title:'ملف المراجعة (PDF) — ٥٢ صفحة'});
+    openFile({pdf:'/review/g9-physics-f1.pdf',pages:VIEW.pages,dir:'/review/g9-physics-pages/g9-physics-f1-',title:'ملف المراجعة (PDF) — ٥٢ صفحة'});
   });
   loadPapers();
 

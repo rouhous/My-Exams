@@ -288,7 +288,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
   document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
   document.getElementById('cover-browse').addEventListener('click',function(){
-    openFile({pdf:'/review/g6-science-f1.pdf',pages:42,dir:'/review/g6-science-pages/g6-science-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'});
+    openFile({pdf:'/review/g6-science-f1.pdf',pages:VIEW.pages,dir:'/review/g6-science-pages/g6-science-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'});
   });
   loadPapers();
 
