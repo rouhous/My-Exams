@@ -57,6 +57,8 @@
   }
   function mathText(h) {
     var s = String(h == null ? '' : h);
+    /* العزل أولًا: قبل تحويل √ و^ إلى وسوم، وإلا انقسمت المتتالية وصار ترتيبها تابعًا للسياق. */
+    s = ltrMath(s);
     /* جذر تكعيبي بأقواس: ∛(...) */
     s = s.replace(/∛\s*\(([^()]{1,40})\)/g, function (m, x) { return radHtml(x, '3'); });
     /* جذر تربيعي بأقواس، فقط إذا كان داخل الأقواس رقمًا/رمزًا رياضيًا */
@@ -67,20 +69,19 @@
     /* الأس: ^(...) ثم ^رمز */
     s = s.replace(/\^\s*\(([^()]{1,20})\)/g, '<sup>$1</sup>');
     s = s.replace(/\^\s*([٠-٩0-9A-Za-zء-ي]{1,3})/g, '<sup>$1</sup>');
-    return ltrMath(s);
+    return s;
   }
-  /* الكسور والأعداد السالبة تُعرض بترتيب الكتابة من اليسار إلى اليمين.
-     يُطبَّق على النص وحده (خارج الوسوم)، ولا يلفّ حرفًا عربيًا: bdo يقلب ترتيب الحروف أيضًا. */
+  /* المتتاليات الرياضية تُعرض بترتيب الكتابة من اليسار إلى اليمين:
+     أرقام وπ و√ و÷ و× والسالب والأسس. يُطبَّق على النص وحده (خارج الوسوم)،
+     ولا يلفّ حرفًا عربيًا أبدًا: bdo يقلب ترتيب الحروف أيضًا. */
+  var MATH_RUN = /[٠-٩0-9\u066b\u066c\u06d4.,πΠ√∛÷×−+=^³²⁴⁵]+/g;
   function ltrMath(html) {
     return String(html == null ? '' : html).split(/(<[^>]*>)/).map(function (part) {
       if (part.charAt(0) === '<') return part;
-      part = part.replace(/(−?)(√?)([٠-٩0-9]+)(\s*÷\s*)([٠-٩0-9]+)/g, function (m, sg, rt, a, mid, b) {
-        return '<bdo dir="ltr">' + sg + rt + a + mid + b + '</bdo>';
+      return part.replace(MATH_RUN, function (m) {
+        if (!/[٠-٩0-9]/.test(m)) return m;
+        return '<bdo dir="ltr">' + m + '</bdo>';
       });
-      part = part.replace(/(−)([٠-٩0-9]+)/g, function (m, sg, a) {
-        return '<bdo dir="ltr">' + sg + a + '</bdo>';
-      });
-      return part;
     }).join('');
   }
   function richText(v) { return mathText(bdi(esc(v))); }
