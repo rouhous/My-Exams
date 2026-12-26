@@ -4,8 +4,8 @@
 - **source:** https://home.moe.gov.om/files/zawity/zw-g11-2425-s1-2844735e.pdf (61 pages)
 - **subject:** الرياضيات المتقدمة — الصف الحادي عشر — الفصل الدراسي الأول — الدور الثاني — ٢٠٢٤/٢٠٢٥
 - **time:** ٢ ساعة و٣٠ دقيقة (`timeMinutes` 150)
-- **printed pages:** 30–61 · cover 30 · questions 31–42 (١٢ صفحة) · formula sheet 43–48 · marking guide 49–61
-- **`questionPages` 12 · `pages` 13**
+- **printed pages:** 30–61 · cover 30 · questions 31–42 (١٢ صفحة) · formula sheet 43–45 (٣ صفحات، مرقّمة ١٣–١٥) · 46–48 فارغة (مسودة) · marking guide 49–61
+- **`questionPages` 12 · `pages` 16** (غلاف ١ + أسئلة ١٢ + قوانين ٣)
 
 ## Cover rows (read as numbers, p30)
 
@@ -58,8 +58,8 @@ Plain text is fine for: 1، 10، 11، 12، 15 and the wording of every item.
 
 1. Re-read printed pages 31–42 to capture the ministry's exact wording (no paraphrase).
 2. Cut the crops at 300 dpi into `shared/ill/g11-math-adv-*`.
-3. Read the formula sheet (printed 43–48) and build its section.
+3. Formula sheet = printed 43–45, three pages: ١٣ = الوحدة الأولى (الإكمال إلى مربع، المميز، الصيغة التربيعية) + الوحدة الثالثة (الحد النوني والمجموع للحسابية والهندسية، مجموع غير المنتهية)، ١٤ = الوحدة الرابعة تحليل البيانات (الوسط ٤ صيغ، التباين ٤ صيغ، الانحراف المعياري)، ١٥ = الوحدة الخامسة الهندسة الإحداثية (٦ صيغ) + الوحدة السادسة المصفوفات (٥ صيغ). تُقصّ ثلاث صفحات كصور (فيها ÷ و√ وأسس) كقسم قوانين، 46–48 فارغة فلا تُنشر.
 4. Write `shared/papers/g11-math-adv-moe-2425-s1-r2.js` + `docs/moe2425/<id>.questions.json` / `.notes.json` (keepOptionOrder first key).
-5. Guards: cover rows 60، 28 items، per-item marks، 12 MCQ with 4 options، pages 13، questionPages 12، emptyPartLabels 0.
+5. Guards: cover rows 60، 28 items، per-item marks، 12 MCQ with 4 options، pages 16، questionPages 12، emptyPartLabels 0.
 6. `./scripts/sync-access-gate.sh`، index scripts، commit/rebase/push، live check on myexams.rouhous.com.
 7. Log items 5، 14، 21 in `docs/moe2425/discrepancies.md` (paper stays as printed، key answer published).
