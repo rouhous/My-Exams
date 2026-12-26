@@ -458,16 +458,16 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
      "lines": 2,
      "o": [
       {
-       "t": "−٢÷٣"
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-23RA.png"
       },
       {
-       "t": "−٢÷٧"
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-23LA.png"
       },
       {
-       "t": "٣÷٢"
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-23RB.png"
       },
       {
-       "t": "٧÷٢"
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-23LB.png"
       }
      ],
      "a": 1
