@@ -147,16 +147,46 @@
       "title": "مراجعة العلوم — الصف السابع — الفصل الأول",
       "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
       "path": "/review/g7-science.html",
-      "cardReviewDesc": "ملف المراجعة قيد الإعداد — يُضاف فور جهوزه",
+      "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
       "coverCap": "جاهز للتعليم — مراجعة العلوم — الصف السابع — الفصل الأول",
-      "coverSub": "الفصل الدراسي الأول",
+      "coverSub": "الفصل الدراسي الأول · ٢٥ صفحة",
       "moe": {
         "grade": "7",
         "subject": "العلوم",
         "term": "1"
       },
-      "trials": [],
-      "hideMoe": true
+      "trials": [
+        {
+          "id": "t1",
+          "title": "اختبار تجريبي ١",
+          "pages": 8,
+          "pdf": "/review/g7-science-t/t1.pdf"
+        },
+        {
+          "id": "t2",
+          "title": "اختبار تجريبي ٢",
+          "pages": 10,
+          "pdf": "/review/g7-science-t/t2.pdf"
+        },
+        {
+          "id": "t3",
+          "title": "اختبار تجريبي ٣",
+          "pages": 9,
+          "pdf": "/review/g7-science-t/t3.pdf"
+        },
+        {
+          "id": "t4",
+          "title": "اختبار تجريبي ٤",
+          "pages": 9,
+          "pdf": "/review/g7-science-t/t4.pdf"
+        }
+      ],
+      "hideMoe": true,
+      "pdf": "/review/g7-science-f1.pdf",
+      "pages": 25,
+      "pagesDir": "/review/g7-science-pages/g7-science-f1-",
+      "cover": "/review/g7-science-cover.webp",
+      "img": "/review/g7-science-cover-card.webp"
     },
     {
       "grade": 9,
@@ -165,16 +195,46 @@
       "title": "مراجعة الفيزياء — الصف التاسع — الفصل الأول",
       "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
       "path": "/review/g9-physics.html",
-      "cardReviewDesc": "ملف المراجعة قيد الإعداد — يُضاف فور جهوزه",
+      "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
       "coverCap": "جاهز للتعليم — مراجعة الفيزياء — الصف التاسع — الفصل الأول",
-      "coverSub": "الفصل الدراسي الأول",
+      "coverSub": "الفصل الدراسي الأول · ٥٢ صفحة",
       "moe": {
         "grade": "9",
         "subject": "الفيزياء",
         "term": "1"
       },
-      "trials": [],
-      "hideMoe": true
+      "trials": [
+        {
+          "id": "t1",
+          "title": "اختبار تجريبي ١",
+          "pages": 12,
+          "pdf": "/review/g9-physics-t/t1.pdf"
+        },
+        {
+          "id": "t2",
+          "title": "اختبار تجريبي ٢",
+          "pages": 12,
+          "pdf": "/review/g9-physics-t/t2.pdf"
+        },
+        {
+          "id": "t3",
+          "title": "اختبار تجريبي ٣",
+          "pages": 12,
+          "pdf": "/review/g9-physics-t/t3.pdf"
+        },
+        {
+          "id": "t4",
+          "title": "اختبار تجريبي ٤",
+          "pages": 12,
+          "pdf": "/review/g9-physics-t/t4.pdf"
+        }
+      ],
+      "hideMoe": true,
+      "pdf": "/review/g9-physics-f1.pdf",
+      "pages": 52,
+      "pagesDir": "/review/g9-physics-pages/g9-physics-f1-",
+      "cover": "/review/g9-physics-cover.webp",
+      "img": "/review/g9-physics-cover-card.webp"
     },
     {
       "grade": 10,
@@ -183,16 +243,33 @@
       "title": "مراجعة الفيزياء — الصف العاشر — الفصل الأول",
       "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
       "path": "/review/g10-physics.html",
-      "cardReviewDesc": "ملف المراجعة قيد الإعداد — يُضاف فور جهوزه",
+      "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
       "coverCap": "جاهز للتعليم — مراجعة الفيزياء — الصف العاشر — الفصل الأول",
-      "coverSub": "الفصل الدراسي الأول",
+      "coverSub": "الفصل الدراسي الأول · ١٩ صفحة",
       "moe": {
         "grade": "10",
         "subject": "الفيزياء",
         "term": "1"
       },
       "trials": [],
-      "hideTrials": true
+      "hideTrials": true,
+      "pdf": "/review/g10-physics-f1.pdf",
+      "pages": 19,
+      "pagesDir": "/review/g10-physics-pages/g10-physics-f1-",
+      "cover": "/review/g10-physics-cover.webp",
+      "img": "/review/g10-physics-cover-card.webp",
+      "moeExtra": [
+        {
+          "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الأول",
+          "pdf": "/review/g10-physics-moe/p1.pdf",
+          "pages": 21
+        },
+        {
+          "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الثاني",
+          "pdf": "/review/g10-physics-moe/p2.pdf",
+          "pages": 22
+        }
+      ]
     },
     {
       "grade": 11,
@@ -201,16 +278,33 @@
       "title": "مراجعة الفيزياء — الصف الحادي عشر — الفصل الأول",
       "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
       "path": "/review/g11-physics.html",
-      "cardReviewDesc": "ملف المراجعة قيد الإعداد — يُضاف فور جهوزه",
+      "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
       "coverCap": "جاهز للتعليم — مراجعة الفيزياء — الصف الحادي عشر — الفصل الأول",
-      "coverSub": "الفصل الدراسي الأول",
+      "coverSub": "الفصل الدراسي الأول · ٥ صفحة",
       "moe": {
         "grade": "11",
         "subject": "الفيزياء",
         "term": "1"
       },
       "trials": [],
-      "hideTrials": true
+      "hideTrials": true,
+      "pdf": "/review/g11-physics-f1.pdf",
+      "pages": 5,
+      "pagesDir": "/review/g11-physics-pages/g11-physics-f1-",
+      "cover": "/review/g11-physics-cover.webp",
+      "img": "/review/g11-physics-cover-card.webp",
+      "moeExtra": [
+        {
+          "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الأول",
+          "pdf": "/review/g11-physics-moe/p1.pdf",
+          "pages": 13
+        },
+        {
+          "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الثاني",
+          "pdf": "/review/g11-physics-moe/p2.pdf",
+          "pages": 12
+        }
+      ]
     }
   ],
   "allow": [

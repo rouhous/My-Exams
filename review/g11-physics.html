@@ -236,6 +236,15 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     var arr=g6[String(f.term)]||[];
     var moe=arr.filter(function(p){return p.ty==='moe'});
     fill('list-moe',moe,'لا توجد أوراق وزارية منشورة بعد.');
+    if(CFG_OPEN&&CFG_OPEN.moeExtra&&CFG_OPEN.moeExtra.length){
+      var box=document.getElementById('list-moe'); if(box){
+        box.innerHTML+=CFG_OPEN.moeExtra.map(function(x){
+          return '<div class="gs-row"><div class="tt">'+x.title+'<small>'+(x.pages?('ملف PDF — '+x.pages+' صفحة'):'ملف PDF')+'</small></div>'
+            +'<div class="btns"><a class="gs-btn" href="'+x.pdf+'" target="_blank" rel="noopener">تصفح PDF</a>'
+            +'<a class="gs-btn ghost" href="'+x.pdf+'" download>تنزيل PDF</a></div></div>';
+        }).join('');
+      }
+    }
     var tr=(CFG_OPEN&&CFG_OPEN.trials)||[];
     if(tr.length){
       document.getElementById('list-trial').innerHTML=tr.map(function(t){
