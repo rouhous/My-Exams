@@ -64,6 +64,9 @@ body.pp{background:#e8eeec;margin:0}
   .figzoom .fzclose{position:fixed;top:10px;inset-inline-end:10px;z-index:91;background:#111;color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
 }
 
+/* inline image inside an item stem: never exceed the sheet width */
+img.qinline{max-width:86%;height:auto;vertical-align:middle}
+
 /* options */
 .popts{display:flex;flex-direction:column;gap:6px;margin-top:6px}
 .popts.popts-row{flex-direction:row;flex-wrap:wrap;gap:8px 14px}
