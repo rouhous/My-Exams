@@ -129,7 +129,8 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r2"] = {
    "items": [
     {
      "m": 1,
-     "q": "(ظلّل الشكل المقترن بقيمة [[جا (٢π/٦)]])",
+     "q": "{{img:shared/ill/g12-mathadv-moe-2526-s1-r2-q3stem.png}}",
+     "paperNumber": 0,
      "o": [
       {"f": "shared/ill/g12-mathadv-moe-2526-s1-r2-q3o1.png"},
       {"f": "shared/ill/g12-mathadv-moe-2526-s1-r2-q3o2.png"},
