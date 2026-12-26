@@ -18,7 +18,7 @@ window.PAPERS["g12-physics-moe-2526-s1-r2"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 20,
- "questionPages": 21,
+ "questionPages": 19,
  "coverPages": 21,
  "sections": [
   {

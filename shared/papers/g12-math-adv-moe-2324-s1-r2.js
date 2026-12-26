@@ -22,7 +22,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
  "pages": 12,
- "questionPages": 12,
+ "questionPages": 11,
  "coverPages": 2,
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-571e588c.pdf",
  "keyPdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-100345cf.pdf",
