@@ -455,6 +455,10 @@
         var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(optText(it.o[x]), x)); }).join(' / ') + '</p>' : '';
         out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span>' + optFigHtml(it.o[it.a]) + '<span class="mt">' + bdi(esc(optText(it.o[it.a]))) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
       }
+      /* بند يُصحَّح من المعلم: نعرض له ما يترجّحه المحرّر موسومًا «مرجَّح» لا «مؤكَّد»، ليعرف المعلم أن الشكّ في المسح لا في الورقة. */
+      else if (it.noKey && it.likely != null && it.o && it.o[it.likely] != null) {
+        out += '<div class="model likely" data-model="' + key + '"><h4><span>الجواب المرجَّح</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.likely) + '.</span>' + optFigHtml(it.o[it.likely]) + '<span class="mt">' + bdi(esc(optText(it.o[it.likely]))) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
+      }
       return out;
     }
     function tableHtml(it, key) {

@@ -657,6 +657,9 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .popt:has(.optimg) .bub{margin-top:0}
 @media print{.popt:has(.optimg){align-items:center;min-height:82px}.popt:has(.optimg) .bub{margin-top:0}}
 .popt-fig .ol{align-self:flex-start}
+/* مفتاح المعلم: بند «يُصحَّح من المعلم» يعرض جوابًا مرجَّحًا بوسم صريح لا يُقرأ كإجابة مؤكَّدة. */
+.model.likely h4 span::after{content:"مرجَّح";margin-inline-start:8px;padding:1px 7px;border-radius:9px;background:#fff3d6;border:1px solid #e0b34a;color:#8a5b00;font-size:11px;font-weight:700}
+.model.likely{border-inline-start-color:#e0b34a}
 /* ورقة الموسيقى ٢٠٢٣/٢٠٢٤: بدائلها نوتة موسيقية دقيقة، تكبيرها قليلًا يجعلها مقروءة على الهاتف. */
 .pid-g12-music-moe-2324-s1-r1 .popt .optimg{max-width:205px;max-height:92px}
 @media print{.pid-g12-music-moe-2324-s1-r1 .popt .optimg{max-width:205px;max-height:92px}}
