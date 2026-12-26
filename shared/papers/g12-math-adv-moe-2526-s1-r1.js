@@ -165,10 +165,10 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
      "f": "shared/ill/g12-math-adv-moe-2526-s1-r1-f05.png",
      "fc": "دائرة الوحدة: الزاوية هـ في الربع الثالث والزاوية المرجعية ب = ٣٠° بين الضلع النهائي والجزء السالب من محور السينات.",
      "o": [
-      "[[−١/٢]]",
-      "[[−√٣/٢]]",
-      "[[√٣/٢]]",
-      "[[١/٢]]"
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5a.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5b.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5c.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o5d.png"}
      ],
      "a": 0,
      "e": "الزاوية هـ في الربع الثالث وقياسها [[١٨٠° + ٣٠° = ٢١٠°]] ⟵ [[جا هـ = −جا ٣٠° = −١/٢]]."
@@ -222,10 +222,10 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
      "m": 1,
      "q": "الدالة [[د(س) = ٢√س]] (ظلّل الشكل المقترن بالمشتقة الأولى للدالة د(س) بدلالة س)",
      "o": [
-      "[[−١/√س]]",
-      "[[−√س]]",
-      "[[١/√س]]",
-      "[[√س]]"
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o8a.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o8b.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o8c.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o8d.png"}
      ],
      "a": 2,
      "e": "[[د(س) = ٢س^(١/٢)]] ⟵ [[د´(س) = ٢ × ١/٢ س^(−١/٢) = ١/√س]]."
@@ -398,10 +398,10 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
      "f": "shared/ill/g12-math-adv-moe-2526-s1-r1-f16.png",
      "fc": "قطاع دائري مركزه م ورأساه أ و ب، والزاوية بين م أ و م ب تساوي π/٣.",
      "o": [
-      "[[٥π]]",
-      "[[١٠π]]",
-      "[[٢٥π]]",
-      "[[٧٥π]]"
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o16a.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o16b.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o16c.png"},
+      {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o16d.png"}
      ],
      "a": 2,
      "e": "[[نق = ٥π ÷ (π/٣) = ١٥]] سم ⟵ المحيط = [[٢π × ١٥ = ٣٠π]] ⟵ القوس الأكبر = [[٣٠π − ٥π = ٢٥π]] سم."
