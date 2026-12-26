@@ -67,12 +67,23 @@
     /* الأس: ^(...) ثم ^رمز */
     s = s.replace(/\^\s*\(([^()]{1,20})\)/g, '<sup>$1</sup>');
     s = s.replace(/\^\s*([٠-٩0-9A-Za-zء-ي]{1,3})/g, '<sup>$1</sup>');
-    return s;
+    return ltrMath(s);
+  }
+  /* الكسور والأعداد السالبة تُعرض بترتيب الكتابة من اليسار إلى اليمين.
+     يُطبَّق على النص وحده (خارج الوسوم)، ولا يلفّ حرفًا عربيًا: bdo يقلب ترتيب الحروف أيضًا. */
+  function ltrMath(html) {
+    return String(html == null ? '' : html).split(/(<[^>]*>)/).map(function (part) {
+      if (part.charAt(0) === '<') return part;
+      part = part.replace(/(−?)(√?)([٠-٩0-9]+)(\s*÷\s*)([٠-٩0-9]+)/g, function (m, sg, rt, a, mid, b) {
+        return '<bdo dir="ltr">' + sg + rt + a + mid + b + '</bdo>';
+      });
+      part = part.replace(/(−)([٠-٩0-9]+)/g, function (m, sg, a) {
+        return '<bdo dir="ltr">' + sg + a + '</bdo>';
+      });
+      return part;
+    }).join('');
   }
   function richText(v) { return mathText(bdi(esc(v))); }
-  /* نصّ المفردة في نموذج الإجابة: وسم الصورة المضمّنة {{img:...}} يُحذف،
-     لأن موضعه في الورقة صورة لا نص. */
-  function noImg(v) { return String(v == null ? '' : v).replace(/\{\{img:[^}]*\}\}/g, ' ').replace(/\s+/g, ' ').trim(); }
   function bdi(html) {
     return String(html == null ? '' : html).replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '<bdi dir="ltr" style="unicode-bidi:isolate-override">' + x + '</bdi>'; });
   }
@@ -112,15 +123,10 @@
     return h >>> 0;
   }
   function shuffleOptions(P) {
-    /* ورقة وزارة سابقة: نسخة بنيوية مطابقة، فلا خلط للخيارات نصًّا ولا صورةً.
-       الخلط يبقى للاختبارات التجريبية التي نؤلفها. */
-    if (P.type === 'moe') return;
     if (P.keepOptionOrder || !SHUFFLE_GRADES[P.grade]) return;
     (P.sections || []).forEach(function (sec) {
       (sec.items || []).forEach(function (it) {
         if (!it.o || it.o.length !== 4 || it.a == null) return;
-        /* الخيارات المصوّرة لا تُخلط أبدًا: حرف الخيار على الشاشة يجب أن يطابق حرف ورقة الوزارة. */
-        if (it.o.some(function (o) { return o && typeof o === 'object' && o.f; })) return;
         var h = hashStr(String(it.q || ''));
         var target = h % 4;                       // موضع الخيار الصحيح في الترتيب الجديد
         var rest = [];
@@ -218,20 +224,9 @@
         (noCap ? '' : '<figcaption>' + figName + (cc ? ': ' + richText(cc) : '') + '</figcaption>') + '</figure>';
     }
     /* خطّ تحت كلمة داخل النص: __الكلمة__ تُطبع <u>الكلمة</u>. لا أثر لها في نصّ لا يستعملها. */
-    function oneUnder(s) {
+    function under(s) {
       /* سطر جديد داخل نصّ المفردة يبقى سطرًا على الورقة: خيارات A/B وغيرها تُطبع كل واحدة في سطرها. */
       return mathText(bdi(esc(s)).replace(/__([^_]+)__/g, '<u>$1</u>')).replace(/\r?\n/g, '<br>');
-    }
-    /* صورة داخل النص: {{img:shared/ill/x.png}} تُطبع صورةً في موضعها (للآيات الكريمة التي لا خط لها). */
-    function under(s) {
-      var raw = String(s == null ? '' : s);
-      if (raw.indexOf('{{img:') === -1) return oneUnder(raw);
-      var pieces = raw.split(/\{\{img:([^}]+)\}\}/);
-      var out = '';
-      for (var i = 0; i < pieces.length; i++) {
-        out += (i % 2) ? '<img class="qinline" src="./' + esc(pieces[i].trim()) + '" alt="">' : oneUnder(pieces[i]);
-      }
-      return out;
     }
     function textHtml(t) {
       var h = '<div class="ptext">';
@@ -335,7 +330,7 @@
       function walkParts(list, prefix, depth) {
         list.forEach(function (p, pi) {
           var kk = prefix + '.q' + pi;
-          var label = depth === 0 ? esc(noImg(p.t)) : '(' + toAr(pi + 1) + ') ' + esc(noImg(p.t));
+          var label = depth === 0 ? esc(p.t || '') : '(' + toAr(pi + 1) + ') ' + esc(p.t || '');
           h += '<li class="ph' + (depth > 0 ? ' ph-sub' : '') + '">' + label + '</li>';
           if (p.parts && p.parts.length) walkParts(p.parts, kk, depth + 1);
           else h += pointLis(p.points || [], kk);
@@ -411,9 +406,7 @@
       function optText(t) { return t && typeof t === 'object' ? (t.t == null ? '' : String(t.t)) : String(t == null ? '' : t); }
       function optFig(t) { return t && typeof t === 'object' && t.f ? figPath(t.f) : null; }
       function optFigHtml(t) { var f = optFig(t); return f ? '<img class="optimg" src="./' + esc(f) + '" alt="">' : ''; }
-      /* خيارات مصوّرة بلا نص (optText فارغ): لا تُعتبر لاتينية، وإلا انقلب ترتيب الخيارات إلى LTR
-         فصار «أ» على اليسار بدل اليمين في أوراق الوزارة. */
-      out += '<div class="popts' + (it.compactOpts ? ' popts-row' : '') + '"' + (String(optText(it.o[0])).trim() && isLatinText(optText(it.o[0])) ? ' dir="ltr"' : '') + '>';
+      out += '<div class="popts' + (it.compactOpts ? ' popts-row' : '') + '"' + (isLatinText(optText(it.o[0])) ? ' dir="ltr"' : '') + '>';
       it.o.forEach(function (t, oi) {
         var txt = optText(t);
         out += '<label class="popt' + (optFig(t) ? ' popt-fig' : '') + '"' + (isLatinText(txt) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(txt) && String(txt).trim().length === 1 && String(txt).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + optFigHtml(t) + (txt ? '<span>' + under(optBody(txt, oi)) + '</span>' : '') + '</label>';
@@ -776,13 +769,12 @@
     bar.innerHTML = '<div class="pscore" id="psc"></div><div class="prow">' +
       '<button id="pgo" class="gold">صحّح</button>' +
       '<button id="pkey">نموذج الإجابة</button>' +
-      '<button id="pprint" class="gold">تنزيل PDF</button>' +
-      '<button id="pprint2">طباعة</button>' +
+      '<button id="pprint">طباعة</button>' +
       '<button id="prs">إعادة</button>' +
       '<button id="pback" class="ghost">رجوع</button></div>';
     var printHint = document.createElement('p');
     printHint.className = 'pnote noprint';
-    printHint.textContent = 'زر «تنزيل PDF» يفتح نافذة الطباعة: اختر «حفظ كـ PDF». و لملف نظيف ألغِ «رؤوس الصفحات وتذييلها».';
+    printHint.textContent = 'لطباعة نظيفة، ألغِ علامة «رؤوس الصفحات وتذييلها» في نافذة الطباعة.';
     bar.parentNode.insertBefore(printHint, bar.nextSibling);
 
     function earnedOf(rec) {
@@ -942,7 +934,6 @@
       save();
     };
     document.getElementById('pprint').onclick = function () { window.print(); };
-    document.getElementById('pprint2').onclick = function () { window.print(); };
     /* رجوع الورقة يذهب إلى صفحة المادة نفسها، لا إلى سجل التصفح (التبويب السابق) */
     document.getElementById('pback').onclick = function () { location.href = paperBackHref(P); };
     document.getElementById('prs').onclick = function () {
