@@ -82,7 +82,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   <div class="frame">
     <img id="cover-img" src="/review/g11-physics-cover.webp" alt="غلاف مراجعة الفيزياء — الصف الحادي عشر — الفصل الأول" loading="eager">
   </div>
-  <div class="cap">جاهز للتعليم — مراجعة مادة العلوم — الصف الحادي عشر<small>الفصل الدراسي الأول · الوحدات الثلاث كاملة · ٤٢ صفحة</small></div>
+  <div class="cap">جاهز للتعليم — مراجعة مادة العلوم — الصف الحادي عشر<small>الفصل الدراسي الأول · الوحدات الثلاث كاملة · ١٨ صفحة</small></div>
   <div class="acts">
     <button class="gs-btn" id="cover-browse" type="button">تصفح الملف</button>
     <a class="gs-btn ghost" id="cover-dl" href="/review/g11-physics-f1.pdf" download>تنزيل الملف</a>
@@ -114,7 +114,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
         <iframe id="fr-interactive" title="المراجعة التفاعلية — الفيزياء الصف الحادي عشر" hidden></iframe>
       </div>
       <div class="gs-pdfbar">
-        <span class="t" id="pdf-title">ملف المراجعة (PDF) — ٤٢ صفحة</span>
+        <span class="t" id="pdf-title">ملف المراجعة (PDF) — ١٨ صفحة</span>
         <button class="gs-btn ghost" id="pdf-prev" type="button" disabled>‹ السابق</button>
         <span class="gs-pgnum" id="pdf-num">١ / ٤٢</span>
         <button class="gs-btn ghost" id="pdf-next" type="button">التالي ›</button>
@@ -275,7 +275,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
 
   /* عارض الملف: صور الصفحات — يُعاد استخدامه للمراجعة و لكل اختبار تجريبي */
-  var VIEW={pdf:'/review/g11-physics-f1.pdf',pages:42,dir:'/review/g11-physics-pages/g11-physics-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'};
+  var VIEW={pdf:'/review/g11-physics-f1.pdf',pages:42,dir:'/review/g11-physics-pages/g11-physics-f1-',title:'ملف المراجعة (PDF) — ١٨ صفحة'};
   var pagesBox=document.getElementById('pdf-pages');
   var cur=1;
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
@@ -289,7 +289,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
           +'</figure>';
     }
     pagesBox.innerHTML=html;
-    document.getElementById('pdf-title').textContent=VIEW.title;
+    document.getElementById('pdf-title').textContent='ملف المراجعة (PDF) — '+arNum(VIEW.pages)+' صفحة';
     document.getElementById('pdf-dl').href=VIEW.pdf;
     if(window.IntersectionObserver){
       var io=new IntersectionObserver(function(entries){
@@ -314,7 +314,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   document.getElementById('pdf-next').addEventListener('click',function(){goPage(cur+1)});
   document.getElementById('pdf-prev').addEventListener('click',function(){goPage(cur-1)});
   document.getElementById('cover-browse').addEventListener('click',function(){
-    openFile({pdf:'/review/g11-physics-f1.pdf',pages:42,dir:'/review/g11-physics-pages/g11-physics-f1-',title:'ملف المراجعة (PDF) — ٤٢ صفحة'});
+    openFile({pdf:'/review/g11-physics-f1.pdf',pages:42,dir:'/review/g11-physics-pages/g11-physics-f1-',title:'ملف المراجعة (PDF) — ١٨ صفحة'});
   });
   loadPapers();
 

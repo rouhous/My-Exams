@@ -263,7 +263,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
           +'</figure>';
     }
     pagesBox.innerHTML=html;
-    document.getElementById('pdf-title').textContent=VIEW.title;
+    document.getElementById('pdf-title').textContent='ملف المراجعة (PDF) — '+arNum(VIEW.pages)+' صفحة';
     document.getElementById('pdf-dl').href=VIEW.pdf;
     if(window.IntersectionObserver){
       var io=new IntersectionObserver(function(entries){
