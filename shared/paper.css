@@ -696,4 +696,4 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 @media print{.lrow{gap:4px 14px}}
 
 /* صورة داخل نص المفردة (آيات كريمة بلا خط): تُطبع في موضعها بحجم السطر */
-img.qinline{height:1.9em;max-width:92%;vertical-align:-0.4em;margin:0 3px;display:inline-block}
+img.qinline{height:1.6em;max-width:96%;vertical-align:-0.32em;margin:0 3px;display:inline-block}
