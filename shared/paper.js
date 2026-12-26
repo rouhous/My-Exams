@@ -485,7 +485,7 @@
           var kids = (cp.parts && cp.parts.length) ? cp.parts : ((cp.subItems && cp.subItems.length) ? cp.subItems : null);
           var cm = partMarks(cp);
           var label = depth === 0 ? under(cp.t || '') : ('<span class="pnum">(' + toAr(ordinal) + ')</span> ' + under(cp.t || ''));
-          var out = '<div class="part' + (depth > 0 ? ' subpart' : '') + '"><p class="plabel">' + label + ' <span class="pm2">(' + toAr(cm) + ' ' + markWord(cm) + ')</span></p>';
+          var out = '<div class="part' + (depth > 0 ? ' subpart' : '') + '"><p class="plabel">' + label + ' <span class="pm2">(' + toAr(cm) + ')</span></p>';
           if (cp.f) { if (figs[cp.f] === undefined) { figN++; figs[cp.f] = figN; } out += figHtml(cp.f, figs[cp.f], cp.fc, cp.wide === true ? 'wide' : cp.imgWidth, cp.figLabel || cp.figName, cp.fa); }
           if (kids) {
             kids.forEach(function (ch, ci) { out += renderPartNode(ch, ck + '.s' + ci, depth + 1, ci + 1); });
@@ -557,7 +557,7 @@
             body += '<div class="parts">';
             it.subItems.forEach(function (p, pi) {
               var pk = key + '.q' + pi;
-              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ' ' + markWord(p.m) + ')</span></p>';
+              body += '<div class="part"><p class="plabel">' + under(p.t) + ' <span class="pm2">(' + toAr(p.m) + ')</span></p>';
               if (p.f) { if (figs[p.f] === undefined) { figN++; figs[p.f] = figN; } body += figHtml(p.f, figs[p.f], p.fc, p.wide === true ? 'wide' : p.imgWidth, p.figLabel || p.figName, p.fa); }
               if (p.o) {
                 rec.choices.push({ key: pk, a: p.a, m: p.m, it: p });
