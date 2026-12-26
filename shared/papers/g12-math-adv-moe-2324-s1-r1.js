@@ -34,10 +34,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
      "m": 1,
      "q": "ظلل الشكل ( ) المقترن بقياس الزاوية ٢٠° بالراديان",
      "o": [
-      "π٩",
-      "π٨",
-      "π÷٩",
-      "π÷٨"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-1R0.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-1L0.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-1R1.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-1L1.png"
+      }
      ],
      "a": 2
     },
@@ -45,10 +53,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
      "m": 1,
      "q": "ظلل الشكل ( ) المقترن بقيمة جا(π÷٦)",
      "o": [
-      "√٣÷٢",
-      "١÷٣√",
-      "١÷٣",
-      "١÷٢"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-2R0.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-2L0.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-2L1.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-2R1.png"
+      }
      ],
      "a": 3
     },
