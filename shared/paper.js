@@ -113,6 +113,8 @@
     (P.sections || []).forEach(function (sec) {
       (sec.items || []).forEach(function (it) {
         if (!it.o || it.o.length !== 4 || it.a == null) return;
+        /* الخيارات المصوّرة لا تُخلط أبدًا: حرف الخيار على الشاشة يجب أن يطابق حرف ورقة الوزارة. */
+        if (it.o.some(function (o) { return o && typeof o === 'object' && o.f; })) return;
         var h = hashStr(String(it.q || ''));
         var target = h % 4;                       // موضع الخيار الصحيح في الترتيب الجديد
         var rest = [];
