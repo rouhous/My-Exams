@@ -24,6 +24,7 @@
   <div class="pv-terms">
     <a class="concept-term-big" id="t1" href="#"><b>الفصل الأول</b><small>المواد والوحدات والدروس والاختبارات</small></a>
     <a class="concept-term-big pv-soon" id="t2" href="#"><b>الفصل الثاني</b><small>قيد الإعداد</small></a>
+    <a class="concept-term-big" id="fullkeys" href="#" style="display:none"><b>فيزياء — الملف الشامل مع نماذج الإجابة</b><small>١٠٠ صفحة · المراجعة والأوراق الوزارية الأربع، ومفتاح كل ورقة بعدها</small></a>
   </div>
 <div class="ad-end" data-ad-end></div></div></main>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
@@ -32,6 +33,7 @@ var g=+(new URLSearchParams(location.search).get('grade')||0);var GN={"5":"ال�
 if(GN[g]){document.getElementById('gname').textContent=GN[g];document.title=GN[g]+' | جاهز للاختبارات';}
 document.getElementById('t1').href='./term.html?grade='+g+'&term=1';
 document.getElementById('t2').href='./term.html?grade='+g+'&term=2';
+if(g===11){var fk=document.getElementById('fullkeys');if(fk){fk.style.display='';fk.href='./review/g11-physics-full-keys.pdf';}}
 </script>
 <script src="./shared/jahez-nav.js?v=eceb23bd"></script>
 <script src="./shared/site-identity.js?v=c96e04db" defer></script>
