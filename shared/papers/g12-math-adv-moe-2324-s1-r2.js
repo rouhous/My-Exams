@@ -46,10 +46,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
      "m": 1,
      "q": "ظلل الشكل ( ) المقترن بقيمة جا(١٥٠°)",
      "o": [
-      "−√٣÷٢",
-      "−١÷٢",
-      "١÷٢",
-      "√٣÷٢"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-2RA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-2LA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-2RB.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-2LB.png"
+      }
      ],
      "a": 2
     },
@@ -94,12 +102,20 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
      "m": 1,
      "q": "الدالة د(س) = −٨س^٣ + ٣س^٢ + ٤س − ٥. (ظلل الشكل ( ) المقترن بالمشتقة الأولى بدلالة س)",
      "o": [
-      "−٨س^٢+٣س+٤",
-      "−٢٤س^٢+٦س−١",
-      "−٢٤س^٢+٦س+٤",
-      "−٨س^٢+٣س−١"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-5RA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-5LA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-5RB.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-5LB.png"
+      }
      ],
-     "a": 2
+     "a": 3
     },
     {
      "m": 5,
@@ -128,10 +144,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
      "m": 1,
      "q": "الشكل الآتي يمثل بيان دَ(س). (ظلل الشكل ( ) المقترن بمجال قيم س عندما تكون د(س) متناقصة)",
      "o": [
-      "س < ٣",
-      "−٥ < س < ٣",
-      "س < −٥",
-      "−٣ < س < ٥"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-7RA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-7LA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-7RB.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-7LB.png"
+      }
      ],
      "a": 1,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-f07.png",
@@ -164,10 +188,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
      "m": 1,
      "q": "لتكن جا هـ = ٥÷١٣ حيث ٠° ≤ هـ ≤ ٩٠°. (ظلل الشكل ( ) المقترن بقيمة جتا هـ)",
      "o": [
-      "٥÷١٢",
-      "٧÷١٢",
-      "٨÷١٣",
-      "١٢÷١٣"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-9RA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-9LA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-9RB.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-9LB.png"
+      }
      ],
      "a": 3
     },
