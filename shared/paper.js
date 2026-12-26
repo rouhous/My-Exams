@@ -381,6 +381,22 @@
       out += '</div><div class="fb" data-fb="' + key + '"></div>';
       return out;
     }
+    /* صور الخيارات في اختباراتنا التجريبية تُطبع بدوائر فارغة بلا حروف، فيتعذّر على الطالب
+       أن يعرف أي صورة «ب». نضع حروف الخيارات على الصورة في صفّ واحد بمحاذاة كل صورة.
+       أوراق الوزارة لا تُلمس هنا: حروفها مطبوعة داخل صورتها أو تُعطى مواضعها صراحةً (fa). */
+    function autoPicMarks(it) {
+      if (!Array.isArray(it.o) || !it.o.length) return null;
+      if (P.type === 'moe') return null;
+      var n = it.o.length;
+      if (n < 2 || n > 8) return null;
+      var arabic = /[\u0600-\u06FF]/.test(String(it.o[0]));
+      var out = [];
+      for (var i = 0; i < n; i++) {
+        var x = arabic ? (n - i - 0.5) * 100 / n : (i + 0.5) * 100 / n;
+        out.push([String(it.o[i]), Math.round(x * 10) / 10, 10]);
+      }
+      return out;
+    }
     function picRowHtml(it, key, m) {
       var path = figPath(it.f);
       var fv = (window.FIG_VERS && window.FIG_VERS[path]) || '';
@@ -552,10 +568,11 @@
           /* جدول المفردة يُرسم قبل خياراتها: مفردة اختيار من متعدد قد تحمل جدولًا (rows). */
           if (it.rows && it.rows.length) body += tableHtml(it, key + '.t');
           if (it.f && (it.picOpts || isPicItem(it))) {
-            if (Array.isArray(it.fa) && it.fa.length) {
+            var pm = (Array.isArray(it.fa) && it.fa.length) ? it.fa : autoPicMarks(it);
+            if (pm) {
               if (figs[it.f] === undefined) { figN++; figs[it.f] = figN; }
-              body += figHtml(it.f, figs[it.f], '', it.imgWidth, null, it.fa, true);
-              body += letterRowHtml(it, key, secPicLetters || it.fa.map(function (m) { return String(m[0]); }));
+              body += figHtml(it.f, figs[it.f], '', it.imgWidth, null, pm, true);
+              body += letterRowHtml(it, key, secPicLetters || pm.map(function (m) { return String(m[0]); }));
             } else body += picRowHtml(it, key, m);
           }
           else if (!it.f && secPicLetters && it.o && it.o.every(function (t) { var s2 = (t && typeof t === 'object') ? String(t.t || '') : String(t); return /^[A-Za-z]$/.test(s2.trim()); })) body += letterRowHtml(it, key, secPicLetters);
