@@ -101,6 +101,18 @@ const head = '/* مُولَّد آليًا — scripts/build-papers-manifest.mjs
 /* the same pass also writes the flat list every page needs: which papers exist for each
    (grade, subject, term), with their own titles, so no page has to keep a hand-written list. */
 const list = {};
+/* الأسماء المعتمدة في papers-list.js الحالي لا تُعاد كتابتها: الدورة تضيف الناقص فقط.
+   (طلب الأستاذ ٢٦/١٢: لا تغيير عنوان ورقة موجودة ولا أي حقل فيها.) */
+const prevById = {};
+try {
+  const prevSrc = fs.readFileSync('shared/papers-list.js', 'utf8');
+  const mPrev = prevSrc.match(/window\.PAPERS_LIST=(\{[\s\S]*\});/);
+  if (mPrev) {
+    const jPrev = JSON.parse(mPrev[1]);
+    for (const g of Object.keys(jPrev)) for (const sb of Object.keys(jPrev[g])) for (const tt of Object.keys(jPrev[g][sb]))
+      for (const pp of jPrev[g][sb][tt]) prevById[pp.i] = pp;
+  }
+} catch (e) { /* أول بناء: لا قائمة سابقة */ }
 const GOVS = ['شمال الباطنة', 'جنوب الباطنة', 'شمال الشرقية', 'جنوب الشرقية', 'مسقط', 'ظفار', 'مسندم', 'البريمي', 'الداخلية', 'الظاهرة', 'الوسطى'];
 function govOf(scope) {
   for (const g of GOVS) if (new RegExp('محافظة\\s+' + g).test(scope)) return g;
@@ -115,7 +127,7 @@ for (const f of files) {
   const id = f.replace(/\.js$/, '');
   /* قواعد الاستبعاد: الورقة تبقى في ملفها ولا تدخل القائمة */
   if (exclusionReason({ id, g: Number(g), s: sub, t: Number(t), type: paperType(id, s), year: paperYear(id, s) })) continue;
-  let title = paperLabel(id, s).replace(/([\u0660-\u0669\d]{4}\/[\u0660-\u0669\d]{4})/g, '\u2066$1\u2069');
+  let title = prevById[id] ? prevById[id].t : paperLabel(id, s).replace(/([\u0660-\u0669\d]{4}\/[\u0660-\u0669\d]{4})/g, '\u2066$1\u2069');
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
@@ -124,6 +136,8 @@ for (const f of files) {
   /* المحافظة من نص الـscope: بمطابقة اسم من قائمة محافظات السلطنة فقط،
      حتى لا يُقرأ تعبير مثل «المحافظة على الصلاة» اسم محافظة. */
   const gov = govOf(scope);
+  const prev = prevById[id];
+  if (prev) { list[g][sub][t].push({ ...prev, t: prev.t }); continue; }
   list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
@@ -148,6 +162,7 @@ for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (
   const seen = new Map();
   for (const p of arr) {
     let name = p.t;
+    if (prevById[p.i]) { seen.set(name, p); continue; }
     const sitting = SITTING[p.i] || '';
     const gov = p.r || '';
     if (sitting) name = addSitting(name, sitting);
