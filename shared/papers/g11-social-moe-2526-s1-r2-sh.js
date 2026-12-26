@@ -4,7 +4,7 @@
    المصدر: https://home.moe.gov.om/files/zawity/zw-g11-2526-s1-ef57e97e.pdf (ص ٣٣-٤٧) */
 window.PAPERS=window.PAPERS||{};
 window.PAPERS["g11-social-moe-2526-s1-r2-sh"] = {
- "id": "g11-social-moe-2526-s1-r2-sh",
+ "keepOptionOrder": true, "id": "g11-social-moe-2526-s1-r2-sh",
  "grade": 11,
  "gradeAr": "الصف الحادي عشر",
  "subject": "الدراسات الاجتماعية",

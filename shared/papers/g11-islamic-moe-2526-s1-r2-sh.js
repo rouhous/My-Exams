@@ -1,6 +1,6 @@
 window.PAPERS = window.PAPERS || {};
 window.PAPERS['g11-islamic-moe-2526-s1-r2-sh'] = {
- "id": "g11-islamic-moe-2526-s1-r2-sh",
+ "keepOptionOrder": true, "id": "g11-islamic-moe-2526-s1-r2-sh",
  "grade": 11,
  "gradeAr": "الصف الحادي عشر",
  "subject": "التربية الإسلامية",

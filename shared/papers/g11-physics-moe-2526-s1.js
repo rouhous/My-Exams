@@ -1,6 +1,6 @@
 window.PAPERS = window.PAPERS || {};
 window.PAPERS["g11-physics-moe-2526-s1"] = {
- "id": "g11-physics-moe-2526-s1",
+ "keepOptionOrder": true, "id": "g11-physics-moe-2526-s1",
  "grade": 11,
  "gradeAr": "الصف الحادي عشر",
  "subject": "الفيزياء",
