@@ -21,7 +21,7 @@ window.PAPERS["g12-art-moe-2324-s1-r1"] = {
  "timeMinutes": 120,
  "totalMarks": 30,
  "pages": 7,
- "questionPages": 6,
+ "questionPages": 7,
  "lang": "ar",
  "letters": "أبجد",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-a5652ceb.pdf",

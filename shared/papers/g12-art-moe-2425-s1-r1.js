@@ -20,7 +20,7 @@ window.PAPERS["g12-art-moe-2425-s1-r1"] = {
  "timeMinutes": 120,
  "totalMarks": 30,
  "pages": 7,
- "questionPages": 6,
+ "questionPages": 7,
  "lang": "ar",
  "letters": "أبجد",
  "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2425-s1-fc91f919.pdf",
