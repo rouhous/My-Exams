@@ -109,6 +109,9 @@
     return h >>> 0;
   }
   function shuffleOptions(P) {
+    /* ورقة وزارة سابقة: نسخة بنيوية مطابقة، فلا خلط للخيارات نصًّا ولا صورةً.
+       الخلط يبقى للاختبارات التجريبية التي نؤلفها. */
+    if (P.type === 'moe') return;
     if (P.keepOptionOrder || !SHUFFLE_GRADES[P.grade]) return;
     (P.sections || []).forEach(function (sec) {
       (sec.items || []).forEach(function (it) {
