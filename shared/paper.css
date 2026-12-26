@@ -101,7 +101,6 @@ body.pp{background:#e8eeec;margin:0}
 .ptab th,.ptab td{border:1px solid #9a9a9a;padding:5px 6px;text-align:center;vertical-align:middle}
 .ptab th{background:#f4f4f4;color:#111}
 .ptab td.lbl{background:#fafafa;font-weight:700;color:#111}
-.ptab td img.qinline{height:auto;max-width:100%;vertical-align:middle}
 .ptab td input,.ptab td textarea{width:100%;border:0;border-bottom:1px dashed #b9c8c6;background:transparent;font:inherit;text-align:center;padding:5px 2px;color:#12262a;resize:vertical;line-height:1.6}
 .ptab td input:focus,.ptab td textarea:focus{outline:1px solid #7a7a7a;border-radius:4px}
 
@@ -647,8 +646,9 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .rad .radidx{position:absolute;top:-.22em;left:.52em;font-size:.58em;line-height:1;font-weight:600}
 .rad sup,.ptext sup,.popt sup,.model sup{font-size:.72em;vertical-align:super;line-height:0}
 /* بديل بصورة: الصورة فوق نصّ البديل، ودائرة الاختيار تبقى في مكانها. */
-.popt-fig{flex-direction:column;align-items:center;gap:4px}
-.popt .optimg{display:block;max-width:220px;max-height:150px;width:auto;height:auto;border:1px solid #d6ded9;border-radius:6px;background:#fff}
+.popt-fig{align-items:center;gap:4px}
+.popt .ofig{display:inline-flex;align-items:center;gap:6px}
+.popt .optimg{display:block;max-width:170px;max-height:52px;width:auto;height:auto;border:1px solid #d6ded9;border-radius:6px;background:#fff}
 .popt-fig .ol{align-self:flex-start}
 /* قسم استماع بلا تسجيل: تنبيه ظاهر مكان المشغّل بدل صفحة صامتة. */
 .plisten-missing{display:flex;flex-direction:column;gap:4px;margin:10px auto 14px;padding:12px 14px;max-width:640px;border:1px solid #e0b34a;border-radius:10px;background:#fff8e6;color:#6b4d10;font-size:13px;line-height:1.8;text-align:start}
@@ -695,6 +695,3 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .lrow .lcell{border:0;background:none;padding:2px 4px;grid-template-columns:20px auto;direction:ltr}
 .lrow .lcell .bub{margin-top:3px}
 @media print{.lrow{gap:4px 14px}}
-
-/* صورة داخل نص المفردة (آيات كريمة بلا خط): تُطبع في موضعها بحجم السطر */
-img.qinline{height:1.6em;max-width:96%;vertical-align:-0.32em;margin:0 3px;display:inline-block}

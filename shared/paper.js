@@ -431,7 +431,7 @@
       out += '<div class="popts' + (it.compactOpts ? ' popts-row' : '') + '"' + (String(optText(it.o[0])).trim() && isLatinText(optText(it.o[0])) ? ' dir="ltr"' : '') + '>';
       it.o.forEach(function (t, oi) {
         var txt = optText(t);
-        out += '<label class="popt' + (optFig(t) ? ' popt-fig' : '') + '"' + (isLatinText(txt) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(txt) && String(txt).trim().length === 1 && String(txt).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + optFigHtml(t) + (txt ? '<span>' + under(optBody(txt, oi)) + '</span>' : '') + '</label>';
+        out += '<label class="popt' + (optFig(t) ? ' popt-fig' : '') + '"' + (String(txt).trim() && isLatinText(txt) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(txt) && String(txt).trim().length === 1 && String(txt).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span class="ofig">' + optFigHtml(t) + (txt ? under(optBody(txt, oi)) : '') + '</span></label>';
       });
       out += '</div><div class="fb" data-fb="' + key + '"></div>';
       if (it.a != null && it.o && it.o[it.a] != null) {
