@@ -155,7 +155,8 @@
         "subject": "العلوم",
         "term": "1"
       },
-      "trials": []
+      "trials": [],
+      "hideMoe": true
     },
     {
       "grade": 9,
@@ -172,7 +173,8 @@
         "subject": "الفيزياء",
         "term": "1"
       },
-      "trials": []
+      "trials": [],
+      "hideMoe": true
     },
     {
       "grade": 10,
@@ -189,7 +191,8 @@
         "subject": "الفيزياء",
         "term": "1"
       },
-      "trials": []
+      "trials": [],
+      "hideTrials": true
     },
     {
       "grade": 11,
@@ -206,7 +209,8 @@
         "subject": "الفيزياء",
         "term": "1"
       },
-      "trials": []
+      "trials": [],
+      "hideTrials": true
     }
   ],
   "allow": [

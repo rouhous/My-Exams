@@ -221,6 +221,16 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   }
   function arNum2(n){return String(n).split('').map(function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}).join('')}
   function renderLists(){
+    if(CFG_OPEN&&CFG_OPEN.hideMoe){
+      var n0=document.querySelector('.gs-note'); if(n0)n0.style.display='none';
+      var m0=document.getElementById('list-moe'); if(m0)m0.style.display='none';
+      var bb=document.querySelector('#pane-moe .gs-backbar span'); if(bb)bb.textContent='اختبارات تجريبية';
+    }
+    if(CFG_OPEN&&CFG_OPEN.hideTrials){
+      var sh0=document.querySelector('.gs-subhead'); if(sh0)sh0.style.display='none';
+      var tl0=document.getElementById('list-trial'); if(tl0)tl0.style.display='none';
+      var bb2=document.querySelector('#pane-moe .gs-backbar span'); if(bb2)bb2.textContent='اختبارات وزارية سابقة';
+    }
     var f=(CFG_OPEN&&CFG_OPEN.moe)||{grade:'6',subject:'العلوم',term:'1'};
     var g6=(PAPERS[String(f.grade)]||{})[f.subject]||{};
     var arr=g6[String(f.term)]||[];
