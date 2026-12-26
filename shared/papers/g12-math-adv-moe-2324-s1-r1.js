@@ -173,10 +173,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
      "m": 1,
      "q": "من الشكل الآتي: (ظلل الشكل ( ) المقترن بقيمة جتا هـ)",
      "o": [
-      "٣÷٥",
-      "٣÷٤",
-      "١÷٤",
-      "٤÷٥"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9RA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9LA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9LB.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9RB.png"
+      }
      ],
      "a": 3,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-f09.png",
@@ -521,10 +529,18 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
      "m": 1,
      "q": "منحنى معادلته ص = (س − أ)^٢، ميل العمودي على المنحنى = ١÷٢ عند النقطة (٠، ١). (ظلل الشكل ( ) المقترن بقيمة أ)",
      "o": [
-      "−١",
-      "−١÷٤",
-      "١÷٤",
-      "١"
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-27RA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-27LA.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-27RB.png"
+      },
+      {
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-27LB.png"
+      }
      ],
      "a": 3
     }
