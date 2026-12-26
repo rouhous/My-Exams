@@ -124,6 +124,7 @@ window.PAPERS["g12-math-adv-moe-2526-s1-r1"] = {
     {
      "m": 1,
      "q": "{{img:shared/ill/g12-mathadv-moe-2526-s1-r1-q3stem.png}}",
+      "paperNumber": 0,
      "o": [
       {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3a.png"},
       {"f": "shared/ill/g12-mathadv-moe-2526-s1-r1-o3b.png"},
