@@ -86,6 +86,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
   <div class="acts">
     <button class="gs-btn" id="cover-browse" type="button">تصفح الملف</button>
     <a class="gs-btn ghost" id="cover-dl" href="/review/g5-science-f1.pdf" download>تنزيل الملف</a>
+    <a class="gs-btn" id="full-dl" href="#" download hidden style="flex:0 0 100%">تنزيل الملف الشامل</a>
   </div>
 </section>
 
@@ -201,6 +202,7 @@ body.gs{background:var(--gs-bg);color:#123;font-family:"Noto Naskh Arabic","Sego
     if(o.pdf){VIEW.pdf=o.pdf; document.getElementById('pdf-dl').href=o.pdf;}
     if(o.pages){VIEW.pages=o.pages;}
     if(o.pagesDir){VIEW.dir=o.pagesDir;}
+    if(o.full&&o.full.pdf){var fd=document.getElementById('full-dl'); if(fd){fd.href=o.full.pdf; fd.hidden=false;}}
   }
 
   /* قوائم الاختبارات: وزاري من فهرس الموقع، تجريبي من المفتاح */

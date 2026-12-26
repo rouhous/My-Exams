@@ -186,7 +186,12 @@
       "pages": 25,
       "pagesDir": "/review/g7-science-pages/g7-science-f1-",
       "cover": "/review/g7-science-cover.webp",
-      "img": "/review/g7-science-cover-card.webp"
+      "img": "/review/g7-science-cover-card.webp",
+      "full": {
+        "pdf": "/review/g7-science-full.pdf",
+        "pages": 63,
+        "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
+      }
     },
     {
       "grade": 9,
@@ -234,7 +239,12 @@
       "pages": 52,
       "pagesDir": "/review/g9-physics-pages/g9-physics-f1-",
       "cover": "/review/g9-physics-cover.webp",
-      "img": "/review/g9-physics-cover-card.webp"
+      "img": "/review/g9-physics-cover-card.webp",
+      "full": {
+        "pdf": "/review/g9-physics-full.pdf",
+        "pages": 102,
+        "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
+      }
     },
     {
       "grade": 10,
@@ -269,7 +279,12 @@
           "pdf": "/review/g10-physics-moe/p2.pdf",
           "pages": 22
         }
-      ]
+      ],
+      "full": {
+        "pdf": "/review/g10-physics-full.pdf",
+        "pages": 99,
+        "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
+      }
     },
     {
       "grade": 11,
@@ -304,7 +319,12 @@
           "pdf": "/review/g11-physics-moe/p2.pdf",
           "pages": 12
         }
-      ]
+      ],
+      "full": {
+        "pdf": "/review/g11-physics-full.pdf",
+        "pages": 58,
+        "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
+      }
     }
   ],
   "allow": [
