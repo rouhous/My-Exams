@@ -404,6 +404,22 @@
     {
       "from": "/grade.html?grade=11",
       "to": "/review/g11-physics"
+    },
+    {
+      "from": "/grade?grade=5",
+      "to": "/review/g5-science"
+    },
+    {
+      "from": "/grade.html?grade=5",
+      "to": "/review/g5-science"
+    },
+    {
+      "from": "/grade?grade=8",
+      "to": "/review/g8-science"
+    },
+    {
+      "from": "/grade.html?grade=8",
+      "to": "/review/g8-science"
     }
   ],
   "allowQuery": {
