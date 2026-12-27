@@ -3,7 +3,8 @@
    14 مفردة موضوعية (14 درجة) + 7 أسئلة مقالية (56 درجة) = 70 درجة، ثلاث ساعات، أربع عشرة صفحة أسئلة.
    المصدر: https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-b1e35764.pdf (ص ٣-١٨) ونموذج الإجابة: https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-afc6aaee.pdf */
 window.PAPERS=window.PAPERS||{};
-window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
+window.PAPERS["g12-hist-moe-2324-s1-r1"] =
+{
  "id": "g12-hist-moe-2324-s1-r1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -15,7 +16,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
  "session": "الدور الأول",
  "year": "٢٠٢٣/٢٠٢٤",
  "h1": "امتحان مادة التاريخ (العالم من حولي) للصف الثاني عشر",
- "badge": "(اختبار وزاري سابق)",
+ "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)",
  "paperLabel": "اختبار وزاري سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول — الدور الأول",
  "keepOptionOrder": true,
  "totalMarks": 70,
@@ -40,7 +41,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "العرب.",
       "قزوين."
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -53,7 +55,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "٤ ٢ ١",
       "٤ ٣ ٢"
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -64,7 +67,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "العسكري.",
       "النسيج."
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -77,7 +81,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "الهيدروجين.",
       "البيوديزل."
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "(أ) الهند — (ب) الولايات المتحدة الأمريكية.",
       "(أ) الصين — (ب) البرازيل."
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -103,7 +109,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "الفحم.",
       "النفط."
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -114,7 +121,6 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "ج",
       "د"
      ],
-     "a": 2,
      "f": "shared/ill/g12-hist-moe-2324-s1-r1-f05.png",
      "fc": "أربعة جداول لوصف منظمة الأوبك: سنة التأسيس، ومن الدول المؤسسة، واحتياطها من النفط العالمي.",
      "wide": true,
@@ -141,7 +147,9 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
        87.5
       ]
      ],
-     "imgWidth": 420
+     "imgWidth": 420,
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -154,7 +162,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "ع.",
       "ل."
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -165,7 +174,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "غراهام بل.",
       "مورس."
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -176,7 +186,6 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "ج",
       "د"
      ],
-     "a": 0,
      "f": "shared/ill/g12-hist-moe-2324-s1-r1-f07.png",
      "fc": "أربعة جداول لترتيب الدول الأوروبية المنتجة لوقود البيوديزل عام ٢٠٠٥م.",
      "wide": true,
@@ -203,7 +212,9 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
        87.5
       ]
      ],
-     "imgWidth": 420
+     "imgWidth": 420,
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -214,7 +225,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "تقتصر على العناصر المادية.",
       "سريعة الانتقال بين أفراد المجتمع."
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -225,7 +237,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "بكين.",
       "نيويورك."
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -236,7 +249,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "١٩٧٣.",
       "١٩٧٢."
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -247,7 +261,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] = {
       "سلطانة.",
       "شباب عُمان."
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     }
    ]
   },
