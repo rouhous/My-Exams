@@ -17,7 +17,7 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
  "h1": "اللغة الفرنسية — الصف الثاني عشر",
  "scope": "دبلوم التعليم العام — الفصل الدراسي الأول — الدور الأول 2023/2024. نص الأسئلة منقول حرفيًا من ورقة الوزارة (بالفرنسية كما وردت)، والصور مقتطعة من الأصل، والإجابات من دليل التصحيح الوزاري، وتسجيل الاستماع هو التسجيل الرسمي المنشور على موقع الوزارة.",
  "keyBanner": "الإجابات منقولة من دليل التصحيح الوزاري لهذا الدور (Première Session 2023/2024)، وصوت الاستماع هو التسجيل الوزاري الرسمي.",
- "keyNote": "الدرجة الكلية ٤٠ كما في الورقة: فهم مسموع ١٥ (٤ + ٦ + ٥)، فهم مكتوب ١٥ (٤ + ٦ + ٥)، إنتاج كتابي ١٠ (٤ + ٦). المفردات ١–٣٠ كل واحدة بدرجة، ومفردتا الإنتاج الكتابي تُصحَّحان بسُلَّم الوزارة المرفق في لوحة الإجابة. أسطر الاستبيان ٣١–٣٥ تُصحَّح معًا بسلّم واحد من أربع درجات كما في الدليل، ولذلك تظهر مفردة واحدة في الورقة التفاعلية. تسجيل الاستماع (١١ دقيقة) هو الملف الرسمي للدور الأول ٢٠٢٣/٢٠٢٤ المنشور في زاويتي.",
+ "keyNote": "الورقة بلا نموذج إجابة منشور، فلا تصحيح ولا علامات، والدرجات تُحسب يدويًّا من الصناديق المطبوعة في ورقة الأسئلة.",
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
@@ -66,13 +66,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "D — صورة رجل الإطفاء (كما في دليل التصحيح الوزاري)."
-      }
-     ],
-     "aUnverified": 3,
      "noKey": true
     },
     {
@@ -86,13 +79,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "C — صورة الطبخ."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     },
     {
@@ -106,13 +92,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "F — صورة الدواء/الصيدلية."
-      }
-     ],
-     "aUnverified": 5,
      "noKey": true
     },
     {
@@ -126,13 +105,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "B — صورة الطبيب البيطري مع الكلب."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     }
    ]
@@ -152,13 +124,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "vrai",
       "faux"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "vrai."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -168,13 +133,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "vrai",
       "faux"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "faux."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -184,13 +142,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "vrai",
       "faux"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "vrai."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -200,13 +151,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "vrai",
       "faux"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "faux."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -216,13 +160,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "vrai",
       "faux"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "vrai."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -232,13 +169,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "vrai",
       "faux"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "faux."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     }
    ]
@@ -259,13 +189,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "où faire du patin à glace",
       "où voir des œuvres d'art"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "les bons restaurants de la ville."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -276,13 +199,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "la place Jean Jaurès",
       "le stade Laure Manaudou"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "la place Jean Jaurès."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -293,13 +209,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "prendre à gauche au rond-point",
       "traverser le pont et tourner à droite"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "traverser la rue et tourner à gauche."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -310,13 +219,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "le taxi",
       "le bus"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "le bus."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     },
     {
@@ -327,13 +229,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "10 euros",
       "12 euros"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "2 euros."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     }
    ]
@@ -357,13 +252,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "E — صورة الفصل الدراسي (تلميذ بالزي المدرسي)."
-      }
-     ],
-     "aUnverified": 4,
      "noKey": true
     },
     {
@@ -377,13 +265,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "A — صورة الشاطئ."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -397,13 +278,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "D — صورة حديقة الحيوانات."
-      }
-     ],
-     "aUnverified": 3,
      "noKey": true
     },
     {
@@ -417,13 +291,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "E",
       "F"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "C — صورة الجبال والثلج."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     }
    ]
@@ -446,68 +313,32 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
     {
      "m": 1,
      "q": "Où est le Forum des métiers ?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "Lycée Paul Gauguin / Marseille."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "Qui peut participer au Forum ?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "parents et élèves de T. (terminale)."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "Comment je peux participer ?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "s'inscrire / envoyer un e-mail."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "Qui est le destinataire du message ?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "Asma."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "Quand est la fête d'anniversaire ?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "24 décembre 2023."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "Qu'est-ce que Tasneem adore ?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "les animaux."
-      }
-     ]
+     "lines": 1
     }
    ]
   },
@@ -536,13 +367,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "un personnage",
       "un auteur"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "un personnage."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -553,13 +377,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "Idéfix",
       "Panoramix"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "Astérix."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -570,13 +387,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "chaussures",
       "haut"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "haut."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     },
     {
@@ -587,13 +397,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "gourmand",
       "romantique"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "gourmand."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -604,13 +407,6 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
       "peut",
       "on ne sait pas"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "ne peut pas."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     }
    ]
@@ -632,13 +428,7 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
     {
      "m": 4,
      "q": "Réponds au questionnaire ci-dessus (31 à 35) : des phrases pour 31–34، et un paragraphe pour 35 (décris ton quartier avec trois magasins).",
-     "lines": 8,
-     "points": [
-      {
-       "m": 4,
-       "t": "يُصحَّح بسُلَّم الوزارة للإنتاج الكتابي الأول (٤ درجات): ٤ = يعطي كل المعلومات المطلوبة بدقة مع أخطاء إملائية ونحوية قليلة؛ ٣ = معظم المعلومات مع بعض الأخطاء؛ ٢ = بعض المعلومات مع أخطاء متكررة؛ ١ = معلومات قليلة جدًا مع أخطاء منهجية؛ ٠ = لا محاولة أو نص غير ذي صلة أو غير مكتوب بالفرنسية. أسطر الاستبيان ٣١–٣٥ تُصحَّح معًا بهذا السلّم كما في دليل التصحيح الوزاري."
-      }
-     ]
+     "lines": 8
     }
    ]
   },
@@ -649,17 +439,12 @@ window.PAPERS['g12-fr-moe-2324-s1-r1'] =
     {
      "m": 6,
      "q": "Écris l'invitation (50 mots au minimum).",
-     "lines": 10,
-     "points": [
-      {
-       "m": 6,
-       "t": "يُصحَّح بسُلَّم الوزارة للإنتاج الكتابي الثاني (٦ درجات): ٦ = رسالة ملائمة جدًا للموقف، مترابطة وواضحة جدًا، بأخطاء قليلة؛ ٥ = ملائمة ومترابطة وواضحة مع بعض الأخطاء؛ ٤ = ملائمة إلى حد ما ومترابطة لكنها تصير مبهمة أحيانًا مع بعض الأخطاء؛ ٣ = ملائمة نسبيًا ومبهمة أحيانًا مع أخطاء متكررة؛ ٢ = غير ملائمة وغير مترابطة وغير واضحة مع أخطاء كثيرة؛ ١ = غير ملائمة وغير مترابطة ومبهمة جدًا مع أخطاء منهجية؛ ٠ = لا محاولة أو نص غير ذي صلة أو غير مكتوب بالفرنسية."
-      }
-     ]
+     "lines": 10
     }
    ]
   }
  ],
  "round": "الدور الأول",
- "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)"
+ "badge": "وزاري — ورقة عامة بلا نموذج إجابة منشور: للقراءة فقط، لا تصحيح ولا علامات",
+ "noKey": true
 };

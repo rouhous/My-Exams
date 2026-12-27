@@ -17,7 +17,7 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
  "h1": "اللغة الألمانية — الصف الثاني عشر",
  "scope": "دبلوم التعليم العام — الفصل الدراسي الأول — الدور الأول 2023/2024. نص الأسئلة منقول حرفيًا من ورقة الوزارة (بالألمانية كما وردت)، والصورة مقتطعة من الأصل، والإجابات من مفتاح التصحيح الوزاري، وتسجيل الاستماع هو التسجيل الرسمي المنشور على موقع الوزارة.",
  "keyBanner": "الإجابات منقولة من مفتاح التصحيح الوزاري لهذا الدور (Erster Prüfungsdurchgang 2023/2024)، وصوت الاستماع هو التسجيل الوزاري الرسمي.",
- "keyNote": "الدرجة الكلية ٤٠ كما في الورقة: Hören ١٥ (٤ + ٦ + ٥)، Lesen ١٥ (٤ + ٦ + ٥)، Schreiben ١٠ (٤ + ٦). المفردات ١–٣٠ كل واحدة بدرجة، ومفردتا الكتابة تُصحَّحان بسُلَّم الوزارة المرفق في لوحة الإجابة. تسجيل الاستماع (١١:٣٧ دقيقة) هو الملف الرسمي للدور الأول ٢٠٢٣/٢٠٢٤ المنشور في زاويتي.",
+ "keyNote": "الورقة بلا نموذج إجابة منشور، فلا تصحيح ولا علامات، والدرجات تُحسب يدويًّا من الصناديق المطبوعة في ورقة الأسئلة.",
  "timeAr": "ساعتان",
  "timeMinutes": 120,
  "totalMarks": 40,
@@ -62,13 +62,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "am Telefon",
       "im Kaufhaus"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "am Telefon (E) — كما في مفتاح التصحيح الوزاري."
-      }
-     ],
-     "aUnverified": 4,
      "noKey": true
     },
     {
@@ -82,13 +75,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "am Telefon",
       "im Kaufhaus"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "im Urlaub (D)."
-      }
-     ],
-     "aUnverified": 3,
      "noKey": true
     },
     {
@@ -102,13 +88,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "am Telefon",
       "im Kaufhaus"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "in der Schule (C)."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     },
     {
@@ -122,13 +101,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "am Telefon",
       "im Kaufhaus"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "in den Sommerferien (A)."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     }
    ]
@@ -148,13 +120,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "richtig",
       "falsch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "richtig."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -164,13 +129,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "richtig",
       "falsch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "falsch."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -180,13 +138,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "richtig",
       "falsch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "richtig."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -196,13 +147,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "richtig",
       "falsch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "richtig."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -212,13 +156,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "richtig",
       "falsch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "falsch."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -228,13 +165,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "richtig",
       "falsch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "falsch."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     }
    ]
@@ -255,13 +185,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "zu Hause",
       "im Gitarrenunterricht"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "im Schulbus."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -272,13 +195,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "Musiklehrerin",
       "Mutter"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "Mutter."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     },
     {
@@ -289,13 +205,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "etwas gut",
       "nicht gut"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "etwas gut."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -306,13 +215,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "zwei",
       "ein"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "drei."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -323,13 +225,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "heute Abend",
       "nicht"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "am Wochenende."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     }
    ]
@@ -364,13 +259,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "G",
       "H"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "E — Ali (Einzelkind, die Eltern wollen ein Haustier schenken)."
-      }
-     ],
-     "aUnverified": 4,
      "noKey": true
     },
     {
@@ -386,13 +274,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "G",
       "H"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "B — Maryam (Zeit am Nachmittag وتريد المال)."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -408,13 +289,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "G",
       "H"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "F — Timo (كرة القدم في نهاية الأسبوع)."
-      }
-     ],
-     "aUnverified": 5,
      "noKey": true
     },
     {
@@ -430,13 +304,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "G",
       "H"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "G — Paul وابنته (الطبخ معًا)."
-      }
-     ],
-     "aUnverified": 6,
      "noKey": true
     }
    ]
@@ -455,68 +322,32 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
     {
      "m": 1,
      "q": "20. Wo kaufen Amal und ihr Bruder ein?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "Im Supermarkt oder auf dem Markt."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "21. Wer macht das Frühstück jeden Morgen?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "(Ihre Schwester) Aya und (ihr Bruder) Salim."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "22. Warum geht Amal zum Arzt?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "Ihr Zahn tut weh. / Sie hat Zahnschmerzen."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "23. Wie viele Geschwister hat Andreas?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "1 / einen Bruder / ein Geschwister."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "24. Was haben Andreas und sein Bruder zu Hause?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "ein eigenes Zimmer."
-      }
-     ]
+     "lines": 1
     },
     {
      "m": 1,
      "q": "25. Wo ist der Park?",
-     "lines": 1,
-     "points": [
-      {
-       "m": 1,
-       "t": "nicht weit / in der Nähe von ihrer Wohnung."
-      }
-     ]
+     "lines": 1
     }
    ]
   },
@@ -538,13 +369,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "Polen",
       "Österreich"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "Deutschland."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -555,13 +379,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "ein",
       "keine"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "zwei."
-      }
-     ],
-     "aUnverified": 0,
      "noKey": true
     },
     {
@@ -572,13 +389,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "Fremdsprachen",
       "Medizin"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "Fremdsprachen."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     },
     {
@@ -589,13 +399,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "Englisch",
       "Spanisch"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "Spanisch."
-      }
-     ],
-     "aUnverified": 2,
      "noKey": true
     },
     {
@@ -606,13 +409,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
       "Österreich",
       "Deutschland"
      ],
-     "points": [
-      {
-       "m": 1,
-       "t": "Österreich."
-      }
-     ],
-     "aUnverified": 1,
      "noKey": true
     }
    ]
@@ -625,12 +421,6 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
      "m": 4,
      "q": "Beschreibe das Bild mit den vier Wörtern (mindestens 30 Wörter).",
      "lines": 8,
-     "points": [
-      {
-       "m": 4,
-       "t": "يُصحَّح بسُلَّم الوزارة للكتابة الأولى (٤ درجات): ٤ = معنى المعلومات واضح تمامًا وأخطاء نحوية وإملائية تكاد تكون معدومة؛ ٣ = المعنى واضح في الأغلب وأخطاء قليلة؛ ٢ = المعنى واضح جزئيًا وأخطاء أحيانًا؛ ١ = المعنى غير واضح في الأغلب وأخطاء كثيرة؛ ٠ = لا صلة بالمهمة أو ليس بالألمانية أو بلا معنى أو لم يكتب شيئًا."
-      }
-     ],
      "f": "shared/ill/g12-de-moe-2324-s1-r1-fig2.png",
      "fc": "الصورة والكلمات الأربع كما في ورقة الوزارة",
      "imgWidth": 560
@@ -644,17 +434,12 @@ window.PAPERS['g12-de-moe-2324-s1-r1'] =
     {
      "m": 6,
      "q": "Schreibe die Antwort auf die E-Mail (mindestens 50 Wörter) مع النقاط الثلاث: Haustier? Sprachen? Großeltern?",
-     "lines": 12,
-     "points": [
-      {
-       "m": 6,
-       "t": "يُصحَّح بسُلَّم الوزارة للكتابة الثانية (٦ درجات): ٦ = يحقق الغرض تمامًا ونص متماسك جدًا وأخطاء تكاد تكون معدومة والأسلوب ملائم لرسالة غير رسمية؛ ٥ = يحقق الغرض في الأغلب ومتماسك وواضح مع أخطاء قليلة؛ ٤ = يحقق الغرض جيدًا ومتماسك مع أخطاء أحيانًا؛ ٣ = يحقق الغرض جزئيًا ومتماسك لكنه غير واضح في مواضع وأخطاء كثيرة؛ ٢ = يحقق الغرض في مواضع قليلة وغير متماسك وأخطاء كثيرة جدًا؛ ١ = بالكاد يحقق الغرض وغير متماسك وأخطاء عديدة؛ ٠ = لا صلة أو ليس بالألمانية أو بلا معنى أو لم يكتب شيئًا."
-      }
-     ]
+     "lines": 12
     }
    ]
   }
  ],
  "round": "الدور الأول",
- "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)"
+ "badge": "وزاري — ورقة عامة بلا نموذج إجابة منشور: للقراءة فقط، لا تصحيح ولا علامات",
+ "noKey": true
 };
