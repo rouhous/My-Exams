@@ -725,7 +725,7 @@
     if (!rnd && /first session/i.test(scTxt)) rnd = 'الدور الأول';
     var per = (scTxt.match(/الفترة (?:الصباحية|المسائية)/) || [''])[0];
     var coverSession = P.round || P.session || [rnd, per].filter(Boolean).join(' — ');
-    var year = P.year || '٢٠٢٦/٢٠٢٧';
+    var year = P.year || (function(){ var s=[P.paperLabel,P.scope,P.h1,P.pastFile,P.sourcePdf].filter(Boolean).join(' '); var m=s.match(/[٠-٩]{4}[ ]*/[ ]*[٠-٩]{4}/)||s.match(/20[0-9]{2}[ ]*/[ ]*20[0-9]{2}/); if(!m) return ''; return m[0].replace(/[ ]/g,'').replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); })();
     /* لا نكرّر سطر الفصل/الفترة إذا كان سطر النطاق نفسه يحملهما */
     function dgAscii(s) { return String(s || '').replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); }); }
     function stripSaid(scope, said) {
@@ -760,7 +760,7 @@
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
       '<h1>' + richText(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
       '<p class="cvline">' + esc(P.termAr || '') + (coverSession ? ' — ' + esc(coverSession) : '') + '</p>' +
-      '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' +
+      (year ? '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' : '') +
       (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + richText(scopeExtra) + '</p>' : '') +
       '<ul class="cvbul">' +
       /* الغلاف يطبع رقم الوزارة لصفحات الأسئلة: questionPages ثم coverPages ثم pages.
