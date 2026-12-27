@@ -43,7 +43,7 @@ window.PAPERS['g12-chem-moe-2324-s1-r2']={
       {
        "t": "ب) يتأين الحمض (HCOOH) في الماء وفق المعادلة الآتية: HCOOH(aq) + H₂O(l) ⇌ HCOO⁻(aq) + H₃O⁺(aq). أكمل الفراغات في الجدول (٢-١).",
        "m": 3,
-       "f": "shared/ill/g12-chem-moe-2324-s1-r2-f2.png",
+       "f": "shared/ill/g12-chem-moe-2324-s1-r2-f2b.png",
        "imgWidth": 640,
        "lines": 0
       },
