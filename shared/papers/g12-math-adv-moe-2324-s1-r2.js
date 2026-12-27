@@ -1,7 +1,8 @@
-/* الرياضيات المتقدمة ٢٠٢٣/٢٠٢٤ — الفصل الأول — الدور الثاني - الرياضيات المتقدمة - الصف الثاني عشر
-   وزارة التربية والتعليم — عُمان: الأسئلة ونموذج الإجابة الوزاري.
+/* الرياضيات المتقدمة ٢٠٢٣/٢٠٢٤ — الفصل الأول — (ورقة غير موثّقة المصدر) - الرياضيات المتقدمة - الصف الثاني عشر
+   وزارة التربية والتعليم — عُمان.
    27 مفردة (10 اختيار من متعدد + 17 مقالية) = 70 درجة، ثلاث ساعات، 12 صفحة أسئلة.
-   المصدر: https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-571e588c.pdf ونموذج الإجابة: https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-100345cf.pdf */
+   تحقّق ٢٧/١٢: لم نجد في فهرس الوزارة ملفًا وُلدت منه أسئلة هذه الورقة، ولا مفتاحًا وزاريًا لها.
+   لذلك: بلا نسبة مصدر، وبلا إجابات معروضة (نُقلت إلى aUnverified) — تُعرض للقراءة والتدريب فقط. */
 window.PAPERS=window.PAPERS||{};
 window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
  "id": "g12-math-adv-moe-2324-s1-r2",
@@ -39,7 +40,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
       "٦٠°",
       "٩٠°"
      ],
-     "a": 0
+     "aUnverified": 0
     },
     {
      "m": 1,
@@ -58,7 +59,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-2LB.png"
       }
      ],
-     "a": 2
+     "aUnverified": 2
     },
     {
      "m": 4,
@@ -95,7 +96,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
       "٨",
       "٤"
      ],
-     "a": 0
+     "aUnverified": 0
     },
     {
      "m": 1,
@@ -114,7 +115,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-5LB.png"
       }
      ],
-     "a": 3
+     "aUnverified": 3
     },
     {
      "m": 5,
@@ -156,7 +157,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-7LB.png"
       }
      ],
-     "a": 1,
+     "aUnverified": 1,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-f07.png",
      "fc": "الشكل: بيان دَ(س).",
      "imgWidth": 420
@@ -200,7 +201,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-9LB.png"
       }
      ],
-     "a": 3
+     "aUnverified": 3
     },
     {
      "m": 4,
@@ -233,7 +234,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
       "٤",
       "غير موجودة"
      ],
-     "a": 2,
+     "aUnverified": 2,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-f11.png",
      "fc": "الشكل: منحنى الدالة د(س).",
      "imgWidth": 420
@@ -321,7 +322,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-15LB.png"
       }
      ],
-     "a": 2
+     "aUnverified": 2
     },
     {
      "m": 4,
@@ -358,7 +359,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
       "ج",
       "د"
      ],
-     "a": 0,
+     "aUnverified": 0,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-f17.png",
      "picOpts": true,
      "imgWidth": 520,
@@ -394,7 +395,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
       "صفر",
       "١"
      ],
-     "a": 2,
+     "aUnverified": 2,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-f18.png",
      "fc": "الشكل: جزء من منحنى الدالة ق(س).",
      "imgWidth": 420
@@ -504,7 +505,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
       "١٨",
       "٢٤"
      ],
-     "a": 3
+     "aUnverified": 3
     },
     {
      "m": 3,
