@@ -16,6 +16,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
  "year": "٢٠٢٣/٢٠٢٤",
  "h1": "اختبار الرياضيات المتقدمة للصف الثاني عشر",
  "badge": "(ورقة وزارية)",
+ "keyBanner": "مصدر هذه الورقة غير موثّق: لم نجد الملف الوزاري الذي وُلدت منه أسئلتها، ولا مفتاحًا وزاريًا لها. أُبقيت للمراجعة ولا تُعتمد نموذجًا رسميًا.",
  "paperLabel": "الرياضيات المتقدمة ٢٠٢٣/٢٠٢٤ — الفصل الأول — الدور الثاني",
  "keepOptionOrder": true,
  "totalMarks": 70,
@@ -24,8 +25,6 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
  "pages": 12,
  "questionPages": 12,
  "coverPages": 2,
- "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-571e588c.pdf",
- "keyPdf": "https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-100345cf.pdf",
  "sections": [
   {
    "title": "",
@@ -564,7 +563,8 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r2-27LB.png"
       }
      ],
-     "a": null
+     "noKey": true,
+     "keyNote": "لا يوجد مفتاح وزاري لهذه الورقة، وهذه المفردة بلا إجابة محددة."
     }
    ]
   }
