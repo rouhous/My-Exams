@@ -69,7 +69,7 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
       "painting",
       "farming"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 4
     },
     {
