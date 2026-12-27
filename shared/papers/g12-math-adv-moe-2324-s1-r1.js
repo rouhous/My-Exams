@@ -48,7 +48,7 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-1L1.png"
       }
      ],
-     "a": 2
+     "a": 3
     },
     {
      "m": 1,
