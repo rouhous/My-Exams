@@ -16,7 +16,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
  "session": "الدور الثاني",
  "year": "٢٠٢٣/٢٠٢٤",
  "h1": "امتحان مادة التاريخ (العالم من حولي) للصف الثاني عشر",
- "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)",
+ "badge": "(اختبار وزاري سابق — الموضوعية بمفتاح الوزارة)",
  "paperLabel": "اختبار وزاري سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول — الدور الثاني",
  "keepOptionOrder": true,
  "totalMarks": 70,
@@ -41,8 +41,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       "البرونزية.",
       "الحديدية."
      ],
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -64,8 +63,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
      "f": "shared/ill/g12-hist-moe-2324-s1-r2-f01.png",
      "fc": "خريطة مراكز الحضارات القديمة وعليها الأرقام (١) و(٢) و(٣).",
      "imgWidth": 460,
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -85,8 +83,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       }
      ],
      "wide": true,
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -97,8 +94,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       "أمريكا اللاتينية.",
       "آسيا."
      ],
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -109,8 +105,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       "١٩٧٦",
       "١٩٧٨"
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     },
     {
      "m": 1,
@@ -130,8 +125,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       }
      ],
      "wide": true,
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -142,8 +136,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       "عُمان.",
       "الوطن."
      ],
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -162,8 +155,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o8d.png"
       }
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     },
     {
      "m": 1,
@@ -186,8 +178,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
      "fc": "أعمدة بيانية لإنتاج النفط اليومي (مليون برميل يوميًا) في ست دول.",
      "imgWidth": 440,
      "pageBreakBefore": true,
-     "aUnverified": 2,
-     "noKey": true
+     "a": 2
     },
     {
      "m": 1,
@@ -200,8 +191,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
      ],
      "f": "shared/ill/g12-hist-moe-2324-s1-r2-f05.png",
      "fc": "كرة أرضية عليها خطوط العرض ويمثلها سهم يشير إلى منطقة الخليج العربي.",
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -212,8 +202,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       "٤٤,٢٪",
       "٤٥,٢٪"
      ],
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -232,8 +221,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o12d.png"
       }
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     },
     {
      "m": 1,
@@ -253,8 +241,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       }
      ],
      "wide": true,
-     "aUnverified": 2,
-     "noKey": true
+     "a": 2
     },
     {
      "m": 1,
@@ -265,8 +252,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] =
       "الأليسكو.",
       "الإيسيسكو."
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     }
    ]
   },
