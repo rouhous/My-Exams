@@ -3,7 +3,8 @@
    14 مفردة موضوعية (14 درجة) + 7 أسئلة مقالية (56 درجة) = 70 درجة، ثلاث ساعات، أربع عشرة صفحة أسئلة.
    المصدر: https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-b1e35764.pdf (ص ٣-١٨) ونموذج الإجابة: https://home.moe.gov.om/files/zawity/zw-g12-2324-s1-afc6aaee.pdf */
 window.PAPERS=window.PAPERS||{};
-window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
+window.PAPERS["g12-hist-moe-2324-s1-r2"] =
+{
  "id": "g12-hist-moe-2324-s1-r2",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -15,7 +16,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
  "session": "الدور الثاني",
  "year": "٢٠٢٣/٢٠٢٤",
  "h1": "امتحان مادة التاريخ (العالم من حولي) للصف الثاني عشر",
- "badge": "(اختبار وزاري سابق)",
+ "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)",
  "paperLabel": "اختبار وزاري سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول — الدور الثاني",
  "keepOptionOrder": true,
  "totalMarks": 70,
@@ -40,7 +41,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "البرونزية.",
       "الحديدية."
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -59,10 +61,11 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o2d.png"
       }
      ],
-     "a": 0,
      "f": "shared/ill/g12-hist-moe-2324-s1-r2-f01.png",
      "fc": "خريطة مراكز الحضارات القديمة وعليها الأرقام (١) و(٢) و(٣).",
-     "imgWidth": 460
+     "imgWidth": 460,
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -81,8 +84,9 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o3d.png"
       }
      ],
-     "a": 3,
-     "wide": true
+     "wide": true,
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -93,7 +97,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "أمريكا اللاتينية.",
       "آسيا."
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -104,7 +109,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "١٩٧٦",
       "١٩٧٨"
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -123,8 +129,9 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o6d.png"
       }
      ],
-     "a": 3,
-     "wide": true
+     "wide": true,
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -135,7 +142,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "عُمان.",
       "الوطن."
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -154,7 +162,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o8d.png"
       }
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -173,11 +182,12 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o9d.png"
       }
      ],
-     "a": 2,
      "f": "shared/ill/g12-hist-moe-2324-s1-r2-f04.png",
      "fc": "أعمدة بيانية لإنتاج النفط اليومي (مليون برميل يوميًا) في ست دول.",
      "imgWidth": 440,
-     "pageBreakBefore": true
+     "pageBreakBefore": true,
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -188,9 +198,10 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "المد والجزر.",
       "الشمسية."
      ],
-     "a": 3,
      "f": "shared/ill/g12-hist-moe-2324-s1-r2-f05.png",
-     "fc": "كرة أرضية عليها خطوط العرض ويمثلها سهم يشير إلى منطقة الخليج العربي."
+     "fc": "كرة أرضية عليها خطوط العرض ويمثلها سهم يشير إلى منطقة الخليج العربي.",
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -201,7 +212,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "٤٤,٢٪",
       "٤٥,٢٪"
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -220,7 +232,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o12d.png"
       }
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -239,8 +252,9 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
        "f": "shared/ill/g12-hist-moe-2324-s1-r2-o13d.png"
       }
      ],
-     "a": 2,
-     "wide": true
+     "wide": true,
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -251,7 +265,8 @@ window.PAPERS["g12-hist-moe-2324-s1-r2"] = {
       "الأليسكو.",
       "الإيسيسكو."
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     }
    ]
   },
