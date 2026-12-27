@@ -74,7 +74,7 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
       "24",
       "35"
      ],
-     "a": 2,
+     "a": 0,
      "paperNumber": 4
     },
     {
