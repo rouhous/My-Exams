@@ -24,6 +24,8 @@ window.PAPERS["g12-hist-moe-2526-s1-r2"] = {
  "pages": 16,
  "questionPages": 13,
  "coverPages": 13,
+ "sourcePdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-363490b7.pdf",
+ "keyPdf": "https://home.moe.gov.om/files/zawity/zw-g12-2526-s1-363490b7.pdf",
  "sections": [
   {
    "title": "أولاً: الأسئلة الموضوعية",
