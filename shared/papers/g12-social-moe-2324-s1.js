@@ -1,7 +1,8 @@
 /* ورقة وزارية سابقة - الدراسات الاجتماعية - الصف الثاني عشر - الفصل الدراسي الأول
    امتحان دبلوم التعليم العام ٢٠٢٣/٢٠٢٤م، الدور الأول - أسئلة الوزارة وإجاباتها.
    ١٤ مفردة موضوعية (١٤ درجة) + أسئلة مقالية (٥٦ درجة) = ٧٠ درجة. */
-window.PAPERS["g12-social-moe-2324-s1"] = {
+window.PAPERS["g12-social-moe-2324-s1"] =
+{
  "id": "g12-social-moe-2324-s1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -12,7 +13,7 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
  "session": "الدور الأول",
  "year": "٢٠٢٣/٢٠٢٤",
  "h1": "امتحان مادة الدراسات الاجتماعية (هذا وطني في العراقة والمجد) للصف الثاني عشر",
- "badge": "(اختبار وزاري سابق)",
+ "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)",
  "totalMarks": 70,
  "timeMinutes": 180,
  "timeAr": "ثلاث ساعات",
@@ -32,7 +33,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "١ يناير ٢٠٢١م",
       "١١ يناير ٢٠٢١م"
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -43,7 +45,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "شباب عُمان",
       "سلطانة"
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -54,7 +57,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "السابع عشر",
       "الثامن عشر"
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -67,7 +71,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "(ج)",
       "(د)"
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -78,7 +83,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "المراعي الطبيعية",
       "مكونات الغلاف الجوي"
      ],
-     "a": 1
+     "aUnverified": 1,
+     "noKey": true
     },
     {
      "m": 1,
@@ -91,7 +97,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "(ج)",
       "(د)"
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -104,7 +111,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "(ج)",
       "(د)"
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -115,7 +123,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "الرستاق",
       "العوابي"
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -128,7 +137,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "(ج)",
       "(د)"
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -141,7 +151,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "جامعة التعاون الدولي",
       "منظمة الأمم المتحدة للتربية والعلم والثقافة"
      ],
-     "a": 3
+     "aUnverified": 3,
+     "noKey": true
     },
     {
      "m": 1,
@@ -152,7 +163,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "٢٠١٧",
       "٢٠١٩"
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -163,7 +175,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "الانفجارات البركانية المدمرة",
       "إدخال أنواع جديدة تتقضى على أنواع أخرى"
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     },
     {
      "m": 1,
@@ -176,7 +189,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "(ج)",
       "(د)"
      ],
-     "a": 0
+     "aUnverified": 0,
+     "noKey": true
     },
     {
      "m": 1,
@@ -187,7 +201,8 @@ window.PAPERS["g12-social-moe-2324-s1"] = {
       "ESCWA",
       "UNEP"
      ],
-     "a": 2
+     "aUnverified": 2,
+     "noKey": true
     }
    ]
   },
