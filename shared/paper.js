@@ -725,7 +725,7 @@
     if (!rnd && /first session/i.test(scTxt)) rnd = 'الدور الأول';
     var per = (scTxt.match(/الفترة (?:الصباحية|المسائية)/) || [''])[0];
     var coverSession = P.round || P.session || [rnd, per].filter(Boolean).join(' — ');
-    var year = P.year || (function(){ var s=[P.paperLabel,P.scope,P.h1,P.pastFile,P.sourcePdf].filter(Boolean).join(' '); var m=s.match(/[٠-٩]{4}[ ]*/[ ]*[٠-٩]{4}/)||s.match(/20[0-9]{2}[ ]*/[ ]*20[0-9]{2}/); if(!m) return ''; return m[0].replace(/[ ]/g,'').replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); })();
+    var year = P.year || (function(){ var s=[P.paperLabel,P.scope,P.h1,P.pastFile,P.sourcePdf].filter(Boolean).join(' '); var m=s.match(/[٠-٩]{4}[ ]*[/][ ]*[٠-٩]{4}/)||s.match(/20[0-9]{2}[ ]*[/][ ]*20[0-9]{2}/); if(!m) return ''; return m[0].replace(/[ ]/g,'').replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); })();
     /* لا نكرّر سطر الفصل/الفترة إذا كان سطر النطاق نفسه يحملهما */
     function dgAscii(s) { return String(s || '').replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); }); }
     function stripSaid(scope, said) {
