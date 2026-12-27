@@ -60,7 +60,7 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
       "office",
       "car"
      ],
-     "a": 2,
+     "a": 1,
      "paperNumber": 3
     },
     {
