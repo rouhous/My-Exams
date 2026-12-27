@@ -879,5 +879,7 @@ window.PAPERS["g12-biology-moe-2526-s1-r1"] = {
     }
    ]
   }
- ]
+ ],
+ "badge": "(اختبار وزاري سابق)",
+ "keepOptionOrder": true
 };
