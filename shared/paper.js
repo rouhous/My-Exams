@@ -758,7 +758,7 @@
     var minCover = !!(P.archiveCover || P.type === 'moe');
     var cover = '<div class="cover"><div class="cvtop"><img src="./shared/ministry/logo_ministry.png" alt="">' +
       '<div><b>سلطنة عُمان</b><br>وزارة التربية والتعليم</div></div>' +
-      '<h1>' + richText(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || '(تجريبي)') + '</span>') + '</h1>' +
+      '<h1>' + richText(P.h1 || 'اختبار') + (P.badge === '' ? '' : ' <span class="trial">' + esc(P.badge || (P.type === 'moe' ? '(وزاري)' : '(تجريبي)')) + '</span>') + '</h1>' +
       '<p class="cvline">' + esc(P.termAr || '') + (coverSession ? ' — ' + esc(coverSession) : '') + '</p>' +
       (year ? '<p class="cvline">للعام الدراسي ' + esc(year) + 'م</p>' : '') +
       (P.scope && scopeExtra.length > 2 ? '<p class="cvscope">' + richText(scopeExtra) + '</p>' : '') +
