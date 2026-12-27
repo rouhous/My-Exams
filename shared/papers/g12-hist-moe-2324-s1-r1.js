@@ -16,7 +16,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
  "session": "الدور الأول",
  "year": "٢٠٢٣/٢٠٢٤",
  "h1": "امتحان مادة التاريخ (العالم من حولي) للصف الثاني عشر",
- "badge": "(بلا مفتاح وزارة — الإجابات غير مؤكدة)",
+ "badge": "(اختبار وزاري سابق)",
  "paperLabel": "اختبار وزاري سابق ٢٠٢٣/٢٠٢٤ — الفصل الأول — الدور الأول",
  "keepOptionOrder": true,
  "totalMarks": 70,
@@ -41,8 +41,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "العرب.",
       "قزوين."
      ],
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -55,8 +54,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "٤ ٢ ١",
       "٤ ٣ ٢"
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     },
     {
      "m": 1,
@@ -67,8 +65,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "العسكري.",
       "النسيج."
      ],
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -81,8 +78,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "الهيدروجين.",
       "البيوديزل."
      ],
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -95,8 +91,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "(أ) الهند — (ب) الولايات المتحدة الأمريكية.",
       "(أ) الصين — (ب) البرازيل."
      ],
-     "aUnverified": 2,
-     "noKey": true
+     "a": 2
     },
     {
      "m": 1,
@@ -109,8 +104,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "الفحم.",
       "النفط."
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     },
     {
      "m": 1,
@@ -148,8 +142,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       ]
      ],
      "imgWidth": 420,
-     "aUnverified": 2,
-     "noKey": true
+     "a": 2
     },
     {
      "m": 1,
@@ -162,8 +155,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "ع.",
       "ل."
      ],
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -174,8 +166,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "غراهام بل.",
       "مورس."
      ],
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -213,8 +204,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       ]
      ],
      "imgWidth": 420,
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -225,8 +215,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "تقتصر على العناصر المادية.",
       "سريعة الانتقال بين أفراد المجتمع."
      ],
-     "aUnverified": 3,
-     "noKey": true
+     "a": 3
     },
     {
      "m": 1,
@@ -237,8 +226,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "بكين.",
       "نيويورك."
      ],
-     "aUnverified": 0,
-     "noKey": true
+     "a": 0
     },
     {
      "m": 1,
@@ -249,8 +237,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "١٩٧٣.",
       "١٩٧٢."
      ],
-     "aUnverified": 1,
-     "noKey": true
+     "a": 1
     },
     {
      "m": 1,
@@ -261,8 +248,7 @@ window.PAPERS["g12-hist-moe-2324-s1-r1"] =
       "سلطانة.",
       "شباب عُمان."
      ],
-     "aUnverified": 2,
-     "noKey": true
+     "a": 2
     }
    ]
   },
