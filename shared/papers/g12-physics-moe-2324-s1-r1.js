@@ -43,7 +43,6 @@ window.PAPERS["g12-physics-moe-2324-s1-r1"] = {
       "ج",
       "د"
      ],
-     "picOpts": true,
      "fa": [
       [
        "أ",
@@ -147,7 +146,6 @@ window.PAPERS["g12-physics-moe-2324-s1-r1"] = {
       "ج",
       "د"
      ],
-     "picOpts": true,
      "fa": [
       [
        "أ",
