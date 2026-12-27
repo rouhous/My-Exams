@@ -142,11 +142,12 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
      "q": "الدالة ص = س^٢ + ٤س. (ظلل الشكل ( ) المقترن بمجموعة قيم س التي تجعل الدالة متزايدة)",
      "o": [
       "س ≥ −٢",
+      "س < −٢",
       "س > −٢",
-      "س ≤ −٢",
-      "س < −٢"
+      "س ≤ −٢"
      ],
-     "a": 1
+     "a": 2,
+     "keyNote": "مفتاح الوزارة يظلل (س < −٢)، والصحيح رياضيًا أن الدالة ص = س^٢ + ٤س متزايدة عند س > −٢."
     },
     {
      "m": 3,
@@ -181,13 +182,13 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
        "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9LA.png"
       },
       {
-       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9LB.png"
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9RB.png"
       },
       {
-       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9RB.png"
+       "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-9LB.png"
       }
      ],
-     "a": 3,
+     "a": 2,
      "f": "shared/ill/g12-math-adv-moe-2324-s1-r1-f09.png",
      "fc": "الشكل: مثلث قائم الزاوية أضلاعه ٣ ، ٤ ، ٥.",
      "imgWidth": 340
