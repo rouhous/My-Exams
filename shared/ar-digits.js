@@ -121,3 +121,27 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
+
+/* عنوان الصفحة القانوني (canonical) لبحث جوجل: عنوان واحد لكل صفحة حقيقية.
+   الصفحات التي يتغيّر محتواها بالمعامل (grade/subject/term/...) تحتفظ بمعاملاتها،
+   ومعاملات التتبع (utm وغيره) تُسقَط، وأي مسار ليس صفحة حقيقية — الخادم يردّ على
+   المسارات المجهولة بصفحة البداية — يُعرَّف كصفحة البداية لا كنفسه. */
+(function () {
+  'use strict';
+  try {
+    var path = location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+    if (path.length > 1) path = path.replace(/\/+$/, '');
+    var KNOWN = /^\/(|grade|subject|term|exams|interactive|past-exams|results|lesson|practice|papers|paper|papers-list|english|english-train|english-unit|cards|available|mistakes|privacy|grade-skills|grade12-skills|mixed-exams|revision(\/[a-z0-9._-]+)?|grade9|grade10|grade11|grade12|grades5-6|grades7-8|short-tests(\/.+)?|counter|analytics|draft-paper)$/i;
+    var real = KNOWN.test(path);
+    var KEEP = ['grade', 'subject', 'term', 'id', 'unit', 'paper', 'skill', 'type', 'q'];
+    var q = new URLSearchParams(location.search), parts = [];
+    for (var i = 0; i < KEEP.length; i++) {
+      if (q.has(KEEP[i])) parts.push(KEEP[i] + '=' + encodeURIComponent(q.get(KEEP[i])));
+    }
+    var url = location.origin + (real ? path : '/');
+    if (real && parts.length && path !== '/') url += '?' + parts.join('&');
+    var l = document.querySelector('link[rel="canonical"]');
+    if (!l) { l = document.createElement('link'); l.rel = 'canonical'; document.head.appendChild(l); }
+    l.setAttribute('href', url);
+  } catch (e) {}
+})();
