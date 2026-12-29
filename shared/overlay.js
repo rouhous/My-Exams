@@ -25,7 +25,7 @@
     function iso(x) {
       /* الحرف العربي داخل التعبير (هـ، س، ص، لط…) كان يُعزل كوحدة RTL فيقفز إلى يمين
          التعبير ويظهر مقلوبًا. نلفّه في bdi dir=ltr فيصير عنصرًا محايدًا داخل الكتلة. */
-      var h = sup(x).replace(/[\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
+      var h = sup(x).replace(/[\u060C\u061B\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
       return '<span dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap">' +
              h + '</span>';
     }
