@@ -16,7 +16,7 @@ const maxArg = args.indexOf('--max-mb');
 const MAX_MB = maxArg > -1 ? Number(args[maxArg + 1]) : 1024;
 
 const SKIP = ['.git', 'node_modules', 'dist-pages', '.github',
-  'shared/audio', 'upper-audio', 'audio-natural', 'shared/overlay',
+  'shared/audio', 'upper-audio', 'audio-natural',
   'grade5', 'grade9', 'grade10', 'grade11', 'grades5-6', 'grades7-8',
   'mixed-exams', 'targeted_units', 'revision', 'android-app', 'android-shell', 'review'];
 const SKIP_EXT = ['.zip'];
