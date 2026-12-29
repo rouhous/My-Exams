@@ -796,7 +796,8 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r1"] = {
    ]
   }
  ],
- "lawsIndex": [
+ "lawsPages": {"1": "/shared/ill/g12-math-adv-moe-2324-s1-r1-laws-p1.png", "2": "/shared/ill/g12-math-adv-moe-2324-s1-r1-laws-p2.png"},
+  "lawsIndex": [
   {
    "n": 1,
    "t": "العلاقة بين الدرجات والراديان : [[هـ° ÷ π = س° ÷ ١٨٠]]",
