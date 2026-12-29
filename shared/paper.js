@@ -194,7 +194,7 @@
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
     /* وضع «صورة + طبقة»: الورقة الأصلية كما هي، وفوقها طبقة تفاعلية. يُستعمل فقط
        إذا كانت للورقة صفحات مصوّرة في P.overlay.pages. غير ذلك يبقى البناء النصّي كما هو. */
-    if (P.overlay && P.overlay.pages && P.overlay.pages.length && !/draft/.test(location.search)) {
+    if ((/[?&]img=1/.test(location.search) || (P.overlay && P.overlay.pages && P.overlay.pages.length)) && !/draft/.test(location.search)) {
       overlayMode(P); return;
     }
     boot(P);
@@ -272,7 +272,7 @@
 
   function overlayMode(P) {
     function go() {
-      if (window.MEX_OVERLAY) { window.MEX_OVERLAY.render(app, P); return; }
+      if (window.MEX_OVERLAY) { window.MEX_OVERLAY.load(app, P); return; }
       fail('تعذّر تحميل طبقة الاختبار. أعد تحميل الصفحة.');
     }
     var css = document.createElement('link');

@@ -6,6 +6,16 @@
   'use strict';
   if (window.MEX_OVERLAY) return;
 
+
+  /* تنسيق مصغّر للرياضة: [[...]] كتلة LTR، و^ رمز أس مرتفع، والأرقام العربية كما هي. */
+  function fmt(v) {
+    var t = String(v == null ? '' : v);
+    t = t.replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '\u0001' + x + '\u0002'; });
+    t = t.replace(/([^\s\u0001\u0002]{1,8})\^([^\s]{1,8})/g, '$1<sup>$2</sup>');
+    t = t.replace(/\u0001([^\u0002]*)\u0002/g, '<bdi dir="ltr" style="unicode-bidi:isolate">$1</bdi>');
+    return t;
+  }
+
   function el(tag, cls, css) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -35,8 +45,8 @@
     return out;
   }
 
-  function render(host, p) {
-    var ov = p.overlay, W = ov.w || 1240, H = ov.h || 1754;
+  function render(host, p, boxesData) {
+    var ov = boxesData || p.overlay, W = ov.w || 1240, H = ov.h || 1754;
     var items = itemsIndex(p);
     var base = '/shared/overlay/' + p.id + '/';
     var answers = {}, pages = [];
@@ -48,7 +58,9 @@
     wrap.appendChild(note);
 
     (ov.pages || []).forEach(function (file, idx) {
-      var pno = idx + 1;
+      /* رقم الصفحة من اسم الملف (p-03.jpg ← ٣)، لا من ترتيب المصفوفة */
+      var mm = /p-(\d+)/.exec(file);
+      var pno = mm ? +mm[1] : idx + 1;
       var pg = el('div', 'ov-page');
       var img = el('img', 'ov-img');
       img.src = base + file;
@@ -88,7 +100,7 @@
     btnEnd.addEventListener('click', function () {
       /* التصحيح من نموذج الحل الوزاري وحده: ov.key[q] = رقم الخيار الصحيح كما في النموذج. */
       var qs = {};
-      (ov.boxes || []).forEach(function (b) { if (b.kind === 'option') qs[b.q] = 1; });
+      (ov.boxes || []).forEach(function (b) { if (b.kind === 'option' && b.q) qs[b.q] = 1; });
       qs = Object.keys(qs);
       var ok = 0;
       qs.forEach(function (q) {
@@ -101,7 +113,8 @@
           if (i === right) o.classList.add('is-right');
           else if (i === given) o.classList.add('is-wrong');
         });
-        var s = it.e ? { text: it.e } : null;
+        var solText = it.e || (it.sol && it.sol.length ? it.sol.join(' ') : '');
+        var s = solText ? { text: solText } : null;
         if (s && !wrap.querySelector('.ov-sol[data-q="' + q + '"]')) {
           var box = el('div', 'ov-sol');
           box.dataset.q = q;
@@ -110,7 +123,7 @@
           box.appendChild(h);
           if (s.text) {
             var tx = el('p', 'ov-soltext');
-            tx.textContent = s.text;
+            tx.innerHTML = fmt(s.text);
             box.appendChild(tx);
           }
           var pg = wrap.querySelectorAll('.ov-page')[+((ov.boxes || []).filter(function (b) { return +b.q === +q; })[0] || {}).p - 1];
@@ -125,5 +138,25 @@
     host.appendChild(wrap);
   }
 
-  window.MEX_OVERLAY = { render: render };
+  /* للفحص البصري: ?imgdemo=1 يجيب أول سؤال ثم يُنهي الاختبار */
+  if (/[?&]imgdemo=1/.test(location.search)) {
+    setTimeout(function () {
+      var b = document.querySelector('.ov-opt[data-q="1"]');
+      if (b) b.click();
+      var sub = document.querySelector('.ov-submit');
+      if (sub) setTimeout(function () { sub.click(); }, 300);
+    }, 800);
+  }
+  window.MEX_OVERLAY = {
+    render: render,
+    load: function (host, p) {
+      fetch('/shared/overlay/' + p.id + '/boxes.json?v=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (d) { render(host, p, d); })
+        .catch(function () {
+          host.innerHTML = '<div class="sheet"><p style="padding:24px;text-align:center;color:#8e1c1c">' +
+            'لا توجد طبقة لهذه الورقة بعد.</p></div>';
+        });
+    }
+  };
 })();
