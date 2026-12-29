@@ -133,6 +133,30 @@ await writeFile(gatePath, gate);
   console.log(`بوابة الوصول: بصمة ${gv} في ${stamped} صفحة`);
 }
 
+/* ٥ب) ختم بصمة overlay.js/css: بدونها يخدم الـCDN نسخة قديمة من الطبقة */
+{
+  const { createHash } = await import('node:crypto');
+  const h = async (f) => createHash('md5').update(await readFile(path.join(OUT, f))).digest('hex').slice(0, 8);
+  let ojs = '', ocss = '';
+  try { ojs = await h('shared/overlay.js'); } catch (e) {}
+  try { ocss = await h('shared/overlay.css'); } catch (e) {}
+  let n = 0;
+  async function walk(dir) {
+    for (const e of await readdir(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) { await walk(p); continue; }
+      if (!/\.(html|js)$/.test(e.name)) continue;
+      const before = await readFile(p, 'utf8');
+      let after = before;
+      if (ojs) after = after.replace(/(shared\/overlay\.js\?v=)[0-9a-zA-Z]+/g, `$1${ojs}`);
+      if (ocss) after = after.replace(/(shared\/overlay\.css\?v=)[0-9a-zA-Z]+/g, `$1${ocss}`);
+      if (after !== before) { await writeFile(p, after); n++; }
+    }
+  }
+  await walk(OUT);
+  console.log(`طبقة الصورة: بصمة ${ojs}/${ocss} في ${n} ملفًا`);
+}
+
 const mb = bytes / 1048576;
 console.log(`dist-pages: ${files.length} ملفًا · ${mb.toFixed(0)} م.ب · ${touched} ملفًا أُعيدت كتابته · الحد ${MAX_MB} م.ب`);
 if (mb > MAX_MB) {

@@ -33,3 +33,15 @@
 .ov-opt-round.is-right::after{border:3px solid #1b7f3b}
 .ov-opt-round.is-wrong::after{border:3px solid #b00020}
 
+
+/* زر «مساعدة» بالقانون: يظهر فقط عند سؤال له قانون */
+.ov-laws{position:absolute;width:26px;height:26px;border-radius:50%;border:1.5px solid #0f4c55;background:rgba(255,255,255,.92);color:#0f4c55;font:700 14px/1 system-ui;cursor:pointer;padding:0;z-index:3}
+.ov-laws:hover{background:#0f4c55;color:#fff}
+.ov-laws-pop{position:fixed;inset:0;background:rgba(10,30,34,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9999}
+.ov-laws-card{position:relative;background:#fff;border-radius:14px;max-width:520px;width:100%;max-height:80vh;overflow:auto;padding:16px 16px 20px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.ov-laws-h{display:block;margin:0 0 10px;font-size:15px;color:#0f4c55}
+.ov-laws-x{position:sticky;top:0;float:left;background:#0f4c55;color:#fff;border:0;border-radius:10px;padding:6px 12px;font:inherit;cursor:pointer}
+.ov-laws-body{clear:both;font-size:14.5px;line-height:2;color:#123}
+.ov-laws-row{margin:6px 0}
+.ov-laws-n{color:#0f4c55;font-weight:700}
+@media print{.ov-laws{display:none}.ov-laws-pop{display:none}}

@@ -78,10 +78,14 @@
       if (!node || typeof node !== 'object') return;
       if (Array.isArray(node)) { node.forEach(walk); return; }
       if (Array.isArray(node.items)) {
-        node.items.forEach(function (it) {
-          n++;
-          out[n] = it;
+        /* قسم «قوانين المادة» ليس مفردات اختبار: بنوده بلا خيارات ولا مفتاح،
+           فلا تُعدّ ولا تزحزح ترقيم الأسئلة. */
+        var isLaws = node.items.length && node.items.every(function (it) {
+          return it && !it.o && !it.q && !it.a;
         });
+        if (!isLaws) {
+          node.items.forEach(function (it) { n++; out[n] = it; });
+        }
       }
       Object.keys(node).forEach(function (k) {
         if (k !== 'items' && typeof node[k] === 'object') walk(node[k]);
@@ -89,6 +93,36 @@
     }
     (P.sections || []).forEach(walk);
     return out;
+  }
+
+  /* نافذة مساعدة القانون: منبثقة فوق الصفحة، تُغلق بزر «إغلاق»، ولا تمسّ الإجابات */
+  function openLaws(nums, P) {
+    var old = document.querySelector('.ov-laws-pop');
+    if (old) old.parentNode.removeChild(old);
+    var dlg = el('div', 'ov-laws-pop');
+    var card = el('div', 'ov-laws-card');
+    var x = el('button', 'ov-laws-x');
+    x.type = 'button'; x.textContent = 'إغلاق'; x.setAttribute('aria-label', 'إغلاق');
+    var h = el('b', 'ov-laws-h'); h.textContent = 'قانون السؤال';
+    var body = el('div', 'ov-laws-body');
+    var idx = (P && P.lawsIndex) || [];
+    var found = 0;
+    (nums || []).forEach(function (n) {
+      var row = idx.filter(function (r) { return +r.n === +n; })[0];
+      if (!row) return;
+      found++;
+      var pEl = el('p', 'ov-laws-row');
+      pEl.innerHTML = '<span class="ov-laws-n">' + n + '.</span> ' + fmt(row.t || '');
+      body.appendChild(pEl);
+    });
+    if (!found) body.textContent = 'لا يوجد نص قانون مسجّل لهذا السؤال في ملف الورقة.';
+    card.appendChild(x); card.appendChild(h); card.appendChild(body);
+    dlg.appendChild(card);
+    function close() { if (dlg.parentNode) dlg.parentNode.removeChild(dlg); }
+    x.addEventListener('click', close);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+    document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { close(); document.removeEventListener('keydown', esc); } });
+    document.body.appendChild(dlg);
   }
 
   function render(host, p, boxesData) {
@@ -118,6 +152,7 @@
       img.loading = idx ? 'lazy' : 'eager';
       pg.appendChild(img);
 
+      var anchors = {};
       (ov.boxes || []).filter(function (b) {
         var bp = +b.p;
         if (!(bp >= 1) || bp > (ov.pages || []).length) {
@@ -130,6 +165,11 @@
         }
         return bp === pno;
       }).forEach(function (b) {
+        if (b.q) {
+          var an = anchors[b.q] || (anchors[b.q] = { y: 1e9, x: 0 });
+          an.y = Math.min(an.y, b.cy != null ? b.cy - (b.r || 0) : b.y);
+          an.x = Math.max(an.x, b.cx != null ? b.cx : b.x + b.w);
+        }
         var css;
         var isCircle = (b.cx != null && b.cy != null && b.r);
         if (isCircle) {
@@ -157,6 +197,19 @@
           });
           pg.appendChild(btn);
         }
+      });
+      Object.keys(anchors).forEach(function (q) {
+        var it = items[+q] || {};
+        if (!it.laws || !it.laws.length) return;          /* لا زر إلا لمن له قانون */
+        var an = anchors[q];
+        var lb = el('button', 'ov-laws',
+          'left:' + pct(Math.min(W - 40, an.x + 16), W) + ';top:' + pct(Math.max(4, an.y - 6), H) + ';');
+        lb.type = 'button';
+        lb.textContent = '؟';
+        lb.setAttribute('aria-label', 'مساعدة بقانون السؤال ' + q);
+        lb.title = 'مساعدة بقانون';
+        lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p); });
+        pg.appendChild(lb);
       });
       frame.appendChild(pg);
       /* شرح الأسئلة يبقى خارج غلاف الصفحة: لا يغيّر ارتفاعها ولا يزحزح المستطيلات */
