@@ -113,6 +113,11 @@
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
+    /* وضع «صورة + طبقة»: الورقة الأصلية كما هي، وفوقها طبقة تفاعلية. يُستعمل فقط
+       إذا كانت للورقة صفحات مصوّرة في P.overlay.pages. غير ذلك يبقى البناء النصّي كما هو. */
+    if (P.overlay && P.overlay.pages && P.overlay.pages.length && !/draft/.test(location.search)) {
+      overlayMode(P); return;
+    }
     boot(P);
   };
   sc.onerror = function () { fail('لم أجد هذا الاختبار: ' + pid); };
@@ -185,6 +190,22 @@
       ov.scrollTop = 0; ov.scrollLeft = 0;
     }, true);
   })();
+
+  function overlayMode(P) {
+    function go() {
+      if (window.MEX_OVERLAY) { window.MEX_OVERLAY.render(app, P); return; }
+      fail('تعذّر تحميل طبقة الاختبار. أعد تحميل الصفحة.');
+    }
+    var css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = './shared/overlay.css?v=1';
+    document.head.appendChild(css);
+    if (window.MEX_OVERLAY) { go(); return; }
+    var js = document.createElement('script');
+    js.src = './shared/overlay.js?v=1';
+    js.onload = go;
+    js.onerror = go;
+    document.head.appendChild(js);
+  }
 
   function boot(P) {
     shuffleOptions(P);
