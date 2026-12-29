@@ -9,21 +9,47 @@
 
   /* تنسيق مصغّر للرياضة: [[...]] كتلة LTR، و^ رمز أس مرتفع، والأرقام العربية كما هي. */
   /* تنسيق الشرح: لا نُعيد كتابة أي تعبير رياضي ولا نعكسه ولا نستبدل رموزه.
-     نعزل فقط ما وسَمه مؤلف الورقة بـ[[ ]]، ومجموعات الأقواس {..} [..]، حتى يبقى
-     المحرف والترتيب كما طُبعا في ورقة الوزارة. */
+     نكشف التعبير تلقائيًا (أرقام أو عوامل أو دوال مثل لط/جا/ظا/هـ/لو) ونعزله
+     كوحدة LTR واحدة، فيُقرأ بترتيب الورقة نفسه وتبقى محارفه كما هي. العزل عرضٌ لا إعادة كتابة. */
   function fmt(v) {
     var t = String(v == null ? '' : v);
     t = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     function sup(x) { return x.replace(/([^\s<]{1,8})\^([^\s<]{1,8})/g, '$1<sup>$2</sup>'); }
-    function iso(x) { return '<bdi dir="ltr" style="unicode-bidi:isolate">' + x + '</bdi>'; }
+    function iso(x) { return '<bdi dir="ltr" style="unicode-bidi:isolate">' + sup(x) + '</bdi>'; }
+    var FN = /^(لط|جا|ظا|ظت|قتا|هـ|لو|جا|حتا|قا|س|ص|ع|ن|م)$/;      /* رموز ودوال عربية */
+    var MATH = /[0-9\u0660-\u0669=\u2248\u2260\u2264\u2265<>+\u2212\u00d7\u00f7^\u221a\u2211\u220f\u222b\u222a\u2229{}()\[\]|%]/;
+
+    /* ١) كتل [[...]] تبقى معزولة كما وسَمها المؤلف */
     var blocks = [];
-    t = t.replace(/\[\[([^\]]+)\]\]/g, function (m, x) {
+    t = t.replace(/\[\[([^\]]+)\]/g, function (m, x) {
       blocks.push(x); return '\u0005' + String.fromCharCode(97 + blocks.length - 1) + '\u0006';
     });
-    t = t.replace(/\{[^{}]*\}|\[[^\[\]]*\]/g, function (m) { return iso(m); });
-    t = t.replace(/\u0005([a-z])\u0006/g, function (m, ch) {
-      return iso(sup(blocks[ch.charCodeAt(0) - 97]));
-    });
+    /* ٢) تقسيم إلى كلمات مع فواصلها، ثم تجميع امتداد رياضي متجاور */
+    var parts = t.split(/(\s+)/);
+    var out = [], run = [], arabStreak = 0;
+    function flush() {
+      if (!run.length) return;
+      var raw = run.join('');
+      var lead = /^\s/.test(raw) ? ' ' : '';
+      var tail = /\s$/.test(raw) ? ' ' : '';
+      var text = raw.replace(/^\s+|\s+$/g, '');
+      if (text) out.push(lead + iso(text) + tail);
+      run = []; arabStreak = 0;
+    }
+    for (var i = 0; i < parts.length; i++) {
+      var w = parts[i];
+      if (!w) continue;
+      if (/^\s+$/.test(w)) { if (run.length) run.push(w); else out.push(w); continue; }
+      var isMath = MATH.test(w) || /\^/.test(w) || FN.test(w);
+      if (isMath) { run.push(w); arabStreak = 0; continue; }
+      /* لا نضمّ كلمة عربية عادية إلى التعبير؛ فقط رموز/دوال الرياضيات */
+
+      flush(); out.push(w);
+    }
+    flush();
+    t = out.join('');
+    /* ٣) إعادة كتل المؤلف */
+    t = t.replace(/\u0005([a-z])\u0006/g, function (m, ch) { return iso(blocks[ch.charCodeAt(0) - 97]); });
     return t;
   }
 
