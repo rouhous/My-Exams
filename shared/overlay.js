@@ -185,11 +185,29 @@
   }
 
   var LAST_ITEMS = [];   /* للفحص الآلي فقط */
+  /* جذر الموقع: '/' على النطاق، و'/My-Exams/' على GitHub Pages.
+     كل مسار مطلق في هذا الملف يُبنى على هذا الجذر، فلا يُثبَّت اسم المجلد. */
+  var SITE = (function () {
+    try {
+      var el = document.currentScript || [].slice.call(document.scripts).filter(function (x) {
+        return /overlay\.js/.test(x.src || '');
+      }).pop();
+      var m = el && String(el.src || '').match(/^(.*\/)shared\/overlay\.js/);
+      if (m) return m[1];
+    } catch (e) {}
+    return '/';
+  })();
+  function siteUrl(u) {
+    u = String(u == null ? '' : u);
+    if (!u) return u;
+    if (/^https?:/i.test(u) || u.charAt(0) !== '/') return u;
+    return SITE + u.slice(1);
+  }
   function render(host, p, boxesData) {
     var ov = boxesData || p.overlay, W = ov.w || 1240, H = ov.h || 1754;
     var items = itemsIndex(p);
     LAST_ITEMS = items;
-    var base = '/shared/overlay/' + p.id + '/';
+    var base = siteUrl('/shared/overlay/' + p.id + '/');
     var answers = {}, pages = [], crops = null, taps = [];
     /* لا نطلب ملف قصاصات القوانين إلا إذا كان في الورقة بند مسنود إلى قانون،
        فلا تُطلق طلبات ٤٠٤ لصور القوانين في الأوراق التي لا قوانين لها. */
@@ -201,14 +219,14 @@
     /* مصدر صورة القصّة: صفحة قوانين مستقلة إن وُجدت، وإلا صفحة الورقة نفسها
        (صفحات القوانين في كثير من الأوراق هي صفحات الورقة الأخيرة). */
     function lawSrc(page) {
-      if (p.lawsPages && p.lawsPages[page]) return p.lawsPages[page];
+      if (p.lawsPages && p.lawsPages[page]) return siteUrl(p.lawsPages[page]);
       var want = +page;
       var file = (ov.pages || []).filter(function (f) {
         var mm = /(?:^|[^a-z])(?:p|page|laws)-?(\d+)/i.exec(f);
         return mm && +mm[1] === want;
       })[0];
       if (file) return base + file;
-      return '/shared/ill/' + p.id + '-laws-p' + page + '.png';
+      return siteUrl('/shared/ill/' + p.id + '-laws-p' + page + '.png');
     }
     function loadSize(page) {
       if (lawSizes[page]) return;
@@ -491,7 +509,7 @@
          أما إذا كانت p.overlay بلا boxes فالمستطيلات في boxes.json بجانب الصور. */
       if (p.overlay && p.overlay.pages && p.overlay.pages.length &&
           p.overlay.boxes && p.overlay.boxes.length) { render(host, p, p.overlay); return; }
-      fetch('/shared/overlay/' + p.id + '/boxes.json?v=' + Date.now(), { cache: 'no-store' })
+      fetch(siteUrl('/shared/overlay/' + p.id + '/boxes.json') + '?v=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
         .then(function (d) { render(host, p, d); })
         .catch(function () {
@@ -501,4 +519,5 @@
     }
   };
 })();
+
 
