@@ -52,16 +52,16 @@
     return words.every(function (w) { return !/[ء-ي]{3,}/.test(w); });
   }
   function radHtml(x, idx) {
-    return '<span class="rad"><span class="radsym">√</span>' + (idx ? '<span class="radidx">' + idx + '</span>' : '') +
+    return '<span class="rad" dir="ltr" style="direction:ltr;unicode-bidi:isolate"><span class="radsym">√</span>' + (idx ? '<span class="radidx">' + idx + '</span>' : '') +
       '<span class="radicand">' + x + '</span></span>';
   }
   function mathText(h) {
     var s = String(h == null ? '' : h);
     /* الأس أولًا — قبل عزل الأرقام — وإلا صار الأس داخل bdo فلم يُطابق أساسه. */
     s = s.replace(/([\u0621-\u064A]{1,6}|[A-Za-z]{1,8}|[٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)\s*\^\s*\(([^()]{1,20})\)/g,
-      '<span class="mexp"><span class="mbase">$1</span><sup>$2</sup></span>');
+      '<span class="mexp" dir="ltr" style="direction:ltr;unicode-bidi:isolate"><span class="mbase">$1</span><sup>$2</sup></span>');
     s = s.replace(/([\u0621-\u064A]{1,6}|[A-Za-z]{1,8}|[٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)\s*\^\s*([٠-٩0-9A-Za-zء-ي+\-]{1,8})/g,
-      '<span class="mexp"><span class="mbase">$1</span><sup>$2</sup></span>');
+      '<span class="mexp" dir="ltr" style="direction:ltr;unicode-bidi:isolate"><span class="mbase">$1</span><sup>$2</sup></span>');
 
     /* العزل أولًا: قبل تحويل √ و^ إلى وسوم، وإلا انقسمت المتتالية وصار ترتيبها تابعًا للسياق. */
     s = ltrMath(s);
@@ -280,7 +280,7 @@
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
-    js.src = './shared/overlay.js?v=2';
+    js.src = './shared/overlay.js?v=3';
     js.onload = go;
     js.onerror = go;
     document.head.appendChild(js);
