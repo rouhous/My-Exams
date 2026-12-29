@@ -9,7 +9,7 @@
   window.MEX_ACCESS_READY = true;
 
   var CFG_URL = '/data/access.json';
-  var CFG_VER = '6ae23909';
+  var CFG_VER = 'b33c94cd';
   var CACHE_KEY = 'mex_access_cfg_v1';
   var host = location.hostname;
   var force = /[?&]gate=1/.test(location.search); /* لفحص الإغلاق محليًا */
@@ -51,12 +51,13 @@
 
   function apply(cfg) {
     if (!cfg || cfg.siteOpen === true) return;
-    if (allowed(cfg, path)) return;
-    if (allowedQuery(cfg, path, location.search)) return;
+    /* التحويلات أولًا: صف مغلق يُحوَّل إلى «المحتوى المتاح» حتى لو كان مسار التنقّل مسموحًا */
     var red = (cfg.redirects || []);
     for (var i = 0; i < red.length; i++) {
       if (same(full, red[i].from) || same(path, red[i].from)) { location.replace(red[i].to); return; }
     }
+    if (allowed(cfg, path)) return;
+    if (allowedQuery(cfg, path, location.search)) return;
     var home = cfg.home || '/available.html';
     location.replace(home + '?from=' + encodeURIComponent(full));
   }

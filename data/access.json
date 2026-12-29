@@ -1,344 +1,21 @@
 {
- "version": "2026-12-26.5",
+ "version": "2026-12-29.1",
  "siteOpen": false,
  "title": "المحتوى المتاح الآن",
- "notice": "الموقع قيد التجهيز صفًا صفًا. المفتوح للطلاب الآن: مراجعة العلوم — الصفوف ٥-٨ — الفصل الأول، ومراجعة الفيزياء — الصفوف ٩-١١ — الفصل الأول، وأوراق الوزارة السابقة — الصف الثاني عشر — الفصل الأول.",
+ "notice": "الموقع مفتوح الآن للصف الثاني عشر فقط — كل المواد: أوراق الوزارة السابقة تفاعلية مع نموذج الإجابة، مرتبة بترتيب جدول الامتحانات. بقية الصفوف مغلقة مؤقتًا وتعود قريبًا.",
  "home": "/available",
  "open": [
-  {
-   "grade": 6,
-   "subject": "العلوم",
-   "term": 1,
-   "title": "مراجعة العلوم — الصف السادس — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g6-science.html",
-   "img": "/review/g6-science-cover-card.webp",
-   "tests": "/review/g6-science-interactive.html",
-   "trials": [
-    {
-     "id": "t1",
-     "title": "اختبار تجريبي ١ — هيكل الوزارة",
-     "pages": 11,
-     "pdf": "/review/g6-science-t/t1.pdf",
-     "html": "/review/g6-science-t/t1.html"
-    },
-    {
-     "id": "t2",
-     "title": "اختبار تجريبي ٢ — هيكل الوزارة",
-     "pages": 11,
-     "pdf": "/review/g6-science-t/t2.pdf",
-     "html": "/review/g6-science-t/t2.html"
-    },
-    {
-     "id": "t3",
-     "title": "اختبار تجريبي ٣ — هيكل الوزارة",
-     "pages": 11,
-     "pdf": "/review/g6-science-t/t3.pdf",
-     "html": "/review/g6-science-t/t3.html"
-    },
-    {
-     "id": "t4",
-     "title": "اختبار تجريبي ٤ — هيكل الوزارة",
-     "pages": 11,
-     "pdf": "/review/g6-science-t/t4.pdf",
-     "html": "/review/g6-science-t/t4.html"
-    }
-   ],
-   "cardReviewDesc": "ملف المراجعة و التدريب — تنزيل و تصفّح أونلاين",
-   "cover": "/review/g6-science-cover.webp",
-   "coverCap": "جاهز للتعليم — مراجعة مادة العلوم — الصف السادس",
-   "coverSub": "الفصل الدراسي الأول · الوحدات الثلاث كاملة · ٤٢ صفحة",
-   "pdf": "/review/g6-science-f1.pdf",
-   "pages": 42,
-   "pagesDir": "/review/g6-science-pages/g6-science-f1-",
-   "moe": {
-    "grade": "6",
-    "subject": "العلوم",
-    "term": "1"
-   }
-  },
-  {
-   "grade": 5,
-   "subject": "العلوم",
-   "term": 1,
-   "title": "مراجعة العلوم — الصف الخامس — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g5-science.html",
-   "img": "/review/g5-science-cover-card.webp",
-   "tests": "/review/g5-science-interactive.html",
-   "trials": [
-    {
-     "id": "t1",
-     "title": "اختبار تجريبي ١",
-     "html": "/review/g5-science-t/t1.html",
-     "pdf": "/review/g5-science-t/t1.pdf",
-     "pages": 12
-    },
-    {
-     "id": "t2",
-     "title": "اختبار تجريبي ٢",
-     "html": "/review/g5-science-t/t2.html",
-     "pdf": "/review/g5-science-t/t2.pdf",
-     "pages": 12
-    },
-    {
-     "id": "t3",
-     "title": "اختبار تجريبي ٣",
-     "html": "/review/g5-science-t/t3.html",
-     "pdf": "/review/g5-science-t/t3.pdf",
-     "pages": 12
-    },
-    {
-     "id": "t4",
-     "title": "اختبار تجريبي ٤",
-     "html": "/review/g5-science-t/t4.html",
-     "pdf": "/review/g5-science-t/t4.pdf",
-     "pages": 12
-    }
-   ],
-   "cardReviewDesc": "ملف المراجعة و التدريب — تصفّح أونلاين و تنزيل PDF",
-   "cover": "/review/g5-science-cover.webp",
-   "coverCap": "جاهز للتعليم — مراجعة مادة العلوم — الصف الخامس",
-   "coverSub": "الفصل الدراسي الأول · غلاف و فهرس و مراجعة و أربعة اختبارات · ٦٩ صفحة",
-   "pdf": "/review/g5-science-f1.pdf",
-   "pages": 69,
-   "pagesDir": "/review/g5-science-pages/g5-science-f1-",
-   "moe": {
-    "grade": "5",
-    "subject": "العلوم",
-    "term": "1"
-   }
-  },
-  {
-   "grade": 8,
-   "subject": "العلوم",
-   "term": 1,
-   "title": "مراجعة العلوم — الصف الثامن — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g8-science.html",
-   "img": "/review/g8-science-cover-card.webp",
-   "cover": "/review/g8-science-cover.webp",
-   "coverCap": "مراجعة العلوم — الصف الثامن — الفصل الأول",
-   "coverSub": "الفصل الدراسي الأول · الوحدات كاملة · ١٨ صفحة",
-   "pdf": "/review/g8-science-f1.pdf",
-   "pages": 18,
-   "pagesDir": "/review/g8-science-pages/g8-science-f1-",
-   "moe": {
-    "grade": "8",
-    "subject": "العلوم",
-    "term": "1"
-   },
-   "tests": null,
-   "trials": [
-    {
-     "id": "t1",
-     "title": "اختبار تجريبي ١",
-     "pages": 10,
-     "pdf": "/review/g8-science-t/t1.pdf",
-     "html": "/review/g8-science-t/t1.html"
-    }
-   ],
-   "cardReviewDesc": "ملف المراجعة و التدريب — تصفّح أونلاين و تنزيل PDF"
-  },
-  {
-   "grade": 7,
-   "subject": "العلوم",
-   "term": 1,
-   "title": "مراجعة العلوم — الصف السابع — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g7-science.html",
-   "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
-   "coverCap": "جاهز للتعليم — مراجعة العلوم — الصف السابع — الفصل الأول",
-   "coverSub": "الفصل الدراسي الأول · ٢٥ صفحة",
-   "moe": {
-    "grade": "7",
-    "subject": "العلوم",
-    "term": "1"
-   },
-   "trials": [
-    {
-     "id": "t1",
-     "title": "اختبار تجريبي ١",
-     "pages": 8,
-     "pdf": "/review/g7-science-t/t1.pdf"
-    },
-    {
-     "id": "t2",
-     "title": "اختبار تجريبي ٢",
-     "pages": 10,
-     "pdf": "/review/g7-science-t/t2.pdf"
-    },
-    {
-     "id": "t3",
-     "title": "اختبار تجريبي ٣",
-     "pages": 9,
-     "pdf": "/review/g7-science-t/t3.pdf"
-    },
-    {
-     "id": "t4",
-     "title": "اختبار تجريبي ٤",
-     "pages": 9,
-     "pdf": "/review/g7-science-t/t4.pdf"
-    }
-   ],
-   "hideMoe": true,
-   "pdf": "/review/g7-science-f1.pdf",
-   "pages": 25,
-   "pagesDir": "/review/g7-science-pages/g7-science-f1-",
-   "cover": "/review/g7-science-cover.webp",
-   "img": "/review/g7-science-cover-card.webp",
-   "full": {
-    "pdf": "/review/g7-science-full.pdf",
-    "pages": 63,
-    "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
-   }
-  },
-  {
-   "grade": 9,
-   "subject": "الفيزياء",
-   "term": 1,
-   "title": "مراجعة الفيزياء — الصف التاسع — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g9-physics.html",
-   "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
-   "coverCap": "جاهز للتعليم — مراجعة الفيزياء — الصف التاسع — الفصل الأول",
-   "coverSub": "الفصل الدراسي الأول · ٥٢ صفحة",
-   "moe": {
-    "grade": "9",
-    "subject": "الفيزياء",
-    "term": "1"
-   },
-   "trials": [
-    {
-     "id": "t1",
-     "title": "اختبار تجريبي ١",
-     "pages": 12,
-     "pdf": "/review/g9-physics-t/t1.pdf"
-    },
-    {
-     "id": "t2",
-     "title": "اختبار تجريبي ٢",
-     "pages": 12,
-     "pdf": "/review/g9-physics-t/t2.pdf"
-    },
-    {
-     "id": "t3",
-     "title": "اختبار تجريبي ٣",
-     "pages": 12,
-     "pdf": "/review/g9-physics-t/t3.pdf"
-    },
-    {
-     "id": "t4",
-     "title": "اختبار تجريبي ٤",
-     "pages": 12,
-     "pdf": "/review/g9-physics-t/t4.pdf"
-    }
-   ],
-   "hideMoe": true,
-   "pdf": "/review/g9-physics-f1.pdf",
-   "pages": 52,
-   "pagesDir": "/review/g9-physics-pages/g9-physics-f1-",
-   "cover": "/review/g9-physics-cover.webp",
-   "img": "/review/g9-physics-cover-card.webp",
-   "full": {
-    "pdf": "/review/g9-physics-full.pdf",
-    "pages": 101,
-    "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
-   }
-  },
-  {
-   "grade": 10,
-   "subject": "الفيزياء",
-   "term": 1,
-   "title": "مراجعة الفيزياء — الصف العاشر — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g10-physics.html",
-   "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
-   "coverCap": "جاهز للتعليم — مراجعة الفيزياء — الصف العاشر — الفصل الأول",
-   "coverSub": "الفصل الدراسي الأول · ١٩ صفحة",
-   "moe": {
-    "grade": "10",
-    "subject": "الفيزياء",
-    "term": "1"
-   },
-   "trials": [],
-   "hideTrials": true,
-   "pdf": "/review/g10-physics-f1.pdf",
-   "pages": 19,
-   "pagesDir": "/review/g10-physics-pages/g10-physics-f1-",
-   "cover": "/review/g10-physics-cover.webp",
-   "img": "/review/g10-physics-cover-card.webp",
-   "moeExtra": [
-    {
-     "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الأول",
-     "pdf": "/review/g10-physics-moe/p1.pdf",
-     "pages": 21
-    },
-    {
-     "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الثاني",
-     "pdf": "/review/g10-physics-moe/p2.pdf",
-     "pages": 22
-    }
-   ],
-   "full": {
-    "pdf": "/review/g10-physics-full.pdf",
-    "pages": 99,
-    "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
-   }
-  },
-  {
-   "grade": 11,
-   "subject": "الفيزياء",
-   "term": 1,
-   "title": "مراجعة الفيزياء — الصف الحادي عشر — الفصل الأول",
-   "desc": "مراجعة و تدريب، اختبارات تفاعلية، و ملف PDF للتصفح و التنزيل.",
-   "path": "/review/g11-physics.html",
-   "cardReviewDesc": "ملف المراجعة — تصفّح أونلاين و تنزيل PDF",
-   "coverCap": "جاهز للتعليم — مراجعة الفيزياء — الصف الحادي عشر — الفصل الأول",
-   "coverSub": "الفصل الدراسي الأول · ١٨ صفحة",
-   "moe": {
-    "grade": "11",
-    "subject": "الفيزياء",
-    "term": "1"
-   },
-   "trials": [],
-   "hideTrials": true,
-   "pdf": "/review/g11-physics-f1.pdf",
-   "pages": 18,
-   "pagesDir": "/review/g11-physics-pages/g11-physics-f1-",
-   "cover": "/review/g11-physics-cover.webp",
-   "img": "/review/g11-physics-cover-card.webp",
-   "moeExtra": [
-    {
-     "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الأول",
-     "pdf": "/review/g11-physics-moe/p1.pdf",
-     "pages": 13
-    },
-    {
-     "title": "وزاري ٢٠٢٤/٢٠٢٥ — الدور الثاني",
-     "pdf": "/review/g11-physics-moe/p2.pdf",
-     "pages": 12
-    }
-   ],
-   "full": {
-    "pdf": "/review/g11-physics-full.pdf",
-    "pages": 71,
-    "title": "الملف الشامل — غلاف و فهرس و مراجعة و اختبارات"
-   }
-  },
   {
    "grade": 12,
    "subject": "أوراق الوزارة",
    "term": 1,
    "title": "أوراق الوزارة السابقة — الصف الثاني عشر — الفصل الأول",
-   "desc": "أوراق وزارية تفاعلية مع نموذج الإجابة، مادة مادة، مرتبة بترتيب جدول الامتحانات.",
+   "desc": "كل المواد: أوراق وزارية تفاعلية مع نموذج الإجابة، مرتبة بترتيب جدول الامتحانات.",
    "path": "/grade?grade=12",
    "hideTrials": true
   }
  ],
  "allow": [
-  "/review/g6-science",
-  "/review/g5-science",
   "/available",
   "/shared/",
   "/data/",
@@ -347,11 +24,6 @@
   "/img/",
   "/icons/",
   "/assets/",
-  "/review/g8-science",
-  "/review/g7-science",
-  "/review/g9-physics",
-  "/review/g10-physics",
-  "/review/g11-physics",
   "/papers",
   "/papers.html",
   "/grade",
@@ -365,26 +37,6 @@
  ],
  "redirects": [
   {
-   "from": "/subject?grade=6&subject=العلوم&term=1",
-   "to": "/review/g6-science"
-  },
-  {
-   "from": "/subject.html?grade=6&subject=العلوم&term=1",
-   "to": "/review/g6-science"
-  },
-  {
-   "from": "/subject?grade=6&subject=العلوم",
-   "to": "/review/g6-science"
-  },
-  {
-   "from": "/grade?grade=6",
-   "to": "/review/g6-science"
-  },
-  {
-   "from": "/grade.html?grade=6",
-   "to": "/review/g6-science"
-  },
-  {
    "from": "/",
    "to": "/available"
   },
@@ -393,52 +45,116 @@
    "to": "/available"
   },
   {
-   "from": "/grade?grade=7",
-   "to": "/review/g7-science"
-  },
-  {
-   "from": "/grade.html?grade=7",
-   "to": "/review/g7-science"
-  },
-  {
-   "from": "/grade?grade=9",
-   "to": "/review/g9-physics"
-  },
-  {
-   "from": "/grade.html?grade=9",
-   "to": "/review/g9-physics"
-  },
-  {
-   "from": "/grade?grade=10",
-   "to": "/review/g10-physics"
-  },
-  {
-   "from": "/grade.html?grade=10",
-   "to": "/review/g10-physics"
-  },
-  {
-   "from": "/grade?grade=11",
-   "to": "/review/g11-physics"
-  },
-  {
-   "from": "/grade.html?grade=11",
-   "to": "/review/g11-physics"
-  },
-  {
    "from": "/grade?grade=5",
-   "to": "/review/g5-science"
+   "to": "/available"
   },
   {
    "from": "/grade.html?grade=5",
-   "to": "/review/g5-science"
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=5",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=5",
+   "to": "/available"
+  },
+  {
+   "from": "/grade?grade=6",
+   "to": "/available"
+  },
+  {
+   "from": "/grade.html?grade=6",
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=6",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=6",
+   "to": "/available"
+  },
+  {
+   "from": "/grade?grade=7",
+   "to": "/available"
+  },
+  {
+   "from": "/grade.html?grade=7",
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=7",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=7",
+   "to": "/available"
   },
   {
    "from": "/grade?grade=8",
-   "to": "/review/g8-science"
+   "to": "/available"
   },
   {
    "from": "/grade.html?grade=8",
-   "to": "/review/g8-science"
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=8",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=8",
+   "to": "/available"
+  },
+  {
+   "from": "/grade?grade=9",
+   "to": "/available"
+  },
+  {
+   "from": "/grade.html?grade=9",
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=9",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=9",
+   "to": "/available"
+  },
+  {
+   "from": "/grade?grade=10",
+   "to": "/available"
+  },
+  {
+   "from": "/grade.html?grade=10",
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=10",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=10",
+   "to": "/available"
+  },
+  {
+   "from": "/grade?grade=11",
+   "to": "/available"
+  },
+  {
+   "from": "/grade.html?grade=11",
+   "to": "/available"
+  },
+  {
+   "from": "/term?grade=11",
+   "to": "/available"
+  },
+  {
+   "from": "/term.html?grade=11",
+   "to": "/available"
   }
  ],
  "allowQuery": {
@@ -448,14 +164,18 @@
   ],
   "param": "paper",
   "prefix": [
-   "g6-science-",
-   "g5-science-",
-   "g8-science-",
-   "g7-science-",
-   "g9-physics-",
-   "g10-physics-",
-   "g11-physics-",
    "g12-"
   ]
+ },
+ "gradeCard": {
+  "grade": 12,
+  "title": "الصف الثاني عشر",
+  "sub": "كل المواد — أوراق وزارة سابقة تفاعلية",
+  "path": "/grade?grade=12"
+ },
+ "nextExam": {
+  "source": "/data/exams-g12-2026-2027.json",
+  "grade": 12,
+  "path": "/grade?grade=12"
  }
 }
