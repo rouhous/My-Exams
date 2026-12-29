@@ -10,6 +10,7 @@
   /* تنسيق مصغّر للرياضة: [[...]] كتلة LTR، و^ رمز أس مرتفع، والأرقام العربية كما هي. */
   function fmt(v) {
     var t = String(v == null ? '' : v);
+    t = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     t = t.replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '\u0001' + x + '\u0002'; });
     t = t.replace(/([^\s\u0001\u0002]{1,8})\^([^\s]{1,8})/g, '$1<sup>$2</sup>');
     t = t.replace(/\u0001([^\u0002]*)\u0002/g, '<bdi dir="ltr" style="unicode-bidi:isolate">$1</bdi>');
@@ -59,9 +60,12 @@
 
     (ov.pages || []).forEach(function (file, idx) {
       /* رقم الصفحة من اسم الملف (p-03.jpg ← ٣)، لا من ترتيب المصفوفة */
-      var mm = /p-(\d+)/.exec(file);
+      var mm = /p-?(\d+)/.exec(file);
       var pno = mm ? +mm[1] : idx + 1;
+      /* غلاف ثابت: ارتفاعه نسبة الصورة نفسها، فلا يحرّكه ما يُضاف بعده */
+      var frame = el('div', 'ov-frame');
       var pg = el('div', 'ov-page');
+      pg.setAttribute('style', 'aspect-ratio:' + W + '/' + H + ';');
       var img = el('img', 'ov-img');
       img.src = base + file;
       img.alt = 'صفحة ' + pno;
@@ -88,7 +92,12 @@
           pg.appendChild(btn);
         }
       });
-      wrap.appendChild(pg);
+      frame.appendChild(pg);
+      /* شرح الأسئلة يبقى خارج غلاف الصفحة: لا يغيّر ارتفاعها ولا يزحزح المستطيلات */
+      var sols = el('div', 'ov-sols');
+      sols.dataset.page = String(pno);
+      frame.appendChild(sols);
+      wrap.appendChild(frame);
       pages.push(pg);
     });
 
@@ -119,15 +128,16 @@
           var box = el('div', 'ov-sol');
           box.dataset.q = q;
           var h = el('b');
-          h.textContent = 'حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + it.o[it.a] : '') + ':';
+          h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + it.o[it.a] : '') + ':');
           box.appendChild(h);
           if (s.text) {
             var tx = el('p', 'ov-soltext');
             tx.innerHTML = fmt(s.text);
             box.appendChild(tx);
           }
-          var pg = wrap.querySelectorAll('.ov-page')[+((ov.boxes || []).filter(function (b) { return +b.q === +q; })[0] || {}).p - 1];
-          (pg || wrap).appendChild(box);
+          var bq = (ov.boxes || []).filter(function (b) { return +b.q === +q; })[0] || {};
+          var solHost = wrap.querySelector('.ov-sols[data-page="' + bq.p + '"]');
+          (solHost || wrap).appendChild(box);
         }
       });
       res.textContent = qs.length ? ('الدرجة: ' + ok + ' من ' + qs.length + ' — على نموذج الحل الوزاري') : ('أجبت عن ' + Object.keys(answers).length + ' بندًا.');
