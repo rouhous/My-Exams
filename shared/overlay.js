@@ -24,6 +24,15 @@
     return e;
   }
   function pct(v, of) { return (v / of * 100).toFixed(3) + '%'; }
+  /* حرف الخيار: الخيارات قد تكون نصوصًا أو صورًا، فلا تُطبع قيمة الخيار نفسها */
+  var LETTER = ['أ', 'ب', 'ج', 'د', 'هـ'];
+  function optLabel(it, i) {
+    if (!it || i == null) return '';
+    if (it.l) return String(it.l);
+    var o = it.o && it.o[i];
+    if (typeof o === 'string' && o.length < 40) return o;
+    return LETTER[i] || String(i + 1);
+  }
 
   /* فهرس بنود الورقة كما هي في ملفها: الترقيم والمفتاح والشرح كلها من ملف الورقة،
      لا من خريطة الطبقة. الطبقة تعطي مواضع فقط. */
@@ -59,7 +68,8 @@
     wrap.appendChild(note);
 
     (ov.pages || []).forEach(function (file, idx) {
-      /* رقم الصفحة من اسم الملف (p-03.jpg ← ٣)، لا من ترتيب المصفوفة */
+      /* رقم الصفحة من اسم الملف، لا من ترتيب المصفوفة: p-03.jpg وp03.jpg وp-3.jpg كلها تعني ٣،
+         وp-1.jpg تعني ١ (الترقيم يبدأ من ١ في boxes.json وفي أسماء الملفات معًا). */
       var mm = /p-?(\d+)/.exec(file);
       var pno = mm ? +mm[1] : idx + 1;
       /* غلاف ثابت: ارتفاعه نسبة الصورة نفسها، فلا يحرّكه ما يُضاف بعده */
@@ -128,7 +138,7 @@
           var box = el('div', 'ov-sol');
           box.dataset.q = q;
           var h = el('b');
-          h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + it.o[it.a] : '') + ':');
+          h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + optLabel(it, it.a) : '') + ':');
           box.appendChild(h);
           if (s.text) {
             var tx = el('p', 'ov-soltext');
