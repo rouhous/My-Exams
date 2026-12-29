@@ -101,7 +101,7 @@
   }
 
   /* نافذة مساعدة القانون: منبثقة فوق الصفحة، تُغلق بزر «إغلاق»، ولا تمسّ الإجابات */
-  function openLaws(nums, P) {
+  function openLaws(nums, P, crops) {
     var old = document.querySelector('.ov-laws-pop');
     if (old) old.parentNode.removeChild(old);
     var dlg = el('div', 'ov-laws-pop');
@@ -117,7 +117,21 @@
       if (!row) return;
       found++;
       var pEl = el('p', 'ov-laws-row');
-      pEl.innerHTML = '<span class="ov-laws-n">' + n + '.</span> ' + fmt(row.t || '');
+      var crop = (crops && crops[n]) || row.crop;
+      if (crop) {
+        /* القانون صورةً مقصوصة من صفحة القوانين كما هي — لا نصّ معاد كتابته */
+        var src = (P.lawsPages && P.lawsPages[crop.page]) || '';
+        var box = el('span', 'ov-laws-crop');
+        box.setAttribute('style',
+          'background-image:url(\'' + src + '\');' +
+          'aspect-ratio:' + crop.w + '/' + crop.h + ';' +
+          'background-size:' + (1241 / crop.w * 100).toFixed(2) + '% auto;' +
+          'background-position:' + (-crop.x / crop.w * 100).toFixed(2) + '% ' + (-crop.y / crop.h * 100).toFixed(2) + '%;');
+        pEl.appendChild(el('span', 'ov-laws-n')).textContent = n + '.';
+        pEl.appendChild(box);
+      } else {
+        pEl.innerHTML = '<span class="ov-laws-n">' + n + '.</span> ' + fmt(row.t || '');
+      }
       body.appendChild(pEl);
     });
     if (!found) body.textContent = 'لا يوجد نص قانون مسجّل لهذا السؤال في ملف الورقة.';
@@ -134,7 +148,15 @@
     var ov = boxesData || p.overlay, W = ov.w || 1240, H = ov.h || 1754;
     var items = itemsIndex(p);
     var base = '/shared/overlay/' + p.id + '/';
-    var answers = {}, pages = [];
+    var answers = {}, pages = [], crops = null;
+    fetch('/shared/overlay/' + p.id + '/laws-crops.json?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d) return;
+        crops = {};
+        (d.crops || d || []).forEach(function (c) { if (c && c.n) crops[c.n] = c; });
+      })
+      .catch(function () {});
     host.innerHTML = '';
 
     var wrap = el('div', 'ov-wrap');
@@ -214,7 +236,7 @@
         lb.setAttribute('aria-label', 'مساعدة بقانون السؤال ' + q);
         lb.title = 'مساعدة بقانون';
         lb.dataset.laws = it.laws.join(',');
-        lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p); });
+        lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p, crops); });
         pg.appendChild(lb);
       });
       frame.appendChild(pg);

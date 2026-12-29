@@ -47,3 +47,6 @@
 .ov-laws-row{margin:6px 0}
 .ov-laws-n{color:#0f4c55;font-weight:700}
 @media print{.ov-laws{display:none}.ov-laws-pop{display:none}}
+
+/* القانون صورةً مقصوصة من صفحة القوانين */
+.ov-laws-crop{display:block;width:100%;max-width:420px;background-repeat:no-repeat;border:0;border-radius:6px;margin:2px 0 6px}
