@@ -60,7 +60,7 @@
     /* الأس أولًا — قبل عزل الأرقام — وإلا صار الأس داخل bdo فلم يُطابق أساسه. */
     s = s.replace(/([\u0621-\u064A]{1,6}|[A-Za-z]{1,8}|[٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)\s*\^\s*\(([^()]{1,20})\)/g,
       '<span class="mexp"><span class="mbase">$1</span><sup>$2</sup></span>');
-    s = s.replace(/([\u0621-\u064A]{1,6}|[A-Za-z]{1,8}|[٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)\s*\^\s*([٠-٩0-9A-Za-zء-ي]{1,3})/g,
+    s = s.replace(/([\u0621-\u064A]{1,6}|[A-Za-z]{1,8}|[٠-٩0-9]+(?:[٬,.][٠-٩0-9]+)*)\s*\^\s*([٠-٩0-9A-Za-zء-ي+\-]{1,8})/g,
       '<span class="mexp"><span class="mbase">$1</span><sup>$2</sup></span>');
 
     /* العزل أولًا: قبل تحويل √ و^ إلى وسوم، وإلا انقسمت المتتالية وصار ترتيبها تابعًا للسياق. */
@@ -145,6 +145,30 @@
     e.preventDefault();
     lawsPopup(b.getAttribute('data-laws'));
   });
+
+
+  /* زر المساعدة لكل سؤال موسوم، أيًّا كان نوع بطاقته (اختيار/كتابي/جدول/خريطة). */
+  function addLawsButtons(P) {
+    var map = {}, n = 0;
+    (function walk(node) {
+      if (!node || typeof node !== 'object') return;
+      if (Array.isArray(node)) { node.forEach(walk); return; }
+      if (Array.isArray(node.items)) {
+        node.items.forEach(function (it) { n++; if (it && it.laws && it.laws.length) map['i' + n] = it.laws.join(','); });
+      }
+      Object.keys(node).forEach(function (k) { if (k !== 'items' && typeof node[k] === 'object') walk(node[k]); });
+    })(P.sections || []);
+    Object.keys(map).forEach(function (k) {
+      var fb = document.querySelector('[data-fb="' + k + '"]');
+      if (!fb || fb.parentNode.querySelector('.laws-help[data-laws="' + map[k] + '"]')) return;
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'laws-help';
+      b.setAttribute('data-laws', map[k]);
+      b.innerHTML = '<span aria-hidden="true">؟</span> مساعدة';
+      fb.parentNode.insertBefore(b, fb.nextSibling);
+    });
+  }
 
   var app = document.getElementById('app');
   window.PAPERS = window.PAPERS || {};
@@ -888,6 +912,7 @@
       '<p class="pnote noprint">اختبار بالشكل الوزاري: كل مفردة تحمل درجتها في الهامش، وبعض المفردات تحمل شكلًا داخلها، وبعضها إجابة كتابية. الدرجة الكلية ' + toAr(total + teacherMarks) + '.</p>';
 
     if (P.totalMarks && P.totalMarks !== total + teacherMarks) console.warn('paper total mismatch', P.totalMarks, total + teacherMarks);
+    try { addLawsButtons(P); } catch (e) {}
 
     /* ملحق كبير: الشكل العريض فقط (جدول دوري، جدول بيانات) يأخذ صفحة كاملة عند الطباعة.
        الشكل الطولي (ورقة قوانين) يبقى بمقاسه العادي، فلا يُقصّ ولا يصغر. */
