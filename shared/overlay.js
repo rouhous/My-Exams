@@ -82,7 +82,18 @@
       img.loading = idx ? 'lazy' : 'eager';
       pg.appendChild(img);
 
-      (ov.boxes || []).filter(function (b) { return +b.p === pno; }).forEach(function (b) {
+      (ov.boxes || []).filter(function (b) {
+        var bp = +b.p;
+        if (!(bp >= 1) || bp > (ov.pages || []).length) {
+          if (!window.MEX_OVERLAY_WARNED) { window.MEX_OVERLAY_WARNED = {}; }
+          if (!window.MEX_OVERLAY_WARNED[bp]) {
+            window.MEX_OVERLAY_WARNED[bp] = 1;
+            console.warn('overlay: مستطيل بصفحة خارج النطاق p=' + b.p + ' أُهمل');
+          }
+          return false;
+        }
+        return bp === pno;
+      }).forEach(function (b) {
         var css;
         var isCircle = (b.cx != null && b.cy != null && b.r);
         if (isCircle) {
@@ -179,8 +190,10 @@
   window.MEX_OVERLAY = {
     render: render,
     load: function (host, p) {
-      /* الورقة قد تحمل طبقتها كاملة داخل ملفها (p.overlay) فلا حاجة لملف خارجي */
-      if (p.overlay && p.overlay.pages && p.overlay.pages.length) { render(host, p, p.overlay); return; }
+      /* الورقة قد تحمل طبقتها كاملة داخل ملفها (p.overlay مع boxes) فلا حاجة لملف خارجي.
+         أما إذا كانت p.overlay بلا boxes فالمستطيلات في boxes.json بجانب الصور. */
+      if (p.overlay && p.overlay.pages && p.overlay.pages.length &&
+          p.overlay.boxes && p.overlay.boxes.length) { render(host, p, p.overlay); return; }
       fetch('/shared/overlay/' + p.id + '/boxes.json?v=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
         .then(function (d) { render(host, p, d); })
