@@ -267,6 +267,13 @@
     host.appendChild(wrap);
   }
 
+  /* للفحص البصري: ?lawsdemo=1 يفتح نافذة قانون أول سؤال موسوم */
+  if (/[?&]lawsdemo=1/.test(location.search)) {
+    setTimeout(function () {
+      var b = document.querySelector('.ov-laws');
+      if (b) b.click();
+    }, 900);
+  }
   /* للفحص البصري: ?imgdemo=1 يجيب أول سؤال ثم يُنهي الاختبار */
   if (/[?&]imgdemo=1/.test(location.search)) {
     setTimeout(function () {
