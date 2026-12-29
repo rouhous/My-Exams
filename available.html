@@ -56,7 +56,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script>
 (function(){
-  var cfgUrl='./data/access.json?v=b33c94cd-12-25.1';
+  var cfgUrl='./data/access.json?v=390e89d5-12-25.1';
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   /* بطاقة الصف الثاني عشر + بطاقة الاختبار القادم (نفس شكل rouhous.com) */
@@ -75,15 +75,17 @@
   function daysLeft(iso){var p=iso.split('-').map(Number);var t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(p[0],p[1]-1,p[2])-t)/86400000)}
   function paintTop(cfg){
     var top=document.getElementById('av-top'); if(!top) return;
-    var gc=cfg.gradeCard, ne=cfg.nextExam;
+    var list=(cfg.cards||[]).slice();
+    if(!list.length&&cfg.gradeCard) list=[cfg.gradeCard];
+    var ne=cfg.nextExam;
     var out='';
-    if(gc){
+    list.forEach(function(gc){
       out+='<a class="g-card" href="'+esc(gc.path||'/grade?grade=12')+'">'
         +'<span class="num">'+arNum(gc.grade||12)+'</span>'
         +'<span class="t"><b>'+esc(gc.title||'الصف الثاني عشر')+'</b>'
         +'<small>'+esc(gc.sub||'')+'</small></span>'
         +'<span class="go" style="margin:0">افتح ‹</span></a>';
-    }
+    });
     top.innerHTML=out;
     if(!ne||!ne.source) return;
     fetch(ne.source,{cache:'no-store'}).then(function(r){return r.json()}).then(function(T){
