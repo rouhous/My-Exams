@@ -29,7 +29,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
    "title": "Listening 1 (Items 1 – 7)",
    "instruction": "You are going to hear a conversation between Amal and a customer service agent. Listen, and shade in the bubble next to the correct option.",
    "audio": {
-    "src": "https://home.moe.gov.om/images/zawity/file/book-1794816841-6139.mp3",
+    "src": "shared/audio/past/g12-english-core-2425-s1-r2-listening.mp3",
     "label": "تسجيل الاستماع الرسمي للوزارة"
    },
    "items": [
@@ -116,7 +116,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
    "title": "Listening 2 (Items 8 – 15)",
    "instruction": "You are going to hear a talk about the history of Al Bustan Palace Hotel. Part One: For each item, write a short answer (not more than FOUR WORDS or a Number). Part Two: For each item, shade in the bubble next to the correct option.",
    "audio": {
-    "src": "https://home.moe.gov.om/images/zawity/file/book-1794816841-6139.mp3",
+    "src": "shared/audio/past/g12-english-core-2425-s1-r2-listening.mp3",
     "label": "تسجيل الاستماع الرسمي للوزارة"
    },
    "items": [

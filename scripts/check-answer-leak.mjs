@@ -64,13 +64,18 @@ function scanItem(it, idx, hard, soft, info) {
   }
   const head = (it.head || []).map((h) => norm(str(h)));
   const isTF = head.some((h) => TF_HEAD.test(h));
+  /* حين تكون الخيارات نفسها صفوف جدول (o فارغة والصفوف هي الأنماط المطبوعة)،
+     فعلامات ✓/✗ داخل الصفوف هي نصّ الخيار المطبوع في ورقة الوزارة لا إجابة مسرَّبة. */
+  const optsAllBlank = Array.isArray(it.o) && it.o.length > 0 &&
+    it.o.every((o) => !norm(str(o)));
+  const rowsAreOptions = optsAllBlank && Array.isArray(it.rows) && it.rows.length > 0;
   (it.rows || []).forEach((row, ri) => {
     (row || []).forEach((cell, ci) => {
       const t = str(cell);
       if (!t.trim() || ci === 0) return;
       const where = 'row' + (ri + 1) + 'c' + (ci + 1);
       if (isTF) hard.push({ n, kind: 'خلية إجابة غير فارغة في جدول صواب/خطأ', where, text: t.slice(0, 40) });
-      else if (TICKS.test(t) && norm(t).length <= 4) hard.push({ n, kind: 'علامة ✓/✗ في خلية جدول', where, text: t.slice(0, 40) });
+      else if (!rowsAreOptions && TICKS.test(t) && norm(t).length <= 4) hard.push({ n, kind: 'علامة ✓/✗ في خلية جدول', where, text: t.slice(0, 40) });
     });
   });
   const opts = it.o || [];

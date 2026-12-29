@@ -29,7 +29,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
    "title": "Listening 1 (Items 1 – 7)",
    "instruction": "You are going to hear a conversation between Nabeel and Farah. Listen, and shade in the bubble next to the correct option.",
    "audio": {
-    "src": "https://home.moe.gov.om/images/zawity/file/book-1794816727-5276.mp3",
+    "src": "shared/audio/past/g12-english-core-2425-s1-r1-listening.mp3",
     "label": "تسجيل الاستماع الرسمي للوزارة"
    },
    "items": [
@@ -116,7 +116,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
    "title": "Listening 2 (Items 8 – 15)",
    "instruction": "You are going to hear a talk about Angela Hernandez. Part One: For each item, write a short answer (not more than FOUR WORDS or a NUMBER). Part Two: For each item, shade in the bubble next to the correct option.",
    "audio": {
-    "src": "https://home.moe.gov.om/images/zawity/file/book-1794816727-5276.mp3",
+    "src": "shared/audio/past/g12-english-core-2425-s1-r1-listening.mp3",
     "label": "تسجيل الاستماع الرسمي للوزارة"
    },
    "items": [
