@@ -337,12 +337,30 @@
     function keyFigHtml(it) {
       return (it && it.keyFig) ? '<li class="kfigli"><img class="kfig" src="./' + esc(it.keyFig) + '" alt=""></li>' : '';
     }
+    /* شرح الحل: يظهر مع نموذج الإجابة بعد أن يحلّ الطالب ويضغط «صحّح».
+       حقول الورقة: sol = خطوات الحل بالترتيب، wo = سبب خطأ كل بديل بترتيب الخيارات (الفهرس الصحيح يُترك فارغًا). */
+    function solHtml(it, key) {
+      if (!it || (!(it.sol && it.sol.length) && !(it.wo && it.wo.length))) return '';
+      var h = '<div class="sol" data-sol="' + key + '"><h5>شرح الحل</h5>';
+      if (it.sol && it.sol.length) {
+        h += '<ol class="ssteps">' + it.sol.map(function (x) { return '<li>' + richText(x) + '</li>'; }).join('') + '</ol>';
+      }
+      var wrong = '';
+      if (it.wo && it.wo.length) {
+        it.wo.forEach(function (x, i) {
+          if (x == null || x === '') return;
+          wrong += '<li><span class="mp">' + esc(letterAt(P, i)) + '.</span><span class="mt">' + richText(x) + '</span></li>';
+        });
+      }
+      if (wrong) h += '<p class="swh">لماذا البدائل الأخرى خطأ:</p><ul class="swhy">' + wrong + '</ul>';
+      return h + '</div>';
+    }
     function modelHtml(key, m, pts, rec, it) {
       if (!pts || !pts.length) return '';
       pts.forEach(function (p, idx) { rec.points.push({ key: key + '.p' + idx, m: p.m }); });
       return '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>' + keyFigHtml(it) + pointLis(pts, key) +
         (it && it.cap != null ? '<li class="note capnote">بحد أقصى ' + toAr(it.cap) + ' ' + markWord(it.cap, true) + ': تُقبل جميع النقاط أعلاه وتُحتسب ' + toAr(it.cap) + ' فقط، كما في نموذج الوزارة.</li>' : '') +
-        '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
+        '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + solHtml(it, key) + '</div>';
     }
     function modelHtmlParts(key, m, parts, it) {
       var h = '<div class="model" data-model="' + key + '"><h4><span>نموذج الإجابة</span><small>' + toAr(m) + ' ' + markWord(m) + srcTag(it) + '</small></h4><ul>' + keyFigHtml(it);
@@ -357,7 +375,7 @@
         });
       }
       walkParts(parts, key, 0);
-      h += '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul></div>';
+      h += '<li class="note">علّم النقاط التي حقّقتها في إجابتك لتُحسب درجتك.</li>' + (it && it.keyNote ? '<li class="note knote">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + solHtml(it, key) + '</div>';
       return h;
     }
 
@@ -453,7 +471,7 @@
       if (it.a != null && it.o && it.o[it.a] != null) {
         var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
         var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(optText(it.o[x]), x)); }).join(' / ') + '</p>' : '';
-        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span>' + optFigHtml(it.o[it.a]) + '<span class="mt">' + bdi(esc(optText(it.o[it.a]))) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + accNote + '</div>';
+        out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + optionLabel(it.a) + '.</span>' + optFigHtml(it.o[it.a]) + '<span class="mt">' + bdi(esc(optText(it.o[it.a]))) + '</span></li>' + (it.keyNote ? '<li class="note">' + richText(it.keyNote) + '</li>' : '') + '</ul>' + accNote + solHtml(it, key) + '</div>';
       }
       /* بند يُصحَّح من المعلم: نعرض له ما يترجّحه المحرّر موسومًا «مرجَّح» لا «مؤكَّد»، ليعرف المعلم أن الشكّ في المسح لا في الورقة. */
       else if (it.noKey && it.likely != null && it.o && it.o[it.likely] != null) {
