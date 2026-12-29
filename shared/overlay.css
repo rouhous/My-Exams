@@ -67,4 +67,4 @@
 @media print{.ov-laws{display:none}.ov-laws-pop{display:none}}
 
 /* القانون صورةً مقصوصة من صفحة القوانين */
-.ov-laws-crop{display:block;width:100%;max-width:420px;background-repeat:no-repeat;border:0;border-radius:6px;margin:2px 0 6px}
+.ov-laws-crop{display:block;width:100%;max-width:100%;background-repeat:no-repeat;border:0;border-radius:6px;margin:6px 2px 10px}

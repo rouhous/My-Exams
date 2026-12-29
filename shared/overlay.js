@@ -144,15 +144,15 @@
         /* قصّ من صورة صفحة القوانين: الحجم نسبة، والموضع نسبة من الفرق
            (بين الصفحة والقصّة) كما يحسبه CSS لـbackground-position */
         var sz = (lawSizes && lawSizes[crop.page]) || { w: crop.pw || 1241, h: crop.ph || 1754 };
-        var PW = sz.w, PH = sz.h;
-        var px = (PW - crop.w) > 0 ? (crop.x / (PW - crop.w) * 100) : 0;
-        var py = (PH - crop.h) > 0 ? (crop.y / (PH - crop.h) * 100) : 0;
+        /* الخلفية تُحسب بالبكسل بعد التخطيط (paintCrops): نسب النسبة المئوية كانت
+           تُقرّب فتقصّ ٤–٦px من أول حرف في القصّات العريضة على الهاتف. */
         box.setAttribute('style',
           'background-image:url(\'' + src + '\');' +
           'max-width:' + crop.w + 'px;' +
-          'aspect-ratio:' + crop.w + '/' + crop.h + ';' +
-          'background-size:' + (PW / crop.w * 100).toFixed(2) + '% auto;' +
-          'background-position:' + px.toFixed(2) + '% ' + py.toFixed(2) + '%;');
+          'aspect-ratio:' + crop.w + '/' + crop.h + ';');
+        box.dataset.cx = crop.x; box.dataset.cy = crop.y;
+        box.dataset.cw = crop.w; box.dataset.ch = crop.h;
+        box.dataset.pw = sz.w; box.dataset.ph = sz.h;
         pEl.appendChild(el('span', 'ov-laws-n')).textContent = n + '.';
         pEl.appendChild(box);
       } else {
@@ -168,6 +168,20 @@
     dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
     document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { close(); document.removeEventListener('keydown', esc); } });
     document.body.appendChild(dlg);
+    /* القصّة: صورة الصفحة بمقاسها الحقيقي، مكبّرة/مصغّرة بنسبة عرض الصندوق نفسه */
+    function paintCrops() {
+      [].slice.call(card.querySelectorAll('.ov-laws-crop')).forEach(function (b) {
+        var w = b.clientWidth;
+        if (!w || !b.dataset.cw) return;
+        var k = w / (+b.dataset.cw);
+        b.style.backgroundSize = (+b.dataset.pw * k) + 'px ' + (+b.dataset.ph * k) + 'px';
+        b.style.backgroundPosition = (-(+b.dataset.cx) * k) + 'px ' + (-(+b.dataset.cy) * k) + 'px';
+        b.style.backgroundRepeat = 'no-repeat';
+      });
+    }
+    paintCrops();
+    if (window.requestAnimationFrame) requestAnimationFrame(paintCrops);
+    window.addEventListener('resize', paintCrops);
   }
 
   var LAST_ITEMS = [];   /* للفحص الآلي فقط */
@@ -190,7 +204,7 @@
       if (p.lawsPages && p.lawsPages[page]) return p.lawsPages[page];
       var want = +page;
       var file = (ov.pages || []).filter(function (f) {
-        var mm = /p(?:age)?-?(\d+)/.exec(f);
+        var mm = /(?:^|[^a-z])(?:p|page|laws)-?(\d+)/i.exec(f);
         return mm && +mm[1] === want;
       })[0];
       if (file) return base + file;
@@ -397,11 +411,16 @@
   /* للفحص البصري: ?lawsdemo=1 يفتح نافذة قانون أول سؤال موسوم */
   if (/[?&]lawsdemo=/.test(location.search)) {
     var want = (/[?&]lawsdemo=(\d+)/.exec(location.search) || [])[1];
-    setTimeout(function () {
+    /* ننتظر ظهور أزرار القوانين: بعض الأوراق تُبنى طبقتها بعد جلب boxes.json،
+       فمؤقّت ثابت كان يسبق الأزرار فلا تُفتح النافذة. */
+    var tries = 0;
+    var tick = setInterval(function () {
       var all = [].slice.call(document.querySelectorAll('.ov-laws'));
+      if (!all.length) { if (++tries > 40) clearInterval(tick); return; }
+      clearInterval(tick);
       var b = want ? all.filter(function (x) { return (',' + x.dataset.laws + ',').indexOf(',' + want + ',') > -1; })[0] : all[0];
       if (b) b.click();
-    }, 900);
+    }, 150);
   }
   /* للفحص الآلي: ?taptest=1 يقيس هدف اللمس الفعلي لأول خيار ولأول خانة كتابة */
   if (/[?&]taptest=1/.test(location.search)) {

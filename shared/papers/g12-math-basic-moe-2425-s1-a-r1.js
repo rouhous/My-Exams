@@ -3,8 +3,6 @@
    Official key pp. 19–39 of the same file. Arabic only. 28 items, 70 marks, 3 hours. */
 window.PAPERS = window.PAPERS || {};
 window.PAPERS["g12-math-basic-moe-2425-s1-a-r1"] = {
- "overlay": { "w": 1240, "h": 1754, "pages": ["p-1.jpg", "p-2.jpg", "p-3.jpg", "p-4.jpg", "p-5.jpg", "p-6.jpg", "p-7.jpg", "p-8.jpg", "p-9.jpg", "p-10.jpg", "p-11.jpg"] },
- "keepOptionOrder": true,
  "id": "g12-math-basic-moe-2425-s1-a-r1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -771,12 +769,12 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r1"] = {
   },
   {
    "n": 7,
-   "t": "إذا كان [[د(س) = هـ^س]] فإن [[د⁻¹(س) = لط س]]",
+   "t": "إذا كان [[د(س) = هـ^س]] ، فإن [[د⁻¹(س) = لط س]]",
    "page": 1
   },
   {
    "n": 8,
-   "t": "إذا كان [[ق(س) = لط س]] فإن [[ق⁻¹(س) = هـ^س]]",
+   "t": "إذا كان [[ق(س) = لط س]] ، فإن [[ق⁻¹(س) = هـ^س]]",
    "page": 1
   },
   {
@@ -854,5 +852,9 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r1"] = {
    "t": "الانحراف المعياري [[ع(س) = √(ع^٢(س))]]",
    "page": 2
   }
- ]
+ ],
+ "lawsPages": {
+  "1": "/shared/ill/g12-math-basic-moe-2425-s1-a-r1-formulas1.png",
+  "2": "/shared/ill/g12-math-basic-moe-2425-s1-a-r1-formulas2.png"
+ }
 };
