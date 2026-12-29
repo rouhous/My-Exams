@@ -41,7 +41,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 600.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -54,7 +54,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 600.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -67,7 +67,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 659.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -80,7 +80,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 659.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -93,7 +93,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 897.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -106,7 +106,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 897.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -119,7 +119,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 956.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -132,7 +132,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 956.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 1,
@@ -185,7 +185,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 1344.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 3,
@@ -198,7 +198,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 1344.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 3,
@@ -211,7 +211,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 1403.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 3,
@@ -224,7 +224,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 1403.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 4,
@@ -237,7 +237,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1104.5,
     "cy": 234.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 4,
@@ -250,7 +250,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 602.5,
     "cy": 234.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 4,
@@ -263,7 +263,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1104.5,
     "cy": 293.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 4,
@@ -276,7 +276,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 602.5,
     "cy": 293.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 4,
@@ -329,7 +329,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1104.5,
     "cy": 881.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -342,7 +342,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 602.5,
     "cy": 881.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -355,7 +355,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1104.5,
     "cy": 940.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -368,7 +368,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 602.5,
     "cy": 940.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -381,7 +381,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1104.5,
     "cy": 1358.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -394,7 +394,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 602.5,
     "cy": 1358.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -407,7 +407,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1104.5,
     "cy": 1417.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 6,
@@ -420,7 +420,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 602.5,
     "cy": 1417.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -443,7 +443,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 982.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -456,7 +456,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 982.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -469,7 +469,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 1041.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -482,7 +482,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 1041.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -495,7 +495,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 1394.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -508,7 +508,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 1394.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -521,7 +521,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 1453.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 7,
@@ -534,7 +534,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 1453.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 8,
@@ -567,7 +567,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 253.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -580,7 +580,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 253.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -593,7 +593,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 312.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -606,7 +606,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 312.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -629,7 +629,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 1363.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -642,7 +642,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 1363.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -655,7 +655,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 1422.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 9,
@@ -668,7 +668,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 1422.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 10,
@@ -711,7 +711,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 806.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -724,7 +724,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 806.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -737,7 +737,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 885.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -750,7 +750,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 885.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -763,7 +763,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 0,
     "cx": 1045.5,
     "cy": 1447.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -776,7 +776,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 1,
     "cx": 543.5,
     "cy": 1447.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -789,7 +789,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 2,
     "cx": 1045.5,
     "cy": 1506.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 11,
@@ -802,7 +802,7 @@ window.PAPERS["g12-math-basic-moe-2425-s1-a-r2"] = {
     "i": 3,
     "cx": 543.5,
     "cy": 1506.5,
-    "r": 16
+    "r": 18
    },
    {
     "p": 12,
