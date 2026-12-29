@@ -120,7 +120,7 @@
   }
 
   /* نافذة مساعدة القانون: منبثقة فوق الصفحة، تُغلق بزر «إغلاق»، ولا تمسّ الإجابات */
-  function openLaws(nums, P, crops) {
+  function openLaws(nums, P, crops, lawSrc, lawSizes) {
     var old = document.querySelector('.ov-laws-pop');
     if (old) old.parentNode.removeChild(old);
     var dlg = el('div', 'ov-laws-pop');
@@ -139,11 +139,11 @@
       var crop = (crops && crops[n]) || row.crop;
       if (crop) {
         /* القانون صورةً مقصوصة من صفحة القوانين كما هي — لا نصّ معاد كتابته */
-        var src = (P.lawsPages && P.lawsPages[crop.page]) || '';
+        var src = lawSrc ? lawSrc(crop.page) : ((P.lawsPages && P.lawsPages[crop.page]) || '');
         var box = el('span', 'ov-laws-crop');
         /* قصّ من صورة صفحة القوانين: الحجم نسبة، والموضع نسبة من الفرق
            (بين الصفحة والقصّة) كما يحسبه CSS لـbackground-position */
-        var sz = lawSizes[crop.page] || { w: crop.pw || 1241, h: crop.ph || 1754 };
+        var sz = (lawSizes && lawSizes[crop.page]) || { w: crop.pw || 1241, h: crop.ph || 1754 };
         var PW = sz.w, PH = sz.h;
         var px = (PW - crop.w) > 0 ? (crop.x / (PW - crop.w) * 100) : 0;
         var py = (PH - crop.h) > 0 ? (crop.y / (PH - crop.h) * 100) : 0;
@@ -184,12 +184,23 @@
       return it && it.laws && it.laws.length;
     });
     var lawSizes = {};
-    if (hasLaws && p.lawsPages) {
-      Object.keys(p.lawsPages).forEach(function (k) {
-        var im = new Image();
-        im.onload = function () { lawSizes[k] = { w: im.naturalWidth, h: im.naturalHeight }; };
-        im.src = p.lawsPages[k];
-      });
+    /* مصدر صورة القصّة: صفحة قوانين مستقلة إن وُجدت، وإلا صفحة الورقة نفسها
+       (صفحات القوانين في كثير من الأوراق هي صفحات الورقة الأخيرة). */
+    function lawSrc(page) {
+      if (p.lawsPages && p.lawsPages[page]) return p.lawsPages[page];
+      var want = +page;
+      var file = (ov.pages || []).filter(function (f) {
+        var mm = /p(?:age)?-?(\d+)/.exec(f);
+        return mm && +mm[1] === want;
+      })[0];
+      if (file) return base + file;
+      return '/shared/ill/' + p.id + '-laws-p' + page + '.png';
+    }
+    function loadSize(page) {
+      if (lawSizes[page]) return;
+      var im = new Image();
+      im.onload = function () { lawSizes[page] = { w: im.naturalWidth, h: im.naturalHeight }; };
+      im.src = lawSrc(page);
     }
     if (hasLaws) {
       fetch(base + 'laws-crops.json?v=' + Date.now(), { cache: 'no-store' })
@@ -197,7 +208,7 @@
         .then(function (d) {
           if (!d) return;
           crops = {};
-          (d.crops || d || []).forEach(function (c) { if (c && c.n) crops[c.n] = c; });
+          (d.crops || d || []).forEach(function (c) { if (c && c.n) { crops[c.n] = c; loadSize(c.page); } });
         })
         .catch(function () {});
     }
@@ -299,7 +310,7 @@
         lb.setAttribute('aria-label', 'مساعدة بقانون السؤال ' + q);
         lb.title = 'مساعدة بقانون';
         lb.dataset.laws = it.laws.join(',');
-        lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p, crops); });
+        lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p, crops, lawSrc, lawSizes); });
         pg.appendChild(lb);
       });
       frame.appendChild(pg);
