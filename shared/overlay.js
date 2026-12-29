@@ -23,11 +23,14 @@
     /* التعبير كتلة ذرّية باتجاه LTR: inline-block يمنع تفكيكه وإعادة ترتيب أجزائه
        داخل السطر العربي، وunicode-bidi:isolate يمنع تأثير السياق عليه. */
     function iso(x) {
+      /* الحرف العربي داخل التعبير (هـ، س، ص، لط…) كان يُعزل كوحدة RTL فيقفز إلى يمين
+         التعبير ويظهر مقلوبًا. نلفّه في bdi dir=ltr فيصير عنصرًا محايدًا داخل الكتلة. */
+      var h = sup(x).replace(/[\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
       return '<span dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap">' +
-             sup(x) + '</span>';
+             h + '</span>';
     }
     var FN = /^(لط|جا|ظا|ظت|قتا|هـ|لو|جا|حتا|قا|س|ص|ع|ن|م)$/;      /* رموز ودوال عربية */
-    var MATH = /[0-9\u0660-\u0669=\u2248\u2260\u2264\u2265<>+\u2212\u00d7\u00f7^\u221a\u2211\u220f\u222b\u222a\u2229{}()\[\]|%]/;
+    var MATH = /[0-9\u0660-\u0669=\u2248\u2260\u2264\u2265<>+\u2212\u00d7\u00f7^\u221a\u2211\u220f\u222b\u222a\u2229{}()\[\]|%\u061b\u060c]/;
 
     /* ١) كتل [[...]] تبقى معزولة كما وسَمها المؤلف */
     var blocks = [];
@@ -43,7 +46,18 @@
       var lead = /^\s/.test(raw) ? ' ' : '';
       var tail = /\s$/.test(raw) ? ' ' : '';
       var text = raw.replace(/^\s+|\s+$/g, '');
-      if (text) out.push(lead + iso(text) + tail);
+      if (text) {
+        /* تعبير يبدأ بعامل (= أو ←) هو تكملة لما قبله: نضمّ علامة الترقيم السابقة إليه
+           حتى لا يظهر سطر يبدأ بـ«=» وكأن التعبير مقلوب. */
+        var PUNCT = /^[\s\u060c\u061b:.,\u066b\u066c\u061f!?-]+$/;
+        if (/^[=+\u00d7\u00f7\u2212\u2248\u27f8\u27f9\u2190\u2192]/.test(text) &&
+            out.length && PUNCT.test(out[out.length - 1])) {
+          var prev = out.pop();
+          out.push(lead + iso(prev.trim() + ' ' + text) + tail);
+        } else {
+          out.push(lead + iso(text) + tail);
+        }
+      }
       run = []; arabStreak = 0;
     }
     for (var i = 0; i < parts.length; i++) {
@@ -343,6 +357,7 @@
       if (sub) setTimeout(function () { sub.click(); }, 400);
     }, 900);
   }
+  window.MEX_FMT = fmt;   /* لفحص اتجاه الشرح آليًا */
   window.MEX_OVERLAY = {
     render: render,
     load: function (host, p) {
