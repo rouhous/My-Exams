@@ -56,7 +56,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script>
 (function(){
-  var cfgUrl='./data/access.json?v=390e89d5-12-25.1';
+  var cfgUrl='./data/access.json?v=70514499-12-25.1';
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   /* بطاقة الصف الثاني عشر + بطاقة الاختبار القادم (نفس شكل rouhous.com) */
@@ -99,7 +99,10 @@
       var e=day[0], d=daysLeft(e.date);
       var prog=Math.max(6,Math.min(100,Math.round(100-Math.max(0,d)/45*100)));
       var subj=day.map(function(x){return x.subject}).join(' · ');
-      var card='<a class="ex-card" href="'+esc(ne.path||'/grade?grade=12')+'">'
+      /* البطاقة تفتح صفحة مادة الاختبار نفسه (صفحة البطاقتين)، لا صفحة عامة. */
+      var bySub=ne.bySubject||{};
+      var link=bySub[e.subject]||bySub[String(subj).split(' · ')[0]]||ne.path||'/grade?grade=12';
+      var card='<a class="ex-card" href="'+esc(link)+'">'
         +'<span class="lbl">الاختبار القادم — الصف الثاني عشر</span>'
         +'<b>'+esc(subj)+'</b>'
         +'<span class="when">'+esc(e.weekday||'')+' '+arDate(e.date)+' — '+whenText(d)+'</span>'
@@ -129,5 +132,6 @@
 })();
 </script>
 <script src="./shared/site-identity.js?v=c96e04db" defer></script>
+<script src="/shared/adbar.js?v=1" defer></script>
 </body>
 </html>
