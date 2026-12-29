@@ -55,3 +55,50 @@ if __name__ == '__main__':
             b['n'] = n; b['page'] = i
             res.append(b)
     print(json.dumps(res, ensure_ascii=False))
+
+# ── مطابقة الكتل بالقوانين عبر OCR ─────────────────────────────────────────────
+def ocr_text(img_path, box, tessdir):
+    import subprocess, tempfile, os
+    from PIL import Image
+    im = Image.open(img_path).crop((box['x'], box['y'], box['x'] + box['w'], box['y'] + box['h']))
+    im = im.resize((im.width * 2, im.height * 2), Image.LANCZOS)
+    tmp = tempfile.mktemp(suffix='.png')
+    im.save(tmp)
+    try:
+        out = subprocess.run(['tesseract', tmp, 'stdout', '-l', 'ara', '--tessdata-dir', tessdir],
+                             capture_output=True, text=True).stdout
+    finally:
+        os.unlink(tmp)
+    return out
+
+def norm(s):
+    import re, unicodedata
+    s = unicodedata.normalize('NFKC', s or '')
+    s = re.sub(r'\[\[|\]\]', ' ', s)
+    s = re.sub(r'[\u064B-\u0652]', '', s)          # تشكيل
+    s = re.sub(r'[^\w\u0621-\u06FF\u0660-\u0669=+×÷−^√∑/()<>.\-]', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+def similar(a, b):
+    from difflib import SequenceMatcher
+    a, b = norm(a), norm(b)
+    if not a or not b: return 0.0
+    r = SequenceMatcher(None, a, b).ratio()
+    ta, tb = set(a.split()), set(b.split())
+    j = len(ta & tb) / max(1, len(ta | tb))
+    return max(r, j)
+
+def match(blocks, laws, tessdir):
+    """يعيد {n: crop} للقوانين التي عُثر لكتلتها على مطابقة موثوقة."""
+    scored = []
+    for b in blocks:
+        txt = ocr_text(b['_file'], b, tessdir)
+        for law in laws:
+            scored.append((similar(txt, law.get('t', '')), b['n'], law['n']))
+    scored.sort(reverse=True)
+    used_b, out = set(), {}
+    for sc, bn, ln in scored:
+        if sc < 0.34: break
+        if bn in used_b or ln in out: continue
+        used_b.add(bn); out[ln] = bn
+    return out
