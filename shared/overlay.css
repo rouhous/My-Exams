@@ -45,7 +45,7 @@
 .ov-opt.is-wrong{border:3px solid #b00020;background:rgba(176,0,32,.12)}
 .ov-sol{margin:10px 0 16px;background:#f4faf6;border:1px solid #cfe6d8;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.9;color:#14432a}
 .ov-solimg{display:block;max-width:100%;height:auto;margin:8px 0;border:1px solid #dfe6e6;border-radius:8px;background:#fff}
-.ov-soltext{margin:6px 0 0;direction:ltr;text-align:right;unicode-bidi:isolate}
+.ov-soltext{margin:6px 0 0;direction:rtl;text-align:right;unicode-bidi:isolate}
 
 /* الخيار الدائري: الصح والخطأ حلقة على الدائرة المطبوعة نفسها، بلا شارة تغطيها */
 .ov-opt-round.is-right::after,.ov-opt-round.is-wrong::after{content:"";position:absolute;inset:0;transform:none;background:transparent;border-radius:50%;width:auto;height:auto;line-height:0}
