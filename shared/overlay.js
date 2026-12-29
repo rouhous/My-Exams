@@ -83,14 +83,23 @@
       pg.appendChild(img);
 
       (ov.boxes || []).filter(function (b) { return +b.p === pno; }).forEach(function (b) {
-        var css = 'left:' + pct(b.x, W) + ';top:' + pct(b.y, H) + ';width:' + pct(b.w, W) + ';height:' + pct(b.h, H) + ';';
+        var css;
+        var isCircle = (b.cx != null && b.cy != null && b.r);
+        if (isCircle) {
+          /* منطقة الضغط دائرة على الدائرة المطبوعة نفسها: لا تغطية لنص الخيار */
+          css = 'left:' + pct(b.cx, W) + ';top:' + pct(b.cy, H) +
+                ';width:' + pct(b.r * 2, W) + ';height:' + pct(b.r * 2, H) +
+                ';transform:translate(-50%,-50%);border-radius:50%;';
+        } else {
+          css = 'left:' + pct(b.x, W) + ';top:' + pct(b.y, H) + ';width:' + pct(b.w, W) + ';height:' + pct(b.h, H) + ';';
+        }
         if (b.kind === 'input') {
           var inp = el('textarea', 'ov-input', css);
           inp.setAttribute('aria-label', 'إجابة السؤال ' + (b.q || ''));
           inp.addEventListener('input', function () { answers['q' + b.q] = inp.value; });
           pg.appendChild(inp);
         } else {
-          var btn = el('button', 'ov-opt', css);
+          var btn = el('button', 'ov-opt' + (isCircle ? ' ov-opt-round' : ''), css);
           btn.type = 'button';
           btn.setAttribute('aria-label', 'خيار ' + (b.i + 1) + ' للسؤال ' + b.q);
           btn.dataset.q = b.q; btn.dataset.i = b.i;
