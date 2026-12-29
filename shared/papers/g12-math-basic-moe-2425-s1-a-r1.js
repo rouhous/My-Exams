@@ -3,7 +3,7 @@
    Official key pp. 19–39 of the same file. Arabic only. 28 items, 70 marks, 3 hours. */
 window.PAPERS = window.PAPERS || {};
 window.PAPERS["g12-math-basic-moe-2425-s1-a-r1"] = {
- "overlay": { "w": 1241, "h": 1754, "pages": ["p-1.jpg","p-2.jpg","p-3.jpg","p-4.jpg","p-5.jpg","p-6.jpg","p-7.jpg","p-8.jpg","p-9.jpg","p-10.jpg","p-11.jpg"] },
+ "overlay": { "w": 1240, "h": 1754, "pages": ["p-1.jpg", "p-2.jpg", "p-3.jpg", "p-4.jpg", "p-5.jpg", "p-6.jpg", "p-7.jpg", "p-8.jpg", "p-9.jpg", "p-10.jpg", "p-11.jpg"] },
  "keepOptionOrder": true,
  "id": "g12-math-basic-moe-2425-s1-a-r1",
  "grade": 12,

@@ -70,7 +70,7 @@
     (ov.pages || []).forEach(function (file, idx) {
       /* رقم الصفحة من اسم الملف، لا من ترتيب المصفوفة: p-03.jpg وp03.jpg وp-3.jpg كلها تعني ٣،
          وp-1.jpg تعني ١ (الترقيم يبدأ من ١ في boxes.json وفي أسماء الملفات معًا). */
-      var mm = /p-?(\d+)/.exec(file);
+      var mm = /p(?:age)?-?(\d+)/.exec(file);
       var pno = mm ? +mm[1] : idx + 1;
       /* غلاف ثابت: ارتفاعه نسبة الصورة نفسها، فلا يحرّكه ما يُضاف بعده */
       var frame = el('div', 'ov-frame');
@@ -179,6 +179,8 @@
   window.MEX_OVERLAY = {
     render: render,
     load: function (host, p) {
+      /* الورقة قد تحمل طبقتها كاملة داخل ملفها (p.overlay) فلا حاجة لملف خارجي */
+      if (p.overlay && p.overlay.pages && p.overlay.pages.length) { render(host, p, p.overlay); return; }
       fetch('/shared/overlay/' + p.id + '/boxes.json?v=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
         .then(function (d) { render(host, p, d); })
