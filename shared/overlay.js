@@ -22,10 +22,25 @@
     }
     /* التعبير كتلة ذرّية باتجاه LTR: inline-block يمنع تفكيكه وإعادة ترتيب أجزائه
        داخل السطر العربي، وunicode-bidi:isolate يمنع تأثير السياق عليه. */
+    /* الجذر: √ و∛ تُرسم كبنية جذر — علامة، وفوقية فوق المُجذَّر نفسه، ودليل صغير للجذر
+       التكعيبي. البنية تُبنى قبل عزل الحروف فتبقى داخل الكتلة LTR ولا ينقلب ترتيبها. */
+    function radHtml(x, idx) {
+      return '<span class="rad"><span class="radsym">√</span>' +
+             (idx ? '<span class="radidx">' + idx + '</span>' : '') +
+             '<span class="radicand">' + x + '</span></span>';
+    }
+    function rad(s) {
+      return s
+        .replace(/\u221B\s*\(([^()]{1,40})\)/g, function (m, x) { return radHtml(x, '\u0663'); })
+        .replace(/\u221A\s*\(([^()]{1,40})\)/g, function (m, x) { return radHtml(x, ''); })
+        .replace(/\u221B\s*([\u0660-\u06690-9]+(?:[\u066C,.][\u0660-\u06690-9]+)*)/g, function (m, x) { return radHtml(x, '\u0663'); })
+        .replace(/\u221A\s*([\u0660-\u06690-9]+(?:[\u066C,.][\u0660-\u06690-9]+)*)/g, function (m, x) { return radHtml(x, ''); })
+        .replace(/\u221A\s*([\u0621-\u06FF]{1,2})(?![\u0621-\u06FF])/g, function (m, x) { return radHtml(x, ''); });
+    }
     function iso(x) {
       /* الحرف العربي داخل التعبير (هـ، س، ص، لط…) كان يُعزل كوحدة RTL فيقفز إلى يمين
          التعبير ويظهر مقلوبًا. نلفّه في bdi dir=ltr فيصير عنصرًا محايدًا داخل الكتلة. */
-      var h = sup(x).replace(/[\u060C\u061B\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
+      var h = sup(rad(x)).replace(/[\u060C\u061B\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
       return '<span dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap">' +
              h + '</span>';
     }
@@ -519,5 +534,4 @@
     }
   };
 })();
-
 
