@@ -951,5 +951,9 @@ window.PAPERS["g12-math-adv-moe-2425-s1-r2"] = {
    "t": "المشتقة الثانية : [[د/دس (دص/دس) = د^٢ص ÷ دس^٢]]",
    "page": 2
   }
- ]
+ ],
+ "lawsPages": {
+  "1": "/shared/ill/g12-math-adv-moe-2425-s1-r1-laws-p1.png",
+  "2": "/shared/ill/g12-math-adv-moe-2425-s1-r1-laws-p2.png"
+ }
 };
