@@ -409,7 +409,7 @@
       var ok = 0, optTotal = 0, written = 0;
       /* ورقة حلولها من إعدادنا لا من نموذج الوزارة: تعلن الورقة ذلك بـ keySource:"own"
          (أو ownKey:true) فلا تدّعي أن التصحيح على نموذج الوزارة. */
-      var ownKey = (P.keySource === 'own') || (P.ownKey === true);
+      var ownKey = (p.keySource === 'own') || (p.ownKey === true);
       qs.forEach(function (q) {
         var it = items[+q] || {};
         var right = it.a, given = answers['q' + q];
