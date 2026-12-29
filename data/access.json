@@ -162,10 +162,10 @@
  "nextExam": {
   "source": "/data/exams-g12-2026-2027.json",
   "grade": 12,
-  "path": "/subject?grade=12&term=1&subject=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9",
+  "path": "/two12.html",
   "bySubject": {
-   "الرياضيات الأساسية": "/subject?grade=12&term=1&subject=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9",
-   "الرياضيات المتقدمة": "/subject?grade=12&term=1&subject=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D9%82%D8%AF%D9%85%D8%A9"
+   "الرياضيات الأساسية": "/two12.html",
+   "الرياضيات المتقدمة": "/two12.html"
   }
  },
  "cards": [
