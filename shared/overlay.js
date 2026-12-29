@@ -129,6 +129,7 @@
         var py = (PH - crop.h) > 0 ? (crop.y / (PH - crop.h) * 100) : 0;
         box.setAttribute('style',
           'background-image:url(\'' + src + '\');' +
+          'max-width:' + crop.w + 'px;' +
           'aspect-ratio:' + crop.w + '/' + crop.h + ';' +
           'background-size:' + (PW / crop.w * 100).toFixed(2) + '% auto;' +
           'background-position:' + px.toFixed(2) + '% ' + py.toFixed(2) + '%;');
