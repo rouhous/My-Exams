@@ -33,5 +33,3 @@
 .ov-opt-round.is-right::after{border:3px solid #1b7f3b}
 .ov-opt-round.is-wrong::after{border:3px solid #b00020}
 
-/* ∑ تُعرض معكوسة أفقيًا كما في الكتابة الرياضية العربية */
-.ov-mirror{display:inline-block;transform:scaleX(-1)}
