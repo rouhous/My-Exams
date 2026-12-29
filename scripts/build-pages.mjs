@@ -30,6 +30,24 @@ const URL_PREFIXES = ['shared', 'data', 'img', 'icons', 'assets', 'papers', 'rev
   'upper-grades-practice', 'grade-skills', 'grade12-skills', 'english-train', 'english-unit',
   'app-version', 'ads'];
 
+/* كل ورقة لها ملف قصاصات قوانين حتى لو كان فارغًا: الطبقة لا تطلب ملفًا غير موجود،
+   والقصاصات الحقيقية تُضاف لاحقًا فتستبدل الفارغ. */
+async function ensureLawsCrops() {
+  const ovDir = path.join(ROOT, 'shared', 'overlay');
+  if (!existsSync(ovDir)) return 0;
+  let made = 0;
+  for (const d of await readdir(ovDir)) {
+    const dir = path.join(ovDir, d);
+    try { if (!(await stat(dir)).isDirectory()) continue; } catch { continue; }
+    const f = path.join(dir, 'laws-crops.json');
+    if (!existsSync(f)) {
+      await writeFile(f, JSON.stringify({ crops: [] }, null, 0) + '\n', 'utf8');
+      made++;
+    }
+  }
+  return made;
+}
+
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const alt = URL_PREFIXES.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
 const absRef = new RegExp(`(["'\\(=,\\s])/(?!${esc(PREF)}/)(${alt})(?![\\w-])`, 'g');
@@ -160,6 +178,8 @@ await writeFile(gatePath, gate);
 }
 
 const mb = bytes / 1048576;
+  console.log('قصاصات القوانين: أُنشئ ' + (await ensureLawsCrops()) + ' ملفًا فارغًا');
+
 console.log(`dist-pages: ${files.length} ملفًا · ${mb.toFixed(0)} م.ب · ${touched} ملفًا أُعيدت كتابته · الحد ${MAX_MB} م.ب`);
 if (mb > MAX_MB) {
   console.error(`✗ الحجم ${mb.toFixed(0)} م.ب يتجاوز حدّ GitHub Pages (${MAX_MB} م.ب) — لن يُنشر.`);

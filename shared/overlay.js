@@ -175,15 +175,23 @@
     var items = itemsIndex(p);
     LAST_ITEMS = items;
     var base = '/shared/overlay/' + p.id + '/';
-    var answers = {}, pages = [], crops = null;
-    fetch('/shared/overlay/' + p.id + '/laws-crops.json?v=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) {
-        if (!d) return;
-        crops = {};
-        (d.crops || d || []).forEach(function (c) { if (c && c.n) crops[c.n] = c; });
-      })
-      .catch(function () {});
+    var answers = {}, pages = [], crops = null, taps = [];
+    /* لا نطلب ملف قصاصات القوانين إلا إذا كان في الورقة بند مسنود إلى قانون،
+       فلا تُطلق طلبات ٤٠٤ لصور القوانين في الأوراق التي لا قوانين لها. */
+    var hasLaws = Object.keys(items).some(function (k) {
+      var it = items[k];
+      return it && it.laws && it.laws.length;
+    });
+    if (hasLaws) {
+      fetch(base + 'laws-crops.json?v=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (!d) return;
+          crops = {};
+          (d.crops || d || []).forEach(function (c) { if (c && c.n) crops[c.n] = c; });
+        })
+        .catch(function () {});
+    }
     host.innerHTML = '';
 
     var wrap = el('div', 'ov-wrap');
@@ -235,23 +243,42 @@
           css = 'left:' + pct(b.x, W) + ';top:' + pct(b.y, H) + ';width:' + pct(b.w, W) + ';height:' + pct(b.h, H) + ';';
         }
         if (b.kind === 'input') {
-          var inp = el('textarea', 'ov-input', css);
+          var padIn = el('div', 'ov-inputwrap', css);
+          var inp = el('textarea', 'ov-input');
           inp.setAttribute('aria-label', 'إجابة السؤال ' + (b.q || ''));
           inp.addEventListener('input', function () { answers['q' + b.q] = inp.value; });
-          pg.appendChild(inp);
+          padIn.appendChild(inp);
+          padIn.addEventListener('click', function () { inp.focus(); });
+          pg.appendChild(padIn);
+          taps.push(padIn);
         } else {
           var btn = el('button', 'ov-opt' + (isCircle ? ' ov-opt-round' : ''), css);
           btn.type = 'button';
           btn.setAttribute('aria-label', 'خيار ' + (b.i + 1) + ' للسؤال ' + b.q);
           btn.dataset.q = b.q; btn.dataset.i = b.i;
-          btn.addEventListener('click', function () {
-            pg.querySelectorAll('.ov-opt[data-q="' + b.q + '"]').forEach(function (o) { o.classList.remove('is-on'); });
-            btn.classList.add('is-on');
-            answers['q' + b.q] = +b.i;
-          });
           pg.appendChild(btn);
+          taps.push(btn);
         }
       });
+      /* أهداف اللمس تتوسّع إلى ٤٤px فتتداخل بين الخيارات المتقاربة؛ لذلك النقرة تُحال
+         إلى الدائرة الأقرب لنقطة اللمس، فلا تختار الهامشُ الشفاف جارًا خاطئًا. */
+      pg.addEventListener('click', function (ev) {
+        var t = ev.target;
+        while (t && t !== pg && !(t.classList && t.classList.contains('ov-opt'))) t = t.parentNode;
+        if (!t || t === pg || !t.dataset || !t.dataset.q) return;
+        var q = t.dataset.q, best = null, bd = Infinity;
+        [].slice.call(pg.querySelectorAll('.ov-opt[data-q="' + q + '"]')).forEach(function (o) {
+          var r = o.getBoundingClientRect();
+          var dx = ev.clientX - (r.left + r.width / 2), dy = ev.clientY - (r.top + r.height / 2);
+          var d = dx * dx + dy * dy;
+          if (d < bd) { bd = d; best = o; }
+        });
+        if (!best) return;
+        [].slice.call(pg.querySelectorAll('.ov-opt[data-q="' + q + '"]')).forEach(function (o) { o.classList.remove('is-on'); });
+        best.classList.add('is-on');
+        answers['q' + q] = +best.dataset.i;
+      });
+
       Object.keys(anchors).forEach(function (q) {
         var it = items[+q] || {};
         if (!it.laws || !it.laws.length) return;          /* لا زر إلا لمن له قانون */
@@ -274,6 +301,22 @@
       wrap.appendChild(frame);
       pages.push(pg);
     });
+
+    /* هدف اللمس يُقاس بوحدات الشاشة لا بوحدات صورة الورقة: الصورة تُعرض بمقياس صغير
+       (عرض الهاتف ÷ ١٢٤٠) فتكون الدائرة ~٩px. نضيف هامشًا شفافًا حتى يبلغ الهدف ٤٤px. */
+    function sizeTaps() {
+      taps.forEach(function (t) {
+        var r = t.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        var s = Math.min(r.width, r.height);
+        var pad = Math.max(0, (44 - s) / 2);
+        if (pad > 26) pad = 26;          /* لا يبتلع هامش اللمس الخيار المجاور */
+        t.style.setProperty('--tap', pad.toFixed(1) + 'px');
+      });
+    }
+    sizeTaps();
+    window.addEventListener('resize', sizeTaps);
+    if (window.requestAnimationFrame) requestAnimationFrame(sizeTaps);
 
     var bar = el('div', 'ov-bar');
     var res = el('div', 'ov-res');
@@ -339,6 +382,45 @@
       var b = want ? all.filter(function (x) { return (',' + x.dataset.laws + ',').indexOf(',' + want + ',') > -1; })[0] : all[0];
       if (b) b.click();
     }, 900);
+  }
+  /* للفحص الآلي: ?taptest=1 يقيس هدف اللمس الفعلي لأول خيار ولأول خانة كتابة */
+  if (/[?&]taptest=1/.test(location.search)) {
+    setTimeout(function () {
+      function hit(el0) {
+        if (!el0) return 'none';
+        var r = el0.getBoundingClientRect();
+        var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+        function span(dx, dy) {
+          var a = 0;
+          for (var d = 1; d <= 90; d += 1) {
+            var e = document.elementFromPoint(cx + dx * d, cy + dy * d);
+            if (!e || !(e === el0 || el0.contains(e))) break;
+            a = d;
+          }
+          return a;
+        }
+        var w = span(1, 0) + span(-1, 0) + 1, h = span(0, 1) + span(0, -1) + 1;
+        return 'box=' + Math.round(r.width) + 'x' + Math.round(r.height) +
+               ' tap=' + (getComputedStyle(el0).getPropertyValue('--tap') || 'none') +
+               ' hit=' + w + 'x' + h;
+      }
+      var opt = document.querySelector('.ov-opt');
+      if (opt) {
+        var rr = opt.getBoundingClientRect();
+        window.scrollTo(0, Math.max(0, rr.top + window.pageYOffset - 300));
+      }
+      var inp = document.querySelector('.ov-inputwrap') || document.querySelector('.ov-input');
+      var o = document.createElement('pre'); o.id = 'taplog';
+      o.style.cssText = 'direction:ltr;text-align:left;font:12px monospace;white-space:pre-wrap';
+      document.body.appendChild(o);
+      setTimeout(function () {
+        var r0 = opt ? opt.getBoundingClientRect() : null;
+        var probe = r0 ? document.elementsFromPoint(r0.left + r0.width / 2, r0.top + r0.height / 2)
+          .slice(0, 3).map(function (x) { return x.tagName + '.' + (x.className || ''); }).join(' > ') : 'none';
+        o.textContent = 'OPT ' + hit(opt) + '\nPROBE ' + probe + '\nRECT ' + (r0 ? Math.round(r0.top) + ',' + Math.round(r0.left) : '') + '\nINPUT ' + hit(inp) +
+          '\nVP ' + window.innerWidth + ' CW ' + document.documentElement.clientWidth;
+      }, 600);
+    }, 1200);
   }
   /* للفحص البصري: ?imgdemo=1 يختار خيارًا (الخاطئ إن أمكن) ويكتب في أول فراغ ثم يُنهي الاختبار،
      لفحص موضع ✓/✕ وشرح المفردات الكتابية وطباعة العلامات. */
