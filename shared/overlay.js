@@ -11,9 +11,39 @@
   function fmt(v) {
     var t = String(v == null ? '' : v);
     t = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    t = t.replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '\u0001' + x + '\u0002'; });
-    t = t.replace(/([^\s\u0001\u0002]{1,8})\^([^\s]{1,8})/g, '$1<sup>$2</sup>');
-    t = t.replace(/\u0001([^\u0002]*)\u0002/g, '<bdi dir="ltr" style="unicode-bidi:isolate">$1</bdi>');
+    var D = '[\\u0660-\\u0669\\d]';
+    var OP = '[=\\u2248\\u2260\\u2264\\u2265<>+\\u2212\\u00d7\\u00f7^\\u221a\\u2211\\u222a\\u2229]';
+    function sup(x) { return x.replace(/([^\s<]{1,8})\^([^\s<]{1,8})/g, '$1<sup>$2</sup>'); }
+    function iso(x) { return '<bdi dir="ltr" style="unicode-bidi:isolate">' + x + '</bdi>'; }
+    /* ١) كتل [[...]] والأقواس {..} [..] تُستخرج أولًا فلا تمسّها القواعد التالية */
+    var blocks = [], groups = [];
+    t = t.replace(/\[\[([^\]]+)\]\]/g, function (m, x) {
+      blocks.push(x); return '\u0005' + String.fromCharCode(97 + blocks.length - 1) + '\u0006';
+    });
+    t = t.replace(/\{[^{}]*\}|\[[^\[\]]*\]/g, function (m) {
+      groups.push(m); return '\u0007' + String.fromCharCode(97 + groups.length - 1) + '\u0008';
+    });
+    /* ٢) قوة على حرف عربي: ه^٣ */
+    t = t.replace(/[\u0621-\u06FF]{1,3}\^[\u0660-\u0669\d]+/g, function (m) { return iso(sup(m)); });
+    /* ٣) سلسلة حسابية تبدأ برقم: ٠٫٦٩ = ١٫٢١ − ١٫٩ */
+    var chain = new RegExp('(' + D + '[\\u0660-\\u0669\\d\\u066b\\u066c.,]*' +
+      '(?:\\s*' + OP + '\\s*(?:' + D + '[\\u0660-\\u0669\\d\\u066b\\u066c.,]*|[^\\s<]+))*)', 'g');
+    t = t.replace(chain, function (m) {
+      if (m.indexOf('<') > -1) return m;
+      return iso(sup(m));
+    });
+    /* ٣ب) رموز رياضية منفردة لها خاصية الانعكاس (∑ ∏ ∫ √ ≤ ≥ ≠ ⊂ ⊃ ∪ ∩ − =)
+         تُعزل وحدها فلا تنقلب في السياق العربي */
+    t = t.replace(/[\u2211\u220f\u222b\u221a\u2264\u2265\u2260\u2282\u2283\u222a\u2229\u2212=]/g, function (m) {
+      return iso(m);
+    });
+    /* ٤) إعادة الأقواس ثم كتل المؤلف، معزولة */
+    t = t.replace(/\u0007([a-z])\u0008/g, function (m, ch) {
+      return iso(groups[ch.charCodeAt(0) - 97]);
+    });
+    t = t.replace(/\u0005([a-z])\u0006/g, function (m, ch) {
+      return iso(sup(blocks[ch.charCodeAt(0) - 97]));
+    });
     return t;
   }
 
