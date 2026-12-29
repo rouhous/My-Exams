@@ -97,6 +97,55 @@
     return String(html == null ? '' : html).replace(/\[\[([^\]]+)\]\]/g, function (m, x) { return '<bdi dir="ltr" style="unicode-bidi:isolate-override">' + x + '</bdi>'; });
   }
 
+
+  /* زر «مساعدة»: يظهر فقط للسؤال الموسوم بـ laws، ويفتح نافذة صغيرة بالقانون المطلوب.
+     النصوص من lawsIndex في ملف الورقة نفسها؛ وصفحة القوانين تُفتح صورةً للتكبير. */
+  function lawsBtn(it) {
+    if (!it || !it.laws || !it.laws.length) return '';
+    var n = it.laws.join(',');
+    return '<button type="button" class="laws-help" data-laws="' + esc(n) + '">' +
+      '<span aria-hidden="true">؟</span> مساعدة</button>';
+  }
+  function lawsPopup(nums) {
+    var P = window.__MEX_PAPER__ || {};
+    var idx = P.lawsIndex || [];
+    var byN = {};
+    idx.forEach(function (x) { if (x && x.n != null) byN[String(x.n)] = x; });
+    var list = String(nums).split(',').map(function (x) { return String(x).trim(); }).filter(Boolean);
+    var body = list.map(function (n) {
+      var it = byN[n];
+      if (!it) return '';
+      return '<li><b>قانون ' + toAr(it.n) + ':</b> ' + richText(String(it.t || '')) + '</li>';
+    }).join('');
+    var pages = {};
+    list.forEach(function (n) { if (byN[n] && byN[n].page) pages[byN[n].page] = 1; });
+    var pageLinks = Object.keys(pages).map(function (pg) {
+      return '<a class="laws-page" href="./' + esc(P.lawsPages && P.lawsPages[pg] ? P.lawsPages[pg] : ('shared/ill/' + (P.id || '') + '-laws-p' + pg + '.png')) +
+        '" target="_blank" rel="noopener">صفحة القوانين ' + toAr(pg) + ' ‹</a>';
+    }).join('');
+    var dlg = document.createElement('div');
+    dlg.className = 'laws-pop';
+    dlg.innerHTML = '<div class="laws-card" role="dialog" aria-modal="true">' +
+      '<button type="button" class="laws-x" aria-label="إغلاق">×</button>' +
+      '<h4>القانون المطلوب</h4><ul>' + (body || '<li>لم أجد نص القانون في الورقة.</li>') + '</ul>' +
+      (pageLinks ? '<div class="laws-links">' + pageLinks + '</div>' : '') + '</div>';
+    document.body.appendChild(dlg);
+    function close() { dlg.remove(); document.removeEventListener('keydown', esc2); }
+    function esc2(e) { if (e.key === 'Escape') close(); }
+    dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('laws-x')) close(); });
+    document.addEventListener('keydown', esc2);
+  }
+  /* للفحص البصري فقط: ?lawsdemo=1 يفتح أول نافذة قوانين تلقائيًا */
+  if (/[?&]lawsdemo=1/.test(location.search)) {
+    setTimeout(function () { var b = document.querySelector('.laws-help'); if (b) b.click(); }, 900);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.laws-help');
+    if (!b) return;
+    e.preventDefault();
+    lawsPopup(b.getAttribute('data-laws'));
+  });
+
   var app = document.getElementById('app');
   window.PAPERS = window.PAPERS || {};
   var bar = document.getElementById('bar');
@@ -117,6 +166,7 @@
   };
   sc.onload = function () {
     var P = (window.PAPERS || {})[pid];
+    window.__MEX_PAPER__ = P;
     if (!P) { fail('لم أجد هذا الاختبار: ' + pid); return; }
     /* وضع «صورة + طبقة»: الورقة الأصلية كما هي، وفوقها طبقة تفاعلية. يُستعمل فقط
        إذا كانت للورقة صفحات مصوّرة في P.overlay.pages. غير ذلك يبقى البناء النصّي كما هو. */
@@ -422,7 +472,7 @@
         var val = idx >= 0 ? idx : (1000 + i);
         out += '<label class="popt lcell" data-item="' + key + '" data-opt="' + val + '"><input type="radio" name="' + key + '" value="' + val + '"><span class="bub"></span><span class="ol">' + esc(L) + '</span></label>';
       });
-      out += '</div><div class="fb" data-fb="' + key + '"></div>';
+      out += '</div><div class="fb" data-fb="' + key + '"></div>' + lawsBtn(it);
       return out;
     }
     /* صور الخيارات في اختباراتنا التجريبية تُطبع بدوائر فارغة بلا حروف، فيتعذّر على الطالب
@@ -463,7 +513,7 @@
             '<input type="radio" name="' + key + '" value="' + oi + '"><span class="pdot"></span></label>';
         });
       }
-      out += '</div><div class="fb" data-fb="' + key + '"></div>';
+      out += '</div><div class="fb" data-fb="' + key + '"></div>' + lawsBtn(it);
       if (it.a != null && it.o && it.o[it.a] != null) {
         var lbl2 = (it.optionLabels && it.optionLabels[it.a] != null) ? it.optionLabels[it.a] : letterAt(P, it.a);
         out += '<div class="model" data-model="' + key + '"><h4><span>الإجابة الصحيحة</span><small>[' + numText(it.q, m) + ']</small></h4><ul><li><span class="mp">' + esc(lbl2) + '.</span></li></ul></div>';
@@ -493,7 +543,7 @@
         var txt = optText(t);
         out += '<label class="popt' + (optFig(t) ? ' popt-fig' : '') + '"' + (String(txt).trim() && isLatinText(txt) ? ' dir="ltr"' : '') + ' data-item="' + key + '" data-opt="' + oi + '"><input type="radio" name="' + key + '" value="' + oi + '"><span class="bub"></span>' + (isLatinText(txt) && String(txt).trim().length === 1 && String(txt).trim().toUpperCase() === String(optionLabel(oi)).trim().toUpperCase() ? '' : '<span class="ol">' + optionLabel(oi) + '.</span>') + '<span class="ofig">' + optFigHtml(t) + (txt ? under(optBody(txt, oi)) : '') + '</span></label>';
       });
-      out += '</div><div class="fb" data-fb="' + key + '"></div>';
+      out += '</div><div class="fb" data-fb="' + key + '"></div>' + lawsBtn(it);
       if (it.a != null && it.o && it.o[it.a] != null) {
         var accAlts = (it.accept || []).filter(function (x) { return x !== it.a && it.o[x] != null; });
         var accNote = accAlts.length ? '<p class="pacc">مفتاح الوزارة يذكر إجابة واحدة، وتُحتسب أيضًا: ' + accAlts.map(function (x) { return optionLabel(x) + '. ' + under(optBody(optText(it.o[x]), x)); }).join(' / ') + '</p>' : '';
