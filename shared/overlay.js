@@ -122,11 +122,16 @@
         /* القانون صورةً مقصوصة من صفحة القوانين كما هي — لا نصّ معاد كتابته */
         var src = (P.lawsPages && P.lawsPages[crop.page]) || '';
         var box = el('span', 'ov-laws-crop');
+        /* قصّ من صورة صفحة القوانين: الحجم نسبة، والموضع نسبة من الفرق
+           (بين الصفحة والقصّة) كما يحسبه CSS لـbackground-position */
+        var PW = 1241, PH = 1754;
+        var px = (PW - crop.w) > 0 ? (crop.x / (PW - crop.w) * 100) : 0;
+        var py = (PH - crop.h) > 0 ? (crop.y / (PH - crop.h) * 100) : 0;
         box.setAttribute('style',
           'background-image:url(\'' + src + '\');' +
           'aspect-ratio:' + crop.w + '/' + crop.h + ';' +
-          'background-size:' + (1241 / crop.w * 100).toFixed(2) + '% auto;' +
-          'background-position:' + (-crop.x / crop.w * 100).toFixed(2) + '% ' + (-crop.y / crop.h * 100).toFixed(2) + '%;');
+          'background-size:' + (PW / crop.w * 100).toFixed(2) + '% auto;' +
+          'background-position:' + px.toFixed(2) + '% ' + py.toFixed(2) + '%;');
         pEl.appendChild(el('span', 'ov-laws-n')).textContent = n + '.';
         pEl.appendChild(box);
       } else {
