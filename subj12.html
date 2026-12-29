@@ -56,7 +56,12 @@ h2{font-size:15px;color:#5b7271;margin:6px 4px 12px}
       var ok=(key==='basic'&&/أساسية/.test(sn))||(key==='adv'&&/متقدمة/.test(sn));
       if(!ok) return;
       var terms=L[sn]||{};
-      Object.keys(terms).forEach(function(t){ (terms[t]||[]).forEach(function(p){ rows.push(p); }); });
+      Object.keys(terms).forEach(function(t){
+        (terms[t]||[]).forEach(function(p){
+          /* الأوراق الوزارية السابقة المعتمدة فقط؛ اختباراتنا (شامل/تجريبي/وحدات) تُخفى ولا تُحذف. */
+          if (/-moe-/.test(p.i)) rows.push(p);
+        });
+      });
     });
     var box=document.getElementById('list');
     if(!rows.length){ box.innerHTML='<div class="empty">لا توجد اختبارات منشورة لهذه الشعبة بعد.</div>'; document.getElementById('cnt').textContent=''; return; }
