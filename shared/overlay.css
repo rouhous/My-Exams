@@ -16,7 +16,7 @@
 .ov-opt.is-on{border:2px solid #0f4c55;background:rgba(15,76,85,.10)}
 .ov-opt.is-right::after{content:"✓";position:absolute;inset-inline-start:-2px;inset-block-start:-2px;transform:translate(-40%,-115%);background:#1b7f3b;color:#fff;border-radius:50%;width:16px;height:16px;font-size:10px;line-height:16px;text-align:center}
 .ov-opt.is-wrong::after{content:"✕";position:absolute;inset-inline-start:-2px;inset-block-start:-2px;transform:translate(-40%,-115%);background:#b00020;color:#fff;border-radius:50%;width:16px;height:16px;font-size:10px;line-height:16px;text-align:center}
-.ov-input{position:absolute;background:rgba(255,255,255,.72);border:2px dashed rgba(15,76,85,.35);border-radius:8px;resize:none;font:inherit;padding:6px;color:#123}
+.ov-input{box-sizing:border-box;position:absolute;background:rgba(255,255,255,.72);border:2px dashed rgba(15,76,85,.35);border-radius:8px;resize:none;font:inherit;padding:6px;color:#123}
 .ov-input:focus{outline:none;border-color:#0f4c55;background:#fff}
 .ov-bar{position:sticky;bottom:0;display:flex;gap:10px;align-items:center;background:#fff;border-top:1px solid #e3e9e9;padding:10px 8px}
 .ov-submit{background:#0f4c55;color:#fff;border:0;border-radius:12px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
@@ -27,3 +27,8 @@
 .ov-sol{margin:10px 0 16px;background:#f4faf6;border:1px solid #cfe6d8;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.9;color:#14432a}
 .ov-solimg{display:block;max-width:100%;height:auto;margin:8px 0;border:1px solid #dfe6e6;border-radius:8px;background:#fff}
 .ov-soltext{margin:6px 0 0}
+
+/* الخيار الدائري: الصح والخطأ حلقة على الدائرة المطبوعة نفسها، بلا شارة تغطيها */
+.ov-opt-round.is-right::after,.ov-opt-round.is-wrong::after{content:"";position:absolute;inset:-3px;transform:none;background:transparent;border-radius:50%;width:auto;height:auto;line-height:0}
+.ov-opt-round.is-right::after{border:3px solid #1b7f3b}
+.ov-opt-round.is-wrong::after{border:3px solid #b00020}

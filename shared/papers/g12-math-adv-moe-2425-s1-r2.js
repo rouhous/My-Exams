@@ -1,5 +1,6 @@
 window.PAPERS = window.PAPERS || {};
 window.PAPERS["g12-math-adv-moe-2425-s1-r2"] = {
+ "overlay": {"w": 1241, "h": 1754, "pages": ["p-01.jpg", "p-02.jpg", "p-03.jpg", "p-04.jpg", "p-05.jpg", "p-06.jpg", "p-07.jpg", "p-08.jpg", "p-09.jpg", "p-10.jpg", "p-11.jpg", "p-12.jpg", "p-13.jpg", "p-14.jpg", "p-15.jpg", "p-16.jpg", "p-17.jpg", "p-18.jpg"], "key": {"1": 1, "2": 2, "4": 0, "8": 1, "10": 3, "12": 2, "14": 0, "18": 3, "20": 2, "23": 3, "26": 2, "27": 0}},
  "id": "g12-math-adv-moe-2425-s1-r2",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
