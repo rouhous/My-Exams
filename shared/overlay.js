@@ -18,7 +18,7 @@
     function sup(x) {
       return x
         .replace(/([^\s<^]{1,8})\^\(([^)]{1,15})\)/g, '$1<sup>($2)</sup>')
-        .replace(/([^\s<^]{1,8})\^([\u0660-\u0669\d]+|[A-Za-z]+)/g, '$1<sup>$2</sup>');
+        .replace(/([^\s<^]{1,8})\^([\u0660-\u0669\d]+|[A-Za-z]+|[\u0621-\u06FF]{1,2})/g, '$1<sup>$2</sup>');
     }
     function iso(x) { return '<bdi dir="ltr" style="unicode-bidi:isolate">' + sup(x) + '</bdi>'; }
     var FN = /^(لط|جا|ظا|ظت|قتا|هـ|لو|جا|حتا|قا|س|ص|ع|ن|م)$/;      /* رموز ودوال عربية */
@@ -213,6 +213,7 @@
         lb.textContent = '؟';
         lb.setAttribute('aria-label', 'مساعدة بقانون السؤال ' + q);
         lb.title = 'مساعدة بقانون';
+        lb.dataset.laws = it.laws.join(',');
         lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p); });
         pg.appendChild(lb);
       });
@@ -273,9 +274,11 @@
   }
 
   /* للفحص البصري: ?lawsdemo=1 يفتح نافذة قانون أول سؤال موسوم */
-  if (/[?&]lawsdemo=1/.test(location.search)) {
+  if (/[?&]lawsdemo=/.test(location.search)) {
+    var want = (/[?&]lawsdemo=(\d+)/.exec(location.search) || [])[1];
     setTimeout(function () {
-      var b = document.querySelector('.ov-laws');
+      var all = [].slice.call(document.querySelectorAll('.ov-laws'));
+      var b = want ? all.filter(function (x) { return (',' + x.dataset.laws + ',').indexOf(',' + want + ',') > -1; })[0] : all[0];
       if (b) b.click();
     }, 900);
   }

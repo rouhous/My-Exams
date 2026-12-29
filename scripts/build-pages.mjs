@@ -137,9 +137,10 @@ await writeFile(gatePath, gate);
 {
   const { createHash } = await import('node:crypto');
   const h = async (f) => createHash('md5').update(await readFile(path.join(OUT, f))).digest('hex').slice(0, 8);
-  let ojs = '', ocss = '';
+  let ojs = '', ocss = '', pjs = '';
   try { ojs = await h('shared/overlay.js'); } catch (e) {}
   try { ocss = await h('shared/overlay.css'); } catch (e) {}
+  try { pjs = await h('shared/paper.js'); } catch (e) {}
   let n = 0;
   async function walk(dir) {
     for (const e of await readdir(dir, { withFileTypes: true })) {
@@ -150,6 +151,7 @@ await writeFile(gatePath, gate);
       let after = before;
       if (ojs) after = after.replace(/(shared\/overlay\.js\?v=)[0-9a-zA-Z]+/g, `$1${ojs}`);
       if (ocss) after = after.replace(/(shared\/overlay\.css\?v=)[0-9a-zA-Z]+/g, `$1${ocss}`);
+      if (pjs) after = after.replace(/(shared\/paper\.js\?v=)[0-9a-zA-Z]+/g, `$1${pjs}`);
       if (after !== before) { await writeFile(p, after); n++; }
     }
   }
