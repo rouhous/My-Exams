@@ -21,7 +21,7 @@
 
     /* ١) كتل [[...]] تبقى معزولة كما وسَمها المؤلف */
     var blocks = [];
-    t = t.replace(/\[\[([^\]]+)\]/g, function (m, x) {
+    t = t.replace(/\[\[([^\]]+)\]\]/g, function (m, x) {
       blocks.push(x); return '\u0005' + String.fromCharCode(97 + blocks.length - 1) + '\u0006';
     });
     /* ٢) تقسيم إلى كلمات مع فواصلها، ثم تجميع امتداد رياضي متجاور */
