@@ -15,6 +15,8 @@ export function checkPaperFiles({ quiet = false, dir = DIR } = {}) {
     const isJs = f.endsWith('.js');
     /* الأشكال والملاحظات في المجلد ليست أوراقًا: لا تُحسب مخالفة. */
     if (!isJs) continue;
+    /* ملفات مولَّدة تعيش في المجلد وليست أوراقًا (فهرس القائمة والبيان) */
+    if (/^(papers-list|papers-manifest)\.js$/.test(f) || /-(list|manifest)\.js$/.test(f)) continue;
     if (/^\d+-/.test(stem)) { bad.push({ file: f, why: 'بادئة رقم (رفع من واجهة GitHub)' }); continue; }
     if (/\s/.test(stem)) { bad.push({ file: f, why: 'مسافة في الاسم' }); continue; }
     if (/[()（）]/.test(stem)) { bad.push({ file: f, why: 'أقواس في الاسم' }); continue; }
