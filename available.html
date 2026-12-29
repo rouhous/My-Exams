@@ -48,7 +48,7 @@
 <body class="om-shell jz">
 <main class="av-wrap">
   <div class="av-head"><img src="./shared/icons/jahez-logo-round.png" alt=""><b>جاهز للاختبارات</b></div>
-  <div class="av-note" id="av-notice">جارٍ التحميل…</div>
+  <div class="av-note" id="av-notice" hidden></div>
   <div class="av-top" id="av-top"></div>
   <h2 class="av-h" id="av-title">المحتوى المتاح الآن</h2>
   <div class="av-list" id="av-list"><div class="av-empty">جارٍ التحميل…</div></div>
@@ -56,7 +56,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script>
 (function(){
-  var cfgUrl='./data/access.json?v=70514499-12-25.1';
+  var cfgUrl='./data/access.json?v=7fb3db0c-12-25.1';
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   /* بطاقة الصف الثاني عشر + بطاقة الاختبار القادم (نفس شكل rouhous.com) */
@@ -114,9 +114,11 @@
   }
   fetch(cfgUrl,{cache:'no-store'}).then(function(r){return r.json()}).then(function(cfg){
     paintTop(cfg);
-    if(cfg.notice) document.getElementById('av-notice').textContent=cfg.notice;
+    var nt=document.getElementById('av-notice');
+    if(nt){ if(cfg.notice){ nt.textContent=cfg.notice; } else { nt.hidden=true; } }
     if(cfg.title) document.getElementById('av-title').textContent=cfg.title;
     var items=cfg.open||[], list=document.getElementById('av-list');
+    if(!items.length){ var h=document.getElementById('av-title'); if(h) h.hidden=true; if(list) list.hidden=true; return; }
     if(!items.length){list.innerHTML='<div class="av-empty">لا يوجد محتوى مفتوح الآن.</div>';return}
     list.innerHTML=items.map(function(it){
       return '<a class="av-card" href="'+esc(it.path)+'">'
