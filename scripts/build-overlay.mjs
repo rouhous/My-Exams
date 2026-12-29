@@ -65,7 +65,8 @@ while ((m = pageRe.exec(bbox))) {
 let imgW = Math.round((W / 72) * dpi), imgH = Math.round((H / 72) * dpi);
 try {
   const info = execFileSync('file', [path.join(OUT, files[0])]).toString();
-  const dim = info.match(/(\d+)\s*x\s*(\d+)/);
+  const all = [...info.matchAll(/(\d{2,5})x(\d{2,5})/g)];
+  const dim = all[all.length - 1];   /* آخر زوج هو مقاس الصورة، والأول كثافة الطباعة */
   if (dim) { imgW = Number(dim[1]); imgH = Number(dim[2]); }
 } catch (e) {}
 
