@@ -155,9 +155,11 @@
     document.body.appendChild(dlg);
   }
 
+  var LAST_ITEMS = [];   /* للفحص الآلي فقط */
   function render(host, p, boxesData) {
     var ov = boxesData || p.overlay, W = ov.w || 1240, H = ov.h || 1754;
     var items = itemsIndex(p);
+    LAST_ITEMS = items;
     var base = '/shared/overlay/' + p.id + '/';
     var answers = {}, pages = [], crops = null;
     fetch('/shared/overlay/' + p.id + '/laws-crops.json?v=' + Date.now(), { cache: 'no-store' })
@@ -265,18 +267,24 @@
     btnEnd.type = 'button';
     btnEnd.textContent = 'أنهِ الاختبار';
     btnEnd.addEventListener('click', function () {
-      /* التصحيح من نموذج الحل الوزاري وحده: ov.key[q] = رقم الخيار الصحيح كما في النموذج. */
+      /* التصحيح من نموذج الحل الوزاري وحده: ov.key[q] = رقم الخيار الصحيح كما في النموذج.
+         الأسئلة الكتابية (input) لا تُصحَّح آليًا، لكن يُعرض لها حلّها النموذجي بعد التسليم. */
       var qs = {};
-      (ov.boxes || []).forEach(function (b) { if (b.kind === 'option' && b.q) qs[b.q] = 1; });
-      qs = Object.keys(qs);
-      var ok = 0;
+      (ov.boxes || []).forEach(function (b) {
+        if (b.q && (b.kind === 'option' || b.kind === 'input')) qs[b.q] = 1;
+      });
+      qs = Object.keys(qs).sort(function (a, b) { return a - b; });
+      var ok = 0, optTotal = 0, written = 0;
       qs.forEach(function (q) {
         var it = items[+q] || {};
         var right = it.a, given = answers['q' + q];
-        if (given === right) ok++;
+        var isOpt = it.a != null && it.o && it.o.length;
+        if (isOpt) { optTotal++; if (given === right) ok++; }
+        else if (given != null && String(given).trim() !== '') written++;
         wrap.querySelectorAll('.ov-opt[data-q="' + q + '"]').forEach(function (o) {
           var i = +o.dataset.i;
           o.classList.remove('is-right', 'is-wrong');
+          if (!isOpt) return;                       /* لا علامة على خيار بلا مفتاح */
           if (i === right) o.classList.add('is-right');
           else if (i === given) o.classList.add('is-wrong');
         });
@@ -286,7 +294,7 @@
           var box = el('div', 'ov-sol');
           box.dataset.q = q;
           var h = el('b');
-          h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + optLabel(it, it.a) : '') + ':');
+          h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + optLabel(it, it.a) : ' — إجابة كتابية') + ':');
           box.appendChild(h);
           if (s.text) {
             var tx = el('p', 'ov-soltext');
@@ -298,7 +306,10 @@
           (solHost || wrap).appendChild(box);
         }
       });
-      res.textContent = qs.length ? ('الدرجة: ' + ok + ' من ' + qs.length + ' — على نموذج الحل الوزاري') : ('أجبت عن ' + Object.keys(answers).length + ' بندًا.');
+      res.textContent = optTotal
+        ? ('الدرجة: ' + ok + ' من ' + optTotal + ' — على نموذج الحل الوزاري' +
+           (written ? ' • ' + written + ' إجابة كتابية معروضة بلا تصحيح آلي' : ''))
+        : ('أجبت عن ' + Object.keys(answers).length + ' بندًا.');
     });
     bar.appendChild(btnEnd);
     bar.appendChild(res);
@@ -315,14 +326,22 @@
       if (b) b.click();
     }, 900);
   }
-  /* للفحص البصري: ?imgdemo=1 يجيب أول سؤال ثم يُنهي الاختبار */
+  /* للفحص البصري: ?imgdemo=1 يختار خيارًا (الخاطئ إن أمكن) ويكتب في أول فراغ ثم يُنهي الاختبار،
+     لفحص موضع ✓/✕ وشرح المفردات الكتابية وطباعة العلامات. */
   if (/[?&]imgdemo=1/.test(location.search)) {
     setTimeout(function () {
-      var b = document.querySelector('.ov-opt[data-q="1"]');
-      if (b) b.click();
+      var right = (LAST_ITEMS[0] || {}).a;
+      var opts = [].slice.call(document.querySelectorAll('.ov-opt[data-q="1"]'));
+      var pick = opts.filter(function (o) { return +o.dataset.i !== right; })[0] || opts[0];
+      if (pick) pick.click();
+      var inp = document.querySelector('.ov-input');
+      if (inp) {
+        inp.value = 'إجابة تجريبية';
+        inp.dispatchEvent(new Event('input', { bubbles: true }));
+      }
       var sub = document.querySelector('.ov-submit');
-      if (sub) setTimeout(function () { sub.click(); }, 300);
-    }, 800);
+      if (sub) setTimeout(function () { sub.click(); }, 400);
+    }, 900);
   }
   window.MEX_OVERLAY = {
     render: render,
