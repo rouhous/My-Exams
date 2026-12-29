@@ -719,3 +719,8 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .lrow .lcell{border:0;background:none;padding:2px 4px;grid-template-columns:20px auto;direction:ltr}
 .lrow .lcell .bub{margin-top:3px}
 @media print{.lrow{gap:4px 14px}}
+
+/* وحدة الأس: الأساس والأسّ معًا، معزولة اتجاهيًّا، فلا ينفصل الأس عن أساسه ولا ينقلب الأساس. */
+.mexp{unicode-bidi:isolate;white-space:nowrap;display:inline-block;direction:rtl;vertical-align:baseline}
+.mexp .mbase{unicode-bidi:isolate}
+.mexp sup{font-size:.72em;vertical-align:super;line-height:0;unicode-bidi:isolate;margin-inline-end:1px}
