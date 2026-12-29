@@ -14,7 +14,12 @@
   function fmt(v) {
     var t = String(v == null ? '' : v);
     t = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    function sup(x) { return x.replace(/([^\s<]{1,8})\^([^\s<]{1,8})/g, '$1<sup>$2</sup>'); }
+    /* الأس: ^(…) أو ^رقم/حرف فقط — لا نلتقط ما بعد الرقم من عوامل أو أقواس */
+    function sup(x) {
+      return x
+        .replace(/([^\s<^]{1,8})\^\(([^)]{1,15})\)/g, '$1<sup>($2)</sup>')
+        .replace(/([^\s<^]{1,8})\^([\u0660-\u0669\d]+|[A-Za-z]+)/g, '$1<sup>$2</sup>');
+    }
     function iso(x) { return '<bdi dir="ltr" style="unicode-bidi:isolate">' + sup(x) + '</bdi>'; }
     var FN = /^(لط|جا|ظا|ظت|قتا|هـ|لو|جا|حتا|قا|س|ص|ع|ن|م)$/;      /* رموز ودوال عربية */
     var MATH = /[0-9\u0660-\u0669=\u2248\u2260\u2264\u2265<>+\u2212\u00d7\u00f7^\u221a\u2211\u220f\u222b\u222a\u2229{}()\[\]|%]/;
