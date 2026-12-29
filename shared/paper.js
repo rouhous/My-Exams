@@ -280,7 +280,7 @@
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
-    js.src = './shared/overlay.js?v=1';
+    js.src = './shared/overlay.js?v=2';
     js.onload = go;
     js.onerror = go;
     document.head.appendChild(js);
