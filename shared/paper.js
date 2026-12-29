@@ -284,7 +284,7 @@
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
-    js.src = './shared/overlay.js?v=f954a5d4';
+    js.src = './shared/overlay.js?v=0be2536f';
     js.onload = go;
     js.onerror = go;
     document.head.appendChild(js);
@@ -1017,7 +1017,12 @@
       if (!fb) return;
       var ok = acceptIdx(rec, state.c[rec.key]);
       fb.className = 'fb on ' + (ok ? 'good' : 'bad');
-      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + bdi(esc(it.o[rec.a])) + '.') + (it.e ? '<br>' + richText(it.e) : '') + (it.keyNote ? '<br>' + richText(it.keyNote) : '');
+      /* البديل الصحيح قد يكون صورة أو كائنًا {t,f}: نطبع صورته ونصّه، لا الكائن نفسه. */
+      var oa = it.o[rec.a];
+      var oaTxt = (oa && typeof oa === 'object') ? (oa.t == null ? '' : String(oa.t)) : String(oa == null ? '' : oa);
+      var oaFig = (oa && typeof oa === 'object' && oa.f) ? figPath(oa.f) : null;
+      var oaHtml = (oaFig ? '<img class="optimg" src="./' + esc(oaFig) + '" alt="">' : '') + bdi(esc(oaTxt));
+      fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + oaHtml + '.') + (it.e ? '<br>' + richText(it.e) : '') + (it.keyNote ? '<br>' + richText(it.keyNote) : '');
     }
 
     function paintMap(rec) {
