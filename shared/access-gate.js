@@ -19,7 +19,14 @@
   var full = path + location.search;
 
   function decode(s) { try { return decodeURIComponent(s); } catch (e) { return s; } }
-  function same(a, b) { return a === b || decode(a) === decode(b); }
+  function same(a, b) {
+    if (a === b || decode(a) === decode(b)) return true;
+    a = String(a).replace(/\.html(?=[?#]|$)/, '');
+    b = String(b).replace(/\.html(?=[?#]|$)/, '');
+    if (a === b) return true;
+    /* المسار بلا امتداد وبامتداد .html شيء واحد: GitHub Pages يخدم /subject و/subject.html */
+    return false;
+  }
 
   function allowed(cfg, p) {
     var list = (cfg && cfg.allow) || [];
