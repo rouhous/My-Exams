@@ -1,0 +1,117 @@
+#!/usr/bin/env node
+/* بناء نسخة GitHub Pages من الموقع: تُوضع في dist-pages/ وتُنشر على فرع gh-pages.
+   القاعدة: المشروع يُخدَم تحت /My-Exams/ ، وGitHub Pages لا يعرف الروابط النظيفة (/grade)،
+   وحدّ الموقع المنشور ١ جيجابايت — لذلك تُستثنى الأصوات (تبقى على myexams) والصفوف المغلقة.
+   الاستخدام: node scripts/build-pages.mjs [--out dist-pages] [--max-mb 1024] */
+import { cp, mkdir, rm, readFile, writeFile, readdir, stat } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(new URL('..', import.meta.url).pathname);
+const PREF = '/My-Exams';
+const args = process.argv.slice(2);
+const outArg = args.indexOf('--out');
+const OUT = path.resolve(ROOT, outArg > -1 ? args[outArg + 1] : 'dist-pages');
+const maxArg = args.indexOf('--max-mb');
+const MAX_MB = maxArg > -1 ? Number(args[maxArg + 1]) : 1024;
+
+const SKIP = ['.git', 'node_modules', 'dist-pages', '.github',
+  'shared/audio', 'upper-audio', 'audio-natural',
+  'grade5', 'grade9', 'grade10', 'grade11', 'grades5-6', 'grades7-8',
+  'mixed-exams', 'targeted_units', 'revision', 'android-app', 'android-shell', 'review'];
+const SKIP_EXT = ['.zip'];
+
+const PAGE_NAMES = ['available', 'grade', 'term', 'subject', 'paper', 'papers', 'exams', 'train',
+  'past-exams', 'review', 'index'];
+const URL_PREFIXES = ['shared', 'data', 'img', 'icons', 'assets', 'papers', 'review', 'grade', 'term',
+  'subject', 'paper', 'exams', 'train', 'available', 'past-exams', 'manifest', 'favicon', 'index',
+  'counter', 'results', 'mistakes', 'summaries', 'interactive', 'lesson', 'unit', 'practice',
+  'english', 'cards', 'tree', 'ztest', 'analytics', 'privacy', 'draft-paper', 'papers-list',
+  'upper-grades-practice', 'grade-skills', 'grade12-skills', 'english-train', 'english-unit',
+  'app-version', 'ads'];
+
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const alt = URL_PREFIXES.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
+const absRef = new RegExp(`(["'\\(=,\\s])/(?!${esc(PREF)}/)(${alt})(?![\\w-])`, 'g');
+const pageAlt = PAGE_NAMES.slice().sort((a, b) => b.length - a.length).map(esc).join('|');
+const cleanUrl = new RegExp(`(${esc(PREF)}/)(${pageAlt})(?=[?"'\\)\\s]|$)`, 'g');
+
+async function walk(dir, out = []) {
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    const rel = path.relative(ROOT, p).split(path.sep).join('/');
+    if (SKIP.some((s) => rel === s || rel.startsWith(s + '/'))) continue;
+    if (e.isDirectory()) await walk(p, out);
+    else if (!SKIP_EXT.includes(path.extname(e.name))) out.push(rel);
+  }
+  return out;
+}
+
+const files = await walk(ROOT);
+await rm(OUT, { recursive: true, force: true });
+await mkdir(OUT, { recursive: true });
+let bytes = 0;
+for (const rel of files) {
+  const dst = path.join(OUT, rel);
+  await mkdir(path.dirname(dst), { recursive: true });
+  await cp(path.join(ROOT, rel), dst);
+  bytes += (await stat(dst)).size;
+}
+
+/* ١) المسارات المطلقة → /My-Exams/…  ٢) الروابط النظيفة → .html */
+const textExt = new Set(['.html', '.js', '.json', '.css', '.webmanifest']);
+let touched = 0;
+async function rewrite(dir) {
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) { await rewrite(p); continue; }
+    if (!textExt.has(path.extname(e.name))) continue;
+    const before = await readFile(p, 'utf8');
+    const after = before.replace(absRef, `$1${PREF}/$2`).replace(cleanUrl, `$1$2.html`);
+    if (after !== before) { await writeFile(p, after); touched++; }
+  }
+}
+await rewrite(OUT);
+
+/* ٣) مفتاح الوصول: allow و redirects.from تُطابق المسار بعد نزع البادئة، والباقي يُبادأ */
+const cfgPath = path.join(OUT, 'data/access.json');
+const cfg = JSON.parse(await readFile(cfgPath, 'utf8'));
+const withHtml = (v) => {
+  if (typeof v !== 'string' || !v.startsWith('/')) return v;
+  const [head, tail] = [v.split('?')[0], v.includes('?') ? '?' + v.split('?').slice(1).join('?') : ''];
+  const name = head.replace(/^\/+|\/+$/g, '');
+  return (PAGE_NAMES.includes(name) ? `/${name}.html` : head) + tail;
+};
+const withPref = (v) => {
+  if (typeof v !== 'string' || !v.startsWith('/') || v.startsWith(PREF)) return v;
+  const u = withHtml(v);
+  const [head, tail] = [u.split('?')[0], u.includes('?') ? '?' + u.split('?').slice(1).join('?') : ''];
+  return PREF + head + tail;
+};
+cfg.allow = (cfg.allow || []).map((a) => (a.endsWith('/') ? a : withHtml(a)));
+cfg.redirects = (cfg.redirects || []).map((r) => ({ from: withHtml(r.from), to: withPref(r.to) }));
+cfg.home = withPref(cfg.home || '/available');
+for (const o of cfg.open || []) o.path = withPref(o.path || '');
+if (cfg.gradeCard) cfg.gradeCard.path = withPref(cfg.gradeCard.path);
+if (cfg.nextExam) {
+  cfg.nextExam.path = withPref(cfg.nextExam.path);
+  cfg.nextExam.source = withPref(cfg.nextExam.source);
+}
+await writeFile(cfgPath, JSON.stringify(cfg, null, 1));
+
+/* ٤) البوابة: تقرأ ملفها من البادئة وتنزع البادئة قبل المطابقة */
+const gatePath = path.join(OUT, 'shared/access-gate.js');
+let gate = await readFile(gatePath, 'utf8');
+gate = gate
+  .replace("var CFG_URL = '/data/access.json';", `var CFG_URL = '${PREF}/data/access.json';`)
+  .replace("var path = location.pathname.replace(/\\/+$/, '') || '/index.html';",
+    `var path = location.pathname.replace(/^\\/My-Exams(?=\\/|$)/, '').replace(/\\/+$/, '') || '/index.html';`)
+  .replace("cfg.home || '/available.html'", `cfg.home || '${PREF}/available.html'`);
+await writeFile(gatePath, gate);
+
+const mb = bytes / 1048576;
+console.log(`dist-pages: ${files.length} ملفًا · ${mb.toFixed(0)} م.ب · ${touched} ملفًا أُعيدت كتابته · الحد ${MAX_MB} م.ب`);
+if (mb > MAX_MB) {
+  console.error(`✗ الحجم ${mb.toFixed(0)} م.ب يتجاوز حدّ GitHub Pages (${MAX_MB} م.ب) — لن يُنشر.`);
+  process.exit(1);
+}
