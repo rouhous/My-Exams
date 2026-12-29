@@ -101,10 +101,15 @@
       var subj=day.map(function(x){return x.subject}).join(' · ');
       /* البطاقة تفتح صفحة مادة الاختبار نفسه (صفحة البطاقتين)، لا صفحة عامة. */
       var bySub=ne.bySubject||{};
-      var link=bySub[e.subject]||bySub[String(subj).split(' · ')[0]]||ne.path||'/grade?grade=12';
+      /* الرياضيات في الصف ١٢ فرعان في اليوم نفسه: البطاقة صفحة البطاقتين لا فرعًا واحدًا،
+         وعنوانها يجمع الفرعين. وبصمة إصدار في الرابط تمنع خدمة نسخة قديمة من الكاش. */
+      var isMath=day.some(function(x){return /الرياضيات/.test(x.subject)});
+      var link=isMath?(ne.path||'/two12.html'):(bySub[e.subject]||bySub[String(subj).split(' · ')[0]]||ne.path||'/grade?grade=12');
+      link+=(link.indexOf('?')<0?'?':'&')+'v=20261229';
+      var label=isMath?'رياضيات — أساسية ومتقدمة':subj;
       var card='<a class="ex-card" href="'+esc(link)+'">'
         +'<span class="lbl">الاختبار القادم — الصف الثاني عشر</span>'
-        +'<b>'+esc(subj)+'</b>'
+        +'<b>'+esc(label)+'</b>'
         +'<span class="when">'+esc(e.weekday||'')+' '+arDate(e.date)+' — '+whenText(d)+'</span>'
         +'<span class="meta">تبدأ '+(e.start?arNum(e.start.replace(':',':')):'')+' · مدة الاختبار '+arNum(e.duration||180)+' دقيقة</span>'
         +(String(subj).indexOf('الرياضيات')>=0?'<span class="meta">يشمل الفرعان: أساسية ومتقدمة</span>':'')
