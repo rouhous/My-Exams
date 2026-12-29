@@ -407,6 +407,9 @@
       });
       qs = Object.keys(qs).sort(function (a, b) { return a - b; });
       var ok = 0, optTotal = 0, written = 0;
+      /* ورقة حلولها من إعدادنا لا من نموذج الوزارة: تعلن الورقة ذلك بـ keySource:"own"
+         (أو ownKey:true) فلا تدّعي أن التصحيح على نموذج الوزارة. */
+      var ownKey = (P.keySource === 'own') || (P.ownKey === true);
       qs.forEach(function (q) {
         var it = items[+q] || {};
         var right = it.a, given = answers['q' + q];
@@ -447,7 +450,7 @@
         }
       });
       res.textContent = optTotal
-        ? ('الدرجة: ' + ok + ' من ' + optTotal + ' — على نموذج الحل الوزاري' +
+        ? ('الدرجة: ' + ok + ' من ' + optTotal + ' — ' + (ownKey ? 'على حلول أُعدّت لهذه الورقة' : 'على نموذج الحل الوزاري') +
            (written ? ' • ' + written + ' إجابة كتابية معروضة بلا تصحيح آلي' : ''))
         : ('أجبت عن ' + Object.keys(answers).length + ' بندًا.');
     });
