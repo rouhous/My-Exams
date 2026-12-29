@@ -40,7 +40,9 @@
     function iso(x) {
       /* إن وُجد محرّك الرياضيات (KaTeX) فهو يصفّ التعبير بنفسه: كسر فوق كسر، جذر بفوقية،
          وأس بعد أساسه — فلا يعتمد الترتيب على اتجاه النص. */
-      if (window.MEX_MATH) return window.MEX_MATH.html(x);
+      /* الكتلة تصل مُهرَّبة HTML (fmt هرّب & و< و>)، وKaTeX يقرأ &amp; علامة محاذاة فيفشل.
+         نُعيد النص الخام قبل التصفيح: الكتلة رياضة لا HTML. */
+      if (window.MEX_MATH) return window.MEX_MATH.html(String(x).replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>'));
       /* الحرف العربي داخل التعبير (هـ، س، ص، لط…) كان يُعزل كوحدة RTL فيقفز إلى يمين
          التعبير ويظهر مقلوبًا. نلفّه في bdi dir=ltr فيصير عنصرًا محايدًا داخل الكتلة. */
       var h = sup(rad(x)).replace(/[\u060C\u061B\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
