@@ -1041,7 +1041,11 @@ window.PAPERS["g12-math-basic-moe-2526-s1-r2"] = {
    "t": "الانحراف المعياري [[ع(س) = √(ع^٢(س))]]",
    "page": 2
   }
- ]
+ ],
+ "lawsPages": {
+  "1": "/shared/overlay/g12-math-basic-moe-2526-s1-r2/laws-1.jpg",
+  "2": "/shared/overlay/g12-math-basic-moe-2526-s1-r2/laws-2.jpg"
+ }
 };
 
 /* وضع «صورة + طبقة»: صفحات ورقة الوزارة الأصلية صورًا (١٢٤١×١٧٥٤ بكسل)، وفوقها مواضع
