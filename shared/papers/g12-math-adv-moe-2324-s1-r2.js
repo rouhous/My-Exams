@@ -464,3 +464,6 @@ window.PAPERS["g12-math-adv-moe-2324-s1-r2"].lawsIndex = [
   }
  ];
 window.PAPERS["g12-math-adv-moe-2324-s1-r2"].lawsPages = {"1": "/shared/ill/g12-math-adv-moe-2324-s1-r2-laws-p1.png", "2": "/shared/ill/g12-math-adv-moe-2324-s1-r2-laws-p2.png"};
+
+/* LAWS_TAGS_V1: وسوم القوانين على الأسئلة (من وكيل المحتوى) بلا مساس بشرح الأسئلة أو الطبقة */
+(function(){var P=window.PAPERS["g12-math-adv-moe-2324-s1-r2"];if(!P)return;var L={"1":[1],"5":[14],"6":[14],"8":[4],"9":[9],"10":[11],"12":[14],"13":[10],"15":[14,19],"16":[5,6],"17":[11],"19":[17],"20":[16,18],"21":[8],"23":[14],"24":[14],"25":[10],"27":[14]};var items=[];(P.sections||[]).forEach(function(s){ (s.items||[]).forEach(function(it){ items.push(it); }); });Object.keys(L).forEach(function(k){ var it=items[+k-1]; if(it && !it.laws) it.laws=L[k]; });if(!P.lawsPages) P.lawsPages={"1":"/shared/ill/g12-math-adv-moe-2324-s1-r2-laws-p1.png","2":"/shared/ill/g12-math-adv-moe-2324-s1-r2-laws-p2.png"};})();
