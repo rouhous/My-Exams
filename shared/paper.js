@@ -89,7 +89,11 @@
       });
     }).join('');
   }
-  function richText(v) { return mathText(bdi(esc(v))); }
+  function richText(v) {
+    /* محرّك الرياضيات أولًا إن كان محمّلًا، وإلا المنسّق القديم كما هو. */
+    if (window.MEX_MATH) return window.MEX_MATH.sentence(v);
+    return mathText(bdi(esc(v)));
+  }
   /* نصّ المفردة في نموذج الإجابة: وسم الصورة المضمّنة {{img:...}} يُحذف،
      لأن موضعه في الورقة صورة لا نص. */
   function noImg(v) { return String(v == null ? '' : v).replace(/\{\{img:[^}]*\}\}/g, ' ').replace(/\s+/g, ' ').trim(); }
@@ -280,7 +284,7 @@
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
-    js.src = './shared/overlay.js?v=3';
+    js.src = './shared/overlay.js?v=f954a5d4';
     js.onload = go;
     js.onerror = go;
     document.head.appendChild(js);
