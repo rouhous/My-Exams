@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="/shared/access-gate.js?v=4f308b04"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<title>الاختبارات السابقة | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<style>
+:root{--c:#0f4c55;--c2:#1f7a80;--bg:#f6f4ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#123;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+.top{background:linear-gradient(135deg,var(--c),var(--c2));color:#fff;padding:14px 16px;border-radius:0 0 18px 18px;text-align:center}
+.top b{font-size:18px;font-weight:800}
+.top a{color:#fff;text-decoration:none;font-weight:700;font-size:13px;display:inline-block;margin-top:6px;opacity:.9}
+.wrap{max-width:620px;margin:16px auto;padding:0 14px 70px}
+.sum{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #dfe6e6;border-radius:16px;padding:14px 16px;margin:0 0 16px;text-decoration:none;color:var(--c);box-shadow:0 1px 4px rgba(15,76,85,.06)}
+.sum b{font-size:16px;font-weight:800}
+.sum small{display:block;margin-top:2px;color:#5b7271;font-weight:700;font-size:12.5px}
+.p{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e6ebeb;border-radius:14px;padding:13px 14px;margin-bottom:10px;text-decoration:none;color:#123}
+.p b{flex:1;font-size:15px;font-weight:700}
+.p .m{color:#5b7271;font-weight:800;font-size:12.5px}
+.p .go{color:var(--c);font-weight:800}
+.empty{background:#fff;border:1px dashed #cfd8d8;border-radius:14px;padding:18px;text-align:center;color:#5b7271;font-weight:700}
+h2{font-size:15px;color:#5b7271;margin:6px 4px 12px}
+</style>
+</head>
+<body>
+<div class="top"><b id="ttl">الاختبارات السابقة</b><a href="./two12.html">‹ رجوع</a></div>
+<main class="wrap">
+  <a class="sum" id="sums" href="#" target="_blank" rel="noopener">
+    <span style="font-size:20px">📄</span>
+    <span style="flex:1"><b>ملخصات المادة</b><small>ملخصات ومراجعات في مكتبة البوابة</small></span>
+    <span class="go">‹</span>
+  </a>
+  <h2 id="cnt"></h2>
+  <div id="list"><div class="empty">جارٍ التحميل…</div></div>
+</main>
+<script src="./shared/papers-list.js"></script>
+<script>
+(function(){
+  var PORTAL='https://rouhous.github.io/portal/student.html?grade=12&term=1&subj=';
+  var SUBJ={'basic':{n:'رياضيات أساسية',code:'math_basic'},'adv':{n:'رياضيات متقدمة',code:'math_adv'}};
+  var key=(new URLSearchParams(location.search).get('subj')||'basic').toLowerCase();
+  var s=SUBJ[key]||SUBJ.basic;
+  document.getElementById('ttl').textContent='الاختبارات السابقة — '+s.n;
+  document.title='الاختبارات السابقة — '+s.n+' | جاهز للاختبارات';
+  document.getElementById('sums').href=PORTAL+s.code+'&type=revisions';
+  function render(){
+    var L=(window.PAPERS_LIST||{})[12]||{};
+    var subjName=Object.keys(L).filter(function(k){return k.indexOf(s.n.replace('رياضيات ',''))>=0})[0];
+    var rows=[];
+    Object.keys(L).forEach(function(sn){
+      var ok=(key==='basic'&&/أساسية/.test(sn))||(key==='adv'&&/متقدمة/.test(sn));
+      if(!ok) return;
+      var terms=L[sn]||{};
+      Object.keys(terms).forEach(function(t){ (terms[t]||[]).forEach(function(p){ rows.push(p); }); });
+    });
+    var box=document.getElementById('list');
+    if(!rows.length){ box.innerHTML='<div class="empty">لا توجد اختبارات منشورة لهذه الشعبة بعد.</div>'; document.getElementById('cnt').textContent=''; return; }
+    document.getElementById('cnt').textContent=rows.length+' اختبارًا تفاعليًا';
+    box.innerHTML=rows.map(function(p){
+      return '<a class="p" href="./paper.html?paper='+encodeURIComponent(p.i)+'"><b>'+String(p.t||p.i).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})+'</b>'+
+        '<span class="m">'+(p.m?String(p.m).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]})+' درجة':'')+'</span><span class="go">‹</span></a>';
+    }).join('');
+  }
+  if(window.PAPERS_LIST) render(); else window.addEventListener('load',render);
+})();
+</script>
+</body>
+</html>
