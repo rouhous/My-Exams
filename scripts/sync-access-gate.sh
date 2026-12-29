@@ -13,4 +13,12 @@ while IFS= read -r f; do
   sed -i "s|<script src=\"/shared/access-gate.js?v=[0-9a-f]*\"></script>|$TAG|" "$f"
 done < <(find . -name '*.html' -not -path './.git/*')
 sed -i "s|data/access.json?v=[0-9a-f]*|data/access.json?v=$CFG|" available.html
+# المواد المفتوحة لكل صف: ملف مولَّد من access.json، تستعمله صفحة الشعبتين
+node -e '
+const fs=require("fs");const c=JSON.parse(fs.readFileSync("data/access.json","utf8"));const m={};
+const pre=c.openSubjects||{};Object.keys(pre).forEach(g=>{m[g]=pre[g].slice()});(c.open||[]).forEach(o=>{if(o.grade&&o.subject){m[o.grade]=m[o.grade]||[];if(!m[o.grade].includes(o.subject))m[o.grade].push(o.subject)}});
+fs.writeFileSync("shared/open-subjects.js","/* مولَّد من data/access.json — لا يُحرَّر يدويًّا */\nwindow.MEX_OPEN_SUBJ="+JSON.stringify(m)+";\n");
+'
+GOS=$(md5sum shared/open-subjects.js | cut -c1-8)
+sed -i "s|shared/open-subjects.js?v=[0-9a-f]*|shared/open-subjects.js?v=$GOS|g" subject.html
 echo "access.json=$CFG gate=$GATE"
