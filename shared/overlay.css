@@ -8,7 +8,9 @@
 /* هامش لمس أوسع من المستطيل المرئي: الدائرة المطبوعة على الهاتف ~١٦×١١px فقط */
 .ov-opt:not(.ov-opt-round)::before{content:"";position:absolute;inset:-14px;border-radius:12px}
 /* دائرة الخيار: هدف لمس ≥٤٤px حول الدائرة المطبوعة، بلا تعبئة تغطّي الحبر */
-.ov-opt-round{min-width:44px;min-height:44px;background:transparent}
+/* الحلقة على قطر الدائرة المطبوعة فقط؛ هامش اللمس شفاف ولا يغيّر الحجم المرئي */
+.ov-opt-round{background:transparent}
+.ov-opt-round::before{content:"";position:absolute;inset:-16px;border-radius:50%}
 .ov-opt-round.is-on{border:2px solid #0f4c55;background:transparent}
 .ov-opt-round.is-right{border:3px solid #1b7f3b;background:transparent}
 .ov-opt-round.is-wrong{border:3px solid #b00020;background:transparent}
@@ -29,7 +31,7 @@
 .ov-soltext{margin:6px 0 0}
 
 /* الخيار الدائري: الصح والخطأ حلقة على الدائرة المطبوعة نفسها، بلا شارة تغطيها */
-.ov-opt-round.is-right::after,.ov-opt-round.is-wrong::after{content:"";position:absolute;inset:-3px;transform:none;background:transparent;border-radius:50%;width:auto;height:auto;line-height:0}
+.ov-opt-round.is-right::after,.ov-opt-round.is-wrong::after{content:"";position:absolute;inset:0;transform:none;background:transparent;border-radius:50%;width:auto;height:auto;line-height:0}
 .ov-opt-round.is-right::after{border:3px solid #1b7f3b}
 .ov-opt-round.is-wrong::after{border:3px solid #b00020}
 
