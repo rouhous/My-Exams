@@ -44,7 +44,8 @@
 .ov-laws-h{display:block;margin:0 0 10px;font-size:15px;color:#0f4c55}
 .ov-laws-x{position:sticky;top:0;float:left;background:#0f4c55;color:#fff;border:0;border-radius:10px;padding:6px 12px;font:inherit;cursor:pointer}
 .ov-laws-body{clear:both;font-size:14.5px;line-height:2;color:#123}
-.ov-laws-row{margin:6px 0}
+.ov-laws-row{margin:10px 0;padding-bottom:10px;border-bottom:1px solid #eef2f2}
+.ov-laws-row:last-child{border-bottom:0}
 .ov-laws-n{color:#0f4c55;font-weight:700}
 @media print{.ov-laws{display:none}.ov-laws-pop{display:none}}
 
