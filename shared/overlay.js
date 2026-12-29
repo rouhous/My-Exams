@@ -143,7 +143,8 @@
         var box = el('span', 'ov-laws-crop');
         /* قصّ من صورة صفحة القوانين: الحجم نسبة، والموضع نسبة من الفرق
            (بين الصفحة والقصّة) كما يحسبه CSS لـbackground-position */
-        var PW = 1241, PH = 1754;
+        var sz = lawSizes[crop.page] || { w: crop.pw || 1241, h: crop.ph || 1754 };
+        var PW = sz.w, PH = sz.h;
         var px = (PW - crop.w) > 0 ? (crop.x / (PW - crop.w) * 100) : 0;
         var py = (PH - crop.h) > 0 ? (crop.y / (PH - crop.h) * 100) : 0;
         box.setAttribute('style',
@@ -182,6 +183,14 @@
       var it = items[k];
       return it && it.laws && it.laws.length;
     });
+    var lawSizes = {};
+    if (hasLaws && p.lawsPages) {
+      Object.keys(p.lawsPages).forEach(function (k) {
+        var im = new Image();
+        im.onload = function () { lawSizes[k] = { w: im.naturalWidth, h: im.naturalHeight }; };
+        im.src = p.lawsPages[k];
+      });
+    }
     if (hasLaws) {
       fetch(base + 'laws-crops.json?v=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { return r.ok ? r.json() : null; })
