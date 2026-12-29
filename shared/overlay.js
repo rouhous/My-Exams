@@ -25,7 +25,7 @@
     /* الجذر: √ و∛ تُرسم كبنية جذر — علامة، وفوقية فوق المُجذَّر نفسه، ودليل صغير للجذر
        التكعيبي. البنية تُبنى قبل عزل الحروف فتبقى داخل الكتلة LTR ولا ينقلب ترتيبها. */
     function radHtml(x, idx) {
-      return '<span class="rad"><span class="radsym">√</span>' +
+      return '<span class="rad" dir="ltr" style="direction:ltr;unicode-bidi:isolate"><span class="radsym">√</span>' +
              (idx ? '<span class="radidx">' + idx + '</span>' : '') +
              '<span class="radicand">' + x + '</span></span>';
     }
@@ -422,11 +422,19 @@
         if (s && !wrap.querySelector('.ov-sol[data-q="' + q + '"]')) {
           var box = el('div', 'ov-sol');
           box.dataset.q = q;
+          box.setAttribute('dir', 'rtl');
+          box.style.direction = 'rtl';
           var h = el('b');
           h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + optLabel(it, it.a) : ' — إجابة كتابية') + ':');
           box.appendChild(h);
           if (s.text) {
             var tx = el('p', 'ov-soltext');
+            /* الاتجاه على العنصر نفسه لا على الورقة: الشرح عربي RTL دائمًا، وكل تعبير
+               داخله وحدة LTR معزولة، فلا يعتمد العرض على ورقة أنماط قد تكون قديمة. */
+            tx.setAttribute('dir', 'rtl');
+            tx.style.direction = 'rtl';
+            tx.style.textAlign = 'right';
+            tx.style.unicodeBidi = 'isolate';
             tx.innerHTML = fmt(s.text);
             box.appendChild(tx);
           }
