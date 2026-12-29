@@ -88,8 +88,13 @@ const withPref = (v) => {
   const [head, tail] = [u.split('?')[0], u.includes('?') ? '?' + u.split('?').slice(1).join('?') : ''];
   return PREF + head + tail;
 };
-cfg.allow = (cfg.allow || []).map((a) => (a.endsWith('/') ? a : withHtml(a)));
+/* قائمة السماح تبقى بلا بادئة: البوابة تنزع /My-Exams قبل المطابقة. */
+cfg.allow = (cfg.allow || []).map((a) => { const bare = String(a).replace(/^\/My-Exams/, ''); return bare.endsWith('/') ? bare : withHtml(bare); });
 cfg.redirects = (cfg.redirects || []).map((r) => ({ from: withHtml(r.from), to: withPref(r.to) }));
+/* allowQuery.paths تُقارَن بعد نزع البادئة، فتُعاد بلا بادئة. */
+if (cfg.allowQuery && Array.isArray(cfg.allowQuery.paths)) {
+  cfg.allowQuery.paths = cfg.allowQuery.paths.map((v) => String(v).replace(new RegExp('^' + PREF), ''));
+}
 cfg.home = withPref(cfg.home || '/available');
 for (const o of cfg.open || []) o.path = withPref(o.path || '');
 if (cfg.gradeCard) cfg.gradeCard.path = withPref(cfg.gradeCard.path);
@@ -102,12 +107,31 @@ await writeFile(cfgPath, JSON.stringify(cfg, null, 1));
 /* ٤) البوابة: تقرأ ملفها من البادئة وتنزع البادئة قبل المطابقة */
 const gatePath = path.join(OUT, 'shared/access-gate.js');
 let gate = await readFile(gatePath, 'utf8');
-gate = gate
-  .replace("var CFG_URL = '/data/access.json';", `var CFG_URL = '${PREF}/data/access.json';`)
-  .replace("var path = location.pathname.replace(/\\/+$/, '') || '/index.html';",
-    `var path = location.pathname.replace(/^\\/My-Exams(?=\\/|$)/, '').replace(/\\/+$/, '') || '/index.html';`)
-  .replace("cfg.home || '/available.html'", `cfg.home || '${PREF}/available.html'`);
+gate = gate.replace(/var CFG_URL = '[^']*';/, `var CFG_URL = '${PREF}/data/access.json';`);
+gate = gate.replace(/var path = location\.pathname[^;]*;/,
+  `var path = location.pathname.replace(/^\\/My-Exams(?=\\/|$)/, '').replace(/\\/+$/, '') || '/index.html';`);
+gate = gate.replace(/cfg\.home \|\| '[^']*'/, `cfg.home || '${PREF}/available.html'`);
 await writeFile(gatePath, gate);
+
+/* ٥) ختم بصمة البوابة في كل الصفحات: وسم قديم = نسخة قديمة من الملف على الـCDN */
+{
+  const { createHash } = await import('node:crypto');
+  const gateBuf = await readFile(path.join(OUT, 'shared/access-gate.js'));
+  const gv = createHash('md5').update(gateBuf).digest('hex').slice(0, 8);
+  let stamped = 0;
+  async function restamp(dir) {
+    for (const e of await readdir(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) { await restamp(p); continue; }
+      if (path.extname(e.name) !== '.html') continue;
+      const before = await readFile(p, 'utf8');
+      const after = before.replace(/(shared\/access-gate\.js\?v=)[0-9a-f]+/g, `$1${gv}`);
+      if (after !== before) { await writeFile(p, after); stamped++; }
+    }
+  }
+  await restamp(OUT);
+  console.log(`بوابة الوصول: بصمة ${gv} في ${stamped} صفحة`);
+}
 
 const mb = bytes / 1048576;
 console.log(`dist-pages: ${files.length} ملفًا · ${mb.toFixed(0)} م.ب · ${touched} ملفًا أُعيدت كتابته · الحد ${MAX_MB} م.ب`);
