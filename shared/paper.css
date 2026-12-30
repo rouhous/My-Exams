@@ -766,3 +766,6 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .solnone{margin:8px 0 0;color:#6b7d7d}
 @media(min-width:600px){.solpop{align-items:center;padding:16px}.solcard{border-radius:14px}}
 @media print{.pq-solbtn{display:none}.solpop{display:none}}
+
+/* مثل الشرح فوق الصورة: تعبير طويل يلتف على السطر بدل أن يمدّ الصفحة أفقيًا. */
+.solsteps .mex,.solt .mex,.solans .mex,.sol .ssteps .mex{display:inline!important;white-space:normal!important;max-width:100%}
