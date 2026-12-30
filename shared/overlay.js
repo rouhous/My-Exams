@@ -12,6 +12,95 @@
      نكشف التعبير تلقائيًا (أرقام أو عوامل أو دوال مثل لط/جا/ظا/هـ/لو) ونعزله
      كوحدة LTR واحدة، فيُقرأ بترتيب الورقة نفسه وتبقى محارفه كما هي. العزل عرضٌ لا إعادة كتابة. */
   function fmt(v) {
+    /* مع محرّك الرياضيات: الجملة تبقى جملة، والتعبير الرياضي كتلة واحدة (fmtMath).
+       بلا محرّك: المنسّق القديم كما هو (fmtPlain) فلا يتغيّر شيء. */
+    if (window.MEX_MATH && window.MEX_MATH.html) return fmtMath(v);
+    return fmtPlain(v);
+  }
+
+  /* ---------- تنسيق الشرح مع محرّك الرياضيات ----------
+     التقسيم القديم كان يرفع كل رمز رياضي إلى صيغة مستقلة، فتنقطع الجملة إلى قطع
+     صغيرة («بمطابقة صه [= م] سه [+] جـ نجد الميل [٤]»). هنا:
+     - [[...]] من المؤلف: تعبير مؤكد.
+     - وغيره: نلمّ الرموز المتجاورة في تعبير واحد، ولا نرفع تعبيرًا بلا عامل رياضي
+       (عدد وحده أو كلمة) فلا يصير «١٥٦» صيغة منفصلة في وسط الجملة. */
+  var MOP = /[=+×÷−^√∛≠≤≥≈<>±Σ%\/⁄*←→⇒⟵⟹]/;
+  var MPUNCT = /[.,:;،؛!?؟…]/;
+  var MSTOP = {
+    'و': 1, 'أو': 1, 'ثم': 1, 'إذ': 1, 'أي': 1, 'هو': 1, 'هي': 1, 'ما': 1, 'لا': 1, 'في': 1,
+    'من': 1, 'عن': 1, 'أن': 1, 'إن': 1, 'قد': 1, 'بل': 1, 'كل': 1, 'بعد': 1, 'قبل': 1, 'كما': 1,
+    'بين': 1, 'عند': 1, 'لكن': 1, 'غير': 1, 'دون': 1, 'على': 1, 'إلى': 1, 'هذا': 1, 'هذه': 1,
+    'ذلك': 1, 'تلك': 1, 'حيث': 1, 'مع': 1, 'إلا': 1, 'أما': 1, 'إذا': 1, 'حتى': 1, 'هنا': 1
+  };
+  var MFN = /^(لط|جا|ظا|ظت|قتا|جتا|هـ|لو|حتا|قا)$/;
+  function mBare(w) {
+    return String(w).replace(/[()[\]{}«»"]/g, '').replace(/[\u064B-\u0652]/g, '');
+  }
+  function mIsMath(w) {
+    if (!w) return false;
+    if (MOP.test(w)) return true;                                  /* فيه عامل: تعبير */
+    if (/[0-9\u0660-\u0669]/.test(w)) return true;                /* ١٥٦، ٤س، س^٢ */
+    if (/^[A-Za-z][A-Za-z0-9]*$/.test(w)) return true;             /* x، sin */
+    var b = mBare(w);
+    if (MFN.test(b)) return true;                                  /* دوال عربية */
+    if (/^[\u0621-\u064A\u0640]{1,2}$/.test(b) && !MSTOP[b]) return true;   /* س، ص، صه، جـ، دَ(س) */
+    if (/[()]/.test(w) && /^[\u0621-\u064A\u0640]{1,3}$/.test(b)) return true; /* ت(و) */
+    return false;
+  }
+  function mEsc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  /* تعبير واحد: نقطتان أو فاصلة منقوطة داخله تفصل تعبيرين («س = ٧: دَ(٧) = ٢»). */
+  function mCore(core) {
+    if (!core) return '';
+    return String(core).split(/([:؛])/).map(function (seg) {
+      if (!seg) return '';
+      if (/^[:؛]$/.test(seg)) return mEsc(seg);
+      var lead = /^\s/.test(seg) ? ' ' : '', tail = /\s$/.test(seg) ? ' ' : '';
+      var t = seg.replace(/^\s+|\s+$/g, '');
+      if (!t) return seg;
+      /* عدد بإشارة وحده («−٥») يبقى نصًّا: صيغة صغيرة في وسط الجملة تقطعها */
+      if (/^[+\u2212-][0-9\u0660-\u0669][0-9\u0660-\u0669\u066B\u066C.,]*$/.test(t)) return lead + mEsc(t) + tail;
+      return lead + (MOP.test(t) ? window.MEX_MATH.html(t) : mEsc(t)) + tail;
+    }).join('');
+  }
+  function mSpans(s) {
+    var parts = String(s).split(/(\s+)/), out = '', run = [];
+    function flush() {
+      if (!run.length) return;
+      var raw = run.join('');
+      var lead = /^\s/.test(raw) ? ' ' : '';
+      var tail = /\s$/.test(raw) ? ' ' : '';
+      var core = raw.replace(/^\s+|\s+$/g, '');
+      var pre = '', post = '', mm;
+      mm = new RegExp('^' + MPUNCT.source + '+').exec(core);
+      if (mm) { pre = mm[0]; core = core.slice(mm[0].length); }
+      mm = new RegExp(MPUNCT.source + '+$').exec(core);
+      if (mm) { post = mm[0]; core = core.slice(0, core.length - mm[0].length); }
+      out += lead + mEsc(pre) + mCore(core) + mEsc(post) + tail;
+      run = [];
+    }
+    for (var i = 0; i < parts.length; i++) {
+      var w = parts[i];
+      if (!w) continue;
+      if (/^\s+$/.test(w)) { if (run.length) run.push(w); else out += w; continue; }
+      if (mIsMath(w)) { run.push(w); continue; }
+      flush(); out += mEsc(w);
+    }
+    flush();
+    return out;
+  }
+  function fmtMath(v) {
+    var t = String(v == null ? '' : v), out = '', last = 0, m;
+    var re = /\[\[([^\]]+)\]\]/g;
+    while ((m = re.exec(t))) {
+      out += mSpans(t.slice(last, m.index));
+      out += window.MEX_MATH.html(m[1]);
+      last = m.index + m[0].length;
+    }
+    out += mSpans(t.slice(last));
+    return out;
+  }
+
+  function fmtPlain(v) {
     var t = String(v == null ? '' : v);
     t = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     /* الأس: ^(…) أو ^رقم/حرف فقط — لا نلتقط ما بعد الرقم من عوامل أو أقواس */
@@ -226,7 +315,7 @@
     var items = itemsIndex(p);
     LAST_ITEMS = items;
     var base = siteUrl('/shared/overlay/' + p.id + '/');
-    var answers = {}, pages = [], crops = null, taps = [];
+    var answers = {}, pages = [], crops = null, taps = [], solSpots = [];
     /* لا نطلب ملف قصاصات القوانين إلا إذا كان في الورقة بند مسنود إلى قانون،
        فلا تُطلق طلبات ٤٠٤ لصور القوانين في الأوراق التي لا قوانين لها. */
     var hasLaws = Object.keys(items).some(function (k) {
@@ -354,19 +443,25 @@
         answers['q' + q] = +best.dataset.i;
       });
 
+      /* عمود هامش السؤال: زر القانون (؟) ثم زر الحل (✓) بعد التصحيح.
+         الزرّان خارج نصّ الورقة وفوق الصفحة بالقياس النسبي، فلا يزحزحان سؤالًا. */
       Object.keys(anchors).forEach(function (q) {
         var it = items[+q] || {};
-        if (!it.laws || !it.laws.length) return;          /* لا زر إلا لمن له قانون */
         var an = anchors[q];
-        var lb = el('button', 'ov-laws',
+        var gut = el('div', 'ov-gutter',
           'left:' + pct(Math.min(W - 40, an.x + 16), W) + ';top:' + pct(Math.max(4, an.y - 6), H) + ';');
-        lb.type = 'button';
-        lb.textContent = '؟';
-        lb.setAttribute('aria-label', 'مساعدة بقانون السؤال ' + q);
-        lb.title = 'مساعدة بقانون';
-        lb.dataset.laws = it.laws.join(',');
-        lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p, crops, lawSrc, lawSizes); });
-        pg.appendChild(lb);
+        if (it.laws && it.laws.length) {
+          var lb = el('button', 'ov-laws');
+          lb.type = 'button';
+          lb.textContent = '؟';
+          lb.setAttribute('aria-label', 'مساعدة بقانون السؤال ' + q);
+          lb.title = 'مساعدة بقانون';
+          lb.dataset.laws = it.laws.join(',');
+          lb.addEventListener('click', function (ev) { ev.preventDefault(); openLaws(it.laws, p, crops, lawSrc, lawSizes); });
+          gut.appendChild(lb);
+        }
+        pg.appendChild(gut);
+        solSpots.push({ gut: gut, q: q, it: it });
       });
       frame.appendChild(pg);
       /* شرح الأسئلة يبقى خارج غلاف الصفحة: لا يغيّر ارتفاعها ولا يزحزح المستطيلات */
@@ -448,6 +543,26 @@
           var solHost = wrap.querySelector('.ov-sols[data-page="' + bq.p + '"]');
           (solHost || wrap).appendChild(box);
         }
+      });
+      /* زر ✓ بجانب كل سؤال: يظهر بعد التصحيح فقط، ويفتح حلّ السؤال المخزّن في الورقة. */
+      solSpots.forEach(function (sp) {
+        var it = sp.it || {};
+        var has = (it.sol && it.sol.length) || it.e || (it.points && it.points.length);
+        if (!has || !sp.gut || sp.gut.querySelector('.ov-solbtn')) return;
+        var b = el('button', 'ov-solbtn');
+        b.type = 'button';
+        b.textContent = '✓';
+        b.title = 'شرح الحل';
+        b.setAttribute('aria-label', 'حل السؤال ' + sp.q);
+        b.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          if (window.MEX_SOLPANEL) window.MEX_SOLPANEL.open({ n: +sp.q, it: it, rich: fmt });
+          else {
+            var box = wrap.querySelector('.ov-sol[data-q="' + sp.q + '"]');
+            if (box) box.scrollIntoView({ block: 'center' });
+          }
+        });
+        sp.gut.appendChild(b);
       });
       res.textContent = optTotal
         ? ('الدرجة: ' + ok + ' من ' + optTotal + ' — ' + (ownKey ? 'على حلول أُعدّت لهذه الورقة' : 'على نموذج الحل الوزاري') +

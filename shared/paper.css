@@ -738,3 +738,31 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 .laws-links{margin-top:10px;display:flex;gap:10px;flex-wrap:wrap}
 .laws-page{color:#0f4c55;font-weight:800;font-size:13.5px}
 @media print{.laws-help,.laws-pop{display:none!important}}
+
+/* ---------- زر ✓ بجانب السؤال وشرح الحل بعد التصحيح ---------- */
+/* الزرّ في عمود الدرجة (خارج نصّ السؤال)، فوق الدرجة مباشرة. */
+.pmk{display:flex;flex-direction:column;align-items:center;gap:4px}
+.pq-solbtn{width:22px;height:22px;border-radius:50%;border:1.5px solid #8a6a1f;background:#fff;color:#8a6a1f;font:700 12px/1 system-ui;cursor:pointer;padding:0;flex:0 0 auto}
+.pq-solbtn:hover{background:#8a6a1f;color:#fff}
+.pq-solbtn:focus-visible{outline:2px solid #0f4c55;outline-offset:2px}
+
+/* نافذة الحل: ورقة سفلية على الهاتف، ونافذة وسطية على الشاشة الكبيرة. */
+.solpop{position:fixed;inset:0;background:rgba(10,30,34,.5);display:flex;align-items:flex-end;justify-content:center;z-index:9999}
+.solcard{position:relative;background:#fff;border-radius:16px 16px 0 0;max-width:560px;width:100%;max-height:84vh;overflow:auto;padding:14px 16px 22px;box-shadow:0 -8px 30px rgba(0,0,0,.25);font-size:14.5px;line-height:1.95;color:#123}
+.solx{position:sticky;top:0;float:left;background:#0f4c55;color:#fff;border:0;border-radius:10px;padding:6px 12px;font:inherit;cursor:pointer;z-index:2}
+.solh{margin:0 0 10px;font-size:15px;color:#0f4c55}
+.solans{clear:both;margin:0 0 10px;padding:8px 10px;background:#f4faf6;border:1px solid #cfe6d8;border-radius:10px}
+.solopt{font-weight:700}
+.soloptimg{display:block;max-width:100%;height:auto;margin:6px 0;border:1px solid #dfe6e6;border-radius:6px;background:#fff}
+.solsub{margin:14px 0 6px;font-size:14px;color:#0f4c55}
+.solsteps{margin:0;padding-inline-start:20px}
+.solsteps li{margin:6px 0}
+.solmarks{list-style:none;margin:0;padding:0}
+.solmarks li{display:flex;gap:8px;align-items:flex-start;margin:5px 0;padding-bottom:5px;border-bottom:1px solid #eef2f2}
+.solmarks li:last-child{border-bottom:0}
+.solm{flex:0 0 26px;text-align:center;font-weight:800;color:#8a6a1f;border:1px solid #e6d9b8;border-radius:8px;background:#fdf8ec;font-size:12.5px;line-height:1.6}
+.solt{flex:1 1 auto;min-width:0}
+.solsum{margin:8px 0 0;font-weight:800;color:#0f4c55}
+.solnone{margin:8px 0 0;color:#6b7d7d}
+@media(min-width:600px){.solpop{align-items:center;padding:16px}.solcard{border-radius:14px}}
+@media print{.pq-solbtn{display:none}.solpop{display:none}}

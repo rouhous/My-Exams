@@ -284,7 +284,7 @@
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
-    js.src = './shared/overlay.js?v=9ade5fce';
+    js.src = './shared/overlay.js?v=cd63fd4d';
     js.onload = go;
     js.onerror = go;
     document.head.appendChild(js);
@@ -428,7 +428,7 @@
     function pointLis(pts, prefix) {
       return pts.map(function (p, idx) {
         var pk = prefix + '.p' + idx;
-        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + richText(p.t) + '</span></li>';
+        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + bdi(esc(p.t)) + '</span></li>';
       }).join('');
     }
     function srcTag(it) {
@@ -472,7 +472,7 @@
       function walkParts(list, prefix, depth) {
         list.forEach(function (p, pi) {
           var kk = prefix + '.q' + pi;
-          var label = depth === 0 ? richText(noImg(p.t)) : '(' + toAr(pi + 1) + ') ' + richText(noImg(p.t));
+          var label = depth === 0 ? esc(noImg(p.t)) : '(' + toAr(pi + 1) + ') ' + esc(noImg(p.t));
           h += '<li class="ph' + (depth > 0 ? ' ph-sub' : '') + '">' + label + '</li>';
           if (p.parts && p.parts.length) walkParts(p.parts, kk, depth + 1);
           else h += pointLis(p.points || [], kk);
@@ -1025,6 +1025,33 @@
       fb.innerHTML = (ok ? '✔ إجابة صحيحة.' : '✘ الإجابة الصحيحة: ' + oaHtml + '.') + (it.e ? '<br>' + richText(it.e) : '') + (it.keyNote ? '<br>' + richText(it.keyNote) : '');
     }
 
+    /* زر ✓ بجانب كل سؤال: يظهر بعد التصحيح فقط، ويفتح حلّ السؤال المخزّن في الورقة
+       (خطوات الحل، وتوزيع الدرجات في المفردات المقالية). لا يزحزح نصًّا ولا سؤالًا:
+       الزرّ داخل عمود الدرجة، ولا يزيد ارتفاع الصف إلا إن ضاق العمود عن محتواه. */
+    function addSolButtons() {
+      if (!window.MEX_SOLPANEL) return;
+      document.querySelectorAll('.pq').forEach(function (pq) {
+        if (pq.querySelector('.pq-solbtn')) return;
+        var n = +(String(pq.id || '').replace(/^i/, '')) || 0;
+        var it = allItems[n - 1];
+        if (!it) return;
+        if (!((it.sol && it.sol.length) || it.e || (it.points && it.points.length))) return;
+        var pmk = pq.querySelector('.pmk');
+        if (!pmk) return;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pq-solbtn';
+        b.textContent = '✓';
+        b.title = 'شرح الحل';
+        b.setAttribute('aria-label', 'حل السؤال ' + n);
+        b.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          window.MEX_SOLPANEL.open({ n: n, it: it, digits: EN ? 'en' : 'ar', rich: richText });
+        });
+        pmk.insertBefore(b, pmk.firstChild);
+      });
+    }
+
     function paintMap(rec) {
       var pin = document.querySelector('[data-pin="' + rec.key + '"]');
       var box = document.querySelector('[data-box="' + rec.key + '"]');
@@ -1094,6 +1121,7 @@
       state.done = true;
       eachMcq(paintMcq);
       document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
+      addSolButtons();
       this.disabled = true;
       paintScore(); save();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1121,6 +1149,7 @@
     if (state.done) {
       eachMcq(paintMcq);
       document.querySelectorAll('.model').forEach(function (m) { m.classList.add('on'); });
+      addSolButtons();
       document.getElementById('pgo').disabled = true;
       document.getElementById('pkey').classList.toggle('on', !!state.key);
       document.body.classList.toggle('keyon', !!state.key);
