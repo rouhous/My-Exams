@@ -304,10 +304,20 @@
     } catch (e) {}
     return '/';
   })();
+  /* مسار الموقع كما يراه المتصفح: على myexams '/shared/' وعلى مرآة gh-pages '/My-Exams/'.
+     بناء المرآة يعيد كتابة النصوص المطلقة داخل هذا الملف، فمسار مثل /shared/overlay/
+     يصبح /My-Exams/shared/overlay/؛ وبدون هذا الحارس يُضاف البادئة مرتين. */
+  var SITE_PATH = (function () {
+    try {
+      var p = new URL(SITE, location.href).pathname;
+      return p.charAt(p.length - 1) === '/' ? p : p + '/';
+    } catch (e) { return '/'; }
+  })();
   function siteUrl(u) {
     u = String(u == null ? '' : u);
     if (!u) return u;
     if (/^https?:/i.test(u) || u.charAt(0) !== '/') return u;
+    if (SITE_PATH !== '/' && u.indexOf(SITE_PATH) === 0) return u;
     return SITE + u.slice(1);
   }
   function render(host, p, boxesData) {
