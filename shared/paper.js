@@ -472,7 +472,7 @@
       function walkParts(list, prefix, depth) {
         list.forEach(function (p, pi) {
           var kk = prefix + '.q' + pi;
-          var label = depth === 0 ? esc(noImg(p.t)) : '(' + toAr(pi + 1) + ') ' + esc(noImg(p.t));
+          var label = depth === 0 ? richText(noImg(p.t)) : '(' + toAr(pi + 1) + ') ' + richText(noImg(p.t));
           h += '<li class="ph' + (depth > 0 ? ' ph-sub' : '') + '">' + label + '</li>';
           if (p.parts && p.parts.length) walkParts(p.parts, kk, depth + 1);
           else h += pointLis(p.points || [], kk);
