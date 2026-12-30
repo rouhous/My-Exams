@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><script src="./shared/access-gate.js?v=37eeef10"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>زيارات الصفحات | جاهز للاختبارات</title>
+<style>
+body{margin:0;background:#f6f3ec;color:#1f2933;font:15px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+header{background:#0d5c46;color:#fff;padding:16px 18px}
+header h1{margin:0;font-size:19px}
+header p{margin:4px 0 0;font-size:12.5px;opacity:.85}
+main{max-width:760px;margin:18px auto 40px;padding:0 12px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+th,td{padding:9px 10px;border-bottom:1px solid #eef0f2;font-size:14px;text-align:right}
+th{background:#f0f7f4;color:#0d5c46;font-weight:700;font-size:12.5px}
+td.n{font-weight:700;color:#0d5c46;font-variant-numeric:tabular-nums}
+td.t{font-size:13px}
+.muted{color:#6b7280;font-size:12.5px;margin-top:12px;text-align:center}
+</style>
+</head>
+<body>
+<header><h1>زيارات الصفحات</h1><p>كل صفحة بعدّادها المستقل · جهاز الأستاذ غير محسوب</p></header>
+<main>
+<table>
+<thead><tr><th>الصفحة</th><th>الزيارات</th><th>اليوم</th><th>آخر ٧ أيام</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="muted">الزيارات = عدد الأجهزة المختلفة · آخر ٧ أيام = مجموع الدخول اليومية</p>
+</main>
+<script>
+var PAGES = [
+  { t: 'الرئيسية', u: '/My-Exams/' },
+  { t: 'الصف ٥', u: '/My-Exams/grade.html?grade=5' },
+  { t: 'الصف ٦', u: '/My-Exams/grade.html?grade=6' },
+  { t: 'الصف ٧', u: '/My-Exams/grade.html?grade=7' },
+  { t: 'الصف ٨', u: '/My-Exams/grade.html?grade=8' },
+  { t: 'الصف ٩', u: '/My-Exams/grade.html?grade=9' },
+  { t: 'الصف ١٠', u: '/My-Exams/grade.html?grade=10' },
+  { t: 'الصف ١١', u: '/My-Exams/grade.html?grade=11' },
+  { t: 'الصف ١٢', u: '/My-Exams/grade.html?grade=12' },
+  { t: 'رياضيات ١٢', u: '/My-Exams/two12.html' },
+  { t: 'رياضيات ١٢ — أساسية', u: '/My-Exams/subj12.html?subj=basic' },
+  { t: 'رياضيات ١٢ — متقدمة', u: '/My-Exams/subj12.html?subj=adv' },
+  { t: 'الاختبارات السابقة', u: '/My-Exams/past-exams.html' },
+  { t: 'أوراق الوزارة', u: '/My-Exams/papers.html' }
+];
+function dayKey(d) { var m = String(d.getMonth() + 1).padStart(2, '0'); var dd = String(d.getDate()).padStart(2, '0'); return '' + d.getFullYear() + m + dd; }
+function slugOf(u) {
+  var x = new URL(u, location.origin);
+  var base = x.pathname.replace(/^\/My-Exams\//, '').replace(/^\/+/, '').replace(/\.html$/, '');
+  var extra = [];
+  ['grade', 'subj', 'subject', 'unit'].forEach(function (k) { var v = x.searchParams.get(k); if (v) extra.push(k + '-' + v); });
+  var s = (base + (extra.length ? '-' + extra.join('-') : '')).replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase();
+  return s || 'home';
+}
+function nsFor(u) { return /two12\.html$/.test(u) ? 'myexams2026/math12-' : 'myexams2026/p-' + slugOf(u) + '-'; }
+var API = 'https://abacus.jasoncameron.dev/get/';
+function get(ns, k) { return fetch(API + ns + k, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { return (j && typeof j.value === 'number') ? j.value : null; }).catch(function () { return null; }); }
+var now = new Date(), days = [];
+for (var i = 0; i < 7; i++) days.push(dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)));
+var tbody = document.getElementById('rows');
+var tasks = [];
+PAGES.forEach(function (pg) {
+  var ns = nsFor(pg.u);
+  var tr = document.createElement('tr');
+  var td0 = document.createElement('td'); td0.className = 't'; td0.textContent = pg.t;
+  var td1 = document.createElement('td'); td1.className = 'n'; td1.textContent = '…';
+  var td2 = document.createElement('td'); td2.className = 'n'; td2.textContent = '…';
+  var td3 = document.createElement('td'); td3.className = 'n'; td3.textContent = '…';
+  tr.appendChild(td0); tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3);
+  tbody.appendChild(tr);
+  tasks.push({ td: td1, ns: ns, key: 'devices' });
+  tasks.push({ td: td2, ns: ns, key: 'day-' + dayKey(now) });
+  tasks.push({ td: td3, ns: ns, key: 'week' });
+});
+function run(i) {
+  if (i >= tasks.length) return;
+  var t = tasks[i];
+  var work;
+  if (t.key === 'week') {
+    work = (function () {
+      var sum = 0, any = false, j = 0;
+      function step() {
+        if (j >= days.length) { t.td.textContent = any ? sum : '—'; return; }
+        var dd = days[j++];
+        return get(t.ns, 'day-' + dd).then(function (x) { if (typeof x === 'number') { sum += x; any = true; } return step(); });
+      }
+      return step();
+    })();
+  } else {
+    work = get(t.ns, t.key).then(function (val) { t.td.textContent = (val === null) ? '—' : val; });
+  }
+  Promise.resolve(work).then(function () { setTimeout(function () { run(i + 1); }, 120); }, function () { setTimeout(function () { run(i + 1); }, 120); });
+}
+run(0);
+</script>
+</body>
+</html>
