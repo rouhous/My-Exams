@@ -518,31 +518,7 @@
           if (i === right) o.classList.add('is-right');
           else if (i === given) o.classList.add('is-wrong');
         });
-        var solText = it.e || (it.sol && it.sol.length ? it.sol.join(' ') : '');
-        var s = solText ? { text: solText } : null;
-        if (s && !wrap.querySelector('.ov-sol[data-q="' + q + '"]')) {
-          var box = el('div', 'ov-sol');
-          box.dataset.q = q;
-          box.setAttribute('dir', 'rtl');
-          box.style.direction = 'rtl';
-          var h = el('b');
-          h.innerHTML = fmt('حل السؤال ' + q + (it.a != null && it.o ? ' — الجواب: ' + optLabel(it, it.a) : ' — إجابة كتابية') + ':');
-          box.appendChild(h);
-          if (s.text) {
-            var tx = el('p', 'ov-soltext');
-            /* الاتجاه على العنصر نفسه لا على الورقة: الشرح عربي RTL دائمًا، وكل تعبير
-               داخله وحدة LTR معزولة، فلا يعتمد العرض على ورقة أنماط قد تكون قديمة. */
-            tx.setAttribute('dir', 'rtl');
-            tx.style.direction = 'rtl';
-            tx.style.textAlign = 'right';
-            tx.style.unicodeBidi = 'isolate';
-            tx.innerHTML = fmt(s.text);
-            box.appendChild(tx);
-          }
-          var bq = (ov.boxes || []).filter(function (b) { return +b.q === +q; })[0] || {};
-          var solHost = wrap.querySelector('.ov-sols[data-page="' + bq.p + '"]');
-          (solHost || wrap).appendChild(box);
-        }
+        /* الشرح القديم أسفل الورقة أُزيل: الشرح الوحيد هو ورقة ✓ لكل سؤال. */
       });
       /* زر ✓ بجانب كل سؤال: يظهر بعد التصحيح فقط، ويفتح حلّ السؤال المخزّن في الورقة. */
       solSpots.forEach(function (sp) {
