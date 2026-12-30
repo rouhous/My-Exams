@@ -12,27 +12,38 @@
   var LAT = /[A-Za-z]/;
 
   function lex(src) {
-    var s = String(src == null ? '' : src), out = [], i = 0;
+    var s = String(src == null ? '' : src), out = [], i = 0, sp = false;
+    /* كل رمز يعرف هل سبقه فراغ: في الرياضيات يُهمل الفراغ، فنحتاج علامة صريحة
+       وإلا التصقت الكلمات والأعداد ببعضها («لط ص» تصير «لطص»). */
+    function push(t) { t.sp = sp; out.push(t); sp = false; }
     while (i < s.length) {
       var c = s.charAt(i);
-      if (/\s/.test(c)) { i++; continue; }
+      if (/\s/.test(c)) { sp = true; i++; continue; }
       if (NUM.test(c)) {
         var j = i;
         while (j < s.length && /[\u0660-\u06690-9\u066B\u066C.,]/.test(s.charAt(j))) j++;
-        out.push({ k: 'num', v: s.slice(i, j) }); i = j; continue;
+        push({ k: 'num', v: s.slice(i, j) }); i = j; continue;
       }
       if (AR.test(c)) {
         var k = i;
         while (k < s.length && AR.test(s.charAt(k))) k++;
-        out.push({ k: 'ar', v: s.slice(i, k) }); i = k; continue;
+        /* كلمات عربية متجاورة يفصلها فراغ تبقى نصًّا واحدًا بفراغه، فتُقرأ كلمات */
+        for (;;) {
+          var m = k;
+          while (m < s.length && /\s/.test(s.charAt(m))) m++;
+          if (m === k || m >= s.length || !AR.test(s.charAt(m))) break;
+          while (m < s.length && AR.test(s.charAt(m))) m++;
+          k = m;
+        }
+        push({ k: 'ar', v: s.slice(i, k).replace(/\s+/g, ' ') }); i = k; continue;
       }
       if (LAT.test(c)) {
         var l = i;
         while (l < s.length && LAT.test(s.charAt(l))) l++;
-        out.push({ k: 'lat', v: s.slice(i, l) }); i = l; continue;
+        push({ k: 'lat', v: s.slice(i, l) }); i = l; continue;
       }
-      if (c === '(' || c === ')') { out.push({ k: c, v: c }); i++; continue; }
-      out.push({ k: 'op', v: c }); i++;
+      if (c === '(' || c === ')') { push({ k: c, v: c }); i++; continue; }
+      push({ k: 'op', v: c }); i++;
     }
     return out;
   }
@@ -117,7 +128,8 @@
         left = '\\frac{' + left + '}{' + den + '}';
         continue;
       }
-      if (startsAtom(tk)) { left += ' ' + this.parsePow(); continue; }  /* implicit multiplication */
+      /* ضرب ضمني: الفراغ في المصدر يصير فراغًا مرئيًّا، وإلا لصق العاملان */
+      if (startsAtom(tk)) { left += (tk.sp ? '\\,' : '') + this.parsePow(); continue; }  /* implicit multiplication */
       break;
     }
     return left;
