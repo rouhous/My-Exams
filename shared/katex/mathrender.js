@@ -15,14 +15,15 @@
 
   /* ---------- direction switch ---------- */
   function readRtl() {
-    /* التخطيط من اليمين مُعطَّل افتراضيًّا: يُشغَّل بمعامل ?mathdir=rtl أو بـ MEX_MATH_RTL.
-       سبب الإيقاف: قلب ترتيب مقاطع الجملة الواحدة في الحلول. */
+    /* التخطيط من اليمين هو الافتراضي: الصيغة تتبع الجملة العربية، فتبدأ من اليمين
+       وينتهي الأس إلى يسار أساسه، مع بقاء ترتيب المقاطع منطقيًّا.
+       يُعطَّل بمعامل ?mathdir=ltr أو بتعيين MEX_MATH_RTL = false قبل تحميل هذا الملف. */
     try {
       var m = /[?&]mathdir=(rtl|ltr)/i.exec(String(location.search || ''));
       if (m) return m[1].toLowerCase() === 'rtl';
     } catch (e) {}
     if (typeof window.MEX_MATH_RTL === 'boolean') return window.MEX_MATH_RTL;
-    return false;
+    return true;
   }
 
   var RTL = readRtl();
