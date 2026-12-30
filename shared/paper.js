@@ -428,7 +428,7 @@
     function pointLis(pts, prefix) {
       return pts.map(function (p, idx) {
         var pk = prefix + '.p' + idx;
-        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + bdi(esc(p.t)) + '</span></li>';
+        return '<li><input type="checkbox" data-pt="' + pk + '"><span class="mp">[' + toAr(p.m) + ']</span><span class="mt">' + richText(p.t) + '</span></li>';
       }).join('');
     }
     function srcTag(it) {
