@@ -4,7 +4,7 @@
   'use strict';
   if (window.MEX_INK || document.getElementById('ink-layer')) return;
 
-  var COLORS = ['#123', '#b00020', '#1b7f3b'];   /* أزرق، أحمر، أخضر */
+  var COLORS = ['#1e6fd9', '#b00020', '#1b7f3b'];   /* أزرق واضح، أحمر، أخضر */
   var strokes = [];          /* {c, w, pts:[{x,y}...], line:bool} */
   var tool = 'pen', color = COLORS[0], drawing = false, cur = null, rulerStart = null;
   var canvas, ctx, bar, on = false;
