@@ -280,7 +280,8 @@
 
   /* returns LaTeX, or an array of chunks when a root needs its own markup */
   function rSer(items, wantTex) {
-    var arr = RTL ? items.slice().reverse() : items, chunks = [], i, it;
+    /* ترتيب المقاطع يتبع النص المنطقي دائمًا؛ الوضع من اليمين يغيّر شكل الجذر فقط. */
+    var arr = items, chunks = [], i, it;
     function add(t) {
       if (!t) return;
       if (typeof chunks[chunks.length - 1] === 'string') chunks[chunks.length - 1] += t;
@@ -292,7 +293,7 @@
       if (it.op) { add(' ' + opTex(it.op) + ' '); continue; }
       if (it.pow) {
         var base = nodeTex(it.pow), exp = nodeTex(it.exp);
-        add(RTL ? '{}^{' + exp + '}' + base : base + '^{' + exp + '}');
+        add(base + '^{' + exp + '}');
         continue;
       }
       if (it.frac) {
