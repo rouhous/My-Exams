@@ -769,3 +769,6 @@ u{text-decoration:underline 2px;text-underline-offset:3px}
 
 /* مثل الشرح فوق الصورة: تعبير طويل يلتف على السطر بدل أن يمدّ الصفحة أفقيًا. */
 .solsteps .mex,.solt .mex,.solans .mex,.sol .ssteps .mex{display:inline!important;white-space:normal!important;max-width:100%}
+
+/* شكل داخل خيار صحيح: في سطر «الإجابة الصحيحة» يُعرض بحجم الشاشة لا بحجم الملف الأصلي. */
+.fb .optimg,.fb img{display:block;max-width:100%;height:auto;margin:6px 0;border:1px solid #dfe6e6;border-radius:8px;background:#fff}
