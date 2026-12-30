@@ -15,9 +15,9 @@
       '#ink-layer{position:fixed;inset:0;z-index:55;pointer-events:none;touch-action:auto}' +
       '#ink-layer.active{pointer-events:auto;touch-action:none}' +
       '#ink-bar{position:fixed;inset-inline:0;top:0;z-index:70;display:flex;gap:4px;justify-content:center;' +
+      'align-items:center;padding:5px 6px;background:#0f4c55;color:#fff;font:inherit;font-size:13px;' +
+      'box-shadow:0 2px 8px rgba(0,0,0,.15);flex-wrap:nowrap}' +
       '#ink-bar .ink-row{display:flex;gap:5px;justify-content:center;align-items:center;flex-wrap:nowrap;width:100%}' +
-      'align-items:center;padding:6px 8px;background:#0f4c55;color:#fff;font:inherit;font-size:13px;' +
-      'box-shadow:0 2px 8px rgba(0,0,0,.15);flex-wrap:wrap}' +
       '#ink-bar button{font:inherit;font-size:12px;font-weight:700;border:0;border-radius:9px;padding:5px 7px;white-space:nowrap;' +
       'background:#ffffff22;color:#fff;cursor:pointer}' +
       '#ink-bar button.on{background:#fff;color:#0f4c55}' +
