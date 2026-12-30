@@ -284,7 +284,7 @@
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
-    js.src = './shared/overlay.js?v=5d6fb3e9';
+    js.src = './shared/overlay.js?v=cc8686d2';
     js.onload = go;
     js.onerror = go;
     document.head.appendChild(js);

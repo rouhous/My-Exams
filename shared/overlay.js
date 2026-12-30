@@ -281,8 +281,22 @@
         var w = b.clientWidth;
         if (!w || !b.dataset.cw) return;
         var k = w / (+b.dataset.cw);
-        b.style.backgroundSize = (+b.dataset.pw * k) + 'px ' + (+b.dataset.ph * k) + 'px';
-        b.style.backgroundPosition = (-(+b.dataset.cx) * k) + 'px ' + (-(+b.dataset.cy) * k) + 'px';
+        /* مقصوصات القوانين في البيانات مشدودة على النص شدًّا زائدًا: تقصّ نصف
+           السطر السفلي (الأسس والذيول). نوسّع المنطقة ربع ارتفاعها من أعلى
+           ونصفه من أسفل، وهامشًا أفقيًّا صغيرًا، مع البقاء داخل الصفحة. */
+        var cw = +b.dataset.cw, ch = +b.dataset.ch;
+        var pw = +b.dataset.pw, ph = +b.dataset.ph;
+        var padY = Math.round(ch * 0.5), padTop = Math.round(ch * 0.25), padX = Math.round(cw * 0.02);
+        var x0 = Math.max(0, (+b.dataset.cx) - padX);
+        var y0 = Math.max(0, (+b.dataset.cy) - padTop);
+        var x1 = Math.min(pw, (+b.dataset.cx) + cw + padX);
+        var y1 = Math.min(ph, (+b.dataset.cy) + ch + padY);
+        var vw2 = x1 - x0, vh2 = y1 - y0;
+        b.style.maxWidth = vw2 + 'px';
+        b.style.aspectRatio = vw2 + ' / ' + vh2;
+        var k2 = w / vw2;
+        b.style.backgroundSize = (pw * k2) + 'px ' + (ph * k2) + 'px';
+        b.style.backgroundPosition = (-x0 * k2) + 'px ' + (-y0 * k2) + 'px';
         b.style.backgroundRepeat = 'no-repeat';
       });
     }
@@ -304,7 +318,7 @@
     } catch (e) {}
     return '/';
   })();
-  /* مسار الموقع كما يراه المتصفح: على myexams '/shared/' وعلى مرآة gh-pages '/My-Exams/'.
+  /* مسار الموقع كما يراه المتصفح: على myexams '/My-Exams/shared/' وعلى مرآة gh-pages '/My-Exams/'.
      بناء المرآة يعيد كتابة النصوص المطلقة داخل هذا الملف، فمسار مثل /shared/overlay/
      يصبح /My-Exams/shared/overlay/؛ وبدون هذا الحارس يُضاف البادئة مرتين. */
   var SITE_PATH = (function () {
@@ -324,7 +338,7 @@
     var ov = boxesData || p.overlay, W = ov.w || 1240, H = ov.h || 1754;
     var items = itemsIndex(p);
     LAST_ITEMS = items;
-    var base = siteUrl('/shared/overlay/' + p.id + '/');
+    var base = siteUrl('/My-Exams/shared/overlay/' + p.id + '/');
     var answers = {}, pages = [], crops = null, taps = [], solSpots = [];
     /* لا نطلب ملف قصاصات القوانين إلا إذا كان في الورقة بند مسنود إلى قانون،
        فلا تُطلق طلبات ٤٠٤ لصور القوانين في الأوراق التي لا قوانين لها. */
@@ -343,7 +357,7 @@
         return mm && +mm[1] === want;
       })[0];
       if (file) return base + file;
-      return siteUrl('/shared/ill/' + p.id + '-laws-p' + page + '.png');
+      return siteUrl('/My-Exams/shared/ill/' + p.id + '-laws-p' + page + '.png');
     }
     function loadSize(page) {
       if (lawSizes[page]) return;
@@ -460,8 +474,9 @@
       Object.keys(anchors).forEach(function (q) {
         var it = items[+q] || {};
         var an = anchors[q];
+        /* نترك للزر عرضه وهامشه داخل الصفحة، وإلا قصّته حافة الورقة على الهاتف */
         var gut = el('div', 'ov-gutter',
-          'left:' + pct(Math.min(W - 40, an.x + 16), W) + ';top:' + pct(Math.max(4, an.y - 6), H) + ';');
+          'left:' + pct(Math.min(W - 74, an.x + 16), W) + ';top:' + pct(Math.max(4, an.y - 6), H) + ';');
         if (it.laws && it.laws.length) {
           var lb = el('button', 'ov-laws');
           lb.type = 'button';
@@ -496,6 +511,21 @@
         t.style.setProperty('--tap', pad.toFixed(1) + 'px');
       });
     }
+    /* ضمان أخير: أي زر هامش يخرج عن حافة الورقة يُزاح يسارًا بقدر تجاوزه،
+       فلا يُقصّ على أي عرض شاشة. */
+    function keepGuttersInside() {
+      [].slice.call(wrap.querySelectorAll('.ov-gutter')).forEach(function (g) {
+        g.style.transform = '';
+        var pr = g.parentElement.getBoundingClientRect();
+        var gr = g.getBoundingClientRect();
+        var over = gr.right - (pr.right - 4);
+        if (over > 0) g.style.transform = 'translateX(' + (-Math.ceil(over)) + 'px)';
+      });
+    }
+    keepGuttersInside();
+    if (window.requestAnimationFrame) requestAnimationFrame(keepGuttersInside);
+    window.addEventListener('resize', keepGuttersInside);
+
     sizeTaps();
     window.addEventListener('resize', sizeTaps);
     if (window.requestAnimationFrame) requestAnimationFrame(sizeTaps);
@@ -641,7 +671,7 @@
          أما إذا كانت p.overlay بلا boxes فالمستطيلات في boxes.json بجانب الصور. */
       if (p.overlay && p.overlay.pages && p.overlay.pages.length &&
           p.overlay.boxes && p.overlay.boxes.length) { render(host, p, p.overlay); return; }
-      fetch(siteUrl('/shared/overlay/' + p.id + '/boxes.json') + '?v=' + Date.now(), { cache: 'no-store' })
+      fetch(siteUrl('/My-Exams/shared/overlay/' + p.id + '/boxes.json') + '?v=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
         .then(function (d) { render(host, p, d); })
         .catch(function () {
