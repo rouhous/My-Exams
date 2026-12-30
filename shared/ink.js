@@ -4,7 +4,7 @@
   'use strict';
   if (window.MEX_INK || document.getElementById('ink-layer')) return;
 
-  var COLORS = ['#123', '#b00020', '#0f4c55', '#1b7f3b', '#b26a00'];
+  var COLORS = ['#123', '#b00020', '#1b7f3b'];   /* أزرق، أحمر، أخضر */
   var strokes = [];          /* {c, w, pts:[{x,y}...], line:bool} */
   var tool = 'pen', color = COLORS[0], drawing = false, cur = null, rulerStart = null;
   var canvas, ctx, bar, on = false;
@@ -14,7 +14,8 @@
     s.textContent =
       '#ink-layer{position:fixed;inset:0;z-index:55;pointer-events:none;touch-action:auto}' +
       '#ink-layer.active{pointer-events:auto;touch-action:none}' +
-      '#ink-bar{position:fixed;inset-inline:0;top:0;z-index:70;display:flex;gap:6px;justify-content:center;' +
+      '#ink-bar{position:fixed;inset-inline:0;top:0;z-index:70;display:flex;flex-direction:column;gap:4px;justify-content:center;' +
+      '#ink-bar .ink-row{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:nowrap}' +
       'align-items:center;padding:6px 8px;background:#0f4c55;color:#fff;font:inherit;font-size:13px;' +
       'box-shadow:0 2px 8px rgba(0,0,0,.15);flex-wrap:wrap}' +
       '#ink-bar button{font:inherit;font-size:13px;font-weight:700;border:0;border-radius:10px;padding:6px 10px;' +
@@ -81,12 +82,17 @@
     bar = document.createElement('div');
     bar.id = 'ink-bar';
     bar.innerHTML =
-      '<button id="ink-toggle" type="button">✏️ اكتب</button>' +
-      '<button id="ink-pen" type="button" class="on">قلم</button>' +
-      '<button id="ink-ruler" type="button">مسطرة</button>' +
-      '<button id="ink-eraser" type="button">ممحاة</button>' +
-      '<span id="ink-sws" style="display:flex;gap:6px;margin-inline-start:4px"></span>' +
-      '<button id="ink-clear" type="button">مسح الكل</button>';
+      '<div class="ink-row">' +
+        '<button id="ink-toggle" type="button">✏️ اكتب</button>' +
+        '<button id="ink-ruler" type="button">مسطرة</button>' +
+        '<button id="ink-eraser" type="button">ممحاة</button>' +
+      '</div>' +
+      /* سطر واحد: القلم والألوان الثلاثة و«مسح الكل» */
+      '<div class="ink-row">' +
+        '<button id="ink-pen" type="button" class="on">قلم</button>' +
+        '<span id="ink-sws" style="display:flex;gap:6px;align-items:center"></span>' +
+        '<button id="ink-clear" type="button">مسح الكل</button>' +
+      '</div>';
     document.body.appendChild(bar);
 
     /* لا يغطّي شريط أدوات الورقة: يُثبَّت أسفله بمقاسه الفعلي. */
