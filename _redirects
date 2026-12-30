@@ -8,9 +8,24 @@
 /ar/11 /subject.html?grade=11&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&term=1 302
 
 # العنوان الرسمي للموقع هو مرآة gh-pages، لأن إعلانات أدسنس معتمدة على rouhous.github.io.
-# هذه المسارات تبقى على النطاق الحالي ولا تُحوَّل (تنزيل التطبيقات وواجهاتها).
-/dl/*        /dl/:splat        200
-/app/*       /app/:splat       200
-/android/*   /android/:splat   200
+# مسارات تبقى على هذا النطاق: تنزيل التطبيقات وواجهاتها، وملفات البيانات والمشتركات،
+# والأقسام التي لا تُنشر على المرآة الآن (حد ١ غ.ب) فتبقى تعمل هنا.
+/dl/*              /dl/:splat              200
+/app/*             /app/:splat             200
+/android/*         /android/:splat         200
+/data/*            /data/:splat            200
+/shared/*          /shared/:splat          200
+/grade5/*          /grade5/:splat          200
+/grade9/*          /grade9/:splat          200
+/grade10/*         /grade10/:splat         200
+/grade11/*         /grade11/:splat         200
+/grades5-6/*       /grades5-6/:splat       200
+/grades7-8/*       /grades7-8/:splat       200
+/mixed-exams/*     /mixed-exams/:splat     200
+/targeted_units/*  /targeted_units/:splat  200
+/revision/*        /revision/:splat        200
+/revision          /revision              200
+/review/*          /review/:splat          200
+/review            /review                200
 # كل ما تبقّى يُحوَّل إلى المرآة مع المسار والاستعلام نفسهما.
-/*           https://rouhous.github.io/My-Exams/:splat   301
+/*                 https://rouhous.github.io/My-Exams/:splat   301
