@@ -6,3 +6,11 @@
 /ar/9 /subject.html?grade=9&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&term=1 302
 /ar/10 /subject.html?grade=10&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&term=1 302
 /ar/11 /subject.html?grade=11&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&term=1 302
+
+# العنوان الرسمي للموقع هو مرآة gh-pages، لأن إعلانات أدسنس معتمدة على rouhous.github.io.
+# هذه المسارات تبقى على النطاق الحالي ولا تُحوَّل (تنزيل التطبيقات وواجهاتها).
+/dl/*        /dl/:splat        200
+/app/*       /app/:splat       200
+/android/*   /android/:splat   200
+# كل ما تبقّى يُحوَّل إلى المرآة مع المسار والاستعلام نفسهما.
+/*           https://rouhous.github.io/My-Exams/:splat   301
