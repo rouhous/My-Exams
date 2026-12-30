@@ -14,14 +14,14 @@
     s.textContent =
       '#ink-layer{position:fixed;inset:0;z-index:55;pointer-events:none;touch-action:auto}' +
       '#ink-layer.active{pointer-events:auto;touch-action:none}' +
-      '#ink-bar{position:fixed;inset-inline:0;top:0;z-index:70;display:flex;flex-direction:column;gap:4px;justify-content:center;' +
-      '#ink-bar .ink-row{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:nowrap}' +
+      '#ink-bar{position:fixed;inset-inline:0;top:0;z-index:70;display:flex;gap:4px;justify-content:center;' +
+      '#ink-bar .ink-row{display:flex;gap:5px;justify-content:center;align-items:center;flex-wrap:nowrap;width:100%}' +
       'align-items:center;padding:6px 8px;background:#0f4c55;color:#fff;font:inherit;font-size:13px;' +
       'box-shadow:0 2px 8px rgba(0,0,0,.15);flex-wrap:wrap}' +
-      '#ink-bar button{font:inherit;font-size:13px;font-weight:700;border:0;border-radius:10px;padding:6px 10px;' +
+      '#ink-bar button{font:inherit;font-size:12px;font-weight:700;border:0;border-radius:9px;padding:5px 7px;white-space:nowrap;' +
       'background:#ffffff22;color:#fff;cursor:pointer}' +
       '#ink-bar button.on{background:#fff;color:#0f4c55}' +
-      '#ink-bar .sw{width:22px;height:22px;border-radius:50%;border:2px solid #ffffff88;cursor:pointer}' +
+      '#ink-bar .sw{width:19px;height:19px;border-radius:50%;border:2px solid #ffffff88;cursor:pointer;flex:none}' +
       '#ink-bar .sw.on{border-color:#fff;transform:scale(1.12)}' +
       'body.ink-on{padding-top:44px}' +
       '@media print{#ink-layer,#ink-bar{display:none!important}body.ink-on{padding-top:0}}';
@@ -81,16 +81,15 @@
   function build() {
     bar = document.createElement('div');
     bar.id = 'ink-bar';
+    /* سطر واحد لا يلتف: القلم، الألوان الثلاثة، الممحاة، المسطرة، و«مسح الكل»،
+       و«اكتب» معهم إن اتّسع العرض. */
     bar.innerHTML =
       '<div class="ink-row">' +
         '<button id="ink-toggle" type="button">✏️ اكتب</button>' +
-        '<button id="ink-ruler" type="button">مسطرة</button>' +
-        '<button id="ink-eraser" type="button">ممحاة</button>' +
-      '</div>' +
-      /* سطر واحد: القلم والألوان الثلاثة و«مسح الكل» */
-      '<div class="ink-row">' +
         '<button id="ink-pen" type="button" class="on">قلم</button>' +
-        '<span id="ink-sws" style="display:flex;gap:6px;align-items:center"></span>' +
+        '<span id="ink-sws" style="display:flex;gap:5px;align-items:center"></span>' +
+        '<button id="ink-eraser" type="button">ممحاة</button>' +
+        '<button id="ink-ruler" type="button">مسطرة</button>' +
         '<button id="ink-clear" type="button">مسح الكل</button>' +
       '</div>';
     document.body.appendChild(bar);
@@ -110,6 +109,15 @@
     }
     place();
     addEventListener('resize', place);
+    /* سطر واحد: إن ضاق العرض أُخفي زر «اكتب» وحده، ولا يُضاف سطر ثانٍ. */
+    function fit() {
+      var t = bar.querySelector('#ink-toggle');
+      if (!t) return;
+      t.style.display = '';
+      if (bar.scrollWidth > bar.clientWidth + 1) t.style.display = 'none';
+    }
+    fit();
+    addEventListener('resize', fit);
 
     var sws = bar.querySelector('#ink-sws');
     COLORS.forEach(function (c, i) {
