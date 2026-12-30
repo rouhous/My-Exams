@@ -20,6 +20,15 @@
       if (m) return m[1].toLowerCase() === 'rtl';
     } catch (e) {}
     if (typeof window.MEX_MATH_RTL === 'boolean') return window.MEX_MATH_RTL;
+    /* الافتراضي يتبع الصفحة نفسها: صفحة عربية (dir=rtl أو lang=ar) تأخذ التخطيط من اليمين،
+       وصفحة إنجليزية تبقى على التخطيط الدولي. لا يلزم معامل في الرابط. */
+    try {
+      var h = document.documentElement;
+      var d = String(h.getAttribute('dir') || '').toLowerCase();
+      if (d === 'rtl') return true;
+      if (d === 'ltr') return false;
+      if (String(h.getAttribute('lang') || '').toLowerCase().indexOf('ar') === 0) return true;
+    } catch (e) {}
     return false;
   }
   var RTL = readRtl();
