@@ -31,6 +31,10 @@ function rewrite(text) {
   /* JS/CSS string literals that start with a known top-level folder */
   const re = new RegExp(`(["'\`])/(${ROOTS.join('|')})/`, 'g');
   out = out.replace(re, `$1${BASE}$2/`);
+  /* صفحات الجذر داخل النصوص: '/available.html' و'/paper' و'/index.html' */
+  out = out.replace(/(["'\`])\/([a-z0-9-]+\.html)(?=[?"'\`#]|$)/g, `$1${BASE}$2`);
+  const PAGES = 'available|paper|papers|draft-paper|exams|train|past-exams|practice|review|index|subject|grade|term|results|mistakes|summaries|english|cards|tree|interactive|lesson|unit|privacy';
+  out = out.replace(new RegExp(`(["'\`])/(${PAGES})(?=[?"'\`#]|$)`, 'g'), `$1${BASE}$2`);
   return out;
 }
 
