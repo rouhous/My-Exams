@@ -280,7 +280,7 @@
       fail('تعذّر تحميل طبقة الاختبار. أعد تحميل الصفحة.');
     }
     var css = document.createElement('link');
-    css.rel = 'stylesheet'; css.href = './shared/overlay.css?v=2';
+    css.rel = 'stylesheet'; css.href = './shared/overlay.css?v=3';
     document.head.appendChild(css);
     if (window.MEX_OVERLAY) { go(); return; }
     var js = document.createElement('script');
