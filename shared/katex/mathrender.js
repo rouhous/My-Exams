@@ -397,7 +397,10 @@
       '.mex-radbar{position:absolute;left:0;right:.32em;top:0;height:1.5px;background:currentColor}' +
       '.mex-radbody{display:inline-block;line-height:1}' +
       '.mex-radhook{position:absolute;right:0;top:0;width:.32em;height:100%}' +
-      '.mex-radidx{position:absolute;right:.34em;top:-.15em;font-size:.55em;line-height:1}';
+      '.mex-radidx{position:absolute;right:.34em;top:-.15em;font-size:.55em;line-height:1}' +
+      /* رموز العلاقة والعمليات تعود إلى اتجاهها الأصلي داخل الحاوية من اليمين،
+         وإلا انقلب معنى المتباينة: «س > ٢» تُعرض «س < ٢». */
+      '.mex .mrel,.mex .mbin{direction:ltr;unicode-bidi:bidi-override}';
     (document.head || document.documentElement).appendChild(st);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectCss);
