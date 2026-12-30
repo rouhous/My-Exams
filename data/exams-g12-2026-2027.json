@@ -5,154 +5,10 @@
   "semester": 1,
   "round": "الدور الأول",
   "timezone": "Asia/Muscat",
-  "source": "جدول الوزارة المعتمد (نفس جدول rouhous.com: assets/exams-2026-2027.js)",
-  "verified_at": "2026-12-20"
+  "source": "جدول الوزارة الموقّع (صورة موقّعة من الوزيرة، ٢٠٢٦/١٢/٣٠) — الدور الأول ٢٠٢٦/٢٠٢٧",
+  "verified_at": "2026-12-30"
  },
  "exams": [
-  {
-   "date": "2026-12-31",
-   "weekday": "الخميس",
-   "subject": "الرياضيات الأساسية",
-   "subject_en": "Basic Mathematics",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "الخميس",
-   "subject": "الرياضيات المتقدمة",
-   "subject_en": "Advanced Mathematics",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-03",
-   "weekday": "الأحد",
-   "subject": "اللغة العربية",
-   "subject_en": "Arabic",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-04",
-   "weekday": "الاثنين",
-   "subject": "التاريخ (العالم من حولي)",
-   "subject_en": "History (The World Around Me)",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-05",
-   "weekday": "الثلاثاء",
-   "subject": "الأحياء",
-   "subject_en": "Biology",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-06",
-   "weekday": "الأربعاء",
-   "subject": "الدراسات الاجتماعية (هذا وطني)",
-   "subject_en": "Social Studies (This Is My Country)",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-10",
-   "weekday": "الأحد",
-   "subject": "الفيزياء",
-   "subject_en": "Physics",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-11",
-   "weekday": "الاثنين",
-   "subject": "العلوم البيئية",
-   "subject_en": "Environmental Science",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-12",
-   "weekday": "الثلاثاء",
-   "subject": "اللغة الإنجليزية",
-   "subject_en": "English",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-13",
-   "weekday": "الأربعاء",
-   "subject": "الجغرافيا والتقنيات الحديثة",
-   "subject_en": "Geography & Modern Technologies",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-17",
-   "weekday": "الأحد",
-   "subject": "الكيمياء",
-   "subject_en": "Chemistry",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
-  {
-   "date": "2027-01-18",
-   "weekday": "الاثنين",
-   "subject": "التربية الإسلامية",
-   "subject_en": "Islamic Education",
-   "start": "08:00",
-   "duration": 180,
-   "sessions": [
-    "الفترة الصباحية"
-   ],
-   "stream": "دبلوم التعليم العام"
-  },
   {
    "date": "2026-12-27",
    "weekday": "الأحد",
@@ -272,6 +128,150 @@
     "الفترة الصباحية"
    ],
    "stream": "المواد المطبقة في المدرسة"
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "الخميس",
+   "subject": "الرياضيات الأساسية",
+   "subject_en": "Basic Mathematics",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "الخميس",
+   "subject": "الرياضيات المتقدمة",
+   "subject_en": "Advanced Mathematics",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "الأحد",
+   "subject": "اللغة العربية",
+   "subject_en": "Arabic",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "الاثنين",
+   "subject": "التاريخ (العالم من حولي)",
+   "subject_en": "History (The World Around Me)",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "الأربعاء",
+   "subject": "الأحياء",
+   "subject_en": "Biology",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "الخميس",
+   "subject": "الدراسات الاجتماعية (هذا وطني)",
+   "subject_en": "Social Studies (This Is My Country)",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "الأحد",
+   "subject": "الفيزياء",
+   "subject_en": "Physics",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "الاثنين",
+   "subject": "العلوم البيئية",
+   "subject_en": "Environmental Science",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "الثلاثاء",
+   "subject": "اللغة الإنجليزية",
+   "subject_en": "English",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-17",
+   "weekday": "الأحد",
+   "subject": "الكيمياء",
+   "subject_en": "Chemistry",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-18",
+   "weekday": "الاثنين",
+   "subject": "التربية الإسلامية",
+   "subject_en": "Islamic Education",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "الثلاثاء",
+   "subject": "الجغرافيا والتقنيات الحديثة",
+   "subject_en": "Geography & Modern Technologies",
+   "start": "08:00",
+   "duration": 180,
+   "sessions": [
+    "الفترة الصباحية"
+   ],
+   "stream": "دبلوم التعليم العام"
   }
  ]
 }
