@@ -86,3 +86,58 @@
     x.send();
   } catch (e) { apply(cached()); }
 })();
+
+/* ─── عدّاد كل صفحة (جاهز للاختبارات فقط) ───
+   سطر صغير أسفل الصفحة يعرض زيارات هذه الصفحة وحدها، بمفتاح مستقل لكل مسار.
+   يُحمَّل مع مفتاح الوصول في كل صفحة، ولا يحسب جهاز الأستاذ (?owner=1). */
+(function () {
+  try {
+    var p = location.pathname, h = location.hostname;
+    if (!(h === 'myexams.rouhous.com' || /^\/My-Exams\//.test(p) || /^\/(grade|term|subject|train|papers|past-exams|two12|subj12|paper|index)(\.html)?$/.test(p))) return;
+    if (/counter|analytics/.test(p)) return;
+    if (/paper(\.html)?$/.test(p) || /[?&]paper=/.test(location.search)) return;
+    if (document.getElementById('m12-visits') || document.getElementById('mx-pc')) return;
+    var q = new URLSearchParams(location.search);
+    if (q.get('owner') === '1') { try { localStorage.setItem('me-owner', '1'); } catch (e) {} }
+    var owner = false; try { owner = !!localStorage.getItem('me-owner'); } catch (e) {}
+    function dayKey(d) { var m = String(d.getMonth() + 1).padStart(2, '0'); var dd = String(d.getDate()).padStart(2, '0'); return '' + d.getFullYear() + m + dd; }
+    var today = dayKey(new Date());
+    var base = p.replace(/^\/My-Exams\//, '').replace(/^\/+/, '').replace(/\.html$/, '');
+    var extra = [];
+    ['grade', 'subj', 'subject', 'unit'].forEach(function (k) { var x = q.get(k); if (x) extra.push(k + '-' + x); });
+    var slug = (base + (extra.length ? '-' + extra.join('-') : '')).replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase();
+    if (!slug) slug = 'home';
+    slug = slug.slice(0, 60);
+    var API = 'https://abacus.jasoncameron.dev/', NS = 'myexams2026/p-' + slug + '-';
+    function hit(k) { return fetch(API + 'hit/' + NS + k, { cache: 'no-store' }).then(function (r) { return r.ok; }).catch(function () { return false; }); }
+    function get(k) { return fetch(API + 'get/' + NS + k, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { return (j && typeof j.value === 'number') ? j.value : null; }).catch(function () { return null; }); }
+    function box() {
+      var b = document.getElementById('mx-pc');
+      if (b) return b;
+      if (!document.body) return null;
+      b = document.createElement('div');
+      b.id = 'mx-pc';
+      b.style.cssText = 'margin:14px auto 18px;max-width:560px;padding:0 12px;text-align:center;font-size:12.5px;color:#6b7f88;line-height:1.7';
+      b.hidden = true;
+      (document.querySelector('main') || document.body).appendChild(b);
+      return b;
+    }
+    function show() {
+      var b = box();
+      if (!b) return;
+      Promise.all([get('devices'), get('day-' + today)]).then(function (v) {
+        if (v[0] === null && v[1] === null) return;
+        b.innerHTML = 'زيارات هذه الصفحة: <b style="color:#0f4c55">' + (v[0] === null ? '—' : v[0]) + '</b> · اليوم: <b style="color:#0f4c55">' + (v[1] === null ? '—' : v[1]) + '</b>';
+        b.hidden = false;
+      });
+    }
+    if (!owner) {
+      if (!localStorage.getItem('mp-' + slug)) { hit('devices').then(function (ok) { if (ok) { try { localStorage.setItem('mp-' + slug, today); } catch (e) {} } show(); }); }
+      if (localStorage.getItem('mpd-' + slug) !== today) {
+        Promise.all([hit('entries'), hit('day-' + today)]).then(function (rs) { if (rs[0] && rs[1]) { try { localStorage.setItem('mpd-' + slug, today); } catch (e) {} } show(); });
+      }
+    }
+    function later() { setTimeout(show, 1200); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later); else later();
+  } catch (e) {}
+})();
