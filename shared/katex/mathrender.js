@@ -407,6 +407,43 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectCss);
   else injectCss();
 
+  /* علامة المجموع Σ تُعرض معكوسة أفقيًّا كما في ورقة الوزارة. تُوسم بعد رسم KaTeX
+     ولا يتغيّر النص ولا ترتيب DOM ولا النسخ. */
+  function markSums(root) {
+    var scope = (root && root.querySelectorAll) ? root : document;
+    var list = scope.querySelectorAll('.mex .mop, .mex .mord');
+    for (var i = 0; i < list.length; i++) {
+      var t = (list[i].textContent || '').trim();
+      if (t === '\u2211' || t === '\u03A3') list[i].classList.add('mex-sum');
+    }
+    if (root && root.nodeType === 1 && typeof root.className === 'string' &&
+        /(^|\s)(mop|mord)(\s|$)/.test(root.className)) {
+      var t2 = (root.textContent || '').trim();
+      if (t2 === '\u2211' || t2 === '\u03A3') root.classList.add('mex-sum');
+    }
+  }
+  function watchSums() {
+    if (!document.getElementById('mex-sum-css')) {
+      var st = document.createElement('style');
+      st.id = 'mex-sum-css';
+      st.textContent = '.mex .mex-sum{display:inline-block;transform:scaleX(-1)}';
+      (document.head || document.documentElement).appendChild(st);
+    }
+    markSums(document);
+    if (!window.MutationObserver) return;
+    var mo = new MutationObserver(function (recs) {
+      for (var i = 0; i < recs.length; i++) {
+        for (var j = 0; j < recs[i].addedNodes.length; j++) {
+          var n = recs[i].addedNodes[j];
+          if (n && n.nodeType === 1) markSums(n);
+        }
+      }
+    });
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchSums);
+  else watchSums();
+
   window.MEX_MATH = {
     rtl: RTL,
     setRtl: function (v) { RTL = !!v; injectCss(); return RTL; },
