@@ -37,15 +37,20 @@
         .replace(/\u221A\s*([\u0660-\u06690-9]+(?:[\u066C,.][\u0660-\u06690-9]+)*)/g, function (m, x) { return radHtml(x, ''); })
         .replace(/\u221A\s*([\u0621-\u06FF]{1,2})(?![\u0621-\u06FF])/g, function (m, x) { return radHtml(x, ''); });
     }
-    function iso(x) {
-      /* إن وُجد محرّك الرياضيات (KaTeX) فهو يصفّ التعبير بنفسه: كسر فوق كسر، جذر بفوقية،
-         وأس بعد أساسه — فلا يعتمد الترتيب على اتجاه النص. */
-      if (window.MEX_MATH) return window.MEX_MATH.html(x);
+    /* عزل بسيط: رقم أو عامل داخل جملة عربية. لا يمرّ على محرّك الرياضيات،
+       لأن المحرّك يبني معادلة كاملة، والجملة ليست معادلة. */
+    function plainIso(x) {
       /* الحرف العربي داخل التعبير (هـ، س، ص، لط…) كان يُعزل كوحدة RTL فيقفز إلى يمين
          التعبير ويظهر مقلوبًا. نلفّه في bdi dir=ltr فيصير عنصرًا محايدًا داخل الكتلة. */
       var h = sup(rad(x)).replace(/[\u060C\u061B\u0621-\u06FF]+/g, '<bdi dir="ltr">$&</bdi>');
       return '<span dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap">' +
              h + '</span>';
+    }
+    /* كتل [[...]] وحدها تذهب إلى محرّك الرياضيات (KaTeX): يصفّ التعبير بنفسه — كسر فوق
+       كسر، جذر بفوقية، وأس بعد أساسه — فلا يعتمد الترتيب على اتجاه النص. */
+    function iso(x) {
+      if (window.MEX_MATH) return window.MEX_MATH.html(x);
+      return plainIso(x);
     }
     var FN = /^(لط|جا|ظا|ظت|قتا|هـ|لو|جا|حتا|قا|س|ص|ع|ن|م)$/;      /* رموز ودوال عربية */
     var MATH = /[0-9\u0660-\u0669=\u2248\u2260\u2264\u2265<>+\u2212\u00d7\u00f7^\u221a\u2211\u220f\u222b\u222a\u2229{}()\[\]|%\u061b\u060c]/;
@@ -71,9 +76,9 @@
         if (/^[=+\u00d7\u00f7\u2212\u2248\u27f8\u27f9\u2190\u2192]/.test(text) &&
             out.length && PUNCT.test(out[out.length - 1])) {
           var prev = out.pop();
-          out.push(lead + iso(prev.trim() + ' ' + text) + tail);
+          out.push(lead + plainIso(prev.trim() + ' ' + text) + tail);
         } else {
-          out.push(lead + iso(text) + tail);
+          out.push(lead + plainIso(text) + tail);
         }
       }
       run = []; arabStreak = 0;
