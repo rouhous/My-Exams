@@ -326,6 +326,27 @@
     }
   }
 
+  /* ---------- تدوين عربي: يبقى نصًّا داخل الجملة ----------
+     التعبير الذي كلّه تدوين عربي (حروف وأرقام وعمليات) لا يحتاج محرّك الرياضيات:
+     كان المحرّك يقسّمه إلى مقاطع \text{} كل واحد كتلة مستقلة، فتظهر الجملة قطعًا
+     صغيرة منفصلة. هنا يُعرض التعبير نصًّا في خط الجملة نفسه، والأس مرتفع.
+     المحرّك يبقى للكسور والجذور والمجموع والنسبة والتكامل واللاتيني وحده. */
+  var HARD = /[\/\u2044\u221A\u221B\u2211\u03A3\u03C0\u222B\u220F]/;
+  function plainRun(src) {
+    var h = esc(String(src == null ? '' : src));
+    h = h.replace(/\^\(([^)]{1,18})\)/g, '<sup>($1)</sup>')
+         .replace(/\^([\u0660-\u0669\d]+|[A-Za-z]{1,4}|[\u0621-\u06FF]{1,3})/g, '<sup>$1</sup>');
+    return '<span class="mex mexp" dir="rtl" style="direction:rtl;unicode-bidi:isolate">' + h + '</span>';
+  }
+  function isPlainRun(src) {
+    var s = String(src == null ? '' : src);
+    return !!s.trim() && AR.test(s) && !HARD.test(s);
+  }
+  function renderInline(src, opts) {
+    if (isPlainRun(src)) return plainRun(src);
+    return wrap(rawHtml(src, opts));
+  }
+
   /* ---------- output ---------- */
   function esc(v) {
     return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -380,7 +401,7 @@
     var re = /\[\[([^\]]+)\]\]/g;
     while ((m = re.exec(s))) {
       out += esc(s.slice(last, m.index));
-      out += wrap(rawHtml(m[1], opts));
+      out += renderInline(m[1], opts);
       last = m.index + m[0].length;
     }
     out += esc(s.slice(last));
@@ -448,7 +469,7 @@
     rtl: RTL,
     setRtl: function (v) { RTL = !!v; injectCss(); return RTL; },
     toTex: function (src) { return RTL ? toTexRtl(src) : toTex(src); },
-    html: function (src, opts) { return wrap(rawHtml(src, opts)); },
+    html: function (src, opts) { return renderInline(src, opts); },
     sentence: sentence
   };
 })();
