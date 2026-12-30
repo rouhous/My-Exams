@@ -336,6 +336,11 @@
     var h = esc(String(src == null ? '' : src));
     h = h.replace(/\^\(([^)]{1,18})\)/g, '<sup>($1)</sup>')
          .replace(/\^([\u0660-\u0669\d]+|[A-Za-z]{1,4}|[\u0621-\u06FF]{1,3})/g, '<sup>$1</sup>');
+    /* العدد السالب وحدة واحدة: تُعزل من اليسار إلى اليمين مع إشارتها، وإلا وضع
+       التخطيط من اليمين الإشارة بعد الرقم فصار «−٥» يُقرأ «٥−». الطرح بين عددين
+       لا يتأثر: الإشارة هناك فاصل، وترتيبها من اليمين صحيح أصلًا. */
+    h = h.replace(/([\u2212-])([\u0660-\u0669\d][\u0660-\u0669\d\u066B\u066C.,\u066B]*)/g,
+      '<span class="mexsign" dir="ltr" style="direction:ltr;unicode-bidi:isolate">$1$2</span>');
     return '<span class="mex mexp" dir="rtl" style="direction:rtl;unicode-bidi:isolate">' + h + '</span>';
   }
   function isPlainRun(src) {
