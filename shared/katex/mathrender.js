@@ -368,7 +368,10 @@
   }
 
   function wrap(h) {
-    return '<span class="mex" dir="ltr" style="direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;vertical-align:middle">' + h + '</span>';
+    /* في وضع اليمين تُعرض المقاطع كوحدات معزولة داخل حاوية rtl، فيأتي أول مقطع
+       في أقصى اليمين ويتبعه التالي إلى يساره — ترتيب منطقي، عرض من اليمين. */
+    var d = RTL ? 'rtl' : 'ltr';
+    return '<span class="mex" dir="' + d + '" style="direction:' + d + ';unicode-bidi:isolate;display:inline-block;white-space:nowrap;vertical-align:middle">' + h + '</span>';
   }
 
   /* A whole Arabic sentence: [[...]] blocks become rendered formulas, the rest stays text. */
