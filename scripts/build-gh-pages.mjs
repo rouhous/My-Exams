@@ -6,7 +6,15 @@ import { join, dirname, extname } from 'node:path';
 const SRC = process.argv[2] || '.';
 const OUT = process.argv[3] || 'gh-pages-build';
 const BASE = '/My-Exams/';
-const SKIP = new Set(['.git', 'node_modules', 'gh-pages-build', '.github']);
+/* نفس استثناءات scripts/build-pages.mjs: بلا أصوات ولا مجلدات الصفوف الثقيلة،
+   وإلا تجاوز المنشور حدّ GitHub Pages (١ جيجابايت) وسقط الموقع. */
+const SKIP = new Set(['.git', 'node_modules', 'gh-pages-build', 'dist-pages', '.github',
+  'upper-audio', 'audio-natural',
+  'grade5', 'grade9', 'grade10', 'grade11', 'grades5-6', 'grades7-8',
+  'mixed-exams', 'targeted_units', 'revision', 'android-app', 'android-shell', 'review']);
+const SKIP_PATHS = ['shared/audio'];
+const SKIP_EXT = new Set(['.zip']);
+const MAX_MB = Number(process.env.MAX_MB || 900);
 const TEXT = new Set(['.html', '.htm', '.css', '.js', '.mjs', '.json', '.webmanifest', '.txt', '.svg']);
 const ROOTS = ['data', 'shared', 'icons', 'audio-natural', 'upper-audio', 'grade9', 'grade10', 'grade11', 'grade12',
   'grades5-6', 'grades7-8', 'mixed-exams', 'short-tests', 'targeted_units', 'tests', 'revision', 'reference',
@@ -31,6 +39,8 @@ function walk(dir, rel = '') {
     if (SKIP.has(name)) continue;
     const abs = join(dir, name);
     const r = rel ? `${rel}/${name}` : name;
+    if (SKIP_PATHS.some((p) => r === p || r.startsWith(p + '/'))) continue;
+    if (SKIP_EXT.has(extname(name).toLowerCase())) continue;
     const st = statSync(abs);
     if (st.isDirectory()) { walk(abs, r); continue; }
     const dest = join(OUT, r);
@@ -48,4 +58,20 @@ function walk(dir, rel = '') {
 
 walk(SRC);
 writeFileSync(join(OUT, '.nojekyll'), '');
-console.log('built', OUT);
+
+/* الحجم قبل الدفع: إن تجاوز الحد نفشل ولا ندفع شيئًا. */
+function du(dir) {
+  let total = 0;
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    const st = statSync(p);
+    total += st.isDirectory() ? du(p) : st.size;
+  }
+  return total;
+}
+const mb = Math.round(du(OUT) / 1048576);
+console.log('built', OUT, mb + ' MB', '(limit ' + MAX_MB + ' MB)');
+if (mb > MAX_MB) {
+  console.error('REFUSING TO PUBLISH: ' + mb + ' MB exceeds ' + MAX_MB + ' MB');
+  process.exit(1);
+}
