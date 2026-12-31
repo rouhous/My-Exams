@@ -35,7 +35,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "He worked at a small hotel"
           ],
           "a": 2,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "The interviewer asks about Hamad's summer holiday, and Hamad answers that he spent it working at a small hotel: \"I spent my summer holiday working at a small hotel.\" He applied because the manager needed an extra person at the front desk for July and August."
         },
         {
           "m": 1,
@@ -46,7 +47,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "His uncle knew the manager"
           ],
           "a": 2,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "Hamad explains that he got the job through his uncle: \"My uncle knows the manager.\" So the correct answer is that his uncle knew the manager; there is no mention of an advertisement, an interview test or a school programme."
         },
         {
           "m": 1,
@@ -57,7 +59,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Learning German"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Asked what was hardest, Hamad says at once: \"The telephone, definitely. People talk quickly, and it is difficult to understand them when you cannot see their faces.\" The telephone, not the bags or the booking of tours, was the hardest part."
         },
         {
           "m": 1,
@@ -68,7 +71,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "He gave a family the wrong key"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "Hamad describes one mistake: \"Once I gave a family the wrong key. They walked into somebody else's room, and the guest inside was fast asleep.\" He then apologised and the manager was kind to him."
         },
         {
           "m": 1,
@@ -79,7 +83,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "At lunchtime"
           ],
           "a": 0,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The evening shift was the busiest, because \"most guests arrived after the flights landed\". The text gives no busiest time in the morning or at midday, so the evening is the correct answer."
         },
         {
           "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "A watch"
           ],
           "a": 1,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "With his earnings Hamad \"saved enough to buy a laptop for university\", so a laptop is the right answer; he did not buy a phone, a car or clothes with the money."
         },
         {
           "m": 1,
@@ -101,7 +107,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Hotel management"
           ],
           "a": 2,
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "At the end Hamad says: \"I used to want to study engineering, but now I am thinking about hotel management.\" His plans have changed, so hotel management is the correct answer."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and for each item, shade in the bubble next to the correct answer.",
@@ -170,7 +177,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "The garden"
           ],
           "a": 0,
-          "paperNumber": 12
+          "paperNumber": 12,
+          "e": "Noura describes how the work was shared at the festival: \"Some of us were to greet guests, others to help in the kitchen, and I was asked to look after the information desk.\" She was therefore responsible for the information desk."
         },
         {
           "m": 1,
@@ -181,7 +189,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "She closed the courtyard"
           ],
           "a": 1,
-          "paperNumber": 13
+          "paperNumber": 13,
+          "e": "When the guesthouse was full, Mrs Fatma \"gathered all of us in the courtyard\" and \"did not shout or panic\". She stayed calm and organised the work, which is the correct answer; she did not shout at the students or close the courtyard."
         },
         {
           "m": 1,
@@ -192,7 +201,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "They remembered how warmly they were treated"
           ],
           "a": 2,
-          "paperNumber": 14
+          "paperNumber": 14,
+          "e": "The family \"left a note in the guest book\" saying that \"what they remembered most was not the building, but how warmly they had been treated\". They did not ask for a cheaper room or complain about the bread."
         },
         {
           "m": 1,
@@ -203,7 +213,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Working very fast"
           ],
           "a": 0,
-          "paperNumber": 15
+          "paperNumber": 15,
+          "e": "Noura's conclusion is that \"good service is mostly about attention, noticing what a person needs before they have to ask\". Speaking languages and working fast are useful, but not what she calls the heart of good service."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and answer each item as instructed.",
@@ -360,7 +371,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 26
+          "paperNumber": 26,
+          "e": "Text A says: \"Guests who would like a late checkout should ask at the front desk before noon.\" Asking for a late checkout is therefore possible, so the statement is true."
         },
         {
           "m": 1,
@@ -370,7 +382,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 27
+          "paperNumber": 27,
+          "e": "Text B explains that the sea-view room is not available and offers \"a garden room at the same price\". The replacement room costs the same, so it is not more expensive: the statement is false."
         },
         {
           "m": 1,
@@ -380,7 +393,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 28
+          "paperNumber": 28,
+          "e": "Text C says of experience: \"Previous experience is helpful but not essential. Training is provided during the first two weeks.\" Experience is not required, so the statement is false."
         },
         {
           "m": 1,
@@ -390,7 +404,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 29
+          "paperNumber": 29,
+          "e": "Text D ends: \"The room was small, but spotless. We would happily stay again.\" The reviewer clearly enjoyed the stay, so the statement is true."
         },
         {
           "m": 1,
@@ -400,7 +415,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 30
+          "paperNumber": 30,
+          "e": "Text E gives the numbers: \"180 came to buy gifts, 70 came for the food and 50 came to take photographs.\" Most visitors came to buy gifts, not for the food, so the statement is false."
         },
         {
           "m": 1,
@@ -410,7 +426,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 31
+          "paperNumber": 31,
+          "e": "Text F tells staff to \"phone every booked guest this evening, apologise politely and offer them a different date\". A different date will be offered, so the statement is true."
         },
         {
           "m": 1,
@@ -420,7 +437,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 32
+          "paperNumber": 32,
+          "e": "Text G says that \"some residents complain that the streets then become very crowded and noisy\". Only some residents complain, so it is not true that all residents enjoy the busy streets: the statement is false."
         }
       ],
       "instruction": "Read the short texts. Then answer the items that follow.",
@@ -448,7 +466,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "To apply for a job"
           ],
           "a": 0,
-          "paperNumber": 33
+          "paperNumber": 33,
+          "e": "Sara opens her email with her purpose: \"I am writing to ask about a stay for my family in the first week of April.\" She is not complaining about a bill or applying for a job."
         },
         {
           "m": 1,
@@ -459,7 +478,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "They have a sea view"
           ],
           "a": 1,
-          "paperNumber": 34
+          "paperNumber": 34,
+          "e": "Sara mentions her grandmother, \"who finds stairs difficult\", and for that reason asks about the two ground-floor rooms. The rooms are not chosen because they are cheaper or because they have a sea view."
         },
         {
           "m": 1,
@@ -470,7 +490,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Whether they can be booked together"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 35,
+          "e": "About the two ground-floor rooms Sara writes: \"the page does not say whether they can be booked together\". Her question is whether the family can book the two rooms together."
         },
         {
           "m": 1,
@@ -481,7 +502,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "A doctor on call"
           ],
           "a": 0,
-          "paperNumber": 36
+          "paperNumber": 36,
+          "e": "Khalid answers: \"our chef can prepare meals without nuts if you tell us in advance\". The lodge offers meals prepared without nuts; it does not promise a separate kitchen or a doctor on call."
         },
         {
           "m": 1,
@@ -492,7 +514,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "They pay extra"
           ],
           "a": 1,
-          "paperNumber": 37
+          "paperNumber": 37,
+          "e": "Khalid explains that \"check-in begins at two in the afternoon, but if you arrive earlier we will keep your luggage safe while the rooms are made ready\". The luggage is kept safe, so that is the correct answer."
         },
         {
           "m": 1,
@@ -503,7 +526,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Evenings are cool at that height"
           ],
           "a": 2,
-          "paperNumber": 38
+          "paperNumber": 38,
+          "e": "Khalid warns: \"It is cool at this height in the evenings, so bring warm clothes.\" Warm clothes are needed because the evenings are cool, not because the rooms have no heating or because it rains daily."
         },
         {
           "m": 1,
@@ -514,7 +538,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "A swimming pool"
           ],
           "a": 0,
-          "paperNumber": 39
+          "paperNumber": 39,
+          "e": "In her second email Sara asks: \"does the lodge arrange walks with a guide?\" She wants to know about guided walks for her brothers, not about an airport transfer or a swimming pool."
         },
         {
           "m": 1,
@@ -525,7 +550,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Breakfast ends at eight"
           ],
           "a": 1,
-          "paperNumber": 40
+          "paperNumber": 40,
+          "e": "Khalid replies that the lodge offers \"guided walks every morning at seven, before the sun gets too hot\". The early start is because it is cooler before the sun gets hot, not because the guide is busy later or because breakfast ends at eight."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
@@ -619,7 +645,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Hospitality workers are often unnoticed by guests"
           ],
           "a": 2,
-          "paperNumber": 47
+          "paperNumber": 47,
+          "e": "The first paragraph points out that when tourists find a warm welcome and a clean room, \"they rarely think about the people who made it possible\". The main idea is that the work of hospitality staff often goes unnoticed."
         },
         {
           "m": 1,
@@ -630,7 +657,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "Menus are long"
           ],
           "a": 0,
-          "paperNumber": 48
+          "paperNumber": 48,
+          "e": "The article says that speaking more than one language is an advantage \"especially in places which welcome visitors from many countries\". Languages help because visitors come from many countries."
         },
         {
           "m": 1,
@@ -641,7 +669,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "The hours are short"
           ],
           "a": 1,
-          "paperNumber": 49
+          "paperNumber": 49,
+          "e": "The article explains that many people \"start in simple jobs\", that a luggage carrier may become a supervisor and a kitchen assistant a head chef, and that hotels \"often offer training courses\". The industry attracts school leavers because they can start simply and be trained."
         },
         {
           "m": 1,
@@ -652,7 +681,8 @@ window.PAPERS["g12-english-trial-core-u3"] = {
             "A small act of kindness was remembered"
           ],
           "a": 2,
-          "paperNumber": 50
+          "paperNumber": 50,
+          "e": "The last paragraph says that a guest who returns and asks for the same member of staff by name \"is the best reward, because it shows that a small act of kindness was remembered\". The correct answer is that a small act of kindness was remembered."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
