@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
 <link rel="stylesheet" href="./shared/learn-path.css?v=23256ea6">
-<style>.cg a.row,.cg a.row:visited{color:inherit;text-decoration:none}.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}</style>
+<style>.cg a.row,.cg a.row:visited{color:inherit;text-decoration:none}.cg .row .ic.img{width:64px;height:48px;border-radius:12px;background:#fff;border:1px solid rgba(15,76,85,.14);overflow:hidden}.cg .row .ic.img img{width:100%;height:100%;object-fit:contain;display:block}.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}</style>
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=d125f855">
 <link rel="stylesheet" href="./shared/jahez-grade-preview.css?v=5e8e66fb">
 <link rel="stylesheet" href="./shared/jahez-g5-continuity.css?v=55f488bc">
@@ -30,6 +30,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script src="./shared/zsum.js?v=ab23c56c"></script>
 <script data-zidx="1" src="./shared/zunits.js?v=88e63d0b"></script>
+<script src="./shared/card-images.js?v=5275ca5b"></script>
 <script src="./shared/papers-index.js?v=46510af4"></script>
 <script src="./shared/papers-manifest.js?v=d0214a2e"></script>
 <script src="./shared/papers-list.js?v=b0c178de"></script>
@@ -91,7 +92,8 @@ var t1=termObj('1'),t2=termObj('2');
 var hasT1=!!(t1&&((t1.units&&t1.units.length)||t1.book));
 var hasT2=!!(t2&&t2.units&&t2.units.length);
 var enc=encodeURIComponent(n),te=trainURL(n,g);
-function row(href,ic,t,sm){return '<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'"><div class="ic">'+ic+'</div><div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
+function cardImg(gg,nn,key){try{var m=(window.CARD_IMAGES||{})[String(gg)];var s=m&&m[nn];return (s&&s[key])||''}catch(e){return ''}}
+function row(href,ic,t,sm){var isImg=typeof ic==='string'&&/\.(webp|png|jpe?g|svg)$/.test(ic);var box=isImg?'<div class="ic img"><img src="'+ic+'" alt="" loading="lazy"></div>':'<div class="ic">'+ic+'</div>';return '<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'">'+box+'<div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
 function pend(ic,t,sm){return '<div class="row" style="color:inherit"><div class="ic">'+ic+'</div><div><b>'+t+' <span class="lp-badge soon">قيد الإعداد</span></b><small>'+sm+'</small></div></div>'}
 var terms=[];if(hasT1)terms.push('1');if(hasT2)terms.push('2');
 function parse(){var hh=location.hash.replace(/^#/,'');var h=/^t[12]/.test(hh)?hh.split('/'):[];var t=h[0]?h[0].replace('t',''):'';var sec=h[1]||'';if(terms.length===1&&terms[0]!==t){t=terms[0]}
@@ -158,19 +160,19 @@ function sectionHTML(term,sec,cur,paps,en){
  if(sec==='train'){
   if(te)o+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');
   if(hasT)o+=row('./cards.html?grade='+g+'&subject='+enc+tk,'▣','بطاقات الأسئلة','بطاقات من أسئلة المادة: وحدة أو مخصص');
-  units.forEach(function(u){o+=row(zbase+'&unit='+u.u,u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
+  units.forEach(function(u){o+=row(zbase+'&unit='+u.u,cardImg(g,n,'u'+u.u)||u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
   if(!units.length&&!te)o+=pend('✎','وحدات','لم تُنشر وحدات هذه المادة بعد');
   if(hasComp)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
   o+=listRows(term,['train'],'✎','تدريب · بنك أسئلة',paps);
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
  }else if(sec==='rev'){
   o+=listRows(term,['rev'],'↻',en?'مراجعة — بالشكل الوزاري':'مراجعة شاملة · بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
-  units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
+  units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,cardImg(g,n,'u'+u.u)||'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
   var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
-  if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,'☰',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
+  if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,cardImg(g,n,'sum')||'☰',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
   if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
-  if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
+  if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,cardImg(g,n,'rev')||'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
  }else{
   var ZA=(typeof ZAW!=='undefined')?ZAW:[];
   var mrows=ZA.filter(function(r){return r[0]===g&&r[3]===n&&String(r[2])===String(term)&&r[7]!=='l'});
