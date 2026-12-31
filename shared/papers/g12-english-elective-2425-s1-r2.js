@@ -42,6 +42,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "social"
      ],
      "a": 2,
+      "e": "social. «the doll experiment relies on the concept of social learning.»",
      "paperNumber": 1
     },
     {
@@ -53,6 +54,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "Ukraine"
      ],
      "a": 0,
+      "e": "Canada. «he's a Canadian psychologist who was born in Canada in 1925.»",
      "paperNumber": 2
     },
     {
@@ -64,6 +66,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "1963"
      ],
      "a": 1,
+      "e": "1961. «He started his experiment in 1961 and continued it until 1963.»",
      "paperNumber": 3
     },
     {
@@ -75,6 +78,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "punishment"
      ],
      "a": 0,
+      "e": "imitation. «the idea of Bandura's experiment was learning through imitation.»",
      "paperNumber": 4
     },
     {
@@ -86,6 +90,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "cooperative"
      ],
      "a": 1,
+      "e": "aggressive. «he decided to focus on aggressive behavior.»",
      "paperNumber": 5
     },
     {
@@ -97,6 +102,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "62"
      ],
      "a": 0,
+      "e": "30. «There were 32 boys and 30 girls, making a total of 62 children.»",
      "paperNumber": 6
     },
     {
@@ -107,6 +113,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «They were between three and six years old and were divided into three groups.»",
      "paperNumber": 7
     },
     {
@@ -117,6 +124,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «The second saw an adult treating the doll nicely», so it did observe a model.",
      "paperNumber": 8
     },
     {
@@ -127,6 +135,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «About 88% of the boys… imitated aggressive behaviors compared to around 50% of the girls», so they behaved differently.",
      "paperNumber": 9
     },
     {
@@ -137,6 +146,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «the results of this experiment have raised concerns about… the influence of violent video games on children's behavior.»",
      "paperNumber": 10
     }
    ]
@@ -461,6 +471,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "special education"
      ],
      "a": 2,
+      "e": "special education. «she majored in special education and graduated with a bachelor's degree in 2009.»",
      "paperNumber": 33
     },
     {
@@ -472,6 +483,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "previous"
      ],
      "a": 1,
+      "e": "serious. She saw children with «severe developmental disorders», so severe means serious.",
      "paperNumber": 34
     },
     {
@@ -483,6 +495,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "2016"
      ],
      "a": 0,
+      "e": "2014. «In early 2014, Maha took the courageous step of launching a small learning initiative at home.»",
      "paperNumber": 35
     },
     {
@@ -494,6 +507,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "visual"
      ],
      "a": 1,
+      "e": "individual. «Maha's personalised approach allowed her to address each child's strengths and weaknesses.»",
      "paperNumber": 36
     },
     {
@@ -505,6 +519,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "university"
      ],
      "a": 0,
+      "e": "organisation. She «secured a small grant of $10,000 in 2016 from a local organisation.»",
      "paperNumber": 37
     },
     {
@@ -516,6 +531,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "difficulties"
      ],
      "a": 2,
+      "e": "difficulties. «Running the centre… presented numerous challenges», and she continued «despite these obstacles», so obstacles means difficulties.",
      "paperNumber": 38
     },
     {
@@ -527,6 +543,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "50"
      ],
      "a": 2,
+      "e": "50. «By 2018, enrollment had grown to 50 students, with a waiting list of 20 more children.»",
      "paperNumber": 39
     },
     {
@@ -538,6 +555,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "stopped"
      ],
      "a": 0,
+      "e": "caused. «The story sparked a wider conversation», so sparked means caused.",
      "paperNumber": 40
     },
     {
@@ -554,6 +572,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "International funding for the centre"
      ],
      "a": 1,
+      "e": "Maha's educational background. Paragraph 1 covers her studies at Taiz University and her degree in special education.",
      "paperNumber": 41
     },
     {
@@ -570,6 +589,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "International funding for the centre"
      ],
      "a": 3,
+      "e": "How Maha used her savings. Paragraph 2 says she used her savings to buy materials for around $200.",
      "paperNumber": 42
     },
     {
@@ -586,6 +606,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "International funding for the centre"
      ],
      "a": 0,
+      "e": "The Taiz Centre is established. Paragraph 3 describes the grant, the rented building and the official opening in April 2016.",
      "paperNumber": 43
     },
     {
@@ -602,6 +623,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "International funding for the centre"
      ],
      "a": 6,
+      "e": "Problems faced by the centre. Paragraph 5 lists power outages, supply shortages and the shutdown in 2017.",
      "paperNumber": 44
     },
     {
@@ -618,6 +640,7 @@ window.PAPERS["g12-english-elective-2425-s1-r2"] = {
       "International funding for the centre"
      ],
      "a": 4,
+      "e": "National recognition for the centre. Paragraph 7 says a Yemeni TV channel visited the centre and the story sparked a wider conversation.",
      "paperNumber": 45
     }
    ]
