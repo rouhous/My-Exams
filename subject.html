@@ -93,7 +93,7 @@ var hasT1=!!(t1&&((t1.units&&t1.units.length)||t1.book));
 var hasT2=!!(t2&&t2.units&&t2.units.length);
 var enc=encodeURIComponent(n),te=trainURL(n,g);
 function cardImg(gg,nn,key){try{var m=(window.CARD_IMAGES||{})[String(gg)];var s=m&&m[nn];return (s&&s[key])||''}catch(e){return ''}}
-function row(href,ic,t,sm){var isImg=typeof ic==='string'&&/\.(webp|png|jpe?g|svg)$/.test(ic);var box=isImg?'<div class="ic img"><img src="'+ic+'" alt="" loading="lazy"></div>':'<div class="ic">'+ic+'</div>';return '<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'">'+box+'<div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
+function row(href,ic,t,sm,blank){var isImg=typeof ic==='string'&&/\.(webp|png|jpe?g|svg)$/.test(ic);var box=isImg?'<div class="ic img"><img src="'+ic+'" alt="" loading="lazy"></div>':'<div class="ic">'+ic+'</div>';var tg=blank?' target="_blank" rel="noopener"':'';return '<a class="row live" style="text-decoration:none;color:inherit" href="'+href+'"'+tg+'>'+box+'<div><b>'+t+'</b><small>'+sm+'</small></div></a>'}
 function pend(ic,t,sm){return '<div class="row" style="color:inherit"><div class="ic">'+ic+'</div><div><b>'+t+' <span class="lp-badge soon">قيد الإعداد</span></b><small>'+sm+'</small></div></div>'}
 var terms=[];if(hasT1)terms.push('1');if(hasT2)terms.push('2');
 function parse(){var hh=location.hash.replace(/^#/,'');var h=/^t[12]/.test(hh)?hh.split('/'):[];var t=h[0]?h[0].replace('t',''):'';var sec=h[1]||'';if(terms.length===1&&terms[0]!==t){t=terms[0]}
@@ -169,6 +169,20 @@ function sectionHTML(term,sec,cur,paps,en){
   o+=listRows(term,['rev'],'↻',en?'مراجعة — بالشكل الوزاري':'مراجعة شاملة · بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
   if(units.length)o+='<div class="tree-h" style="grid-column:1/-1">مراجعة المادة — الوحدة ثم دروسها</div>';
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,cardImg(g,n,'u'+u.u)||'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
+  var rv=(window.CARD_IMAGES||{})[String(g)]&&(window.CARD_IMAGES||{})[String(g)][n]||{};
+  if(rv.rv1||rv.sm1||rv.rv2||rv.sm2){
+   o+='<div class="tree-h" style="grid-column:1/-1">ملفات مراجعة عامة</div>';
+   var rf=[['rv1','مراجعة امتحانية — الفصل الأول','باسم الراجحي · PDF','t1-exam'],
+           ['sm1','ملخص شامل — الفصل الأول','أ. عبدالله بن خلفان المشرفي · PDF','t1-summary'],
+           ['rv2','مراجعة امتحانية — الفصل الثاني','سعيد مالك · PDF','t2-exam'],
+           ['sm2','ملخص شامل — الفصل الثاني','أ. عبدالله بن خلفان المشرفي · PDF','t2-summary']];
+   var slug=(window.PapersIndex&&PapersIndex.slug?PapersIndex.slug(n):'');
+   rf.forEach(function(f){
+    if(!rv[f[0]])return;
+    var p='./shared/revfiles/g'+g+'-'+slug+'-'+f[3]+'.pdf';
+    o+=row(p,rv[f[0]],f[1],f[2],1);
+   });
+  }
   var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
 
   if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
