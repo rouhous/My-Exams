@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script src="/shared/access-gate.js?v=37f08f44"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>الوحدة ٤ · اختبار</title>
+<base href="/">
+<script>
+/* مسار قصير: يبقى في شريط العنوان، ويُكمل المعاملات الناقصة قبل تحميل صفحة المادة.
+   كل الملفات تُطلب من مجلد التطبيق عبر <base>، لا من جذر النطاق. */
+(function () {
+  var B = document.querySelector('base').href;          /* .../My-Exams/ */
+  var T = B + 'paper.html';
+  var D = { 'paper': 'g12-mathadv-u4-t1' };
+  var N = window.URLSearchParams;
+  window.URLSearchParams = function (init) {
+    var u = new N(init == null ? '' : init);
+    Object.keys(D).forEach(function (k) { if (!u.get(k)) u.set(k, D[k]); });
+    return u;
+  };
+  window.URLSearchParams.prototype = N.prototype;
+  function go() {
+    fetch(T, { cache: 'no-store', credentials: 'same-origin' })
+      .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (h) {
+        if (/<base\s+href=/i.test(h)) h = h.replace(/<base\s+href="[^"]*"[^>]*>/i, '<base href="' + B + '">');
+        else h = h.replace(/<head([^>]*)>/i, '<head$1><base href="' + B + '">');
+        document.open(); document.write(h); document.close();
+      })
+      .catch(function () { location.replace(T + '?' + new URLSearchParams(D).toString()); });
+  }
+  /* لا نكتب الصفحة قبل أن تقرّر البوابة: المفتوح يفتح، والمغلق تُحوّله البوابة. */
+  function start() {
+    var n = 0;
+    (function wait() {
+      if (window.MEX_ACCESS_ALLOWED === true) return go();
+      if (window.MEX_ACCESS_ALLOWED === false) return;
+      if (n++ > 40) return go();
+      setTimeout(wait, 40);
+    })();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+</head>
+<body></body>
+</html>
