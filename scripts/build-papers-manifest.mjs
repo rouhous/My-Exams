@@ -19,12 +19,19 @@ function fieldOf(src, key) {
   const m = src.match(new RegExp('"?\\b' + key + '"?\\s*:\\s*"([^"]*)"'));
   return m ? m[1].replace(/\s+/g, ' ').trim() : '';
 }
-function instOf(h1) {
+function instOf(h1, scope) {
   const t = String(h1 || '');
+  const sc = String(scope || '');
+  /* الجهات الخاصة أولًا: غلافها يبدأ بـ«دبلوم التعليم العام (…الجهة…)»،
+     ففحص «تعليم عام» قبلها يبتلعها كلها (أربع أوراق دور ثانٍ ٢٠٢٤/٢٠٢٥ بنفس الاسم). */
+  if (/كلية الحرس السلطاني/.test(t)) return 'كلية الحرس السلطاني العماني التقنية';
+  if (/التربية الخاصة/.test(t)) return 'التربية الخاصة';
   if (/معاهد العلوم الإسلامية|معهد/.test(t)) return 'معاهد إسلامية';
   if (/ثنائية اللغة|ثنائي اللغة/.test(t)) return 'ثنائية اللغة الخاصة';
+  /* «اللغة العربية (٢)» لدبلوم التعليم العام والعلوم الإسلامية: الجهة في الـscope لا الغلاف */
+  if (/دبلوم التعليم العام والعلوم الإسلامية/.test(sc)) return 'تعليم عام والعلوم الإسلامية';
   if (/دبلوم التعليم العام|تعليم عام/.test(t)) return 'تعليم عام';
-  if (/التربية الخاصة/.test(t)) return 'التربية الخاصة';
+  if (/دبلوم التعليم العام/.test(sc)) return 'تعليم عام';
   return '';
 }
 /* اسم الاختبار كما على أول صفحة الورقة: الدور + الجهة + السنة، بلا أرقام ولا «شامل» */
@@ -33,7 +40,7 @@ function paperTitle(id, src) {
   const round = fieldOf(src, 'round');
   const year = fieldOf(src, 'year');
   const h1 = fieldOf(src, 'h1');
-  const inst = instOf(h1);
+  const inst = instOf(h1, fieldOf(src, 'scope'));
   if (type === 'trial' || /-trial/.test(id)) {
     return 'اختبار تجريبي' + (year ? ' — ' + year : '');
   }
@@ -42,6 +49,8 @@ function paperTitle(id, src) {
     const parts = [];
     parts.push(round ? 'اختبار ' + round : 'اختبار وزاري');
     if (inst) parts.push(inst);
+    const model = (fieldOf(src, 'scope').match(/\(نموذج (ثالث|رابع|ثانٍ|أول)\)/) || [])[1];
+    if (model) parts.push('نموذج ' + model);
     if (year) parts.push(year);
     return parts.join(' — ');
   }
@@ -171,11 +180,11 @@ for (const f of files) {
   const prev = prevById[id];
   if (prev) {
     const nt = paperTitle(id, s) || prev.t;
-    const yr2 = fieldOf(s, 'year'), inst2 = instOf(fieldOf(s, 'h1')), rd2 = fieldOf(s, 'round');
+    const yr2 = fieldOf(s, 'year'), inst2 = instOf(fieldOf(s, 'h1'), fieldOf(s, 'scope')), rd2 = fieldOf(s, 'round');
     list[g][sub][t].push({ ...prev, t: nt, ...(yr2 ? { yr: yr2 } : {}), ...(inst2 ? { inst: inst2 } : {}), ...(rd2 ? { rd: rd2 } : {}) });
     continue;
   }
-  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(fieldOf(s,'year') ? { yr: fieldOf(s,'year') } : {}), ...(instOf(fieldOf(s,'h1')) ? { inst: instOf(fieldOf(s,'h1')) } : {}), ...(fieldOf(s,'round') ? { rd: fieldOf(s,'round') } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
+  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(fieldOf(s,'year') ? { yr: fieldOf(s,'year') } : {}), ...(instOf(fieldOf(s,'h1'), fieldOf(s,'scope')) ? { inst: instOf(fieldOf(s,'h1'), fieldOf(s,'scope')) } : {}), ...(fieldOf(s,'round') ? { rd: fieldOf(s,'round') } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
 
