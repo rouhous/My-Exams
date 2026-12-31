@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-biology-u3-t1'] = {
+window.PAPERS["g12-biology-u3-t1"] = {
  "id": "g12-biology-u3-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-biology-u3-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "يُدخل جين الإنسولين البشري في بلازميد بكتيري، فتُنتج البكتيريا المعدّلة الهرمون على هيئة عديد ببتيد ثم يُنقّى ويُستخدم في العلاج."
     }
    ]
   }

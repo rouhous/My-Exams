@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-biology-u2-t1'] = {
+window.PAPERS["g12-biology-u2-t1"] = {
  "id": "g12-biology-u2-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-biology-u2-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "Tt × tt ينتج 50% نباتًا طويلًا (Tt) و50% قصيرًا (tt)، أي نسبة 1 : 1."
     }
    ]
   }

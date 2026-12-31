@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-biology-u5-t1'] = {
+window.PAPERS["g12-biology-u5-t1"] = {
  "id": "g12-biology-u5-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-biology-u5-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "يتحكم الجسم بجهازين: الجهاز العصبي (سريع، قصير الأمد، نبضات عصبية) وجهاز الغدد الصماء (بطيء، طويل الأمد، هرمونات في الدم)."
     }
    ]
   }
