@@ -223,7 +223,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 16
-    },
+    ,
+          "e": "المعنى أن المطبات تخفف الحوادث، والفعل الذي يعني «يقلل» هو reduce، بينما introduce و produce و use لا تعطي هذا المعنى في السياق."},
     {
      "m": 0.5,
      "q": "Khalid is a really talented football player who plays with ____________.",
@@ -235,7 +236,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 17
-    },
+    ,
+          "e": "اللاعب الموهوب يلعب بحماس وشغف، والكلمة المناسبة passion، أما nutrition و direction و reaction فلا تصف طريقة اللعب."},
     {
      "m": 0.5,
      "q": "The Paradise Hotel has many ____________ including restaurants, and its own movie theatre.",
@@ -247,7 +249,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 18
-    },
+    ,
+          "e": "المرافق والخدمات التي يقدمها الفندق تسمى amenities، وهي هنا المطاعم والسينما الخاصة بالفندق. activities و events أنشطة، و issues مشكلات."},
     {
      "m": 0.5,
      "q": "She won first prize in the competition and her parents were ____________ of her.",
@@ -259,7 +262,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 19
-    },
+    ,
+          "e": "التعبير الصحيح هو proud of أي فخور بها، أما concern و nervous و ambitious فلا تتفق مع «فازت بالجائزة الأولى»."},
     {
      "m": 0.5,
      "q": "Oman ____________ gas to different countries such as Korea, Japan, and India.",
@@ -271,7 +275,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 20
-    }
+    ,
+          "e": "عُمان تصدّر الغاز إلى دول أخرى، فالفعل exports. أما imports فيعني يستورد، وadmits و makes لا تناسب السياق."}
    ]
   },
   {
@@ -355,7 +360,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 26
-    },
+    ,
+          "e": "التنمّر الإلكتروني يستخدم التقنيات الرقمية digital، وهي الكلمة التي تصف الوسائل الإلكترونية في السياق."},
     {
      "m": 1,
      "q": "It occurs ____________ social media platforms like Facebook, YouTube, Snapchat, Instagram and TikTok.",
@@ -367,7 +373,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 27
-    },
+    ,
+          "e": "الفعل occurs يأخذ حرف الجر on مع المنصات، فيقال occurs on social media platforms."},
     {
      "m": 1,
      "q": "The person ____________ is cyberbullied should save all the evidence.",
@@ -379,7 +386,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 28
-    },
+    ,
+          "e": "المطلوب ضمير وصل للمبتدأ العائد على شخص، فيكون who لأن الموصول يعود على الشخص الذي يتعرض للتنمّر."},
     {
      "m": 1,
      "q": "The evidence may help the police ____________ the cyberbully.",
@@ -391,7 +399,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 29
-    },
+    ,
+          "e": "بعد help يأتي الفعل مجردًا من to، فتكون الإجابة identify."},
     {
      "m": 1,
      "q": "If you are worried about your ____________ or something bad happens to you online, speak to your parents.",
@@ -403,7 +412,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 30
-    }
+    ,
+          "e": "السياق عن السلامة على الإنترنت، فالكلمة safety، أما danger و service و shelter فلا تعطي معنى السلامة الشخصية."}
    ]
   },
   {
@@ -419,7 +429,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 31
-    },
+    ,
+          "e": "النص يقول إن الكاتبة لم تكن تتوقع ساعات عمل طويلة وراتبًا منخفضًا، ولذلك أرسلت سيرتها إلى شركات أخرى. فهي لا تستمتع بالعمل ساعات طويلة، والعبارة خطأ."},
     {
      "m": 1,
      "q": "In 2016, the Danube car manufacturer asked 2.9 million of its customers to return the vehicles they had bought. Faulty airbags had been fitted in the cars. There was a possibility they could explode as some car airbags had caused 18 deaths and 180 injuries worldwide.\n\nStatement: 2.9 million Danube cars exploded in 2016.",
@@ -429,7 +440,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 32
-    },
+    ,
+          "e": "النص يقول إن الشركة استدعت 2.9 مليون سيارة لأن الوسائد الهوائية معيبة وقد تنفجر، ولم تنفجر السيارات نفسها. العبارة خطأ."},
     {
      "m": 1,
      "q": "When tidying your wardrobe, it is a good idea to take everything out and place it on the bed. Sort your clothes into two piles depending on whether you want to keep them or donate them to charity. Once you have decided what to donate, wash and iron them, and put them in a sealed bag.\n\nStatement: The writer suggests that you give used clothes to charity.",
@@ -439,7 +451,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 33
-    },
+    ,
+          "e": "النص ينصح بفرز الملابس إلى ما يُحتفظ به وما يُتبرع به للجمعيات الخيرية، فالعبارة صحيحة."},
     {
      "m": 1,
      "q": "Dear Khalid,\nThank you for the gift voucher for my favourite Chinese restaurant. My family and I enjoyed a delicious meal there last night. The buffet was amazing with a huge selection of food including spicy prawns, chicken noodles and fried rice. I was so full after the main course that I could not eat any sweet dishes!\n\nStatement: The writer enjoyed some Chinese dessert.",
@@ -449,7 +462,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 34
-    },
+    ,
+          "e": "الكاتب يقول إنه كان ممتلئًا بعد الطبق الرئيسي ولم يستطع أكل أي حلويات، فلم يتناول حلوى صينية. العبارة خطأ."},
     {
      "m": 1,
      "q": "It is generally safe to drink frankincense oil but only in small amounts. It is best to mix a drop or two in a teaspoon of honey or a glass of water. It is not recommended for children. Not all brands are made for drinking, so make sure you check the label before using it.\n\nStatement: It is not good for children to drink frankincense oil.",
@@ -459,7 +473,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 35
-    },
+    ,
+          "e": "النص يقول صراحة إن زيت اللبان غير موصى به للأطفال، فالعبارة صحيحة."},
     {
      "m": 1,
      "q": "Are you tired of having to take your car to the garage for every small problem? If so, why not join our two-week car maintenance course? We will teach you some basic skills, including oil and filter servicing. The hands-on course will involve working on vehicles in our workshop.\n\nStatement: After the course, you will be a professional mechanic.",
@@ -469,7 +484,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 36
-    },
+    ,
+          "e": "الدورة تعليمية لأسبوعين تعلّم مهارات أساسية مثل تغيير الزيت والفلتر، ولا تجعل المتدرب ميكانيكيًا محترفًا. العبارة خطأ."},
     {
      "m": 1,
      "q": "Studying at university can be challenging. With a large number of classes and exams, life can be difficult and lonely. You may struggle to get to know other students. My advice to you is to join at least one club where you will meet people who share your interests.\n\nStatement: To meet new people, you are advised to join a club at college.",
@@ -479,7 +495,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 37
-    }
+    ,
+          "e": "النص ينصح بالانضمام إلى نادٍ للتعرف على أشخاص يشاركونك الاهتمامات، فالعبارة صحيحة."}
    ]
   },
   {
@@ -513,7 +530,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 38
-    },
+    ,
+          "e": "بول يكتب أن رحلته إلى تاهيتي كانت رحلة طيران من باريس استغرقت تسع عشرة ساعة ونصفًا، فباريس هي نقطة البداية."},
     {
      "m": 1,
      "q": "According to Paul, the best means of transport in Bora Bora is a ____________.",
@@ -524,7 +542,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 39
-    },
+    ,
+          "e": "يقول بول إن التنقل في بورا بورا يحتاج قاربًا لأن النقل العام محدود (حافلة واحدة) والسيارات الأجرة مكلفة."},
     {
      "m": 1,
      "q": "The second day, Paul decided to ____________.",
@@ -535,7 +554,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 40
-    },
+    ,
+          "e": "في اليوم الأول استكشف المنتجع لأنه كان متعبًا، وفي صباح اليوم التالي سبح حول الشعاب المرجانية. والخيار المطابق لما فعله في اليوم الأول هو استكشاف المنتجع، وهو ما يذكره النص قبل السباحة."},
     {
      "m": 1,
      "q": "Mount Otemanu is ____________ above sea level.",
@@ -546,7 +566,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 41
-    },
+    ,
+          "e": "النص يذكر أن جبل أوتيمانُو يرتفع 728 مترًا فوق سطح البحر."},
     {
      "m": 1,
      "q": "Paul’s wound was caused by ____________.",
@@ -557,7 +578,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 42
-    },
+    ,
+          "e": "بول جرح قدمه على الشعاب المرجانية الحادة، ورائحة الدم هي التي جذبت القرش، وليس هجوم القرش هو سبب الجرح."},
     {
      "m": 1,
      "q": "The best time to visit Bora Bora is from ____________.",
@@ -568,7 +590,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 43
-    },
+    ,
+          "e": "ينصح بول بزيارة الجزيرة في موسم الجفاف من مايو إلى أكتوبر حين تقل الحرارة والأمطار."},
     {
      "m": 1,
      "q": "Paul enjoyed ____________ the most.",
@@ -579,7 +602,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 44
-    },
+    ,
+          "e": "يقول بول إن أكثر ما استمتع به هو الفعاليات الثقافية التي كانت تقام كل مساء في المنتجع."},
     {
      "m": 1,
      "q": "This letter shows that Paul had a ____________ impression of Bora Bora.",
@@ -590,7 +614,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 45
-    }
+    ,
+          "e": "يصف بول الرحلة بأنها «أفضل أربعة أيام في حياته» ويريد العودة، فانطباعه إيجابي."}
    ]
   },
   {
@@ -688,7 +713,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 52
-    },
+    ,
+          "e": "ويست إدمونتون مول يضم أكثر من 800 متجر، وهو أكبر عدد بين المولات الثلاثة المذكورة في النص."},
     {
      "m": 1,
      "q": "In the West Edmonton Mall and the America Dream Mall, visitors can ____________.",
@@ -699,7 +725,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 53
-    },
+    ,
+          "e": "كلا المولين يضم ملعب غولف: Adventure Golf في ويست إدمونتون، وملعب غولف في أمريكا دريم. التزلج على الجليد في أمريكا دريم فقط، والمتاهة المرآوية كذلك."},
     {
      "m": 1,
      "q": "During the global pandemic, the America Dream Mall lost ____________ US dollars.",
@@ -710,7 +737,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 54
-    },
+    ,
+          "e": "النص يذكر أنه خسر أكثر من 64 مليون دولار أمريكي في عام 2020 عند إغلاقه بسبب الجائحة."},
     {
      "m": 1,
      "q": "The new America Supreme Mall will be located in ____________.",
@@ -721,7 +749,8 @@ window.PAPERS["g12-english-core-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 55
-    }
+    ,
+          "e": "النص يقول إن مول أمريكا سوبريم الجديد يُبنى في ميامي بولاية فلوريدا."}
    ]
   },
   {

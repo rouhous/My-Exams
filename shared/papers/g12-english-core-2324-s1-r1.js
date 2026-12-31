@@ -229,7 +229,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 16
-    },
+    ,
+          "e": "من اقترض مالًا كثيرًا يصبح غير قادر على سداد ديونه debts، أما degrees و drafts و directions فلا تعني ما يدين به."},
     {
      "m": 0.5,
      "q": "I need to ____________ more before I take my driving test next week.",
@@ -241,7 +242,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 17
-    },
+    ,
+          "e": "قبل اختبار القيادة يحتاج الشخص إلى مزيد من التمرين practice، وليس proofread أو analyse أو summarise."},
     {
      "m": 0.5,
      "q": "She is always purchasing new clothes. She is a ____________ buyer.",
@@ -253,7 +255,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 18
-    },
+    ,
+          "e": "من تشتري باستمرار ودون سيطرة تُوصف بأنها compulsive buyer أي مشترٍ قهري، أما reasonable و responsible و positive فأضداد."},
     {
      "m": 0.5,
      "q": "He needs to work on his time ____________ skills as he missed the deadline again.",
@@ -265,7 +268,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 19
-    },
+    ,
+          "e": "المهارة التي تجعله يلتزم بالمواعيد هي time management أي إدارة الوقت، وليست scoring أو placement أو editing."},
     {
      "m": 0.5,
      "q": "Advertisers use a lot of different ways to ____________ us to buy their goods.",
@@ -277,7 +281,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 20
-    }
+    ,
+          "e": "المعلنون يحاولون إقناعنا persuade بالشراء، وليس reduce أو compare أو create."}
    ]
   },
   {
@@ -361,7 +366,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 26
-    },
+    ,
+          "e": "المطلوب صيغة المبني للمجهول في المضارع: is owned by أي تملكها الشركة."},
     {
      "m": 1,
      "q": "She made her first ____________ from Florida to the Caribbean in March 2022.",
@@ -373,7 +379,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 27
-    },
+    ,
+          "e": "الرحلة الطويلة بالبحر تسمى voyage، أما trek فسير على القدمين و canyon وادٍ و flight رحلة جوية."},
     {
      "m": 1,
      "q": "The Wonder of the Seas is a ____________ ship which can accommodate 7000 passengers.",
@@ -385,7 +392,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 28
-    },
+    ,
+          "e": "السفينة التي تحمل 7000 مسافر ضخمة massive، أما tiny و weak و boring فأضداد أو غير مناسبة."},
     {
      "m": 1,
      "q": "She has a lot of ____________ such as a water park, a children’s playground, 20 restaurants.",
@@ -397,7 +405,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 29
-    },
+    ,
+          "e": "المرافق والخدمات مثل مدينة مائية وملعب أطفال ومطاعم تسمى facilities، أما statistics و campaigns و issues فلا تناسب."},
     {
      "m": 1,
      "q": "Currently, the Wonder of the Seas offers a five-day cruise ____________ it costs around 1750 US dollars.",
@@ -409,7 +418,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 30
-    }
+    ,
+          "e": "الجملة تربط بين معلومتين متكاملتين (مدة الرحلة والسعر)، فأداة الربط المناسبة and، وليس if أو or أو since."}
    ]
   },
   {
@@ -425,7 +435,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 31
-    },
+    ,
+          "e": "أمل غيّرت حلمها وأصبحت طيّارة تعمل لشركة الطيران العماني، فهي ليست إطفائية. العبارة خطأ."},
     {
      "m": 1,
      "q": "Jack went to the Style Café with his friends after seeing its advertisement on social media. He was shocked that they had to wait for 15 minutes to get a table because it was so busy. They ordered coffee and cheesecake and it was definitely worth the wait.\n\nStatement: The Style Café is very popular.",
@@ -435,7 +446,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 32
-    },
+    ,
+          "e": "جاك اضطر إلى الانتظار ربع ساعة لامتلاء المقهى، وهذا يدل على شعبيته الكبيرة. العبارة صحيحة."},
     {
      "m": 1,
      "q": "My friend who is an experienced climber invited me to join him on a hike up Mount Kilimanjaro in Kenya. It was the first time I had ever climbed a mountain. Although it was very difficult, the view from the top was amazing.\n\nStatement: The writer is an experienced climber.",
@@ -445,7 +457,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 33
-    },
+    ,
+          "e": "الصديق هو المتسلق ذو الخبرة، والكاتب يقول إنها أول مرة يتسلق فيها جبلًا، فالعبارة خطأ."},
     {
      "m": 1,
      "q": "This year, we flew to Italy and rented a car at our hotel. My mother drove the car downtown. On the way back, my father insisted on driving because he said that Italians were very dangerous drivers.\n\nStatement: The mother drove back to the hotel.",
@@ -455,7 +468,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 34
-    },
+    ,
+          "e": "الأب هو من أصرّ على القيادة في طريق العودة، فالأم لم تقُد السيارة عائدة إلى الفندق. العبارة خطأ."},
     {
      "m": 1,
      "q": "Fatma’s college was a long way from her home, so she decided to look for accommodation nearby. She found two different apartments. One apartment was in a new building and the other did not have a lift. Although it was more expensive, she rented the new one.\n\nStatement: Fatma chose the cheaper apartment.",
@@ -465,7 +479,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 35
-    },
+    ,
+          "e": "فاطمة استأجرت الشقة الأغلى في المبنى الجديد، فالعبارة التي تقول إنها اختارت الأرخص خطأ."},
     {
      "m": 1,
      "q": "Dear Sami,\nThank you for recommending Jordan. It’s great!\nDid you get to Petra while you were here? Yesterday, I went there by bus. Although it took a long time to get there, it was amazing. I really loved exploring the ruins in Petra. I’m off to Jerash tomorrow. Lucky me!\nRegards,\nZaid\n\nStatement: Zaid enjoyed his time in Petra.",
@@ -475,7 +490,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 36
-    },
+    ,
+          "e": "زيد يكتب أنه أحب استكشاف آثار البتراء ووجدها رائعة، فالعبارة صحيحة."},
     {
      "m": 1,
      "q": "Last year, Laura bought a designer watch from an online shop to wear at her sister’s wedding. Unfortunately, it had been so badly packed that it got damaged. So, she had to wear her old watch instead.\n\nStatement: Laura wore her old watch at the wedding.",
@@ -485,7 +501,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 37
-    }
+    ,
+          "e": "الساعة تعرضت للتلف بسبب سوء التغليف، فلبست ساعتها القديمة في العرس. العبارة صحيحة."}
    ]
   },
   {
@@ -515,7 +532,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 38
-    },
+    ,
+          "e": "سوزانا تكتب أن الدورة تشبه البرنامج الذي أخذته أخت هدى في ريو دي جانيرو العام الماضي."},
     {
      "m": 1,
      "q": "Susanna started her course on ____________.",
@@ -526,7 +544,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 39
-    },
+    ,
+          "e": "الدورة بدأت يوم الأحد، لكن سوزانا بدأتها متأخرة يومًا واحدًا بسبب سوء الأحوال الجوية، أي يوم الاثنين."},
     {
      "m": 1,
      "q": "During the course, students had to engage in ____________ face-to-face sessions.",
@@ -537,7 +556,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 40
-    },
+    ,
+          "e": "النص يذكر أربع جلسات نقاش عبر الإنترنت وخمس جلسات حضورية face-to-face، فالمطلوب خمس."},
     {
      "m": 1,
      "q": "The writer works as a ____________ at a college.",
@@ -548,7 +568,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 41
-    },
+    ,
+          "e": "سوزانا تصف نفسها بأنها من العاملين في التدريس الجامعي college tutor، أي محاضرة lecturer، بينما الباحثون والفنيون كانوا مشاركين آخرين."},
     {
      "m": 1,
      "q": "Most of the course participants were from ____________.",
@@ -559,7 +580,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 42
-    },
+    ,
+          "e": "النص يقول إن الأغلبية كانوا من البرازيل مع بعض المشاركين من المكسيك وإسبانيا وبريطانيا."},
     {
      "m": 1,
      "q": "The course organisers planned to host all the international students in ____________.",
@@ -570,7 +592,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 43
-    },
+    ,
+          "e": "المنظمون أرادوا استضافة المشاركين الدوليين مع عائلات محلية local families، والبعض سكن في النُزل أو الفنادق لظروف خاصة."},
     {
      "m": 1,
      "q": "The main challenge that Susanna faced was ____________.",
@@ -581,7 +604,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 44
-    },
+    ,
+          "e": "تقول سوزانا إن مشكلتها الكبيرة كانت كيفية التعامل مع المواقف غير المتوقعة، أي التكيّف مع الأوضاع."},
     {
      "m": 1,
      "q": "Participants who did not do well in the ____________ failed the course.",
@@ -592,7 +616,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 45
-    }
+    ,
+          "e": "النص يذكر أن بعض المشاركين رسبوا لأنهم لم يشاركوا بفاعلية في النقاشات الإلكترونية التي كانت كلها بالإنجليزية."}
    ]
   },
   {
@@ -691,7 +716,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 52
-    },
+    ,
+          "e": "كثبان شاماريل تُسمى الأرض ذات الألوان السبعة Seven Coloured Earths، فعدد ألوانها سبعة."},
     {
      "m": 1,
      "q": "In Flic-en-Flac, tourists can go ____________.",
@@ -702,7 +728,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 53
-    },
+    ,
+          "e": "النص يذكر رياضات مائية في فليك-أون-فلاك منها التجديف بالكانو canoeing، أما التزلج بالحبال ففي كاسيلا."},
     {
      "m": 1,
      "q": "Tourists can choose to ____________ in the Casela Nature Park.",
@@ -713,7 +740,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 54
-    },
+    ,
+          "e": "في حديقة كاسيلا يمكن للسياح التقاط صور سيلفي مع الأسود بإشراف فريق محترف."},
     {
      "m": 1,
      "q": "The majority of tourists who visit Mauritius come from ____________.",
@@ -724,7 +752,8 @@ window.PAPERS["g12-english-core-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 55
-    }
+    ,
+          "e": "النص يختم بأن معظم السياح يأتون من فرنسا، وبعضهم من الهند وجنوب أفريقيا والصين."}
    ]
   },
   {
