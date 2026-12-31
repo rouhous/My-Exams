@@ -1,0 +1,108 @@
+{
+ "version": "2026-12-31.1",
+ "updated": "2026-12-31",
+ "source": "data/exams-g12-2026-2027.json — جدول الوزارة (الدور الأول ٢٠٢٦/٢٠٢٧)",
+ "note": "ready=true فقط عندما تكون صفحة المادة القصيرة جاهزة فعلًا. href نسبي يصلح للنطاقين، path مطلق كما هو مطلوب.",
+ "exams": [
+  {
+   "date": "2027-01-03",
+   "weekday": "الأحد",
+   "subject": "اللغة العربية",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/arabic/",
+   "href": "g12/arabic/",
+   "ready": true
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "الاثنين",
+   "subject": "التاريخ (العالم من حولي)",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/history/",
+   "href": "g12/history/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "الأربعاء",
+   "subject": "الأحياء",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/biology/",
+   "href": "g12/biology/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "الخميس",
+   "subject": "الدراسات الاجتماعية (هذا وطني)",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/social/",
+   "href": "g12/social/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "الأحد",
+   "subject": "الفيزياء",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/physics/",
+   "href": "g12/physics/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "الاثنين",
+   "subject": "العلوم البيئية",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/environmental/",
+   "href": "g12/environmental/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "الثلاثاء",
+   "subject": "اللغة الإنجليزية",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/english/",
+   "href": "g12/english/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-17",
+   "weekday": "الأحد",
+   "subject": "الكيمياء",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/chemistry/",
+   "href": "g12/chemistry/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-18",
+   "weekday": "الاثنين",
+   "subject": "التربية الإسلامية",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/islamic/",
+   "href": "g12/islamic/",
+   "ready": false
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "الثلاثاء",
+   "subject": "الجغرافيا والتقنيات الحديثة",
+   "start": "08:00",
+   "duration": 180,
+   "path": "/g12/geography-tech/",
+   "href": "g12/geography-tech/",
+   "ready": false
+  }
+ ]
+}
