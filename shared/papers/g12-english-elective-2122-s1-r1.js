@@ -455,7 +455,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 33
-    },
+    ,
+          "e": "الكاتبة تقول إنها حصلت على منحة ممولة من الوكالة الأمريكية للتنمية USAID، ولذلك لم يدفع والداها رسوم البرنامج التي تبلغ 28 ألف دولار. فمن دفع الرسوم هو المنحة."},
     {
      "m": 1,
      "q": "The writer started her voyage in ________.",
@@ -466,7 +467,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 34
-    },
+    ,
+          "e": "الكاتبة تصف أنها ورفيقتها استقلتا حافلات من جامعتهما في الولايات المتحدة إلى ميناء في المكسيك لتصعدا السفينة هناك، فبدأت الرحلة من المكسيك لا من أمستردام (التي تنتهي فيها)."},
     {
      "m": 1,
      "q": "The word embarked in paragraph 2 means ________.",
@@ -477,7 +479,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 35
-    },
+    ,
+          "e": "الفعل embarked يعني صعد إلى السفينة بداية الرحلة، ويؤكد ذلك ذكر التاريخ 4 يناير 2019 ومكان الصعود في المكسيك."},
     {
      "m": 1,
      "q": "The writer spent most of her time away from her cabin because it ________.",
@@ -488,7 +491,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 36
-    },
+    ,
+          "e": "تقول الكاتبة إنها لم تقضِ وقتًا طويلًا في المقصورة «لأنها كانت صغيرة جدًا»، رغم احتوائها على مكتب وتلفاز وثلاجة صغيرة."},
     {
      "m": 1,
      "q": "The word constant in paragraph 4 means ________.",
@@ -499,7 +503,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 37
-    },
+    ,
+          "e": "تصف الكاتبة تمايل السفينة المستمر أثناء الحصص، فالكلمة constant تعني مستمرًا متواصلًا، وليس متغيرًا أو متقطعًا."},
     {
      "m": 1,
      "q": "On special occasions, students ate at the ________ restaurant.",
@@ -510,7 +515,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 38
-    },
+    ,
+          "e": "النص يذكر أن مطعم Four Seasons كان يقدم وجبات فاخرة من خمسة أطباق في المناسبات الخاصة مقابل تكلفة إضافية."},
     {
      "m": 1,
      "q": "The students made a documentary film about their ________.",
@@ -521,7 +527,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 39
-    },
+    ,
+          "e": "قررت الكاتبة وصديقاتها تصوير بعض الأنشطة لتوثيق رحلتهن trip، فموضوع الفيلم الوثائقي هو الرحلة."},
     {
      "m": 1,
      "q": "The word chatter in paragraph 8 means ________.",
@@ -532,7 +539,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 40
-    },
+    ,
+          "e": "في صباح الوداع كان الجو مليئًا بالأحاديث excited chatter عن خطط البقاء على تواصل، فالكلمة تعني الحديث talk."},
     {
      "m": 1,
      "q": "Task Two: Match the five paragraphs on the left with the sub-headings in the box. (There are THREE extra sub-headings in the box.).\n\nParagraph 1",
@@ -548,7 +556,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 41
-    },
+    ,
+          "e": "الفقرة الأولى تتحدث عن تكلفة البرنامج والمنحة التي غطتها، فالعنوان المناسب هو رسوم برنامج Semester at Sea."},
     {
      "m": 1,
      "q": "Paragraph 2",
@@ -564,7 +573,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 42
-    },
+    ,
+          "e": "الفقرة الثانية تصف بداية الرحلة: الحافلات إلى المكسيك والصعود إلى السفينة في 4 يناير، فالعنوان «بداية الرحلة»."},
     {
      "m": 1,
      "q": "Paragraph 3",
@@ -580,7 +590,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 5,
      "paperNumber": 43
-    },
+    ,
+          "e": "الفقرة الثالثة تصف المقصورة وأثاثها ومحتوياتها، فالعنوان «الإقامة على السفينة»."},
     {
      "m": 1,
      "q": "Paragraph 4",
@@ -596,7 +607,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 44
-    },
+    ,
+          "e": "الفقرة الرابعة تتحدث عن صعوبة التركيز في الحصص بسبب الأمواج والتمايل ونقص مساحة الكتابة، فالعنوان «تحديات الدراسة على السفينة»."},
     {
      "m": 1,
      "q": "Paragraph 6",
@@ -612,7 +624,8 @@ window.PAPERS["g12-english-elective-2122-s1-r1"] = {
      ],
      "a": 4,
      "paperNumber": 45
-    }
+    ,
+          "e": "الفقرة السادسة تسرد الفعاليات التي أقامها البرنامج مثل الليلة الثقافية ومسابقة المواهب ومزاد السفينة، فالعنوان «فعاليات متنوعة على السفينة»."}
    ]
   },
   {

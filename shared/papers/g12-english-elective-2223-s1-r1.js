@@ -455,7 +455,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 33
-    },
+    ,
+          "e": "كلمة faltered في الفقرة الأولى تعني توقفت وضعفت، ويؤكدها السياق: «ظلّ شغف زها بالعمارة وطموحها لا يتوقف» أي لم يضعف. أما continued و approved فلا تعنيان التوقف."},
     {
      "m": 1,
      "q": "Zaha graduated with a bachelor’s degree in ________ in 1970.",
@@ -466,7 +467,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 34
-    },
+    ,
+          "e": "النص يذكر أنها درست الرياضيات في الجامعة الأمريكية في بيروت وتخرجت بدرجة البكالوريوس عام 1970، ثم انتقلت إلى لندن لدراسة دبلوم العمارة عام 1972."},
     {
      "m": 1,
      "q": "Zaha created her own style in architecture by using ________ shapes.",
@@ -477,7 +479,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 35
-    },
+    ,
+          "e": "تقول الكاتبة إنها أدخلت أسلوبها الخاص باستخدام الأشكال الهندسية الأساسية geometric shapes، ولهذا لم تكن تصاميمها على الزاوية القياسية 90 درجة."},
     {
      "m": 1,
      "q": "Zaha established her company in ________.",
@@ -488,7 +491,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 36
-    },
+    ,
+          "e": "أسست شركتها «زها حديد للمعمار» في لندن عام 1980 بخمسة موظفين فقط، و1983 هو عام مشاركتها في مسابقة نادي القمة."},
     {
      "m": 1,
      "q": "Zaha was known as a ‘paper architect’ because her designs were always ________.",
@@ -499,7 +503,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 37
-    },
+    ,
+          "e": "لُقّبت بمهندسة الورق لأن تصاميمها كانت معقدة جدًا ولم تُبنَ في الثمانينيات، فالكلمة المطلوبة complex أي معقدة."},
     {
      "m": 1,
      "q": "The word firm in paragraph 5 means ________.",
@@ -510,7 +515,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 38
-    },
+    ,
+          "e": "كلمة firm في السياق تعني الشركة أو المؤسسة التجارية business، وقد وردت عن شركة زها التي ساعد شريكها في تطوير صورتها."},
     {
      "m": 1,
      "q": "The word numerous in paragraph 6 means ________.",
@@ -521,7 +527,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 39
-    },
+    ,
+          "e": "كلمة numerous تعني كثيرًا many، وقد وردت عن الأوسمة والجوائز الكثيرة التي نالتها زها خلال مسيرتها."},
     {
      "m": 1,
      "q": "Zaha Hadid’s design for the ________ was constructed after her death.",
@@ -532,7 +539,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 40
-    },
+    ,
+          "e": "النص يذكر أن تصميمها لاستاد قطر أُنجز بعد وفاتها، بينما محطة فيترا للنيران كانت أول تصميم لها يُبنى في حياتها."},
     {
      "m": 1,
      "q": "Task Two: Match the five paragraphs on the left with the sub-headings in the box. (There are THREE extra sub-headings in the box.).\n\nParagraph 1",
@@ -548,7 +556,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 41
-    },
+    ,
+          "e": "الفقرة الأولى تتحدث عن طفولة زها ورحلات عائلتها ودعم والديها لها، فالعنوان المناسب «حياة زها العائلية»."},
     {
      "m": 1,
      "q": "Paragraph 2",
@@ -564,7 +573,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 42
-    },
+    ,
+          "e": "الفقرة الثانية تصف دراستها للرياضيات في بيروت ثم دبلوم العمارة في لندن، فالعنوان «حياة زها الأكاديمية»."},
     {
      "m": 1,
      "q": "Paragraph 3",
@@ -580,7 +590,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 5,
      "paperNumber": 43
-    },
+    ,
+          "e": "الفقرة الثالثة تشرح أسلوبها المعماري القائم على الأشكال الهندسية وزاوية 89 درجة، فالعنوان «أسلوب زها المعماري»."},
     {
      "m": 1,
      "q": "Paragraph 5",
@@ -596,7 +607,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 44
-    },
+    ,
+          "e": "الفقرة الخامسة تتحدث عن تأسيس شركتها ونموها وعدد العاملين فيها، فالعنوان «نجاح زها في العمل»."},
     {
      "m": 1,
      "q": "Paragraph 7",
@@ -612,7 +624,8 @@ window.PAPERS["g12-english-elective-2223-s1-r1"] = {
      ],
      "a": 4,
      "paperNumber": 45
-    }
+    ,
+          "e": "الفقرة السابعة تتناول وفاتها وما جاء بعدها، فالعنوان «وفاة زها»."}
    ]
   },
   {

@@ -464,7 +464,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 33
-    },
+    ,
+          "e": "كلمة testimony في الفقرة الأولى تعني دليلًا أو برهانًا proof على موهبتها، وليست افتراضًا assumption ولا اتهامًا accusation."},
     {
      "m": 1,
      "q": "She trained as an actress in ________.",
@@ -475,7 +476,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 34
-    },
+    ,
+          "e": "النص يذكر أنها التحقت بمدرسة ماكس راينهارت للدراما في برلين بألمانيا، فتدريبها التمثيلي كان في ألمانيا."},
     {
      "m": 1,
      "q": "Hedy’s invention “Frequency Hopping” was developed in cooperation with ________.",
@@ -486,7 +488,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 35
-    },
+    ,
+          "e": "تقول الكاتبة إنها تعاونت مع جورج أنثايل خلال الحرب العالمية الثانية لاختراع تقنية القفز الترددي."},
     {
      "m": 1,
      "q": "“Frequency Hopping” functions by instantly changing ________.",
@@ -497,7 +500,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 36
-    },
+    ,
+          "e": "التقنية تعمل بتبديل ترددات الراديو بسرعة وبشكل منسّق بين المرسل والمستقبل، فلا يمكن للعدو اعتراض الإشارة أو تعطيلها."},
     {
      "m": 1,
      "q": "The word intercept in paragraph 5 means ________.",
@@ -508,7 +512,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 37
-    },
+    ,
+          "e": "كلمة intercept تعني يعترض أو يوقف block الإشارة ويمنع وصولها، وليس ينشرها أو يجذبها."},
     {
      "m": 1,
      "q": "The USA military used “Frequency Hopping” in ________.",
@@ -519,7 +524,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 38
-    },
+    ,
+          "e": "استخدم الجيش الأمريكي التقنية أول مرة عام 1960 في أنظمة الاتصالات العسكرية communications."},
     {
      "m": 1,
      "q": "The word fundamental in paragraph 6 means ________.",
@@ -530,7 +536,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 39
-    },
+    ,
+          "e": "كلمة fundamental تعني أساسيًا essential، فقد مهد الاختراع للتقنيات اللاسلكية اللاحقة مثل البلوتوث والواي فاي."},
     {
      "m": 1,
      "q": "Hedy was not recognised as an inventor because she was known as ________.",
@@ -541,7 +548,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 40
-    },
+    ,
+          "e": "النص يذكر أنها لم تُقدَّر كمخترعة لأنها كانت تُرى ممثلة هوليوود an actress، فالصورة النمطية حجبت إسهامها العلمي."},
     {
      "m": 1,
      "q": "Task Two: Match the five paragraphs on the left with the sub-headings in the box. (There are THREE extra texts in the box.).\n\nParagraph 2",
@@ -557,7 +565,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 3,
      "paperNumber": 41
-    },
+    ,
+          "e": "الفقرة الأولى تتناول ولادتها في فيينا وطفولتها وشغفها بالتعلم، فالعنوان المناسب «حياتها المبكرة»."},
     {
      "m": 1,
      "q": "Paragraph 3",
@@ -573,7 +582,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 0,
      "paperNumber": 42
-    },
+    ,
+          "e": "الفقرة الثالثة تتحدث عن انتقالها إلى هوليوود ونجاحها في الأفلام، فالعنوان «مسيرتها التمثيلية في أمريكا»."},
     {
      "m": 1,
      "q": "Paragraph 4",
@@ -589,7 +599,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 2,
      "paperNumber": 43
-    },
+    ,
+          "e": "الفقرة الرابعة تصف اهتمامها بالعلم والتقنية وتجاربها مع العلماء، فالعنوان «اهتمامها بالعلم والتقنية»."},
     {
      "m": 1,
      "q": "Paragraph 5",
@@ -605,7 +616,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 1,
      "paperNumber": 44
-    },
+    ,
+          "e": "الفقرة الخامسة تشرح فكرة عمل تقنية القفز الترددي وكيفية تغيير الترددات، فالعنوان «كيف تعمل تقنية القفز الترددي»."},
     {
      "m": 1,
      "q": "Paragraph 7",
@@ -621,7 +633,8 @@ window.PAPERS["g12-english-elective-2324-s1-r1"] = {
      ],
      "a": 5,
      "paperNumber": 45
-    }
+    ,
+          "e": "الفقرة السابعة تتناول التقدير المتأخر لاختراعها وتسميتها أم الواي فاي، فالعنوان «تقدير اختراعها»."}
    ]
   },
   {
