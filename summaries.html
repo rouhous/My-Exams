@@ -62,9 +62,10 @@ body{background:#f6faf9}
  var ui=function(v){return (window.LP&&LP.ui)?LP.ui(v):String(v)};
  var S=(window.ZUNITS&&ZUNITS[g])?ZUNITS[g][n]:null;
  if(S&&term==='2'&&S.t2)S=S.t2;
- var units=(S&&S.units)||[];
+ var units=((S&&S.units)||[]).slice().sort(function(a,b){return a.u-b.u});
  var h='<h1 class="lp-h1">ملخصات المادة — '+esc(n)+'</h1>';
  /* ١) ملخصات جاهز: الوحدة ← دروسها ← ملخص كل درس */
+ if(g==='12'&&n==='اللغة العربية'&&term==='1'){h+='<p class="sm-note" style="background:#fff8e8;border:1px solid #f0dca8;border-radius:12px;padding:10px 12px;color:#4a3a10"><b>توزيع درجات الاختبار الوزاري (70 درجة):</b> النحو والصرف 25، الأدب والنصوص 20، المطالعة 13، البلاغة 12. لذلك أضفنا في آخر القائمة ملخصات موجّهة ببنود الاختبار: النحو والبلاغة ومهارات المطالعة وتدريب تحليل الأدب، بصيغة الأسئلة الوزارية المتكررة. وحدات التعبير داعمة ولا قسم لها في أوراق الفصل الأول.</p>';}
  h+='<section class="sm-card"><h2><span>ملخصات جاهز — الوحدات والدروس</span><small>'+ar(units.length)+' وحدة</small></h2>';
  if(!units.length){h+='<div class="sm-empty">لم تُنشر وحدات هذه المادة بعد.</div>';}
  units.forEach(function(u,ui2){
