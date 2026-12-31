@@ -35,6 +35,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "In the old market courtyard"
           ],
           "a": 2,
+      "e": "In the old market courtyard. «It will be held in the old market courtyard beside the town library.»",
           "paperNumber": 1
         },
         {
@@ -46,6 +47,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Repaired lamps and reusable bags"
           ],
           "a": 2,
+      "e": "Repaired lamps and reusable bags. «We are selling repaired lamps, reusable bags, and notebooks made from leftover paper.»",
           "paperNumber": 2
         },
         {
@@ -57,6 +59,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "A bank manager"
           ],
           "a": 1,
+      "e": "A trained technician. «Each lamp was checked by a trained technician before it was accepted for sale.»",
           "paperNumber": 3
         },
         {
@@ -68,6 +71,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Free"
           ],
           "a": 2,
+      "e": "Free. «Entrance is free. We want everyone to learn something about responsible buying.»",
           "paperNumber": 4
         },
         {
@@ -79,6 +83,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "By hiding the original price"
           ],
           "a": 0,
+      "e": "By showing both original and reduced prices. «We will display the original price beside the reduced price and explain any discount.»",
           "paperNumber": 5
         },
         {
@@ -90,6 +95,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "They will be sent to an airport"
           ],
           "a": 1,
+      "e": "They will be donated. «They will be donated to a local community group with permission from their makers.»",
           "paperNumber": 6
         },
         {
@@ -101,6 +107,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Buying school design-club equipment"
           ],
           "a": 2,
+      "e": "Buying school design-club equipment. «The proceeds will buy basic equipment for our school's practical design club.»",
           "paperNumber": 7
         }
       ],
@@ -170,6 +177,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "The online seller"
           ],
           "a": 0,
+      "e": "Her consumer-awareness teacher. «our consumer awareness teacher encouraged me to compare several local shops.»",
           "paperNumber": 12
         },
         {
@@ -181,6 +189,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "In a sports hall"
           ],
           "a": 1,
+      "e": "At a traditional souq. «I visited a traditional souq with my older sister.»",
           "paperNumber": 13
         },
         {
@@ -192,6 +201,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Seven days"
           ],
           "a": 2,
+      "e": "Seven days. «I returned the original lamp within seven days and received the amount I had paid.»",
           "paperNumber": 14
         },
         {
@@ -203,6 +213,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Advertisements never contain any true facts"
           ],
           "a": 0,
+      "e": "Customers should check full conditions and total cost. «the advertisement drew my attention to the discount rather than the full conditions», and the right choice had clear «total cost and conditions».",
           "paperNumber": 15
         }
       ],
