@@ -56,7 +56,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script>
 (function(){
-  var cfgUrl='./data/access.json?v=e5dfbede-12-25.1';
+  var cfgUrl='./data/access.json?v=80046707-12-25.1';
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   /* بطاقة الصف الثاني عشر + بطاقة الاختبار القادم (نفس شكل rouhous.com) */
@@ -94,7 +94,7 @@
       if(fs){
         var sn=decodeURIComponent(fs[1].replace(/\+/g,' '));
         var fg=(/[?&]grade=(\d+)/.exec(fromQ)||[])[1]||(cfg.grade||12);
-        if(sn) top.insertAdjacentHTML('afterbegin','<a class="g-card" href="/subject.html?grade='+encodeURIComponent(fg)+'&subject='+encodeURIComponent(sn)+'&term=1">'
+        if(sn) top.insertAdjacentHTML('afterbegin','<a class="g-card" href="./subject.html?grade='+encodeURIComponent(fg)+'&subject='+encodeURIComponent(sn)+'&term=1">'
           +'<span class="num">'+arNum(fg)+'</span>'
           +'<span class="t"><b>'+esc(sn)+'</b><small>ملخصات الوحدات والمراجعة</small></span>'
           +'<span class="go" style="margin:0">افتح \u2039</span></a>');
@@ -123,7 +123,7 @@
       function subjLink(name){
         if(bySub[name]) return bySub[name];
         if(/الرياضيات/.test(name)) return ne.path||'/two12.html';
-        return '/subject.html?grade='+g12+'&subject='+encodeURIComponent(name)+'&term=1';
+        return './subject.html?grade='+g12+'&subject='+encodeURIComponent(name)+'&term=1';
       }
       var link=isMath?(ne.path||'/two12.html'):subjLink(e.subject);
       link+=(link.indexOf('?')<0?'?':'&')+'v=20261229';
