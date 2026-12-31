@@ -332,6 +332,13 @@
      صغيرة منفصلة. هنا يُعرض التعبير نصًّا في خط الجملة نفسه، والأس مرتفع.
      المحرّك يبقى للكسور والجذور والمجموع والنسبة والتكامل واللاتيني وحده. */
   var HARD = /[\/\u2044\u221A\u221B\u2211\u03A3\u03C0\u222B\u220F]/;
+  /* العدد السالب وحدة واحدة تُعزل من اليسار إلى اليمين مع إشارته، وإلا وضع التخطيط
+     من اليمين الإشارة بعد الرقم فصار «−٥» يُقرأ «٥−». يُطبَّق على نصّ الجملة نفسه
+     وعلى تعبيرات [[...]] سواء. الطرح بين عددين لا يتأثر: الإشارة هناك فاصل. */
+  function signIso(h) {
+    return String(h).replace(/([\u2212-])([\u0660-\u0669\d][\u0660-\u0669\d\u066B\u066C.,]*)/g,
+      '<span class="mexsign" dir="ltr" style="direction:ltr;unicode-bidi:isolate">$1$2</span>');
+  }
   function plainRun(src) {
     var h = esc(String(src == null ? '' : src));
     h = h.replace(/\^\(([^)]{1,18})\)/g, '<sup>($1)</sup>')
@@ -339,8 +346,7 @@
     /* العدد السالب وحدة واحدة: تُعزل من اليسار إلى اليمين مع إشارتها، وإلا وضع
        التخطيط من اليمين الإشارة بعد الرقم فصار «−٥» يُقرأ «٥−». الطرح بين عددين
        لا يتأثر: الإشارة هناك فاصل، وترتيبها من اليمين صحيح أصلًا. */
-    h = h.replace(/([\u2212-])([\u0660-\u0669\d][\u0660-\u0669\d\u066B\u066C.,\u066B]*)/g,
-      '<span class="mexsign" dir="ltr" style="direction:ltr;unicode-bidi:isolate">$1$2</span>');
+    h = signIso(h);
     return '<span class="mex mexp" dir="rtl" style="direction:rtl;unicode-bidi:isolate">' + h + '</span>';
   }
   function isPlainRun(src) {
@@ -405,11 +411,11 @@
     var s = String(text == null ? '' : text), out = '', last = 0, m;
     var re = /\[\[([^\]]+)\]\]/g;
     while ((m = re.exec(s))) {
-      out += esc(s.slice(last, m.index));
+      out += signIso(esc(s.slice(last, m.index)));
       out += renderInline(m[1], opts);
       last = m.index + m[0].length;
     }
-    out += esc(s.slice(last));
+    out += signIso(esc(s.slice(last)));
     return out;
   }
 
