@@ -82,7 +82,16 @@
   /* Unit list in the book's own order (unit numbers can be 1..14 or 15..32 in term 2). */
   function unitsOf(g, subject, term) {
     var t = termObj(g, subject, term);
-    return t ? t.units.slice().sort(function (a, b) { return a.u - b.u; }) : [];
+    if (!t) return [];
+    /* العربية 12 فصل أول: مسار المراجعة بنود الاختبار فقط بترتيب الدرجات
+       (نحو 25، أدب 20، مطالعة 13، بلاغة 12)؛ وحدات الكتاب القديمة مخفية من
+       القوائم بعد دمج مفيدها، وبياناتها باقية لروابط الدروس المباشرة. */
+    if (String(g) === '12' && subject === 'اللغة العربية' && String(term || '1') === '1') {
+      var ord = {12: 0, 15: 1, 14: 2, 13: 3};
+      return t.units.filter(function (u) { return u.u >= 12 && u.u <= 15; })
+        .sort(function (a, b) { return ord[a.u] - ord[b.u]; });
+    }
+    return t.units.slice().sort(function (a, b) { return a.u - b.u; });
   }
 
   function termTotals(g, term) {
