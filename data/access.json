@@ -12,8 +12,12 @@
   "/My-Exams/g12/arabic/",
   "/My-Exams/g12/biology",
   "/My-Exams/g12/biology/",
+  "/My-Exams/g12/environmental",
+  "/My-Exams/g12/environmental/",
   "/My-Exams/g12/history",
   "/My-Exams/g12/history/",
+  "/My-Exams/g12/islamic",
+  "/My-Exams/g12/islamic/",
   "/My-Exams/g12/math-adv",
   "/My-Exams/g12/math-adv/",
   "/My-Exams/g12/math-basic",
@@ -39,8 +43,12 @@
   "/g12/arabic/",
   "/g12/biology",
   "/g12/biology/",
+  "/g12/environmental",
+  "/g12/environmental/",
   "/g12/history",
   "/g12/history/",
+  "/g12/islamic",
+  "/g12/islamic/",
   "/g12/math-adv",
   "/g12/math-adv/",
   "/g12/math-basic",
@@ -94,7 +102,9 @@
     "اللغة العربية",
     "التاريخ (العالم من حولي)",
     "الأحياء",
-    "الفيزياء"
+    "الفيزياء",
+    "العلوم البيئية",
+    "التربية الإسلامية"
    ]
   }
  ],
