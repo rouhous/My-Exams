@@ -56,7 +56,11 @@
       h += '<p class="solans"><b>إجابة كتابية</b> — تُصحَّح يدويًا.</p>';
     }
 
-    var steps = (it.sol && it.sol.length) ? it.sol : (it.e ? [it.e] : []);
+    /* الشرح المؤلَّف أولًا، ثم خطوات مفتاح الوزارة */
+    if (it.e && String(it.e).trim()) {
+      h += '<h5 class="solsub">الشرح</h5><p class="solexp">' + rich(String(it.e)) + '</p>';
+    }
+    var steps = (it.sol && it.sol.length) ? it.sol : [];
     if (steps.length) {
       h += '<h5 class="solsub">خطوات الحل</h5><ol class="solsteps">';
       steps.forEach(function (s) { h += '<li>' + rich(s) + '</li>'; });
