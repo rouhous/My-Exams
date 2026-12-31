@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-physics-u4-t1'] = {
+window.PAPERS["g12-physics-u4-t1"] = {
  "id": "g12-physics-u4-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-physics-u4-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "الشحنة Q = C V = 20×10⁻⁶ × 50 = 1.0×10⁻³ C، والطاقة المخزّنة E = ½ C V² = ½ × 20×10⁻⁶ × 2500 = 0.025 J."
     }
    ]
   }

@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-physics-u1-t1'] = {
+window.PAPERS["g12-physics-u1-t1"] = {
  "id": "g12-physics-u1-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-physics-u1-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "g = GM/r² = (6.67×10⁻¹¹ × 4.0×10²³) ÷ (2.0×10⁶)² ≈ 6.7 m s⁻²."
     }
    ]
   }

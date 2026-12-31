@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-physics-u3-t1'] = {
+window.PAPERS["g12-physics-u3-t1"] = {
  "id": "g12-physics-u3-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-physics-u3-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "الجهد عبر الفرع = I R = 1.2 × 4.0 = 4.8 V، وهو نفسه عبر الفرع الآخر، فمقاومته = 4.8 ÷ 1.8 ≈ 2.7 Ω، والمقاومة المكافئة = 4.8 ÷ 3.0 = 1.6 Ω."
     }
    ]
   }

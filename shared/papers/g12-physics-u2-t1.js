@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-physics-u2-t1'] = {
+window.PAPERS["g12-physics-u2-t1"] = {
  "id": "g12-physics-u2-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-physics-u2-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "المجال الكهربائي المنتظم E = V/d = 120 ÷ 0.030 = 4.0×10³ V m⁻¹ (N C⁻¹)."
     }
    ]
   }

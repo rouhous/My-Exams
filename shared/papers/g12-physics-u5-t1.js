@@ -1,5 +1,5 @@
 window.PAPERS = window.PAPERS || {};
-window.PAPERS['g12-physics-u5-t1'] = {
+window.PAPERS["g12-physics-u5-t1"] = {
  "id": "g12-physics-u5-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
@@ -152,7 +152,8 @@ window.PAPERS['g12-physics-u5-t1'] = {
         }
        ]
       }
-     ]
+     ],
+     "e": "القوة الدافعة المستحثة = N ΔΦ/Δt = 200 × (0.060 − 0.020) ÷ 0.40 = 20 V."
     }
    ]
   }
