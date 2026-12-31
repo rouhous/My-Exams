@@ -42,6 +42,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "sofa"
      ],
      "a": 2,
+      "e": "sofa. «I ordered a few things online… but the sofa still hasn't arrived yet.»",
      "paperNumber": 1
     },
     {
@@ -53,6 +54,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "21"
      ],
      "a": 1,
+      "e": "12. «the dining table from IKEA came after 12 days.»",
      "paperNumber": 2
     },
     {
@@ -64,6 +66,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "bad weather"
      ],
      "a": 1,
+      "e": "unavailability. Customer service said «the sofa was out of stock» — it was unavailable.",
      "paperNumber": 3
     },
     {
@@ -75,6 +78,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "colour"
      ],
      "a": 0,
+      "e": "size. Asked what was wrong with the bath towels, Nabeel answers: «It was the size.»",
      "paperNumber": 4
     },
     {
@@ -86,6 +90,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "write a complaint letter"
      ],
      "a": 2,
+      "e": "write a complaint letter. «If I were you, I'd write a letter of complaint to customer service.»",
      "paperNumber": 5
     },
     {
@@ -97,6 +102,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "kitchen"
      ],
      "a": 0,
+      "e": "bathroom. «the home decor store has a sale on bathroom accessories.»",
      "paperNumber": 6
     },
     {
@@ -108,6 +114,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "Saturday"
      ],
      "a": 1,
+      "e": "Friday. «How about Friday or even Saturday morning?» — «I think Friday works best for me.»",
      "paperNumber": 7
     }
    ]
@@ -177,6 +184,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "the police"
      ],
      "a": 1,
+      "e": "her friend. «her manager became worried and called her friend, Claire, to find out why she hadn't shown up.»",
      "paperNumber": 12
     },
     {
@@ -188,6 +196,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "been killed"
      ],
      "a": 0,
+      "e": "travelled abroad. «The police suspected she might have traveled to another country.»",
      "paperNumber": 13
     },
     {
@@ -199,6 +208,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "seventh"
      ],
      "a": 2,
+      "e": "seventh. «On the seventh day, two hikers were looking for a camping spot along the beach.»",
      "paperNumber": 14
     },
     {
@@ -210,6 +220,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "2022"
      ],
      "a": 2,
+      "e": "2022. «The film won the Golden Globe Award in 2022 for the best movie based on a true story.»",
      "paperNumber": 15
     }
    ]
@@ -434,6 +445,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «At first, the company sold only books online», so it began with one product.",
      "paperNumber": 31
     },
     {
@@ -444,6 +456,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «I chose to stay, and I have never regretted that decision.»",
      "paperNumber": 32
     },
     {
@@ -454,6 +467,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. The book was recommended by Ali; Jennifer Williams is its author.",
      "paperNumber": 33
     },
     {
@@ -464,6 +478,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «since 1980 it has since been reduced to one month to save costs.»",
      "paperNumber": 34
     },
     {
@@ -474,6 +489,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. The writer says electric cars «remain expensive and less convenient compared to petrol cars.»",
      "paperNumber": 35
     },
     {
@@ -484,6 +500,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «Most of the courses are taught in Japanese but some are in English.»",
      "paperNumber": 36
     },
     {
@@ -494,6 +511,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «less than 3000 tourists visit the area each year», so it is not China's top site.",
      "paperNumber": 37
     }
    ]
@@ -523,6 +541,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "third"
      ],
      "a": 1,
+      "e": "second. «in my second year I had time to participate.»",
      "paperNumber": 38
     },
     {
@@ -534,6 +553,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "phone"
      ],
      "a": 0,
+      "e": "laptop. «I would need a laptop to edit the photos. Since I could not afford to buy one, I dropped out.»",
      "paperNumber": 39
     },
     {
@@ -545,6 +565,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "three hours"
      ],
      "a": 0,
+      "e": "one hour. «members had to wait for an hour just to get a turn to play.»",
      "paperNumber": 40
     },
     {
@@ -556,6 +577,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "May"
      ],
      "a": 1,
+      "e": "March. «Two months later in March, we performed a three-hour show at the Sharjah University Theatre.»",
      "paperNumber": 41
     },
     {
@@ -567,6 +589,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "a poster"
      ],
      "a": 2,
+      "e": "a poster. «until I saw a poster for the university Rovers Club.»",
      "paperNumber": 42
     },
     {
@@ -578,6 +601,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "25"
      ],
      "a": 0,
+      "e": "5. «5 leaders who organize activities such as beach clean-ups, blood donations, and tree planting.»",
      "paperNumber": 43
     },
     {
@@ -589,6 +613,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "Leadership Excellence"
      ],
      "a": 2,
+      "e": "Leadership Excellence. «This year the club celebrated winning the Leadership Excellence Award in Qatar.»",
      "paperNumber": 44
     },
     {
@@ -600,6 +625,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "create a YouTube channel"
      ],
      "a": 2,
+      "e": "create a YouTube channel. «I plan to launch a YouTube channel this month to share stories about the Rovers.»",
      "paperNumber": 45
     }
    ]
@@ -698,6 +724,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "metro"
      ],
      "a": 2,
+      "e": "metro. «the metro remains the most affordable option at only 17 liras.»",
      "paperNumber": 52
     },
     {
@@ -709,6 +736,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "iTaxi"
      ],
      "a": 1,
+      "e": "BiTaxi. «BiTaksi is the highest rated among these apps for its ease of use and reasonable prices.»",
      "paperNumber": 53
     },
     {
@@ -720,6 +748,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "35"
      ],
      "a": 1,
+      "e": "30. «Istanbul Airport has won 30 international awards.»",
      "paperNumber": 54
     },
     {
@@ -731,6 +760,7 @@ window.PAPERS["g12-english-core-2425-s1-r1"] = {
       "increase the runways"
      ],
      "a": 0,
+      "e": "use solar energy. «its most important aim is to power 60% of its building using solar energy by 2030.»",
      "paperNumber": 55
     }
    ]
