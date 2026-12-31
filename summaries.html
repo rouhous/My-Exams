@@ -51,7 +51,7 @@ body{background:#f6faf9}
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script src="./shared/zunits.js?v=f16938b4" data-zsubj="1"></script>
 <script src="./shared/learn-path.js?v=255cc69b"></script>
-<script src="./shared/revfiles-index.js?v=jahezrev1"></script>
+<script src="./shared/revfiles-index.js?v=jahezrev2"></script>
 <script>
 (function(){
  var q=new URLSearchParams(location.search),g=q.get('grade')||'',n=q.get('subject')||'',term=q.get('term')==='2'?'2':'1';
@@ -87,8 +87,10 @@ body{background:#f6faf9}
  if(rf.length){
   h+='<div class="sm-files">'+rf.map(function(f){
     var name=f.f.split('/').pop();
-    return '<a class="sm-f" href="./'+esc(f.f)+'" target="_blank" rel="noopener">'
-      +'<img src="./shared/revfiles/_thumb/'+esc(name.replace(/\.pdf$/,'.webp'))+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'
+    var href=/^https?:/.test(f.f)?f.f:'./'+f.f;
+    var thumb=f.thumb?'./'+f.thumb:'./shared/revfiles/_thumb/'+name.replace(/\.pdf$/,'.webp');
+    return '<a class="sm-f" href="'+esc(href)+'" target="_blank" rel="noopener">'
+      +'<img src="'+esc(thumb)+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'
       +'<b>'+esc(f.t)+'</b><small>'+esc(f.s||'')+' · PDF</small></a>';
   }).join('')+'</div>';
  }else{h+='<div class="sm-empty">لا توجد ملفات عامة لهذه المادة بعد.</div>';}
