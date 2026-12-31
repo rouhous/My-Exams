@@ -35,7 +35,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "safer school travel and public transport"
           ],
           "a": 2,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "Hamid explains the aim of the project: \"We wanted to make it easier for students and visitors to understand local bus routes and safer ways to travel.\" The topic is therefore safer school travel and public transport, not a competition or a championship."
         },
         {
           "m": 1,
@@ -46,7 +47,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "transport information centre"
           ],
           "a": 2,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The students got their information at the transport information centre: \"We visited the transport information center and spoke to the transport coordinator.\" The recording mentions no shopping mall or airport runway."
         },
         {
           "m": 1,
@@ -57,7 +59,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Sunday evening"
           ],
           "a": 1,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "Asked when the training session was, Hamid answers clearly: \"It was on Tuesday morning. We practiced comparing routes and explaining the options clearly.\""
         },
         {
           "m": 1,
@@ -68,7 +71,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "route timetable"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "The document they produced was a \"route timetable with the main stops and travel details\", so the route timetable is the correct answer; there is no mention of a certificate or a ticket."
         },
         {
           "m": 1,
@@ -79,7 +83,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "A football manager"
           ],
           "a": 0,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "Professional advice came from the transport coordinator, who \"showed us how to check details and answer questions\". The other two options in the question are not mentioned in the recording at all."
         },
         {
           "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "A broken television"
           ],
           "a": 1,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "The problem was a change of timetable: \"one bus departure time had changed after we had printed the first version\". They corrected the notice and gave everyone the updated copy."
         },
         {
           "m": 1,
@@ -101,7 +107,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "reliable travel information"
           ],
           "a": 2,
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "What the team valued most, in Hamid's own words, is that \"travel information has to be accurate and easy to understand. A small mistake can make someone miss a bus.\" Reliability, not guessing or ignoring feedback, is the answer."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and for each item, shade in the bubble next to the correct answer.",
@@ -170,7 +177,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "library certificates"
           ],
           "a": 0,
-          "paperNumber": 12
+          "paperNumber": 12,
+          "e": "In part two Khalid says: \"we prepared route maps for the most confusing connections in town\". The pupils prepared route maps, not football tickets or library certificates."
         },
         {
           "m": 1,
@@ -181,7 +189,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Only the school principal"
           ],
           "a": 1,
-          "paperNumber": 13
+          "paperNumber": 13,
+          "e": "The testers were real travellers: \"we invited daily passengers to test our explanations at the station during the busy morning period\". The principal and a band are not mentioned."
         },
         {
           "m": 1,
@@ -192,7 +201,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Clearer instructions"
           ],
           "a": 2,
-          "paperNumber": 14
+          "paperNumber": 14,
+          "e": "The passengers' request is stated directly: \"Some of them requested clearer instructions, and one worker asked us to mark the cheapest route as clearly as the fastest one.\""
         },
         {
           "m": 1,
@@ -203,7 +213,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Finishing without checking"
           ],
           "a": 0,
-          "paperNumber": 15
+          "paperNumber": 15,
+          "e": "The narrator's conclusion is that \"accuracy and respect matter most, far more than attractive maps or confident announcements\". Accuracy and respect is therefore the correct answer."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and answer each item as instructed.",
@@ -360,7 +371,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 26
+          "paperNumber": 26,
+          "e": "Notice A says: \"Boarding will close twenty minutes before departure.\" So boarding does close twenty minutes before the plane leaves: the statement is true."
         },
         {
           "m": 1,
@@ -370,7 +382,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 27
+          "paperNumber": 27,
+          "e": "Email B says of the new departure time: \"Your ticket stays valid, and no extra payment is needed.\" No extra payment is required, so the statement is false."
         },
         {
           "m": 1,
@@ -380,7 +393,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 28
+          "paperNumber": 28,
+          "e": "Text C states that \"Children under five travel free with an adult\", so they do not need their own ticket: the statement is false."
         },
         {
           "m": 1,
@@ -390,7 +404,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 29
+          "paperNumber": 29,
+          "e": "Text D gives the survey numbers: of 120 employees, \"seventy-two drive to work alone\", thirty-six use the company bus and twelve cycle. Most employees drive alone, so the statement is true."
         },
         {
           "m": 1,
@@ -400,7 +415,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 30
+          "paperNumber": 30,
+          "e": "Text E says: \"Students must show a valid card each time they board the bus.\" That matches the statement, so it is true."
         },
         {
           "m": 1,
@@ -410,7 +426,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 31
+          "paperNumber": 31,
+          "e": "In text F the blogger writes that \"the train arrived ninety minutes late because of a signal fault\". The train was not on time, so the statement is false."
         },
         {
           "m": 1,
@@ -420,7 +437,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 32
+          "paperNumber": 32,
+          "e": "Text G says: \"The car should be returned with a full tank of fuel.\" The statement is therefore true."
         }
       ],
       "instruction": "Read the short texts. Then answer the items that follow.",
@@ -448,7 +466,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "About three hundred"
           ],
           "a": 0,
-          "paperNumber": 33
+          "paperNumber": 33,
+          "e": "The passage says that \"a single bus can carry as many passengers as thirty cars\", which is the figure supporters give. Three and three hundred are not mentioned."
         },
         {
           "m": 1,
@@ -459,7 +478,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "They live near the airport"
           ],
           "a": 1,
-          "paperNumber": 34
+          "paperNumber": 34,
+          "e": "The text explains that \"Not everyone can afford a car, and young people, elderly people and those with disabilities depend on buses and trains\". The reason is cost or inability to drive, not a love of long journeys."
         },
         {
           "m": 1,
@@ -470,7 +490,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Services may be late"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 35,
+          "e": "Among the weaknesses listed, \"Services may be late, and routes do not always reach quiet areas on the edge of the city.\" Late services are the correct answer; public transport is neither free nor non-stop."
         },
         {
           "m": 1,
@@ -481,7 +502,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "For the better view"
           ],
           "a": 0,
-          "paperNumber": 36
+          "paperNumber": 36,
+          "e": "Some travellers \"find buses crowded in the morning and prefer the comfort of their own car\". Comfort is the reason given, not a lower cost or a better view."
         },
         {
           "m": 1,
@@ -492,7 +514,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "To make journeys longer"
           ],
           "a": 1,
-          "paperNumber": 37
+          "paperNumber": 37,
+          "e": "Special bus lanes were built \"so that buses avoid traffic\". Their purpose is to help buses avoid traffic, not to make journeys longer or buses louder."
         },
         {
           "m": 1,
@@ -503,7 +526,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Rent a bicycle for a short ride between stations"
           ],
           "a": 2,
-          "paperNumber": 38
+          "paperNumber": 38,
+          "e": "Shared bicycles are described as bicycles \"that people can rent for a short ride between stations\". Renting one for a short ride is the correct answer."
         },
         {
           "m": 1,
@@ -514,7 +538,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "On weekends only"
           ],
           "a": 0,
-          "paperNumber": 39
+          "paperNumber": 39,
+          "e": "Cities \"offer cheaper tickets in the hours when the buses are empty\", which is the answer; the cheaper tickets are not limited to tourists or to weekends."
         },
         {
           "m": 1,
@@ -525,7 +550,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "Cars should be forbidden"
           ],
           "a": 1,
-          "paperNumber": 40
+          "paperNumber": 40,
+          "e": "The writer's conclusion is: \"In my view, no single solution is enough. Cities should improve public transport, but they should also make walking and cycling safer.\" Several solutions together, including safe walking and cycling, are needed."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
@@ -622,7 +648,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "She could not read the small print"
           ],
           "a": 2,
-          "paperNumber": 47
+          "paperNumber": 47,
+          "e": "Sara noticed an elderly woman who \"held a ticket for the same coach but could not read the small print\". Mrs Amna had not lost the ticket; the difficulty was the small print."
         },
         {
           "m": 1,
@@ -633,7 +660,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "It was cheaper than a taxi"
           ],
           "a": 0,
-          "paperNumber": 48
+          "paperNumber": 48,
+          "e": "Mrs Amna explains that \"she often took the bus because she liked to watch the desert change colour through the window\". This is the reason given in the story."
         },
         {
           "m": 1,
@@ -644,7 +672,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "To visit the station again"
           ],
           "a": 1,
-          "paperNumber": 49
+          "paperNumber": 49,
+          "e": "At the end Sara \"promised to write to Mrs Amna on her birthday\", so that is the correct answer; nothing is said about taking the train or visiting the station again."
         },
         {
           "m": 1,
@@ -655,7 +684,8 @@ window.PAPERS["g12-english-trial-core-u4"] = {
             "It had not spoiled her trip"
           ],
           "a": 2,
-          "paperNumber": 50
+          "paperNumber": 50,
+          "e": "The story ends with Sara realising that \"the delay had not spoiled her trip\", because she had made a new friend. She did not want to go home and her holiday was not ruined."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
