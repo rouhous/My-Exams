@@ -35,7 +35,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "Repairs to the school hall"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "The council explains its choice: \"We chose an accessible reading corner. Younger pupils need large print books and better lighting in the library.\" The market supports the reading corner, not uniforms or hall repairs."
         },
         {
           "m": 1,
@@ -46,7 +47,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "To slow down the visitors"
           ],
           "a": 1,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "Asked why two witnesses check the records, the answer is about trust: \"The finance teacher will count donations with two witnesses and keep a written record... Transparent records protect everyone from misunderstanding.\" The aim is transparency, not judging students or slowing visitors."
         },
         {
           "m": 1,
@@ -57,7 +59,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "One rial"
           ],
           "a": 0,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "On the entrance fee the council says: \"Entry will be free, but our stall will sell homemade cards with prices displayed clearly.\" Visitors pay no entrance fee."
         },
         {
           "m": 1,
@@ -68,7 +71,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "They are sent for appropriate recycling"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "Damaged second-hand books are handled like this: \"Volunteers will check the books and send unsuitable items to an appropriate recycling collection.\" They are not sold or returned."
         },
         {
           "m": 1,
@@ -79,7 +83,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "Sunday afternoon"
           ],
           "a": 1,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The market opens \"On Saturday morning from 9:00 until noon, when the school building is available for community activities.\" That is Saturday from nine to noon."
         },
         {
           "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "Pupils who test the corner"
           ],
           "a": 2,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "On equipment the council says: \"Pupils will test the reading corner and recommend the changes that help them most.\" The pupils who test the corner help decide what to buy."
         },
         {
           "m": 1,
@@ -100,7 +106,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "The recording states: \"Older students will manage payments with a teacher. Younger pupils can welcome visitors and arrange books.\" The statement is therefore true."
         },
         {
           "m": 1,
@@ -110,7 +117,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 8
+          "paperNumber": 8,
+          "e": "The council promises the opposite: \"we will never publish a visitor's photograph without asking for clear permission first.\" So the statement is false."
         },
         {
           "m": 1,
@@ -120,7 +128,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 9
+          "paperNumber": 9,
+          "e": "On the results the council says: \"We will report the total collected and actual purchases, then plan another event if necessary.\" The statement is true."
         },
         {
           "m": 1,
@@ -130,7 +139,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 10
+          "paperNumber": 10,
+          "e": "Suggestions are anonymous: \"There will be an anonymous feedback box, so nobody must write their name.\" Families do not have to sign, so the statement is false."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and for each item, shade in the bubble next to the correct answer.",
@@ -436,7 +446,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "He wanted to keep it"
           ],
           "a": 1,
-          "paperNumber": 33
+          "paperNumber": 33,
+          "e": "Rashid does not take the envelope to the prize table because \"he could not be sure the money belonged to them\". He was not afraid of the crowd and did not want to keep it."
         },
         {
           "m": 1,
@@ -447,7 +458,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "unable"
           ],
           "a": 0,
-          "paperNumber": 34
+          "paperNumber": 34,
+          "e": "In paragraph B \"Rashid was tempted to take the envelope to the prize table and say nothing more\". Tempted means attracted to the idea, not forced or unable."
         },
         {
           "m": 1,
@@ -458,7 +470,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "Neither idea showed who owned the money"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 35,
+          "e": "Both suggestions were rejected because \"neither gave any proof about who owned the money\". The problem was ownership, not cost, and Ms Safiya had said nothing yet."
         },
         {
           "m": 1,
@@ -469,7 +482,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "It was a secret from the organisers"
           ],
           "a": 1,
-          "paperNumber": 36
+          "paperNumber": 36,
+          "e": "Ms Safiya \"did not mention the amount\" so that \"The person claiming it would have to describe the envelope and its contents accurately.\" The real owner had to prove ownership by describing it."
         },
         {
           "m": 1,
@@ -480,7 +494,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "correctly and exactly"
           ],
           "a": 2,
-          "paperNumber": 37
+          "paperNumber": 37,
+          "e": "The claimant had to describe the envelope and its contents \"accurately\", and she then \"described the colour of the envelope, the note and the exact amount\". Accurately means correctly and exactly."
         },
         {
           "m": 1,
@@ -491,7 +506,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "To repair the stadium"
           ],
           "a": 0,
-          "paperNumber": 38
+          "paperNumber": 38,
+          "e": "The woman explains that she had been collecting money \"so that the children's races could have proper medals\". The money was for medals, not banners or stadium repairs."
         },
         {
           "m": 1,
@@ -502,7 +518,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "announcements"
           ],
           "a": 1,
-          "paperNumber": 39
+          "paperNumber": 39,
+          "e": "The donation \"had come from many small contributions\", meaning gifts that people give. It does not mean mistakes or announcements."
         },
         {
           "m": 1,
@@ -513,7 +530,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "Proud that he had made the honest choice"
           ],
           "a": 2,
-          "paperNumber": 40
+          "paperNumber": 40,
+          "e": "At the end Rashid \"was embarrassed and said that he had only done what anyone would do\", while the woman thanked him. He felt proud of making the honest choice, not annoyed or worried."
         },
         {
           "m": 1,
@@ -529,7 +547,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "A grateful reward"
           ],
           "a": 2,
-          "paperNumber": 41
+          "paperNumber": 41,
+          "e": "Paragraph A describes how Rashid found a small envelope with fifty rials and an unsigned note under a plastic chair. The best heading is \"A strange discovery\"."
         },
         {
           "m": 1,
@@ -545,7 +564,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "A grateful reward"
           ],
           "a": 6,
-          "paperNumber": 42
+          "paperNumber": 42,
+          "e": "Paragraph B is about the tempting shortcut of keeping quiet and the decision to find the adult in charge of lost property. The best heading is \"A tempting shortcut\"."
         },
         {
           "m": 1,
@@ -561,7 +581,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "A grateful reward"
           ],
           "a": 4,
-          "paperNumber": 43
+          "paperNumber": 43,
+          "e": "Paragraph C describes Ms Safiya recording the find, sealing the envelope and asking the owner to describe it accurately. The best heading is \"Following the correct procedure\"."
         },
         {
           "m": 1,
@@ -577,7 +598,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "A grateful reward"
           ],
           "a": 0,
-          "paperNumber": 44
+          "paperNumber": 44,
+          "e": "Paragraph D is where the woman arrives, describes the envelope and the exact amount, and gets it back. The best heading is \"The owner appears\"."
         },
         {
           "m": 1,
@@ -593,7 +615,8 @@ window.PAPERS["g12-english-trial-elective-u2"] = {
             "A grateful reward"
           ],
           "a": 7,
-          "paperNumber": 45
+          "paperNumber": 45,
+          "e": "Paragraph E gives the woman's thanks and the lesson about honesty. The best heading is \"A grateful reward\"."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
