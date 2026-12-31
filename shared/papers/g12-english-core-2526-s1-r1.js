@@ -36,6 +36,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Austria"
           ],
           "a": 1,
+      "e": "Germany. Omar says: «Germany… I spent my whole summer there last year.»",
           "paperNumber": 1
         },
         {
@@ -47,6 +48,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "friend"
           ],
           "a": 2,
+      "e": "friend. He says: «my brother was planning to come with me, but he can't make it. So I'll be traveling with my friend Ibrahim instead.»",
           "paperNumber": 2
         },
         {
@@ -58,6 +60,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "395"
           ],
           "a": 1,
+      "e": "335. The agent says the package normally costs 395 Omani Rials but with the special discount it is only 335 Rials per person, including tax.",
           "paperNumber": 3
         },
         {
@@ -69,6 +72,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "visa fees"
           ],
           "a": 2,
+      "e": "visa fees. The agent says: «visa fees are not covered, so you'll need to pay about 20 Rials extra per person.»",
           "paperNumber": 4
         },
         {
@@ -80,6 +84,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Maru Maru"
           ],
           "a": 0,
+      "e": "Zanzibar Serena. The agent says the Zanzibar Serena Hotel is highly recommended for a hotel with traditional Swahili design.",
           "paperNumber": 5
         },
         {
@@ -91,6 +96,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "tour guides"
           ],
           "a": 0,
+      "e": "road safety. The agent says the Mount Kilimanjaro tour was cancelled «because of customers' complaints about road safety.»",
           "paperNumber": 6
         },
         {
@@ -102,6 +108,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Instagram"
           ],
           "a": 1,
+      "e": "email. The agent says: «to confirm your booking officially, you'll need to send us an email.»",
           "paperNumber": 7
         }
       ],
@@ -171,6 +178,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Jack Lemley"
           ],
           "a": 1,
+      "e": "President Mitterrand. Lemley says: «President Mitterrand spoke first, as the ceremony was held in Coquelles, France.»",
           "paperNumber": 12
         },
         {
@@ -182,6 +190,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "third"
           ],
           "a": 1,
+      "e": "second. He says the tunnel «became the second-longest tunnel in the world. Japan's Honshu Tunnel is the first.»",
           "paperNumber": 13
         },
         {
@@ -193,6 +202,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "power failures"
           ],
           "a": 2,
+      "e": "power failures. He says: «the biggest problem the engineers had to deal with was the frequent power failures.»",
           "paperNumber": 14
         },
         {
@@ -204,6 +214,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "business"
           ],
           "a": 0,
+      "e": "tourism. He says: «tourism in both England and France has gained the most benefit.»",
           "paperNumber": 15
         }
       ],
