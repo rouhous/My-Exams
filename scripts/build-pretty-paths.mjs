@@ -70,16 +70,16 @@ const g12 = PL['12'] || {};
 for (const name of Object.keys(g12)) {
   const slug = MAP[name];
   if (!slug) continue;
-  written.push(write(`g12/${slug}/index.html`, PAGE('/subject.html', { grade: '12', subject: name, term: '1' }, name)));
-  written.push(write(`g12/${slug}/summaries/index.html`, PAGE('/summaries.html', { grade: '12', subject: name, term: '1' }, `ملخصات ${name}`)));
-  written.push(write(`g12/${slug}/exams/index.html`, PAGE('/exams.html', { grade: '12', subject: name, term: '1' }, `اختبارات ${name}`)));
+  written.push(write(`g12/${slug}/index.html`, PAGE('../../subject.html', { grade: '12', subject: name, term: '1' }, name)));
+  written.push(write(`g12/${slug}/summaries/index.html`, PAGE('../../../summaries.html', { grade: '12', subject: name, term: '1' }, `ملخصات ${name}`)));
+  written.push(write(`g12/${slug}/exams/index.html`, PAGE('../../../exams.html', { grade: '12', subject: name, term: '1' }, `اختبارات ${name}`)));
   const terms = g12[name] || {};
   const seen = new Set();
   Object.keys(terms).forEach(t => (terms[t] || []).forEach(p => {
     if (!p || !p.i || p.lg || seen.has(p.i)) return;
     seen.add(p.i);
-    written.push(write(`g12/${slug}/exam/${p.i}/index.html`, PAGE('/paper.html', { paper: p.i }, String(p.t || p.i))));
+    written.push(write(`g12/${slug}/exam/${p.i}/index.html`, PAGE('../../../paper.html', { paper: p.i }, String(p.t || p.i))));
   }));
-  written.push(write(`${slug}/index.html`, PAGE(`/g12/${slug}/`, {}, name)));
+  written.push(write(`${slug}/index.html`, PAGE(`./g12/${slug}/`, {}, name)));
 }
 console.log('pretty paths written:', written.length);
