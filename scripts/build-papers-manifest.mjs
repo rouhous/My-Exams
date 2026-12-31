@@ -15,6 +15,38 @@ function isSectionHeading(s) {
   const b = String(s || '').replace(/[\u064B-\u0652]/g, '');
   return !b || SECTION_HEAD.test(b) || /درجة/.test(b) || /[:：]\s*$/.test(b);
 }
+function fieldOf(src, key) {
+  const m = src.match(new RegExp('"?\\b' + key + '"?\\s*:\\s*"([^"]*)"'));
+  return m ? m[1].replace(/\s+/g, ' ').trim() : '';
+}
+function instOf(h1) {
+  const t = String(h1 || '');
+  if (/معاهد العلوم الإسلامية|معهد/.test(t)) return 'معاهد إسلامية';
+  if (/ثنائية اللغة|ثنائي اللغة/.test(t)) return 'ثنائية اللغة الخاصة';
+  if (/دبلوم التعليم العام|تعليم عام/.test(t)) return 'تعليم عام';
+  if (/التربية الخاصة/.test(t)) return 'التربية الخاصة';
+  return '';
+}
+/* اسم الاختبار كما على أول صفحة الورقة: الدور + الجهة + السنة، بلا أرقام ولا «شامل» */
+function paperTitle(id, src) {
+  const type = fieldOf(src, 'type');
+  const round = fieldOf(src, 'round');
+  const year = fieldOf(src, 'year');
+  const h1 = fieldOf(src, 'h1');
+  const inst = instOf(h1);
+  if (type === 'trial' || /-trial/.test(id)) {
+    return 'اختبار تجريبي' + (year ? ' — ' + year : '');
+  }
+  if (/-(comp|comp2)-t/.test(id)) return 'اختبار تجريبي' + (year ? ' — ' + year : '');
+  if (type === 'moe' || /-moe-/.test(id)) {
+    const parts = [];
+    parts.push(round ? 'اختبار ' + round : 'اختبار وزاري');
+    if (inst) parts.push(inst);
+    if (year) parts.push(year);
+    return parts.join(' — ');
+  }
+  return '';
+}
 function paperLabel(id, src) {
   const AR = { a: 'أ', b: 'ب', c: 'ج', d: 'د', e: 'هـ', f: 'و', g: 'ز' };
   const own = (src.match(/"?\bpaperLabel"?\s*:\s*"([^"]+)"/) || [])[1];
@@ -127,7 +159,7 @@ for (const f of files) {
   const id = f.replace(/\.js$/, '');
   /* قواعد الاستبعاد: الورقة تبقى في ملفها ولا تدخل القائمة */
   if (exclusionReason({ id, g: Number(g), s: sub, t: Number(t), type: paperType(id, s), year: paperYear(id, s) })) continue;
-  let title = prevById[id] ? prevById[id].t : paperLabel(id, s).replace(/([\u0660-\u0669\d]{4}\/[\u0660-\u0669\d]{4})/g, '\u2066$1\u2069');
+  let title = (paperTitle(id, s) || (prevById[id] ? prevById[id].t : paperLabel(id, s))).replace(/([\u0660-\u0669\d]{4}\/[\u0660-\u0669\d]{4})/g, '\u2066$1\u2069');
   list[g] = list[g] || {};
   list[g][sub] = list[g][sub] || {};
   list[g][sub][t] = list[g][sub][t] || [];
@@ -137,8 +169,13 @@ for (const f of files) {
      حتى لا يُقرأ تعبير مثل «المحافظة على الصلاة» اسم محافظة. */
   const gov = govOf(scope);
   const prev = prevById[id];
-  if (prev) { list[g][sub][t].push({ ...prev, t: prev.t }); continue; }
-  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
+  if (prev) {
+    const nt = paperTitle(id, s) || prev.t;
+    const yr2 = fieldOf(s, 'year'), inst2 = instOf(fieldOf(s, 'h1')), rd2 = fieldOf(s, 'round');
+    list[g][sub][t].push({ ...prev, t: nt, ...(yr2 ? { yr: yr2 } : {}), ...(inst2 ? { inst: inst2 } : {}), ...(rd2 ? { rd: rd2 } : {}) });
+    continue;
+  }
+  list[g][sub][t].push({ i: id, t: title, ty: paperType(id, s), m: marks ? +marks : 0, ...(gov ? { r: gov } : {}), ...(fieldOf(s,'year') ? { yr: fieldOf(s,'year') } : {}), ...(instOf(fieldOf(s,'h1')) ? { inst: instOf(fieldOf(s,'h1')) } : {}), ...(fieldOf(s,'round') ? { rd: fieldOf(s,'round') } : {}), ...(legacySet.has(id) ? { lg: 1 } : {}) });
 }
 for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (const t of Object.keys(list[g][sub])) list[g][sub][t].sort((a, b) => a.i.localeCompare(b.i));
 
@@ -171,8 +208,10 @@ for (const g of Object.keys(list)) for (const sub of Object.keys(list[g])) for (
     /* لا نكرّر الوحدة إن كان الاسم يذكرها بأي صيغة («الوحدة الأولى» تكفي) */
     if (u && !name.includes('الوحدة')) name += ' · الوحدة ' + ARD(u[1]);
     if (seen.has(name)) {
-      const other = seen.get(name);
-      name += p.m && p.m !== other.m ? ' · ' + ARD(p.m) + ' درجة' : ' · نسخة ' + ARD(seen.size + 1);
+      const LET = ['ب', 'ج', 'د', 'هـ', 'و', 'ز', 'ح', 'ط'];
+      let k = 0;
+      while (seen.has(name + ' (' + LET[k] + ')') && k < LET.length) k++;
+      name += ' (' + (LET[k] || 'ب') + ')';
     }
     seen.set(name, p);
     p.t = name;
