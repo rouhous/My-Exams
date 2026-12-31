@@ -36,10 +36,38 @@
     a.textContent = 'الموقع الرسمي';
     host.appendChild(a);
   }
-  function boot() { paint(); addSiteLink(); }
+
+  /* Social links in the footer: one place, every page that loads this file.
+     WhatsApp is the Business number; Instagram/Facebook are @jahez4learning. */
+  var SOCIALS = [
+    ['https://wa.me/21629510305', 'واتساب'],
+    ['https://whatsapp.com/channel/0029VbF0FcB9MF94alvGP32e', 'قناة واتساب'],
+    ['https://instagram.com/jahez4learning', 'إنستغرام'],
+    ['https://www.facebook.com/jahez4learning', 'فيسبوك'],
+    ['https://www.youtube.com/@jahezleltaalim', 'يوتيوب']
+  ];
+  function addSocialLinks() {
+    var host = document.querySelector('.om-footer') || document.querySelector('.concept-footer');
+    if (!host || host.querySelector('.jz-socials')) return;
+    var nav = document.createElement('nav');
+    nav.className = 'jz-socials';
+    nav.setAttribute('aria-label', 'روابط التواصل');
+    nav.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:5px';
+    SOCIALS.forEach(function (s) {
+      var a = document.createElement('a');
+      a.href = s[0];
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = s[1];
+      a.style.cssText = 'display:inline-flex;align-items:center;padding:2px 9px;border:1px solid rgba(255,255,255,.4);border-radius:999px;color:#f2d484;font-size:11px;font-weight:700;text-decoration:none;line-height:1.7';
+      nav.appendChild(a);
+    });
+    host.appendChild(nav);
+  }
+  function boot() { paint(); addSiteLink(); addSocialLinks(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
-  window.addEventListener('load', addSiteLink);
-  setTimeout(addSiteLink, 900);
-  setTimeout(addSiteLink, 2500);
+  window.addEventListener('load', function () { addSiteLink(); addSocialLinks(); });
+  setTimeout(function () { addSiteLink(); addSocialLinks(); }, 900);
+  setTimeout(function () { addSiteLink(); addSocialLinks(); }, 2500);
 })();
