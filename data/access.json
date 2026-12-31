@@ -10,6 +10,8 @@
   "/My-Exams/arabic/",
   "/My-Exams/g12/arabic",
   "/My-Exams/g12/arabic/",
+  "/My-Exams/g12/history",
+  "/My-Exams/g12/history/",
   "/My-Exams/g12/math-adv",
   "/My-Exams/g12/math-adv/",
   "/My-Exams/g12/math-basic",
@@ -31,6 +33,8 @@
   "/favicon.ico",
   "/g12/arabic",
   "/g12/arabic/",
+  "/g12/history",
+  "/g12/history/",
   "/g12/math-adv",
   "/g12/math-adv/",
   "/g12/math-basic",
@@ -79,7 +83,8 @@
    ],
    "grade": "12",
    "subjects": [
-    "اللغة العربية"
+    "اللغة العربية",
+    "التاريخ (العالم من حولي)"
    ]
   }
  ],

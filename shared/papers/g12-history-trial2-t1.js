@@ -1,5 +1,5 @@
-window.PAPERS["g12-social-trial2-t1"] = {
- "id": "g12-social-trial2-t1",
+window.PAPERS["g12-history-trial2-t1"] = {
+ "id": "g12-history-trial2-t1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
  "subject": "التاريخ (العالم من حولي)",
