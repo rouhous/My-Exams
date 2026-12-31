@@ -1,11 +1,12 @@
 {
- "version": "2026-12-30.1",
+ "version": "2026-12-31.1",
  "siteOpen": false,
  "title": "المحتوى المتاح الآن",
  "notice": "",
  "home": "/available",
  "open": [],
  "allow": [
+  "/My-Exams/g12/",
   "/assets/",
   "/available",
   "/counter-pages.html",
@@ -13,6 +14,7 @@
   "/data/",
   "/exams",
   "/favicon.ico",
+  "/g12/",
   "/grade",
   "/icons/",
   "/img/",
