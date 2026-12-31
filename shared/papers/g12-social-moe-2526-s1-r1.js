@@ -3,7 +3,7 @@ window.PAPERS["g12-social-moe-2526-s1-r1"] = {
  "id": "g12-social-moe-2526-s1-r1",
  "grade": 12,
  "gradeAr": "الصف الثاني عشر",
- "subject": "الدراسات الاجتماعية",
+ "subject": "الدراسات الاجتماعية (هذا وطني)",
  "subjectId": "social",
  "term": 1,
  "type": "moe",
