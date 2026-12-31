@@ -35,7 +35,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "At a national museum"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "The interviewer asks where the photographs will be displayed and the student answers: \"In the school library hall next Thursday.\" The exhibition is not in a sports centre or a national museum."
         },
         {
           "m": 1,
@@ -46,7 +47,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "One hundred and twenty"
           ],
           "a": 1,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The numbers are given clearly: \"We received 84 pictures but selected 30 to represent a balanced range of subjects and different viewpoints.\" Thirty photographs were selected, not eighty-four."
         },
         {
           "m": 1,
@@ -57,7 +59,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "Three quarters of survey respondents"
           ],
           "a": 2,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "The survey result is stated: \"We surveyed 120 visitors. Three quarters preferred captions in both Arabic and English.\" Three quarters of the respondents wanted bilingual captions."
         },
         {
           "m": 1,
@@ -68,7 +71,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "The photographs had no stories"
           ],
           "a": 0,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "Two pictures could not be displayed at once because \"Two entries lacked consent. We requested written permission before considering either picture.\" The reason is missing consent, not the size of the frames or the absence of a story."
         },
         {
           "m": 1,
@@ -79,7 +83,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A short talk about local museums"
           ],
           "a": 1,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The drama group \"will perform a 10 minute scene about how a photograph can change someone's memories\". It is a ten-minute scene, not an hour-long play or a talk about museums."
         },
         {
           "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "Cropping and adjusting brightness"
           ],
           "a": 2,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "The rules for editing are: \"They can crop and adjust brightness but cannot remove people or invent details.\" Only cropping and brightness are allowed."
         },
         {
           "m": 1,
@@ -100,7 +106,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "The recording says that \"Neighboring families and students can visit without paying\", so entry is free and the statement is true."
         },
         {
           "m": 1,
@@ -110,7 +117,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 8
+          "paperNumber": 8,
+          "e": "The exhibition shows \"mainly ordinary moments\", not famous landmarks, so the statement that it focuses only on famous landmarks is false."
         },
         {
           "m": 1,
@@ -120,7 +128,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 9
+          "paperNumber": 9,
+          "e": "Asked about the photographs afterwards, the student says: \"Original files and consent forms stay in a secure school archive. Printed copies return to their owners.\" Nothing is deleted, so the statement is false."
         },
         {
           "m": 1,
@@ -130,7 +139,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 10
+          "paperNumber": 10,
+          "e": "Visitors can give feedback: \"A short form asks which picture communicates its message most clearly.\" The statement is therefore true."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and for each item, shade in the bubble next to the correct answer.",
@@ -436,7 +446,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "Her grandfather forbade it"
           ],
           "a": 1,
-          "paperNumber": 33
+          "paperNumber": 33,
+          "e": "Maryam \"had never played for anyone except him\" and \"The idea of an audience made her stomach tighten\". She was too shy to play in public; she did own an oud and nobody had forbidden it."
         },
         {
           "m": 1,
@@ -447,7 +458,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "confused"
           ],
           "a": 0,
-          "paperNumber": 34
+          "paperNumber": 34,
+          "e": "In paragraph B Maryam \"was reluctant\": she said she was not ready and that other students were much better. Reluctant therefore means unwilling, not excited or confused."
         },
         {
           "m": 1,
@@ -458,7 +470,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A song is meant to be shared"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 35,
+          "e": "Her grandfather's sentence is the key: \"A song that nobody hears is like a letter that is never posted.\" A letter that is never posted reaches nobody, so a song is meant to be shared."
         },
         {
           "m": 1,
@@ -469,7 +482,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "grew loose"
           ],
           "a": 1,
-          "paperNumber": 36
+          "paperNumber": 36,
+          "e": "In paragraph D \"there was a sharp noise. A string had snapped.\" A string that breaks in the middle of a song has broken suddenly, not slipped quietly or grown loose."
         },
         {
           "m": 1,
@@ -480,7 +494,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "She sang the melody without the oud"
           ],
           "a": 2,
-          "paperNumber": 37
+          "paperNumber": 37,
+          "e": "Right after the string broke, \"She took a breath and began to sing the melody quietly, without the instrument.\" She did not leave the stage or ask for another oud."
         },
         {
           "m": 1,
@@ -491,7 +506,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "difficult to hear"
           ],
           "a": 0,
-          "paperNumber": 38
+          "paperNumber": 38,
+          "e": "Her teacher says it was \"the most memorable moment of the evening\", and the applause lasted much longer than she had imagined. Memorable means easy to remember."
         },
         {
           "m": 1,
@@ -502,7 +518,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "The school asked him to"
           ],
           "a": 1,
-          "paperNumber": 39
+          "paperNumber": 39,
+          "e": "Afterwards her grandfather waits by the door with the old oud: \"It is yours now... The crack makes it special.\" He gives it because she had earned it, not because he wanted a new one."
         },
         {
           "m": 1,
@@ -513,7 +530,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "Audiences value honesty more than perfection"
           ],
           "a": 2,
-          "paperNumber": 40
+          "paperNumber": 40,
+          "e": "The story closes with Maryam understanding \"that the audience had not wanted a perfect performance\". Her lesson is that audiences value honesty more than perfection."
         },
         {
           "m": 1,
@@ -529,7 +547,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A gift and a lesson"
           ],
           "a": 2,
-          "paperNumber": 41
+          "paperNumber": 41,
+          "e": "Paragraph A tells how the wish to play the oud began: her grandfather played on the roof on summer evenings and she listened from the stairs. The best heading is \"A dream that began on the roof\"."
         },
         {
           "m": 1,
@@ -545,7 +564,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A gift and a lesson"
           ],
           "a": 6,
-          "paperNumber": 42
+          "paperNumber": 42,
+          "e": "Paragraph B is about the decision Maryam had to make after her teacher invited her to play: she was reluctant, then said yes. The best heading is \"A hard decision\"."
         },
         {
           "m": 1,
@@ -561,7 +581,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A gift and a lesson"
           ],
           "a": 4,
-          "paperNumber": 43
+          "paperNumber": 43,
+          "e": "Paragraph C describes the night of the concert, the full hall and Maryam backstage with cold hands before her turn. The best heading is \"Waiting to go on stage\"."
         },
         {
           "m": 1,
@@ -577,7 +598,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A gift and a lesson"
           ],
           "a": 0,
-          "paperNumber": 44
+          "paperNumber": 44,
+          "e": "Paragraph D is about the string that snapped in the middle of the second song. The best heading is \"An unexpected problem\"."
         },
         {
           "m": 1,
@@ -593,7 +615,8 @@ window.PAPERS["g12-english-trial-elective-u1"] = {
             "A gift and a lesson"
           ],
           "a": 7,
-          "paperNumber": 45
+          "paperNumber": 45,
+          "e": "Paragraph E gives the applause, her grandfather's gift of the oud and the lesson she learned. The best heading is \"A gift and a lesson\"."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
