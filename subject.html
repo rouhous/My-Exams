@@ -142,73 +142,10 @@ function numberShorts(){
  var comps=document.querySelectorAll('[data-series="comp"]');
  for(var j=0;j<comps.length;j++){var b2=comps[j].querySelector('b');if(b2)b2.textContent='اختبار تجريبي شامل '+arNum(j+1)}
 }
-function listRows(term,kinds,ic,sub,paps){
- var PL=(window.PAPERS_LIST&&window.PAPERS_LIST[g]&&window.PAPERS_LIST[g][n]&&window.PAPERS_LIST[g][n][term])||[];
- var o='';
- PL.forEach(function(p){
-  if(!p||!p.i||p.lg)return;
-  if(kinds.indexOf(p.ty)<0)return;
-  if(paps.indexOf(p.i)>=0)return;
-  paps.push(p.i);
-  o+='<a class="row live" data-static="1" href="./paper.html?paper='+encodeURIComponent(p.i)+'"><div class="ic">'+ic+'</div><div><b>'+esc(p.t||p.i)+'</b><small>'+sub+'</small></div></a>';
- });
- return o;
-}
-function sectionHTML(term,sec,cur,paps,en){
- var units=(cur&&cur.units)||[];
- en=!!en;
- var tk=term==='2'?'&term=2':'';
- var zbase='./ztest.html?grade='+g+'&subject='+enc+tk;
- var hasComp=!!(cur&&cur.comp&&cur.comp.length);
- var hasT=!!(cur&&((cur.comp&&cur.comp.length)||units.some(function(x){return x.tq&&x.tq.length})));
- var past=(window.ZPAST&&window.ZPAST[g]&&window.ZPAST[g][n])?window.ZPAST[g][n]:null;
- var pPast=past?(+past[term]||0):0;
- var _mkey='g'+g+'-'+(window.PapersIndex&&PapersIndex.slug?PapersIndex.slug(n):'')+'-t'+term;
- var hasOwnMistake=!!(window.MISTAKES_INDEX&&MISTAKES_INDEX.indexOf(_mkey)>=0);
- var hasMistake=hasOwnMistake||te;
- var o='';
- if(sec==='train'){
-  if(te)o+=row(te,'✎','تدريب المهارات','تمارين قصيرة حسب المهارة');
-  if(hasT)o+=row('./cards.html?grade='+g+'&subject='+enc+tk,'▣','بطاقات الأسئلة','بطاقات من أسئلة المادة: وحدة أو مخصص');
-  units.forEach(function(u){o+=row(zbase+'&unit='+u.u,cardImg(g,n,'u'+u.u)||u.u,'الوحدة '+u.u+' — '+esc(u.t||''),'أسئلة على الوحدة')});
-  if(!units.length&&!te)o+=pend('✎','وحدات','لم تُنشر وحدات هذه المادة بعد');
-  if(hasComp)o+=row(zbase+'&unit=comp','∑','شامل','أسئلة شاملة على الفصل');
-  o+=listRows(term,['train'],'✎','تدريب · بنك أسئلة',paps);
-  if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
- }else if(sec==='rev'){
-  o+=listRows(term,['rev'],'↻',en?'مراجعة — بالشكل الوزاري':'مراجعة شاملة · بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
-  if(units.length)o+='<div class="tree-h" style="grid-column:1/-1">مراجعة المادة — الوحدة ثم دروسها</div>';
-  units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,cardImg(g,n,'u'+u.u)||'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
-  var rv=(window.CARD_IMAGES||{})[String(g)]&&(window.CARD_IMAGES||{})[String(g)][n]||{};
-  if(rv.rv1||rv.sm1||rv.rv2||rv.sm2){
-   o+='<div class="tree-h" style="grid-column:1/-1">ملفات مراجعة عامة</div>';
-   var rf=[['rv1','مراجعة امتحانية — الفصل الأول','باسم الراجحي · PDF','t1-exam'],
-           ['sm1','ملخص شامل — الفصل الأول','أ. عبدالله بن خلفان المشرفي · PDF','t1-summary'],
-           ['rv2','مراجعة امتحانية — الفصل الثاني','سعيد مالك · PDF','t2-exam'],
-           ['sm2','ملخص شامل — الفصل الثاني','أ. عبدالله بن خلفان المشرفي · PDF','t2-summary']];
-   var slug=(window.PapersIndex&&PapersIndex.slug?PapersIndex.slug(n):'');
-   rf.forEach(function(f){
-    if(!rv[f[0]])return;
-    var p='./shared/revfiles/g'+g+'-'+slug+'-'+f[3]+'.pdf';
-    o+=row(p,rv[f[0]],f[1],f[2],1);
-   });
-  }
-  var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
-
-  if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
-  var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
- }else{
-  /* قسم «اختبارات الوزارة السابقة» أُزيل من صفحة المادة نهائيًا (قرار ٣١ ديسمبر) */
-  o+='<div class="tree-h" style="grid-column:1/-1">الاختبارات التفاعلية</div>';
-  o+=listRows(term,['moe','trial','unit','short'],'✎','اختبار تفاعلي · مع نموذج الإجابة',paps);
-  o+='<p id="pnone" class="lp-note"'+(paps.length?' style="display:none"':'')+'>لا توجد اختبارات تفاعلية منشورة بعد لهذه المادة.</p>';
-  o+='<p class="lp-note" style="grid-column:1/-1">كل نسخ الوزارة بالتفصيل (المحافظات والدورات) في <a href="./past-exams.html#p/'+g+'///'+enc+'">أرشيف الاختبارات الوزارية</a>.</p>';
- }
- return o;
-}
 /* الصفحة الرئيسية للمادة: بطاقتان فقط بنفس قالب صفحة الرياضيات v4 (قرار ٣١ ديسمبر) */
 function mainHTML(term,ready){
- var o='<div class="main-cards">';
+ var o='<h1 class="lp-h1" style="font-size:15px;margin:2px 2px 10px">'+esc(n)+' — '+(term==='2'?'الفصل الثاني':'الفصل الأول')+'</h1>';
+ o+='<div class="main-cards">';
  o+='<a class="sum" href="./summaries.html?grade='+g+'&subject='+enc+'&term='+term+'"><span class="ic">📄</span><span class="tx"><b>ملخصات المادة</b><small>ملخصات الوحدات والدروس، وملفات المراجعة العامة</small></span><span class="go">‹</span></a>';
  o+='<a class="sum" href="./exams.html?grade='+g+'&subject='+enc+'&term='+term+'"><span class="ic">◈</span><span class="tx"><b>اختبارات تفاعلية</b><small>اختبارات وزارية وتفاعلية بنموذج الإجابة</small></span><span class="go">‹</span></a>';
  o+='</div>';
@@ -251,19 +188,10 @@ function render(){
  var st=parse(),term=st.t||'1',hasSection=!!(st.sec||Q('sec')),sec=st.sec||Q('sec')||'';
  var cur=ready?(term==='2'?t2:t1):null;
  var paps=[],o='<div class="cg">';
- if(sec){var _sec=sectionHTML(term,sec,cur,paps,en);
-  /* قسم فاضي ما يخلّيش الصفحة طريقًا مسدودًا: رسالة وروابط للتبويبين الآخرين. */
-  if(sec==='rev'&&!hasRevPaper(term)&&legacyRevURL(term))_sec=row(legacyRevURL(term),'↻','مراجعة المادة — اللغة الإنجليزية','قواعد ومفردات وكتابة — الفصلان')+_sec;
-  if(_sec.indexOf('class="row')<0){
-   var _lb=(sec==='rev')?'لا توجد مراجعة منشورة لهذه المادة في هذا الفصل بعد.':(sec==='train'?'لا يوجد تدريب منشور لهذه المادة في هذا الفصل بعد.':'لا توجد اختبارات تفاعلية منشورة لهذه المادة في هذا الفصل بعد.');
-   var _lnk=[['rev','المراجعة'],['papers','الاختبارات']].filter(function(x){return x[0]!==sec}).map(function(x){return '<a href="'+secURL(term,x[0])+'">'+x[1]+'</a>'}).join(' · ');
-   _sec='<p class="lp-note" style="grid-column:1/-1;margin:4px 4px 12px">'+_lb+'</p><p class="lp-note" style="grid-column:1/-1">'+_lnk+'</p>';
-  }
-  o+=_sec}
- else{o+=mainHTML(term,ready)}
- document.getElementById('app').innerHTML=o+'</div>'+footHTML(term,sec);window.scrollTo(0,0);
+ o+=mainHTML(term,ready);
+ document.getElementById('app').innerHTML=o+'</div>'+footHTML(term,'');window.scrollTo(0,0);
  probe(paps);
- backTarget=hasSection?homeURL(term):'./term.html?grade='+encodeURIComponent(g)+'&term='+encodeURIComponent(term); /* Back follows the parent in the site tree. */
+ backTarget='./term.html?grade='+encodeURIComponent(g)+'&term='+encodeURIComponent(term);
  patchBack(backTarget);
 }
 window.addEventListener('hashchange',function(){render()});
@@ -305,42 +233,6 @@ show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);s
 <script src="/shared/mx-back.js?v=67d80088" defer></script>
 <script src="/shared/adbar.js?v=f37e86f8" defer></script>
 
-<script>
-/* بطاقة «ملخصات» داخل صفحة الشعبة: تفتح ملخصات المادة في مكتبة بوابة الطالب.
-   تُضاف بعد كل رسم لصفحة الشعبة، ولا تعمل إلا للصف ١٢ في المادتين المفتوحتين. */
-(function () {
-  var PORTAL = 'https://rouhous.github.io/portal/student.html';
-  var MAP = { 'الرياضيات الأساسية': 'math_basic', 'الرياضيات المتقدمة': 'math_adv' };
-  function q(k) { return new URLSearchParams(location.search).get(k) || ''; }
-  function add() {
-    var g = +q('grade'), subj = q('subject'), t = q('term') || '1';
-    var code = MAP[subj];
-    if (g !== 12 || !code) return;
-    var app = document.getElementById('app');
-    if (!app || app.querySelector('.sum-card')) return;
-    var href = PORTAL + '?grade=12&term=' + encodeURIComponent(t) + '&subj=' + code + '&type=revisions';
-    var a = document.createElement('a');
-    a.className = 'sum-card';
-    a.href = href;
-    a.setAttribute('style', 'display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:14px 16px;' +
-      'background:#fff;border:1px solid #dfe6e6;border-radius:16px;text-decoration:none;color:#0f4c55;' +
-      'box-shadow:0 1px 3px rgba(15,76,85,.06)');
-    a.innerHTML = '<span style="font-size:22px">📄</span>' +
-      '<span style="flex:1"><b style="display:block;font-size:16px;font-weight:800">ملخصات</b>' +
-      '<small style="display:block;margin-top:2px;color:#5b7271;font-weight:700">ملخصات المادة ومراجعاتها في المكتبة</small></span>' +
-      '<span style="font-weight:800">‹</span>';
-    app.appendChild(a);
-  }
-  function watch() {
-    var app = document.getElementById('app');
-    if (!app) return setTimeout(watch, 300);
-    add();
-    new MutationObserver(add).observe(app, { childList: true });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch);
-  else watch();
-})();
-</script>
 
 <script>
 (function(){

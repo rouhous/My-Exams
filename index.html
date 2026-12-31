@@ -66,7 +66,7 @@
 
   <div class="ad-end" data-ad-end></div>
   <section class="concept-archive" id="archive">
-    <div class="concept-archive-intro"><span class="concept-kicker">بحث مباشر</span><h2>أرشيف الاختبارات السابقة</h2><p>تُحمّل قائمة المواد من فهرس الاختبارات الموجود في الموقع، حتى لا تظهر خيارات غير متاحة.</p></div>
+    <div class="concept-archive-intro"><span class="concept-kicker">بحث مباشر</span><h2>الاختبارات التفاعلية</h2><p>اختر الصف والمادة لتفتح على اختباراتها التفاعلية بنموذج الإجابة.</p></div>
     <form class="concept-archive-form" id="archive-form">
       <label>الصف الدراسي
         <select id="archive-grade" required>
@@ -123,14 +123,14 @@
     });
     submit.disabled=names.length===0;
     status.textContent=names.length
-      ? 'تم العثور على '+names.length+' مواد في فهرس أرشيف الصف '+g+'.'
-      : 'لا توجد مواد مسجلة في فهرس الأرشيف لهذا الصف حالياً.';
+      ? 'تم العثور على '+names.length+' مواد في فهرس الصف '+g+'.'
+      : 'لا توجد مواد مسجلة لهذا الصف حالياً.';
   }
   grade.addEventListener('change',updateSubjects);
   document.getElementById('archive-form').addEventListener('submit',function(event){
     event.preventDefault();
     if(!subject.value)return;
-    location.href='./past-exams.html#p/'+grade.value+'///'+encodeURIComponent(subject.value);
+    location.href='./exams.html?grade='+encodeURIComponent(grade.value)+'&subject='+encodeURIComponent(subject.value)+'&term=1';
   });
   if(Array.isArray(window.ZAW)){updateSubjects();}
   else{
