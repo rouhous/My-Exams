@@ -371,6 +371,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. The notice says «The offer does not apply to textbooks or electronic devices.»",
           "paperNumber": 26
         },
         {
@@ -381,6 +382,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. She writes: «I have kept my receipt and have not attempted to repair it.»",
           "paperNumber": 27
         },
         {
@@ -391,6 +393,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. «sellers agreed to show one final price per item.»",
           "paperNumber": 28
         },
         {
@@ -401,6 +404,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «Delivery charges are shown separately at checkout.»",
           "paperNumber": 29
         },
         {
@@ -411,6 +415,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. «Fifteen preferred to repair slightly damaged clothing, while ten usually replaced it.»",
           "paperNumber": 30
         },
         {
@@ -421,6 +426,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «The customer placed the receipt in a folder to make sure the purchase details remained available.»",
           "paperNumber": 31
         },
         {
@@ -431,6 +437,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. The charity book sale notice says «Entrance is free.»",
           "paperNumber": 32
         }
       ],
@@ -459,6 +466,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Saturday"
           ],
           "a": 0,
+      "e": "Monday. «Last Monday I ordered a study lamp from your website.»",
           "paperNumber": 33
         },
         {
@@ -470,6 +478,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "A warranty extension"
           ],
           "a": 1,
+      "e": "A significant discount. «the advertisement showed a significant discount.»",
           "paperNumber": 34
         },
         {
@@ -481,6 +490,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "A charging cable"
           ],
           "a": 2,
+      "e": "A charging cable. «My parcel arrived on Thursday, but the box contained no cable.»",
           "paperNumber": 35
         },
         {
@@ -492,6 +502,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "An old shopping list"
           ],
           "a": 0,
+      "e": "The receipt, packaging and advertisement. «I have kept the receipt, the packaging and a copy of the advertisement.»",
           "paperNumber": 36
         },
         {
@@ -503,6 +514,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "In an unrelated school notice"
           ],
           "a": 1,
+      "e": "Under optional accessories. «The USB cable is listed under optional accessories in the full product description.»",
           "paperNumber": 37
         },
         {
@@ -514,6 +526,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "A free compatible cable or a return"
           ],
           "a": 2,
+      "e": "A free compatible cable or a return. «We can send a compatible cable free of charge, or you may return the lamp.»",
           "paperNumber": 38
         },
         {
@@ -525,6 +538,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Thirty"
           ],
           "a": 0,
+      "e": "Fourteen. «you may return the lamp within fourteen days of delivery.»",
           "paperNumber": 39
         },
         {
@@ -536,6 +550,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "She had lost the packaging"
           ],
           "a": 1,
+      "e": "She preferred to avoid wasting a working item. «I do not want a working product to be wasted.»",
           "paperNumber": 40
         }
       ],
@@ -630,6 +645,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Shoppers should stay in control of their buying"
           ],
           "a": 2,
+      "e": "Shoppers should stay in control of their buying. «The secret is to remain the one who decides, rather than letting the shop decide for us.»",
           "paperNumber": 47
         },
         {
@@ -641,6 +657,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "The shop was closed"
           ],
           "a": 0,
+      "e": "The clothes were never needed. «A cupboard full of half-price clothes that we never wear is not a bargain at all.»",
           "paperNumber": 48
         },
         {
@@ -652,6 +669,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "It stops the queue"
           ],
           "a": 1,
+      "e": "It shows the offer will end soon. «A clock counts down the minutes of an offer, which makes buyers hurry.»",
           "paperNumber": 49
         },
         {
@@ -663,6 +681,7 @@ window.PAPERS["g12-english-trial-core-u1"] = {
             "Paying takes only a moment"
           ],
           "a": 2,
+      "e": "Paying takes only a moment. «Online shopping makes things easier, but also more dangerous, because it takes only a moment to pay.»",
           "paperNumber": 50
         }
       ],
