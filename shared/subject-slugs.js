@@ -57,12 +57,14 @@
     };
   } catch (e) {}
 
-  /* ٣) كل رابط داخلي يُكتب بالاسم اللاتيني */
+  /* ٣) كل رابط داخلي يُكتب بالاسم اللاتيني. الحلّ ضد document.baseURI لا عنوان الصفحة:
+   في المسارات القصيرة (/g12/arabic/) العنوان داخل مجلد المادة، و<base> هو جذر التطبيق،
+   والحل ضد العنوان كان ينتج /g12/arabic/summaries.html وهو 404. */
   function fixHref(href) {
     if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) return null;
     if (href.indexOf('subject=') < 0) return null;
     var abs;
-    try { abs = new URL(href, location.href); } catch (e) { return null; }
+    try { abs = new URL(href, document.baseURI); } catch (e) { return null; }
     var sv = abs.searchParams.get('subject');
     if (!sv || !isAr(sv) || !MAP[sv]) return null;
     abs.searchParams.set('subject', MAP[sv]);
