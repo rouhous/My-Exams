@@ -14,14 +14,14 @@
 <link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
 <link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
 <script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
-<link rel="stylesheet" href="./shared/jz-header.css?v=c31d0a71">
+<link rel="stylesheet" href="./shared/jz-header.css?v=7fab8dfd">
 </head>
 <body class="om-shell jz" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p>اختباراتك ومراجعتك للصفوف من الخامس إلى الثاني عشر</p></header>
 <main class="om-content"><div class="c" style="padding:0">
 <div id="app"></div></div></main>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
-<script src="./shared/zaw.js?v=ec5c71bd"></script><script src="./shared/papers-list.js?v=b0c178de"></script><script src="./shared/zseg.js?v=ad92f1dd"></script><script src="./shared/past-interactive.js?v=ef5eb13d"></script><script src="./shared/past-exams.js?v=9663d133"></script>
+<script src="./shared/zaw.js?v=ec5c71bd"></script><script src="./shared/papers-list.js?v=348c46d1"></script><script src="./shared/zseg.js?v=ad92f1dd"></script><script src="./shared/past-interactive.js?v=f423b3b0"></script><script src="./shared/past-exams.js?v=9663d133"></script>
 <script>
 function nav(h){location.replace('#'+h)}
 function toast(m){window.jzToast&&jzToast(m)}
@@ -29,12 +29,12 @@ function fopen(p,mode,pg){var u=pastFileUrl(p);if(pg&&mode!=='save')u+='#page='+
 function render(){var h=location.hash.replace(/^#/,'').split('/');if(!h[4]){location.replace('./index.html');return}window.PAST_FIXED=true;var g=+h[1],n=decodeURIComponent(h[4]);var GN={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};document.querySelector('.om-hero h1').textContent=n+' · الاختبارات السابقة';document.querySelector('.om-hero p').textContent='الصف '+(GN[g]||'');document.getElementById('app').innerHTML=pastHTML(h)}
 window.addEventListener('hashchange',render);render();
 </script>
-<script src="./shared/jahez-nav.js?v=eceb23bd"></script>
+<script src="./shared/jahez-nav.js?v=ed2723eb"></script>
 <script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="./shared/visits-config.js?v=c8c96b98"></script><script src="./shared/visits.js?v=edb46e51"></script>
 <script src="./shared/site-identity.js?v=c96e04db" defer></script>
 <script src="shared/ar-digits.js?v=9891826b" defer></script>
 <script src="/shared/mx-back.js?v=67d80088" defer></script>
 <script src="/shared/adbar.js?v=f37e86f8" defer></script>
-<script src="./shared/jz-header.js?v=c31d0a71"></script>
+<script src="./shared/jz-header.js?v=30498009"></script>
 </body></html>
