@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>اختبار شامل — امتحان الوزارة ⁦٢٠٢١/٢٠٢٢⁩ (الدور الأول)</title>
+<script>
+/* مسار قصير: يبقى في شريط العنوان، ويُكمل المعاملات الناقصة قبل تحميل الصفحة. */
+(function () {
+  var T = "/paper.html", D = {"paper":"g12-english-core-2122-s1-r1"};
+  var N = window.URLSearchParams;
+  window.URLSearchParams = function (init) {
+    var u = new N(init == null ? '' : String(init));
+    Object.keys(D).forEach(function (k) { if (!u.get(k)) u.set(k, D[k]); });
+    return u;
+  };
+  window.URLSearchParams.prototype = N.prototype;
+  function go() {
+    fetch(T, { cache: 'no-store', credentials: 'same-origin' })
+      .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (h) { document.open(); document.write(h); document.close(); })
+      .catch(function () {
+        var q = new URLSearchParams(D);
+        location.replace(T + '?' + q.toString());
+      });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+</script>
+</head>
+<body></body>
+</html>
