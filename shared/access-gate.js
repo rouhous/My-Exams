@@ -9,7 +9,7 @@
   window.MEX_ACCESS_READY = true;
 
   var CFG_URL = '/data/access.json';
-  var CFG_VER = '5bbf9f39';
+  var CFG_VER = 'e011d448';
   var CACHE_KEY = 'mex_access_cfg_v1';
   var host = location.hostname;
   var force = /[?&]gate=1/.test(location.search); /* لفحص الإغلاق محليًا */

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script src="/shared/access-gate.js?v=20067b60"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>مهارات اللغة الإنجليزية</title>
+<base href="/">
+<script>
+/* مسار قصير: يبقى في شريط العنوان، ويُكمل المعاملات الناقصة قبل تحميل صفحة المادة.
+   كل الملفات تُطلب من مجلد التطبيق عبر <base>، لا من جذر النطاق. */
+(function () {
+  var B = document.querySelector('base').href;          /* .../My-Exams/ */
+  var T = B + 'subject.html';
+  var D = { grade: '12', subject: 'مهارات اللغة الإنجليزية', term: '1' };
+  var N = window.URLSearchParams;
+  window.URLSearchParams = function (init) {
+    var u = new N(init == null ? '' : init);
+    Object.keys(D).forEach(function (k) { if (!u.get(k)) u.set(k, D[k]); });
+    return u;
+  };
+  window.URLSearchParams.prototype = N.prototype;
+  function go() {
+    fetch(T, { cache: 'no-store', credentials: 'same-origin' })
+      .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (h) {
+        if (/<base\s+href=/i.test(h)) h = h.replace(/<base\s+href="[^"]*"[^>]*>/i, '<base href="' + B + '">');
+        else h = h.replace(/<head([^>]*)>/i, '<head$1><base href="' + B + '">');
+        document.open(); document.write(h); document.close();
+      })
+      .catch(function () { location.replace(T + '?' + new URLSearchParams(D).toString()); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+</script>
+</head>
+<body></body>
+</html>
