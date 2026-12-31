@@ -42,6 +42,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "dress"
      ],
      "a": 2,
+      "e": "dress. «I'm happy with the watch, but I'd like to request a refund for the dress.»",
      "paperNumber": 1
     },
     {
@@ -53,6 +54,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "extra large"
      ],
      "a": 1,
+      "e": "large. «I ordered a medium-sized dress, but I received a large one.»",
      "paperNumber": 2
     },
     {
@@ -64,6 +66,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "on the application"
      ],
      "a": 2,
+      "e": "on the application. «I used your mobile application for this order because the website was displaying a message about ongoing website maintenance.»",
      "paperNumber": 3
     },
     {
@@ -75,6 +78,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "16th"
      ],
      "a": 2,
+      "e": "16th. «you placed the order on the 15th and it was delivered on the 16th.»",
      "paperNumber": 4
     },
     {
@@ -86,6 +90,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "7"
      ],
      "a": 0,
+      "e": "3. «a replacement typically takes only three working days» (a refund takes five to seven).",
      "paperNumber": 5
     },
     {
@@ -97,6 +102,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "WhatsApp"
      ],
      "a": 0,
+      "e": "SMS. «SMS would be better since I don't use WhatsApp and I often forget to check my emails.»",
      "paperNumber": 6
     },
     {
@@ -108,6 +114,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "credit points"
      ],
      "a": 1,
+      "e": "bank transfer. She says she has no time to collect cash and does not know the credit points system, «so I think I'd prefer a bank transfer.»",
      "paperNumber": 7
     }
    ]
@@ -177,6 +184,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "2020"
      ],
      "a": 0,
+      "e": "2001. «Al Bustan Palace Hotel became the first Omani hotel to join the Ritz-Carlton group in 2001.»",
      "paperNumber": 12
     },
     {
@@ -188,6 +196,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "October"
      ],
      "a": 2,
+      "e": "October. «Renovations were completed in September 2020 and it opened for guests in October of the same year.»",
      "paperNumber": 13
     },
     {
@@ -199,6 +208,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "China Mood"
      ],
      "a": 1,
+      "e": "Pavilion. «The second most popular is The Pavilion restaurant, which specializes in seafood.»",
      "paperNumber": 14
     },
     {
@@ -210,6 +220,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "World Travel Awards"
      ],
      "a": 2,
+      "e": "World Travel Awards. «It was named the world's leading hotel by the World Travel Awards in 2020.»",
      "paperNumber": 15
     }
    ]
@@ -434,6 +445,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. The ticket office was crowded and he waited an hour, which shows the movie is popular.",
      "paperNumber": 31
     },
     {
@@ -444,6 +456,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. He went to Canada «to study medicine», not to study French.",
      "paperNumber": 32
     },
     {
@@ -454,6 +467,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «Unlike Indian cuisine, vegetarian options are less common in Japan.»",
      "paperNumber": 33
     },
     {
@@ -464,6 +478,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «more than 17,000 people attend Tantan Festival every summer, making it the most popular event in the country.»",
      "paperNumber": 34
     },
     {
@@ -474,6 +489,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «the percentage of cyclists not wearing helmets is still high», so cyclists do not follow the rules more than drivers.",
      "paperNumber": 35
     },
     {
@@ -484,6 +500,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «This will reduce the travel time between these two cities to an hour only.»",
      "paperNumber": 36
     },
     {
@@ -494,6 +511,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. He asked for a meeting room for 15 people, and only three extra rooms — not 15 rooms.",
      "paperNumber": 37
     }
    ]
@@ -523,6 +541,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "Accounting"
      ],
      "a": 2,
+      "e": "Accounting. «my sister Maryam transferred… to Muscat University to specialize in Accounting.»",
      "paperNumber": 38
     },
     {
@@ -534,6 +553,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "Nizwa"
      ],
      "a": 1,
+      "e": "Dhofar. «After two years in the Business Management program at Dhofar University.»",
      "paperNumber": 39
     },
     {
@@ -545,6 +565,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "4"
      ],
      "a": 1,
+      "e": "3. «My brother, Ahmed, had to wait three years after his graduation before he found a job.»",
      "paperNumber": 40
     },
     {
@@ -556,6 +577,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "August"
      ],
      "a": 2,
+      "e": "August. «the three-week computer science course in August had the biggest impact on me.»",
      "paperNumber": 41
     },
     {
@@ -567,6 +589,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "jobs"
      ],
      "a": 2,
+      "e": "jobs. «it provides well-paid jobs for its top five students in international IT businesses in the United States.»",
      "paperNumber": 42
     },
     {
@@ -578,6 +601,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "Internet"
      ],
      "a": 1,
+      "e": "accommodation. «the university provides free on-campus accommodation for international students.»",
      "paperNumber": 43
     },
     {
@@ -589,6 +613,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "clinic"
      ],
      "a": 0,
+      "e": "supermarket. «the campus has an entertainment area, a clinic and a 24-hour supermarket.»",
      "paperNumber": 44
     },
     {
@@ -600,6 +625,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "the deadline is over"
      ],
      "a": 0,
+      "e": "he awaits his father advice. «I haven't applied yet as I'm waiting for your advice.»",
      "paperNumber": 45
     }
    ]
@@ -700,6 +726,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "art"
      ],
      "a": 0,
+      "e": "food. «Cretan Sky Festival where tourists can sample local Greek food.»",
      "paperNumber": 52
     },
     {
@@ -711,6 +738,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "cheese"
      ],
      "a": 1,
+      "e": "honey. «the honey tour in which tourists see beehives in the forest is the most popular.»",
      "paperNumber": 53
     },
     {
@@ -722,6 +750,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "unemployment"
      ],
      "a": 2,
+      "e": "unemployment. «These trips have helped businesses grow, thus reducing unemployment.»",
      "paperNumber": 54
     },
     {
@@ -733,6 +762,7 @@ window.PAPERS["g12-english-core-2425-s1-r2"] = {
       "Elounda Hotel"
      ],
      "a": 1,
+      "e": "Kastelli Airport. «The Kastelli Airport is expected to be completed in 2027 to serve around 15 million passengers yearly.»",
      "paperNumber": 55
     }
    ]
