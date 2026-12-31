@@ -42,6 +42,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "Tuesday"
      ],
      "a": 2,
+      "e": "Tuesday. He says: «my plane was scheduled for Sunday, but it's been cancelled and there aren't any seats left on Monday's flight, so I'll arrive on Tuesday morning.»",
      "paperNumber": 1
     },
     {
@@ -53,6 +54,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "garden"
      ],
      "a": 1,
+      "e": "mountain. The receptionist says all sea view rooms are fully booked and offers a mountain or garden view; he answers: «I think a mountain view room will be just fine.»",
      "paperNumber": 2
     },
     {
@@ -64,6 +66,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "115"
      ],
      "a": 2,
+      "e": "115. The receptionist says: «For three nights, the room rate comes to 105 riyals before taxes… with the taxes included, the total will be 115 riyals.»",
      "paperNumber": 3
     },
     {
@@ -75,6 +78,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "dinner"
      ],
      "a": 2,
+      "e": "dinner. She says the special offer includes breakfast and lunch, so «You'll only need to pay for dinner.»",
      "paperNumber": 4
     },
     {
@@ -86,6 +90,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "hiking"
      ],
      "a": 0,
+      "e": "dolphin-watching. She says: «This month, all hotel guests can enjoy a free dolphin watching trip.»",
      "paperNumber": 5
     },
     {
@@ -97,6 +102,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "hotel bus"
      ],
      "a": 1,
+      "e": "taxi. He says: «I'll just take a taxi since the airport is only a few kilometers from the hotel.»",
      "paperNumber": 6
     },
     {
@@ -108,6 +114,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "cash"
      ],
      "a": 0,
+      "e": "Mastercard. She says: «We accept cash and visa, but you'll get a special discount if you pay using a mastercard.»",
      "paperNumber": 7
     }
    ]
@@ -177,6 +184,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "poor public transport"
      ],
      "a": 2,
+      "e": "poor public transport. Delhi was facing heavy traffic congestion and high air pollution, so the government decided to build the Delhi Metro to solve this transport problem.",
      "paperNumber": 12
     },
     {
@@ -188,6 +196,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "four"
      ],
      "a": 2,
+      "e": "four. The text says: «The first part of the Delhi Metro was finished in just four years only.»",
      "paperNumber": 13
     },
     {
@@ -199,6 +208,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "Japan"
      ],
      "a": 1,
+      "e": "France. «The French Engineers Association in France gave him the Legion of Honour in 2008.»",
      "paperNumber": 14
     },
     {
@@ -210,6 +220,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "book"
      ],
      "a": 0,
+      "e": "film. «Next year, a film about his life called Rama Setu will be released.»",
      "paperNumber": 15
     }
    ]
@@ -434,6 +445,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. The writer says he thought the day would be boring but «I had an amazing experience» and went ice skating.",
      "paperNumber": 31
     },
     {
@@ -444,6 +456,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. Only the first two letters, 'LO', were sent before the computer crashed — not the whole word 'LOGIN'.",
      "paperNumber": 32
     },
     {
@@ -454,6 +467,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. He got band 6 first, then «after studying hard for four weeks, he got the score he needed».",
      "paperNumber": 33
     },
     {
@@ -464,6 +478,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. The students were injured because they were standing up without seat belts; the text does not say the driver was the cause.",
      "paperNumber": 34
     },
     {
@@ -474,6 +489,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. He bought an e-scooter «which always gets him to work on time», so he no longer arrives late.",
      "paperNumber": 35
     },
     {
@@ -484,6 +500,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. He went scuba diving, surfing and swimming, and the text says he did not go hiking.",
      "paperNumber": 36
     },
     {
@@ -494,6 +511,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. The Indian cooking course has just finished; the next course will be Chinese cuisine.",
      "paperNumber": 37
     }
    ]
@@ -524,6 +542,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "through the app"
      ],
      "a": 1,
+      "e": "in person. He says: «I went to your shop and bought the laptop.»",
      "paperNumber": 38
     },
     {
@@ -535,6 +554,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "Firefox"
      ],
      "a": 2,
+      "e": "Firefox. «Finally, a friend told me to try Firefox, and it worked perfectly.»",
      "paperNumber": 39
     },
     {
@@ -546,6 +566,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "three hours"
      ],
      "a": 0,
+      "e": "one hour. «I charged the battery for two hours, but when I went to use it, it only lasted for one hour.»",
      "paperNumber": 40
     },
     {
@@ -557,6 +578,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "PowerPoint"
      ],
      "a": 2,
+      "e": "PowerPoint. The laptop «overheats, even when I use it for simple tasks such as preparing a PowerPoint presentation.»",
      "paperNumber": 41
     },
     {
@@ -568,6 +590,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "format the device"
      ],
      "a": 1,
+      "e": "restart the laptop. «He recommended that I restart the laptop, but it did not work.»",
      "paperNumber": 42
     },
     {
@@ -579,6 +602,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "collect-and-deliver"
      ],
      "a": 2,
+      "e": "collect-and-deliver. The technician «offered to send someone to collect and deliver my laptop».",
      "paperNumber": 43
     },
     {
@@ -590,6 +614,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "low prices"
      ],
      "a": 0,
+      "e": "after-sales service. «However, it was your after-sales service that really impressed me the most.»",
      "paperNumber": 44
     },
     {
@@ -601,6 +626,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "new device"
      ],
      "a": 0,
+      "e": "full refund. «I kindly request you to refund my money in full.»",
      "paperNumber": 45
     }
    ]
@@ -699,6 +725,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "40"
      ],
      "a": 2,
+      "e": "40. «It is also ranked 40 in the country for the Best Undergraduate Teaching.»",
      "paperNumber": 52
     },
     {
@@ -710,6 +737,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "private investments"
      ],
      "a": 0,
+      "e": "the government. «It depends on the USA government to fund most of its activities.»",
      "paperNumber": 53
     },
     {
@@ -721,6 +749,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "Audiology"
      ],
      "a": 2,
+      "e": "Audiology. «Audiology, the last of which is the top choice for many international students.»",
      "paperNumber": 54
     },
     {
@@ -732,6 +761,7 @@ window.PAPERS["g12-english-core-2526-s1-r2"] = {
       "Sorenson Language Centre"
      ],
      "a": 1,
+      "e": "Chapel Hall. «The central building is called Chapel Hall and was built in 1870.»",
      "paperNumber": 55
     }
    ]
