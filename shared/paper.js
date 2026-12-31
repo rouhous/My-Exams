@@ -445,7 +445,7 @@
        حقول الورقة: sol = خطوات الحل بالترتيب، wo = سبب خطأ كل بديل بترتيب الخيارات (الفهرس الصحيح يُترك فارغًا). */
     function solHtml(it, key) {
       if (!it || (!(it.sol && it.sol.length) && !(it.wo && it.wo.length))) return '';
-      var h = '<div class="sol" data-sol="' + key + '"><h5>شرح الحل</h5>';
+      var h = '<div class="sol" data-sol="' + key + '"><h5>' + esc(it.solTitle || 'شرح الحل') + '</h5>';
       if (it.sol && it.sol.length) {
         h += '<ol class="ssteps">' + it.sol.map(function (x) { return '<li>' + richText(x) + '</li>'; }).join('') + '</ol>';
       }
