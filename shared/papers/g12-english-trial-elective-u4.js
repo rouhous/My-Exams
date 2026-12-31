@@ -35,7 +35,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "Music only"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "Huda answers the first question about her interests: \"I enjoy science and solving practical problems. I also repair school equipment.\" Science is the subject she enjoys."
         },
         {
           "m": 1,
@@ -46,7 +47,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "Six months"
           ],
           "a": 1,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "The lengths are compared: \"The degree takes four years, while the training program lasts two years with an internship.\" The training programme lasts two years."
         },
         {
           "m": 1,
@@ -57,7 +59,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "A practical assessment"
           ],
           "a": 2,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "The entry requirements differ: \"The university requires mathematics and English results. The training center also asks for a practical assessment.\" The centre asks for a practical assessment."
         },
         {
           "m": 1,
@@ -68,7 +71,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "1 April"
           ],
           "a": 0,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "The deadline is given: \"The online application closes on the 15th of February, and I must upload my certificates and personal statement.\" It closes on 15 February."
         },
         {
           "m": 1,
@@ -79,7 +83,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "Only course prices"
           ],
           "a": 1,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The adviser says the statement \"should describe actual achievements, not invented awards or exaggerated claims\". Genuine experiences and learning belong there."
         },
         {
           "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "Modules, internships and costs"
           ],
           "a": 2,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "On choosing between offers Huda says: \"I will compare modules, internships, costs, and future opportunities instead of choosing only by reputation.\" Modules, internships and costs are what she will compare."
         },
         {
           "m": 1,
@@ -100,7 +106,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "The two options have different lengths, four years against two, so the statement that they have the same duration is false."
         },
         {
           "m": 1,
@@ -110,7 +117,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 8
+          "paperNumber": 8,
+          "e": "Huda confirms: \"Two teachers have agreed to write references.\" The statement is true."
         },
         {
           "m": 1,
@@ -120,7 +128,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 9
+          "paperNumber": 9,
+          "e": "She says: \"I attended the technical college's open day and spoke to students about their workshop experience.\" The statement is true."
         },
         {
           "m": 1,
@@ -130,7 +139,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 10
+          "paperNumber": 10,
+          "e": "The adviser warns against exactly that: the statement should describe \"actual achievements, not invented awards or exaggerated claims about your skills\". The statement is therefore false."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and for each item, shade in the bubble next to the correct answer.",
@@ -436,7 +446,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "He had lost his suitcase"
           ],
           "a": 1,
-          "paperNumber": 33
+          "paperNumber": 33,
+          "e": "The first paragraph explains: \"After two buses and a long walk, he reached the student residence at nine o'clock, wet, tired and hungry.\" His flight was not cancelled and he still had his suitcase."
         },
         {
           "m": 1,
@@ -447,7 +458,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "quiet and shy"
           ],
           "a": 0,
-          "paperNumber": 34
+          "paperNumber": 34,
+          "e": "Daniel is described as \"a cheerful young man\" who noticed Yousuf's worried face and offered to help. Cheerful means happy and friendly."
         },
         {
           "m": 1,
@@ -458,7 +470,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "He did not want her to worry"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 35,
+          "e": "He phoned his mother to say everything was fine, \"though he did not mention the bus or the rain\". He kept quiet so that she would not worry."
         },
         {
           "m": 1,
@@ -469,7 +482,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "The lecture was in a different subject"
           ],
           "a": 1,
-          "paperNumber": 36
+          "paperNumber": 36,
+          "e": "The difficulty was the delivery: \"the professor spoke quickly, with an accent that Yousuf found difficult to follow\". The hall was full and the subject was his own."
         },
         {
           "m": 1,
@@ -480,7 +494,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "alone and cut off"
           ],
           "a": 2,
-          "paperNumber": 37
+          "paperNumber": 37,
+          "e": "After the lecture \"he felt more isolated than ever. Everyone else seemed to understand.\" Isolated means alone and cut off."
         },
         {
           "m": 1,
@@ -491,7 +506,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "The professor had made a mistake"
           ],
           "a": 0,
-          "paperNumber": 38
+          "paperNumber": 38,
+          "e": "In the study group \"nobody had understood the whole lecture\": Mei had the first half, Omar the second, and together the notes were complete. Nobody had understood all of it."
         },
         {
           "m": 1,
@@ -502,7 +518,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "physical strength"
           ],
           "a": 1,
-          "paperNumber": 39
+          "paperNumber": 39,
+          "e": "Yousuf learns that \"asking for help is a sign of intelligence, not weakness\". Intelligence here means the ability to learn and understand."
         },
         {
           "m": 1,
@@ -513,7 +530,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "He had become confident and felt at home"
           ],
           "a": 2,
-          "paperNumber": 40
+          "paperNumber": 40,
+          "e": "In December he tells his mother \"that he was happy, and that he had found a second family, four thousand miles from home\". He had become confident and felt at home."
         },
         {
           "m": 1,
@@ -529,7 +547,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "What the first term taught him"
           ],
           "a": 2,
-          "paperNumber": 41
+          "paperNumber": 41,
+          "e": "Paragraph A follows Yousuf from the airport through two buses and a long walk in the rain to a residence where his key is in another building. The best heading is \"A difficult arrival\"."
         },
         {
           "m": 1,
@@ -545,7 +564,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "What the first term taught him"
           ],
           "a": 6,
-          "paperNumber": 42
+          "paperNumber": 42,
+          "e": "Paragraph B is about Daniel at reception, who helps him get the key and becomes a friend. The best heading is \"A friendly stranger\"."
         },
         {
           "m": 1,
@@ -561,7 +581,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "What the first term taught him"
           ],
           "a": 4,
-          "paperNumber": 43
+          "paperNumber": 43,
+          "e": "Paragraph C describes the first lecture, the fast speech and the accent, and Yousuf's half-empty notes. The best heading is \"A confusing lecture\"."
         },
         {
           "m": 1,
@@ -577,7 +598,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "What the first term taught him"
           ],
           "a": 0,
-          "paperNumber": 44
+          "paperNumber": 44,
+          "e": "Paragraph D is Daniel's knock at the door with Mei and Omar and the invitation to join a study group. The best heading is \"An unexpected visit\"."
         },
         {
           "m": 1,
@@ -593,7 +615,8 @@ window.PAPERS["g12-english-trial-elective-u4"] = {
             "What the first term taught him"
           ],
           "a": 7,
-          "paperNumber": 45
+          "paperNumber": 45,
+          "e": "Paragraph E sums up the two lessons of the term and the phone call in December. The best heading is \"What the first term taught him\"."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
