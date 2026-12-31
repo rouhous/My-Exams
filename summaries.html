@@ -44,6 +44,16 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
 .sm-l ul{margin:0;padding-inline-start:16px}
 .sm-l li{margin:2px 0}
 .sm-l a.sm-go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin:10px 0 2px;padding:13px 16px;border-radius:14px;font-size:15px;font-weight:800;color:#fff;text-decoration:none;background:linear-gradient(180deg,#17807f,#0f5f60);border:1px solid #0c4f50;box-shadow:0 5px 0 #0a4344,0 8px 16px rgba(10,67,68,.28);transition:transform .08s ease,box-shadow .08s ease}.sm-l a.sm-go:active{transform:translateY(3px);box-shadow:0 2px 0 #0a4344,0 4px 10px rgba(10,67,68,.25)}.sm-l a.sm-go span.ar{font-size:17px;line-height:1}
+.sm-map{padding:12px;background:linear-gradient(180deg,#f4faf8,#fff);border-bottom:1px solid #eef2f1}
+.sm-map .ctr{margin:0 auto;max-width:280px;text-align:center;background:#0f4c55;color:#fff;border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px;line-height:1.6;box-shadow:0 4px 10px rgba(15,76,85,.25)}
+.sm-map .gs{margin:10px auto 4px;max-width:560px;text-align:center;font-size:12px;line-height:1.8;color:#41585b}
+.sm-map .brs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px;padding-top:14px}
+.sm-map .brs::before{content:'';position:absolute;top:0;right:50%;width:2px;height:14px;background:#b9d4cf}
+.sm-map .br{position:relative;background:#fff;border:1.5px solid #cfe3de;border-radius:12px;padding:8px 10px}
+.sm-map .br::before{content:'';position:absolute;top:-14px;right:50%;width:2px;height:14px;background:#b9d4cf}
+.sm-map .br b{display:block;font-size:12px;color:#0f4c55;line-height:1.6;margin-bottom:5px}
+.sm-map .br .k{display:inline-block;background:#eef6f5;border:1px solid #d7e8e4;color:#14555c;border-radius:999px;padding:1px 8px;margin:0 0 4px 4px;font-size:10.5px;line-height:1.7}
+@media(max-width:420px){.sm-map .brs{grid-template-columns:1fr}}
 .sm-files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px}
 .sm-f{display:block;text-decoration:none;color:inherit;border:1px solid #e3ecea;border-radius:10px;overflow:hidden;background:#fff}
 .sm-f img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover;background:#eef6f5}
@@ -85,6 +95,15 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  units.forEach(function(u,ui2){
   var rows=(u.sum&&u.sum.length)?u.sum:((u.lessons||[]).map(function(l){return {t:l[0],p:l[1]}}));
   h+='<details class="sm-u"'+(examOnly?' name="sm-band"':(ui2===0?' open':''))+'><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
+  if(examOnly){
+   /* خريطة ذهنية في بداية البند: الفكرة العامة سريعًا قبل الدروس المفصلة */
+   h+='<div class="sm-map"><div class="ctr">'+esc(ui(u.t||''))+'</div>';
+   if(u.gs)h+='<p class="gs">'+esc(ui(u.gs))+'</p>';
+   h+='<div class="brs">'+rows.map(function(s){
+     var keys=(s.key||[]).slice(0,4).map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
+     return '<div class="br"><b>'+esc(ui(s.t))+'</b>'+keys+'</div>';
+   }).join('')+'</div></div>';
+  }
   rows.forEach(function(s,i){
    var body='';
    if(s.s)body='<p>'+esc(ui(s.s))+'</p>';
