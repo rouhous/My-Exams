@@ -9,7 +9,7 @@
   window.MEX_ACCESS_READY = true;
 
   var CFG_URL = '/data/access.json';
-  var CFG_VER = '80046707';
+  var CFG_VER = '2c5b1c5f';
   var CACHE_KEY = 'mex_access_cfg_v1';
   var host = location.hostname;
   var force = /[?&]gate=1/.test(location.search); /* لفحص الإغلاق محليًا */
@@ -56,6 +56,25 @@
     return false;
   }
 
+  /* مسارات مقيّدة بصف ومادة بعينهما: تُفتح لصف ومادة محدّدين فقط
+     (مثال: وحدات وملخصات ومراجعة اللغة العربية للصف ١٢) وباقي المواد تبقى مغلقة. */
+  function allowedSubject(cfg, p, search) {
+    var rules = (cfg && cfg.allowSubject) || [];
+    if (!rules.length) return false;
+    var q;
+    try { q = new URLSearchParams(search); } catch (e) { return false; }
+    var g = q.get('grade') || '', sub = q.get('subject') || '';
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i] || {};
+      var paths = r.paths || [], hit = false;
+      for (var j = 0; j < paths.length; j++) { if (same(p, paths[j])) { hit = true; break; } }
+      if (!hit) continue;
+      if (String(r.grade || '') !== g) continue;
+      if ((r.subjects || []).indexOf(sub) >= 0) return true;
+    }
+    return false;
+  }
+
   function apply(cfg) {
     if (!cfg || cfg.siteOpen === true) return;
     /* التحويلات أولًا: صف مغلق يُحوَّل إلى «المحتوى المتاح» حتى لو كان مسار التنقّل مسموحًا */
@@ -65,6 +84,7 @@
     }
     if (allowed(cfg, path)) return;
     if (allowedQuery(cfg, path, location.search)) return;
+    if (allowedSubject(cfg, path, location.search)) return;
     var home = cfg.home || '/available.html';
     location.replace(home + '?from=' + encodeURIComponent(full));
   }

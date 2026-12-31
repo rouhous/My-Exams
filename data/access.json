@@ -29,6 +29,31 @@
   "/train",
   "/two12.html"
  ],
+ "allowQuery": {
+  "paths": [
+   "/paper",
+   "/paper.html"
+  ],
+  "param": "paper",
+  "prefix": [
+   "g12-"
+  ]
+ },
+ "allowSubject": [
+  {
+   "paths": [
+    "/unit",
+    "/lesson",
+    "/summaries",
+    "/revision/rev",
+    "/revision/revterm"
+   ],
+   "grade": "12",
+   "subjects": [
+    "اللغة العربية"
+   ]
+  }
+ ],
  "redirects": [
   {
    "from": "/",
@@ -151,16 +176,6 @@
    "to": "/available"
   }
  ],
- "allowQuery": {
-  "paths": [
-   "/paper",
-   "/paper.html"
-  ],
-  "param": "paper",
-  "prefix": [
-   "g12-"
-  ]
- },
  "nextExam": {
   "source": "/data/exams-g12-2026-2027.json",
   "grade": 12,
