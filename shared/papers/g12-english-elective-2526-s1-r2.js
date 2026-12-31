@@ -42,6 +42,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "16"
      ],
      "a": 2,
+      "e": "16. «It was scheduled for March 14th to 15th, but due to a timetable clash, it will now take place on March 16th.»",
      "paperNumber": 1
     },
     {
@@ -53,6 +54,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "All students"
      ],
      "a": 2,
+      "e": "All students. «All students in the college are welcome to take part.»",
      "paperNumber": 2
     },
     {
@@ -64,6 +66,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "four"
      ],
      "a": 1,
+      "e": "three. «Students are limited to presenting only three pieces of their work.»",
      "paperNumber": 3
     },
     {
@@ -75,6 +78,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "sculpture"
      ],
      "a": 0,
+      "e": "painting. He says: «I'd love to give a painting workshop.»",
      "paperNumber": 4
     },
     {
@@ -86,6 +90,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "41"
      ],
      "a": 1,
+      "e": "31. «We currently have 31 on the list.»",
      "paperNumber": 5
     },
     {
@@ -97,6 +102,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "Best Painting"
      ],
      "a": 2,
+      "e": "Best Painting. «The prize for the Best Painting category will be the most expensive… 100 Omani Rials.»",
      "paperNumber": 6
     },
     {
@@ -107,6 +113,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. The Mix and Match Color prize is 50 Rials; 75 Rials is the Most Creative Idea prize.",
      "paperNumber": 7
     },
     {
@@ -117,6 +124,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. He says: «I could manage the social media.»",
      "paperNumber": 8
     },
     {
@@ -127,6 +135,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. «We need 10 volunteers, but only six have signed up so far.»",
      "paperNumber": 9
     },
     {
@@ -137,6 +146,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. He says his friend Adam «specializes in graphic design».",
      "paperNumber": 10
     }
    ]
@@ -460,6 +470,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "psychologists"
      ],
      "a": 2,
+      "e": "psychologists. «Two young psychologists, John Darley and Bibb Latane, became very interested in this case.»",
      "paperNumber": 33
     },
     {
@@ -471,6 +482,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "knife"
      ],
      "a": 1,
+      "e": "microphone. «Each student sat alone in a small room with a microphone.»",
      "paperNumber": 34
     },
     {
@@ -482,6 +494,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "unmoving"
      ],
      "a": 2,
+      "e": "unmoving. In paragraph 3 the students «often stayed still», so still means unmoving.",
      "paperNumber": 35
     },
     {
@@ -493,6 +506,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "85%"
      ],
      "a": 2,
+      "e": "85%. «When the students believed they were alone, 85% offered help right away.»",
      "paperNumber": 36
     },
     {
@@ -504,6 +518,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "helpful"
      ],
      "a": 0,
+      "e": "careful. In paragraph 4 they «became more aware and cautious», so cautious means careful.",
      "paperNumber": 37
     },
     {
@@ -515,6 +530,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "1968"
      ],
      "a": 2,
+      "e": "1968. «In 1968, they explained it with a new theory called Diffusion of Responsibility.»",
      "paperNumber": 38
     },
     {
@@ -526,6 +542,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "Fire"
      ],
      "a": 1,
+      "e": "Police. «Police departments use the findings in their training of officers.»",
      "paperNumber": 39
     },
     {
@@ -537,6 +554,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "continue"
      ],
      "a": 0,
+      "e": "delay. In paragraph 6 people «hesitate», meaning they delay before acting.",
      "paperNumber": 40
     },
     {
@@ -553,6 +571,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "The sickness experiment"
      ],
      "a": 7,
+      "e": "The sickness experiment. Paragraph 3 describes the voice that pretended to feel sick and asked for help.",
      "paperNumber": 41
     },
     {
@@ -569,6 +588,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "The sickness experiment"
      ],
      "a": 4,
+      "e": "Diffusion of Responsibility theory. Paragraph 4 explains that with more people present each person feels less responsible.",
      "paperNumber": 42
     },
     {
@@ -585,6 +605,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "The sickness experiment"
      ],
      "a": 5,
+      "e": "The smoke experiment. Paragraph 5 describes the room where smoke started to appear.",
      "paperNumber": 43
     },
     {
@@ -601,6 +622,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "The sickness experiment"
      ],
      "a": 3,
+      "e": "Publishing the study. Paragraph 6 says they became famous when their study was published in 1968.",
      "paperNumber": 44
     },
     {
@@ -617,6 +639,7 @@ window.PAPERS["g12-english-elective-2526-s1-r2"] = {
       "The sickness experiment"
      ],
      "a": 2,
+      "e": "The experiment's importance today. Paragraph 7 shows how police, teachers and fire services still use the findings.",
      "paperNumber": 45
     }
    ]
