@@ -35,6 +35,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Engineering"
           ],
           "a": 2,
+      "e": "Engineering. «I am excited about engineering, but I cannot compare different courses confidently.»",
           "paperNumber": 1
         },
         {
@@ -46,6 +47,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Official course pages"
           ],
           "a": 2,
+      "e": "Official course pages. «Check official course pages and record when you read them.»",
           "paperNumber": 2
         },
         {
@@ -57,6 +59,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "No practical work"
           ],
           "a": 1,
+      "e": "Laboratories and projects. «Read module descriptions and look for projects, laboratories, and supervised training.»",
           "paperNumber": 3
         },
         {
@@ -68,6 +71,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Asking for appropriate help"
           ],
           "a": 2,
+      "e": "Asking for appropriate help. «Independence includes recognizing when you need reliable information and appropriate help.»",
           "paperNumber": 4
         },
         {
@@ -79,6 +83,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "A sports competition"
           ],
           "a": 0,
+      "e": "An open day. «An open day introduces facilities and opportunities to meet current students.»",
           "paperNumber": 5
         },
         {
@@ -90,6 +95,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Only tuition fees"
           ],
           "a": 1,
+      "e": "Accommodation and transport. «Accommodation and transport may affect my family's budget as much as tuition.»",
           "paperNumber": 6
         },
         {
@@ -101,6 +107,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "A comparison table"
           ],
           "a": 2,
+      "e": "A comparison table. «I will prepare a table of entry requirements, course content, support, and expenses.»",
           "paperNumber": 7
         }
       ],
@@ -170,6 +177,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "No teamwork"
           ],
           "a": 0,
+      "e": "Good planning. «independent study requires planning.»",
           "paperNumber": 12
         },
         {
@@ -181,6 +189,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "How to avoid assignments"
           ],
           "a": 1,
+      "e": "How to find reliable sources. «The librarian showed us how to find reliable academic sources.»",
           "paperNumber": 13
         },
         {
@@ -192,6 +201,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "A study-skills workshop"
           ],
           "a": 2,
+      "e": "A study-skills workshop. A student «improved after joining a study skills workshop.»",
           "paperNumber": 14
         },
         {
@@ -203,6 +213,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "An advertising campaign"
           ],
           "a": 0,
+      "e": "A realistic budget. «prepare a realistic budget before choosing where to apply.»",
           "paperNumber": 15
         }
       ],
@@ -360,6 +371,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. The notice says «students must wear closed shoes» and parents «should not enter restricted workshop areas», so safety instructions must be followed.",
           "paperNumber": 26
         },
         {
@@ -370,6 +382,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. The letter asks the Admissions Office to confirm «the deadline for submitting my language certificate», which is an application requirement.",
           "paperNumber": 27
         },
         {
@@ -380,6 +393,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «Quiet study rooms can be reserved online, but food is not permitted inside them.»",
           "paperNumber": 28
         },
         {
@@ -390,6 +404,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «A room is not guaranteed until the residence office confirms the booking.»",
           "paperNumber": 29
         },
         {
@@ -400,6 +415,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. «registration is required because places are limited.»",
           "paperNumber": 30
         },
         {
@@ -410,6 +426,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. «During examinations an additional afternoon service operates at four.»",
           "paperNumber": 31
         },
         {
@@ -420,6 +437,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «Asking for help is a responsible choice.»",
           "paperNumber": 32
         }
       ],
@@ -448,6 +466,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "It has been very easy"
           ],
           "a": 0,
+      "e": "It has been busy but good. «busy, but good.»",
           "paperNumber": 33
         },
         {
@@ -459,6 +478,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "He goes home"
           ],
           "a": 1,
+      "e": "He studies in the library. «At first I wasted those empty hours on my phone, but now I use them in the library.»",
           "paperNumber": 34
         },
         {
@@ -470,6 +490,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Quiet after ten o'clock and shared cleaning"
           ],
           "a": 2,
+      "e": "Quiet after ten o'clock and shared cleaning. «quiet after ten o'clock on weekdays, and the cleaning is shared equally.»",
           "paperNumber": 35
         },
         {
@@ -481,6 +502,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Art"
           ],
           "a": 0,
+      "e": "Engineering. «my father thinks I should study engineering because there are more jobs.»",
           "paperNumber": 36
         },
         {
@@ -492,6 +514,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "She won a prize"
           ],
           "a": 1,
+      "e": "She learned that students can change course. A student told her she «nearly changed course after the first semester», so «you are allowed to change your mind.»",
           "paperNumber": 37
         },
         {
@@ -503,6 +526,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "He changed from engineering to computer science"
           ],
           "a": 2,
+      "e": "He changed from engineering to computer science. «A boy in my group started in engineering and moved to computer science after six weeks.»",
           "paperNumber": 38
         },
         {
@@ -514,6 +538,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "He uses only cash"
           ],
           "a": 0,
+      "e": "He writes down what he spends and adds it up on Fridays. «I write down everything I spend in a small notebook, and every Friday I add it up.»",
           "paperNumber": 39
         },
         {
@@ -525,6 +550,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "It helps with exams"
           ],
           "a": 1,
+      "e": "It makes university feel smaller and friendlier. He joined the science club and «met people from other courses», which made the university feel smaller.",
           "paperNumber": 40
         }
       ],
@@ -619,6 +645,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "Students face several surprises when they start university"
           ],
           "a": 2,
+      "e": "Students face several surprises when they start university. The text lists surprises about time, money, daily tasks and homesickness.",
           "paperNumber": 47
         },
         {
@@ -630,6 +657,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "It is taken by the university"
           ],
           "a": 0,
+      "e": "It seems bigger than it really is. «a large sum seems bigger than it really is», so students divide it into weekly amounts.",
           "paperNumber": 48
         },
         {
@@ -641,6 +669,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "They stay in their rooms"
           ],
           "a": 1,
+      "e": "They usually feel at home sooner. The text says that staying busy helps most with homesickness, so joining an activity helps students settle in.",
           "paperNumber": 49
         },
         {
@@ -652,6 +681,7 @@ window.PAPERS["g12-english-trial-core-u2"] = {
             "A sign of good sense"
           ],
           "a": 2,
+      "e": "A sign of good sense. «it is a sign of good sense, not weakness, to ask for it.»",
           "paperNumber": 50
         }
       ],
