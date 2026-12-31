@@ -8,8 +8,8 @@
  "allow": [
   "/assets/",
   "/available",
- "/counter.html",
- "/counter-pages.html",
+  "/counter.html",
+  "/counter-pages.html",
   "/data/",
   "/exams",
   "/favicon.ico",
@@ -166,8 +166,28 @@
   "grade": 12,
   "path": "/two12.html",
   "bySubject": {
+   "تقنية المعلومات": "/grade?grade=12",
+   "مهارات اللغة الإنجليزية": "/subject.html?grade=12&subject=%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9&term=1",
+   "مواد التخصصات الهندسية والصناعية": "/grade?grade=12",
+   "اللغة الإنجليزية (تخصصات السفر والسياحة وإدارة الأعمال وتقنية المعلومات)": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9&term=1",
+   "اللغة الفرنسية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9&term=1",
+   "اللغة الألمانية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9&term=1",
+   "اللغة الصينية": "/grade?grade=12",
+   "الرياضة المدرسية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9&term=1",
+   "الفنون التشكيلية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D8%A9&term=1",
+   "المهارات الموسيقية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9&term=1",
    "الرياضيات الأساسية": "/two12.html",
-   "الرياضيات المتقدمة": "/two12.html"
+   "الرياضيات المتقدمة": "/two12.html",
+   "اللغة العربية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&term=1",
+   "التاريخ (العالم من حولي)": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D9%85%D9%86%20%D8%AD%D9%88%D9%84%D9%8A&term=1",
+   "الأحياء": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1&term=1",
+   "الدراسات الاجتماعية (هذا وطني)": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9&term=1",
+   "الفيزياء": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1&term=1",
+   "العلوم البيئية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9&term=1",
+   "اللغة الإنجليزية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9&term=1",
+   "الكيمياء": "/subject.html?grade=12&subject=%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1&term=1",
+   "التربية الإسلامية": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9&term=1",
+   "الجغرافيا والتقنيات الحديثة": "/subject.html?grade=12&subject=%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9&term=1"
   }
  },
  "cards": [

@@ -56,7 +56,7 @@
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
 <script>
 (function(){
-  var cfgUrl='./data/access.json?v=4110224e-12-25.1';
+  var cfgUrl='./data/access.json?v=e5dfbede-12-25.1';
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   /* بطاقة الصف الثاني عشر + بطاقة الاختبار القادم (نفس شكل rouhous.com) */
@@ -87,6 +87,19 @@
         +'<span class="go" style="margin:0">افتح ‹</span></a>';
     });
     top.innerHTML=out;
+    /* الطالب وصل هنا من صفحة محجوبة: نُعيده إلى مادة الصفحة نفسها، لا إلى صفحة الرياضيات. */
+    try{
+      var fromQ=new URLSearchParams(location.search).get('from')||'';
+      var fs=/[?&]subject=([^&]+)/.exec(fromQ);
+      if(fs){
+        var sn=decodeURIComponent(fs[1].replace(/\+/g,' '));
+        var fg=(/[?&]grade=(\d+)/.exec(fromQ)||[])[1]||(cfg.grade||12);
+        if(sn) top.insertAdjacentHTML('afterbegin','<a class="g-card" href="/subject.html?grade='+encodeURIComponent(fg)+'&subject='+encodeURIComponent(sn)+'&term=1">'
+          +'<span class="num">'+arNum(fg)+'</span>'
+          +'<span class="t"><b>'+esc(sn)+'</b><small>ملخصات الوحدات والمراجعة</small></span>'
+          +'<span class="go" style="margin:0">افتح \u2039</span></a>');
+      }
+    }catch(e){}
     if(!ne||!ne.source) return;
     fetch(ne.source,{cache:'no-store'}).then(function(r){return r.json()}).then(function(T){
       var now=new Date();
@@ -104,7 +117,15 @@
       /* الرياضيات في الصف ١٢ فرعان في اليوم نفسه: البطاقة صفحة البطاقتين لا فرعًا واحدًا،
          وعنوانها يجمع الفرعين. وبصمة إصدار في الرابط تمنع خدمة نسخة قديمة من الكاش. */
       var isMath=day.some(function(x){return /الرياضيات/.test(x.subject)});
-      var link=isMath?(ne.path||'/two12.html'):(bySub[e.subject]||bySub[String(subj).split(' · ')[0]]||ne.path||'/grade?grade=12');
+      /* البطاقة تفتح مادة الاختبار نفسه: المسار من access.json، وإلا صفحة المادة.
+         لا تُحوَّل مادة غير الرياضيات إلى صفحة الرياضيات أبدًا. */
+      var g12=ne.grade||12;
+      function subjLink(name){
+        if(bySub[name]) return bySub[name];
+        if(/الرياضيات/.test(name)) return ne.path||'/two12.html';
+        return '/subject.html?grade='+g12+'&subject='+encodeURIComponent(name)+'&term=1';
+      }
+      var link=isMath?(ne.path||'/two12.html'):subjLink(e.subject);
       link+=(link.indexOf('?')<0?'?':'&')+'v=20261229';
       var label=isMath?'رياضيات — أساسية ومتقدمة':subj;
       var card='<a class="ex-card" href="'+esc(link)+'">'
