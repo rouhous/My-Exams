@@ -11,7 +11,7 @@ const BASE = '/My-Exams/';
 const SKIP = new Set(['.git', 'node_modules', 'gh-pages-build', 'dist-pages', '.github',
   'upper-audio', 'audio-natural',
   'grade5', 'grade9', 'grade10', 'grade11', 'grades5-6', 'grades7-8',
-  'mixed-exams', 'targeted_units', 'revision', 'android-app', 'android-shell', 'review']);
+  'mixed-exams', 'targeted_units', 'android-app', 'android-shell', 'review']);
 const SKIP_PATHS = ['shared/audio'];
 const SKIP_EXT = new Set(['.zip']);
 const MAX_MB = Number(process.env.MAX_MB || 900);
