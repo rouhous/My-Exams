@@ -1046,7 +1046,7 @@
         b.setAttribute('aria-label', 'حل السؤال ' + n);
         b.addEventListener('click', function (ev) {
           ev.preventDefault();
-          window.MEX_SOLPANEL.open({ n: n, it: it, digits: EN ? 'en' : 'ar', rich: richText });
+          window.MEX_SOLPANEL.open({ n: n, it: it, digits: EN ? 'en' : 'ar', rich: richText, subject: (P && P.subject) || '' });
         });
         pmk.insertBefore(b, pmk.firstChild);
       });

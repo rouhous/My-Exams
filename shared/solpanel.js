@@ -56,11 +56,14 @@
       h += '<p class="solans"><b>إجابة كتابية</b> — تُصحَّح يدويًا.</p>';
     }
 
+    /* مواد اللغات والأدب: لا «خطوات حل» — الشرح وحده يكفي (قرار الأستاذ ٣١ ديسمبر) */
+    var LANG = /العربية|الإنجليزية|الفرنسية|الألمانية|الصينية|الدراسات الاجتماعية|التربية الإسلامية|الجغرافيا|التاريخ|الحضارة|هذا وطني|العالم من حولي|المهارات|الفنون|الرياضة/;
+    var isLang = LANG.test(String(cfg.subject || ''));
     /* الشرح المؤلَّف أولًا، ثم خطوات مفتاح الوزارة */
     if (it.e && String(it.e).trim()) {
       h += '<h5 class="solsub">الشرح</h5><p class="solexp">' + rich(String(it.e)) + '</p>';
     }
-    var steps = (it.sol && it.sol.length) ? it.sol : [];
+    var steps = (!isLang && it.sol && it.sol.length) ? it.sol : [];
     if (steps.length) {
       h += '<h5 class="solsub">خطوات الحل</h5><ol class="solsteps">';
       steps.forEach(function (s) { h += '<li>' + rich(s) + '</li>'; });
@@ -78,7 +81,7 @@
         (tot === 1 ? 'درجة' : (tot === 2 ? 'درجتان' : 'درجات')) + '</p>';
     }
 
-    if (!steps.length && !(it.points && it.points.length)) {
+    if (!steps.length && !(it.points && it.points.length) && !(it.e && String(it.e).trim())) {
       h += '<p class="solnone">لا يوجد شرح مخزّن لهذا السؤال في ملف الورقة.</p>';
     }
     h += '</div>';
