@@ -442,6 +442,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. The text says experts believe Egypt could become the number one destination within the next three years.",
           "paperNumber": 31
         },
         {
@@ -452,6 +453,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. Rashid says his flat is too small and far from the university, and he is thinking of moving, so he is not happy with it.",
           "paperNumber": 32
         },
         {
@@ -462,6 +464,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. The discount is up to 40% off on selected items, not on all furniture and kitchenware.",
           "paperNumber": 33
         },
         {
@@ -472,6 +475,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. Marie Curie won the Nobel Prize for Physics in 1903 and another for Chemistry in 1911.",
           "paperNumber": 34
         },
         {
@@ -482,6 +486,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. Tariq explores the city by metro; he took a taxi only when he arrived.",
           "paperNumber": 35
         },
         {
@@ -492,6 +497,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. The Himalayan Trust built hostels near schools, not schools themselves.",
           "paperNumber": 36
         },
         {
@@ -502,6 +508,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. The text says the offer is for this weekend only.",
           "paperNumber": 37
         }
       ],
@@ -519,6 +526,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Jasmine Restaurant"
           ],
           "a": 1,
+      "e": "Mall of Oman. The email says the office is on Bawshar Street, facing the Mall of Oman.",
           "paperNumber": 38
         },
         {
@@ -530,6 +538,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "monthly"
           ],
           "a": 1,
+      "e": "weekly. The email says most customers prefer the weekly service.",
           "paperNumber": 39
         },
         {
@@ -541,6 +550,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "offices"
           ],
           "a": 0,
+      "e": "malls. The email says shopping malls will be included next month, so they are not served now.",
           "paperNumber": 40
         },
         {
@@ -552,6 +562,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "three days"
           ],
           "a": 2,
+      "e": "three days. The email says wedding halls require at least 3 days' notice.",
           "paperNumber": 41
         },
         {
@@ -563,6 +574,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Sri Lanka"
           ],
           "a": 1,
+      "e": "Indonesia. The email says the majority of the staff are from Indonesia.",
           "paperNumber": 42
         },
         {
@@ -574,6 +586,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "Lumishine"
           ],
           "a": 0,
+      "e": "Scentina. The email says they use only Scentina products.",
           "paperNumber": 43
         },
         {
@@ -585,6 +598,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "20%"
           ],
           "a": 0,
+      "e": "10%. The email says there is 10% off on the first booking.",
           "paperNumber": 44
         },
         {
@@ -596,6 +610,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "app"
           ],
           "a": 2,
+      "e": "app. The email says the website is unavailable, so requests are made through the app.",
           "paperNumber": 45
         }
       ],
@@ -700,6 +715,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "audio recordings"
           ],
           "a": 1,
+      "e": "original paintings. The text says the library owns many art items, but none of them are original paintings.",
           "paperNumber": 52
         },
         {
@@ -711,6 +727,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "German"
           ],
           "a": 2,
+      "e": "German. The text says 10% of the books are in German, the second most common language in the library.",
           "paperNumber": 53
         },
         {
@@ -722,6 +739,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "John Adams"
           ],
           "a": 0,
+      "e": "Madison. The text says the newest and largest building is the Madison Building.",
           "paperNumber": 54
         },
         {
@@ -733,6 +751,7 @@ window.PAPERS["g12-english-core-2526-s1-r1"] = {
             "scan documents"
           ],
           "a": 0,
+      "e": "make photocopies. The text says visitors can request paper photocopies for free, while scanning requires payment.",
           "paperNumber": 55
         }
       ],
