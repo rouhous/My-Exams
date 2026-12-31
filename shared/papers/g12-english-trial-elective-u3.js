@@ -35,7 +35,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "A school weather website"
           ],
           "a": 0,
-          "paperNumber": 1
+          "paperNumber": 1,
+          "e": "The group describes its project: \"We are designing a model of a community center powered partly by solar panels with batteries.\" It is a solar-supported community centre model, not a bus station or a weather website."
         },
         {
           "m": 1,
@@ -46,7 +47,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Their model has no lights"
           ],
           "a": 1,
-          "paperNumber": 2
+          "paperNumber": 2,
+          "e": "Asked whether the centre will never need grid electricity, the student says: \"No. That would be misleading. We will explain that they provide support when sunlight is limited.\" Batteries and grid power are sometimes needed."
         },
         {
           "m": 1,
@@ -57,7 +59,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "The school had banned wind energy"
           ],
           "a": 0,
-          "paperNumber": 3
+          "paperNumber": 3,
+          "e": "On the turbine the group says: \"We discussed it, but wind speeds vary. We cannot recommend a turbine without wind measurements.\" They had not measured local wind conditions."
         },
         {
           "m": 1,
@@ -68,7 +71,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Light levels only"
           ],
           "a": 2,
-          "paperNumber": 4
+          "paperNumber": 4,
+          "e": "About data the student is precise: \"The demonstration records light levels only. It does not record faces or voices.\" Only light levels are recorded."
         },
         {
           "m": 1,
@@ -79,7 +83,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Friday at noon"
           ],
           "a": 1,
-          "paperNumber": 5
+          "paperNumber": 5,
+          "e": "The exhibition date is given: \"It opens next Wednesday at 10:00. Families can visit the school hall until 2:00.\" It opens on Wednesday at ten."
         },
         {
           "m": 1,
@@ -90,7 +95,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Six"
           ],
           "a": 2,
-          "paperNumber": 6
+          "paperNumber": 6,
+          "e": "The number is stated: \"There are six teams. Their topics include transport, renewable electricity, water conservation, and digital services.\" Six teams are taking part."
         },
         {
           "m": 1,
@@ -100,7 +106,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 7
+          "paperNumber": 7,
+          "e": "The group explains how it will avoid confusion: \"We will display a chart and label all figures as measurements from a classroom model.\" Measurements are distinguished from predictions, so the statement is true."
         },
         {
           "m": 1,
@@ -110,7 +117,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 8
+          "paperNumber": 8,
+          "e": "Suggestions are anonymous: \"They can complete an anonymous feedback form\", so visitors do not give their names and the statement is false."
         },
         {
           "m": 1,
@@ -120,7 +128,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "False"
           ],
           "a": 0,
-          "paperNumber": 9
+          "paperNumber": 9,
+          "e": "The recording says: \"The digital services team will examine changing jobs and explain why people may need new skills.\" The statement is true."
         },
         {
           "m": 1,
@@ -130,7 +139,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "False"
           ],
           "a": 1,
-          "paperNumber": 10
+          "paperNumber": 10,
+          "e": "The exhibition aims at questions rather than a single answer: \"Different communities have different needs, budgets, and environmental conditions.\" It does not claim one technology is best for every community, so the statement is false."
         }
       ],
       "instruction": "You are going to hear a recording twice. Listen, and for each item, shade in the bubble next to the correct answer.",
@@ -436,7 +446,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "She could not hear well"
           ],
           "a": 1,
-          "paperNumber": 33
+          "paperNumber": 33,
+          "e": "Salima \"said that a telephone was for emergencies\" and \"saw no reason to change\". She did not dislike the neighbours or have difficulty hearing; she saw no reason to change."
         },
         {
           "m": 1,
@@ -447,7 +458,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "That Aisha would visit"
           ],
           "a": 0,
-          "paperNumber": 34
+          "paperNumber": 34,
+          "e": "Khalid \"promised that he would not leave the room and that, if it did not work, they would never mention it again\". That is the promise she accepted."
         },
         {
           "m": 1,
@@ -458,7 +470,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "the strength of the connection"
           ],
           "a": 2,
-          "paperNumber": 35
+          "paperNumber": 35,
+          "e": "In paragraph C the problem is that \"The signal in the mountains was weak, and the screen kept freezing\". Signal here means the strength of the connection, not a warning sound or a photograph."
         },
         {
           "m": 1,
@@ -469,7 +482,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Aisha had asked them to"
           ],
           "a": 1,
-          "paperNumber": 36
+          "paperNumber": 36,
+          "e": "Khalid suggested \"that they carry the phone to the roof, where the signal was better\". They climbed up for a better signal, not for the view."
         },
         {
           "m": 1,
@@ -480,7 +494,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "very valuable"
           ],
           "a": 2,
-          "paperNumber": 37
+          "paperNumber": 37,
+          "e": "Salima \"held the phone with both hands, as if it were a precious bowl\". Precious means very valuable, not very old or very heavy."
         },
         {
           "m": 1,
@@ -491,7 +506,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "It was shown to the whole village"
           ],
           "a": 0,
-          "paperNumber": 38
+          "paperNumber": 38,
+          "e": "The call \"lasted more than an hour, longer than all their telephone conversations in the past ten years put together\". That is what made the first video call special; it did not happen in a hospital."
         },
         {
           "m": 1,
@@ -502,7 +518,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "neighbours"
           ],
           "a": 1,
-          "paperNumber": 39
+          "paperNumber": 39,
+          "e": "Khalid realises that \"the old world and the new one were not enemies, and that each had something that the other could learn\". Enemies here means opponents, not friends or neighbours."
         },
         {
           "m": 1,
@@ -513,7 +530,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Old and new ways of life can learn from each other"
           ],
           "a": 2,
-          "paperNumber": 40
+          "paperNumber": 40,
+          "e": "The last sentence gives the writer's suggestion: the old and the new \"were not enemies\", and \"each had something that the other could learn\". Old and new ways of life can learn from each other."
         },
         {
           "m": 1,
@@ -529,7 +547,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Learning and teaching"
           ],
           "a": 2,
-          "paperNumber": 41
+          "paperNumber": 41,
+          "e": "Paragraph A shows Salima's unchanging life in the village and her belief that a telephone is only for emergencies. The best heading is \"A woman who disliked change\"."
         },
         {
           "m": 1,
@@ -545,7 +564,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Learning and teaching"
           ],
           "a": 6,
-          "paperNumber": 42
+          "paperNumber": 42,
+          "e": "Paragraph B is Khalid's suggestion that she see her sister's face, and his promise before she agrees. The best heading is \"An idea to bring the sisters together\"."
         },
         {
           "m": 1,
@@ -561,7 +581,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Learning and teaching"
           ],
           "a": 4,
-          "paperNumber": 43
+          "paperNumber": 43,
+          "e": "Paragraph C describes the first attempt that failed and the move to the roof for a better signal. The best heading is \"A call that nearly failed\"."
         },
         {
           "m": 1,
@@ -577,7 +598,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Learning and teaching"
           ],
           "a": 0,
-          "paperNumber": 44
+          "paperNumber": 44,
+          "e": "Paragraph D is the call itself: both sisters speaking, laughing and crying together. The best heading is \"Tears and laughter across the sea\"."
         },
         {
           "m": 1,
@@ -593,7 +615,8 @@ window.PAPERS["g12-english-trial-elective-u3"] = {
             "Learning and teaching"
           ],
           "a": 7,
-          "paperNumber": 45
+          "paperNumber": 45,
+          "e": "Paragraph E shows Salima learning to use the phone and teaching Khalid about village life. The best heading is \"Learning and teaching\"."
         }
       ],
       "instruction": "Read the text. Then answer the items that follow.",
