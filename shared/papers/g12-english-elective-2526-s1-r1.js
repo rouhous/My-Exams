@@ -36,6 +36,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "wife"
           ],
           "a": 0,
+      "e": "daughter. He says: «my wife and son will be attending a cricket match, so it'll just be me and my daughter, Sarah.»",
           "paperNumber": 1
         },
         {
@@ -47,6 +48,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "9:15"
           ],
           "a": 2,
+      "e": "9:15. «The canteen opens even earlier at 7:30 a.m., while the ticket office opens a bit later at 9:15 a.m.»",
           "paperNumber": 2
         },
         {
@@ -58,6 +60,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "staff"
           ],
           "a": 1,
+      "e": "students. «College students get a 30% discount, and family members of staff can get 20% off.»",
           "paperNumber": 3
         },
         {
@@ -69,6 +72,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "broadcast studios"
           ],
           "a": 2,
+      "e": "broadcast studios. «It's only the broadcast studios tour that won't be available next week because of maintenance.»",
           "paperNumber": 4
         },
         {
@@ -80,6 +84,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "comedy"
           ],
           "a": 2,
+      "e": "comedy. He says: «for me, I'll go for the comedy.»",
           "paperNumber": 5
         },
         {
@@ -91,6 +96,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "VIP"
           ],
           "a": 0,
+      "e": "Standard. He says: «Please just reserve two standard seats for me» after hearing the three prices.",
           "paperNumber": 6
         },
         {
@@ -101,6 +107,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "False"
           ],
           "a": 0,
+      "e": "True. «Taking photos during the shows is not allowed.»",
           "paperNumber": 7
         },
         {
@@ -111,6 +118,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. The top floor has two restaurants; the canteen is a different place, so the statement is not true.",
           "paperNumber": 8
         },
         {
@@ -121,6 +129,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «A taxi takes about 10 minutes», not 5 minutes.",
           "paperNumber": 9
         },
         {
@@ -131,6 +140,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "False"
           ],
           "a": 1,
+      "e": "False. «The rain is expected in the north, not in Sydney.»",
           "paperNumber": 10
         }
       ],
@@ -446,6 +456,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "follow"
           ],
           "a": 0,
+      "e": "improve. She «helped change and reform laws», so reform means improve them.",
           "paperNumber": 33
         },
         {
@@ -457,6 +468,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "newspaper articles"
           ],
           "a": 1,
+      "e": "government reports. «Rachel's concerns deepened when she received frequent government reports linking the use of DDT to mass bird deaths.»",
           "paperNumber": 34
         },
         {
@@ -468,6 +480,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "war zones"
           ],
           "a": 2,
+      "e": "war zones. DDT «was originally produced in the 1940s to fight infectious diseases like malaria and typhus among soldiers in war zones.»",
           "paperNumber": 35
         },
         {
@@ -479,6 +492,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "detailed"
           ],
           "a": 2,
+      "e": "detailed. Her research «was very extensive, as it included 500 scientific papers, 20 government reports» and many interviews.",
           "paperNumber": 36
         },
         {
@@ -490,6 +504,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "unaware"
           ],
           "a": 0,
+      "e": "supportive. «Many people supported her, including President Kennedy, who asked experts to examine her claims.»",
           "paperNumber": 37
         },
         {
@@ -501,6 +516,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "1972"
           ],
           "a": 2,
+      "e": "1972. Her book appeared in 1962 and «ten years after Rachel published her book, the U.S. government banned the use of DDT on farms.»",
           "paperNumber": 38
         },
         {
@@ -512,6 +528,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "rules"
           ],
           "a": 0,
+      "e": "rewards. «incentives, such as bonuses and extra vacation days» are rewards for the staff.",
           "paperNumber": 39
         },
         {
@@ -523,6 +540,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "book"
           ],
           "a": 1,
+      "e": "film. «Many films have also been made about her, including The Power of One Voice which was released in 2014.»",
           "paperNumber": 40
         },
         {
@@ -539,6 +557,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "Rachel’s first job"
           ],
           "a": 4,
+      "e": "Rachel’s family background. Paragraph 1 describes her birth, family and her mother’s love of nature.",
           "paperNumber": 41
         },
         {
@@ -555,6 +574,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "Rachel’s first job"
           ],
           "a": 7,
+      "e": "Rachel’s first job. Paragraph 2 ends with her working «for the U.S. Wildlife Service as a senior marine biologist.»",
           "paperNumber": 42
         },
         {
@@ -571,6 +591,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "Rachel’s first job"
           ],
           "a": 6,
+      "e": "Rachel’s scientific research. Paragraph 4 describes the three-year research with 500 papers and 20 reports.",
           "paperNumber": 43
         },
         {
@@ -587,6 +608,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "Rachel’s first job"
           ],
           "a": 0,
+      "e": "Chemical companies react. Paragraph 5 says chemical companies were critical and the Velsicol Company paid newspapers to attack her book.",
           "paperNumber": 44
         },
         {
@@ -603,6 +625,7 @@ window.PAPERS["g12-english-elective-2526-s1-r1"] = {
             "Rachel’s first job"
           ],
           "a": 1,
+      "e": "A Sense of Wonder play. Paragraph 7 is about her death and the works made about her life, which matches this heading.",
           "paperNumber": 45
         }
       ],
