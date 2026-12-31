@@ -9,11 +9,11 @@
   window.MEX_ACCESS_READY = true;
 
   var CFG_URL = '/data/access.json';
-  var CFG_VER = 'e011d448';
+  var CFG_VER = '60be3018';
   var CACHE_KEY = 'mex_access_cfg_v1';
   var host = location.hostname;
   var force = /[?&]gate=1/.test(location.search); /* لفحص الإغلاق محليًا */
-  if (!force && (host === 'localhost' || host === '127.0.0.1' || host === '')) return;
+  if (!force && (host === 'localhost' || host === '127.0.0.1' || host === '')) { window.MEX_ACCESS_ALLOWED = true; return; }
 
   var path = location.pathname.replace(/\/+$/, '') || '/index.html';
   var full = path + location.search;
@@ -76,15 +76,17 @@
   }
 
   function apply(cfg) {
-    if (!cfg || cfg.siteOpen === true) return;
+    window.MEX_ACCESS_DONE = true;
+    if (!cfg || cfg.siteOpen === true) { window.MEX_ACCESS_ALLOWED = true; return; }
     /* التحويلات أولًا: صف مغلق يُحوَّل إلى «المحتوى المتاح» حتى لو كان مسار التنقّل مسموحًا */
     var red = (cfg.redirects || []);
     for (var i = 0; i < red.length; i++) {
-      if (same(full, red[i].from) || same(path, red[i].from)) { location.replace(red[i].to); return; }
+      if (same(full, red[i].from) || same(path, red[i].from)) { window.MEX_ACCESS_ALLOWED = false; location.replace(red[i].to); return; }
     }
-    if (allowed(cfg, path)) return;
-    if (allowedQuery(cfg, path, location.search)) return;
-    if (allowedSubject(cfg, path, location.search)) return;
+    if (allowed(cfg, path)) { window.MEX_ACCESS_ALLOWED = true; return; }
+    if (allowedQuery(cfg, path, location.search)) { window.MEX_ACCESS_ALLOWED = true; return; }
+    if (allowedSubject(cfg, path, location.search)) { window.MEX_ACCESS_ALLOWED = true; return; }
+    window.MEX_ACCESS_ALLOWED = false;
     var home = cfg.home || '/available.html';
     location.replace(home + '?from=' + encodeURIComponent(full));
   }

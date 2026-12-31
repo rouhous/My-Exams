@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script src="/shared/access-gate.js?v=20067b60"></script>
+<script src="/shared/access-gate.js?v=9cb671ac"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>اللغة الإنجليزية</title>
@@ -31,7 +31,17 @@
       })
       .catch(function () { location.replace(T + '?' + new URLSearchParams(D).toString()); });
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  /* لا نكتب الصفحة قبل أن تقرّر البوابة: المفتوح يفتح، والمغلق تُحوّله البوابة. */
+  function start() {
+    var n = 0;
+    (function wait() {
+      if (window.MEX_ACCESS_ALLOWED === true) return go();
+      if (window.MEX_ACCESS_ALLOWED === false) return;
+      if (n++ > 40) return go();
+      setTimeout(wait, 40);
+    })();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
 </head>
