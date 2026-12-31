@@ -1,70 +1,11 @@
-<!doctype html><html lang="ar" dir="rtl"><head><script src="/shared/access-gate.js?v=e120b397"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4398872382599598" crossorigin="anonymous"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>المراجعة · جاهز للاختبارات</title><meta name="theme-color" content="#0f4c55"><link rel="stylesheet" href="style.css?v=6"><style>
-:root{--c:#0f4c55;--c2:#1f7a80}
-.wrapx{padding:10px 12px 0}
-.unit{background:#fff;border:1px solid #e3e9e8;border-radius:14px;margin:0 0 10px;overflow:hidden;box-shadow:0 1px 4px rgba(15,76,85,.06)}
-.unit>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;color:#0f4c55;background:#f3f9f8}
-.unit>summary::-webkit-details-marker{display:none}
-.unit>summary small{color:#6b7f7e;font-weight:400;font-size:.8em;white-space:nowrap}
-.unit>summary:after{content:"\25BE";font-size:.72em;color:#1f7a80}
-.unit[open]>summary:after{content:"\25B4"}
-.uless{padding:8px 10px}
-.les{border:1px solid #eef2f1;border-radius:12px;margin:0 0 8px;overflow:hidden;background:#fff}
-.les>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:.94em;color:#0f4c55;background:#f8fbfb}
-.les>summary::-webkit-details-marker{display:none}
-.les>summary small{color:#7a8b8a;font-weight:400;font-size:.8em;white-space:nowrap}
-.les[open]>summary{border-bottom:1px solid #eef2f1}
-.zb{list-style:none;margin:0;padding:6px 12px 0}
-.zb li{position:relative;padding:7px 20px 7px 0;line-height:1.8;font-size:.94em;color:#243b3e;border-bottom:1px dashed #f0f4f3}
-.zb li:last-child{border-bottom:0}
-.zb li:before{content:"\2022";position:absolute;right:2px;top:6px;color:#c9a227;font-size:1.1em}
-.kwrow{padding:8px 12px 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.kwrow b{font-size:.8em;color:#1f7a80;width:100%;margin-bottom:2px}
-.kw{background:#eef7f6;color:#0f4c55;border:1px solid #d6e8e6;border-radius:999px;padding:3px 10px;font-size:.8em}
-.les img{width:100%;max-width:240px;border-radius:10px;display:block;margin:6px auto 10px;border:1px solid #e3e9e8}
-.ptxt{margin:0;padding:10px 12px;line-height:1.85;font-size:.94em;color:#243b3e}
-
-.ilfig{margin:10px auto 2px;max-width:260px}
-.ilfig .ilwrap{position:relative;display:block;text-decoration:none}
-.ilfig .ilwrap img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid #e3e9e8}
-.ilb{position:absolute;transform:translate(-50%,-50%);background:rgba(15,76,85,.92);color:#fff;font-style:normal;font-weight:700;font-size:10px;line-height:1;padding:4px 6px;border-radius:5px;white-space:nowrap}
-.ilfig figcaption{color:#7a8b8a;font-size:.82em;text-align:center;margin-top:5px;line-height:1.6}
-.ilfig figcaption span{display:block}
-</style></head><body>
-<div class="wrapx">
-<div class="topbar" style="margin:0 -12px 10px"><a class="back" id="back" href="rev.html">‹ رجوع</a><span class="ttl" id="ttl">📚</span></div>
-<div id="units"></div>
-</div>
-<script src="../shared/zunits.js?v=88e63d0b"></script>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>المراجعة · جاهز للاختبارات</title>
 <script>
-function Q(k){return new URLSearchParams(location.search).get(k)||''}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function zfig(s){
- var lb=(s.lb||[]).map(function(a){return '<i class="ilb" style="left:'+a[1]+'%;top:'+a[2]+'%">'+esc(a[0])+'</i>'}).join('');
- var cap=(s.cap||[]).map(function(t){return '<span>'+esc(t)+'</span>'}).join('');
- return '<figure class="ilfig"><a href="'+esc(s.im)+'" target="_blank" rel="noopener" class="ilwrap"><img loading="lazy" src="'+esc(s.im)+'" alt="">'+lb+'</a>'+(cap?'<figcaption>'+cap+'</figcaption>':'')+'</figure>';
-}
-
-var g=Q('grade'),n=Q('subject');
-var term=Q('term')==='2'?'2':'1';
-var subj=(typeof ZUNITS!=='undefined'&&ZUNITS[g])?ZUNITS[g][n]:null;
-var src=subj?(term==='2'?subj.t2:subj):null;
-if(subj){
- document.getElementById('ttl').textContent='📚 '+n+' · الفصل '+(term==='2'?'الثاني':'الأول');
- document.getElementById('back').setAttribute('href','rev.html?grade='+g+'&subject='+encodeURIComponent(n));
- var h=((src&&src.units)||[]).map(function(u){
-  var les=(u.sum||[]).map(function(s){
-   var body;
-   if(s.b&&s.b.length){body='<ul class="zb">'+s.b.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
-     +((s.key&&s.key.length)?'<div class="kwrow"><b>كلمات للحفظ</b>'+s.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>':'');}
-   else{body='<p class="ptxt">'+esc(s.s||'')+'</p>';}
-   return '<details class="les"><summary><span>'+esc(s.t)+'</span><small>ص '+s.p+'</small></summary>'+body+(s.im?zfig(s):'')+'</details>';
-  }).join('');
-  return '<details class="unit"><summary><span>الوحدة '+u.u+' · '+esc(u.t)+'</span><small>'+(u.sum?u.sum.length:0)+' دروس</small></summary><div class="uless">'+les+'</div></details>';
- }).join('');
- document.getElementById('units').innerHTML=h||'<p>المراجعة قيد الإعداد.</p>';
-}
-</script><script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="../shared/visits-config.js?v=c8c96b98"></script><script src="../shared/visits.js?v=edb46e51"></script>
-<script src="../shared/ar-digits.js?v=9891826b" defer></script>
-<script src="/shared/adbar.js?v=f37e86f8" defer></script>
-</body></html>
+(function(){
+ var q=new URLSearchParams(location.search),g=q.get('grade')||'',s=q.get('subject')||'',t=q.get('term')||'1';
+ if(!g||!s){location.replace('../index.html');return;}
+ location.replace('../subject.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(s)+'&term='+encodeURIComponent(t)+'&sec=rev');
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=../subject.html">
+</head><body><p style="font:800 15px system-ui,Tahoma;padding:18px">جارٍ التحويل إلى مراجعة المادة…</p></body></html>

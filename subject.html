@@ -167,13 +167,12 @@ function sectionHTML(term,sec,cur,paps,en){
   if(hasT)o+=row(zbase,'▦','وحدة أو مخصص','اختر وحدة أو نطاقاً مخصصاً من الأسئلة');
  }else if(sec==='rev'){
   o+=listRows(term,['rev'],'↻',en?'مراجعة — بالشكل الوزاري':'مراجعة شاملة · بنمط امتحان الوزارة، مع نموذج الإجابة',paps);
+  if(units.length)o+='<div class="tree-h" style="grid-column:1/-1">مراجعة المادة — الوحدة ثم دروسها</div>';
   units.forEach(function(u){o+=row('./unit.html?grade='+g+'&subject='+enc+'&unit='+u.u+tk,cardImg(g,n,'u'+u.u)||'☰','الوحدة '+u.u+' — '+esc(u.t||''),'ملخص الوحدة ودروسها')});
   var anyIm=units.some(function(x){return (x.sumN?x.anyIm:(x.sum||[]).some(function(s){return s.im}))});
 
   if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
-  if(units.some(function(x){return (x.sumN||(x.sum||[]).length)}))o+=row('./summaries.html?grade='+g+'&subject='+enc,cardImg(g,n,'sum')||'☰',anyIm?'ملخصات الدروس بالصور':'ملخصات الدروس','الوحدات '+units.length+' في صفحة واحدة');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
-  if(smm||units.length)o+=row('./revision/rev.html?grade='+g+'&subject='+enc+tk,cardImg(g,n,'rev')||'◈','مراجعة المادة','ملخصات الوحدات ومراجعتها');
  }else{
   var ZA=(typeof ZAW!=='undefined')?ZAW:[];
   var mrows=ZA.filter(function(r){return r[0]===g&&r[3]===n&&String(r[2])===String(term)&&r[7]!=='l'});
@@ -255,7 +254,7 @@ function render(){
   if(sec==='rev'&&!hasRevPaper(term)&&legacyRevURL(term))_sec=row(legacyRevURL(term),'↻','مراجعة المادة — اللغة الإنجليزية','قواعد ومفردات وكتابة — الفصلان')+_sec;
   if(_sec.indexOf('class="row')<0){
    var _lb=(sec==='rev')?'لا توجد مراجعة منشورة لهذه المادة في هذا الفصل بعد.':(sec==='train'?'لا يوجد تدريب منشور لهذه المادة في هذا الفصل بعد.':'لا توجد اختبارات تفاعلية منشورة لهذه المادة في هذا الفصل بعد.');
-   var _lnk=[['train','التدريب'],['rev','المراجعة'],['papers','الاختبارات']].filter(function(x){return x[0]!==sec}).map(function(x){return '<a href="'+secURL(term,x[0])+'">'+x[1]+'</a>'}).join(' · ');
+   var _lnk=[['rev','المراجعة'],['papers','الاختبارات']].filter(function(x){return x[0]!==sec}).map(function(x){return '<a href="'+secURL(term,x[0])+'">'+x[1]+'</a>'}).join(' · ');
    _sec='<p class="lp-note" style="grid-column:1/-1;margin:4px 4px 12px">'+_lb+'</p><p class="lp-note" style="grid-column:1/-1">'+_lnk+'</p>';
   }
   o+=_sec}
@@ -304,7 +303,6 @@ show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);s
   var ex='./exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
   var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد',1]];
 
-  if(sec!=='train')items.push([base+'train','التدريب',0]);
   if(sec!=='rev')items.push([(typeof window.jzRevURL==='function'?window.jzRevURL(tm):base+'rev'),'المراجعة',0]);
   if(sec!=='papers')items.push([ex,'الاختبارات',0]);
   box.innerHTML=items.map(function(it){
