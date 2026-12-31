@@ -112,7 +112,7 @@ window.PAPERS["g12-biology-u1-t1"] = {
       }
      ]
     },
-    {
+    {"m": 4, 
      "n": 7,
      "u": 1,
      "pg": 34,
