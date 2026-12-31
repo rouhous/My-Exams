@@ -42,6 +42,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "three parts"
      ],
      "a": 2,
+      "e": "three parts. The interview mentions «the first part», «the second part» and «the third part» of the documentary.",
      "paperNumber": 1
     },
     {
@@ -53,6 +54,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "England"
      ],
      "a": 1,
+      "e": "Scotland. «our limited budget only allowed us to film in Scotland.»",
      "paperNumber": 2
     },
     {
@@ -64,6 +66,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Tay"
      ],
      "a": 1,
+      "e": "Leven. «we had to choose between the River Leven and the River Tay» — the film focused on the Leven.",
      "paperNumber": 3
     },
     {
@@ -75,6 +78,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "4"
      ],
      "a": 2,
+      "e": "4. «Oh, it took four years.»",
      "paperNumber": 4
     },
     {
@@ -86,6 +90,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Bank of London"
      ],
      "a": 1,
+      "e": "Big Picture Foundation. «the majority of the funding came from the Big Picture Foundation.»",
      "paperNumber": 5
     },
     {
@@ -97,6 +102,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "transport"
      ],
      "a": 0,
+      "e": "weather. «the weather in Scotland is unpredictable at the best of times», so production stopped temporarily.",
      "paperNumber": 6
     },
     {
@@ -107,6 +113,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «the number of views on the National Geographic app is a bit disappointing», so it is lower than on YouTube.",
      "paperNumber": 7
     },
     {
@@ -117,6 +124,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "False"
      ],
      "a": 0,
+      "e": "True. «The first part won a prize at the British Film Awards.»",
      "paperNumber": 8
     },
     {
@@ -127,6 +135,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. The third part «was set to be released this weekend» but was postponed to the end of the month.",
      "paperNumber": 9
     },
     {
@@ -137,6 +146,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "False"
      ],
      "a": 1,
+      "e": "False. She says: «I'm planning to write a book about river ecosystems in Africa» — a book, not a film.",
      "paperNumber": 10
     }
    ]
@@ -460,6 +470,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "remains"
      ],
      "a": 2,
+      "e": "remains. «Fatima's influence persists to this day», so persists means remains.",
      "paperNumber": 33
     },
     {
@@ -471,6 +482,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Spain"
      ],
      "a": 1,
+      "e": "Morocco. «Fatima emigrated with her father and sister from Qayrawan in Tunisia to Fez in Morocco.»",
      "paperNumber": 34
     },
     {
@@ -482,6 +494,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "community"
      ],
      "a": 0,
+      "e": "birthplace. «It is named after Fatima's birthplace, Qayrawan, in Tunisia.»",
      "paperNumber": 35
     },
     {
@@ -493,6 +506,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "clay"
      ],
      "a": 1,
+      "e": "wood. «The walls were primarily constructed from limestone and clay, with wooden ceilings.»",
      "paperNumber": 36
     },
     {
@@ -504,6 +518,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Islamic studies"
      ],
      "a": 2,
+      "e": "Islamic studies. «Initially, teaching at the University of Al-Qarawiyyin was limited to Islamic studies.»",
      "paperNumber": 37
     },
     {
@@ -515,6 +530,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "reviewed"
      ],
      "a": 0,
+      "e": "achieved. «gained significant fame», so gained means achieved.",
      "paperNumber": 38
     },
     {
@@ -526,6 +542,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "courses"
      ],
      "a": 1,
+      "e": "manuscripts. «Its historical library includes over 4,000 manuscripts.»",
      "paperNumber": 39
     },
     {
@@ -537,6 +554,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "source"
      ],
      "a": 0,
+      "e": "symbol. «Her vision shaped the University of Al-Qarawiyyin into a monument of Islamic intellectual achievement», so monument means a symbol of it.",
      "paperNumber": 40
     },
     {
@@ -553,6 +571,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Fatima's vision"
      ],
      "a": 5,
+      "e": "Fatima's childhood. Paragraph 1 describes her birth around 800 CE and her family's move to Fez.",
      "paperNumber": 41
     },
     {
@@ -569,6 +588,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Fatima's vision"
      ],
      "a": 6,
+      "e": "The source of her wealth. Paragraph 2 says her father died in 857 CE and she inherited a large fortune.",
      "paperNumber": 42
     },
     {
@@ -585,6 +605,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Fatima's vision"
      ],
      "a": 4,
+      "e": "Courses studied. Paragraph 4 lists the subjects offered: Islamic studies, Philosophy, Mathematics and Astronomy.",
      "paperNumber": 43
     },
     {
@@ -601,6 +622,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Fatima's vision"
      ],
      "a": 2,
+      "e": "Famous graduates. Paragraph 5 names graduates such as Ibn Rushd, Ibn Khaldun and Al-Idrisi.",
      "paperNumber": 44
     },
     {
@@ -617,6 +639,7 @@ window.PAPERS["g12-english-elective-2425-s1-r1"] = {
       "Fatima's vision"
      ],
      "a": 0,
+      "e": "Recognition by UNESCO. Paragraph 6 says the university is «officially recognised by UNESCO as the oldest continuously operating university.»",
      "paperNumber": 45
     }
    ]
