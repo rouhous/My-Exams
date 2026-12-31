@@ -1,0 +1,9 @@
+/* ترويسة موحّدة سطر واحد — كل صفحات جاهز للاختبارات (٣١ ديسمبر) */
+.om-top.jz-top{display:flex!important;align-items:center;flex-wrap:nowrap!important;gap:6px!important;padding:8px 10px!important;background:var(--om-deep,#0f4c55)!important;color:#fff!important;overflow:hidden;min-height:0!important;box-shadow:0 2px 10px rgba(15,76,85,.18)}
+.om-top.jz-top .home-brand,.om-top.jz-top .om-brand{display:flex!important;align-items:center;gap:6px;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:800;font-size:14px!important;color:#fff!important;text-decoration:none;line-height:1.4}
+.om-top.jz-top .concept-brand-mark{width:24px;height:24px;border-radius:8px;background:var(--jz-gold,#c9a227);color:#0f4c55;display:grid;place-items:center;font-size:13px;font-weight:900;flex:none}
+.om-top.jz-top .jz-theme-toggle,.om-top.jz-top .jz-back,.om-top.jz-top .om-site-link{flex:none;white-space:nowrap;padding:4px 8px!important;font-size:11.5px!important;border-radius:13px!important;line-height:1.6!important;border:1px solid rgba(255,255,255,.3)!important;background:rgba(255,255,255,.14)!important;color:#fff!important;text-decoration:none;margin:0!important;display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-family:inherit}
+.om-top.jz-top .jz-back{margin-inline-start:auto!important}
+.om-top.jz-top .concept-nav,.om-top.jz-top .jz-priv{display:none!important}
+.om-top.jz-top img{display:none!important}
+@media(max-width:430px){.om-top.jz-top .brand-long{display:none}}

@@ -31,9 +31,7 @@
  var top=document.querySelector('.om-top');
  if(top){
   top.className='om-top concept-header';
-  top.innerHTML='<a class="home-brand" href="./index.html"><span class="concept-brand-mark" aria-hidden="true">ج</span> جاهز للاختبارات</a>'
-   +'<nav class="concept-nav" aria-label="التنقل الرئيسي"><a href="./index.html">الرئيسية</a><a href="./grade.html?grade='+grade+'">'+gradeName+'</a></nav>'
-   +'<button class="jz-theme-toggle" id="jz-theme-toggle" type="button" aria-label="التبديل إلى النمط الحيوي" aria-pressed="false"><span class="jz-theme-icon" aria-hidden="true">✦</span><span class="jz-theme-label">النمط الحيوي</span></button>';
+  /* الترويسة تُبنى في shared/jz-header.js (سطر واحد موحّد) — لا نعيد كتابتها هنا. */
  }
  var hero=document.querySelector('.om-hero');if(hero)hero.remove();
  var main=document.querySelector('.om-content');if(main)main.classList.add('g5-flow-main');

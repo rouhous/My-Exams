@@ -84,7 +84,10 @@
 <link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=be09bcfa">
 <link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
 <link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<link rel="stylesheet" href="./shared/compact-flow.css?v=c31d0a71">
+<script src="./shared/lesson-images.js?v=c31d0a71"></script>
 <script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<link rel="stylesheet" href="./shared/jz-header.css?v=c31d0a71">
 </head>
 <body class="om-shell jz" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
@@ -123,12 +126,18 @@ if(g>=5&&g<=12){
  if((lunit.sum||[]).length){lunit.sum.forEach(function(s,i){rows.push({t:s.t,p:s.p,i:i})});}
  else{(lunit.lessons||[]).forEach(function(l,i){rows.push({t:l[0],p:l[1],i:i})});}
  document.title=LP.ui(lunit.t||'الوحدة')+' | جاهز للاختبارات';
- var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i>'+(g===5?'<a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a>':LP.termName(term))+'<i>›</i><a href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term='+term+'">'+esc(n)+'</a></div>';
- o+='<h1 class="lp-h1">'+esc(LP.unitTitle(lunit))+'</h1>';
- o+='<p class="lp-sub">'+LP.ar(rows.length)+' دروس'+(rows.length&&rows[0].p?' · تبدأ من ص '+LP.ar(rows[0].p):'')+' · '+esc(n)+'</p>';
- o+='<div class="lp-list">';
+ /* سطر عنوان صغير فقط، بلا مسار ولا بطاقة كبيرة (قرار ٣١ ديسمبر) */
+ var ORD={1:'الأولى',2:'الثانية',3:'الثالثة',4:'الرابعة',5:'الخامسة',6:'السادسة',7:'السابعة',8:'الثامنة',9:'التاسعة',10:'العاشر',11:'الحادية عشرة',12:'الثانية عشرة'};
+ var _ut=LP.unitTitle(lunit);
+ var _m=/([٠-٩0-9]+)/.exec(_ut);
+ if(_m){var _n=parseInt(_m[1].replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}),10);if(ORD[_n])_ut=_ut.replace(_m[1],ORD[_n]);}
+ var o='<h1 class="lp-h1">'+esc(_ut)+'</h1>';
+ var _pics=((window.LESSON_IMAGES||{})[g]||{})[n]||{};
+ var _upics=_pics[String(lunit.u)]||[];
+o+='<div class="lp-list">';
  rows.forEach(function(r){
-  o+='<a class="lp-row" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+'&l='+r.i+'&term='+term+'"><div class="t">'+esc(LP.ui(r.t))+'</div><div class="p">'+(r.p?'ص '+LP.ar(r.p):'')+'</div></a>';
+  var _pic=_upics[r.i]||'';
+  o+='<a class="lp-row" href="./lesson.html?grade='+g+'&subject='+encodeURIComponent(n)+'&unit='+lunit.u+'&l='+r.i+'&term='+term+'">'+(_pic?'<img class="lpic" src="./'+_pic+'" alt="" loading="lazy" decoding="async">':'')+'<div class="t">'+esc(LP.ui(r.t))+'</div><div class="p">'+(r.p?'ص '+LP.ar(r.p):'')+'</div></a>';
  });
  o+='</div>';
  var _ptq=(lunit.tq&&lunit.tq.length);
@@ -240,4 +249,5 @@ if(window.PapersIndex){
 <script src="shared/ar-digits.js?v=9891826b" defer></script>
 <script src="/shared/mx-back.js?v=67d80088" defer></script>
 <script src="/shared/adbar.js?v=f37e86f8" defer></script>
+<script src="./shared/jz-header.js?v=c31d0a71"></script>
 </body></html>

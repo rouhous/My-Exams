@@ -1,11 +1,99 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<title>المراجعة · جاهز للاختبارات</title>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ملخصات المواد في جاهز للاختبارات: ملخصات الوحدات والدروس وملفات المراجعة العامة.">
+<meta name="theme-color" content="#0f4c55">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48">
+<title>ملخصات المادة | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/learn-path.css?v=23256ea6">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<link rel="stylesheet" href="./shared/jz-header.css?v=c31d0a71">
+<style>
+body{background:#f6faf9}
+.om-content{padding-top:8px!important}
+.lp-h1{font-size:15px;margin:0 2px 8px;color:#0f4c55;font-weight:800;line-height:1.55}
+.sm-card{background:#fff;border:1px solid #dfe8e6;border-radius:14px;margin:0 0 12px;overflow:hidden}
+.sm-card>h2{margin:0;padding:10px 12px;font-size:13.5px;color:#0f4c55;background:#eef6f5;border-bottom:1px solid #e3ecea;display:flex;justify-content:space-between;gap:8px}
+.sm-card>h2 small{font-weight:400;color:#6b7f7e;font-size:11px}
+.sm-u{border-bottom:1px solid #eef2f1}
+.sm-u:last-child{border-bottom:0}
+.sm-u>summary{list-style:none;cursor:pointer;padding:9px 12px;font-size:13px;font-weight:800;color:#0f4c55;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.sm-u>summary::-webkit-details-marker{display:none}
+.sm-u>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-space:nowrap}
+.sm-u[open]>summary{border-bottom:1px solid #eef2f1;background:#f8fcfb}
+.sm-l{padding:9px 12px;border-bottom:1px dashed #eef2f1;font-size:12.5px;line-height:1.75;color:#243b3e}
+.sm-l:last-child{border-bottom:0}
+.sm-l .h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-weight:800;color:#0f4c55;margin-bottom:3px}
+.sm-l .h small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-space:nowrap}
+.sm-l p{margin:0 0 4px}
+.sm-l ul{margin:0;padding-inline-start:16px}
+.sm-l li{margin:2px 0}
+.sm-l a{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:700;color:#1f7a80;text-decoration:none}
+.sm-files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px}
+.sm-f{display:block;text-decoration:none;color:inherit;border:1px solid #e3ecea;border-radius:10px;overflow:hidden;background:#fff}
+.sm-f img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover;background:#eef6f5}
+.sm-f b{display:block;font-size:11px;line-height:1.5;padding:5px 6px 2px;color:#0f4c55}
+.sm-f small{display:block;font-size:9.5px;line-height:1.5;padding:0 6px 6px;color:#7a8b8a}
+.sm-empty{padding:12px;font-size:12px;color:#7a8b8a}
+.sm-note{font-size:11.5px;color:#6b7f7e;margin:0 2px 12px;line-height:1.7}
+</style>
+<script src="./shared/jz-header.js?v=c31d0a71"></script>
+</head>
+<body class="om-shell jz" data-back="index.html">
+<div class="om-top"></div>
+<main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
+<footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<script src="./shared/zunits.js?v=88e63d0b" data-zsubj="1"></script>
+<script src="./shared/learn-path.js?v=255cc69b"></script>
+<script src="./shared/revfiles-index.js?v=c31d0a71"></script>
 <script>
 (function(){
- var q=new URLSearchParams(location.search),g=q.get('grade')||'',s=q.get('subject')||'',t=q.get('term')||'1';
- if(!g||!s){location.replace('./index.html');return;}
- location.replace('./subject.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(s)+'&term='+encodeURIComponent(t)+'&sec=rev');
+ var q=new URLSearchParams(location.search),g=q.get('grade')||'',n=q.get('subject')||'',term=q.get('term')==='2'?'2':'1';
+ var app=document.getElementById('app');
+ if(!g||!n){location.replace('./index.html');return;}
+ var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+ var ar=function(v){return (window.LP&&LP.ar)?LP.ar(v):String(v)};
+ var ui=function(v){return (window.LP&&LP.ui)?LP.ui(v):String(v)};
+ var S=(window.ZUNITS&&ZUNITS[g])?ZUNITS[g][n]:null;
+ if(S&&term==='2'&&S.t2)S=S.t2;
+ var units=(S&&S.units)||[];
+ var h='<h1 class="lp-h1">ملخصات المادة — '+esc(n)+'</h1>';
+ /* ١) ملخصات جاهز: الوحدة ← دروسها ← ملخص كل درس */
+ h+='<section class="sm-card"><h2><span>ملخصات جاهز — الوحدات والدروس</span><small>'+ar(units.length)+' وحدة</small></h2>';
+ if(!units.length){h+='<div class="sm-empty">لم تُنشر وحدات هذه المادة بعد.</div>';}
+ units.forEach(function(u,ui2){
+  var rows=(u.sum&&u.sum.length)?u.sum:((u.lessons||[]).map(function(l){return {t:l[0],p:l[1]}}));
+  h+='<details class="sm-u"'+(ui2===0?' open':'')+'><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
+  rows.forEach(function(s,i){
+   var body='';
+   if(s.s)body='<p>'+esc(ui(s.s))+'</p>';
+   else if(s.b&&s.b.length)body='<ul>'+s.b.map(function(x){return '<li>'+esc(ui(x))+'</li>'}).join('')+'</ul>';
+   h+='<div class="sm-l"><div class="h"><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></div>'+body
+     +'<a href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس والتدريب ›</a></div>';
+  });
+  h+='</details>';
+ });
+ h+='</section>';
+ /* ٢) ملفات المراجعة العامة — ثلاثة في السطر */
+ var rf=((window.REVFILES||{})[g]||{})[n]||[];
+ h+='<section class="sm-card"><h2><span>ملخصات وملفات عامة</span><small>'+ar(rf.length)+' ملف</small></h2>';
+ if(rf.length){
+  h+='<div class="sm-files">'+rf.map(function(f){
+    var name=f.f.split('/').pop();
+    return '<a class="sm-f" href="./'+esc(f.f)+'" target="_blank" rel="noopener">'
+      +'<img src="./shared/revfiles/_thumb/'+esc(name.replace(/\.pdf$/,'.webp'))+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'
+      +'<b>'+esc(f.t)+'</b><small>'+esc(f.s||'')+' · PDF</small></a>';
+  }).join('')+'</div>';
+ }else{h+='<div class="sm-empty">لا توجد ملفات عامة لهذه المادة بعد.</div>';}
+ h+='</section>';
+ h+='<p class="sm-note">الملخصات مأخوذة من صفحات الكتاب المقرّر، وكل درس يفتح على صفحته للتدريب.</p>';
+ app.innerHTML=h;
+ document.title='ملخصات '+n+' | جاهز للاختبارات';
 })();
 </script>
-<meta http-equiv="refresh" content="0;url=./subject.html">
-</head><body><p style="font:800 15px system-ui,Tahoma;padding:18px">جارٍ التحويل إلى مراجعة المادة…</p></body></html>
+</body>
+</html>

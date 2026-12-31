@@ -116,9 +116,7 @@
     if (!window.MexConsent && !document.getElementById('mex-consent-script')) {
       const cs = document.createElement('script'); cs.id = 'mex-consent-script'; cs.src = root + 'shared/consent.js?v=a255f6e6'; (document.head || document.documentElement).appendChild(cs);
     }
-    const ptop = document.querySelector('.om-top');
-    if (ptop && !ptop.querySelector('.jz-priv')) { const pl = document.createElement('a'); pl.className = 'jz-priv'; pl.href = root + 'privacy.html'; pl.textContent = 'الخصوصية';
-      pl.style.cssText = 'margin-inline-start:8px;background:rgba(255,255,255,.16);color:#fff;border-radius:16px;padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap'; ptop.appendChild(pl); }
+    /* زر «الخصوصية» أُزيل من الترويسة بقرار الأستاذ (٣١ ديسمبر): الترويسة سطر واحد. */
     /* الصفحة الأب المنطقية: اختيار النوع (تدريب/مراجعة/اختبار) للصف والمادة نفسيهما.
        تُستنتج من رابط الصفحة، وإلا من الورقة المحمّلة نفسها (paper.html). */
     const parentUrl = () => {

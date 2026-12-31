@@ -14,7 +14,16 @@
 <link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
 <link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
 <link rel="stylesheet" href="./shared/learn-path.css?v=23256ea6">
-<style>.cg a.row,.cg a.row:visited{color:inherit;text-decoration:none}.cg .row .ic.img{width:64px;height:48px;border-radius:12px;background:#fff;border:1px solid rgba(15,76,85,.14);overflow:hidden}.cg .row .ic.img img{width:100%;height:100%;object-fit:contain;display:block}.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}</style>
+<style>.cg a.row,.cg a.row:visited{color:inherit;text-decoration:none}.cg .row .ic.img{width:64px;height:48px;border-radius:12px;background:#fff;border:1px solid rgba(15,76,85,.14);overflow:hidden}.cg .row .ic.img img{width:100%;height:100%;object-fit:contain;display:block}.tree-h{grid-column:1/-1;padding:14px 4px 2px;font-weight:700;font-size:15px;color:#0f4c55;border-bottom:1px solid rgba(15,76,85,.12);margin-bottom:2px}
+/* بطاقات صفحة المادة — نفس قالب صفحة الرياضيات v4 */
+.main-cards{display:grid;gap:10px;margin:0 0 14px}
+.sum{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #dfe6e6;border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--om-deep,#0f4c55);box-shadow:0 1px 4px rgba(15,76,85,.06)}
+.sum .ic{font-size:20px;flex:none}
+.sum .tx{flex:1;min-width:0}
+.sum b{display:block;font-size:16px;font-weight:800;line-height:1.5}
+.sum small{display:block;margin-top:2px;color:#5b7271;font-weight:700;font-size:12.5px;line-height:1.5}
+.sum .go{color:var(--om-deep,#0f4c55);font-weight:800;flex:none}
+</style>
 <link rel="stylesheet" href="./shared/jahez-concept.css?v=d125f855">
 <link rel="stylesheet" href="./shared/jahez-grade-preview.css?v=5e8e66fb">
 <link rel="stylesheet" href="./shared/jahez-g5-continuity.css?v=55f488bc">
@@ -22,7 +31,9 @@
 <link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
 <link rel="stylesheet" href="./shared/card-grid.css?v=6835e2a2">
 <link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<link rel="stylesheet" href="./shared/compact-flow.css?v=c31d0a71">
 <script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<link rel="stylesheet" href="./shared/jz-header.css?v=c31d0a71">
 </head>
 <body class="om-shell jz nav-wide" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
 <header class="om-hero"><h1>جاهز للاختبارات</h1><p></p></header>
@@ -67,8 +78,7 @@ if(false&&g===5&&!/إنجليزية/.test(n)){ /* الشكل القديم للص
  document.title=n+' · '+LP.termName(term)+' | جاهز للاختبارات';
  var st=LP.statusOf(g,n,term),units=LP.unitsOf(g,n,term),lessons=LP.lessonCount({units:units});
  var badge=st.k==='ok'?'<span class="lp-badge">جاهز</span>':(st.k==='part'?'<span class="lp-badge part">قيد الإكمال</span>':'<span class="lp-badge soon">قيد الإعداد</span>');
- var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+term+'">'+LP.termName(term)+'</a></div>';
- o+='<h1 class="lp-h1">'+esc(n)+' '+badge+'</h1>';
+ var o='';o+='<h1 class="lp-h1">'+esc(n)+' '+badge+'</h1>';
  o+='<p class="lp-sub">'+(units.length?(LP.ar(units.length)+' '+LP.units(units.length)+' · '+LP.ar(lessons)+' '+LP.lessons(lessons)+' · '+LP.termName(term)):'لا وحدات منشورة في '+LP.termName(term))+'</p>';
  if(!units.length){
   o+='<div class="lp-empty">لم تُنشر وحدات هذه المادة للفصل بعد. ستظهر هنا فور جهوزها.</div>';
@@ -188,27 +198,7 @@ function sectionHTML(term,sec,cur,paps,en){
   if(!units.length&&!te)o+=pend('↻','وحدات','لم تُنشر وحدات هذه المادة بعد');
   var smm=(typeof ZSUM!=='undefined'&&ZSUM[g]&&ZSUM[g][n]);
  }else{
-  var ZA=(typeof ZAW!=='undefined')?ZAW:[];
-  var mrows=ZA.filter(function(r){return r[0]===g&&r[3]===n&&String(r[2])===String(term)&&r[7]!=='l'});
-  var seenF={},byYear={};
-  mrows.forEach(function(r){
-   var lab0=String(r[4]||'').replace(/^[^-]{2,20}\s*-\s*/,'')||'الدور الأول';
-   var key=r[1]+'|'+lab0;if(seenF[key])return;seenF[key]=1;(byYear[r[1]]=byYear[r[1]]||[]).push(r);
-  });
-  var myears=Object.keys(byYear).sort().reverse();
-  if(myears.length){
-   o+='<div class="tree-h" style="grid-column:1/-1">اختبارات الوزارة السابقة</div>';
-   myears.forEach(function(y){
-    o+='<div class="tree-h" style="grid-column:1/-1;font-size:13px;border-bottom:0;padding:8px 4px 0">'+esc(y)+'</div>';
-    byYear[y].forEach(function(r){
-     var lab=String(r[4]||'').replace(/^[^-]{2,20}\s*-\s*/,'')||'الدور الأول';
-     var uq=zawUrl(r[5]),ua=r[6]?zawUrl(r[6]):'';
-     o+='<div class="row live"><div class="ic">▤</div><div style="flex:1"><b>'+esc(lab)+'</b><small>وزاري · زاويتي · وزارة التعليم</small></div>'+
-        '<a class="lp-badge" style="text-decoration:none" target="_blank" rel="noopener" href="'+uq+'">الأسئلة</a>'+
-        (ua?'<a class="lp-badge" style="text-decoration:none;margin-inline-start:6px" target="_blank" rel="noopener" href="'+ua+'">الإجابة</a>':'')+'</div>';
-    });
-   });
-  }
+  /* قسم «اختبارات الوزارة السابقة» أُزيل من صفحة المادة نهائيًا (قرار ٣١ ديسمبر) */
   o+='<div class="tree-h" style="grid-column:1/-1">الاختبارات التفاعلية</div>';
   o+=listRows(term,['moe','trial','unit','short'],'✎','اختبار تفاعلي · مع نموذج الإجابة',paps);
   o+='<p id="pnone" class="lp-note"'+(paps.length?' style="display:none"':'')+'>لا توجد اختبارات تفاعلية منشورة بعد لهذه المادة.</p>';
@@ -216,15 +206,13 @@ function sectionHTML(term,sec,cur,paps,en){
  }
  return o;
 }
-/* الصفحة الرئيسية للمادة: ثلاثة مداخل فقط، وكل مدخل يفتح تبويبه */
+/* الصفحة الرئيسية للمادة: بطاقتان فقط بنفس قالب صفحة الرياضيات v4 (قرار ٣١ ديسمبر) */
 function mainHTML(term,ready){
- var o='';
- if(!ready)o+='<p class="lp-note" style="grid-column:1/-1;margin:2px 4px 10px">هذه المادة قيد الإعداد — لم تُنشر وحداتها بعد.</p>';
- [['train','✎','تدريب','أسئلة على كل وحدة، بنوك أسئلة، وبطاقات'],
-  ['rev','↻','مراجعة','ملخصات الوحدات والدروس، ومراجعة المادة'],
-  ['papers','◈','اختبارات','اختبارات وزارية سابقة واختبارات تفاعلية']].forEach(function(s){
-  o+=row(s[0]==='rev'?revURL(term):secURL(term,s[0]),s[1],s[2],s[3]);
- });
+ var o='<div class="main-cards">';
+ o+='<a class="sum" href="./summaries.html?grade='+g+'&subject='+enc+'&term='+term+'"><span class="ic">📄</span><span class="tx"><b>ملخصات المادة</b><small>ملخصات الوحدات والدروس، وملفات المراجعة العامة</small></span><span class="go">‹</span></a>';
+ o+='<a class="sum" href="./exams.html?grade='+g+'&subject='+enc+'&term='+term+'"><span class="ic">◈</span><span class="tx"><b>اختبارات تفاعلية</b><small>اختبارات وزارية وتفاعلية بنموذج الإجابة</small></span><span class="go">‹</span></a>';
+ o+='</div>';
+ if(!ready)o+='<p class="lp-note">هذه المادة قيد الإعداد — لم تُنشر وحداتها بعد.</p>';
  return o;
 }
 function footHTML(term,sec){
@@ -260,7 +248,7 @@ function render(){
  var en=!ZU&&/إنجليزية/.test(n);if(en)document.body.classList.add('jz-en-page');
  var ready=!!(ZU&&(hasT1||hasT2));
  /* بلا صفحة وسطية: المادة تفتح مباشرة على مراجعتها للفصل المختار. */
- var st=parse(),term=st.t||'1',hasSection=!!(st.sec||Q('sec')),sec=st.sec||Q('sec')||'rev';
+ var st=parse(),term=st.t||'1',hasSection=!!(st.sec||Q('sec')),sec=st.sec||Q('sec')||'';
  var cur=ready?(term==='2'?t2:t1):null;
  var paps=[],o='<div class="cg">';
  if(sec){var _sec=sectionHTML(term,sec,cur,paps,en);
@@ -297,36 +285,7 @@ var html='<div style="max-width:560px;margin:24px auto;padding:18px;background:#
 function show(){var a=document.getElementById('app');if(a&&a.innerHTML.indexOf('قيد الإعداد')<0)a.innerHTML=html;}
 show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);setTimeout(show,1600);setTimeout(show,3000);})();
 </script>
-<script>
-(function(){
- function build(){
-  var box=document.getElementById('pvquick');
-  if(!box){
-    box=document.createElement('div'); box.id='pvquick';
-    box.setAttribute('style','display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px 10px;background:#f7f4ec;border-bottom:1px solid #e6ddc8');
-    var c=document.querySelector('.c')||document.querySelector('main')||document.body;
-    c.insertBefore(box,c.firstChild);
-  }
-  if(box.dataset.done)return;
-  var q=new URLSearchParams(location.search);
-  var g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1',sec=q.get('sec')||'';
-  if(!g||!sub)return;
-  box.dataset.done='1';
-  var e=encodeURIComponent;
-  var base='./subject.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm)+'&sec=';
-  var ex='./exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
-  var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد',1]];
-
-  if(sec!=='rev')items.push([(typeof window.jzRevURL==='function'?window.jzRevURL(tm):base+'rev'),'المراجعة',0]);
-  if(sec!=='papers')items.push([ex,'الاختبارات',0]);
-  box.innerHTML=items.map(function(it){
-    var st='display:inline-block;border-radius:999px;padding:9px 15px;font:800 13px/1.4 system-ui,Tahoma,sans-serif;text-decoration:none;'+(it[2]?'background:#0f6258;color:#fff;border:1px solid #0f6258':'background:#fff;color:#0f4c55;border:1px solid #dfe6e6');
-    return '<a href="'+it[0]+'" style="'+st+'">'+it[1]+'</a>';
-  }).join('');
- }
- build();document.addEventListener('DOMContentLoaded',build);setTimeout(build,400);setTimeout(build,1500);
-})();
-</script>
+<!-- شريط التبويبات أُزيل من صفحة المادة: بطاقتان فقط (قرار ٣١ ديسمبر) -->
 <script id="pv-exams-redirect">
 (function(){
  function fix(){
@@ -397,4 +356,5 @@ show();document.addEventListener('DOMContentLoaded',show);setTimeout(show,600);s
   load();
 })();
 </script>
+<script src="./shared/jz-header.js?v=c31d0a71"></script>
 </body></html>
