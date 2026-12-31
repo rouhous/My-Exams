@@ -24,8 +24,9 @@
 <h1 class="lp-h1">الاختبارات</h1>
 <p class="lp-sub" id="esub"></p>
 <div class="pv-list" id="list">
-  <a class="lp-card" id="cPdf" href="#"><div class="pv-ico">▤</div><div class="lp-txt"><h3>اختبارات سابقة — PDF</h3><p>أرشيف الوزارة كما هو اليوم</p></div><div class="lp-arrow">‹</div></a>
+  <a class="lp-card" id="cSum" href="#"><div class="pv-ico">📄</div><div class="lp-txt"><h3>ملخصات المادة</h3><p>ملخصات الوحدات ومراجعتها وملفات المراجعة العامة</p></div><div class="lp-arrow">‹</div></a>
   <a class="lp-card" id="cInt" href="#"><div class="pv-ico">◈</div><div class="lp-txt"><h3>اختبارات تفاعلية</h3><p>اختبارات وحدات واختبارات شاملة</p></div><div class="lp-arrow">‹</div></a>
+  <a class="lp-card" id="cPdf" href="#"><div class="pv-ico">▤</div><div class="lp-txt"><h3>اختبارات سابقة — PDF</h3><p>أرشيف الوزارة كما هو اليوم</p></div><div class="lp-arrow">‹</div></a>
 </div>
 </div></main>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
@@ -35,6 +36,7 @@
 var q=new URLSearchParams(location.search),g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1';
 document.getElementById('esub').textContent=(sub?sub+' · ':'')+'اختر نوع الاختبار';
 var e=encodeURIComponent;
+document.getElementById('cSum').href='./subject.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm)+'&sec=rev';
 document.getElementById('cPdf').href='./past-exams.html#p/'+e(g)+'///'+e(sub);
 document.getElementById('cInt').href='./interactive.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
 </script><script>
@@ -47,7 +49,7 @@ document.getElementById('cInt').href='./interactive.html?grade='+e(g)+'&subject=
   var e=encodeURIComponent;
   var subj='./subject.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm)+'&sec=';
   var ex='./exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
-  var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد','pv-back'], [subj+'train','التدريب',''], [subj+'rev','المراجعة','']];
+  var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد','pv-back'], [subj+'rev','المراجعة','']];
   box.innerHTML=items.map(function(it){return '<a class="'+it[2]+'" href="'+it[0]+'">'+it[1]+'</a>'}).join('');
  }
  build();document.addEventListener('DOMContentLoaded',build);setTimeout(build,400);

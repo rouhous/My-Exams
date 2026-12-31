@@ -35,6 +35,11 @@ h2{font-size:15px;color:#5b7271;margin:6px 4px 12px}
     <span style="flex:1"><b>ملخصات المادة</b><small>ملخصات ومراجعات في مكتبة البوابة</small></span>
     <span class="go">‹</span>
   </a>
+  <a class="sum" id="ints" href="#" style="margin-top:10px">
+    <span style="font-size:20px">◈</span>
+    <span style="flex:1"><b>اختبارات تفاعلية</b><small>اختبارات وحدات واختبارات شاملة</small></span>
+    <span class="go">‹</span>
+  </a>
   <h2 id="cnt"></h2>
   <div id="list"><div class="empty">جارٍ التحميل…</div></div>
   <div class="ad-end" data-ad-end hidden></div>
@@ -49,6 +54,7 @@ h2{font-size:15px;color:#5b7271;margin:6px 4px 12px}
   document.getElementById('ttl').textContent='الاختبارات السابقة — '+s.n;
   document.title='الاختبارات السابقة — '+s.n+' | جاهز للاختبارات';
   document.getElementById('sums').href=PORTAL+s.code+'&type=revisions';
+  document.getElementById('ints').href='./interactive.html?grade=12&subject='+encodeURIComponent(s.n)+'&term=1';
   function render(){
     var L=(window.PAPERS_LIST||{})[12]||{};
     var subjName=Object.keys(L).filter(function(k){return k.indexOf(s.n.replace('رياضيات ',''))>=0})[0];
