@@ -704,3 +704,7 @@ window.PAPERS["g12-chemistry-moe-2526-s1-r2"] = {
   }
  ]
 };
+
+/* الفيزياء والكيمياء: معادلات من اليسار إلى اليمين كما في الكتاب والورقة الوزارية */
+try { var __P = window.PAPERS && window.PAPERS["g12-chemistry-moe-2526-s1-r2"]; if (__P) __P.mathDir = "ltr"; } catch (e) {}
+try { if (window.MEX_MATH && window.MEX_MATH.setRtl) window.MEX_MATH.setRtl(false); } catch (e) {}
