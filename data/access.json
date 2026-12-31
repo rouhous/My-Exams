@@ -18,6 +18,8 @@
   "/My-Exams/g12/math-adv/",
   "/My-Exams/g12/math-basic",
   "/My-Exams/g12/math-basic/",
+  "/My-Exams/g12/physics",
+  "/My-Exams/g12/physics/",
   "/My-Exams/math",
   "/My-Exams/math-adv",
   "/My-Exams/math-adv/",
@@ -43,6 +45,8 @@
   "/g12/math-adv/",
   "/g12/math-basic",
   "/g12/math-basic/",
+  "/g12/physics",
+  "/g12/physics/",
   "/grade",
   "/icons/",
   "/img/",
@@ -89,7 +93,8 @@
    "subjects": [
     "اللغة العربية",
     "التاريخ (العالم من حولي)",
-    "الأحياء"
+    "الأحياء",
+    "الفيزياء"
    ]
   }
  ],
