@@ -29,20 +29,10 @@ body{background:#f6faf9}
 .sm-u[open]>summary{border-bottom:1px solid #eef2f1;background:#f8fcfb}
 .sm-u>summary::after{content:'▾';font-size:14px;color:#7a8b8a;transition:transform .15s}
 .sm-u[open]>summary::after{transform:rotate(180deg)}
-details.sm-l{padding:0}
-details.sm-l>summary{list-style:none;cursor:pointer;padding:9px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:800;color:#0f4c55}
-details.sm-l>summary::-webkit-details-marker{display:none}
-details.sm-l>summary::after{content:'▾';color:#7a8b8a;transition:transform .15s}
-details.sm-l[open]>summary::after{transform:rotate(180deg)}
-details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-space:nowrap}
-.sm-l .sm-lbody{padding:0 12px 9px}
 .sm-l{padding:9px 12px;border-bottom:1px dashed #eef2f1;font-size:12.5px;line-height:1.75;color:#243b3e}
 .sm-l:last-child{border-bottom:0}
 .sm-l .h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-weight:800;color:#0f4c55;margin-bottom:3px}
 .sm-l .h small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-space:nowrap}
-.sm-l p{margin:0 0 4px}
-.sm-l ul{margin:0;padding-inline-start:16px}
-.sm-l li{margin:2px 0}
 .sm-l a.sm-go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;margin:10px 0 2px;padding:13px 16px;border-radius:14px;font-size:15px;font-weight:800;color:#fff;text-decoration:none;background:linear-gradient(180deg,#17807f,#0f5f60);border:1px solid #0c4f50;box-shadow:0 5px 0 #0a4344,0 8px 16px rgba(10,67,68,.28);transition:transform .08s ease,box-shadow .08s ease}.sm-l a.sm-go:active{transform:translateY(3px);box-shadow:0 2px 0 #0a4344,0 4px 10px rgba(10,67,68,.25)}.sm-l a.sm-go span.ar{font-size:17px;line-height:1}
 .sm-map{padding:12px;background:linear-gradient(180deg,#f4faf8,#fff);border-bottom:1px solid #eef2f1}
 .sm-map .ctr{margin:0 auto;max-width:280px;text-align:center;background:#0f4c55;color:#fff;border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px;line-height:1.6;box-shadow:0 4px 10px rgba(15,76,85,.25)}
@@ -120,12 +110,11 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
     var kl=mapKeys(s),keys=kl.map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
     return '<div class="br'+(keys?'':' t')+'"><b>'+esc(ui(s.t))+'</b>'+keys+'</div>';
   }).join('')+'</div></div>';
+  /* الشرح لا يُعاد هنا: الخريطة الذهنية أعلاه للفكرة العامة، وتحت كل عنوان درس زرّه مباشرة،
+     والشرح الكامل داخل صفحة الدرس نفسها حتى لا يتكرر النص على صفحتين. */
   rows.forEach(function(s,i){
-   var body='';
-   if(s.s)body='<p>'+esc(ui(s.s))+'</p>';
-   else if(s.b&&s.b.length)body='<ul>'+s.b.map(function(x){return '<li>'+esc(ui(x))+'</li>'}).join('')+'</ul>';
-   var go='<a class="sm-go" href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس والتدريب<span class="ar">›</span></a>';
-   h+='<details class="sm-l" name="sm-lesson-'+esc(String(u.u))+'"><summary><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></summary><div class="sm-lbody">'+body+go+'</div></details>';
+   var go='<a class="sm-go" href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس وتدرّب<span class="ar">›</span></a>';
+   h+='<div class="sm-l"><div class="h"><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></div>'+go+'</div>';
   });
   h+='</details>';
  });
@@ -146,19 +135,12 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  h+='</section>';
  h+='<p class="sm-note">'+(examOnly?'ملخصات بنود الاختبار من إعداد جاهز للتعليم، مبنية على تحليل الأوراق الوزارية السابقة، وكل درس يفتح على صفحته للتدريب.':'الملخصات مأخوذة من صفحات الكتاب المقرّر، وكل درس يفتح على صفحته للتدريب.')+'</p>';
  app.innerHTML=h;
- /* أكورديون أحادي الفتح: فتح وحدة يقفل البقية (ودروسها)، وفتح درس يقفل دروس الوحدة الأخرى.
+ /* أكورديون أحادي الفتح: فتح وحدة يقفل البقية.
     name على details يكفي في المتصفحات الحديثة، وهذا احتياط لغيرها. */
  var bands=app.querySelectorAll('details.sm-u');
  bands.forEach(function(b){b.addEventListener('toggle',function(){
-  if(!b.open){b.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});return;}
-  bands.forEach(function(o){if(o!==b){o.open=false;o.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});}});
+  if(b.open)bands.forEach(function(o){if(o!==b)o.open=false});
  });});
- bands.forEach(function(b){
-  var ls=b.querySelectorAll('details.sm-l');
-  ls.forEach(function(l){l.addEventListener('toggle',function(){
-   if(l.open)ls.forEach(function(o){if(o!==l&&o.open)o.open=false});
-  });});
- });
  document.title='ملخصات '+n+' | جاهز للاختبارات';
 })();
 </script>
