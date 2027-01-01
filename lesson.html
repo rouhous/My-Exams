@@ -45,6 +45,13 @@
 .zb li{position:relative;padding:8px 20px 8px 0;line-height:1.95;font-size:.96em;color:#243b3e;border-bottom:1px dashed #eef2f1;white-space:pre-line}
 .zb li:last-child{border-bottom:0}
 .zb li:before{content:"\2022";position:absolute;right:2px;top:8px;color:#c9a227;font-size:1.15em}
+details.zd{border-bottom:1px dashed #eef2f1;padding:2px 0}
+details.zd>summary{list-style:none;cursor:pointer;padding:8px 20px 8px 0;position:relative;font-weight:700;color:#0f4c55;line-height:1.8;font-size:.96em}
+details.zd>summary::-webkit-details-marker{display:none}
+details.zd>summary:before{content:"\2022";position:absolute;right:2px;top:8px;color:#c9a227;font-size:1.15em}
+details.zd>summary:after{content:'▾';float:left;color:#7a8b8a}
+details.zd[open]>summary:after{transform:rotate(180deg)}
+details.zd .zd-body{padding:0 20px 10px;line-height:1.95;font-size:.96em;color:#243b3e;white-space:pre-line}
 .kwrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .kwrow b{font-size:.82em;color:#1f7a80;width:100%;margin-bottom:2px}
 .kw{background:#eef7f6;color:#0f4c55;border:1px solid #d6e8e6;border-radius:999px;padding:3px 10px;font-size:.82em}
@@ -127,7 +134,21 @@ if(g===5||hasLessonBody){
  h+=tlHtml(les.tl);
  h+=figHtml(les.fig);
  if(les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
- h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
+ /* تجربة «هذا وطني»: رؤوس النقاط أولًا لمراجعة خفيفة، والشرح المفصّل قابل للفتح عند الحاجة */
+ var LIGHT=(g===12&&n.indexOf('الدراسات الاجتماعية')===0);
+ if(LIGHT&&(les.b||[]).length){
+  h+='<p class="hint">مراجعة خفيفة: رؤوس النقاط أولًا، واضغط أي نقطة لفتح شرحها المفصّل.</p>';
+  h+=(les.b||[]).map(function(x){
+   var t=String(x).trim(),head=t;
+   var ci=t.search(/[:：]/);
+   if(ci>2&&ci<=70)head=t.slice(0,ci);
+   else{var parts=t.split('،');if(parts[0].length<=70&&parts.length>1)head=parts[0];else head=t.split(/\s+/).slice(0,7).join(' ')+'…';}
+   if(head.length>=t.length-2)return '<ul class="zb"><li>'+esc(t)+'</li></ul>';
+   return '<details class="zd"><summary>'+esc(head)+'</summary><div class="zd-body">'+esc(t)+'</div></details>';
+  }).join('');
+ }else{
+  h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
+ }
  h+=mapHtml(les.map);
  if(les.key&&les.key.length){h+='<div class="kwrow"><b>كلمات للحفظ</b>'+les.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>'}
  h+='</div>';
