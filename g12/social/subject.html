@@ -10,7 +10,7 @@
 (function () {
   var q = new URLSearchParams(location.search);
   if (!q.get('grade')) q.set('grade', '12');
-  if (!q.get('subject')) q.set('subject', 'social');
+  if (!q.get('subject')) q.set('subject', 'الدراسات الاجتماعية (هذا وطني)');
   if (!q.get('term')) q.set('term', '1');
   location.replace('../../subject.html?' + q.toString() + location.hash);
 })();
