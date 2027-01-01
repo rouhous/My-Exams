@@ -130,6 +130,7 @@
  function verifiedExtra(src){
   var value=String(src||'').trim();
   if(!/\.(?:webp|png|jpe?g|svg)(?:[?#].*)?$/i.test(value))return '';
+  if(/^assets\//.test(value))return './'+value;
   var name=value.split(/[?#]/)[0].split('/').pop();
   /* Remote illustrations are accepted only when an identical local asset is verified. */
   return EXTRA_ASSETS[name]?'./shared/ill/'+name:'';
