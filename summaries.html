@@ -94,9 +94,9 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  if(!units.length){h+='<div class="sm-empty">لم تُنشر وحدات هذه المادة بعد.</div>';}
  units.forEach(function(u,ui2){
   var rows=(u.sum&&u.sum.length)?u.sum:((u.lessons||[]).map(function(l){return {t:l[0],p:l[1]}}));
-  h+='<details class="sm-u"'+(examOnly?' name="sm-band"':(ui2===0?' open':''))+'><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
-  if(examOnly){
-   /* خريطة ذهنية في بداية البند: الفكرة العامة سريعًا قبل الدروس المفصلة */
+  h+='<details class="sm-u" name="sm-band"><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
+  {
+   /* خريطة ذهنية في بداية كل وحدة/بند: الفكرة العامة سريعًا قبل الدروس، في كل المواد */
    h+='<div class="sm-map"><div class="ctr">'+esc(ui(u.t||''))+'</div>';
    if(u.gs)h+='<p class="gs">'+esc(ui(u.gs))+'</p>';
    h+='<div class="brs">'+rows.map(function(s){
@@ -105,12 +105,10 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
    }).join('')+'</div></div>';
   }
   rows.forEach(function(s,i){
-   var body='';
-   if(s.s)body='<p>'+esc(ui(s.s))+'</p>';
-   else if(s.b&&s.b.length)body='<ul>'+s.b.map(function(x){return '<li>'+esc(ui(x))+'</li>'}).join('')+'</ul>';
-   var go='<a class="sm-go" href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس والتدريب<span class="ar">›</span></a>';
-   if(examOnly){h+='<details class="sm-l" name="sm-lesson-'+esc(String(u.u))+'"><summary><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></summary><div class="sm-lbody">'+body+go+'</div></details>';}
-   else{h+='<div class="sm-l"><div class="h"><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></div>'+body+go+'</div>';}
+   /* لا شرح في صفحة الملخصات: الخريطة الذهنية ثم عنوان الدرس وتحته مباشرة زر التدريب.
+      الشرح الكامل يبقى داخل صفحة الدرس نفسها. */
+   var go='<a class="sm-go" href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس وتدرّب<span class="ar">›</span></a>';
+   h+='<div class="sm-l"><div class="h"><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></div>'+go+'</div>';
   });
   h+='</details>';
  });
@@ -131,20 +129,14 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  h+='</section>';
  h+='<p class="sm-note">'+(examOnly?'ملخصات بنود الاختبار من إعداد جاهز للتعليم، مبنية على تحليل الأوراق الوزارية السابقة، وكل درس يفتح على صفحته للتدريب.':'الملخصات مأخوذة من صفحات الكتاب المقرّر، وكل درس يفتح على صفحته للتدريب.')+'</p>';
  app.innerHTML=h;
- if(examOnly){
-  /* أكورديون أحادي الفتح: فتح بند يقفل البقية (ودروسه)، وفتح درس يقفل دروس البند الأخرى.
+ {
+  /* أكورديون أحادي الفتح في كل المواد: كل الوحدات مغلقة، وفتح وحدة يقفل البقية.
      name على details يكفي في المتصفحات الحديثة، وهذا احتياط لغيرها. */
   var bands=app.querySelectorAll('details.sm-u');
   bands.forEach(function(b){b.addEventListener('toggle',function(){
-   if(!b.open){b.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});return;}
-   bands.forEach(function(o){if(o!==b){o.open=false;o.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});}});
+   if(!b.open)return;
+   bands.forEach(function(o){if(o!==b)o.open=false;});
   });});
-  app.querySelectorAll('details.sm-u').forEach(function(b){
-   var ls=b.querySelectorAll('details.sm-l');
-   ls.forEach(function(l){l.addEventListener('toggle',function(){
-    if(l.open)ls.forEach(function(o){if(o!==l&&o.open)o.open=false});
-   });});
-  });
  }
  document.title='ملخصات '+n+' | جاهز للاختبارات';
 })();
