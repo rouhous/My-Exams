@@ -52,6 +52,8 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
 .sm-map .br{position:relative;background:#fff;border:1.5px solid #cfe3de;border-radius:12px;padding:8px 10px}
 .sm-map .br::before{content:'';position:absolute;top:-14px;right:50%;width:2px;height:14px;background:#b9d4cf}
 .sm-map .br b{display:block;font-size:12px;color:#0f4c55;line-height:1.6;margin-bottom:5px}
+.sm-map .br.t{padding:6px 10px}
+.sm-map .br.t b{margin-bottom:0}
 .sm-map .br .k{display:inline-block;background:#eef6f5;border:1px solid #d7e8e4;color:#14555c;border-radius:999px;padding:1px 8px;margin:0 0 4px 4px;font-size:10.5px;line-height:1.7}
 @media(max-width:420px){.sm-map .brs{grid-template-columns:1fr}}
 .sm-files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px}
@@ -87,30 +89,43 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
     بياناتها باقية في الملفات فلا تنكسر روابط الدروس المباشرة. */
  var examOnly=(g==='12'&&n==='اللغة العربية'&&term==='1');
  if(examOnly){var ord={12:0,15:1,14:2,13:3};units=units.filter(function(u){return u.u>=12&&u.u<=15}).sort(function(a,b){return ord[a.u]-ord[b.u]});}
+ /* فروع الخريطة الذهنية: كلمات الدرس المفتاحية، فإن غابت فُخذت من نقاط الدرس نفسه،
+    فلا يخرج فرع فارغ ما دام للدرس عنوان أو نقاط. */
+ var mapKeys=function(s){
+  var k=(s.key||[]).filter(function(x){return x&&String(x).trim()}).slice(0,4);
+  if(k.length)return k;
+  var pts=(s.b&&s.b.length)?s.b:((s.s)?[s.s]:[]),out=[];
+  for(var i=0;i<pts.length&&out.length<2;i++){
+   var t=String(pts[i]||'').split(/[.،؛:!؟]/)[0].replace(/\s+/g,' ').trim();
+   if(!t)continue;
+   var w=t.split(' ');
+   if(w.length>4)t=w.slice(0,4).join(' ')+'…';
+   out.push(t);
+  }
+  return out;
+ };
  var h='<h1 class="lp-h1">ملخصات المادة — '+esc(n)+'</h1>';
  /* ١) ملخصات جاهز: الوحدة ← دروسها ← ملخص كل درس */
- if(g==='12'&&n==='اللغة العربية'&&term==='1'){h+='<p class="sm-note" style="background:#fff8e8;border:1px solid #f0dca8;border-radius:12px;padding:10px 12px;color:#4a3a10"><b>توزيع درجات الاختبار الوزاري (70 درجة):</b> النحو والصرف 25، الأدب والنصوص 20، المطالعة 13، البلاغة 12. لذلك أعدنا بناء هذه الصفحة على بنود الاختبار الأربعة فقط، بترتيب درجاتها: النحو والصرف، ثم الأدب والنصوص، ثم مهارات المطالعة، ثم البلاغة. كل درس شرح مفصّل وأمثلة محلولة وأسئلة وزارية سابقة وأفخاخ واختبار سريع. وحدات الكتاب القديمة دُمج مفيدها هنا وحُذفت من القائمة حتى لا تشتّت المراجعة، والتعبير لا قسم له في أوراق الفصل الأول.</p>';}
+ if(examOnly){h+='<p class="sm-note" style="background:#fff8e8;border:1px solid #f0dca8;border-radius:12px;padding:10px 12px;color:#4a3a10"><b>توزيع درجات الاختبار الوزاري (70 درجة):</b> النحو والصرف 25، الأدب والنصوص 20، المطالعة 13، البلاغة 12. لذلك أعدنا بناء هذه الصفحة على بنود الاختبار الأربعة فقط، بترتيب درجاتها: النحو والصرف، ثم الأدب والنصوص، ثم مهارات المطالعة، ثم البلاغة. كل درس شرح مفصّل وأمثلة محلولة وأسئلة وزارية سابقة وأفخاخ واختبار سريع. وحدات الكتاب القديمة دُمج مفيدها هنا وحُذفت من القائمة حتى لا تشتّت المراجعة، والتعبير لا قسم له في أوراق الفصل الأول.</p>';}
  h+='<section class="sm-card"><h2><span>'+(examOnly?'ملخصات جاهز — بنود الاختبار':'ملخصات جاهز — الوحدات والدروس')+'</span><small>'+ar(units.length)+(examOnly?' بنود':' وحدة')+'</small></h2>';
  if(!units.length){h+='<div class="sm-empty">لم تُنشر وحدات هذه المادة بعد.</div>';}
- units.forEach(function(u,ui2){
+ units.forEach(function(u){
   var rows=(u.sum&&u.sum.length)?u.sum:((u.lessons||[]).map(function(l){return {t:l[0],p:l[1]}}));
-  h+='<details class="sm-u"'+(examOnly?' name="sm-band"':(ui2===0?' open':''))+'><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
-  if(examOnly){
-   /* خريطة ذهنية في بداية البند: الفكرة العامة سريعًا قبل الدروس المفصلة */
-   h+='<div class="sm-map"><div class="ctr">'+esc(ui(u.t||''))+'</div>';
-   if(u.gs)h+='<p class="gs">'+esc(ui(u.gs))+'</p>';
-   h+='<div class="brs">'+rows.map(function(s){
-     var keys=(s.key||[]).slice(0,4).map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
-     return '<div class="br"><b>'+esc(ui(s.t))+'</b>'+keys+'</div>';
-   }).join('')+'</div></div>';
-  }
+  /* كل الوحدات مغلقة حتى يضغط الطالب؛ وفتح وحدة يقفل البقية */
+  h+='<details class="sm-u" name="sm-band"><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
+  /* خريطة ذهنية في بداية الوحدة: الفكرة العامة سريعًا قبل الدروس المفصلة */
+  h+='<div class="sm-map"><div class="ctr">'+esc(ui(u.t||''))+'</div>';
+  if(u.gs)h+='<p class="gs">'+esc(ui(u.gs))+'</p>';
+  h+='<div class="brs">'+rows.map(function(s){
+    var kl=mapKeys(s),keys=kl.map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
+    return '<div class="br'+(keys?'':' t')+'"><b>'+esc(ui(s.t))+'</b>'+keys+'</div>';
+  }).join('')+'</div></div>';
   rows.forEach(function(s,i){
    var body='';
    if(s.s)body='<p>'+esc(ui(s.s))+'</p>';
    else if(s.b&&s.b.length)body='<ul>'+s.b.map(function(x){return '<li>'+esc(ui(x))+'</li>'}).join('')+'</ul>';
    var go='<a class="sm-go" href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس والتدريب<span class="ar">›</span></a>';
-   if(examOnly){h+='<details class="sm-l" name="sm-lesson-'+esc(String(u.u))+'"><summary><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></summary><div class="sm-lbody">'+body+go+'</div></details>';}
-   else{h+='<div class="sm-l"><div class="h"><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></div>'+body+go+'</div>';}
+   h+='<details class="sm-l" name="sm-lesson-'+esc(String(u.u))+'"><summary><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></summary><div class="sm-lbody">'+body+go+'</div></details>';
   });
   h+='</details>';
  });
@@ -122,30 +137,28 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
   h+='<div class="sm-files">'+rf.map(function(f){
     var name=f.f.split('/').pop();
     var href=/^https?:/.test(f.f)?f.f:'./'+f.f;
-    var thumb=f.thumb?(/^https?:/i.test(f.thumb)?f.thumb:'./'+f.thumb):(/^https?:/.test(f.f)?'':('./shared/revfiles/_thumb/'+name.replace(/\.pdf$/,'.webp')));
+    var thumb=f.thumb?'./'+f.thumb:'./shared/revfiles/_thumb/'+name.replace(/\.pdf$/,'.webp');
     return '<a class="sm-f" href="'+esc(href)+'" target="_blank" rel="noopener">'
       +'<img src="'+esc(thumb)+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'
-      +'<b>'+esc(f.t)+'</b><small>'+esc(f.s?f.s+' · PDF':'PDF')+'</small></a>';
+      +'<b>'+esc(f.t)+'</b><small>'+esc(f.s||'')+' · PDF</small></a>';
   }).join('')+'</div>';
  }else{h+='<div class="sm-empty">لا توجد ملفات عامة لهذه المادة بعد.</div>';}
  h+='</section>';
  h+='<p class="sm-note">'+(examOnly?'ملخصات بنود الاختبار من إعداد جاهز للتعليم، مبنية على تحليل الأوراق الوزارية السابقة، وكل درس يفتح على صفحته للتدريب.':'الملخصات مأخوذة من صفحات الكتاب المقرّر، وكل درس يفتح على صفحته للتدريب.')+'</p>';
  app.innerHTML=h;
- if(examOnly){
-  /* أكورديون أحادي الفتح: فتح بند يقفل البقية (ودروسه)، وفتح درس يقفل دروس البند الأخرى.
-     name على details يكفي في المتصفحات الحديثة، وهذا احتياط لغيرها. */
-  var bands=app.querySelectorAll('details.sm-u');
-  bands.forEach(function(b){b.addEventListener('toggle',function(){
-   if(!b.open){b.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});return;}
-   bands.forEach(function(o){if(o!==b){o.open=false;o.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});}});
+ /* أكورديون أحادي الفتح: فتح وحدة يقفل البقية (ودروسها)، وفتح درس يقفل دروس الوحدة الأخرى.
+    name على details يكفي في المتصفحات الحديثة، وهذا احتياط لغيرها. */
+ var bands=app.querySelectorAll('details.sm-u');
+ bands.forEach(function(b){b.addEventListener('toggle',function(){
+  if(!b.open){b.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});return;}
+  bands.forEach(function(o){if(o!==b){o.open=false;o.querySelectorAll('details.sm-l').forEach(function(l){l.open=false});}});
+ });});
+ bands.forEach(function(b){
+  var ls=b.querySelectorAll('details.sm-l');
+  ls.forEach(function(l){l.addEventListener('toggle',function(){
+   if(l.open)ls.forEach(function(o){if(o!==l&&o.open)o.open=false});
   });});
-  app.querySelectorAll('details.sm-u').forEach(function(b){
-   var ls=b.querySelectorAll('details.sm-l');
-   ls.forEach(function(l){l.addEventListener('toggle',function(){
-    if(l.open)ls.forEach(function(o){if(o!==l&&o.open)o.open=false});
-   });});
-  });
- }
+ });
  document.title='ملخصات '+n+' | جاهز للاختبارات';
 })();
 </script>
