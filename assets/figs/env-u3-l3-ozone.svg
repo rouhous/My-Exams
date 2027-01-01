@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="ozone layer and CFCs">
+<rect width="640" height="420" fill="#ffffff"/>
+<defs>
+<marker id="ar3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f9a825"/></marker>
+<marker id="ar4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+</defs>
+<rect x="0" y="280" width="640" height="80" fill="#e3f2fd"/>
+<rect x="0" y="120" width="640" height="160" fill="#e8eaf6"/>
+<rect x="0" y="180" width="640" height="36" fill="#64b5f6" opacity="0.55"/>
+<g fill="#1565c0">
+<circle cx="60" cy="198" r="4"/><circle cx="130" cy="198" r="4"/><circle cx="200" cy="198" r="4"/><circle cx="270" cy="198" r="4"/><circle cx="340" cy="198" r="4"/><circle cx="410" cy="198" r="4"/><circle cx="480" cy="198" r="4"/><circle cx="550" cy="198" r="4"/><circle cx="610" cy="198" r="4"/>
+</g>
+<rect x="0" y="360" width="640" height="60" fill="#d7ccc8"/>
+<path d="M0,360 L640,360" stroke="#7cb342" stroke-width="5"/>
+<g stroke="#f9a825" stroke-width="4" fill="none" marker-end="url(#ar3)">
+<path d="M90,20 L230,352"/>
+<path d="M170,20 L310,352"/>
+<path d="M250,20 L390,352"/>
+</g>
+<path d="M545,348 L545,232" stroke="#616161" stroke-width="5" fill="none" marker-end="url(#ar4)"/>
+<g fill="#bdbdbd" stroke="#616161" stroke-width="2">
+<rect x="524" y="352" width="20" height="16" rx="3"/><rect x="552" y="352" width="20" height="16" rx="3"/>
+</g>
+<g stroke="#c62828" stroke-width="3" fill="none" marker-end="url(#ar4)">
+<path d="M600,200 a34,34 0 1 1 -20,-30" stroke="#c62828"/>
+</g>
+<circle cx="580" cy="215" r="6" fill="#c62828"/>
+</svg>
