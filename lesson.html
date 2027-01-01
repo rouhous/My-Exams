@@ -20,6 +20,27 @@
 .lz .hint{color:#666;font-size:.9em;margin:0 0 10px;line-height:1.8;white-space:pre-line}
 .lesson-summary-figure{margin:12px auto 14px;max-width:100%;text-align:center}
 .lesson-summary-figure img{display:block;width:100%;height:auto;max-height:55vh;object-fit:contain;border-radius:10px;background:#fff}
+.ltl{margin:14px 0;padding:12px 14px 4px;border-radius:14px;background:linear-gradient(160deg,#fffaf0,#f4e7cc);box-shadow:0 1px 0 #e6d6b6,0 8px 18px rgba(0,0,0,.06)}
+.ltl .h{font-weight:700;font-size:.95rem;color:#7a5a20;margin-bottom:10px}
+.ltl ul{list-style:none;margin:0;padding:0}
+.ltl li{position:relative;padding:0 0 12px 0}
+.ltl li:before{content:'';position:absolute;right:9px;top:12px;bottom:-2px;width:3px;border-radius:3px;background:linear-gradient(#c98b2b,#2f7d5b)}
+.ltl li:last-child:before{display:none}
+.ltl .yr{position:absolute;right:-4px;top:0;min-width:62px;text-align:center;font-weight:800;font-size:.78rem;color:#fff;background:linear-gradient(#d59a35,#a86f1c);border-radius:999px;padding:3px 8px;box-shadow:0 2px 6px rgba(0,0,0,.18);z-index:2}
+.ltl .tx{display:block;padding-right:80px;font-size:.94rem;line-height:1.6;color:#2c3b45}
+.ltl .tx .d{color:#5c6b74;font-size:.88rem}
+.lmap{margin:14px 0;border-radius:14px;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,.09);background:#bfe0f2}
+.lmap .wrap{position:relative;line-height:0}
+.lmap img{display:block;width:100%;height:auto}
+.lmap .pin{position:absolute;width:0;height:0;line-height:1.2}
+.lmap .pin i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#d13b2e;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.lmap .pin b{position:absolute;background:rgba(255,255,255,.96);color:#22343f;font-size:.72rem;padding:1px 6px;border-radius:6px;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.28)}
+.lmap .pin.bottom b{top:10px;left:50%;transform:translateX(-50%)}
+.lmap .pin.top b{bottom:10px;left:50%;transform:translateX(-50%)}
+.lmap .pin.right b{left:11px;top:-9px}
+.lmap .pin.left b{right:11px;top:-9px}
+.lmap .cap{padding:6px 10px;font-size:.72rem;color:#42545f;background:#eef6fb;line-height:1.5}
+
 .zb{list-style:none;margin:0;padding:0}
 .zb li{position:relative;padding:8px 20px 8px 0;line-height:1.95;font-size:.96em;color:#243b3e;border-bottom:1px dashed #eef2f1;white-space:pre-line}
 .zb li:last-child{border-bottom:0}
@@ -63,12 +84,14 @@
 <main class="om-content"><div class="c" style="padding:0"><div id="app"></div></div></main>
 <div class="ad-end" data-ad-end></div>
 <footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
-<script data-zsubj="1" src="./shared/zunits.js?v=f16938b4"></script>
+<script data-zsubj="1" src="./shared/zunits.js?v=20270101b"></script>
 <script src="./shared/journey-results.js?v=b722ee5c"></script>
 <script src="./shared/learn-path.js?v=84c1b01f"></script>
 <script>
 function Q(k){return new URLSearchParams(location.search).get(k)||''}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function tlHtml(tl){if(!tl||!tl.length)return '';return '<div class="ltl"><div class="h">خط زمني للعصور</div><ul>'+tl.map(function(x){return '<li><span class="yr">'+esc(x.y)+'</span><span class="tx"><b>'+esc(x.t)+'</b>'+(x.d?'<br><span class="d">'+esc(x.d)+'</span>':'')+'</span></li>'}).join('')+'</ul></div>'}
+function mapHtml(m){if(!m||!m.src)return '';var pins=(m.pins||[]).map(function(p){return '<span class="pin '+(p.pos||'bottom')+'" style="left:'+p.x+'%;top:'+p.y+'%"><i></i><b>'+esc(p.t)+'</b></span>'}).join('');return '<div class="lmap"><div class="wrap"><img src="'+esc(m.src)+'" alt="خريطة سلطنة عُمان" loading="lazy">'+pins+'</div>'+(m.cap?'<div class="cap">'+esc(m.cap)+'</div>':'')+'</div>'}
 var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
 var g=+Q('grade'),n=Q('subject'),u=+Q('unit')||1,li=+Q('l')||0;
 var term=Q('term')==='2'?'2':'1';
@@ -100,8 +123,10 @@ var hasLessonBody=!!(les.s||(les.b||[]).length||(les.key||[]).length||les.cm||(l
 if(g===5||hasLessonBody){
  h+='<div class="lz"><h3>📘 ملخص الدرس</h3>';
  if(les.s)h+='<p class="hint">'+esc(les.s)+'</p>';
+ h+=tlHtml(les.tl);
  if(les.im)h+='<div class="lesson-summary-figure"><img src="'+esc(les.im)+'" alt="رسم توضيحي للدرس" loading="lazy">'+(les.fc?'<div class="lesson-summary-caption">'+esc(les.fc)+'</div>':'')+'</div>';
  h+='<ul class="zb">'+((les.b||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join(''))+'</ul>';
+ h+=mapHtml(les.map);
  if(les.key&&les.key.length){h+='<div class="kwrow"><b>كلمات للحفظ</b>'+les.key.map(function(x){return '<span class="kw">'+esc(x)+'</span>'}).join('')+'</div>'}
  h+='</div>';
 }
