@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" font-family="sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"/></marker></defs>
+<rect width="640" height="460" fill="#ffffff"/>
+<line x1="320" y1="230" x2="149.2" y2="108.0" stroke="#8a8f98" stroke-width="3" marker-end="url(#a)"/>
+<line x1="320" y1="230" x2="490.8" y2="108.0" stroke="#8a8f98" stroke-width="3" marker-end="url(#a)"/>
+<line x1="320" y1="230" x2="168.8" y2="302.0" stroke="#8a8f98" stroke-width="3" marker-end="url(#a)"/>
+<line x1="320" y1="230" x2="471.2" y2="302.0" stroke="#8a8f98" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="320" cy="230" r="56" fill="#1f7a4d"/>
+<rect x="20" y="52" width="180" height="56" rx="14" fill="#e3f0fb" stroke="#2c6fb0" stroke-width="3"/>
+<rect x="440" y="52" width="180" height="56" rx="14" fill="#e6f4ec" stroke="#1f7a4d" stroke-width="3"/>
+<rect x="20" y="302" width="180" height="56" rx="14" fill="#fdf3e0" stroke="#b07a17" stroke-width="3"/>
+<rect x="440" y="302" width="180" height="56" rx="14" fill="#eef0fb" stroke="#4a4fa3" stroke-width="3"/>
+</svg>
