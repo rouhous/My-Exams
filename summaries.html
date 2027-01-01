@@ -137,10 +137,10 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
   h+='<div class="sm-files">'+rf.map(function(f){
     var name=f.f.split('/').pop();
     var href=/^https?:/.test(f.f)?f.f:'./'+f.f;
-    var thumb=f.thumb?'./'+f.thumb:'./shared/revfiles/_thumb/'+name.replace(/\.pdf$/,'.webp');
+    var thumb=f.thumb?(/^https?:/i.test(f.thumb)?f.thumb:'./'+f.thumb):(/^https?:/.test(f.f)?'':('./shared/revfiles/_thumb/'+name.replace(/\.pdf$/,'.webp')));
     return '<a class="sm-f" href="'+esc(href)+'" target="_blank" rel="noopener">'
       +'<img src="'+esc(thumb)+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'
-      +'<b>'+esc(f.t)+'</b><small>'+esc(f.s||'')+' · PDF</small></a>';
+      +'<b>'+esc(f.t)+'</b><small>'+esc(f.s?f.s+' · PDF':'PDF')+'</small></a>';
   }).join('')+'</div>';
  }else{h+='<div class="sm-empty">لا توجد ملفات عامة لهذه المادة بعد.</div>';}
  h+='</section>';
