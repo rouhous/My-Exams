@@ -33,7 +33,7 @@ var esc=LP.esc,ar=LP.ar,subs=LP.subjectsOf(g),total=0,left=subs.length,gradeFive
 document.title=(gradeFive?'اختبارات ':'اختبارات ')+LP.termName(t)+' | جاهز للاختبارات';
 var o='<div class="lp-crumb"><a href="./index.html">الرئيسية</a><i>›</i><a href="./grade.html?grade='+g+'">'+esc(LP.GN[g])+'</a><i>›</i><a href="./term.html?grade='+g+'&term='+t+'">'+LP.termName(t)+'</a><i>›</i>'+(gradeFive?'اختبارات الفصل':'اختبارات الفصل')+'</div>';
 o+='<h1 class="lp-h1">'+(gradeFive?'اختبارات ':'اختبارات ')+LP.termName(t)+(gradeFive?'':' الوزارية')+'</h1>';
-o+='<p class="lp-sub" id="lpsub">'+(gradeFive?'اختبارات قصيرة للوحدات، وتجريبية شاملة، مع نموذج الإجابة':'اختبارات قصيرة للوحدات، وتجريبية شاملة، مع نموذج الإجابة')+'</p>';
+o+='<p class="lp-sub" id="lpsub">'+(gradeFive?'اختبارات قصيرة للوحدات، مع نموذج الإجابة':'اختبارات قصيرة للوحدات، مع نموذج الإجابة')+'</p>';
 o+='<div id="lpsecs"></div>';
 o+='<div class="lp-empty" id="lpnone" hidden>'+(gradeFive?'لا توجد اختبارات منشورة لهذا الفصل بعد. ستظهر هنا فور نشرها.':'لا توجد اختبارات منشورة لهذا الفصل بعد. ستظهر هنا فور نشرها.')+'</div>';
 o+='<p class="lp-note">'+(gradeFive?'الاختبار يُحل على الشاشة أو يُطبع. الأسئلة نفسها موجودة في التدريب، والاختبار شكل الامتحان.':'الاختبار تُحل على الشاشة أو تُطبع. الأسئلة نفسها موجودة في التدريب، والاختبار شكل الامتحان.')+'</p>';
