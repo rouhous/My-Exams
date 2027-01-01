@@ -95,18 +95,12 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  units.forEach(function(u,ui2){
   var rows=(u.sum&&u.sum.length)?u.sum:((u.lessons||[]).map(function(l){return {t:l[0],p:l[1]}}));
   h+='<details class="sm-u" name="sm-band"><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
-  {
-   /* خريطة ذهنية في بداية كل وحدة/بند: الفكرة العامة سريعًا قبل الدروس، في كل المواد */
-   h+='<div class="sm-map"><div class="ctr">'+esc(ui(u.t||''))+'</div>';
-   if(u.gs)h+='<p class="gs">'+esc(ui(u.gs))+'</p>';
-   h+='<div class="brs">'+rows.map(function(s){
-     var keys=(s.key||[]).slice(0,4).map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
-     return '<div class="br"><b>'+esc(ui(s.t))+'</b>'+keys+'</div>';
-   }).join('')+'</div></div>';
-  }
+  if(u.gs)h+='<p class="gs" style="padding:10px 12px 0;margin:0;text-align:center;font-size:12px;line-height:1.8;color:#41585b">'+esc(ui(u.gs))+'</p>';
   rows.forEach(function(s,i){
-   /* لا شرح في صفحة الملخصات: الخريطة الذهنية ثم عنوان الدرس وتحته مباشرة زر التدريب.
-      الشرح الكامل يبقى داخل صفحة الدرس نفسها. */
+   /* كل درس على حدة: بطاقة خريطته الذهنية، يتبعها مباشرة عنوانه وزر التدريب.
+      لا شرح في صفحة الملخصات؛ الشرح الكامل داخل صفحة الدرس. */
+   var keys=(s.key||[]).slice(0,6).map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
+   h+='<div class="sm-map"><div class="ctr">'+esc(ui(s.t))+'</div>'+(keys?'<div class="brs"><div class="br">'+keys+'</div></div>':'')+'</div>';
    var go='<a class="sm-go" href="./lesson.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(n)+'&unit='+encodeURIComponent(u.u)+'&l='+i+(term==='2'?'&term=2':'')+'">افتح الدرس وتدرّب<span class="ar">›</span></a>';
    h+='<div class="sm-l"><div class="h"><span>'+esc(ui(s.t))+'</span><small>'+(s.p?'ص '+ar(s.p):'')+'</small></div>'+go+'</div>';
   });
