@@ -49,8 +49,8 @@ var ZUNITS = {};
       if (pick && pick.length) {
         var hh = '', bb = '';
         for (var q = 0; q < pick.length; q++) {
-          hh += '<link rel="preload" as="script" href="' + base + 'zunits/' + pick[q] + '.js?v=20270102a">';
-          bb += '<script src="' + base + 'zunits/' + pick[q] + '.js?v=20270102a"><\/script>';
+          hh += '<link rel="preload" as="script" href="' + base + 'zunits/' + pick[q] + '.js?v=20270102b">';
+          bb += '<script src="' + base + 'zunits/' + pick[q] + '.js?v=20270102b"><\/script>';
         }
         document.write(hh + bb);
         return;
@@ -66,8 +66,8 @@ var ZUNITS = {};
   if (!list.length) list = files;
   var head = "", body = "";
   for (var j = 0; j < list.length; j++) {
-    head += '<link rel="preload" as="script" href="' + base + "zunits/" + list[j] + '.js?v=20270102a">';
-    body += '<script src="' + base + "zunits/" + list[j] + '.js?v=20270102a"><\/script>';
+    head += '<link rel="preload" as="script" href="' + base + "zunits/" + list[j] + '.js?v=20270102b">';
+    body += '<script src="' + base + "zunits/" + list[j] + '.js?v=20270102b"><\/script>';
   }
   if (document.readyState === 'loading') {
     document.write(head + body);
@@ -78,7 +78,7 @@ var ZUNITS = {};
     (function next() {
       if (i >= list.length) { try { window.dispatchEvent(new Event('zunits-ready')); } catch (e) {} return; }
       var el = document.createElement('script');
-      el.src = base + 'zunits/' + list[i++] + '.js?v=20270102a';
+      el.src = base + 'zunits/' + list[i++] + '.js?v=20270102b';
       el.async = false;
       el.onload = el.onerror = next;
       document.head.appendChild(el);
