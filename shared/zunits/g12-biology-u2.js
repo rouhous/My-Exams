@@ -5,3 +5,5 @@
 })();
 })();
 })();
+/* FIGPATCH: 3D lesson figures, appended overrides */
+(function(){var Z=(typeof ZUNITS!=="undefined")?ZUNITS["12"]:null;if(!Z)return;var S=Z["الأحياء"];if(!S||!S.units)return;var U=S.units.filter(function(x){return x.u===2})[0];if(!U||!U.sum)return;U.sum[0].im="assets/img/bio-u2-l1-meiosis-3d.jpg";U.sum[0].fc="الشكل ١-٢ (ب): الانقسام المنصف: خلية ثنائية الكروموسومات تنتج أربع خلايا أحادية العدد الكروموسومي.";U.sum[1].im="assets/img/bio-u2-l2-crossing-3d.jpg";U.sum[1].fc="الشكل ٢-٢ (ب): العبور بين كروموسومين متماثلين: تبادل قطع بين الكروماتيدات يزيد التباين الجيني.";U.sum[2].fig={"src": "assets/img/bio-u2-l3-punnett-3d.jpg", "cap": "الشكل ٣-٢: تزاوج نباتي بازلاء، أرجواني × أبيض، وشبكة التزاوج تُبيّن طرز النسل."};})();

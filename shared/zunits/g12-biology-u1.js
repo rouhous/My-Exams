@@ -10,3 +10,5 @@ S.units[0].sum[0].fig={"src":"assets/img/bio-u1-l1-dna-3d.jpg","cap":"الشكل
 // رسم توضيحي بالكود (أمر المستخدم ١ يناير)
 (function(){var U=S.units.filter(function(x){return x.u===1})[0];U.sum[2].fig={"src":"assets/img/bio-u1-l3-code-3d.jpg","cap":"الشكل ٣-١: الريبوسوم يقرأ شريط mRNA، وجزيء tRNA يحمل الحمض الأميني المطابق للكودون.","fig":{"src":"assets/img/bio-u1-l3-code-3d.jpg","cap":"الشكل ٣-١: الريبوسوم يقرأ شريط mRNA، وجزيء tRNA يحمل الحمض الأميني المطابق للكودون."}};})();
 })();
+/* FIGPATCH: 3D lesson figures, appended overrides */
+(function(){var Z=(typeof ZUNITS!=="undefined")?ZUNITS["12"]:null;if(!Z)return;var S=Z["الأحياء"];if(!S||!S.units)return;var U=S.units.filter(function(x){return x.u===1})[0];if(!U||!U.sum)return;U.sum[3].fig={"src": "assets/img/bio-u1-l4-protein-3d.jpg", "cap": "الشكل ٤-١: شريط mRNA يخرج من النواة إلى الريبوسوم، حيث تُبنى سلسلة الأحماض الأمينية للبروتين."};U.sum[3].im="";U.sum[4].im="assets/img/bio-u1-l5-mutation-3d.jpg";U.sum[4].fc="الشكل ٥-١ (ب): لولب DNA المزدوج وقواعده الملوّنة؛ أي تغيّر في تتابع القواعد طفرة جينية.";})();

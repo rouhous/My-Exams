@@ -7,3 +7,5 @@ S.units.push({"u":1,"off":3,"t":"الوحدة الأولى: عالمنا... عا
 /* الاسم الرسمي في جدول الوزارة: التاريخ (العالم من حولي) */
 Z["التاريخ (العالم من حولي)"]=Z["العالم من حولي"];
 })();
+/* FIGPATCH: 3D lesson figures, appended overrides */
+(function(){var Z=(typeof ZUNITS!=="undefined")?ZUNITS["12"]:null;if(!Z)return;var S=Z["العالم من حولي"];if(!S||!S.units)return;var U=S.units.filter(function(x){return x.u===1})[0];if(!U||!U.sum)return;U.sum[1].fig={"src": "assets/img/alam-u1-l2-revolutions-3d.jpg", "cap": "الشكل ١-٢: من القطار البخاري والمصنع إلى القمر الصناعي: ثورات صناعية وتقنية غيّرت وجه العالم."};})();

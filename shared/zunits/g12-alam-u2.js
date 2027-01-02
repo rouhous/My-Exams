@@ -7,3 +7,5 @@ S.units.push({"u":2,"off":3,"t":"الوحدة الثانية: الطاقة بي�
 /* الاسم الرسمي في جدول الوزارة: التاريخ (العالم من حولي) */
 Z["التاريخ (العالم من حولي)"]=Z["العالم من حولي"];
 })();
+/* FIGPATCH: 3D lesson figures, appended overrides */
+(function(){var Z=(typeof ZUNITS!=="undefined")?ZUNITS["12"]:null;if(!Z)return;var S=Z["العالم من حولي"];if(!S||!S.units)return;var U=S.units.filter(function(x){return x.u===2})[0];if(!U||!U.sum)return;U.sum[1].im="assets/img/alam-u2-l2-oil-3d.jpg";U.sum[1].fc="الشكل ٢-٢ (ب): النفط من المكمن في باطن الأرض إلى الحفر ثم المصفاة ومشتقاته.";})();
