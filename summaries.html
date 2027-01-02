@@ -95,7 +95,7 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  });
  h+='</section>';
  /* ٢) ملفات المراجعة العامة — ثلاثة في السطر */
- var rf=((window.REVFILES||{})[g]||{})[n]||[];
+ var rf=(((window.REVFILES||{})[g]||{})[n]||[]).filter(function(f){return !f.term||String(f.term)===term;});
  h+='<section class="sm-card"><h2><span>ملخصات وملفات عامة</span><small>'+ar(rf.length)+' ملف</small></h2>';
  if(rf.length){
   h+='<div class="sm-files">'+rf.map(function(f){
