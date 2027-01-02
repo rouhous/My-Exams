@@ -76,6 +76,8 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
     وحدات الكتاب القديمة (أدب/مطالعة/تعبير) دُمج مفيدها في وحدات البنود وأُخفيت من القائمة حتى لا تضلّل الطالب؛
     بياناتها باقية في الملفات فلا تنكسر روابط الدروس المباشرة. */
  var examOnly=(g==='12'&&n==='اللغة العربية'&&term==='1');
+ /* خريطة ذهنية ظاهرة أيضًا في: العلوم البيئية ١٢، التاريخ (العالم من حولي)، هذا وطني — تُبنى من كلمات كل درس المفتاحية. */
+ var mindMap=examOnly||(g==='12'&&(n==='العلوم البيئية'||n==='التاريخ (العالم من حولي)'||n==='العالم من حولي'||n==='الدراسات الاجتماعية (هذا وطني)'));
  if(examOnly){var ord={12:0,15:1,14:2,13:3};units=units.filter(function(u){return u.u>=12&&u.u<=15}).sort(function(a,b){return ord[a.u]-ord[b.u]});}
  var h='<h1 class="lp-h1">ملخصات المادة — '+esc(n)+'</h1>';
  /* ١) ملخصات جاهز: الوحدة ← دروسها ← ملخص كل درس */
@@ -84,7 +86,16 @@ details.sm-l>summary small{font-weight:400;color:#7a8b8a;font-size:10.5px;white-
  if(!units.length){h+='<div class="sm-empty">لم تُنشر وحدات هذه المادة بعد.</div>';}
  units.forEach(function(u,ui2){
   var rows=(u.sum&&u.sum.length)?u.sum:((u.lessons||[]).map(function(l){return {t:l[0],p:l[1]}}));
-  h+='<details class="sm-u" name="sm-band"><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
+  h+='<details class="sm-u"'+((mindMap&&ui2===0)?' open':(examOnly?' name="sm-band"':''))+'><summary><span>الوحدة '+esc(String(u.u))+' — '+esc(ui(u.t||''))+'</span><small>'+ar(rows.length)+' دروس</small></summary>';
+  if(mindMap){
+   /* خريطة ذهنية في بداية البند: الفكرة العامة سريعًا قبل الدروس المفصلة */
+   h+='<div class="sm-map"><div class="ctr">'+esc(ui(u.t||''))+'</div>';
+   if(u.gs)h+='<p class="gs">'+esc(ui(u.gs))+'</p>';
+   h+='<div class="brs">'+rows.map(function(s){
+     var keys=(s.key||[]).slice(0,4).map(function(k){return '<span class="k">'+esc(ui(k))+'</span>'}).join('');
+     return '<div class="br"><b>'+esc(ui(s.t))+'</b>'+keys+'</div>';
+   }).join('')+'</div></div>';
+  }
   rows.forEach(function(s,i){
    /* خارج الدرس: عنوان الدرس وزر التدريب فقط، مباشرة. لا خريطة ذهنية ولا رؤوس أقلام هنا؛
       رؤوس الأقلام وشرحها المفصّل القابل للفتح داخل صفحة الدرس نفسه. */
