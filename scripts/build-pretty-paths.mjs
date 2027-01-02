@@ -42,7 +42,7 @@ const PAGE = (target, defaults, title) => `<!doctype html>
   };
   window.URLSearchParams.prototype = N.prototype;
   function go() {
-    fetch(T, { cache: 'no-store', credentials: 'same-origin' })
+    fetch(T, { cache: 'default', credentials: 'same-origin' })
       .then(function (r) { if (!r.ok) throw 0; return r.text(); })
       .then(function (h) {
         /* أساس الصفحة يُعاد ضبطه على جذر الموقع الحقيقي، لأن الصفحة الأصلية تفترض الجذر */
