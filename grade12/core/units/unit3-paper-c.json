@@ -1,0 +1,426 @@
+{
+  "id": "g12-core-unit3-original-paper",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "Tourism and Hospitality"
+  },
+  "durationMinutes": 180,
+  "marks": 70,
+  "status": "original_nine_section_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "bookReference": "Unit 3 Tourism and Hospitality; exact textbook pages pending teacher review",
+  "sahReference": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json/tracks/12-core",
+  "listeningSources": [
+    "unit3-listening1-original-draft.json",
+    "unit3-listening2-original-draft.json"
+  ],
+  "sections": {
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Maha: I (1) _____ about the new hotel when you phoned me yesterday.\nSalim: (2) _____ you checked the official details yet?\nMaha: Yes. The supervisor (3) _____ the document carefully this morning.\nSalim: You (4) _____ tell visitors about any correction as soon as possible.\nMaha: If another mistake appears, I (5) _____ it to the organisers immediately.",
+      "wordCount": 59,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "was reading",
+            "have read"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "Have",
+            "Does"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "checked",
+            "has checking"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "should",
+            "ought"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "will report",
+            "would reported"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "vcb": {
+      "title": "Vocabulary: Tourism and Hospitality cloze",
+      "marks": 5,
+      "passage": "Planning a tourism and hospitality event requires accurate information. The (1) _____ describes the arrangements and explains when guests may arrive. A friendly (2) _____ should listen carefully and answer questions politely. Staff must check every (3) _____ before it is confirmed. Clear (4) _____ makes it easier for guests to find their way. A respectful attitude improves the overall guest (5) _____.",
+      "wordCount": 63,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "schedule",
+            "souvenir",
+            "scenery"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "receptionist",
+            "reception",
+            "recipe"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "reservation",
+            "reputation",
+            "revolution"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "signage",
+            "scenery",
+            "silence"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "experience",
+            "expense",
+            "exercise"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "rdg1": {
+      "title": "Reading 1: Seven independent texts",
+      "marks": 7,
+      "texts": [
+        {
+          "passage": "Welcome to the Al Noor Hotel. Breakfast is served daily from 6.30 to 10.00 in the garden restaurant. Guests who would like a late checkout should ask at the front desk before noon. A small extra charge may apply.",
+          "statement": "Guests may ask for a late checkout.",
+          "answer": 0
+        },
+        {
+          "passage": "Dear Mr Hamdan, thank you for your booking. Unfortunately, the sea-view room you requested is not available on 12 March. We can offer a garden room at the same price. Please reply by Friday to confirm. Best wishes, Reservations",
+          "statement": "The hotel offered a more expensive room.",
+          "answer": 1
+        },
+        {
+          "passage": "Tourist guide wanted for weekend work at the fort. Applicants must speak two languages, enjoy meeting people and be over eighteen. Previous experience is helpful but not essential. Training is provided during the first two weeks.",
+          "statement": "Applicants must have previous experience.",
+          "answer": 1
+        },
+        {
+          "passage": "Review: We stayed three nights at the guesthouse and loved it. The owner welcomed us with coffee and dates and recommended a quiet beach. The room was small, but spotless. We would happily stay again.",
+          "statement": "The reviewer enjoyed the stay.",
+          "answer": 0
+        },
+        {
+          "passage": "A survey of 300 visitors to the old souq found that 180 came to buy gifts, 70 came for the food and 50 came to take photographs. Most said the friendly sellers made the visit enjoyable.",
+          "statement": "Most visitors came to the souq for the food.",
+          "answer": 1
+        },
+        {
+          "passage": "Notice to staff: Because of heavy rain, tomorrow's mountain tour is cancelled. Please phone every booked guest this evening, apologise politely and offer them a different date. Refunds, where needed, will be arranged by the manager.",
+          "statement": "Guests will be offered a different date.",
+          "answer": 0
+        },
+        {
+          "passage": "Cruise ships bring thousands of visitors to the port each winter. Local shops and taxi drivers say that business is much busier then, but some residents complain that the streets then become very crowded and noisy.",
+          "statement": "All residents enjoy the busy streets.",
+          "answer": 1
+        }
+      ],
+      "questions": [
+        {
+          "type": "tf",
+          "stem": "Guests may ask for a late checkout.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "The hotel offered a more expensive room.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Applicants must have previous experience.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "The reviewer enjoyed the stay.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "Most visitors came to the souq for the food.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Guests will be offered a different date.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "All residents enjoy the busy streets.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "wrt1": {
+      "title": "Writing 1: Evaluative essay",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Write an evaluative essay of at least 100 words discussing the benefits and difficulties of tourism and hospitality for local communities. Explain both sides and give your justified opinion.",
+      "marking": "teacher five-level rubric"
+    },
+    "wrt2": {
+      "title": "Writing 2: Narrative",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Write a narrative of at least 100 words beginning: 'We arrived at the meeting point, but the information on our ticket did not match the official notice.' Explain what happened, how the problem was solved and what you learned.",
+      "marking": "teacher five-level rubric"
+    },
+    "rdg2": {
+      "title": "Reading 2: Interactive university email",
+      "marks": 8,
+      "passage": "Email 1: From Sara Al Harthy to the Mountain View Lodge\n\nDear Sir or Madam,\n\nI am writing to ask about a stay for my family in the first week of April. There will be six of us, including my grandmother, who finds stairs difficult, and my young cousin, who is allergic to nuts. I saw on your website that two rooms are available on the ground floor, but the page does not say whether they can be booked together. Could you also tell me whether breakfast is included in the price and what time we can arrive on the first day? My father will be driving from Muscat, and we are likely to reach the lodge in the afternoon.\n\nI look forward to hearing from you.\n\nYours faithfully,\nSara Al Harthy\n\nEmail 2: From the Mountain View Lodge\n\nDear Ms Al Harthy,\n\nThank you for your enquiry. I am pleased to say that both ground-floor rooms are free that week and they are next to each other, so your family can be together. Breakfast is included, and our chef can prepare meals without nuts if you tell us in advance. Check-in begins at two in the afternoon, but if you arrive earlier we will keep your luggage safe while the rooms are made ready.\n\nIt is cool at this height in the evenings, so bring warm clothes. If you would like to book, please reply with your dates and a contact number.\n\nKind regards,\nKhalid, Guest Services\n\nEmail 3: From Sara Al Harthy\n\nDear Khalid,\n\nThat is wonderful news, thank you. We would like to book both rooms from Sunday 2 April for five nights. My phone number is at the bottom of this message. One more question: does the lodge arrange walks with a guide? My brothers are keen on hiking, and they would like to see the old terraced fields and villages in the area if possible.\n\nMany thanks,\nSara\n\nEmail 4: From the Mountain View Lodge\n\nDear Sara,\n\nI have reserved both rooms for you. We do offer guided walks every morning at seven, before the sun gets too hot. They take about three hours and cost five rials each, and the guide will happily take you through the old village. Please let us know how many people wish to join.\n\nWe look forward to welcoming you.\n\nKhalid",
+      "wordCount": 392,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Why does Sara write to the lodge?",
+          "options": [
+            "To complain about a bill",
+            "To ask about a family stay",
+            "To apply for a job"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why does Sara want ground-floor rooms?",
+          "options": [
+            "Her grandmother finds stairs difficult",
+            "They are cheaper",
+            "They have a sea view"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What does Sara want to know about the two rooms?",
+          "options": [
+            "Whether they have television",
+            "Whether they are cheap",
+            "Whether they can be booked together"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "What does the lodge offer for the cousin who is allergic to nuts?",
+          "options": [
+            "A separate kitchen",
+            "Meals prepared without nuts",
+            "A doctor on call"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "What happens if the family arrives before two o'clock?",
+          "options": [
+            "They must wait outside",
+            "They pay extra",
+            "Their luggage will be kept safely"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "Why does Khalid mention warm clothes?",
+          "options": [
+            "Evenings are cool at that height",
+            "It rains every day",
+            "The rooms have no heating"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What does Sara ask about in her second email?",
+          "options": [
+            "Airport transfer",
+            "Walks with a guide",
+            "A swimming pool"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why do the guided walks start at seven?",
+          "options": [
+            "The guide is busy later",
+            "Breakfast ends at eight",
+            "It is cooler before the sun gets hot"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "rdg3": {
+      "title": "Reading 3: First semester university narrative",
+      "marks": 10,
+      "passage": "Behind every smooth holiday: the work of hospitality\n\nWhen tourists arrive at a hotel in the evening and find a warm welcome, a clean room and a cold drink waiting, they rarely think about the people who made it possible. Yet hospitality is a demanding industry, and it employs millions of people around the world, from receptionists and chefs to drivers and cleaners.\n\nA hotel never really sleeps. While guests are in their rooms, night staff are preparing the dining room for the next morning, checking the building and answering calls from travellers who have just landed. Early in the morning, the kitchen team arrives to prepare hundreds of breakfasts, and housekeepers begin to clean the rooms that were left empty at checkout. By the time the first guests walk downstairs, much of the day's work is already done.\n\nGood communication is the skill that employers value most. A receptionist may have to deal with a guest who has lost a passport, a family whose booking was not recorded and a tour group that arrives two hours early, all in the same morning. Staff learn to stay calm, to listen carefully and to find a solution without blaming anybody. Speaking more than one language is a real advantage, especially in places which welcome visitors from many countries.\n\nTechnology has changed some of this work. Many guests now book online, check in on a screen and send messages to the hotel instead of phoning, so staff must be comfortable with computers as well as people. Even so, most guests still want to speak to a real person when something goes wrong.\n\nMany people start in simple jobs. A young man who carries luggage in his first year may become a supervisor later, and a kitchen assistant may eventually become head chef. Large hotels often offer training courses, and some even pay for staff to study at hospitality colleges. This makes the industry attractive to school leavers who do not yet know what they want to do.\n\nHowever, the job has its difficulties. Hours can be long and irregular, because guests need help at weekends, on holidays and late at night. In busy seasons, employees may work for many days without a day off, and the pay for beginners is often modest.\n\nDespite this, workers often say that the best part is the people. A guest who returns the following year and asks for the same member of staff by name is the best reward, because it shows that a small act of kindness was remembered.",
+      "wordCount": 424,
+      "questions": [
+        {
+          "type": "short",
+          "stem": "Which two groups of staff does the text name first as jobs in hospitality?",
+          "answer": "receptionists and chefs",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "When does the kitchen team arrive?",
+          "answer": "early in the morning",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "Which skill do employers value most?",
+          "answer": "good communication",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What may a young man who carries luggage become later?",
+          "answer": "a supervisor",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "Who may pay for staff to study at hospitality colleges?",
+          "answer": "large hotels",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What do workers say is the best part of the job?",
+          "answer": "the people",
+          "maxWords": 4
+        },
+        {
+          "type": "mc",
+          "stem": "What is the main idea of the first paragraph?",
+          "options": [
+            "Hotels are always empty",
+            "Hospitality workers are often unnoticed by guests",
+            "Tourists prefer to cook"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why is speaking more than one language useful?",
+          "options": [
+            "Visitors come from many countries",
+            "Hotels are very large",
+            "Menus are long"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Why is the industry attractive to school leavers?",
+          "options": [
+            "The pay is very high",
+            "The hours are short",
+            "They can start in simple jobs and receive training"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "What does a guest returning and asking for a member of staff by name show?",
+          "options": [
+            "The hotel is cheap",
+            "A small act of kindness was remembered",
+            "The staff are new"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

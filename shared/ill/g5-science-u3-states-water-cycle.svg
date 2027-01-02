@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Water cycle diagram">
+<rect width="1000" height="750" rx="24" fill="#fff"/>
+<!-- mountains and land -->
+<path d="M0 557 140 387l97 115 120-194 139 249 91-110 166 104 106-93 141 99v193H0Z" fill="#dcebcf" stroke="#527454" stroke-width="9" stroke-linejoin="round"/>
+<path d="m278 436 79-128 68 126-63-34-34 38Z" fill="#fff" stroke="#527454" stroke-width="6"/>
+<path d="M0 585c112-40 208-30 310 0 84 24 174 25 268-6 85-28 159-15 230 5 66 19 127 20 192-2v168H0Z" fill="#60bde4" stroke="#527454" stroke-width="8"/>
+<path d="M0 647c123-25 216 30 332 8 116-22 186-26 294-2 113 25 207 24 374-11" fill="none" stroke="#527454" stroke-width="9"/>
+<!-- sun -->
+<circle cx="181" cy="172" r="58" fill="#ffd45f" stroke="#dcaa38" stroke-width="8"/>
+<g stroke="#527454" stroke-width="12" stroke-linecap="round"><path d="M181 77V43M181 301v-34M86 172H51M311 172h-34M113 104 88 79M274 265l-25-25M249 104l25-25M113 240l-25 25"/></g>
+<!-- evaporation arrows -->
+<g fill="none" stroke="#527454" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M410 570c-24-56-2-105 12-149"/><path d="M422 421 392 439m30-18 21 27"/><path d="M502 570c-23-58-5-113 10-164"/><path d="M512 406 481 424m31-18 22 25"/><path d="M595 570c-20-57 0-116 19-161"/><path d="M614 409 583 425m31-16 22 27"/></g>
+<!-- clouds -->
+<g fill="#f3fbff" stroke="#8bb9cf" stroke-width="8"><path d="M440 266c-7-40 19-67 56-64 14-47 77-57 102-20 42-27 100-1 103 46 40-1 65 31 58 67-5 27-29 42-60 42H496c-34 0-52-26-56-71Z"/><path d="M687 369c-7-31 12-51 40-49 12-35 58-41 76-15 33-20 76 0 78 35 31-1 48 22 42 49-4 20-21 30-46 30h-149c-25 0-39-19-41-50Z"/></g>
+<!-- condensation movement -->
+<g fill="none" stroke="#527454" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M630 452c50-53 75-89 93-133"/><path d="m709 325 23-17 5 31"/></g>
+<!-- precipitation -->
+<g fill="none" stroke="#527454" stroke-width="12" stroke-linecap="round"><path d="M752 427v44m-34-44v32m69-32v42m-17-33v25m-35-3v24"/></g>
+<path d="M846 505c-44 27-77 47-118 65-51 22-101 18-143 5" fill="none" stroke="#527454" stroke-width="13" stroke-linecap="round"/>
+<path d="m598 555-23 20 32 8" fill="#fff" stroke="#527454" stroke-width="4"/>
+<!-- little trees -->
+<g stroke="#527454" stroke-width="6" stroke-linejoin="round"><path d="M832 526v52m-24-24 24-56 25 56Z" fill="#fff"/><path d="M910 537v45m-21-22 21-48 21 48Z" fill="#72a86b"/></g>
+</svg>

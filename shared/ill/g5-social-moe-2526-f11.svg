@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="Noto Naskh Arabic, Amiri, serif">
+  <style>
+    .bx{fill:#fff;stroke:#333;stroke-width:2}
+    .tx{fill:#111;font-size:15px;text-anchor:middle;dominant-baseline:middle}
+    .sm{font-size:12px}
+    .num{fill:#111;font-size:20px;text-anchor:middle;dominant-baseline:middle}
+    .ln{stroke:#333;stroke-width:2;fill:none}
+  </style>
+  <rect class="bx" x="200" y="6" width="280" height="48" rx="8"/>
+  <text class="tx" x="340" y="31">الأنشطة الاقتصادية للعرب قبل الإسلام</text>
+  <path class="ln" d="M340 54 V82 M104 82 H576 M104 82 V106 M340 82 V106 M472 82 V106 M576 82 V106"/>
+  <rect class="bx" x="512" y="106" width="128" height="48" rx="8"/><text class="tx" x="576" y="131">الزراعة</text>
+  <rect class="bx" x="376" y="106" width="128" height="48" rx="8"/><text class="num" x="440" y="131">١</text>
+  <rect class="bx" x="240" y="106" width="128" height="48" rx="8"/><text class="num" x="304" y="131">٢</text>
+  <rect class="bx" x="40" y="106" width="128" height="48" rx="8"/><text class="tx" x="104" y="131">الصناعة</text>
+  <path class="ln" d="M576 154 V194 M440 154 V194 M304 154 V194 M104 154 V194"/>
+  <rect class="bx" x="512" y="194" width="128" height="50" rx="8"/><text class="tx sm" x="576" y="219">عُمان / اليمن</text>
+  <rect class="bx" x="376" y="194" width="128" height="50" rx="8"/><text class="tx sm" x="440" y="211">معظم شبه</text><text class="tx sm" x="440" y="229">الجزيرة العربية</text>
+  <rect class="bx" x="240" y="194" width="128" height="50" rx="8"/><text class="tx sm" x="304" y="219">برية / بحرية</text>
+  <rect class="bx" x="40" y="194" width="128" height="50" rx="8"/><text class="num" x="104" y="219">٣</text>
+  <text class="tx sm" x="340" y="292" fill="#444">(التجارة – غزل – النسيج – الرعي)</text>
+</svg>

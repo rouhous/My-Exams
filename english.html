@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="/My-Exams/shared/access-gate.js?v=339f5851"></script>
+<meta charset="utf-8">
+<base href="/My-Exams/">
+<script src="./shared/subject-slugs.js?v=a6b9f666"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<title>اللغة الإنجليزية | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/jahez-concept.css?v=d125f855">
+<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=be09bcfa">
+<link rel="stylesheet" href="./shared/learn-path.css?v=23256ea6">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<link rel="stylesheet" href="./shared/card-grid.css?v=6835e2a2">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<style>.pv-list{display:grid;gap:10px;max-width:560px;margin:14px auto 0}.pv-list .lp-card{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--jz-line-3,#dfe6e6);border-radius:16px;padding:14px;text-decoration:none;color:var(--om-deep,#0f4c55)}.pv-list .lp-txt{flex:1;min-width:0}.pv-list .lp-txt h3{margin:0;font-size:17px;line-height:1.6}.pv-list .lp-txt p{margin:4px 0 0;color:#5b7271;font-size:12.5px;font-weight:700}.pv-list .lp-arrow{font-size:22px;color:#8aa3a0}.pv-ico{width:42px;height:42px;border-radius:12px;background:var(--jz-tint,#e9f3ef);color:var(--om-deep,#0f6258);display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800}.pv-empty{background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:16px;padding:18px;color:#6d5c37;font-weight:800;text-align:center;line-height:1.9;max-width:560px;margin:14px auto}</style>
+<link rel="stylesheet" href="./shared/jz-header.css?v=7fab8dfd">
+</head>
+<body class="om-shell jz nav-wide" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html">جاهز للاختبارات</a></div>
+<main class="om-content"><div class="c" style="padding:16px 14px 40px">
+<div id="quick" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:2px 0 12px"></div>
+<h1 class="lp-h1" id="h1">اللغة الإنجليزية</h1>
+<p class="lp-sub" id="sub"></p>
+<div class="pv-list">
+  <a class="lp-card" id="cTrain" href="#"><div class="pv-ico">✎</div><div class="lp-txt"><h3>تدريب</h3><p>الوحدات ثم المهارات: انصاتي، قراءة، قواعد، كتابة</p></div><div class="lp-arrow">‹</div></a>
+  <a class="lp-card" id="cRev" href="#"><div class="pv-ico">↻</div><div class="lp-txt"><h3>مراجعة</h3><p>صفحة المراجعة الحالية كما هي</p></div><div class="lp-arrow">‹</div></a>
+  <a class="lp-card" id="cExam" href="#"><div class="pv-ico">◈</div><div class="lp-txt"><h3>اختبارات</h3><p>اختبارات سابقة PDF واختبارات تفاعلية</p></div><div class="lp-arrow">‹</div></a>
+</div>
+</div></main>
+<div class="ad-end" data-ad-end></div>
+<footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<script src="./shared/jahez-nav.js?v=ed2723eb"></script>
+<script src="./shared/papers-list.js?v=a9f99921"></script>
+<script src="./shared/site-identity.js?v=7e451854" defer></script>
+<script>
+function pvQuick(items){var b=document.getElementById('quick');if(!b)return;
+ b.innerHTML=items.map(function(it){var st='display:inline-block;border-radius:999px;padding:9px 15px;font:800 13px/1.4 system-ui,Tahoma,sans-serif;text-decoration:none;'+(it[2]?'background:var(--om-deep,#0f6258);color:#fff;border:1px solid var(--om-deep,#0f6258)':'background:#fff;color:var(--om-deep,#0f4c55);border:1px solid var(--jz-line-3,#dfe6e6)');return '<a href="'+it[0]+'" style="'+st+'">'+it[1]+'</a>'}).join('');}
+</script><script>
+var q=new URLSearchParams(location.search),g=q.get('grade')||'5',e=encodeURIComponent;
+var GN={5:'الصف الخامس',6:'الصف السادس',7:'الصف السابع',8:'الصف الثامن',9:'الصف التاسع',10:'الصف العاشر',11:'الصف الحادي عشر',12:'الصف الثاني عشر'};
+document.getElementById('h1').textContent='اللغة الإنجليزية';
+document.getElementById('sub').textContent=(GN[g]||'')+' · الفصل الأول';
+var subj='اللغة الإنجليزية';
+document.getElementById('cTrain').href='./english-train.html?grade='+e(g);
+/* بطاقة المراجعة: ورقة المراجعة المنشورة إن وُجدت، وإلا صفحة مراجعة الصف القديمة (الفصلان معًا). */
+document.getElementById('cRev').href=(function(){
+ try{var PL=(window.PAPERS_LIST&&PAPERS_LIST[g]&&PAPERS_LIST[g][subj]&&PAPERS_LIST[g][subj]['1'])||[];
+  var rev=PL.filter(function(p){return p&&p.ty==='rev'&&!p.lg});
+  if(rev.length)return './subject.html?grade='+e(g)+'&subject='+e(subj)+'&term=1&sec=rev';
+ }catch(err){}
+ return './revision/g'+e(g)+'.html';
+})();
+document.getElementById('cExam').href='./exams.html?grade='+e(g)+'&subject='+e(subj)+'&term=1';
+pvQuick([['./term.html?grade='+e(g)+'&term=1','← المواد',1]]);
+</script>
+<script src="./shared/ads.js?v=9f905619" defer></script>
+<script src="/My-Exams/shared/ar-digits.js?v=9891826b" defer></script>
+<script src="/My-Exams/shared/mx-back.js?v=67d80088" defer></script>
+<script src="/My-Exams/shared/adbar.js?v=f37e86f8" defer></script>
+<script src="./shared/jz-header.js?v=30498009"></script>
+</body>
+</html>

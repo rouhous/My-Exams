@@ -1,0 +1,126 @@
+{
+ "skill": "Reading 1",
+ "marks": 12,
+ "passage": "Email 1 — From Hana to Mr Salim, owner of Al Manar Bookshop\n\nDear Mr Salim,\nMy name is Hana, and I am the head of the charity committee at Al Khuwair Secondary School. On the 14th of next month, we are holding our second charity market for the children's hospital, and I am writing to ask for your help.\nLast year, our second-hand book corner was our most popular stall, but we ran out of good books by midday. Would your bookshop be able to donate fifty or sixty books? Children's books and English novels sold fastest last year.\nWe would put your shop's name on the stall sign and in the school magazine. The market is open from nine until four, and we can collect the books any afternoon that suits you.\nThank you for your time.\nBest wishes,\nHana\n\nEmail 2 — From Mr Salim to Hana\n\nDear Hana,\nThank you for your letter, and well done to you and your committee. The hospital helped my own nephew two years ago, so your market is close to my heart.\nI can donate seventy books, and I will add twenty new Arabic storybooks as a gift from the shop. My van can deliver everything to the school on the 12th at ten in the morning, if that is suitable.\nI have one request: could your students design a small poster for my shop window about the market? Many of my customers have children at your school.\nWith best regards,\nSalim Al Manar",
+ "questions": [
+  {
+   "stem": "What is Hana's role at school?",
+   "answer": "head of the charity committee",
+   "maxWords": 5,
+   "answers": [
+    "head of the charity committee",
+    "the head of the charity committee"
+   ],
+   "evidence": "I am the head of the charity committee",
+   "type": "short"
+  },
+  {
+   "stem": "When is the charity market?",
+   "answer": "the 14th of next month",
+   "maxWords": 5,
+   "answers": [
+    "the 14th of next month",
+    "on the 14th of next month",
+    "14th of next month"
+   ],
+   "evidence": "On the 14th of next month, we are holding our second charity market",
+   "type": "short"
+  },
+  {
+   "stem": "Which stall ran out of books by midday last year?",
+   "answer": "the second-hand book corner",
+   "maxWords": 5,
+   "answers": [
+    "the second-hand book corner",
+    "the book corner",
+    "second-hand book corner"
+   ],
+   "evidence": "our second-hand book corner was our most popular stall, but we ran out of good books by midday",
+   "type": "short"
+  },
+  {
+   "stem": "How many books did Hana first ask for?",
+   "answer": "fifty or sixty",
+   "maxWords": 4,
+   "answers": [
+    "fifty or sixty",
+    "fifty or sixty books",
+    "50 or 60"
+   ],
+   "evidence": "Would your bookshop be able to donate fifty or sixty books?",
+   "type": "short"
+  },
+  {
+   "stem": "Where will the shop's name appear?",
+   "answer": "on the stall sign",
+   "maxWords": 4,
+   "answers": [
+    "on the stall sign",
+    "the stall sign and the school magazine",
+    "on the stall sign and in the school magazine"
+   ],
+   "evidence": "your shop's name on the stall sign and in the school magazine",
+   "type": "short"
+  },
+  {
+   "stem": "Who did the hospital help two years ago?",
+   "answer": "Mr Salim's nephew",
+   "maxWords": 4,
+   "answers": [
+    "Mr Salim's nephew",
+    "his nephew",
+    "Salim's nephew"
+   ],
+   "evidence": "The hospital helped my own nephew two years ago",
+   "type": "short"
+  },
+  {
+   "stem": "How will the books reach the school?",
+   "answer": "by van",
+   "maxWords": 3,
+   "answers": [
+    "by van",
+    "his van",
+    "Mr Salim's van",
+    "in his van"
+   ],
+   "evidence": "My van can deliver everything to the school",
+   "type": "short"
+  },
+  {
+   "stem": "Hana's committee is holding its _____ charity market.",
+   "answer": "second",
+   "maxWords": 2,
+   "evidence": "we are holding our second charity market",
+   "type": "gap"
+  },
+  {
+   "stem": "Children's books and English _____ sold fastest last year.",
+   "answer": "novels",
+   "maxWords": 2,
+   "evidence": "Children's books and English novels sold fastest last year",
+   "type": "gap"
+  },
+  {
+   "stem": "The market is open from nine until _____.",
+   "answer": "four",
+   "maxWords": 2,
+   "evidence": "The market is open from nine until four",
+   "type": "gap"
+  },
+  {
+   "stem": "Mr Salim will add twenty new _____ storybooks as a gift.",
+   "answer": "Arabic",
+   "maxWords": 2,
+   "evidence": "I will add twenty new Arabic storybooks as a gift",
+   "type": "gap"
+  },
+  {
+   "stem": "Mr Salim asks the students to design a _____ for his shop window.",
+   "answer": "poster",
+   "maxWords": 2,
+   "evidence": "could your students design a small poster for my shop window",
+   "type": "gap"
+  }
+ ]
+}

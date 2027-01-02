@@ -1,0 +1,464 @@
+{
+  "date": "2026-11-14",
+  "project": "My Exams",
+  "semester": 1,
+  "excludedGrades": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "auditType": "final_technical_and_curriculum_gap_inventory__NOT_teacher_approval",
+  "noPhysicalMediaMissing": true,
+  "imageReferencesByGrade": {
+    "5": {
+      "references": 24,
+      "missingFiles": 0,
+      "visualApproval": "pending"
+    },
+    "6": {
+      "references": 24,
+      "missingFiles": 0,
+      "visualApproval": "pending"
+    },
+    "7": {
+      "references": 60,
+      "missingFiles": 0,
+      "visualApproval": "pending"
+    },
+    "8": {
+      "references": 60,
+      "missingFiles": 0,
+      "visualApproval": "pending"
+    },
+    "9": {
+      "references": 105,
+      "missingFiles": 0,
+      "visualApproval": "contact_sheet_option_labels_checked_105_references__unit_page_review_pending"
+    }
+  },
+  "audioByTrack": {
+    "5": {
+      "requiredLinkedSections": 8,
+      "sourceMatchedOrSegmentVerified": 8,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "6": {
+      "requiredLinkedSections": 8,
+      "sourceMatchedOrSegmentVerified": 8,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "7": {
+      "requiredLinkedSections": 8,
+      "sourceMatchedOrSegmentVerified": 8,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "8": {
+      "requiredLinkedSections": 8,
+      "sourceMatchedOrSegmentVerified": 8,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "9": {
+      "requiredLinkedSections": 14,
+      "sourceMatchedOrSegmentVerified": 14,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "10": {
+      "requiredLinkedSections": 6,
+      "sourceMatchedOrSegmentVerified": 6,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "11-core": {
+      "requiredLinkedSections": 6,
+      "sourceMatchedOrSegmentVerified": 6,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "11-core-semester-a": {
+      "requiredLinkedSections": 2,
+      "sourceMatchedOrSegmentVerified": 2,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "11-elective-legacy": {
+      "requiredLinkedSections": 12,
+      "sourceMatchedOrSegmentVerified": 12,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "12-core-legacy": {
+      "requiredLinkedSections": 12,
+      "sourceMatchedOrSegmentVerified": 12,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "12-elective-legacy": {
+      "requiredLinkedSections": 12,
+      "sourceMatchedOrSegmentVerified": 12,
+      "notVerified": 0,
+      "missing": 0
+    },
+    "12-elective-units": {
+      "requiredLinkedSections": 8,
+      "sourceMatchedOrSegmentVerified": 8,
+      "notVerified": 0,
+      "missing": 0
+    }
+  },
+  "totalVerifiedSectionLinks": 134,
+  "totalImageOptionReferences": 273,
+  "imageMapping7_8": {
+    "questionsReviewed": 40,
+    "optionReferencesReviewed": 120,
+    "answerMappingErrors": 0,
+    "inconsistentLabelIcons": 0,
+    "teacherActualVisualApproval": false
+  },
+  "tracks": [
+    {
+      "grade": 5,
+      "track": "standard",
+      "unitFixed": "A-D four units",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 0,
+      "random": true,
+      "audioKey": "5",
+      "imageCount": 24,
+      "unitReview": "four themes match published unit titles; question-language mapping reviewed thematically",
+      "release": "pilot_only_pending_textbook_page_and_audio_quality_signoff"
+    },
+    {
+      "grade": 6,
+      "track": "standard",
+      "unitFixed": "A-C three units; D semester-mixed",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 0,
+      "random": true,
+      "audioKey": "6",
+      "imageCount": 24,
+      "unitReview": "A-C align with Free-time Fun, Technology and Places; D mixed",
+      "release": "pilot_only_pending_textbook_page_and_audio_quality_signoff"
+    },
+    {
+      "grade": 7,
+      "track": "standard",
+      "unitFixed": "A-C three units; D semester-mixed",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 0,
+      "random": true,
+      "audioKey": "7",
+      "imageCount": 60,
+      "unitReview": "A-C currently themed Entertainment, Awesome Animals, Travel; D mixed",
+      "release": "pilot_only_pending_textbook_page_and_picture_visual_signoff"
+    },
+    {
+      "grade": 8,
+      "track": "standard",
+      "unitFixed": "A-C three units; D semester-mixed",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 0,
+      "random": true,
+      "audioKey": "8",
+      "imageCount": 60,
+      "unitReview": "A-C currently themed Our Planet, Adventure Sports, Spend or Save; D mixed; D water-bottle image repaired",
+      "release": "pilot_only_pending_textbook_page_and_picture_visual_signoff"
+    },
+    {
+      "grade": 9,
+      "track": "standard",
+      "unitFixed": "A,B,C,G thematic drafts; D,E,F mixed reuse",
+      "fixed": 7,
+      "mixed": 0,
+      "otherDrafts": 3,
+      "random": true,
+      "audioKey": "9",
+      "imageCount": 105,
+      "unitReview": "New 2026 Gold Experience units Identity, Connections, The Future Is Now; zero complete A/B/C/G models certified unit-specific; D/E/F explicitly mixed | Three independent remedial unit packs (48 objective, 6 writing), NOT additional full papers. | Three new complete original 40-mark unit papers U1 Identity, U2 Connections, U3 The future is now; 6 source-verified MP3, 45 image choices, 120min and mobile browser QA passed.",
+      "release": "new_original_three_unit_papers_technical_QA_passed__legacy_models_unapproved__teacher_review_pending",
+      "newUntimedUnitSkillPacks": 3,
+      "newObjectiveUnitQuestions": 48,
+      "newUngradedWritingPrompts": 6,
+      "newOriginalUnitPapers": [
+        "9-unit1",
+        "9-unit2",
+        "9-unit3"
+      ]
+    },
+    {
+      "grade": 10,
+      "track": "standard",
+      "unitFixed": "A-D four units",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 0,
+      "random": true,
+      "audioKey": "10",
+      "imageCount": null,
+      "unitReview": "A-D source sections now follow New Media, Climate Change, Renewable Energy, Civilisation; E/F mixed",
+      "release": "pilot_only_pending_official_question_and_textbook_page_signoff"
+    },
+    {
+      "grade": 11,
+      "track": "core",
+      "unitFixed": "A-D unit-themed five-section pilot",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 5,
+      "random": true,
+      "audioKey": "11-core",
+      "extraAudioKey": "11-core-semester-a",
+      "imageCount": null,
+      "unitReview": "A-D have correct unit headings but omit four of nine official SAH sections; one separate nine-section teacher draft A exists | Additional original technically validated unit paper: New original nine-section 60-mark Those Teenage Things paper B, source-verified 2 MP3 | Four complete original 9-section Core unit papers (Communication, Those Teenage Things, Travellers and Tourists, Innovation); all 8 unit MP3 source-verified, teacher approval pending.",
+      "release": "new_original_unit_papers_complete_technical_QA_passed__legacy_pilots_unapproved__teacher_textbook_validation_pending",
+      "newOriginalUnitPapers": [
+        "11-core-unit2",
+        "11-core-unit1",
+        "11-core-unit3",
+        "11-core-unit4"
+      ]
+    },
+    {
+      "grade": 11,
+      "track": "elective",
+      "unitFixed": "A-D provisional; themes do not match Fame, The Mind, In the Past, Careers",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 4,
+      "random": true,
+      "audioKey": "11-elective-legacy",
+      "imageCount": null,
+      "unitReview": "all four A-D unit themes mismatch course unit titles and sections; mixed E/F cannot fix | Additional original technically validated unit paper: New original six-section 60-mark Fame paper A, source-verified 2 MP3 | Units 2 The Mind, 3 In the Past, 4 Careers now have original six-section paper drafts; do not claim full audio approval until manifest/QA confirms.",
+      "release": "new_original_four_unit_papers_technical_QA_passed__legacy_models_unapproved__teacher_review_pending",
+      "newOriginalUnitPapers": [
+        "11-elective-unit1",
+        "11-elective-unit2",
+        "11-elective-unit3",
+        "11-elective-unit4"
+      ]
+    },
+    {
+      "grade": 12,
+      "track": "core",
+      "unitFixed": "A-D provisional; titles exist but content borrowed from unrelated projects",
+      "fixed": 4,
+      "mixed": 2,
+      "otherDrafts": 4,
+      "random": true,
+      "audioKey": "12-core-legacy",
+      "imageCount": null,
+      "unitReview": "Retail Therapy, Starting University, Tourism and Hospitality, Travel and Transport headers do not establish matching listening/reading/writing source content; rebuild required | Additional original technically validated unit paper: New original nine-section 70-mark Retail Therapy paper A, source-verified 2 MP3 | Starting University Unit 2 full original 9-section 70-mark draft added; source MP3 and browser QA must pass. | Four complete original 9-section Core unit papers (Retail Therapy, Starting University, Tourism and Hospitality, Travel and Transport); all 8 unit MP3 source-verified, teacher approval pending.",
+      "release": "new_original_unit_papers_complete_technical_QA_passed__legacy_pilots_unapproved__teacher_textbook_validation_pending",
+      "newOriginalUnitPapers": [
+        "12-core-unit1",
+        "12-core-unit2",
+        "12-core-unit3",
+        "12-core-unit4"
+      ]
+    },
+    {
+      "grade": 12,
+      "track": "elective",
+      "unitFixed": "four distinct new complete unit drafts A-D",
+      "fixed": 4,
+      "mixed": 0,
+      "otherDrafts": 6,
+      "random": true,
+      "audioKey": "12-elective-units",
+      "legacyAudioKey": "12-elective-legacy",
+      "imageCount": null,
+      "unitReview": "The Arts, Doing the Right Thing, Living in a Changing World, Higher Education: all new models have 6 sections/70 marks; Unit4 writing1 updated to problem-solution; old six remain unapproved and excluded from new random",
+      "release": "structural_audio_pilot_passed_pending_teacher_curriculum_page_signoff"
+    }
+  ],
+  "safeguards": [
+    "fixed and mixed papers remain separate; reusing intact tasks does not require duplicate MP3",
+    "matching source hash or exact segmented transcript is not listening-quality certification",
+    "picture filename/label matching is not physical image teacher signoff",
+    "theme match is not proof that all vocabulary/grammar stems are sourced from unit pages",
+    "AI grading of extended writing and real-device offline operation remain unapproved"
+  ],
+  "references": {
+    "repoInventory": "EXAM_INVENTORY_2026-11-14.json",
+    "mediaAudit": "MEDIA_STATUS_2026-11-14.json",
+    "imageAudit": "G7_G8_LISTENING_IMAGE_MAPPING_AUDIT_2026-11-14.json",
+    "grade9Image": "GRADE9_LISTENING_IMAGE_VISUAL_REVIEW_2026-11-14.json",
+    "upperGate": "UPPER_GRADES_RELEASE_GATE_2026-11-14.json",
+    "grade12QA": "scripts/audit_grade12_elective_units.py",
+    "officialGrade5": "https://ict.moe.gov.om/book/PDF/5/cls5_cb_5A/files/basic-html/page10.html",
+    "officialGrade6": "https://ict.moe.gov.om/book/PDF/6/cls6_cb_6A/files/basic-html/page10.html",
+    "officialGrade8": "https://ict.moe.gov.om/book/PDF/8/cls8_cb_8A/files/basic-html/page11.html",
+    "officialGrade10": "https://ict.moe.gov.om/book/PDF/10/cls10_cb_10A/files/basic-html/page13.html",
+    "officialGrade12Elective": "https://ict.moe.gov.om/book/PDF/12/cls12_Insights3_SB/files/downloads/cls12_Insights3_SB.pdf"
+  },
+  "totalStoredFixedAndDraftPapers": 81,
+  "note": "81 archived papers including 5 newly built original Grade11/12 Core papers; 134 source-verified listening section links. All 4 new unit papers for each Grade11/12 Core track and three new Grade9 unit papers passed technical structure/mobile/audio QA. No Ministry approval or teacher textbook-page signoff.",
+  "baselineBeforeTargetedRepairs": {
+    "storedFixedAndDraftPapers": 66,
+    "verifiedListeningSectionLinks": 104,
+    "illustrationOptionReferences": 273
+  },
+  "newVerifiedAudio": {
+    "11-core-unit2": {
+      "sections": 2,
+      "sourceVerified": 2,
+      "manifest": "grade11/core/units/audio/manifest.json",
+      "qa": "Grade 11 Core Those Teenage Things full nine-section paper QA"
+    },
+    "11-elective-unit1": {
+      "sections": 2,
+      "sourceVerified": 2,
+      "manifest": "grade11/elective/units/audio/manifest.json",
+      "qa": "Grade 11 Elective Fame original complete unit paper QA"
+    },
+    "12-core-unit1": {
+      "sections": 2,
+      "sourceVerified": 2,
+      "manifest": "grade12/core/units/audio/manifest.json",
+      "qa": "Grade 12 Core Retail Therapy full nine-section paper QA"
+    },
+    "9-original-unit-papers": {
+      "sections": 6,
+      "sourceVerified": 6,
+      "manifest": "grade9/unit-exams/audio/manifest.json",
+      "qa": "Verify original Grade 9 full unit exams audio and illustrations"
+    },
+    "11-elective-units2to4": {
+      "sections": 6,
+      "sourceVerified": 6,
+      "manifest": "grade11/elective/units/audio/manifest.json",
+      "qa": "Grade 11 Elective In the Past and Careers original paper QA"
+    },
+    "12-core-unit2": {
+      "sections": 2,
+      "sourceVerified": 2,
+      "manifest": "grade12/core/units/audio/manifest.json",
+      "qa": "Grade 12 Core Starting University original Paper B QA"
+    },
+    "11-core-units1-3-4": {
+      "sections": 6,
+      "sourceVerified": 6,
+      "manifest": "grade11/core/units/audio/manifest.json",
+      "qa": "Finish Grade 11 and 12 Core missing unit paper QA"
+    },
+    "12-core-units3-4": {
+      "sections": 4,
+      "sourceVerified": 4,
+      "manifest": "grade12/core/units/audio/manifest.json",
+      "qa": "Finish Grade 11 and 12 Core missing unit paper QA"
+    }
+  },
+  "newUnitPapers": [
+    {
+      "grade": 11,
+      "track": "core",
+      "key": "11-core-unit2",
+      "desc": "New original nine-section 60-mark Those Teenage Things paper B, source-verified 2 MP3"
+    },
+    {
+      "grade": 11,
+      "track": "elective",
+      "key": "11-elective-unit1",
+      "desc": "New original six-section 60-mark Fame paper A, source-verified 2 MP3"
+    },
+    {
+      "grade": 12,
+      "track": "core",
+      "key": "12-core-unit1",
+      "desc": "New original nine-section 70-mark Retail Therapy paper A, source-verified 2 MP3"
+    },
+    {
+      "grade": 11,
+      "track": "elective",
+      "key": "11-elective-unit2",
+      "desc": "Original six-section 60-mark Unit 2 paper, content drafted; verify MP3 and teacher textbook alignment separately"
+    },
+    {
+      "grade": 11,
+      "track": "elective",
+      "key": "11-elective-unit3",
+      "desc": "Original six-section 60-mark Unit 3 paper, content drafted; verify MP3 and teacher textbook alignment separately"
+    },
+    {
+      "grade": 11,
+      "track": "elective",
+      "key": "11-elective-unit4",
+      "desc": "Original six-section 60-mark Unit 4 paper, content drafted; verify MP3 and teacher textbook alignment separately"
+    },
+    {
+      "grade": 12,
+      "track": "core",
+      "key": "12-core-unit2",
+      "desc": "Original nine-section 70-mark Starting University paper B; two MP3 generated or queued; teacher review pending"
+    },
+    {
+      "grade": 9,
+      "track": "standard",
+      "key": "9-unit1",
+      "desc": "New original 40-mark unit exam with 2 verified MP3, 15 picture choices and browser QA; textbook teacher approval pending"
+    },
+    {
+      "grade": 9,
+      "track": "standard",
+      "key": "9-unit2",
+      "desc": "New original 40-mark unit exam with 2 verified MP3, 15 picture choices and browser QA; textbook teacher approval pending"
+    },
+    {
+      "grade": 9,
+      "track": "standard",
+      "key": "9-unit3",
+      "desc": "New original 40-mark unit exam with 2 verified MP3, 15 picture choices and browser QA; textbook teacher approval pending"
+    },
+    {
+      "grade": 11,
+      "track": "core",
+      "key": "11-core-unit1",
+      "desc": "Original 60-mark nine-section Communication unit paper, two source-hash verified MP3, mobile QA passed; teacher textbook page validation pending"
+    },
+    {
+      "grade": 11,
+      "track": "core",
+      "key": "11-core-unit3",
+      "desc": "Original 60-mark nine-section Travellers and Tourists unit paper, two source-hash verified MP3, mobile QA passed; teacher textbook page validation pending"
+    },
+    {
+      "grade": 11,
+      "track": "core",
+      "key": "11-core-unit4",
+      "desc": "Original 60-mark nine-section Innovation unit paper, two source-hash verified MP3, mobile QA passed; teacher textbook page validation pending"
+    },
+    {
+      "grade": 12,
+      "track": "core",
+      "key": "12-core-unit3",
+      "desc": "Original 70-mark nine-section Tourism and Hospitality unit paper, two source-hash verified MP3, mobile QA passed; teacher textbook page validation pending"
+    },
+    {
+      "grade": 12,
+      "track": "core",
+      "key": "12-core-unit4",
+      "desc": "Original 70-mark nine-section Travel and Transport unit paper, two source-hash verified MP3, mobile QA passed; teacher textbook page validation pending"
+    }
+  ],
+  "updatedAfterTargetedRepairs": "2026-11-14",
+  "newOriginalUnitImageReferences": 45,
+  "lastTargetedCompletion": {
+    "date": "2026-11-16",
+    "scope": "Remaining Grade11 Core units 1 3 4 and Grade12 Core units 3 4",
+    "newOriginalUnitPapers": 5,
+    "sourceVerifiedMP3": 10,
+    "verifiedNineSectionPapers": 5,
+    "qaWorkflow": "Finish Grade 11 and 12 Core missing unit paper QA",
+    "humanTeacherApproval": false,
+    "certifiedTextbookPageMatch": false
+  }
+}

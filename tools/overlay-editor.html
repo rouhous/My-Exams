@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محرّر طبقة الورقة</title>
+<style>
+body{font-family:"Noto Naskh Arabic",Tahoma,Arial,sans-serif;margin:0;background:#f6f4ee;color:#123}
+header{position:sticky;top:0;background:#0f4c55;color:#fff;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:5}
+header input,header select,header button{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid #ffffff55;background:#ffffff18;color:#fff}
+header input{min-width:230px}
+header button{background:#fff;color:#0f4c55;font-weight:700;cursor:pointer;border:0}
+#stage{position:relative;margin:14px auto;max-width:1000px;background:#fff;border:1px solid #dfe6e6;border-radius:12px;overflow:hidden}
+#stage img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.rect{position:absolute;border:2px solid #0f4c55;background:rgba(15,76,85,.12);font-size:12px;color:#0f4c55;font-weight:700;padding:1px 3px;pointer-events:none}
+.rect.input{border-color:#b26a00;background:rgba(178,106,0,.12);color:#8a5200}
+#out{max-width:1000px;margin:0 auto 40px;padding:0 14px}
+#out textarea{width:100%;height:190px;font-family:monospace;font-size:12px;direction:ltr;border:1px solid #dfe6e6;border-radius:10px;padding:10px;background:#fff}
+.hint{font-size:13px;color:#5b7271;margin:10px 0;text-align:center}
+#list{max-width:1000px;margin:0 auto;padding:0 14px;font-size:13px;line-height:2}
+</style>
+</head>
+<body>
+<header>
+  <input id="paper" placeholder="معرّف الورقة مثل g12-math-adv-moe-2526-s1-r1">
+  <input id="page" type="number" value="1" min="1" style="width:80px" title="رقم الصفحة">
+  <button id="load">حمّل الصفحة</button>
+  <select id="kind"><option value="option">خيار</option><option value="input">فراغ كتابة</option></select>
+  <input id="q" type="number" value="1" min="1" style="width:80px" title="رقم السؤال">
+  <input id="i" type="number" value="0" min="0" style="width:80px" title="ترتيب الخيار (٠ للأول)">
+  <button id="undo">تراجع</button>
+  <button id="copy">انسخ JSON</button>
+</header>
+<div class="hint">اسحب بالفأرة على الصفحة لرسم مستطيل. الإحداثيات تُحفظ بمقاس الصورة الأصلي (w×h) لا بمقاس الشاشة، فتصلح للهاتف والحاسوب.</div>
+<div id="stage"><img id="img" alt="صفحة الورقة"></div>
+<div id="list"></div>
+<div id="out"><textarea id="json" readonly></textarea></div>
+<script>
+var boxes=[], W=0, H=0, page=1, paperId='';
+var stage=document.getElementById('stage'), img=document.getElementById('img');
+function render(){
+  stage.querySelectorAll('.rect').forEach(function(r){r.remove();});
+  boxes.filter(function(b){return +b.p===page;}).forEach(function(b){
+    var d=document.createElement('div');
+    d.className='rect '+b.kind;
+    d.style.left=(b.x/W*100)+'%'; d.style.top=(b.y/H*100)+'%';
+    d.style.width=(b.w/W*100)+'%'; d.style.height=(b.h/H*100)+'%';
+    d.textContent=(b.kind==='option'?('س'+b.q+' خ'+b.i):('س'+b.q));
+    stage.appendChild(d);
+  });
+  document.getElementById('list').innerHTML='<b>'+paperId+'</b> — '+boxes.length+' مستطيلًا';
+  document.getElementById('json').value=JSON.stringify({w:W,h:H,pages:[img.dataset.file||''],boxes:boxes},null,1);
+}
+document.getElementById('load').onclick=function(){
+  paperId=document.getElementById('paper').value.trim();
+  page=+document.getElementById('page').value||1;
+  var file='p-'+String(page).padStart(3,'0')+'.jpg';
+  img.dataset.file=file; img.src='/My-Exams/shared/overlay/'+paperId+'/'+file;
+  img.onload=function(){W=img.naturalWidth;H=img.naturalHeight;render();};
+  img.onerror=function(){alert('لم أجد الصورة: /shared/overlay/'+paperId+'/'+file);};
+};
+var start=null, ghost=null;
+stage.addEventListener('mousedown',function(e){
+  if(!W) return;
+  var r=stage.getBoundingClientRect();
+  start={x:(e.clientX-r.left)/r.width*W, y:(e.clientY-r.top)/r.height*H};
+  ghost=document.createElement('div'); ghost.className='rect option';
+  ghost.style.left=(start.x/W*100)+'%'; ghost.style.top=(start.y/H*100)+'%'; stage.appendChild(ghost);
+});
+window.addEventListener('mousemove',function(e){
+  if(!start||!ghost) return;
+  var r=stage.getBoundingClientRect();
+  var x=(e.clientX-r.left)/r.width*W, y=(e.clientY-r.top)/r.height*H;
+  ghost.style.left=(Math.min(x,start.x)/W*100)+'%'; ghost.style.top=(Math.min(y,start.y)/H*100)+'%';
+  ghost.style.width=(Math.abs(x-start.x)/W*100)+'%'; ghost.style.height=(Math.abs(y-start.y)/H*100)+'%';
+});
+window.addEventListener('mouseup',function(e){
+  if(!start||!ghost) return;
+  var r=stage.getBoundingClientRect();
+  var x=(e.clientX-r.left)/r.width*W, y=(e.clientY-r.top)/r.height*H;
+  var b={p:page,x:Math.round(Math.min(x,start.x)),y:Math.round(Math.min(y,start.y)),
+         w:Math.round(Math.abs(x-start.x)),h:Math.round(Math.abs(y-start.y)),
+         kind:document.getElementById('kind').value,q:+document.getElementById('q').value||1};
+  if(b.kind==='option') b.i=+document.getElementById('i').value||0;
+  ghost.remove(); ghost=null; start=null;
+  if(b.w<6||b.h<6){render();return;}
+  boxes.push(b); render();
+});
+document.getElementById('undo').onclick=function(){boxes.pop();render();};
+document.getElementById('copy').onclick=function(){var t=document.getElementById('json');t.select();document.execCommand('copy');};
+</script>
+</body>
+</html>

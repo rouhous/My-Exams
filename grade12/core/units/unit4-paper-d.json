@@ -1,0 +1,433 @@
+{
+  "id": "g12-core-unit4-original-paper",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 4,
+    "title": "Travel and Transport"
+  },
+  "durationMinutes": 180,
+  "marks": 70,
+  "status": "original_nine_section_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "bookReference": "Unit 4 Travel and Transport; exact textbook pages pending teacher review",
+  "sahReference": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json/tracks/12-core",
+  "listeningSources": [
+    "unit4-listening1-original-draft.json",
+    "unit4-listening2-original-draft.json"
+  ],
+  "sections": {
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Ali: I (1) _____ for the airport bus when you sent me the message.\nSara: (2) _____ the flight been delayed again?\nAli: Yes. We (3) _____ at the gate for two hours now.\nSara: The airline said that passengers (4) _____ to the hotel by coach.\nAli: If the delay lasts any longer, I (5) _____ the booking.",
+      "wordCount": 59,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "was waiting",
+            "have waited"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "Has",
+            "Is"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "have been waiting",
+            "waited"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "would be taken",
+            "would take"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "will cancel",
+            "would cancelling"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "vcb": {
+      "title": "Vocabulary: Travel and Transport cloze",
+      "marks": 5,
+      "passage": "Public transport helps cities reduce traffic. A passenger who is late for a flight should contact the airline about a new (1) _____. At a busy station, clear (2) _____ tell travellers which platform to use. Drivers must follow the speed (3) _____ on every road. Cyclists wear a helmet for (4) _____, and cities build special lanes for them. Many people choose trains because the (5) _____ is usually cheaper than a taxi.",
+      "wordCount": 74,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "departure",
+            "decoration",
+            "description"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "announcements",
+            "accommodations",
+            "arguments"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "limit",
+            "lamp",
+            "lesson"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "safety",
+            "salary",
+            "silence"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "fare",
+            "farm",
+            "fame"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "rdg1": {
+      "title": "Reading 1: Seven independent texts",
+      "marks": 7,
+      "texts": [
+        {
+          "passage": "Airline notice: Passengers on flight WY 704 to Dubai should go to Gate 12 at 9.15. Boarding will close twenty minutes before departure. Please keep your passport and boarding pass ready, and place liquids in a clear plastic bag.",
+          "statement": "Boarding closes twenty minutes before the plane leaves.",
+          "answer": 0
+        },
+        {
+          "passage": "Email: Dear Mr Hilal, I am sorry to tell you that the Salalah bus will leave at 7.00 tomorrow instead of 6.00. The change is because of road repairs near Adam. Your ticket stays valid, and no extra payment is needed. Kind regards, Customer Service.",
+          "statement": "Passengers must pay extra for the later bus.",
+          "answer": 1
+        },
+        {
+          "passage": "Station information: Tickets for the metro can be bought at the machine or on the mobile app. Children under five travel free with an adult. The last train leaves the central station at midnight.",
+          "statement": "Children under five need their own ticket.",
+          "answer": 1
+        },
+        {
+          "passage": "Survey: Of the 120 employees at a company, seventy-two drive to work alone, thirty-six use the company bus and twelve cycle. The company wants to encourage staff to share cars to reduce traffic near the office.",
+          "statement": "Most employees at the company drive to work alone.",
+          "answer": 0
+        },
+        {
+          "passage": "Bus company notice: Season tickets are valid for thirty days from the date of the first journey. Lost tickets cannot be replaced. Students must show a valid card each time they board the bus.",
+          "statement": "Students need to show their card on every journey.",
+          "answer": 0
+        },
+        {
+          "passage": "Travel blog: Last summer I took the overnight train across the country. The seats were comfortable and the staff were friendly, but the train arrived ninety minutes late because of a signal fault.",
+          "statement": "The writer's train arrived on time.",
+          "answer": 1
+        },
+        {
+          "passage": "Car-hire notice: Customers must be over twenty-one and show a valid licence. The car should be returned with a full tank of fuel. Any damage must be reported to the office at once, and customers must not smoke inside the vehicle.",
+          "statement": "Customers should return the car with a full tank.",
+          "answer": 0
+        }
+      ],
+      "questions": [
+        {
+          "type": "tf",
+          "stem": "Boarding closes twenty minutes before the plane leaves.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "Passengers must pay extra for the later bus.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Children under five need their own ticket.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Most employees at the company drive to work alone.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "Students need to show their card on every journey.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "The writer's train arrived on time.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Customers should return the car with a full tank.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "wrt1": {
+      "title": "Writing 1: Evaluative essay",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Write an evaluative essay of at least 100 words discussing whether cities should spend more money on public transport or on new roads. Explain both sides and give your justified opinion.",
+      "marking": "teacher five-level rubric"
+    },
+    "wrt2": {
+      "title": "Writing 2: Narrative",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Write a narrative of at least 100 words beginning: 'The announcement said that our flight would be delayed, so I decided to look for something useful to do at the airport.' Explain what happened, how you used the time and what you learned.",
+      "marking": "teacher five-level rubric"
+    },
+    "rdg2": {
+      "title": "Reading 2: Interactive university email",
+      "marks": 8,
+      "passage": "Every day, millions of people move around cities by car, bus, train and bicycle, and the way we travel affects everyone. Supporters of public transport say that a single bus can carry as many passengers as thirty cars. This means less traffic, less noise and cleaner air, especially in crowded city centres.\n\nPublic transport is also fairer. Not everyone can afford a car, and young people, elderly people and those with disabilities depend on buses and trains to reach schools, hospitals and workplaces. When a city has a reliable service, more people can take part in education and work.\n\nHowever, public transport has its weaknesses. Services may be late, and routes do not always reach quiet areas on the edge of the city. Some travellers find buses crowded in the morning and prefer the comfort of their own car. In hot weather, waiting at an open bus stop can be unpleasant.\n\nCities are trying different solutions. Some have built metro lines and special bus lanes so that buses avoid traffic. Others offer cheaper tickets in the hours when the buses are empty. A few have created shared bicycles that people can rent for a short ride between stations.\n\nIn my view, no single solution is enough. Cities should improve public transport, but they should also make walking and cycling safer. If people have a real choice, many of them will leave their cars at home.",
+      "wordCount": 235,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "How many cars can one bus replace, according to supporters?",
+          "options": [
+            "About thirty",
+            "About three",
+            "About three hundred"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Why do some people depend on public transport?",
+          "options": [
+            "They enjoy long journeys",
+            "They cannot afford a car or cannot drive",
+            "They live near the airport"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "What is one weakness of public transport?",
+          "options": [
+            "It is always free",
+            "It never stops",
+            "Services may be late"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "Why do some travellers prefer their own car?",
+          "options": [
+            "For the comfort",
+            "For the cheaper cost",
+            "For the better view"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What is the purpose of special bus lanes?",
+          "options": [
+            "To make buses louder",
+            "To help buses avoid traffic",
+            "To make journeys longer"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "What do shared bicycles allow people to do?",
+          "options": [
+            "Buy a bicycle at a low price",
+            "Cycle only at weekends",
+            "Rent a bicycle for a short ride between stations"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "Where do some cities offer cheaper tickets?",
+          "options": [
+            "During hours when buses are empty",
+            "Only for tourists",
+            "On weekends only"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What is the writer's final opinion?",
+          "options": [
+            "Cities need several solutions, including safe walking and cycling",
+            "Buses are the only answer",
+            "Cars should be forbidden"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "rdg3": {
+      "title": "Reading 3: First semester university narrative",
+      "marks": 10,
+      "passage": "Sara had been looking forward to her trip to Salalah for months. Her cousins lived there, and she planned to spend the school holiday with them. She packed her bag the night before and set her alarm for five o'clock, because her coach was leaving at half past six.\n\nAt the bus station the next morning, an announcement said that the coach was delayed by one hour. Sara sat on a bench and started to read, but after an hour the coach had still not arrived. She asked a young man at the information desk, who explained that the driver had been waiting for a replacement tyre.\n\nWhile she waited, Sara noticed an elderly woman who seemed confused. The woman held a ticket for the same coach but could not read the small print. Sara showed her where to sit and explained the new departure time. The woman, whose name was Mrs Amna, thanked her and shared some dates from her bag.\n\nWhen the coach finally arrived, the driver apologised and offered everyone a bottle of water. During the long journey, Sara and Mrs Amna talked about the places they had visited. Mrs Amna said that she was travelling to see her granddaughter, and that she often took the bus because she liked to watch the desert change colour through the window.\n\nThey arrived four hours late, but Sara's cousins were waiting at the station with a sign that said \"Welcome\". Sara realised that the delay had not spoiled her trip. She had made a new friend, and she promised to write to Mrs Amna on her birthday.",
+      "wordCount": 268,
+      "questions": [
+        {
+          "type": "short",
+          "stem": "Why did Sara set her alarm for five o'clock?",
+          "answer": "her coach left at half past six",
+          "maxWords": 6
+        },
+        {
+          "type": "short",
+          "stem": "What caused the delay of the coach?",
+          "answer": "a replacement tyre",
+          "maxWords": 3
+        },
+        {
+          "type": "short",
+          "stem": "What was the elderly woman's name?",
+          "answer": "Mrs Amna",
+          "maxWords": 3
+        },
+        {
+          "type": "short",
+          "stem": "What did the driver give everyone?",
+          "answer": "a bottle of water",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What did Sara show Mrs Amna?",
+          "answer": "where to sit",
+          "maxWords": 3
+        },
+        {
+          "stem": "How long was the first announced delay?",
+          "answer": "one hour",
+          "maxWords": 3,
+          "answers": [
+            "one hour",
+            "1 hour",
+            "an hour"
+          ],
+          "evidence": "the coach was delayed by one hour",
+          "kind": "short",
+          "type": "short"
+        },
+        {
+          "type": "mc",
+          "stem": "Why could Mrs Amna not understand her ticket?",
+          "options": [
+            "She had lost it",
+            "She could not read the small print",
+            "It was in another language"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why did Mrs Amna often take the bus?",
+          "options": [
+            "It was cheaper than a taxi",
+            "She did not have a passport",
+            "She liked watching the desert change colour"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "What did Sara promise at the end?",
+          "options": [
+            "To write to Mrs Amna on her birthday",
+            "To take the train next time",
+            "To visit the station again"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "How did Sara feel about the delay at the end of the story?",
+          "options": [
+            "It had not spoiled her trip",
+            "It had ruined her holiday",
+            "She wanted to go home"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

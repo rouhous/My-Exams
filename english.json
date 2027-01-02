@@ -1,0 +1,425 @@
+{
+ "5": {
+  "bank": "/My-Exams/grades5-6/",
+  "units": [
+   {
+    "m": "A",
+    "t": "الوحدة الأولى · Talent show"
+   },
+   {
+    "m": "B",
+    "t": "الوحدة الثانية · Then and now"
+   },
+   {
+    "m": "C",
+    "t": "الوحدة الثالثة · Let’s explore!"
+   },
+   {
+    "m": "D",
+    "t": "الوحدة الرابعة · Off to the shops"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "reading1",
+   "reading2",
+   "vocabulary",
+   "grammar",
+   "writing1",
+   "writing2"
+  ]
+ },
+ "6": {
+  "bank": "/My-Exams/grades5-6/",
+  "units": [
+   {
+    "m": "A",
+    "t": "الوحدة الأولى · Free-time fun"
+   },
+   {
+    "m": "B",
+    "t": "الوحدة الثانية · Technology"
+   },
+   {
+    "m": "C",
+    "t": "الوحدة الثالثة · Places"
+   },
+   {
+    "m": "D",
+    "t": "تدريب شامل · الوحدات ١–٣"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "reading1",
+   "reading2",
+   "vocabulary",
+   "grammar",
+   "writing1",
+   "writing2"
+  ]
+ },
+ "7": {
+  "bank": "/My-Exams/grades7-8/",
+  "units": [
+   {
+    "m": "A",
+    "t": "الوحدة الأولى · Entertainment"
+   },
+   {
+    "m": "B",
+    "t": "الوحدة الثانية · Awesome animals"
+   },
+   {
+    "m": "C",
+    "t": "الوحدة الثالثة · Travel"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "grammarvocabulary",
+   "reading1",
+   "reading2",
+   "writing1",
+   "writing2"
+  ]
+ },
+ "8": {
+  "bank": "/My-Exams/grades7-8/",
+  "units": [
+   {
+    "m": "A",
+    "t": "الوحدة الأولى · Our planet"
+   },
+   {
+    "m": "B",
+    "t": "الوحدة الثانية · Adventure sports"
+   },
+   {
+    "m": "C",
+    "t": "الوحدة الثالثة · Spend or save?"
+   },
+   {
+    "m": "D",
+    "t": "تدريب شامل · الوحدات ١–٣"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "grammarvocabulary",
+   "reading1",
+   "reading2",
+   "writing1",
+   "writing2"
+  ],
+  "skillLabels": {
+   "listening1": [
+    "انصاتي أول",
+    "سماع · اختر الصورة الصحيحة"
+   ],
+   "listening2": [
+    "انصاتي ثاني",
+    "سماع · صواب أو خطأ"
+   ],
+   "grammarvocabulary": [
+    "قواعد ومفردات",
+    "Grammar & Vocabulary"
+   ],
+   "reading1": [
+    "قراءة أول",
+    "قراءة · مطابقة الفقرات بنهاياتها"
+   ],
+   "reading2": [
+    "قراءة ثاني",
+    "قراءة · أسئلة بإجابات قصيرة"
+   ],
+   "writing1": [
+    "كتابة أول",
+    "Writing · تقرير عن رسمين بيانيين"
+   ],
+   "writing2": [
+    "كتابة ثاني",
+    "Writing · رسالة بريد إلكتروني"
+   ]
+  }
+ },
+ "9": {
+  "bank": "/My-Exams/grade9/unit-exams/",
+  "units": [
+   {
+    "m": "U1",
+    "u": 1,
+    "t": "الوحدة الأولى · Identity"
+   },
+   {
+    "m": "U2",
+    "u": 2,
+    "t": "الوحدة الثانية · Connections"
+   },
+   {
+    "m": "U3",
+    "u": 3,
+    "t": "الوحدة الثالثة · The future is now"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "grammarvocabulary",
+   "reading1",
+   "reading2",
+   "writing1",
+   "writing2"
+  ],
+  "links": {
+   "listening1": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=0&open=1",
+   "listening2": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=1&open=1",
+   "grammarvocabulary": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=2&open=1",
+   "reading1": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=3&open=1",
+   "reading2": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=4&open=1",
+   "writing1": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=5&open=1",
+   "writing2": "/My-Exams/grade9/unit-exams/?unit={u}&mode=skill&skill=6&open=1"
+  },
+  "skillLabels": {
+   "listening1": [
+    "انصاتي أول",
+    "سماع · اختيار الصورة"
+   ],
+   "listening2": [
+    "انصاتي ثاني",
+    "سماع · مقابلة"
+   ],
+   "grammarvocabulary": [
+    "قواعد ومفردات",
+    "عشر فراغات في نص واحد"
+   ],
+   "reading1": [
+    "قراءة أول",
+    "قراءة · مطابقة"
+   ],
+   "reading2": [
+    "قراءة ثاني",
+    "قراءة · إجابة قصيرة"
+   ],
+   "writing1": [
+    "كتابة أول",
+    "Writing · قصة"
+   ],
+   "writing2": [
+    "كتابة ثاني",
+    "Writing · بريد إلكتروني"
+   ]
+  }
+ },
+ "10": {
+  "bank": "/My-Exams/grade10/",
+  "units": [
+   {
+    "m": "A",
+    "t": "الوحدة الأولى · New Media"
+   },
+   {
+    "m": "B",
+    "t": "الوحدة الثانية · Climate Change"
+   },
+   {
+    "m": "C",
+    "t": "الوحدة الثالثة · Renewable Energy"
+   },
+   {
+    "m": "D",
+    "t": "الوحدة الرابعة · Civilisation"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "vocabulary",
+   "grammar",
+   "reading1",
+   "reading2",
+   "writing1",
+   "writing2"
+  ],
+  "skillLabels": {
+   "listening1": [
+    "انصاتي أول",
+    "سماع · أسئلة اختيار من متعدد"
+   ],
+   "listening2": [
+    "انصاتي ثاني",
+    "سماع · أسئلة على الحوار"
+   ],
+   "vocabulary": [
+    "مفردات",
+    "Vocabulary · اختيار من متعدد"
+   ],
+   "grammar": [
+    "قواعد",
+    "Grammar · اختيار من متعدد"
+   ],
+   "reading1": [
+    "قراءة أول",
+    "قراءة · عشرة أسئلة اختيار"
+   ],
+   "reading2": [
+    "قراءة ثاني",
+    "قراءة · إجابات قصيرة"
+   ],
+   "writing1": [
+    "كتابة أول",
+    "Writing · خمس درجات"
+   ],
+   "writing2": [
+    "كتابة ثاني",
+    "Writing · عشر درجات"
+   ]
+  }
+ },
+ "11": {
+  "bank": "/My-Exams/grade11/parts.html?track=core",
+  "units": [
+   {
+    "m": "A",
+    "u": 1,
+    "t": "الوحدة الأولى · Communication"
+   },
+   {
+    "m": "B",
+    "u": 2,
+    "t": "الوحدة الثانية · Those Teenage Things"
+   },
+   {
+    "m": "C",
+    "u": 3,
+    "t": "الوحدة الثالثة · Travellers and Tourists"
+   },
+   {
+    "m": "D",
+    "u": 4,
+    "t": "الوحدة الرابعة · Innovation"
+   },
+   {
+    "m": "E",
+    "u": "1&track=elective",
+    "t": "الوحدة الأولى (Elective) · Fame"
+   },
+   {
+    "m": "F",
+    "u": "2&track=elective",
+    "t": "الوحدة الثانية (Elective) · The Mind"
+   },
+   {
+    "m": "G",
+    "u": "3&track=elective",
+    "t": "الوحدة الثالثة (Elective) · In the Past"
+   },
+   {
+    "m": "H",
+    "u": "4&track=elective",
+    "t": "الوحدة الرابعة (Elective) · Careers"
+   }
+  ],
+  "skills": [
+   "listening1",
+   "listening2",
+   "vocabulary",
+   "grammar",
+   "grammarvocabulary",
+   "reading1",
+   "reading2",
+   "reading3",
+   "writing1",
+   "writing2"
+  ],
+  "links": {
+   "listening1": "/My-Exams/grade11/parts.html?unit={u}&skill=listening1",
+   "listening2": "/My-Exams/grade11/parts.html?unit={u}&skill=listening2",
+   "vocabulary": "/My-Exams/grade11/parts.html?unit={u}&skill=vocabulary",
+   "grammar": "/My-Exams/grade11/parts.html?unit={u}&skill=grammar",
+   "grammarvocabulary": "/My-Exams/grade11/parts.html?unit={u}&skill=grammarvocabulary",
+   "reading1": "/My-Exams/grade11/parts.html?unit={u}&skill=reading1",
+   "reading2": "/My-Exams/grade11/parts.html?unit={u}&skill=reading2",
+   "reading3": "/My-Exams/grade11/parts.html?unit={u}&skill=reading3",
+   "writing1": "/My-Exams/grade11/parts.html?unit={u}&skill=writing1",
+   "writing2": "/My-Exams/grade11/parts.html?unit={u}&skill=writing2"
+  },
+  "skillLabels": {
+   "listening1": [
+    "انصاتي أول",
+    "سماع · أسئلة اختيار"
+   ],
+   "listening2": [
+    "انصاتي ثاني",
+    "سماع · إجابات قصيرة"
+   ],
+   "vocabulary": [
+    "مفردات",
+    "Vocabulary · ٢.٥ درجة"
+   ],
+   "grammar": [
+    "قواعد",
+    "Grammar · ٢.٥ درجة"
+   ],
+   "grammarvocabulary": [
+    "قواعد ومفردات",
+    "عشر فراغات · ٥ درجات"
+   ],
+   "reading1": [
+    "قراءة أول",
+    "Reading 1 · ٥ درجات"
+   ],
+   "reading2": [
+    "قراءة ثاني",
+    "Reading 2 · ٧ درجات"
+   ],
+   "reading3": [
+    "قراءة ثالث",
+    "Reading 3 · ٨ درجات"
+   ],
+   "writing1": [
+    "كتابة أول",
+    "Writing 1 · ٥ درجات"
+   ],
+   "writing2": [
+    "كتابة ثاني",
+    "Writing 2 · ١٠ درجات"
+   ]
+  },
+  "missing": {
+   "E": [
+    "vocabulary",
+    "grammar",
+    "grammarvocabulary",
+    "reading3"
+   ],
+   "F": [
+    "vocabulary",
+    "grammar",
+    "grammarvocabulary",
+    "reading3"
+   ],
+   "G": [
+    "vocabulary",
+    "grammar",
+    "grammarvocabulary",
+    "reading3"
+   ],
+   "H": [
+    "vocabulary",
+    "grammar",
+    "grammarvocabulary",
+    "reading3"
+   ]
+  }
+ },
+ "12": {
+  "bank": "/My-Exams/grade12-skills.html",
+  "units": [],
+  "skills": []
+ }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="400" viewBox="0 0 540 400" role="img" aria-label="قمر صناعي ومبنى عال وجهاز محمول لتحديد المواقع">
+  <rect width="540" height="400" fill="#fff"/>
+  <g stroke="#111" stroke-width="2.2" fill="#fff"><rect x="60" y="52" width="56" height="40" rx="4"/><rect x="16" y="60" width="40" height="24"/><rect x="120" y="60" width="40" height="24"/><path d="M88 52 v-16"/><circle cx="88" cy="32" r="7"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M132 108 a34 34 0 0 1 -10 34"/><path d="M148 108 a50 50 0 0 1 -16 52"/>
+  </g>
+  <g stroke="#111" stroke-width="2.2" fill="#fff"><rect x="230" y="150" width="96" height="230"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M246 176 h20 v20 h-20 Z M286 176 h20 v20 h-20 Z M246 216 h20 v20 h-20 Z M286 216 h20 v20 h-20 Z M246 256 h20 v20 h-20 Z M286 256 h20 v20 h-20 Z"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.4" stroke-dasharray="7 5">
+    <path d="M170 150 L232 176"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.4" stroke-dasharray="7 5">
+    <path d="M330 200 L400 250"/>
+  </g>
+  <g stroke="#111" stroke-width="2.4" fill="#fff"><rect x="378" y="248" width="104" height="132" rx="12"/><rect x="390" y="266" width="80" height="76" rx="6"/></g>
+  <g fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M430 288c-11 0-20 9-20 20 0 15 20 32 20 32s20-17 20-32c0-11-9-20-20-20z"/><circle cx="430" cy="308" r="6" fill="#111"/>
+  </g>
+  <g><circle cx="88" cy="124" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="88" y="129" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">١</text></g>
+  <g><circle cx="300" cy="140" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="300" y="145" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٢</text></g>
+  <g><circle cx="430" cy="394" r="13" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="430" y="399" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="15" fill="#111" text-anchor="middle">٣</text></g>
+</svg>

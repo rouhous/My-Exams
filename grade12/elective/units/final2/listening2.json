@@ -1,0 +1,104 @@
+{
+ "id": "final-12-elective-f2-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 10,
+ "script": "Good morning, everyone. My name is Iman, and I want to tell you about our school's first charity market, which we held last month for the children's hospital in Muscat.\nThe idea was simple: every class ran one stall, and every rial of profit went to the hospital. Class 12A sold handmade soaps and candles, class 12B ran the second-hand book corner, and my class, 12C, baked four hundred cupcakes, which sold out in one hour.\nThe biggest surprise was the games corner. We charged fifty baisa for three throws at the coconut shy, and the queue never got shorter. Even the head teacher tried it, twice.\nBy four o'clock we counted the money three times because we could not believe the number: four hundred and fifty rials. The hospital sent us a thank-you letter, which is now on the school noticeboard.\nWe are already planning next year's market. We have learned that people give happily when you give them something small and joyful in return.",
+ "passage": "Good morning, everyone. My name is Iman, and I want to tell you about our school's first charity market, which we held last month for the children's hospital in Muscat.\nThe idea was simple: every class ran one stall, and every rial of profit went to the hospital. Class 12A sold handmade soaps and candles, class 12B ran the second-hand book corner, and my class, 12C, baked four hundred cupcakes, which sold out in one hour.\nThe biggest surprise was the games corner. We charged fifty baisa for three throws at the coconut shy, and the queue never got shorter. Even the head teacher tried it, twice.\nBy four o'clock we counted the money three times because we could not believe the number: four hundred and fifty rials. The hospital sent us a thank-you letter, which is now on the school noticeboard.\nWe are already planning next year's market. We have learned that people give happily when you give them something small and joyful in return.",
+ "questions": [
+  {
+   "stem": "The market raised money for the children's _____ in Muscat.",
+   "answer": "hospital",
+   "maxWords": 1,
+   "evidence": "our school's first charity market, which we held last month for the children's hospital in Muscat",
+   "type": "note"
+  },
+  {
+   "stem": "Class 12A sold handmade soaps and _____.",
+   "answer": "candles",
+   "maxWords": 1,
+   "evidence": "Class 12A sold handmade soaps and candles",
+   "type": "note"
+  },
+  {
+   "stem": "Class 12C baked four hundred _____.",
+   "answer": "cupcakes",
+   "maxWords": 1,
+   "evidence": "my class, 12C, baked four hundred cupcakes",
+   "type": "note"
+  },
+  {
+   "stem": "Three throws at the coconut shy cost fifty _____.",
+   "answer": "baisa",
+   "maxWords": 1,
+   "evidence": "We charged fifty baisa for three throws",
+   "type": "note"
+  },
+  {
+   "stem": "The market raised four hundred and _____ rials.",
+   "answer": "fifty",
+   "maxWords": 1,
+   "evidence": "four hundred and fifty rials",
+   "type": "note"
+  },
+  {
+   "stem": "Where is the thank-you letter now?",
+   "answer": "on the school noticeboard",
+   "maxWords": 5,
+   "answers": [
+    "on the school noticeboard",
+    "the school noticeboard",
+    "on the noticeboard"
+   ],
+   "evidence": "which is now on the school noticeboard",
+   "type": "short"
+  },
+  {
+   "stem": "Which class sold the cupcakes?",
+   "answer": "12C",
+   "maxWords": 3,
+   "answers": [
+    "12C",
+    "class 12C",
+    "my class"
+   ],
+   "evidence": "my class, 12C, baked four hundred cupcakes",
+   "type": "short"
+  },
+  {
+   "stem": "How long did the cupcakes take to sell out?",
+   "answer": "one hour",
+   "maxWords": 3,
+   "answers": [
+    "one hour",
+    "an hour",
+    "1 hour"
+   ],
+   "evidence": "which sold out in one hour",
+   "type": "short"
+  },
+  {
+   "stem": "How many times did the head teacher try the game?",
+   "answer": "twice",
+   "maxWords": 2,
+   "answers": [
+    "twice",
+    "two times"
+   ],
+   "evidence": "Even the head teacher tried it, twice",
+   "type": "short"
+  },
+  {
+   "stem": "When did they count the money?",
+   "answer": "at four o'clock",
+   "maxWords": 4,
+   "answers": [
+    "at four o'clock",
+    "four o'clock",
+    "by four o'clock"
+   ],
+   "evidence": "By four o'clock we counted the money three times",
+   "type": "short"
+  }
+ ]
+}

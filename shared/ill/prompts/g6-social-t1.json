@@ -1,0 +1,74 @@
+{
+ "grade": 6,
+ "subject": "الدراسات الاجتماعية",
+ "term": 1,
+ "prefix": "g6-social",
+ "note": "Term 1 cartoon illustrations still needed for الدراسات الاجتماعية, grade 6: 5 lessons. 0 carry a ready prompt taken from the existing prompt notes or the lesson caption; 5 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 5,
+ "ready": 0,
+ "review": 5,
+ "items": [
+  {
+   "lesson": "g6-social-u2-l2",
+   "title": "الدرس الثاني: علاقة عُمان بالخلافة الراشدة",
+   "unit": 2,
+   "target": "shared/ill/g6-social-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: الدرس الثاني: علاقة عُمان بالخلافة الراشدة؛ يشمل: وفد عُمان، عبد بن الجلندى، عقبة بن النعمان العتكي، آل الجلندى. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-social-u2-l3",
+   "title": "الدرس الثالث: منجزات عُمانية في عصر الخلافة الراشدة",
+   "unit": 2,
+   "target": "shared/ill/g6-social-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: الدرس الثالث: منجزات عُمانية في عصر الخلافة الراشدة؛ يشمل: الفتوحات الإسلامية، الملاحة البحرية، صناعة السفن، صحار. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-social-u3-l1",
+   "title": "الدرس الأول: مقوّمات الاقتصاد العُماني",
+   "unit": 3,
+   "target": "shared/ill/g6-social-u3-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: الدرس الأول: مقوّمات الاقتصاد العُماني؛ يشمل: المقوّمات الطبيعية، المقوّمات البشرية، مضيق هرمز، الأفلاج. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-social-u3-l2",
+   "title": "الدرس الثاني: قطاعات الاقتصاد العُماني",
+   "unit": 3,
+   "target": "shared/ill/g6-social-u3-l2.webp",
+   "reason": "old-svg-diagram",
+   "current_pointer": "shared/ill/g6-social-u3-l2.svg",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: الدرس الثاني: قطاعات الاقتصاد العُماني؛ يشمل: التنويع الاقتصادي، القطاع النفطي، القطاع غير النفطي، الخطة الخمسية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g6-social-u3-l3",
+   "title": "الدرس الثالث: مشاريع اقتصادية واعدة",
+   "unit": 3,
+   "target": "shared/ill/g6-social-u3-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 10-year-olds. Scene: الدرس الثالث: مشاريع اقتصادية واعدة؛ يشمل: محطة مسندم للطاقة، مصفاة الدقم، مجمّع لوى للصناعات البوليمر، مدينة خزائن الاقتصادية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  }
+ ]
+}

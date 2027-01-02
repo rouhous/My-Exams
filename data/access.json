@@ -1,0 +1,282 @@
+{
+ "version": "2026-12-31.1",
+ "siteOpen": false,
+ "title": "المحتوى المتاح الآن",
+ "notice": "",
+ "home": "/My-Exams/available",
+ "open": [],
+ "allow": [
+  "/My-Exams/arabic",
+  "/My-Exams/arabic/",
+  "/My-Exams/g12/arabic",
+  "/My-Exams/g12/arabic/",
+  "/My-Exams/g12/biology",
+  "/My-Exams/g12/biology/",
+  "/My-Exams/g12/environmental",
+  "/My-Exams/g12/environmental/",
+  "/My-Exams/g12/history",
+  "/My-Exams/g12/history/",
+  "/My-Exams/g12/islamic",
+  "/My-Exams/g12/islamic/",
+  "/My-Exams/g12/math-adv",
+  "/My-Exams/g12/math-adv/",
+  "/My-Exams/g12/math-basic",
+  "/My-Exams/g12/math-basic/",
+  "/My-Exams/g12/physics",
+  "/My-Exams/g12/physics/",
+  "/My-Exams/g12/social",
+  "/My-Exams/g12/social/",
+  "/My-Exams/math",
+  "/My-Exams/math-adv",
+  "/My-Exams/math-adv/",
+  "/My-Exams/math-basic",
+  "/My-Exams/math-basic/",
+  "/My-Exams/math/",
+  "/arabic",
+  "/arabic/",
+  "/assets/",
+  "/My-Exams/available",
+  "/My-Exams/counter-pages.html",
+  "/My-Exams/counter.html",
+  "/My-Exams/data/",
+  "/My-Exams/exams",
+  "/favicon.ico",
+  "/g12/arabic",
+  "/g12/arabic/",
+  "/g12/biology",
+  "/g12/biology/",
+  "/g12/environmental",
+  "/g12/environmental/",
+  "/g12/history",
+  "/g12/history/",
+  "/g12/islamic",
+  "/g12/islamic/",
+  "/g12/math-adv",
+  "/g12/math-adv/",
+  "/g12/math-basic",
+  "/g12/math-basic/",
+  "/g12/physics",
+  "/g12/physics/",
+  "/g12/social",
+  "/g12/social/",
+  "/My-Exams/grade",
+  "/My-Exams/icons/",
+  "/img/",
+  "/My-Exams/interactive",
+  "/manifest.webmanifest",
+  "/math",
+  "/math-adv",
+  "/math-adv/",
+  "/math-basic",
+  "/math-basic/",
+  "/math/",
+  "/My-Exams/papers",
+  "/My-Exams/papers.html",
+  "/My-Exams/past-exams",
+  "/My-Exams/past-exams.html",
+  "/My-Exams/review",
+  "/My-Exams/shared/",
+  "/My-Exams/subj12.html",
+  "/My-Exams/subject",
+  "/My-Exams/term",
+  "/My-Exams/train",
+  "/My-Exams/two12.html"
+ ],
+ "allowQuery": {
+  "paths": [
+   "/My-Exams/paper",
+   "/My-Exams/paper.html"
+  ],
+  "param": "paper",
+  "prefix": [
+   "g12-"
+  ]
+ },
+ "allowSubject": [
+  {
+   "paths": [
+    "/My-Exams/unit",
+    "/My-Exams/lesson",
+    "/My-Exams/summaries",
+    "/My-Exams/revision/rev",
+    "/My-Exams/revision/revterm"
+   ],
+   "grade": "12",
+   "subjects": [
+    "اللغة العربية",
+    "التاريخ (العالم من حولي)",
+    "الأحياء",
+    "الفيزياء",
+    "العلوم البيئية",
+    "التربية الإسلامية",
+    "الدراسات الاجتماعية (هذا وطني)",
+    "الجغرافيا والتقنيات الحديثة"
+   ]
+  }
+ ],
+ "redirects": [
+  {
+   "from": "/",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/index.html",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=5",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=5",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=5",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=5",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=6",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=6",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=6",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=6",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=7",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=7",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=7",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=7",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=8",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=8",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=8",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=8",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=9",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=9",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=9",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=9",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=10",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=10",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=10",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=10",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade?grade=11",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/grade.html?grade=11",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term?grade=11",
+   "to": "/My-Exams/available"
+  },
+  {
+   "from": "/My-Exams/term.html?grade=11",
+   "to": "/My-Exams/available"
+  }
+ ],
+ "nextExam": {
+  "source": "/My-Exams/data/exams-g12-2026-2027.json",
+  "grade": 12,
+  "path": "/My-Exams/two12.html",
+  "bySubject": {
+   "تقنية المعلومات": "./grade?grade=12",
+   "مهارات اللغة الإنجليزية": "./subject.html?grade=12&subject=%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9&term=1",
+   "مواد التخصصات الهندسية والصناعية": "./grade?grade=12",
+   "اللغة الإنجليزية (تخصصات السفر والسياحة وإدارة الأعمال وتقنية المعلومات)": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9&term=1",
+   "اللغة الفرنسية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9&term=1",
+   "اللغة الألمانية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9&term=1",
+   "اللغة الصينية": "./grade?grade=12",
+   "الرياضة المدرسية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9&term=1",
+   "الفنون التشكيلية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D8%A9&term=1",
+   "المهارات الموسيقية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9&term=1",
+   "الرياضيات الأساسية": "/My-Exams/two12.html",
+   "الرياضيات المتقدمة": "/My-Exams/two12.html",
+   "اللغة العربية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9&term=1",
+   "التاريخ (العالم من حولي)": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D9%85%D9%86%20%D8%AD%D9%88%D9%84%D9%8A&term=1",
+   "الأحياء": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1&term=1",
+   "الدراسات الاجتماعية (هذا وطني)": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20(%D9%87%D8%B0%D8%A7%20%D9%88%D8%B7%D9%86%D9%8A)&term=1",
+   "الفيزياء": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1&term=1",
+   "العلوم البيئية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9&term=1",
+   "اللغة الإنجليزية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9&term=1",
+   "الكيمياء": "./subject.html?grade=12&subject=%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1&term=1",
+   "التربية الإسلامية": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9&term=1",
+   "الجغرافيا والتقنيات الحديثة": "./subject.html?grade=12&subject=%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7%20%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9&term=1"
+  }
+ },
+ "cards": [
+  {
+   "grade": 12,
+   "title": "رياضيات — أساسية ومتقدمة",
+   "sub": "",
+   "path": "/My-Exams/two12.html"
+  }
+ ],
+ "openSubjects": {
+  "12": [
+   "الرياضيات الأساسية",
+   "الرياضيات المتقدمة"
+  ]
+ }
+}

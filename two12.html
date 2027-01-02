@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="./shared/access-gate.js?v=339f5851"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<title>الرياضيات — الصف الثاني عشر | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<style>
+:root{--c:#0f4c55;--c2:#1f7a80;--bg:#f6f4ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#123;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+.top{background:linear-gradient(135deg,var(--c),var(--c2));color:#fff;padding:14px 16px;border-radius:0 0 18px 18px;text-align:center}
+.top b{font-size:18px;font-weight:800}
+.wrap{max-width:560px;margin:18px auto;padding:0 14px 60px}
+.card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #dfe6e6;border-radius:18px;padding:18px 16px;margin-bottom:14px;text-decoration:none;color:var(--c);box-shadow:0 1px 4px rgba(15,76,85,.06)}
+.card .n{background:var(--c);color:#fff;border-radius:12px;padding:6px 10px;font-weight:800;font-size:15px}
+.card .t{flex:1}
+.card .t b{display:block;font-size:18px;font-weight:800}
+.card .t small{display:block;margin-top:4px;color:#5b7271;font-weight:700}
+.card .go{font-weight:800;font-size:20px}
+.m12v{margin:14px auto 0;max-width:560px;text-align:center;font-size:12.5px;color:#6b7f88;line-height:1.7}.m12v b{color:#0f4c55;font-weight:700}
+</style>
+</head>
+<body>
+<div class="top"><b>الرياضيات — الصف الثاني عشر</b></div>
+<main class="wrap">
+  <a class="card" href="./subj12.html?subj=basic">
+    <span class="n">١٢</span>
+    <span class="t"><b>رياضيات أساسية</b><small>اختبارات سابقة تفاعلية مع الحل والتصحيح والشرح</small></span>
+    <span class="go">‹</span>
+  </a>
+  <a class="card" href="./subj12.html?subj=adv">
+    <span class="n">١٢</span>
+    <span class="t"><b>رياضيات متقدمة</b><small>اختبارات سابقة تفاعلية مع الحل والتصحيح والشرح</small></span>
+    <span class="go">‹</span>
+  </a>
+  <div class="ad-end" data-ad-end hidden></div>
+  <div id="m12-visits" class="m12v" hidden>زيارات هذه الصفحة: <b id="m12-dev">…</b> · اليوم: <b id="m12-today">…</b></div>
+</main>
+<script>
+/* عدّاد خاص بصفحة رياضيات ١٢ وحدها (math12-counter). لا يعدّ إلا زيارات هذه الصفحة، ولا يعدّ جهاز الأستاذ. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('owner') === '1') { try { localStorage.setItem('me-owner', '1'); } catch (e) {} }
+    var owner = false; try { owner = !!localStorage.getItem('me-owner'); } catch (e) {}
+    function dayKey(d) { var m = String(d.getMonth() + 1).padStart(2, '0'); var dd = String(d.getDate()).padStart(2, '0'); return '' + d.getFullYear() + m + dd; }
+    var today = dayKey(new Date());
+    var API = 'https://abacus.jasoncameron.dev/';
+    var NS = 'myexams2026/math12-';
+    function hit(k) { return fetch(API + 'hit/' + NS + k, { cache: 'no-store' }).then(function (r) { return r.ok; }).catch(function () { return false; }); }
+    function get(k) { return fetch(API + 'get/' + NS + k, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { return (j && typeof j.value === 'number') ? j.value : null; }).catch(function () { return null; }); }
+    function show() {
+      var box = document.getElementById('m12-visits');
+      if (!box) return;
+      var dev = document.getElementById('m12-dev'), td = document.getElementById('m12-today');
+      Promise.all([get('devices'), get('day-' + today)]).then(function (v) {
+        if (v[0] === null && v[1] === null) return;
+        dev.textContent = (v[0] === null) ? '—' : v[0];
+        td.textContent = (v[1] === null) ? '—' : v[1];
+        box.hidden = false;
+      });
+    }
+    if (!owner) {
+      if (!localStorage.getItem('m12-ever')) { hit('devices').then(function (ok) { if (ok) { try { localStorage.setItem('m12-ever', today); } catch (e) {} } show(); }); }
+      if (localStorage.getItem('m12-counted') !== today) {
+        Promise.all([hit('entries'), hit('day-' + today)]).then(function (rs) { if (rs[0] && rs[1]) { try { localStorage.setItem('m12-counted', today); } catch (e) {} } show(); });
+      }
+    }
+    setTimeout(show, 1200);
+  } catch (e) {}
+})();
+</script>
+<script src="./shared/ads.js?v=9f905619" defer></script>
+</body>
+</html>
+
+

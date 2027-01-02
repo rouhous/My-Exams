@@ -1,0 +1,29 @@
+{
+ "grade": 11,
+ "subject": "الحضارة الإسلامية",
+ "term": 1,
+ "prefix": "g11-islamic-civ",
+ "note": "Term 1 cartoon illustrations still needed for الحضارة الإسلامية, grade 11: 1 lessons. 1 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 1,
+ "ready": 1,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g11-islamic-civ-u1-l2",
+   "title": "الدرس الثاني: أصول الحضارة الإسلامية وخصائصها",
+   "unit": 1,
+   "target": "shared/ill/g11-islamic-civ-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a children's Islamic civilisation revision page, bright flat colours, firm clean outlines, plain white background, wide 4:3 composition, no text, no letters, no numbers, no words anywhere in the image. Scene: a bright study room where three scholars in different styles of dress sit around one table: one holds a rolled parchment, one a bound book, one a small plan of a fort; between them an astrolabe, a globe and a balance scale; in the background a wide window shows a city with domes, arches and a bridge",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": false
+  }
+ ]
+}

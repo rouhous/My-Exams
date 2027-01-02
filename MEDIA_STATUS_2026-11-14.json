@@ -1,0 +1,163 @@
+{
+  "generated": "2026-11-14",
+  "scope": "Grades 5–12 first-semester media, no Grades 1–4",
+  "images": {
+    "5": {
+      "optionReferences": 24,
+      "missingFiles": [],
+      "scriptKeywordChecks": 20,
+      "scriptKeywordMatches": 20,
+      "visualApproval": "pending"
+    },
+    "6": {
+      "optionReferences": 24,
+      "missingFiles": [],
+      "scriptKeywordChecks": 20,
+      "scriptKeywordMatches": 16,
+      "visualApproval": "pending"
+    },
+    "7": {
+      "optionReferences": 60,
+      "missingFiles": [],
+      "scriptKeywordChecks": 0,
+      "scriptKeywordMatches": 0,
+      "visualApproval": "pending"
+    },
+    "8": {
+      "optionReferences": 60,
+      "missingFiles": [],
+      "scriptKeywordChecks": 0,
+      "scriptKeywordMatches": 0,
+      "visualApproval": "pending"
+    },
+    "9": {
+      "optionReferences": 105,
+      "missingFiles": [],
+      "scriptKeywordChecks": 0,
+      "scriptKeywordMatches": 0,
+      "visualApproval": "contact_sheet_option_labels_checked_90_references__unit_page_review_pending"
+    }
+  },
+  "audio": {
+    "5": {
+      "requiredOriginalListeningSections": 8,
+      "verifiedLinkedMP3": 8,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "6": {
+      "requiredOriginalListeningSections": 8,
+      "verifiedLinkedMP3": 8,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "7": {
+      "requiredOriginalListeningSections": 8,
+      "verifiedLinkedMP3": 8,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "8": {
+      "requiredOriginalListeningSections": 8,
+      "verifiedLinkedMP3": 8,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "9": {
+      "requiredOriginalListeningSections": 14,
+      "verifiedLinkedMP3": 14,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": [],
+      "sourceModelsWithListening": 7
+    },
+    "10": {
+      "requiredOriginalListeningSections": 6,
+      "verifiedLinkedMP3": 6,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "11-core": {
+      "requiredOriginalListeningSections": 6,
+      "verifiedLinkedMP3": 6,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "11-core-semester-a": {
+      "requiredOriginalListeningSections": 2,
+      "verifiedLinkedMP3": 2,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    },
+    "11-elective-legacy": {
+      "requiredOriginalListeningSections": 12,
+      "verifiedLinkedMP3": 12,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": [],
+      "sourceModelsWithListening": 6
+    },
+    "12-core-legacy": {
+      "requiredOriginalListeningSections": 12,
+      "verifiedLinkedMP3": 12,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": [],
+      "sourceModelsWithListening": 6
+    },
+    "12-elective-legacy": {
+      "requiredOriginalListeningSections": 12,
+      "verifiedLinkedMP3": 12,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": [],
+      "sourceModelsWithListening": 6
+    },
+    "12-elective-units": {
+      "requiredOriginalListeningSections": 8,
+      "verifiedLinkedMP3": 8,
+      "presentButNotSourceVerified": 0,
+      "missing": [],
+      "reportedReusedSources": []
+    }
+  },
+  "missingPhysicalAssets": [],
+  "editorialReviewWarnings": [
+    {
+      "grade": "6",
+      "task": "g6-d-listening-1",
+      "question": 1,
+      "kind": "image_answer_keyword_not_in_script",
+      "image": "solar-study-lamp"
+    },
+    {
+      "grade": "6",
+      "task": "g6-d-listening-1",
+      "question": 2,
+      "kind": "image_answer_keyword_not_in_script",
+      "image": "compass-hiking"
+    },
+    {
+      "grade": "6",
+      "task": "g6-d-listening-1",
+      "question": 3,
+      "kind": "image_answer_keyword_not_in_script",
+      "image": "magnifying-leaf"
+    },
+    {
+      "grade": "6",
+      "task": "g6-d-listening-1",
+      "question": 4,
+      "kind": "image_answer_keyword_not_in_script",
+      "image": "bus-timetable-tablet"
+    }
+  ],
+  "note": "Audio source SHA verification is stronger than presence-only. Semantic illustration and textbook alignment need teacher review."
+}

@@ -1,0 +1,53 @@
+{
+ "note": "اختبارات تحتاج أصل الوزارة قبل أن يُحكم على شيء فيها. لا تُعدّ محقّقة حتى يُفتح الأصل.",
+ "noCoverInFile": [
+  {
+   "id": "g6-islamic-moe-2324-s1-c",
+   "recordedSource": "zw-g06-2324-s1-15ae241c.pdf"
+  },
+  {
+   "id": "g6-social-moe-2425-s1",
+   "recordedSource": "zw-g06-2425-s1-a864c788.pdf"
+  },
+  {
+   "id": "g7-arabic-moe-2324-s1-g",
+   "recordedSource": "zw-g07-2324-s1-335f40c1.pdf"
+  },
+  {
+   "id": "g7-islamic-moe-2324-s1-b",
+   "recordedSource": "zw-g07-2324-s1-24974552.pdf"
+  },
+  {
+   "id": "g7-islamic-moe-2324-s1-c",
+   "recordedSource": "zw-g07-2324-s1-f491ac9e.pdf"
+  },
+  {
+   "id": "g7-islamic-moe-2324-s1-d",
+   "recordedSource": "zw-g07-2324-s1-89afe97b.pdf"
+  },
+  {
+   "id": "g7-islamic-moe-2324-s1-e",
+   "recordedSource": "zw-g07-2324-s1-e4560caf.pdf"
+  },
+  {
+   "id": "g8-social-moe-2526-s1",
+   "recordedSource": "zw-g08-2526-s1-38f46fd6.pdf"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "g6-maths-moe-2324-s2",
+   "what": "سقف درجات المفردة 4 بالقسم 2",
+   "basis": "نص الوزارة المطبوع في الورقة نفسها (درجتان: جميع الإجابات صحيحة أو إجابتان صحيحتان)",
+   "why": "أصل الوزارة (PDF) لم يُفتح: لا نسخة منه في ذاكرة الأرشيف المحلية، ولا يحتوي أي ملف g6 2324 s2 مخزّن على نص المفردة",
+   "status": "غير محقّق مقابل الأصل"
+  },
+  {
+   "id": "g11-arabic-moe-2324-s1-r2",
+   "what": "ست مفردات في نموذج الإجابة لا تطابق درجاتها المطبوعة",
+   "basis": "ملف الورقة نفسه فقط",
+   "why": "لا نسخة من أصل g11 2324 s1 في ذاكرة الأرشيف؛ يحتاج جلبًا عبر shared/zaw.js",
+   "status": "غير محقّق — محال إلى مالك اللغة العربية"
+  }
+ ]
+}

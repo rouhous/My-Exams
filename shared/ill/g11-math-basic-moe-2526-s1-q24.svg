@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 86" width="400" height="86" font-family="Noto Naskh Arabic, Tahoma, Arial, sans-serif">
+<rect width="400" height="86" fill="#fff"/>
+<rect x="300" y="0" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="200" y="0" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="100" y="0" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="0" y="0" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="300" y="43" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="200" y="43" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="100" y="43" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<rect x="0" y="43" width="100" height="43" fill="none" stroke="#111" stroke-width="1"/>
+<text x="350" y="27" font-size="12" text-anchor="middle" font-weight="bold">الطول بالمتر</text>
+<text x="250" y="27" font-size="12" text-anchor="middle" >٥ إلى أقل من ٨</text>
+<text x="150" y="27" font-size="12" text-anchor="middle" >٨ إلى أقل من ١٠</text>
+<text x="50" y="27" font-size="12" text-anchor="middle" >١٠ إلى أقل من ١٥</text>
+<text x="350" y="70" font-size="12" text-anchor="middle" font-weight="bold">التكرار</text>
+<text x="250" y="70" font-size="12" text-anchor="middle">٥</text>
+<text x="150" y="70" font-size="12" text-anchor="middle">١٥</text>
+<text x="50" y="70" font-size="12" text-anchor="middle">١٠</text>
+</svg>

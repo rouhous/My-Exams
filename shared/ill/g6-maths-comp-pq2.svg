@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200" font-family="sans-serif">
+<rect width="380" height="200" fill="#ffffff"/>
+<rect x="60" y="50" width="260" height="120" fill="none" stroke="#000" stroke-width="3"/>
+<line x1="60" y1="170" x2="74" y2="170" stroke="#000" stroke-width="2"/>
+<line x1="60" y1="170" x2="60" y2="156" stroke="#000" stroke-width="2"/>
+<line x1="320" y1="170" x2="306" y2="170" stroke="#000" stroke-width="2"/>
+<line x1="320" y1="170" x2="320" y2="156" stroke="#000" stroke-width="2"/>
+<line x1="60" y1="50" x2="74" y2="50" stroke="#000" stroke-width="2"/>
+<line x1="60" y1="50" x2="60" y2="64" stroke="#000" stroke-width="2"/>
+<line x1="320" y1="50" x2="306" y2="50" stroke="#000" stroke-width="2"/>
+<line x1="320" y1="50" x2="320" y2="64" stroke="#000" stroke-width="2"/>
+<text x="322" y="44" font-size="19" direction="rtl">(أ)</text>
+<text x="34" y="44" font-size="19" direction="rtl">(ب)</text>
+<text x="34" y="192" font-size="19" direction="rtl">(ج)</text>
+<text x="322" y="192" font-size="19" direction="rtl">(د)</text>
+</svg>

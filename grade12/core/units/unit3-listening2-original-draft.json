@@ -1,0 +1,86 @@
+{
+  "id": "g12-core-u3-l2-original",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "Tourism and Hospitality"
+  },
+  "skill": "Listening 2",
+  "marks": 8,
+  "script": "Part One\n\nMy name is Noura, and last winter I learned what hospitality really means. My school asked students to help at a small guesthouse in an old village during a local festival, and I volunteered because I thought it would be fun. I did not expect it to teach me so much.\n\nOn the first day, the owner, Mrs Fatma, gathered all of us in the courtyard. She explained that a guesthouse is not only a place to sleep. Visitors come to see a different way of life, and every little thing, from the first cup of coffee to the way you say goodbye, becomes part of their memory. Then she gave us our jobs. Some of us were to greet guests, others to help in the kitchen, and I was asked to look after the information desk.\n\nPart Two\n\nAt the desk, my first visitor was an elderly man who spoke very little English. He wanted to find a pharmacy, and I did not know the word in his language. I felt helpless until I drew a small map on a piece of paper and pointed to a green cross on a shop sign. He smiled, thanked me and patted my shoulder. That tiny moment made me feel that I was useful.\n\nThe busiest day was Friday, when the festival began. More than forty guests arrived at the same time, and the kitchen ran out of bread by ten in the morning. Mrs Fatma did not shout or panic. She sent two of us to the village bakery, asked another student to serve tea to the waiting guests and apologised politely to everyone in the courtyard. Within half an hour, breakfast was ready, and nobody was angry.\n\nWhen the festival ended, a family from abroad left a note in the guest book. They wrote that what they remembered most was not the building, but how warmly they had been treated. I realised that good service is mostly about attention: noticing what a person needs before they have to ask.\n\nNow, when I visit a hotel or restaurant, I look at the staff in a new way. I know how hard they work, and I always remember to say thank you.",
+  "wordCount": 372,
+  "questions": [
+    {
+      "type": "short",
+      "stem": "Where did the students volunteer?",
+      "answer": "at a small guesthouse",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Who owned the guesthouse?",
+      "answer": "Mrs Fatma",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What did Noura draw for the elderly man?",
+      "answer": "a small map",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What ran out in the kitchen on Friday?",
+      "answer": "bread",
+      "maxWords": 4
+    },
+    {
+      "type": "mc",
+      "stem": "What was Noura asked to look after?",
+      "options": [
+        "The kitchen",
+        "The information desk",
+        "The garden"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "stem": "How did Mrs Fatma behave when the guesthouse was busy?",
+      "options": [
+        "She shouted at the students",
+        "She closed the courtyard",
+        "She stayed calm and found solutions"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "stem": "What did the family write in the guest book?",
+      "options": [
+        "They remembered how warmly they were treated",
+        "They complained about the bread",
+        "They asked for a cheaper room"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mc",
+      "stem": "What does Noura believe good service is mostly about?",
+      "options": [
+        "Working very fast",
+        "Speaking many languages",
+        "Noticing what a person needs"
+      ],
+      "answer": 2
+    }
+  ],
+  "status": "rewritten_natural_monologue__audio_regenerated",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "audioStatus": "pending_source_verified_MP3",
+  "speaker": "Noura",
+  "voice": "single female speaker"
+}

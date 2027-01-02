@@ -1,0 +1,30 @@
+{
+ "grade": 11,
+ "subject": "الأحياء",
+ "term": 1,
+ "prefix": "g11-bio",
+ "note": "Term 1 cartoon illustrations still needed for الأحياء, grade 11: 1 lessons. 1 carry a ready prompt taken from the existing prompt notes or the lesson caption; 0 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 1,
+ "ready": 1,
+ "review": 0,
+ "items": [
+  {
+   "lesson": "g11-bio-u2-l3",
+   "title": "2-3 الدهون",
+   "unit": 2,
+   "target": "shared/ill/g11-bio-u2-l3.webp",
+   "reason": "old-text-figure",
+   "current_pointer": "shared/ill/g11-bio-u2-l3.webp",
+   "prompt": "2D flat cartoon illustration for a secondary-school science revision page, bright flat colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: on the left a small three-pronged backbone with three long wavy tails hanging from it, on the right a single molecule with a round head and two long wavy tails standing at a blue water surface with the round head in the water and the tails pointing up out of it",
+   "source": "doc-prompt",
+   "review": false,
+   "fc_present": true
+  }
+ ]
+}

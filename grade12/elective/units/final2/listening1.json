@@ -1,0 +1,116 @@
+{
+ "id": "final-12-elective-f2-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 10,
+ "script": "Layla: Mr Rashid, the posters are up. Everyday Oman opens on Thursday at six.\nRashid: Excellent work, Layla. How many photographs did we finally choose?\nLayla: Forty. We received one hundred and twenty entries, so the judges had a difficult week.\nRashid: What is the theme again for our visitors?\nLayla: Ordinary moments that tourists never see: a fisherman mending his net, a grandmother selling frankincense, boys playing football in the sand at sunset.\nRashid: Beautiful. And who is opening the exhibition?\nLayla: Salma Al Habsi, the photographer from the National Museum. She has promised to speak for ten minutes and then walk around and talk to the students about their pictures.\nRashid: Wonderful. Are we selling anything?\nLayla: Only the printed calendars. Each one has twelve of the best photographs, and every rial goes to the school's camera fund. We want to buy two new cameras for the photography club.\nRashid: I will take three calendars myself. See you on Thursday.",
+ "passage": "Layla: Mr Rashid, the posters are up. Everyday Oman opens on Thursday at six.\nRashid: Excellent work, Layla. How many photographs did we finally choose?\nLayla: Forty. We received one hundred and twenty entries, so the judges had a difficult week.\nRashid: What is the theme again for our visitors?\nLayla: Ordinary moments that tourists never see: a fisherman mending his net, a grandmother selling frankincense, boys playing football in the sand at sunset.\nRashid: Beautiful. And who is opening the exhibition?\nLayla: Salma Al Habsi, the photographer from the National Museum. She has promised to speak for ten minutes and then walk around and talk to the students about their pictures.\nRashid: Wonderful. Are we selling anything?\nLayla: Only the printed calendars. Each one has twelve of the best photographs, and every rial goes to the school's camera fund. We want to buy two new cameras for the photography club.\nRashid: I will take three calendars myself. See you on Thursday.",
+ "questions": [
+  {
+   "stem": "The exhibition opens on ____________ at six.",
+   "options": [
+    "Thursday",
+    "Tuesday",
+    "Friday"
+   ],
+   "answer": 0,
+   "evidence": "Everyday Oman opens on Thursday at six",
+   "type": "mc"
+  },
+  {
+   "stem": "The judges chose ____________ photographs.",
+   "options": [
+    "twenty",
+    "forty",
+    "one hundred and twenty"
+   ],
+   "answer": 1,
+   "evidence": "How many photographs did we finally choose? Forty",
+   "type": "mc"
+  },
+  {
+   "stem": "The theme of the exhibition is ____________.",
+   "options": [
+    "famous buildings",
+    "ordinary moments",
+    "tourist places"
+   ],
+   "answer": 1,
+   "evidence": "Ordinary moments that tourists never see",
+   "type": "mc"
+  },
+  {
+   "stem": "Salma Al Habsi works at the ____________.",
+   "options": [
+    "National Museum",
+    "school",
+    "newspaper"
+   ],
+   "answer": 0,
+   "evidence": "Salma Al Habsi, the photographer from the National Museum",
+   "type": "mc"
+  },
+  {
+   "stem": "The money from the calendars goes to the ____________.",
+   "options": [
+    "hospital",
+    "camera fund",
+    "art teacher"
+   ],
+   "answer": 1,
+   "evidence": "every rial goes to the school's camera fund",
+   "type": "mc"
+  },
+  {
+   "stem": "The club wants to buy ____________ new cameras.",
+   "options": [
+    "two",
+    "three",
+    "twelve"
+   ],
+   "answer": 0,
+   "evidence": "We want to buy two new cameras for the photography club",
+   "type": "mc"
+  },
+  {
+   "stem": "The judges found choosing the photos easy.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "the judges had a difficult week",
+   "type": "tf"
+  },
+  {
+   "stem": "One photo shows boys playing football at sunset.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "boys playing football in the sand at sunset",
+   "type": "tf"
+  },
+  {
+   "stem": "Salma Al Habsi will speak for an hour.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "promised to speak for ten minutes",
+   "type": "tf"
+  },
+  {
+   "stem": "Mr Rashid plans to buy three calendars.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "I will take three calendars myself",
+   "type": "tf"
+  }
+ ]
+}

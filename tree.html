@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="/My-Exams/shared/access-gate.js?v=339f5851"></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شجرة الموقع | جاهز للاختبارات</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<style>
+body{font:15px/1.7 system-ui,Tahoma,sans-serif;margin:0;background:#f7f5ee;color:#123}
+.wrap{max-width:960px;margin:0 auto;padding:16px}
+h1{font-size:20px;color:#0f4c55;margin:14px 0 6px}
+h2{font-size:16px;color:#0f4c55;margin:22px 0 6px;border-bottom:1px solid #d8e3df;padding-bottom:4px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;margin:6px 0 14px}
+th,td{padding:7px 9px;text-align:right;border-bottom:1px solid #eef2f0;font-size:14px}
+th{background:#eef4f1;color:#0f4c55;font-weight:700}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bad{color:#a4262c;font-weight:700}
+.warn{color:#8a6100}
+.note{color:#5b6b66;font-size:13px}
+.sum{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}
+.kpi{background:#fff;border:1px solid #e2e9e6;border-radius:10px;padding:10px 14px;min-width:120px}
+.kpi b{display:block;font-size:22px;color:#0f4c55}
+.kpi span{font-size:12.5px;color:#5b6b66}
+code{background:#eef2f0;padding:1px 5px;border-radius:5px;font-size:13px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>شجرة الموقع</h1>
+<p class="note">الصف ← المادة ← الفصل ← نوع الورقة. المرجع <code>data/site-tree.json</code>، والبيانات من <code>shared/papers-list.js</code> المولَّد من الملفات نفسها. هذه الصفحة تقرأ الاثنين وتُظهر ما لا يجتمع.</p>
+<div class="sum" id="sum"></div>
+<div id="out"></div>
+</div>
+<script src="./shared/papers-list.js?v=a9f99921"></script>
+<script>
+var TYPE_AR={},TYPES=[];
+fetch('./data/site-tree.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(tree){
+  (tree.types||[]).forEach(function(t){TYPES.push(t.k);TYPE_AR[t.k]=t.ar});
+  var L=window.PAPERS_LIST||{};
+  var nodes={},counts={},papers=[];
+  tree.grades.forEach(function(g){g.subjects.forEach(function(s){s.terms.forEach(function(t){
+    var k=g.g+'|'+s.s+'|'+t.t;nodes[k]=1;counts[k]={};TYPES.forEach(function(x){counts[k][x]=0});
+  })})});
+  var unplaced=[],noType=[],dupes={},labelPairs={};
+  Object.keys(L).forEach(function(g){Object.keys(L[g]).forEach(function(s){Object.keys(L[g][s]).forEach(function(t){
+    L[g][s][t].forEach(function(p){
+      var k=g+'|'+s+'|'+t;
+      if(!nodes[k]){unplaced.push({id:p.i,why:'العقدة غير موجودة: '+k});return}
+      if(!p.ty||!TYPE_AR[p.ty]){noType.push(p.i);return}
+      counts[k][p.ty]++;
+      papers.push(p);
+      var dk=k+'|'+p.ty+'|'+p.t;
+      if(labelPairs[dk]&&labelPairs[dk]!==p.i){(dupes[k]=dupes[k]||[]).push(labelPairs[dk]+' / '+p.i)}
+      else labelPairs[dk]=p.i;
+    });
+  })})});
+  var total=papers.length;
+  document.getElementById('sum').innerHTML=
+    '<div class="kpi"><b>'+total+'</b><span>ورقة موضوعة</span></div>'+
+    '<div class="kpi"><b>'+Object.keys(nodes).length+'</b><span>عقدة (صف/مادة/فصل)</span></div>'+
+    '<div class="kpi"><b class="'+(unplaced.length?'bad':'')+'">'+unplaced.length+'</b><span>خارج الشجرة</span></div>'+
+    '<div class="kpi"><b class="'+(noType.length?'bad':'')+'">'+noType.length+'</b><span>بلا نوع</span></div>';
+  var o='';
+  if(unplaced.length||noType.length){
+    o+='<h2>أوراق خارج الشجرة</h2><table><tr><th>المعرّف</th><th>السبب</th></tr>';
+    unplaced.forEach(function(u){o+='<tr><td>'+u.id+'</td><td class="bad">'+u.why+'</td></tr>'});
+    noType.forEach(function(id){o+='<tr><td>'+id+'</td><td class="bad">لا يعلن نوعه</td></tr>'});
+    o+='</table>';
+  }
+  o+='<h2>الشجرة بالعدد</h2><table><tr><th>الصف</th><th>المادة</th><th>الفصل</th>'+
+     TYPES.map(function(x){return '<th>'+TYPE_AR[x]+'</th>'}).join('')+'<th>المجموع</th></tr>';
+  tree.grades.forEach(function(g){g.subjects.forEach(function(s){s.terms.forEach(function(t){
+    var k=g.g+'|'+s.s+'|'+t.t,c=counts[k],sum=TYPES.reduce(function(a,x){return a+c[x]},0);
+    o+='<tr><td>'+g.ar+'</td><td>'+s.s+'</td><td>'+t.t+'</td>'+
+       TYPES.map(function(x){return '<td class="n'+(c[x]?'':' note')+'">'+(c[x]||'·')+'</td>'}).join('')+
+       '<td class="n"><b>'+sum+'</b></td></tr>';
+  })})});
+  o+='</table>';
+  var dk=Object.keys(dupes);
+  if(dk.length){
+    o+='<h2>أسماء مكرّرة داخل العقدة نفسها <span class="warn">('+dk.length+' عقدة)</span></h2>'+
+       '<p class="note">ورقتان تحملان الاسم نفسه والنوع نفسه في العقدة نفسها: الطالب يرى بطاقتين متطابقتين.</p>'+
+       '<table><tr><th>العقدة</th><th>الأزواج</th></tr>';
+    dk.slice(0,60).forEach(function(k){o+='<tr><td>'+k+'</td><td class="warn">'+dupes[k].join('، ')+'</td></tr>'});
+    o+='</table>';
+    if(dk.length>60)o+='<p class="note">… و'+(dk.length-60)+' عقدة أخرى.</p>';
+  }
+  document.getElementById('out').innerHTML=o;
+}).catch(function(e){document.getElementById('out').innerHTML='<p class="bad">تعذّر قراءة الشجرة: '+e+'</p>'});
+</script>
+<script src="shared/ar-digits.js?v=9891826b" defer></script>
+<script src="/My-Exams/shared/adbar.js?v=f37e86f8" defer></script>
+</body></html>

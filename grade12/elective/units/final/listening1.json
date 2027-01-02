@@ -1,0 +1,116 @@
+{
+ "id": "final-12-elective-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 10,
+ "script": "Maha: Mr Yousuf, have you seen the wall beside the sports hall yet?\nYousuf: I have. Twenty metres of grey concrete. It looks like a prison wall.\nMaha: That is exactly what we want to change. The art club wants to paint a huge mural there.\nYousuf: A mural of what?\nMaha: Omani wildlife. The Arabian leopard, the green turtle, the houbara. Animals that need our protection.\nYousuf: Who chose those animals?\nMaha: The students did. We held a vote last week. Three hundred and forty students voted, and the leopard won easily.\nYousuf: I am not surprised. But a wall that size needs permission, you know.\nMaha: We know. The head teacher has already agreed, on one condition.\nYousuf: Which is?\nMaha: That a professional artist guides us. So we wrote to Maryam Al Balushi. You know, the painter from Nizwa.\nYousuf: I know her work. Did she answer?\nMaha: Yesterday! She will come twice a week, and she refuses to take any money.\nYousuf: Excellent. And the paint? Murals are expensive.\nMaha: A paint company in Muscat is donating everything, after they saw our designs on the school website.\nYousuf: You have thought of everything. When do you start?\nMaha: Next month, after the exams. We need four weeks to finish.\nYousuf: Will every art club member paint?\nMaha: All twenty of us. And each animal will have a small sign with its name and one fact about it.\nYousuf: So the wall will teach as well as decorate.\nMaha: That is the dream. In five years, I want new students to say: this wall taught me about my country.\nYousuf: Then it will be the most important wall in the school. Come, show me the designs.",
+ "passage": "Maha: Mr Yousuf, have you seen the wall beside the sports hall yet?\nYousuf: I have. Twenty metres of grey concrete. It looks like a prison wall.\nMaha: That is exactly what we want to change. The art club wants to paint a huge mural there.\nYousuf: A mural of what?\nMaha: Omani wildlife. The Arabian leopard, the green turtle, the houbara. Animals that need our protection.\nYousuf: Who chose those animals?\nMaha: The students did. We held a vote last week. Three hundred and forty students voted, and the leopard won easily.\nYousuf: I am not surprised. But a wall that size needs permission, you know.\nMaha: We know. The head teacher has already agreed, on one condition.\nYousuf: Which is?\nMaha: That a professional artist guides us. So we wrote to Maryam Al Balushi. You know, the painter from Nizwa.\nYousuf: I know her work. Did she answer?\nMaha: Yesterday! She will come twice a week, and she refuses to take any money.\nYousuf: Excellent. And the paint? Murals are expensive.\nMaha: A paint company in Muscat is donating everything, after they saw our designs on the school website.\nYousuf: You have thought of everything. When do you start?\nMaha: Next month, after the exams. We need four weeks to finish.\nYousuf: Will every art club member paint?\nMaha: All twenty of us. And each animal will have a small sign with its name and one fact about it.\nYousuf: So the wall will teach as well as decorate.\nMaha: That is the dream. In five years, I want new students to say: this wall taught me about my country.\nYousuf: Then it will be the most important wall in the school. Come, show me the designs.",
+ "questions": [
+  {
+   "stem": "The art club wants to paint ____________.",
+   "options": [
+    "the sports hall",
+    "a wall beside the sports hall",
+    "the school gate"
+   ],
+   "answer": 1,
+   "evidence": "The art club wants to paint a huge mural there.",
+   "type": "mc"
+  },
+  {
+   "stem": "The mural will show ____________.",
+   "options": [
+    "famous footballers",
+    "Omani history",
+    "Omani wildlife"
+   ],
+   "answer": 2,
+   "evidence": "Omani wildlife. The Arabian leopard, the green turtle, the houbara.",
+   "type": "mc"
+  },
+  {
+   "stem": "The students chose the animals by ____________.",
+   "options": [
+    "voting",
+    "drawing lots",
+    "asking teachers"
+   ],
+   "answer": 0,
+   "evidence": "We held a vote last week. Three hundred and forty students voted",
+   "type": "mc"
+  },
+  {
+   "stem": "The head teacher agreed on condition that ____________.",
+   "options": [
+    "the club pays for the paint",
+    "a professional artist guides them",
+    "the work finishes in two weeks"
+   ],
+   "answer": 1,
+   "evidence": "That a professional artist guides us.",
+   "type": "mc"
+  },
+  {
+   "stem": "Maryam Al Balushi will come ____________.",
+   "options": [
+    "every day",
+    "once a week",
+    "twice a week"
+   ],
+   "answer": 2,
+   "evidence": "She will come twice a week, and she refuses to take any money.",
+   "type": "mc"
+  },
+  {
+   "stem": "The paint is donated by ____________.",
+   "options": [
+    "a company in Muscat",
+    "the head teacher",
+    "the students' families"
+   ],
+   "answer": 0,
+   "evidence": "A paint company in Muscat is donating everything",
+   "type": "mc"
+  },
+  {
+   "stem": "The wall currently looks like a garden wall.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Twenty metres of grey concrete. It looks like a prison wall.",
+   "type": "tf"
+  },
+  {
+   "stem": "The Arabian leopard won the student vote.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "the leopard won easily.",
+   "type": "tf"
+  },
+  {
+   "stem": "The painting will start before the exams.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "evidence": "Next month, after the exams. We need four weeks to finish.",
+   "type": "tf"
+  },
+  {
+   "stem": "Each animal will have a sign with one fact about it.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "evidence": "each animal will have a small sign with its name and one fact about it.",
+   "type": "tf"
+  }
+ ]
+}

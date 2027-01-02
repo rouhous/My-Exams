@@ -1,0 +1,16 @@
+/review/*
+  X-Robots-Tag: noindex, nofollow
+/preview/*
+  X-Robots-Tag: noindex, nofollow
+/analytics
+  X-Robots-Tag: noindex, nofollow
+/analytics.html
+  X-Robots-Tag: noindex, nofollow
+/counter
+  X-Robots-Tag: noindex, nofollow
+/counter.html
+  X-Robots-Tag: noindex, nofollow
+/draft-paper
+  X-Robots-Tag: noindex, nofollow
+/draft-paper.html
+  X-Robots-Tag: noindex, nofollow

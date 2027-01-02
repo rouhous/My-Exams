@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460" width="660" height="460" font-family="sans-serif"><rect width="660" height="460" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linecap="round">
+<!-- axes -->
+<line x1="90" y1="60" x2="90" y2="390"/>
+<path d="M84 68l6-10 6 10"/>
+<line x1="90" y1="390" x2="600" y2="390"/>
+<path d="M592 384l10 6-10 6"/>
+<!-- reactant level -->
+<line x1="100" y1="310" x2="230" y2="310"/>
+<!-- reaction path -->
+<path d="M230 310c34 0 52-170 110-170s64 130 110 130h60"/>
+<!-- product level -->
+<line x1="510" y1="270" x2="590" y2="270"/>
+<!-- dashed guides -->
+<line x1="90" y1="310" x2="100" y2="310" stroke-dasharray="8 7"/>
+<line x1="90" y1="270" x2="510" y2="270" stroke-dasharray="8 7"/>
+<!-- activation energy arrow -->
+<line x1="340" y1="146" x2="340" y2="304" stroke-dasharray="8 7"/>
+<path d="M334 156l6-10 6 10"/>
+<path d="M334 294l6 10 6-10"/>
+</g><g font-size="22" fill="#111111"><text x="46" y="52">الطاقة</text><text x="500" y="424">مسار التفاعل</text></g><g font-size="24" font-weight="700" fill="#111111" text-anchor="middle">
+<g stroke="#111111" stroke-width="1.6"><line x1="160" y1="310" x2="160" y2="366"/></g><circle cx="160" cy="310" r="3.4" fill="#111111"/><text x="160" y="390">١</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="340" y1="220" x2="420" y2="300"/></g><circle cx="340" cy="220" r="3.4" fill="#111111"/><text x="432" y="310">٢</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="550" y1="270" x2="596" y2="330"/></g><circle cx="550" cy="270" r="3.4" fill="#111111"/><text x="602" y="342">٣</text>
+</g></svg>

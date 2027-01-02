@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="/My-Exams/shared/access-gate.js?v=339f5851"></script>
+<meta charset="utf-8">
+<base href="/My-Exams/">
+<script src="./shared/subject-slugs.js?v=a6b9f666"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<title>اختبارات تفاعلية | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/jahez-concept.css?v=d125f855">
+<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=be09bcfa">
+<link rel="stylesheet" href="./shared/learn-path.css?v=23256ea6">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<link rel="stylesheet" href="./shared/card-grid.css?v=6835e2a2">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<style>.pv-list{display:grid;gap:10px;max-width:560px;margin:14px auto 0}.pv-list .lp-card{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--jz-line-3,#dfe6e6);border-radius:16px;padding:14px;text-decoration:none;color:var(--om-deep,#0f4c55)}.pv-list .lp-txt{flex:1;min-width:0}.pv-list .lp-txt h3{margin:0;font-size:17px;line-height:1.6}.pv-list .lp-txt p{margin:4px 0 0;color:#5b7271;font-size:12.5px;font-weight:700}.pv-list .lp-arrow{font-size:22px;color:#8aa3a0}.pv-ico{width:42px;height:42px;border-radius:12px;background:var(--jz-tint,#e9f3ef);color:var(--om-deep,#0f6258);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800}.pv-note{display:inline-block;margin-top:6px;font-size:13px;font-weight:800;color:#8a6d2f;background:#fdf6e3;border:1px solid #e6d9b8;border-radius:999px;padding:4px 12px}.pv-empty{background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:16px;padding:18px;color:#6d5c37;font-weight:800;text-align:center;line-height:1.9;max-width:560px;margin:14px auto}</style>
+<style>.pv-quick{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;padding:2px 0}.pv-quick a{background:#fff;border:1px solid var(--jz-line-3,#dfe6e6);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px;color:var(--om-deep,#0f4c55);text-decoration:none}.pv-quick a.pv-back{background:var(--om-deep,#0f6258);color:#fff;border-color:var(--om-deep,#0f6258)}</style>
+<link rel="stylesheet" href="./shared/jz-header.css?v=7fab8dfd">
+</head>
+<body class="om-shell jz nav-wide" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html">جاهز للاختبارات</a></div>
+<main class="om-content"><div class="c" style="padding:16px 14px 40px">
+<div class="pv-quick" id="quick"></div>
+<h1 class="lp-h1">اختبارات تفاعلية</h1>
+<p class="lp-sub" id="isub"></p>
+<div class="pv-list">
+  <a class="lp-card" id="cUnit" href="#"><div class="pv-ico">▤</div><div class="lp-txt"><h3>اختبارات وحدات</h3><p>اختبارات الوحدات والاختبارات القصيرة</p></div><div class="lp-arrow">‹</div></a>
+  
+</div>
+</div></main>
+<footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<script src="./shared/jahez-nav.js?v=ed2723eb"></script>
+<script src="./shared/site-identity.js?v=7e451854" defer></script>
+<script src="./shared/papers-list.js?v=a9f99921"></script>
+<script>
+var q=new URLSearchParams(location.search),g=q.get('grade')||'',sub=q.get('subject')||'',tm=q.get('term')||'1';
+document.getElementById('isub').textContent=(sub?sub+' · ':'')+'اختر نوع الاختبار';
+/* نختار الفصل الذي فيه اختبارات فعلاً: بعض المواد عندها فصل واحد فقط */
+var _terms=((window.PAPERS_LIST||{})[g]||{})[sub]||{};
+var _arr=_terms[tm]||[];
+var tmUse=tm,_note='';
+if(!_arr.length){
+  var _alt=Object.keys(_terms).filter(function(k){return (_terms[k]||[]).length;});
+  if(_alt.length){tmUse=_alt[0];_arr=_terms[tmUse]||[];_note='الاختبارات المتاحة لهذه المادة في الفصل '+(tmUse==='1'?'الأول':'الثاني')+' فقط.';}
+}
+window.__tmUse=tmUse;
+var base='./papers-list.html?grade='+encodeURIComponent(g)+'&subject='+encodeURIComponent(sub)+'&term='+encodeURIComponent(tmUse)+'&kind=';
+document.getElementById('cUnit').href=base+'unit';
+document.getElementById('cAll').href=base+'trial';
+if(_note){
+  var ns=document.getElementById('isub');
+  if(ns){var sp=document.createElement('span');sp.className='pv-note';sp.textContent=_note;ns.appendChild(document.createElement('br'));ns.appendChild(sp);}
+}
+/* لا نعرض كرتًا لا شيء خلفه */
+(function(){
+ var hasUnit=_arr.some(function(p){return p.ty==='unit'||p.ty==='short'});
+ var hasTrial=_arr.some(function(p){return p.ty==='trial'});
+ if(!hasUnit){var n=document.getElementById('cUnit');if(n)n.parentNode.removeChild(n);}
+ if(!hasTrial){var m=document.getElementById('cAll');if(m)m.parentNode.removeChild(m);}
+ if(!hasUnit&&!hasTrial){
+   var lst=document.querySelector('.pv-list');
+   if(lst){lst.innerHTML='<div class="pv-empty">لا توجد اختبارات تفاعلية منشورة لهذه المادة بعد.<br><a href="./index.html" style="display:inline-block;margin-top:10px;background:#0f4c55;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:800">اختر صفًا آخر</a></div>';}
+ }
+})();
+</script><script>
+(function(){
+ function build(){
+  var box=document.getElementById('quick'); if(!box||box.dataset.done)return; box.dataset.done='1';
+  var q=new URLSearchParams(location.search);
+  var g=q.get('grade')||'',sub=q.get('subject')||'',tm=window.__tmUse||q.get('term')||'1';
+  if(!g||!sub)return;
+  var e=encodeURIComponent;
+  var subj='./subject.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm)+'&sec=';
+  var ex='./exams.html?grade='+e(g)+'&subject='+e(sub)+'&term='+e(tm);
+  var items=[['./term.html?grade='+e(g)+'&term='+e(tm),'← المواد','pv-back'], [subj+'train','التدريب',''], [subj+'rev','المراجعة','']];
+  box.innerHTML=items.map(function(it){return '<a class="'+it[2]+'" href="'+it[0]+'">'+it[1]+'</a>'}).join('');
+ }
+ build();document.addEventListener('DOMContentLoaded',build);setTimeout(build,400);
+})();
+</script>
+<script src="/My-Exams/shared/ar-digits.js?v=9891826b" defer></script>
+<script src="/My-Exams/shared/mx-back.js?v=67d80088" defer></script>
+<script src="/My-Exams/shared/adbar.js?v=f37e86f8" defer></script>
+<script src="./shared/jz-header.js?v=30498009"></script>
+</body>
+</html>

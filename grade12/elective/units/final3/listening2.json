@@ -1,0 +1,102 @@
+{
+ "id": "final-12-elective-f3-lst2",
+ "skill": "Listening 2",
+ "title": "Listening 2",
+ "marks": 10,
+ "script": "Good morning. My name is Talal, and last term our class entered the Future Neighbourhood design competition, which asked students to design the perfect Omani neighbourhood of 2050.\nOur team of six started with a problem we all knew: in summer, nobody in our street walks anywhere, and nobody knows their neighbours. So we designed Al Waha, a neighbourhood built around shade. Every street has a covered walking path, the playgrounds have solar roofs that make electricity and shadow at the same time, and a recycled water channel runs through the middle, cooling the air and feeding the gardens.\nWe spent three weeks building the model from cardboard and an old fan motor that made the water wheel turn.\nThe judges gave us second place, and first place went to a school from Sohar. But the city planners wrote on our feedback form: this team understands that a neighbourhood is about people, not buildings. Our teacher framed that sentence, and it hangs in our classroom now.",
+ "passage": "Good morning. My name is Talal, and last term our class entered the Future Neighbourhood design competition, which asked students to design the perfect Omani neighbourhood of 2050.\nOur team of six started with a problem we all knew: in summer, nobody in our street walks anywhere, and nobody knows their neighbours. So we designed Al Waha, a neighbourhood built around shade. Every street has a covered walking path, the playgrounds have solar roofs that make electricity and shadow at the same time, and a recycled water channel runs through the middle, cooling the air and feeding the gardens.\nWe spent three weeks building the model from cardboard and an old fan motor that made the water wheel turn.\nThe judges gave us second place, and first place went to a school from Sohar. But the city planners wrote on our feedback form: this team understands that a neighbourhood is about people, not buildings. Our teacher framed that sentence, and it hangs in our classroom now.",
+ "questions": [
+  {
+   "stem": "The competition asked students to design the neighbourhood of _____.",
+   "answer": "2050",
+   "maxWords": 1,
+   "evidence": "design the perfect Omani neighbourhood of 2050",
+   "type": "note"
+  },
+  {
+   "stem": "Talal's team had _____ members.",
+   "answer": "six",
+   "maxWords": 1,
+   "evidence": "Our team of six started with a problem",
+   "type": "note"
+  },
+  {
+   "stem": "The team named their neighbourhood Al _____.",
+   "answer": "Waha",
+   "maxWords": 1,
+   "evidence": "we designed Al Waha, a neighbourhood built around shade",
+   "type": "note"
+  },
+  {
+   "stem": "They built the model in _____ weeks.",
+   "answer": "three",
+   "maxWords": 1,
+   "evidence": "We spent three weeks building the model",
+   "type": "note"
+  },
+  {
+   "stem": "The water wheel was turned by an old fan _____.",
+   "answer": "motor",
+   "maxWords": 1,
+   "evidence": "an old fan motor that made the water wheel turn",
+   "type": "note"
+  },
+  {
+   "stem": "Where was the winning school from?",
+   "answer": "Sohar",
+   "maxWords": 2,
+   "answers": [
+    "Sohar"
+   ],
+   "evidence": "first place went to a school from Sohar",
+   "type": "short"
+  },
+  {
+   "stem": "What problem did the team start with?",
+   "answer": "nobody walks in summer",
+   "maxWords": 5,
+   "answers": [
+    "nobody walks in summer",
+    "nobody walks anywhere in summer",
+    "in summer nobody walks"
+   ],
+   "evidence": "in summer, nobody in our street walks anywhere",
+   "type": "short"
+  },
+  {
+   "stem": "What do the playground roofs make?",
+   "answer": "electricity and shadow",
+   "maxWords": 4,
+   "answers": [
+    "electricity and shadow",
+    "electricity and shade"
+   ],
+   "evidence": "solar roofs that make electricity and shadow at the same time",
+   "type": "short"
+  },
+  {
+   "stem": "What cools the air in Al Waha?",
+   "answer": "a recycled water channel",
+   "maxWords": 5,
+   "answers": [
+    "a recycled water channel",
+    "the recycled water channel",
+    "a water channel"
+   ],
+   "evidence": "a recycled water channel runs through the middle, cooling the air",
+   "type": "short"
+  },
+  {
+   "stem": "Where does the framed sentence hang?",
+   "answer": "in their classroom",
+   "maxWords": 4,
+   "answers": [
+    "in their classroom",
+    "in the classroom",
+    "the classroom"
+   ],
+   "evidence": "it hangs in our classroom now",
+   "type": "short"
+  }
+ ]
+}

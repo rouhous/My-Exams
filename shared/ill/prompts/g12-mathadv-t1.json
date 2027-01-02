@@ -1,0 +1,282 @@
+{
+ "grade": 12,
+ "subject": "الرياضيات المتقدمة",
+ "term": 1,
+ "prefix": "g12-mathadv",
+ "note": "Term 1 cartoon illustrations still needed for الرياضيات المتقدمة, grade 12: 24 lessons. 0 carry a ready prompt taken from the existing prompt notes or the lesson caption; 24 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 24,
+ "ready": 0,
+ "review": 24,
+ "items": [
+  {
+   "lesson": "g12-mathadv-u1-l1",
+   "title": "1-1 الراديان",
+   "unit": 1,
+   "target": "shared/ill/g12-mathadv-u1-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1-1 الراديان؛ يشمل: راديان، π، تحويل الوحدات، دورة كاملة. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u1-l2",
+   "title": "2-1 طول القوس",
+   "unit": 1,
+   "target": "shared/ill/g12-mathadv-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 2-1 طول القوس؛ يشمل: طول القوس، s = rθ، نصف القطر. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u1-l3",
+   "title": "3-1 مساحة القطاع الدائري",
+   "unit": 1,
+   "target": "shared/ill/g12-mathadv-u1-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 3-1 مساحة القطاع الدائري؛ يشمل: مساحة القطاع، A = ½r²θ، زاوية مركزية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l1",
+   "title": "1-2 الزوايا بين ⁦0°⁩ و⁦90°⁩",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1-2 الزوايا بين ⁦0°⁩ و⁦90°⁩؛ يشمل: جا، جتا، ظا، متطابقة فيثاغورس. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l2",
+   "title": "2-2 زاوية الأساس (الزاوية المرجعية)",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 2-2 زاوية الأساس (الزاوية المرجعية)؛ يشمل: زاوية مرجعية، إشارة النسبة، أرباع الدائرة. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l3",
+   "title": "3-2 النسب المثلثية للزوايا العامة",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 3-2 النسب المثلثية للزوايا العامة؛ يشمل: دائرة الوحدة، دورية، زاوية سالبة، مدى الدالة. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l4",
+   "title": "4-2 التمثيلات البيانية للدوال المثلثية",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 4-2 التمثيلات البيانية للدوال المثلثية؛ يشمل: سعة، دور، إزاحة، منحنى ظا. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l5",
+   "title": "5-2 الدوال المثلثية العكسية",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 5-2 الدوال المثلثية العكسية؛ يشمل: دالة عكسية، مدى، زاوية رئيسية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l6",
+   "title": "6-2 المعادلات المثلثية",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 6-2 المعادلات المثلثية؛ يشمل: حل عام، دورية، معادلة من الدرجة الثانية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l7",
+   "title": "7-2 المتطابقات المثلثية",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 7-2 المتطابقات المثلثية؛ يشمل: متطابقة، قا، قتا، تبسيط. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u2-l8",
+   "title": "8-2 المزيد من المعادلات المثلثية",
+   "unit": 2,
+   "target": "shared/ill/g12-mathadv-u2-l8.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 8-2 المزيد من المعادلات المثلثية؛ يشمل: تحويل، فترة الحل، تحليل. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l1",
+   "title": "1-3 نهاية الدالة عند نقطة",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1-3 نهاية الدالة عند نقطة؛ يشمل: نهاية، من اليمين، من اليسار، وجود النهاية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l2",
+   "title": "1أ-3 نهاية الدالة كثيرة الحدود",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1أ-3 نهاية الدالة كثيرة الحدود؛ يشمل: كثيرة الحدود، تعويض مباشر، اتصال. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l3",
+   "title": "1ب-3 نهاية الدالة النسبية",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1ب-3 نهاية الدالة النسبية؛ يشمل: دالة نسبية، صورة غير معينة، تحليل، اختصار. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l4",
+   "title": "1ج-3 نهاية الدالة المعرفة بأكثر من قاعدة",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1ج-3 نهاية الدالة المعرفة بأكثر من قاعدة؛ يشمل: دالة معرفة بقواعد، نهاية من جهتين، عدم وجود النهاية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l5",
+   "title": "2-3 نهاية الدالة النسبية عند اللانهاية",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 2-3 نهاية الدالة النسبية عند اللانهاية؛ يشمل: نهاية عند اللانهاية، درجة البسط، درجة المقام، المعامل الرئيسي. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l6",
+   "title": "3-3 خواص النهايات",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 3-3 خواص النهايات؛ يشمل: خواص النهايات، المجموع، الضرب، القسمة. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u3-l7",
+   "title": "4-3 الاتصال",
+   "unit": 3,
+   "target": "shared/ill/g12-mathadv-u3-l7.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 4-3 الاتصال؛ يشمل: اتصال، شروط الاتصال، انفصال قابل للإزالة، انفصال قافز. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u4-l1",
+   "title": "1-4 المشتقة وعلاقتها بالميل",
+   "unit": 4,
+   "target": "shared/ill/g12-mathadv-u4-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 1-4 المشتقة وعلاقتها بالميل؛ يشمل: مشتقة، معدل تغير لحظي، ميل المماس، قابلية الاشتقاق. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u4-l2",
+   "title": "2-4 مشتقة دالة القوة",
+   "unit": 4,
+   "target": "shared/ill/g12-mathadv-u4-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 2-4 مشتقة دالة القوة؛ يشمل: دالة القوة، قاعدة الأس، خطية الاشتقاق. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u4-l3",
+   "title": "3-4 قاعدة السلسلة",
+   "unit": 4,
+   "target": "shared/ill/g12-mathadv-u4-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 3-4 قاعدة السلسلة؛ يشمل: قاعدة السلسلة، دالة مركبة، الدالة الداخلية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u4-l4",
+   "title": "4-4 المماس والعمودي",
+   "unit": 4,
+   "target": "shared/ill/g12-mathadv-u4-l4.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 4-4 المماس والعمودي؛ يشمل: مماس، عمودي، ميل، معادلة المستقيم. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u4-l5",
+   "title": "5-4 الدوال المتزايدة والدوال المتناقصة",
+   "unit": 4,
+   "target": "shared/ill/g12-mathadv-u4-l5.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 5-4 الدوال المتزايدة والدوال المتناقصة؛ يشمل: تزايد، تناقص، إشارة المشتقة، فترة. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g12-mathadv-u4-l6",
+   "title": "6-4 النقاط الحرجة",
+   "unit": 4,
+   "target": "shared/ill/g12-mathadv-u4-l6.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school advanced mathematics revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 16-year-olds. Scene: 6-4 النقاط الحرجة؛ يشمل: نقطة حرجة، قيمة عظمى، قيمة صغرى، اختبار المشتقة. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  }
+ ]
+}

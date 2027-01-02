@@ -1,0 +1,100 @@
+{
+  "id": "g12-elective-unit4-writing-drafts-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 4,
+    "title": "Higher Education"
+  },
+  "status": "original_drafts_teacher_review_pending",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "writing1": {
+    "id": "wrt1",
+    "type": "evaluative",
+    "marks": 15,
+    "minWords": 150,
+    "prompt": "Many school leavers face difficulties choosing a suitable higher-education course and adapting to university or vocational study. Explain the main problems they may face and suggest practical solutions. Support your ideas with examples, and organise your response as a problem–solution essay. Write at least 150 words.",
+    "grading": "five-level Ministry rating scale; teacher review",
+    "textType": "problem-solution essay",
+    "unitSkillAlignment": "Unit 4 Higher Education: writing a problem–solution essay and giving examples"
+  },
+  "writing2": {
+    "id": "wrt2",
+    "type": "informative graph description",
+    "marks": 10,
+    "minWords": 150,
+    "prompt": "The chart shows how students at a fictional school chose four post-school pathways in 2024 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.",
+    "chart": {
+      "chartType": "grouped_bar",
+      "title": "Fictional school leavers choosing education pathways, 2024–2025",
+      "unit": "students",
+      "categories": [
+        "University degree",
+        "Technical diploma",
+        "Apprenticeship",
+        "Gap-year programme"
+      ],
+      "series": [
+        {
+          "year": "2024",
+          "values": [
+            85,
+            40,
+            22,
+            13
+          ]
+        },
+        {
+          "year": "2025",
+          "values": [
+            90,
+            53,
+            28,
+            9
+          ]
+        }
+      ]
+    },
+    "teacherKeyFacts": [
+      "University degrees were the most popular in both years (85 then 90).",
+      "Technical diplomas increased from 40 to 53.",
+      "Apprenticeships increased from 22 to 28.",
+      "Gap-year programmes fell from 13 to 9.",
+      "Total students in the fictional dataset increased from 160 to 180."
+    ],
+    "grading": "teacher review; criteria from the textbook checklist: data described in paragraphs (overall, details, comparison and conclusion), words used to add extra information, figures and amounts described, Useful expressions used",
+    "unitSkillAlignment": "Post-school pathways theme; chart description practised in Unit 3 and assessed here as a cross-unit examination writing skill",
+    "chartGuide": {
+      "title": "Useful expressions",
+      "structure": [
+        "Paragraph 1: Describe the chart and the overall information it shows.",
+        "Paragraph 2: Describe the specific details of the information shown.",
+        "Paragraph 3: Describe the relationship between the figures: what is similar? What is different? Reach a conclusion."
+      ],
+      "expressions": [
+        "The graph / chart depicts … / shows … / represents …",
+        "As is shown by the graph, … / It is clear from the chart that …",
+        "There is / was a rise / fall in the number of …",
+        "A slow / steady / sharp / dramatic rise / increase / fall in … / between …",
+        "… will rise / increase / drop / fall / remain stable",
+        "This is higher / lower than …"
+      ],
+      "numbers": [
+        "almost · nearly · around · more or less · as many as · up to",
+        "rise / fall (by a half / a third / 2%) · double / treble · about / approximately 3% · just under / just over 2%",
+        "Adding information: and · with · also · too · furthermore · in addition"
+      ],
+      "checklist": [
+        "I described the data and the overall information.",
+        "I used words to add extra information.",
+        "I described figures and amounts.",
+        "I used the Useful expressions."
+      ],
+      "source": "Insights 3, Student's Book, Unit 3 Writing, pages 40, 49-50 and 124"
+    }
+  },
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / wrt1,wrt2",
+  "notes": "All figures are invented for the practice question; this is not an official graduation dataset."
+}

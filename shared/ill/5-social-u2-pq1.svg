@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="400" viewBox="0 0 620 400" role="img" aria-label="شكل شجري لأقسام العرب فيه أربعة فراغات مرقمة">
+  <rect width="620" height="400" fill="#fff"/>
+  <rect x="1.5" y="1.5" width="617" height="397" fill="none" stroke="#111" stroke-width="1.6"/>
+  <g fill="#fff" stroke="#111" stroke-width="2.2"><rect x="228" y="34" width="164" height="46" rx="8"/></g>
+  <g font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="17" fill="#111" text-anchor="middle" direction="rtl"><text x="310" y="64">العرب</text></g>
+  <g fill="none" stroke="#111" stroke-width="2"><path d="M310 80 V112 M160 112 H460 M160 112 V146 M460 112 V146"/></g>
+  <g fill="#fff" stroke="#111" stroke-width="1.6" stroke-dasharray="7 5"><rect x="88" y="146" width="144" height="48" rx="8"/><rect x="388" y="146" width="144" height="48" rx="8"/></g>
+  <g><circle cx="104.0" cy="160.0" r="11" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="104.0" y="165" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#111" text-anchor="middle">١</text></g>
+  <g><circle cx="404.0" cy="160.0" r="11" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="404.0" y="165" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#111" text-anchor="middle">٢</text></g>
+  <g fill="none" stroke="#111" stroke-width="2"><path d="M160 194 V228 M96 228 H224 M96 228 V262 M224 228 V262 M460 194 V228 M396 228 H524 M396 228 V262 M524 228 V262"/></g>
+  <g fill="#fff" stroke="#111" stroke-width="1.8"><rect x="30" y="262" width="132" height="48" rx="8"/><rect x="158" y="262" width="132" height="48" rx="8"/></g>
+  <g font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="16" fill="#111" text-anchor="middle" direction="rtl"><text x="96" y="292">العماليق</text><text x="224" y="292">طسم</text></g>
+  <g fill="#fff" stroke="#111" stroke-width="1.6" stroke-dasharray="7 5"><rect x="330" y="262" width="132" height="48" rx="8"/><rect x="458" y="262" width="132" height="48" rx="8"/></g>
+  <g><circle cx="346.0" cy="276.0" r="11" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="346.0" y="281" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#111" text-anchor="middle">٣</text></g>
+  <g><circle cx="474.0" cy="276.0" r="11" fill="#fff" stroke="#111" stroke-width="1.8"/><text x="474.0" y="281" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="13" fill="#111" text-anchor="middle">٤</text></g>
+</svg>

@@ -1,0 +1,100 @@
+{
+  "id": "g12-core-unit2-rdg2-original",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 2,
+    "title": "Starting University"
+  },
+  "skill": "Reading 2",
+  "genre": "interactive email",
+  "status": "original_unit_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "passage": "Email 1: From Salim to his cousin Mariam\n\nHi Mariam,\n\nHow are you? Thanks for your message. You asked how my first month at university has been, so here is the honest answer: busy, but good. The timetable is nothing like school. On Monday I have lectures from eight until twelve, and then nothing until a laboratory session at four. At first I wasted those empty hours on my phone, but now I use them in the library. Nobody tells you to do your homework here. You have to decide for yourself.\n\nThe food in the canteen is not bad, though I miss my mother's cooking. Living in the student residence has been the biggest change. My roommate, Hamad, comes from Salalah, and we have already agreed on a plan: quiet after ten o'clock on weekdays, and the cleaning is shared equally.\n\nHow about you? Have you decided which course to apply for?\n\nSalim\n\nEmail 2: From Mariam to Salim\n\nDear Salim,\n\nIt sounds exciting! I am still undecided. I like biology, but my father thinks I should study engineering because there are more jobs. Last week I went to an open day at a university, and I spoke to a student who said that she nearly changed course after the first semester. That made me feel better, because it means you are allowed to change your mind.\n\nDo you have any advice about money? I worry that I will spend everything in the first month.\n\nMariam\n\nEmail 3: From Salim to Mariam\n\nHi Mariam,\n\nDo not worry about changing your mind. A boy in my group started in engineering and moved to computer science after six weeks. As for money, I write down everything I spend in a small notebook, and every Friday I add it up. It sounds boring, but I found out that I spent nearly ten rials on snacks in one week!\n\nMy best advice is to join a club. I joined the science club, and I have met people from other courses. It makes the university feel smaller and friendlier.\n\nGood luck, and tell me what you decide.\n\nSalim",
+  "wordCount": 354,
+  "marks": 8,
+  "questions": [
+    {
+      "type": "mc",
+      "stem": "What does Salim say about his first month?",
+      "options": [
+        "It has been boring",
+        "It has been busy but good",
+        "It has been very easy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "stem": "What does Salim do now with the empty hours on Mondays?",
+      "options": [
+        "He studies in the library",
+        "He sleeps in his room",
+        "He goes home"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mc",
+      "stem": "What did Salim and Hamad agree on?",
+      "options": [
+        "To eat together every day",
+        "To study the same course",
+        "Quiet after ten o'clock and shared cleaning"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "stem": "What does Mariam's father think she should study?",
+      "options": [
+        "Biology",
+        "Engineering",
+        "Art"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "stem": "Why did the open day make Mariam feel better?",
+      "options": [
+        "She met her future roommate",
+        "She won a prize",
+        "She learned that students can change course"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mc",
+      "stem": "What happened to the boy in Salim's group?",
+      "options": [
+        "He changed from engineering to computer science",
+        "He left university",
+        "He failed an exam"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mc",
+      "stem": "How does Salim keep control of his money?",
+      "options": [
+        "He asks his parents",
+        "He writes down what he spends and adds it up on Fridays",
+        "He uses only cash"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mc",
+      "stem": "Why does Salim recommend joining a club?",
+      "options": [
+        "It is free",
+        "It helps with exams",
+        "It makes university feel smaller and friendlier"
+      ],
+      "answer": 2
+    }
+  ]
+}

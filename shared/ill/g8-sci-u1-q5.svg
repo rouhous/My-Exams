@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260" font-family="sans-serif">
+<rect width="340" height="260" fill="#ffffff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<rect x="120" y="52" width="200" height="150" rx="10" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<line x1="120" y1="74" x2="320" y2="74" stroke="#111111" stroke-width="1.6"/>
+<rect x="126" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="146" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="166" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="186" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="206" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="226" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="246" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="266" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="286" y="78" width="16" height="44" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="140" cy="140" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="176" cy="132" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="212" cy="146" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="248" cy="134" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="284" cy="146" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="158" cy="168" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="196" cy="172" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="232" cy="164" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="272" cy="172" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="302" cy="160" r="11" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<line x1="120" y1="186" x2="205" y2="186" stroke="#111111" stroke-width="1.6"/>
+<line x1="235" y1="186" x2="320" y2="186" stroke="#111111" stroke-width="1.6"/>
+<path d="M205,186 Q220,200 235,186" fill="none" stroke="#111111" stroke-width="1.6"/>
+<line x1="112" y1="66" x2="122" y2="66" stroke="#111111" stroke-width="1.2"/>
+<text x="106" y="70" font-size="11" fill="#111111" text-anchor="end">البشرة العليا</text>
+<line x1="112" y1="100" x2="122" y2="100" stroke="#111111" stroke-width="1.2"/>
+<text x="106" y="104" font-size="11" fill="#111111" text-anchor="end">الطبقة العمادية</text>
+<line x1="112" y1="148" x2="122" y2="148" stroke="#111111" stroke-width="1.2"/>
+<text x="106" y="152" font-size="11" fill="#111111" text-anchor="end">الطبقة الإسفنجية</text>
+<line x1="112" y1="196" x2="130" y2="196" stroke="#111111" stroke-width="1.2"/>
+<text x="106" y="200" font-size="11" fill="#111111" text-anchor="end">البشرة السفلى</text>
+<text x="220" y="226" font-size="11" fill="#111111" text-anchor="middle">ثغر</text>
+<line x1="220" y1="218" x2="220" y2="198" stroke="#111111" stroke-width="1"/>
+</svg>

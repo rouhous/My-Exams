@@ -1,0 +1,94 @@
+{
+  "id": "g12-elective-unit3-rdg1-draft-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "Living in a Changing World"
+  },
+  "skill": "Reading 1",
+  "genre": "four-email interactive exchange",
+  "status": "original_450_500_word_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 12,
+  "passage": "Email 1 — From Sara to her uncle Saif\n\nDear Uncle Saif,\n\nI hope you and the family are well. I am writing because I need your help with a school project. Our English teacher has asked us to prepare a presentation called \"Then and Now\" about how life in our town has changed over the last forty years. I have already asked Grandfather a few questions, but he said that you remember the changes better than he does, because you worked in the market for so long.\n\nCould you tell me three things: how people used to shop, how they kept in touch with relatives who lived far away, and what you think was better in the past? I would also like to know what you think is better today. I have to speak for five minutes, so I need some good examples.\n\nWith love,\nSara\n\nEmail 2 — From Uncle Saif to Sara\n\nDear Sara,\n\nWhat a wonderful project! I am happy to help. When I was your age, there was one small market in the town centre, and everyone went there early in the morning, before the heat. Shopkeepers knew every customer by name. If you did not have enough money that day, they simply wrote your name in a notebook and you paid later. Today we have large shopping centres and websites where you can order almost anything without leaving your chair. It is very convenient, but I miss the conversations.\n\nKeeping in touch was also very different. My brother worked in Kuwait for six years, and we spoke to him only twice a year, by telephone, at a cost that made my father nervous. Mostly we waited for letters, which took three weeks to arrive. Now you can see your friends on a screen in seconds.\n\nIf you ask me what was better, I would say that life was slower and neighbours had more time for each other. On the other hand, the changes have brought clean water in every house, better hospitals and more chances for girls to study, and I would not want to go back. The best answer, perhaps, is to keep the good habits of the past while using the tools of today.\n\nYour uncle,\nSaif\n\nEmail 3 — From Sara to Uncle Saif\n\nDear Uncle Saif,\n\nThank you so much! Your answers were exactly what I needed. I have decided to make two posters, one for the old market and one for the new shopping centre, and to end my talk with your sentence about keeping the good habits. Grandfather says that he is proud of me, and Mum has promised to take photographs of the old market for the display.\n\nI will tell you how the presentation goes.\n\nLove,\nSara",
+  "wordCount": 461,
+  "questions": [
+    {
+      "type": "short",
+      "stem": "What is the title of Sara's presentation?",
+      "answer": "Then and Now",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Where did Uncle Saif work for a long time?",
+      "answer": "in the market",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "How long must Sara speak for?",
+      "answer": "five minutes",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "How did shopkeepers record what customers owed?",
+      "answer": "in a notebook",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Where did Uncle Saif's brother work?",
+      "answer": "in Kuwait",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "How long did letters take to arrive?",
+      "answer": "three weeks",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Who will take photographs of the old market?",
+      "answer": "Sara's mum",
+      "maxWords": 4
+    },
+    {
+      "type": "gap",
+      "stem": "Sara has to talk about how her town has changed over the last ______ years.",
+      "answer": "forty",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Uncle Saif says life in the past was ______.",
+      "answer": "slower",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Today there is clean ______ in every house.",
+      "answer": "water",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Sara will make ______ posters.",
+      "answer": "two",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Sara will end her talk with her uncle's sentence about keeping the good ______.",
+      "answer": "habits",
+      "maxWords": 3
+    }
+  ],
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg1",
+  "notes": "Fictional bus shelter; revised design, accessible information, solar and data privacy; seven short answers and five gaps."
+}

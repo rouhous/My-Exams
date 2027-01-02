@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+<rect width="480" height="320" fill="#fff"/>
+<g stroke="#000" stroke-width="2.2" fill="none"><line x1="70" y1="240" x2="440" y2="240"/><line x1="70" y1="240" x2="70" y2="58"/></g>
+<g stroke="#c8c8c8" stroke-width="1">
+<line x1="70" y1="188" x2="440" y2="188"/>
+<line x1="70" y1="136" x2="440" y2="136"/>
+<line x1="70" y1="84" x2="440" y2="84"/>
+<line x1="130" y1="58" x2="130" y2="240"/>
+<line x1="190" y1="58" x2="190" y2="240"/>
+<line x1="250" y1="58" x2="250" y2="240"/>
+<line x1="310" y1="58" x2="310" y2="240"/>
+<line x1="370" y1="58" x2="370" y2="240"/>
+<line x1="430" y1="58" x2="430" y2="240"/>
+</g>
+<polyline points="70,115.2 100.0,104.79999999999998 130,81.4 160.0,68.4 190,68.4 220.0,86.6 250,115.2 280.0,120.4 310,115.2 340.0,102.20000000000002 370,81.4 400.0,68.4 430,68.4" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="70" y="258" font-size="12" text-anchor="middle">0</text>
+<text x="130" y="258" font-size="12" text-anchor="middle">1</text>
+<text x="190" y="258" font-size="12" text-anchor="middle">2</text>
+<text x="250" y="258" font-size="12" text-anchor="middle">3</text>
+<text x="310" y="258" font-size="12" text-anchor="middle">4</text>
+<text x="370" y="258" font-size="12" text-anchor="middle">5</text>
+<text x="430" y="258" font-size="12" text-anchor="middle">6</text>
+<text x="60" y="192" font-size="12" text-anchor="end">1</text>
+<text x="60" y="140" font-size="12" text-anchor="end">2</text>
+<text x="60" y="88" font-size="12" text-anchor="end">3</text>
+<text x="255" y="286" font-size="13" text-anchor="middle">الزمن (ثانية)</text>
+<text x="70" y="40" font-size="13" text-anchor="start">حجم الهواء في الرئتين (لتر)</text>
+</svg>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<script src="./shared/subject-slugs.js?v=a6b9f666"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<meta name="robots" content="noindex">
+<title>المحتوى المتاح الآن | جاهز للاختبارات</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/jahez-concept.css?v=d125f855">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<style>
+.av-wrap{max-width:760px;margin:0 auto;padding:18px 14px 60px}
+.av-head{display:flex;align-items:center;gap:10px;padding:6px 2px 14px}
+.av-head img{width:36px;height:36px;display:block}
+.av-head b{font-size:17px;color:#0f4c55}
+.av-note{background:#fff;border:1px solid #dfe6e6;border-right:5px solid #0f4c55;border-radius:16px;padding:14px 16px;color:#204a49;font-weight:700;line-height:1.9;font-size:14.5px}
+.av-h{font-size:19px;margin:22px 4px 10px;color:#0f4c55}
+.av-list{display:grid;gap:12px}
+.av-card{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid #dfe6e6;border-radius:18px;padding:12px 14px;text-decoration:none;color:#0f4c55;box-shadow:0 6px 18px rgba(15,76,85,.06)}
+.av-card .thumb{flex:0 0 78px;width:78px;aspect-ratio:1240/1754;border-radius:10px;overflow:hidden;background:#0a1c3d;box-shadow:0 4px 12px rgba(10,28,61,.25)}
+.av-card .thumb img{width:100%;height:100%;display:block;object-fit:cover}
+.av-card .body{flex:1;min-width:0}
+.av-card b{display:block;font-size:17px;font-weight:800;line-height:1.6}
+.av-card small{display:block;margin-top:6px;color:#5b7271;font-weight:700;font-size:13px;line-height:1.8}
+.av-card .go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;background:#0f4c55;color:#fff;border-radius:999px;padding:9px 18px;font-weight:800;font-size:14px}
+.av-top{display:grid;gap:10px;margin:14px 0 4px}
+.ex-card{display:block;text-decoration:none;color:#0f4c55;background:linear-gradient(165deg,#FFF8E8 0%,#FCEDCF 100%);border:1px solid rgba(217,181,113,.70);border-radius:16px;padding:14px 16px 13px;box-shadow:0 10px 26px -14px rgba(176,138,69,.65), inset 0 0 0 1px rgba(217,181,113,.35)}
+.ex-card .lbl{display:block;font-size:11.5px;font-weight:800;color:#8A6520;letter-spacing:.2px}
+.ex-card b{display:block;margin-top:4px;font-size:19px;font-weight:800;line-height:1.5;color:#3d2f10}
+.ex-card .when{display:block;margin-top:6px;font-size:13.5px;font-weight:800;color:#7A5716}
+.ex-card .meta{display:block;margin-top:4px;font-size:12.5px;font-weight:700;color:#8a7550}
+.ex-card .bar{display:block;height:4px;border-radius:3px;background:rgba(176,138,69,.22);margin-top:10px;overflow:hidden}
+.ex-card .bar i{display:block;height:100%;border-radius:3px;background:#b08a45}
+.ex-card .go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:#0f4c55;color:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:13.5px}
+.g-card{display:flex;align-items:center;gap:12px;text-decoration:none;color:#0f4c55;background:#fff;border:1px solid #dfe6e6;border-radius:16px;padding:13px 15px;box-shadow:0 6px 18px rgba(15,76,85,.06)}
+.g-card .num{flex:0 0 46px;width:46px;height:46px;border-radius:12px;background:#0f4c55;color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800}
+.g-card .t{flex:1;min-width:0}
+.g-card b{display:block;font-size:17px;font-weight:800}
+.g-card small{display:block;margin-top:3px;color:#5b7271;font-weight:700;font-size:12.5px;line-height:1.7}
+.av-empty{background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:16px;padding:18px;color:#6d5c37;font-weight:800;text-align:center;line-height:1.9}
+</style>
+</head>
+<body class="om-shell jz">
+<main class="av-wrap">
+  <div class="av-head"><img src="./shared/icons/jahez-logo-round.png" alt=""><b>جاهز للاختبارات</b></div>
+  <div class="av-note" id="av-notice" hidden></div>
+  <div class="av-top" id="av-top"></div>
+  <h2 class="av-h" id="av-title">المحتوى المتاح الآن</h2>
+  <div class="av-list" id="av-list"><div class="av-empty">جارٍ التحميل…</div></div>
+</main>
+<footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<script>
+(function(){
+  var cfgUrl='./data/access.json?v=87605627-12-25.1';
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  /* بطاقة الصف الثاني عشر + بطاقة الاختبار القادم (نفس شكل rouhous.com) */
+  var ARD=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function arNum(n){return String(n).replace(/[0-9]/g,function(d){return ARD[+d]})}
+  function arDate(iso){var p=iso.split('-').map(Number);return arNum(p[2])+'/'+arNum(p[1])+'/'+arNum(p[0])}
+  function whenText(d){
+    if(d<0)return 'انتهى';
+    if(d===0)return 'اليوم';
+    if(d===1)return 'غدًا';
+    if(d===2)return 'بعد يومين';
+    if(d<=10)return 'بعد '+arNum(d)+' أيام';
+    return 'بعد '+arNum(d)+' يومًا';
+  }
+  function startsAt(e){var p=e.date.split('-').map(Number);var t=(e.start||'08:00').split(':').map(Number);return new Date(p[0],p[1]-1,p[2],t[0],t[1],0,0)}
+  function daysLeft(iso){var p=iso.split('-').map(Number);var t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(p[0],p[1]-1,p[2])-t)/86400000)}
+  function paintTop(cfg){
+    var top=document.getElementById('av-top'); if(!top) return;
+    var list=(cfg.cards||[]).slice();
+    if(!list.length&&cfg.gradeCard) list=[cfg.gradeCard];
+    var ne=cfg.nextExam;
+    var out='';
+    list.forEach(function(gc){
+      out+='<a class="g-card" href="'+esc(gc.path||'/My-Exams/grade?grade=12')+'">'
+        +'<span class="num">'+arNum(gc.grade||12)+'</span>'
+        +'<span class="t"><b>'+esc(gc.title||'الصف الثاني عشر')+'</b>'
+        +'<small>'+esc(gc.sub||'')+'</small></span>'
+        +'<span class="go" style="margin:0">افتح ‹</span></a>';
+    });
+    top.innerHTML=out;
+    /* الطالب وصل هنا من صفحة محجوبة: نُعيده إلى مادة الصفحة نفسها، لا إلى صفحة الرياضيات. */
+    try{
+      var fromQ=new URLSearchParams(location.search).get('from')||'';
+      var fs=/[?&]subject=([^&]+)/.exec(fromQ);
+      if(fs){
+        var sn=decodeURIComponent(fs[1].replace(/\+/g,' '));
+        var fg=(/[?&]grade=(\d+)/.exec(fromQ)||[])[1]||(cfg.grade||12);
+        if(sn) top.insertAdjacentHTML('afterbegin','<a class="g-card" href="./subject.html?grade='+encodeURIComponent(fg)+'&subject='+encodeURIComponent(sn)+'&term=1">'
+          +'<span class="num">'+arNum(fg)+'</span>'
+          +'<span class="t"><b>'+esc(sn)+'</b><small>ملخصات الوحدات والمراجعة</small></span>'
+          +'<span class="go" style="margin:0">افتح \u2039</span></a>');
+      }
+    }catch(e){}
+    if(!ne||!ne.source) return;
+    fetch(ne.source,{cache:'no-store'}).then(function(r){return r.json()}).then(function(T){
+      var now=new Date();
+      var list=(T.exams||[]).filter(function(e){return startsAt(e)>now});
+      if(!list.length) return;
+      var dates=list.map(function(e){return e.date}).sort();
+      var day=list.filter(function(e){return e.date===dates[0]});
+      if(day.some(function(e){return e.subject.indexOf('الأساسية')>=0}))
+        day=day.filter(function(e){return e.subject.indexOf('المتقدمة')<0});
+      var e=day[0], d=daysLeft(e.date);
+      var prog=Math.max(6,Math.min(100,Math.round(100-Math.max(0,d)/45*100)));
+      var subj=day.map(function(x){return x.subject}).join(' · ');
+      /* البطاقة تفتح صفحة مادة الاختبار نفسه (صفحة البطاقتين)، لا صفحة عامة. */
+      var bySub=ne.bySubject||{};
+      /* الرياضيات في الصف ١٢ فرعان في اليوم نفسه: البطاقة صفحة البطاقتين لا فرعًا واحدًا،
+         وعنوانها يجمع الفرعين. وبصمة إصدار في الرابط تمنع خدمة نسخة قديمة من الكاش. */
+      var isMath=day.some(function(x){return /الرياضيات/.test(x.subject)});
+      /* البطاقة تفتح مادة الاختبار نفسه: المسار من access.json، وإلا صفحة المادة.
+         لا تُحوَّل مادة غير الرياضيات إلى صفحة الرياضيات أبدًا. */
+      var g12=ne.grade||12;
+      function subjLink(name){
+        if(bySub[name]) return bySub[name];
+        if(/الرياضيات/.test(name)) return ne.path||'/My-Exams/two12.html';
+        return './subject.html?grade='+g12+'&subject='+encodeURIComponent(name)+'&term=1';
+      }
+      var link=isMath?(ne.path||'/My-Exams/two12.html'):subjLink(e.subject);
+      link+=(link.indexOf('?')<0?'?':'&')+'v=20261229';
+      var label=isMath?'رياضيات — أساسية ومتقدمة':subj;
+      var card='<a class="ex-card" href="'+esc(link)+'">'
+        +'<span class="lbl">الاختبار القادم — الصف الثاني عشر</span>'
+        +'<b>'+esc(label)+'</b>'
+        +'<span class="when">'+esc(e.weekday||'')+' '+arDate(e.date)+' — '+whenText(d)+'</span>'
+        +'<span class="meta">تبدأ '+(e.start?arNum(e.start.replace(':',':')):'')+' · مدة الاختبار '+arNum(e.duration||180)+' دقيقة</span>'
+        +(String(subj).indexOf('الرياضيات')>=0?'<span class="meta">يشمل الفرعان: أساسية ومتقدمة</span>':'')
+        +'<span class="bar"><i style="width:'+prog+'%"></i></span>'
+        +'<span class="go">استعد الآن ‹</span></a>';
+      top.insertAdjacentHTML('beforeend',card);
+    }).catch(function(){});
+  }
+  fetch(cfgUrl,{cache:'no-store'}).then(function(r){return r.json()}).then(function(cfg){
+    paintTop(cfg);
+    var nt=document.getElementById('av-notice');
+    if(nt){ if(cfg.notice){ nt.textContent=cfg.notice; } else { nt.hidden=true; } }
+    if(cfg.title) document.getElementById('av-title').textContent=cfg.title;
+    var items=cfg.open||[], list=document.getElementById('av-list');
+    if(!items.length){ var h=document.getElementById('av-title'); if(h) h.hidden=true; if(list) list.hidden=true; return; }
+    if(!items.length){list.innerHTML='<div class="av-empty">لا يوجد محتوى مفتوح الآن.</div>';return}
+    list.innerHTML=items.map(function(it){
+      return '<a class="av-card" href="'+esc(it.path)+'">'
+        +(it.img?'<span class="thumb"><img src="'+esc(it.img)+'" alt="" loading="lazy"></span>':'')
+        +'<span class="body"><b>'+esc(it.title||'')+'</b>'
+        +'<small>'+esc(it.desc||'')+'</small>'
+        +'<span class="go">افتح الصفحة ‹</span></span></a>';
+    }).join('');
+  }).catch(function(){
+    document.getElementById('av-notice').textContent='تعذر تحميل قائمة المحتوى. حدّث الصفحة.';
+    document.getElementById('av-list').innerHTML='';
+  });
+})();
+</script>
+<script src="./shared/site-identity.js?v=7e451854" defer></script>
+<script src="/My-Exams/shared/adbar.js?v=f37e86f8" defer></script>
+</body>
+</html>

@@ -1,0 +1,1420 @@
+{
+  "version": "2026-11-13-v5",
+  "basis": "Grade 7/8 official teacher or pupil scope and sequence, Grade 9 source overview; classification of individual tasks is an editorial audit, not Ministry certification",
+  "standards": {
+    "7": {
+      "units": [
+        "Entertainment",
+        "Awesome animals",
+        "Travel"
+      ],
+      "refs": [
+        "https://ict.moe.gov.om/book/PDF/7/cls7_sb_7A/files/downloads/cls7_sb_7A.pdf"
+      ],
+      "objectives": [
+        {
+          "grammar": [
+            "present perfect with since / for",
+            "present continuous for planned arrangements"
+          ],
+          "vocabulary": [
+            "jobs in entertainment",
+            "places of entertainment"
+          ]
+        },
+        {
+          "grammar": [
+            "modals of deduction",
+            "first conditional"
+          ],
+          "vocabulary": [
+            "animal body parts",
+            "animal actions"
+          ]
+        },
+        {
+          "grammar": [
+            "going to vs will",
+            "present simple for timetables"
+          ],
+          "vocabulary": [
+            "holiday equipment",
+            "transport verbs"
+          ]
+        }
+      ],
+      "exceptions": {
+        "A": {
+          "listening1": "cross_unit",
+          "listening2": "needs_rewrite",
+          "reading2": "needs_rewrite",
+          "writing1": "needs_review"
+        },
+        "B": {
+          "listening1": "cross_unit",
+          "listening2": "needs_rewrite",
+          "reading2": "needs_rewrite",
+          "writing1": "needs_review"
+        },
+        "C": {
+          "listening1": "needs_rewrite",
+          "listening2": "needs_rewrite",
+          "reading2": "needs_rewrite",
+          "writing1": "needs_review"
+        },
+        "D": {
+          "paper": "recomposed_comprehensive_A_B_C",
+          "scope": "mixed",
+          "approved": false
+        }
+      },
+      "verifiedVocabularyList": [
+        {
+          "jobs": [
+            "animator",
+            "camera operator",
+            "clown",
+            "comedian",
+            "costume designer",
+            "make-up artist",
+            "performer",
+            "presenter",
+            "puppeteer",
+            "sound editor",
+            "stunt performer",
+            "writer"
+          ],
+          "places": [
+            "3D cinema",
+            "adventure playground",
+            "aquarium",
+            "art gallery",
+            "bowling alley",
+            "circus",
+            "ice rink",
+            "planetarium",
+            "safari park",
+            "science museum",
+            "theme park"
+          ]
+        },
+        {
+          "animalBody": [
+            "antennae",
+            "beak",
+            "claws",
+            "fin",
+            "flippers",
+            "horns",
+            "hump",
+            "paws",
+            "scales",
+            "spines",
+            "tongue",
+            "whiskers"
+          ],
+          "actions": [
+            "bite",
+            "curl up",
+            "dig",
+            "dive",
+            "fight",
+            "fly away",
+            "hide",
+            "lay eggs",
+            "roar",
+            "run away",
+            "sting"
+          ]
+        },
+        {
+          "holidayEquipment": [
+            "charger",
+            "flip-flops",
+            "guidebook",
+            "medicine",
+            "passport",
+            "pillow",
+            "raincoat",
+            "soap",
+            "suitcase",
+            "toothbrush",
+            "umbrella",
+            "washbag"
+          ],
+          "transportVerbs": [
+            "arrive",
+            "catch a bus",
+            "explore",
+            "get off",
+            "get on",
+            "go on a journey",
+            "land",
+            "leave",
+            "pack your suitcase",
+            "take a seat",
+            "take off",
+            "travel by train"
+          ]
+        }
+      ],
+      "vocabularySource": "https://ict.moe.gov.om/book/PDF/7/cls7_sb_7A/files/downloads/cls7_sb_7A.pdf (Word list pp.63–64)"
+    },
+    "8": {
+      "units": [
+        "Our planet",
+        "Adventure sports",
+        "Spend or save?"
+      ],
+      "refs": [
+        "https://ict.moe.gov.om/book/PDF/8/cls8_cb_8A/files/basic-html/page11.html"
+      ],
+      "objectives": [
+        {
+          "grammar": [
+            "modals of obligation",
+            "reported questions and commands"
+          ],
+          "vocabulary": [
+            "environmental protection",
+            "extreme weather"
+          ]
+        },
+        {
+          "grammar": [
+            "reflexive pronouns",
+            "past perfect"
+          ],
+          "vocabulary": [
+            "adventure sports",
+            "geography"
+          ]
+        },
+        {
+          "grammar": [
+            "zero/first conditionals",
+            "second conditional"
+          ],
+          "vocabulary": [
+            "shopping",
+            "imaginary situations"
+          ]
+        }
+      ],
+      "exceptions": {
+        "A": {
+          "listening1": "unit_theme",
+          "listening2": "needs_review",
+          "reading2": "needs_rewrite",
+          "writing2": "needs_review"
+        },
+        "B": {
+          "listening1": "cross_unit",
+          "listening2": "needs_rewrite",
+          "reading2": "needs_rewrite",
+          "writing2": "needs_review"
+        },
+        "C": {
+          "listening1": "cross_unit",
+          "listening2": "cross_unit",
+          "reading2": "cross_unit",
+          "writing2": "needs_review"
+        },
+        "D": {
+          "paper": "recomposed_comprehensive_A_B_C",
+          "scope": "mixed",
+          "approved": false
+        }
+      },
+      "verifiedVocabularyList": [
+        {
+          "environment": [
+            "protect the environment",
+            "climate change",
+            "save water",
+            "plant trees",
+            "switch off lights",
+            "waste energy",
+            "recycle",
+            "pollution",
+            "destroy the rainforests",
+            "pick up rubbish",
+            "use renewable energy",
+            "global warming"
+          ],
+          "weather": [
+            "cyclone",
+            "tornado",
+            "thunder and lightning",
+            "sandstorm",
+            "heatwave",
+            "drought",
+            "forest fire",
+            "volcano",
+            "tsunami",
+            "flood",
+            "hailstorm",
+            "snowstorm"
+          ]
+        },
+        {
+          "sports": [
+            "rock climbing",
+            "horse riding",
+            "motor racing",
+            "go-karting",
+            "surfboarding",
+            "diving",
+            "sandboarding",
+            "mountain biking",
+            "caving",
+            "abseiling",
+            "water skiing",
+            "paragliding"
+          ],
+          "geography": [
+            "north",
+            "south",
+            "east",
+            "west",
+            "sunrise",
+            "sunset",
+            "wood",
+            "field",
+            "valley",
+            "scenery",
+            "tide",
+            "bay"
+          ]
+        },
+        {
+          "shopping": [
+            "on sale",
+            "queue",
+            "till",
+            "pay with contactless",
+            "get a refund",
+            "exchange",
+            "shop assistant",
+            "bank card",
+            "customer",
+            "second-hand",
+            "receipt",
+            "online shopping"
+          ],
+          "imaginarySituations": [
+            "go into space",
+            "become a school principal",
+            "travel the world",
+            "donate to a charity",
+            "travel back in time",
+            "pass exams",
+            "be an inventor",
+            "be invisible",
+            "win a cup"
+          ]
+        }
+      ],
+      "vocabularySource": "https://ict.moe.gov.om/book/PDF/8/cls8_cb_8A/files/basic-html/page11.html (Scope and sequence)"
+    },
+    "9": {
+      "units": [
+        "Identity",
+        "Connections",
+        "The future is now"
+      ],
+      "refs": [
+        "https://www.omanedubooks.com/2026/08/gold-experience-oman-grade-9a.html"
+      ],
+      "objectives": [
+        {
+          "grammar": [
+            "present simple vs continuous",
+            "stative verbs",
+            "adverbs of frequency"
+          ],
+          "vocabulary": [
+            "identity",
+            "personality",
+            "family",
+            "interests"
+          ]
+        },
+        {
+          "grammar": [
+            "past simple vs continuous",
+            "verb + ing"
+          ],
+          "vocabulary": [
+            "relationships",
+            "communication",
+            "local connections"
+          ]
+        },
+        {
+          "grammar": [
+            "future forms",
+            "advice and suggestions"
+          ],
+          "vocabulary": [
+            "technology",
+            "artificial intelligence",
+            "future plans"
+          ]
+        }
+      ],
+      "exceptions": {
+        "A": {
+          "listening1": "cross_unit",
+          "listening2": "needs_review",
+          "reading2": "cross_unit",
+          "writing1": "needs_review",
+          "writing2": "cross_unit"
+        },
+        "B": {
+          "listening1": "needs_review",
+          "listening2": "unit_theme",
+          "reading2": "needs_review",
+          "writing1": "unit_theme",
+          "writing2": "cross_unit"
+        },
+        "C": {
+          "listening1": "cross_unit",
+          "listening2": "cross_unit",
+          "reading2": "cross_unit",
+          "writing1": "cross_unit",
+          "writing2": "cross_unit"
+        }
+      },
+      "verifiedVocabularyList": null,
+      "vocabularySource": "Gold Experience Oman Grade 9A Student Book content summary at https://www.omanedubooks.com/2026/08/gold-experience-oman-grade-9a.html ; full official wordlist not independently checked.",
+      "documentedVocabularyExamples": [
+        {
+          "personality": [
+            "calm",
+            "clever",
+            "confident",
+            "funny",
+            "lazy",
+            "noisy",
+            "rude",
+            "serious",
+            "shy",
+            "sociable",
+            "sporty",
+            "unpleasant"
+          ],
+          "collocations": [
+            "good at",
+            "brilliant at",
+            "interested in",
+            "keen on",
+            "afraid of",
+            "excited about",
+            "fed up with"
+          ]
+        },
+        {
+          "communication": [
+            "explain",
+            "hear",
+            "listen",
+            "mean",
+            "pronounce",
+            "repeat",
+            "say",
+            "speak",
+            "talk",
+            "tell",
+            "translate",
+            "understand"
+          ],
+          "collocations": [
+            "listen to",
+            "talk to",
+            "speak to",
+            "explain something to someone",
+            "talk about"
+          ]
+        },
+        {
+          "topic": [
+            "technology in the home",
+            "AI",
+            "digital entertainment"
+          ],
+          "phrasalVerbs": [
+            "Official exact list still requires textbook wordlist verification"
+          ]
+        }
+      ],
+      "unitWritingModes": [
+        "Personal profile/email",
+        "Story with past tenses",
+        "Advice email about technology"
+      ]
+    }
+  },
+  "records": [
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "listening1",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "listening2",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "grammarvocabulary",
+      "targetUnit": 1,
+      "status": "unit_language_targets_applied",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "reading1",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "reading2",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "writing1",
+      "targetUnit": 1,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "A",
+      "section": "writing2",
+      "targetUnit": 1,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "listening1",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "listening2",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "grammarvocabulary",
+      "targetUnit": 2,
+      "status": "unit_language_targets_applied",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "reading1",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "reading2",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "writing1",
+      "targetUnit": 2,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "B",
+      "section": "writing2",
+      "targetUnit": 2,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "listening1",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "listening2",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "grammarvocabulary",
+      "targetUnit": 3,
+      "status": "unit_language_targets_applied",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "reading1",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "reading2",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "writing1",
+      "targetUnit": 3,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "C",
+      "section": "writing2",
+      "targetUnit": 3,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "listening1",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "listening2",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "grammarvocabulary",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "reading1",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "reading2",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "writing1",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 7,
+      "model": "D",
+      "section": "writing2",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "listening1",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "listening2",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "grammarvocabulary",
+      "targetUnit": 1,
+      "status": "unit_language_targets_applied",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "reading1",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "reading2",
+      "targetUnit": 1,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "writing1",
+      "targetUnit": 1,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "A",
+      "section": "writing2",
+      "targetUnit": 1,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "listening1",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "listening2",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "grammarvocabulary",
+      "targetUnit": 2,
+      "status": "unit_language_targets_applied",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "reading1",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "reading2",
+      "targetUnit": 2,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "writing1",
+      "targetUnit": 2,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "B",
+      "section": "writing2",
+      "targetUnit": 2,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "listening1",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "listening2",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "grammarvocabulary",
+      "targetUnit": 3,
+      "status": "unit_language_targets_applied",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "reading1",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "reading2",
+      "targetUnit": 3,
+      "status": "original_unit_focused_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "writing1",
+      "targetUnit": 3,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "C",
+      "section": "writing2",
+      "targetUnit": 3,
+      "status": "unit_writing_rebuilt",
+      "approved": false,
+      "reason": "Original task now references the semester unit and was rebuilt with a matching source passage; educator confirmation of textbook vocabulary/grammar and oral comprehension remains pending."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "listening1",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "listening2",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "grammarvocabulary",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "reading1",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "reading2",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "writing1",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 8,
+      "model": "D",
+      "section": "writing2",
+      "targetUnit": null,
+      "status": "mixed_comprehensive_reused",
+      "approved": false,
+      "reason": "Model D was rebuilt from original unit-model sections A/B/C and is not unit-specific."
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "listening1",
+      "targetUnit": 1,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "listening2",
+      "targetUnit": 1,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "grammarvocabulary",
+      "targetUnit": 1,
+      "status": "grammar_target",
+      "approved": false,
+      "reason": "توافق لغوي مبدئي يحتاج تدقيق مفاتيح ومفردات"
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "reading1",
+      "targetUnit": 1,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "reading2",
+      "targetUnit": 1,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "writing1",
+      "targetUnit": 1,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "A",
+      "section": "writing2",
+      "targetUnit": 1,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "listening1",
+      "targetUnit": 2,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "listening2",
+      "targetUnit": 2,
+      "status": "unit_theme",
+      "approved": false,
+      "reason": "موضوع مناسب للوحدة (لم يُعتمد كليًا)"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "grammarvocabulary",
+      "targetUnit": 2,
+      "status": "grammar_target",
+      "approved": false,
+      "reason": "توافق لغوي مبدئي يحتاج تدقيق مفاتيح ومفردات"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "reading1",
+      "targetUnit": 2,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "reading2",
+      "targetUnit": 2,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "writing1",
+      "targetUnit": 2,
+      "status": "unit_theme",
+      "approved": false,
+      "reason": "موضوع مناسب للوحدة (لم يُعتمد كليًا)"
+    },
+    {
+      "grade": 9,
+      "model": "B",
+      "section": "writing2",
+      "targetUnit": 2,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "listening1",
+      "targetUnit": 3,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "listening2",
+      "targetUnit": 3,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "grammarvocabulary",
+      "targetUnit": 3,
+      "status": "grammar_target",
+      "approved": false,
+      "reason": "توافق لغوي مبدئي يحتاج تدقيق مفاتيح ومفردات"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "reading1",
+      "targetUnit": 3,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "reading2",
+      "targetUnit": 3,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "writing1",
+      "targetUnit": 3,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "C",
+      "section": "writing2",
+      "targetUnit": 3,
+      "status": "cross_unit",
+      "approved": false,
+      "reason": "موضوع من وحدة أخرى أو متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "listening1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "listening2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "grammarvocabulary",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "reading1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "reading2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "writing1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "D",
+      "section": "writing2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "listening1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "listening2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "grammarvocabulary",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "reading1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "reading2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "writing1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "E",
+      "section": "writing2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "listening1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "listening2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "grammarvocabulary",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "reading1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "reading2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "writing1",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "F",
+      "section": "writing2",
+      "targetUnit": null,
+      "status": "comprehensive",
+      "approved": false,
+      "reason": "شامل متعدد الوحدات"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "listening1",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "listening2",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "grammarvocabulary",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "reading1",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "reading2",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "writing1",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    },
+    {
+      "grade": 9,
+      "model": "G",
+      "section": "writing2",
+      "targetUnit": null,
+      "status": "needs_review",
+      "approved": false,
+      "reason": "يتطلب تدقيقًا تربويًا"
+    }
+  ],
+  "totals": {
+    "7": {
+      "parts": 28,
+      "verifiedFullModels": 0
+    },
+    "8": {
+      "parts": 28,
+      "verifiedFullModels": 0
+    },
+    "9": {
+      "parts": 49,
+      "verifiedFullModels": 0
+    }
+  },
+  "note": "G7–8 Units A–C: listening, reading, cloze and writing original content now rewritten to align by unit topic; D–F mixed; full item-by-item Ministry teacher/textbook certification and on-device offline QA still pending. G9 remains under review."
+}

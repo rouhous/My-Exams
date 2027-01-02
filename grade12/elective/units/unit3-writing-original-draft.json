@@ -1,0 +1,94 @@
+{
+  "id": "g12-elective-unit3-writing-drafts-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "Living in a Changing World"
+  },
+  "status": "original_drafts_teacher_review_pending",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "writing1": {
+    "id": "wrt1",
+    "type": "evaluative",
+    "marks": 15,
+    "minWords": 150,
+    "prompt": "Some people believe digital technology will improve everyone's life, while others worry that older and disadvantaged groups may be left behind. Evaluate both views and explain your own opinion. Write at least 150 words.",
+    "grading": "five-level Ministry rating scale; teacher review"
+  },
+  "writing2": {
+    "id": "wrt2",
+    "type": "informative graph description",
+    "marks": 10,
+    "minWords": 150,
+    "prompt": "The chart compares electricity supplied by three fictional sources to a school microgrid in 2023 and 2025.\nUse the chart to summarise the information. Describe the overall features and the specific data. Also, make comparisons in your conclusion.\nWrite at least 150 words.",
+    "chart": {
+      "chartType": "grouped_bar",
+      "title": "Electricity supplied to a model school microgrid, 2023 and 2025",
+      "unit": "megawatt-hours (MWh)",
+      "categories": [
+        "Solar",
+        "Wind",
+        "Grid electricity"
+      ],
+      "series": [
+        {
+          "year": "2023",
+          "values": [
+            25,
+            12,
+            95
+          ]
+        },
+        {
+          "year": "2025",
+          "values": [
+            60,
+            22,
+            70
+          ]
+        }
+      ]
+    },
+    "teacherKeyFacts": [
+      "Solar supply increased from 25 to 60 MWh (+35).",
+      "Wind supply increased from 12 to 22 MWh (+10).",
+      "Grid electricity fell from 95 to 70 MWh (−25).",
+      "Grid electricity remained the largest single source in 2025.",
+      "Total recorded supply rose from 132 to 152 MWh."
+    ],
+    "grading": "teacher review; criteria from the textbook checklist: data described in paragraphs (overall, details, comparison and conclusion), words used to add extra information, figures and amounts described, Useful expressions used",
+    "chartGuide": {
+      "title": "Useful expressions",
+      "structure": [
+        "Paragraph 1: Describe the chart and the overall information it shows.",
+        "Paragraph 2: Describe the specific details of the information shown.",
+        "Paragraph 3: Describe the relationship between the figures: what is similar? What is different? Reach a conclusion."
+      ],
+      "expressions": [
+        "The graph / chart depicts … / shows … / represents …",
+        "As is shown by the graph, … / It is clear from the chart that …",
+        "There is / was a rise / fall in the number of …",
+        "A slow / steady / sharp / dramatic rise / increase / fall in … / between …",
+        "… will rise / increase / drop / fall / remain stable",
+        "This is higher / lower than …"
+      ],
+      "numbers": [
+        "almost · nearly · around · more or less · as many as · up to",
+        "rise / fall (by a half / a third / 2%) · double / treble · about / approximately 3% · just under / just over 2%",
+        "Adding information: and · with · also · too · furthermore · in addition"
+      ],
+      "checklist": [
+        "I described the data and the overall information.",
+        "I used words to add extra information.",
+        "I described figures and amounts.",
+        "I used the Useful expressions."
+      ],
+      "source": "Insights 3, Student's Book, Unit 3 Writing, pages 40, 49-50 and 124"
+    }
+  },
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / wrt1,wrt2",
+  "notes": "Numbers describe a fictional model, not national energy statistics."
+}

@@ -1,0 +1,426 @@
+{
+  "id": "g12-core-unit2-paper-b-original",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 2,
+    "title": "Starting University"
+  },
+  "durationMinutes": 180,
+  "marks": 70,
+  "status": "original_9_section_teacher_review_draft__audio_source_check_required",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "bookReference": "Unit 2 Starting University; exact textbook pages pending teacher review",
+  "sahReference": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json/tracks/12-core",
+  "listeningSources": [
+    "unit2-listening1-original-draft.json",
+    "unit2-listening2-original-draft.json"
+  ],
+  "sections": {
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Huda: I (1) _____ the university website when you called me.\nSalim: (2) _____ you visited the campus yet?\nHuda: Not yet, but I (3) _____ the open day next week.\nSalim: You (4) _____ check the entry requirements carefully.\nHuda: If I find more information, I (5) _____ my comparison table before the deadline.",
+      "wordCount": 55,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "was checking",
+            "have checked"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "Have",
+            "Did"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "am attending",
+            "attended"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "should",
+            "ought"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "will update",
+            "would update"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "vcb": {
+      "title": "Vocabulary: University cloze",
+      "marks": 5,
+      "passage": "Choosing a university requires careful (1) _____ rather than relying on rumours. Students should read official course descriptions and check entry (2) _____ before applying. An orientation programme helps new students become familiar with the campus and its (3) _____. Some learners prefer quiet study areas, while others enjoy working with classmates on shared (4) _____. Students who need advice can contact an academic (5) _____ at any time.",
+      "wordCount": 69,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "research",
+            "revenge",
+            "reaction"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "requirements",
+            "refreshments",
+            "reductions"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "facilities",
+            "fabrics",
+            "factories"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "assignments",
+            "ornaments",
+            "ingredients"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "adviser",
+            "advertiser",
+            "adventurer"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "rdg1": {
+      "title": "Reading 1: Seven independent texts",
+      "marks": 7,
+      "texts": [
+        {
+          "passage": "University open-day notice: Visitors should register online before Friday. The engineering laboratory tour begins at ten in the morning, and students must wear closed shoes. Parents may attend the introductory talk but should not enter restricted workshop areas.",
+          "statement": "Visitors may enter the engineering workshop without following safety instructions.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear Admissions Office, I have read the course description but cannot find the deadline for submitting my language certificate. Could you please confirm the correct date and explain whether an electronic copy is acceptable? Thank you for your assistance.",
+          "statement": "The writer is asking for information about an application requirement.",
+          "answer": 0
+        },
+        {
+          "passage": "Student library guide: New members may borrow up to five books for two weeks. Quiet study rooms can be reserved online, but food is not permitted inside them. Students needing research support should ask at the information desk.",
+          "statement": "Students may eat meals in the quiet study rooms.",
+          "answer": 1
+        },
+        {
+          "passage": "Accommodation information: The residence office provides details about shared rooms, laundry facilities and monthly costs. Applicants are advised to compare transport options before accepting an offer. A room is not guaranteed until the residence office confirms the booking.",
+          "statement": "Every student is guaranteed accommodation as soon as they apply.",
+          "answer": 1
+        },
+        {
+          "passage": "Study-skills workshop: First-year students can join a free session about planning assignments, avoiding plagiarism and finding reliable academic sources. The workshop is held on Wednesday afternoon, and registration is required because places are limited. Students should bring a notebook.",
+          "statement": "Students need to register to attend the workshop.",
+          "answer": 0
+        },
+        {
+          "passage": "Campus transport update: The morning bus leaves the main gate at seven thirty and stops beside the science building. During examinations an additional afternoon service operates at four. Updated schedules are displayed on the university transport page.",
+          "statement": "The additional afternoon service runs during examinations.",
+          "answer": 0
+        },
+        {
+          "passage": "Student wellbeing message: If university life feels overwhelming, speak with a student adviser or another trusted professional. Asking for help is a responsible choice. Support appointments can be arranged privately, and students are encouraged to discuss practical solutions without embarrassment.",
+          "statement": "The message tells students never to ask for support.",
+          "answer": 1
+        }
+      ],
+      "questions": [
+        {
+          "type": "tf",
+          "stem": "Visitors may enter the engineering workshop without following safety instructions.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "The writer is asking for information about an application requirement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "Students may eat meals in the quiet study rooms.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Every student is guaranteed accommodation as soon as they apply.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Students need to register to attend the workshop.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "The additional afternoon service runs during examinations.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "The message tells students never to ask for support.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "wrt1": {
+      "title": "Writing 1: Evaluative essay",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Some students prefer to study at a university close to home, while others choose to live away from their families. Write an evaluative essay of at least 100 words discussing the advantages and disadvantages of both choices. Include your own justified opinion and a conclusion.",
+      "marking": "teacher five-level rubric"
+    },
+    "wrt2": {
+      "title": "Writing 2: Narrative",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Write a story of at least 100 words beginning: 'On my first day at university, I opened my bag and discovered that the most important document was missing.' Describe what happened next, how you solved the problem and what you learned.",
+      "marking": "teacher five-level rubric"
+    },
+    "rdg2": {
+      "title": "Reading 2: Interactive university email",
+      "marks": 8,
+      "passage": "Email 1: From Salim to his cousin Mariam\n\nHi Mariam,\n\nHow are you? Thanks for your message. You asked how my first month at university has been, so here is the honest answer: busy, but good. The timetable is nothing like school. On Monday I have lectures from eight until twelve, and then nothing until a laboratory session at four. At first I wasted those empty hours on my phone, but now I use them in the library. Nobody tells you to do your homework here. You have to decide for yourself.\n\nThe food in the canteen is not bad, though I miss my mother's cooking. Living in the student residence has been the biggest change. My roommate, Hamad, comes from Salalah, and we have already agreed on a plan: quiet after ten o'clock on weekdays, and the cleaning is shared equally.\n\nHow about you? Have you decided which course to apply for?\n\nSalim\n\nEmail 2: From Mariam to Salim\n\nDear Salim,\n\nIt sounds exciting! I am still undecided. I like biology, but my father thinks I should study engineering because there are more jobs. Last week I went to an open day at a university, and I spoke to a student who said that she nearly changed course after the first semester. That made me feel better, because it means you are allowed to change your mind.\n\nDo you have any advice about money? I worry that I will spend everything in the first month.\n\nMariam\n\nEmail 3: From Salim to Mariam\n\nHi Mariam,\n\nDo not worry about changing your mind. A boy in my group started in engineering and moved to computer science after six weeks. As for money, I write down everything I spend in a small notebook, and every Friday I add it up. It sounds boring, but I found out that I spent nearly ten rials on snacks in one week!\n\nMy best advice is to join a club. I joined the science club, and I have met people from other courses. It makes the university feel smaller and friendlier.\n\nGood luck, and tell me what you decide.\n\nSalim",
+      "wordCount": 354,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "What does Salim say about his first month?",
+          "options": [
+            "It has been boring",
+            "It has been busy but good",
+            "It has been very easy"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "What does Salim do now with the empty hours on Mondays?",
+          "options": [
+            "He studies in the library",
+            "He sleeps in his room",
+            "He goes home"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What did Salim and Hamad agree on?",
+          "options": [
+            "To eat together every day",
+            "To study the same course",
+            "Quiet after ten o'clock and shared cleaning"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "What does Mariam's father think she should study?",
+          "options": [
+            "Biology",
+            "Engineering",
+            "Art"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why did the open day make Mariam feel better?",
+          "options": [
+            "She met her future roommate",
+            "She won a prize",
+            "She learned that students can change course"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "What happened to the boy in Salim's group?",
+          "options": [
+            "He changed from engineering to computer science",
+            "He left university",
+            "He failed an exam"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "How does Salim keep control of his money?",
+          "options": [
+            "He asks his parents",
+            "He writes down what he spends and adds it up on Fridays",
+            "He uses only cash"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why does Salim recommend joining a club?",
+          "options": [
+            "It is free",
+            "It helps with exams",
+            "It makes university feel smaller and friendlier"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "rdg3": {
+      "title": "Reading 3: First semester university narrative",
+      "marks": 10,
+      "passage": "Starting university: what nobody tells you\n\nEvery September, thousands of young people leave home to begin university. They have usually worked hard for years to reach this moment, and most are excited. But ask any second-year student about their first weeks and you will hear a different story: a mixture of freedom, confusion and surprise.\n\nThe first surprise is how much time you have. At school, the day is organised for you, with bells, lessons and homework. At university, a student may have only fifteen hours of lectures a week, and the remaining time is for reading and projects. Many beginners think this means they can relax, and only discover in the third week that their reading list is very long. Successful students quickly learn to plan their own week, and some write their deadlines on a large calendar above the desk.\n\nThe second surprise is money. For the first time, many students have to pay for food, transport and books themselves. A simple budget is the best protection. Experienced students suggest dividing the money into weekly amounts rather than looking at the total at the start of the term, because a large sum seems bigger than it really is.\n\nThird, there is the question of friends. Some students make friends on the first day, while others take months. This is perfectly normal. Societies and clubs are a good way to meet people with the same interests, and many universities hold a fair during the first week where each society has a stall. Students who join even one activity usually feel at home sooner than those who stay in their rooms.\n\nThere is also the matter of food and daily routine. Many students who have always eaten at home find themselves choosing between the canteen and a quick sandwich, and washing their own clothes for the first time. These small tasks seem unimportant, but they take time, and a student who ignores them can soon feel tired and behind with work.\n\nFinally, there is homesickness. Almost everybody feels it at some point, often when the excitement of the first weeks has faded. Calling the family regularly helps, but staying busy helps even more. Most universities also offer free advice from trained staff, and it is a sign of good sense, not weakness, to ask for it.\n\nUniversity is not only about qualifications. It is also the first time many people learn to look after themselves, and that may be the most valuable lesson of all.",
+      "wordCount": 415,
+      "questions": [
+        {
+          "type": "short",
+          "stem": "How many hours of lectures may a student have each week?",
+          "answer": "about fifteen",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "When do many beginners discover their reading list is long?",
+          "answer": "in the third week",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What should students divide their money into?",
+          "answer": "weekly amounts",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "Where can students meet people with the same interests?",
+          "answer": "societies and clubs",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "When do many students feel homesick?",
+          "answer": "when the excitement fades",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "Who offers free advice at most universities?",
+          "answer": "trained staff",
+          "maxWords": 4
+        },
+        {
+          "type": "mc",
+          "stem": "What is the main idea of the text?",
+          "options": [
+            "University is easier than school",
+            "Students face several surprises when they start university",
+            "Students should not leave home"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why is a large sum of money misleading?",
+          "options": [
+            "It seems bigger than it really is",
+            "It is always spent quickly",
+            "It is taken by the university"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What happens to students who join an activity?",
+          "options": [
+            "They fail exams",
+            "They stay in their rooms",
+            "They usually feel at home sooner"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "How does the writer describe asking for advice?",
+          "options": [
+            "A waste of time",
+            "A sign of good sense",
+            "Embarrassing"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

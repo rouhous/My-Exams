@@ -1,0 +1,94 @@
+{
+  "id": "g12-elective-unit1-rdg1-draft-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 1,
+    "title": "The arts"
+  },
+  "skill": "Reading 1",
+  "genre": "interactive email exchange",
+  "status": "original_450_500_word_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 12,
+  "passage": "Email 1 — From Nasser to his cousin Hamza\n\nDear Hamza,\n\nI hope you are well and that university life is not too busy. I have some news. Our drama teacher, Mrs Fatma, is directing the school play this term, and she has asked me to audition for the part of an old fisherman in a story about a village on the coast. I was very surprised, because I have never acted before. I have only sung in the school choir, and that was because my friend Khalid pushed me to join.\n\nThe problem is that rehearsals are on Tuesdays and Thursdays after school, and those are the days when the football team trains. I do not want to let my team down, but I am curious about the stage. The audition is next Sunday, and I have to perform a one-minute speech. I keep forgetting the words when I practise in front of the mirror. Since you were in the university theatre club, do you have any advice?\n\nYour cousin,\nNasser\n\nEmail 2 — From Hamza to Nasser\n\nDear Nasser,\n\nCongratulations! Being asked to audition means that the teacher has already seen something in you. I was terrified before my first audition too. My knees were shaking and I forgot my second line, but the director only smiled and told me to start again. Nobody expects a perfect performance from a beginner.\n\nMy advice is simple. First, do not try to learn the speech word by word. Understand what the old fisherman feels, and the words will follow. I used to walk around my room while I spoke, because movement helped me remember. Second, record yourself on your phone and listen to it on the bus. After a few days you will know the speech without thinking.\n\nAbout the football, speak honestly to your coach. Most coaches respect a player who is trying something new, and perhaps you can train on Saturdays instead. When I was in the theatre club, I still played football on Fridays, and I felt healthier and happier because I had both.\n\nBy the way, there is a calligraphy exhibition at the Opera House next month. Why don't we go together? You might find ideas for the costumes.\n\nHamza\n\nEmail 3 — From Nasser to Hamza\n\nDear Hamza,\n\nThank you, your advice worked! I walked round the classroom and recorded the speech, and on Sunday I did not forget a single word. Mrs Fatma has given me the part, and my first rehearsal is on Tuesday. I spoke to my coach, and he agreed that I can train on Saturdays with the younger team. He even said that he would come to watch the play.\n\nThe calligraphy exhibition sounds wonderful. I would love to go on the second Friday, if that suits you. Please bring your camera, because Mrs Fatma wants some pictures of old fishing boats to help with the scenery.\n\nBest wishes,\nNasser",
+  "wordCount": 490,
+  "questions": [
+    {
+      "type": "short",
+      "stem": "Who is directing the school play?",
+      "answer": "Mrs Fatma",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What part has Nasser been asked to audition for?",
+      "answer": "an old fisherman",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "On which days are the rehearsals?",
+      "answer": "Tuesdays and Thursdays",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What must Nasser perform at the audition?",
+      "answer": "a one-minute speech",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "In which club was Hamza at university?",
+      "answer": "the theatre club",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Where is the calligraphy exhibition?",
+      "answer": "at the Opera House",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Who says that he will come to watch the play?",
+      "answer": "his coach",
+      "maxWords": 4
+    },
+    {
+      "type": "gap",
+      "stem": "Nasser has only sung in the school ______.",
+      "answer": "choir",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Hamza used to ______ around his room while he spoke.",
+      "answer": "walk",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Hamza advises Nasser to record himself on his ______.",
+      "answer": "phone",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Nasser can train on ______ with the younger team.",
+      "answer": "Saturdays",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Mrs Fatma wants pictures of old ______ for the scenery.",
+      "answer": "fishing boats",
+      "maxWords": 3
+    }
+  ],
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg1",
+  "notes": "Fictional student-conservator correspondence; teacher should check answer wording and rubric. Seven wh short answers and five 1–3-word gaps."
+}

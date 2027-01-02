@@ -1,0 +1,106 @@
+{
+ "grade": 7,
+ "subject": "الدراسات الاجتماعية",
+ "term": 1,
+ "prefix": "g7-social",
+ "note": "Term 1 cartoon illustrations still needed for الدراسات الاجتماعية, grade 7: 8 lessons. 0 carry a ready prompt taken from the existing prompt notes or the lesson caption; 8 are derived from the lesson title and key terms in the unit file and are marked review: true. No text inside any image.",
+ "rules": [
+  "Output 900x675 webp (4:3), quality about 82, plain white or very light background, no frame or border.",
+  "Flat 2D cartoon, thick clean outlines, warm palette, one clear focal action, Omani school context.",
+  "No text inside any image: no letters, numerals, words, symbols, labels, captions, speech bubbles or logos; any board, page, screen or sign stays blank.",
+  "People: Omani children and adults, modest clothing, boys and girls, warm and respectful."
+ ],
+ "count": 8,
+ "ready": 0,
+ "review": 8,
+ "items": [
+  {
+   "lesson": "g7-social-u1-l1",
+   "title": "الدرس الأول: الخريطة: أهميتها ومراحل إنتاجها",
+   "unit": 1,
+   "target": "shared/ill/g7-social-u1-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الأول: الخريطة: أهميتها ومراحل إنتاجها؛ يشمل: الخريطة، الظواهر الطبيعية، الظواهر البشرية، جمع البيانات. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u1-l2",
+   "title": "الدرس الثاني: قياس المسافات على الخريطة",
+   "unit": 1,
+   "target": "shared/ill/g7-social-u1-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الثاني: قياس المسافات على الخريطة؛ يشمل: المسافة، مقياس الرسم، المقياس الكتابي، المقياس الكسري. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u1-l3",
+   "title": "الدرس الثالث: حساب المساحات على الخريطة",
+   "unit": 1,
+   "target": "shared/ill/g7-social-u1-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الثالث: حساب المساحات على الخريطة؛ يشمل: المساحات المنتظمة، المساحات غير المنتظمة، قانون مساحة المربع، قانون مساحة المستطيل. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u2-l1",
+   "title": "الدرس الأول: العصر العباسي الأول",
+   "unit": 2,
+   "target": "shared/ill/g7-social-u2-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الأول: العصر العباسي الأول؛ يشمل: الدولة العباسية، أبو جعفر المنصور، العصر الذهبي، عصر الانقسام. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u2-l2",
+   "title": "الدرس الثاني: علاقة عُمان بالدولة العباسية (العصر العباسي الأول)",
+   "unit": 2,
+   "target": "shared/ill/g7-social-u2-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الثاني: علاقة عُمان بالدولة العباسية (العصر العباسي الأول)؛ يشمل: الإمامة، الجلندى بن مسعود، صحار، معركة جلفار. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u2-l3",
+   "title": "الدرس الثالث: المنجزات الحضارية العُمانية في العصر العباسي الأول",
+   "unit": 2,
+   "target": "shared/ill/g7-social-u2-l3.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الثالث: المنجزات الحضارية العُمانية في العصر العباسي الأول؛ يشمل: الربيع بن حبيب الفراهيدي، المُسند، موسى بن أبي جابر الأزكوي، صحار. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u3-l1",
+   "title": "الدرس الأول: سوق العمل: الحاضر والمستقبل",
+   "unit": 3,
+   "target": "shared/ill/g7-social-u3-l1.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الأول: سوق العمل: الحاضر والمستقبل؛ يشمل: سوق العمل، القوى العاملة، الاقتصاد الرقمي، التجارة الإلكترونية. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  },
+  {
+   "lesson": "g7-social-u3-l2",
+   "title": "الدرس الثاني: المؤسسات الصغيرة والمتوسطة",
+   "unit": 3,
+   "target": "shared/ill/g7-social-u3-l2.webp",
+   "reason": "no-pointer",
+   "prompt": "2D flat cartoon illustration for a school social studies revision page, bright friendly colours, clean plain white background, simple bold shapes with thick outlines, no text, no letters, no numbers, no captions, no words anywhere in the image, educational style for 13-year-olds. Scene: الدرس الثاني: المؤسسات الصغيرة والمتوسطة؛ هيئة تنمية المؤسسات الصغيرة والمتوسطة (ريادة)؛ يشمل: المؤسسات الصغيرة والمتوسطة، عدد العاملين، الإيرادات المالية، ريادة الأعمال. One clear scene that shows this topic only; add nothing that is not named here.",
+   "source": "derived",
+   "review": true,
+   "fc_present": false
+  }
+ ]
+}

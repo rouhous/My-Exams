@@ -1,0 +1,394 @@
+{
+  "repository": "rouhous/My-Exams",
+  "repo_created": true,
+  "published": true,
+  "publish_type": "teacher_review_and_student_practice_preview",
+  "student_final_release": false,
+  "local_provisional_mp3_count": 40,
+  "natural_mp3_local_count": 21,
+  "natural_audio_completed": [
+    "grade9-modelA-listening1",
+    "grade9-modelA-listening2"
+  ],
+  "grade9_natural_audio_downloadable": true,
+  "natural_audio_other_models_pending": true,
+  "unit_alignment_fully_approved": false,
+  "audio_image_technical_inventory_verified": true,
+  "caveat": "Grades5–8 pass technical/audio QA; final unit-page signoff and real-phone offline tests pending. Grade10 six interactive previews plus natural audio validated. Grade11 Core six interactive previews plus natural audio validated, but NOT the 9-section SAH semester format. Grade11 Elective/Grade12 original draft sections were corrected for repeated local questions, factual key support and official word lengths; unique thematic content, voices, and final UI remain incomplete.",
+  "natural_grade9_mp3_segments_A": 21,
+  "natural_grade9_complete_mp3_tracks_B_C_G": 6,
+  "natural_grade9_models_with_recordings": [
+    "A",
+    "B",
+    "C",
+    "G"
+  ],
+  "natural_grade9_mixed_models_reuse": [
+    "D",
+    "E",
+    "F"
+  ],
+  "grade9_all_models_listening_covered": true,
+  "grade9_curriculum_unit_alignment_approved": false,
+  "grade9_offline_device_test_passed": false,
+  "unit_alignment_audit_2026_11_13": {
+    "grades": [
+      7,
+      8,
+      9
+    ],
+    "full_unit_models_certified": 0,
+    "review_file": "UNIT_ALIGNMENT_G7_G8_G9_REVIEW_2026-11-13.json",
+    "curriculum_reference": "curriculum_alignment_detailed.json",
+    "status": "section-by-section review in progress; mixed practice remains available"
+  },
+  "grade7_8_natural_audio": {
+    "expected_tracks": 16,
+    "hosted_tracks": 16,
+    "status": "validated and GitHub-hosted; eight per grade",
+    "online": true,
+    "available_for_exam_pack_download": true
+  },
+  "grade5_6_natural_audio": {
+    "expected_tracks": 16,
+    "hosted_tracks": 16,
+    "status": "re-generated from latest curriculum-aligned question scripts; audio hashes verified for all sixteen",
+    "online": true,
+    "available_for_exam_pack_download": true,
+    "manifest": "grades5-6/audio-natural/script_audio_manifest.json"
+  },
+  "comprehensive_grades5_8": {
+    "sourceModelsPerGrade": 4,
+    "fixedMixedModels": [
+      "E",
+      "F"
+    ],
+    "unlimitedRandomizedExam": true,
+    "threeUnitGradesMixedD": [
+      6,
+      7,
+      8
+    ],
+    "preservingWholeSkillTask": true,
+    "paperMarks": 40,
+    "paperDurations": {
+      "5": 90,
+      "6": 90,
+      "7": 120,
+      "8": 120
+    },
+    "writingUnitThemeUpdates": 32,
+    "combinedGrammarVocabUpdates_G7_G8": 6,
+    "correctedGrammarUpdates_G5_G6": 8,
+    "browserTest": {
+      "status": "passed",
+      "githubAction": "https://github.com/rouhous/My-Exams/actions/runs/43398232690",
+      "checks": [
+        "comprehensive E/F grades 5-8",
+        "random Grade 7-8",
+        "15 listening image options per Grade 7/8 model",
+        "offline cached Grade 5 E reopens without network",
+        "offline MP3 byte-range 206 returned"
+      ]
+    },
+    "contentVerification": {
+      "fullyUnitCertified": false,
+      "remarks": "Writing and Grammar/Vocabulary targets improved. Listening and Reading text themes still require full page-level unit matching."
+    },
+    "phoneOfflineTested": false,
+    "studentPilotTechnicallyReady": true,
+    "technicalAuditStatus": "passed",
+    "technicalAuditFile": "GRADES5_8_COMPREHENSIVE_TECHNICAL_AUDIT.json",
+    "technicalAuditGithubAction": "https://github.com/rouhous/My-Exams/actions/runs/43440794488",
+    "browserOfflineGithubAction": "https://github.com/rouhous/My-Exams/actions/runs/43440182588",
+    "latestUnitCoverage": "GRADES5_8_UNIT_COVERAGE_RELEASE_REVIEW.json",
+    "grade5_6ContentUpdates": "Listening, reading and vocabulary rewritten against their designated semester-unit themes; Grade 5 Unit 3 corrected to Space.",
+    "naturalMP3AllGrades": 32,
+    "fullyUnitCertified": false,
+    "feedback": "Ready for supervised trial; not officially certified."
+  },
+  "natural_audio_5_8_hosted": 32,
+  "updated_at": "2026-11-13",
+  "grade10": {
+    "models": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "unitNames": [
+      "New Media",
+      "Climate Change",
+      "Renewable Energy",
+      "Civilisation"
+    ],
+    "fixedReading2UnitShift": true,
+    "objectiveChoicesBalanced": true,
+    "mixedModelsRecomposed": true,
+    "mixedAudioSources": {
+      "E": "A",
+      "F": "D"
+    },
+    "naturalListeningMP3": 6,
+    "uniqueListeningPassages": 4,
+    "browserQA": "https://github.com/rouhous/My-Exams/actions/runs/43468702756",
+    "audioQA": "https://github.com/rouhous/My-Exams/actions/runs/43469514770",
+    "status": "teacher-review pilot, not Ministry paper, page-level audit pending"
+  },
+  "grade11_core_pilot": {
+    "models": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "unitNames": [
+      "Communication",
+      "Those Teenage Things",
+      "Travellers and Tourists",
+      "Innovation"
+    ],
+    "naturalListeningMP3": 6,
+    "uniqueListeningPassages": 4,
+    "interactive": true,
+    "randomComprehensive": true,
+    "untimedSkillPractice": true,
+    "audioQA": "https://github.com/rouhous/My-Exams/actions/runs/43469618720",
+    "source": "grade11/core/data.json",
+    "status": "five-broad-section pilot, NOT official nine-section SAH semester paper"
+  },
+  "official_upper_grade_spec": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json",
+  "upper_grades_sah_alignment_approved": false,
+  "upper_grade_content_revision_2026_11_13": {
+    "sourceBank": "higher_grades_corrected.json",
+    "tracks": [
+      "11-elective",
+      "12-core",
+      "12-elective"
+    ],
+    "models": 18,
+    "saHStructureReference": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json",
+    "saHGapReport": "UPPER_GRADES_SAH_GAP_AUDIT_2026-11-13.json",
+    "questionTypesAndCountsAudited": true,
+    "duplicateObjectiveStemsWithinSectionsFixed": true,
+    "documentedAnswerContradictionsFixed": true,
+    "wordLengthReviewPass": true,
+    "remainingReleaseBlocker": "Grade 11 Core six-model pilot has only five broad sections; official specification requires nine",
+    "remaining": "cross-track repeated source scripts, exact unit-page alignment, natural voices for elective and Grade12, teacher approval"
+  },
+  "lastVerifiedRepositoryState": "2026-11-14",
+  "upperGradesReviewPractice": {
+    "page": "upper-grades-practice.html",
+    "linkedFromIndex": true,
+    "modes": [
+      "fixed complete timed draft A-F",
+      "comprehensive random timed draft drawing whole sections from A-D",
+      "single skill untimed"
+    ],
+    "tracks": [
+      "11-elective",
+      "12-core",
+      "12-elective"
+    ],
+    "contentStatus": "unapproved teacher review ONLY; does not imply verified textbook-unit alignment",
+    "scoring": "MCQ/TF/matching automatic; free short responses and writing require teacher review; full grade withheld",
+    "listening": "teacher-led scripts, no verified MP3 for these 3 upper tracks",
+    "offline": "page added to shell cache; real-phone offline validation pending",
+    "releaseGate": "UPPER_GRADES_RELEASE_GATE_2026-11-14.json",
+    "qaWorkflow": ".github/workflows/upper-grades-qa.yml",
+    "qaBrowser": "tests/upper_grades_browser_smoke.cjs",
+    "approvedUnitModels": 0,
+    "fullStudentRelease": false
+  },
+  "upperGradeBlockers20261114": {
+    "mismatchedUnitTitles": 8,
+    "crossTrackExactSharedPassages": 7,
+    "unlinkedValidatedListeningTracks": 24,
+    "note": "Totals are based on A-D fixed drafts from 11-elective, 12-core and 12-elective; no automatic proof of textbook matching."
+  },
+  "grade12ElectiveRecoveredBooklet": {
+    "file": "English_Insights_3_Enhanced_Sem1_Grade12_EDITABLE.docx",
+    "printedYear": "2025/2026",
+    "sourceScope": "ChatGPT Library; not in repository",
+    "unitTests": 8,
+    "finalPracticeExams": 1,
+    "release": "unapproved",
+    "qa": "docs/PRIOR_G12_ELECTIVE_BOOKLET_AUDIT_2026-11-14.json",
+    "issues": [
+      "16/18 listening activities no standalone scripts in original booklet; 2 supplied snippets too short",
+      "all 18 reading passage lengths substantially below 2026 specification",
+      "incomplete model answer keys",
+      "different printed academic year"
+    ],
+    "integratedIntoLiveExamBank": false
+  },
+  "grade12ElectiveUnit1ListeningDrafts": {
+    "sourcePaths": [
+      "grade12/elective/units/unit1-listening1-original-draft.json",
+      "grade12/elective/units/unit1-listening2-original-draft.json"
+    ],
+    "preview": "grade12/elective/units/index.html",
+    "status": "teacher-led original practice, not textbook-certified",
+    "listening1": {
+      "words": 408,
+      "dialogueTurns": 28,
+      "questions": 10,
+      "task": "six MCQ + four true/false"
+    },
+    "listening2": {
+      "words": 461,
+      "questions": 10,
+      "task": "five notes + five short answers"
+    },
+    "naturalAudioGenerated": false,
+    "studentFinalExamApproved": false,
+    "qaWorkflow": ".github/workflows/upper-grades-qa.yml"
+  },
+  "grade12ElectiveUnit1CompletePractice": {
+    "unitsCovered": [
+      "The arts"
+    ],
+    "semester": 1,
+    "track": "12-elective",
+    "paperId": "A",
+    "page": "grade12/elective/units/paper-a-preview.html",
+    "sections": [
+      {
+        "id": "lst1",
+        "marks": 10,
+        "words": 408,
+        "questions": 10
+      },
+      {
+        "id": "lst2",
+        "marks": 10,
+        "words": 461,
+        "questions": 10
+      },
+      {
+        "id": "rdg1",
+        "marks": 12,
+        "words": 496,
+        "questions": 12
+      },
+      {
+        "id": "rdg2",
+        "marks": 13,
+        "words": 484,
+        "questions": 13
+      },
+      {
+        "id": "wrt1",
+        "marks": 15,
+        "minWords": 150
+      },
+      {
+        "id": "wrt2",
+        "marks": 10,
+        "minWords": 150,
+        "chartProvided": true
+      }
+    ],
+    "totalMarks": 70,
+    "fullExamMinutes": 180,
+    "individualSkillsUntimed": true,
+    "automaticItems": 23,
+    "teacherShortItems": 22,
+    "writingTasks": 2,
+    "verifiedNaturalAudioCount": 0,
+    "teacherApproval": false,
+    "certifiedTextbookMatch": false,
+    "status": "original six-section paper A teacher-review draft; no final student release",
+    "browserQA": "tests/upper_grades_browser_smoke.cjs",
+    "officialTaskReference": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json"
+  },
+  "gradesForExams": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "gradesExcludedFromExamDevelopment": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "grades5_9ListeningPictureAudit": {
+    "grade5": {
+      "optionSourceReferences": 24,
+      "renderedImages": 120,
+      "questions": 20,
+      "missingAssets": 0
+    },
+    "grade6": {
+      "optionSourceReferences": 24,
+      "renderedImages": 120,
+      "questions": 20,
+      "missingAssets": 0
+    },
+    "grade7": {
+      "optionSourceReferences": 60,
+      "renderedImages": 60,
+      "questions": 20,
+      "missingAssets": 0
+    },
+    "grade8": {
+      "optionSourceReferences": 60,
+      "renderedImages": 60,
+      "questions": 20,
+      "missingAssets": 0,
+      "repair": "Dedicated water bottle icon used instead of glass of water"
+    },
+    "grade9": {
+      "optionSourceReferences": 105,
+      "renderedImages": 105,
+      "questions": 35,
+      "missingAssets": 0,
+      "visualChoiceMappingsChecked": 105
+    },
+    "imageGallery": "listening-media-review.html",
+    "browserQA": "https://github.com/rouhous/My-Exams/actions/runs/43570376550",
+    "verified": "345 distinct per-task image references and 465 visible rendered image occurrences across 115 original picture tasks",
+    "caution": "All picture files and option identities confirmed; exact textbook-unit-page alignment is NOT yet teacher-certified."
+  },
+  "upperGradeAudio20261114": {
+    "grade11ElectiveProvisional": "12/12 source-hash-verified natural MP3 in upper-audio/11-elective",
+    "grade12CoreProvisional": "12/12 source-hash-verified natural MP3 in upper-audio/12-core",
+    "grade12ElectiveLegacy": "12/12 source-hash-verified natural MP3 in upper-audio/12-elective",
+    "grade11CoreSemesterA": "2/2 source-hash-verified natural MP3 in grade11/core/semester-a/audio",
+    "grade12ElectiveUnitPapers": "8/8 source-hash-verified natural MP3 in grade12/elective/units/audio",
+    "approvalStatus": "Natural MP3 source verification passed; voice quality and curricular suitability must be approved by teacher before final release."
+  },
+  "latestAuditFiles": [
+    "EXAM_INVENTORY_2026-11-14.json",
+    "MEDIA_STATUS_2026-11-14.json",
+    "GRADE9_LISTENING_IMAGE_VISUAL_REVIEW_2026-11-14.json"
+  ],
+  "latestMediaAuditGithubAction": "https://github.com/rouhous/My-Exams/actions/runs/43570428907",
+  "grades5_8ComprehensiveQAPassed": "https://github.com/rouhous/My-Exams/actions/runs/43570551099",
+  "grade12ElectiveNewFourUnitPapers": {
+    "count": 4,
+    "units": [
+      "The arts",
+      "Doing the right thing",
+      "Living in a Changing World",
+      "Higher Education"
+    ],
+    "marks": 70,
+    "minutes": 180,
+    "randomComprehensive": true,
+    "singleSkillUntimed": true,
+    "verifiedListeningTracks": 8,
+    "educationallyApproved": false,
+    "portal": "grade12/elective/index.html"
+  }
+}

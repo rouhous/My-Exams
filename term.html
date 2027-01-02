@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="/My-Exams/shared/access-gate.js?v=339f5851"></script>
+<meta charset="utf-8">
+<base href="/My-Exams/">
+<script src="./shared/subject-slugs.js?v=a6b9f666"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f4c55">
+<title>الفصل | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/jahez-concept.css?v=d125f855">
+<link rel="stylesheet" href="./shared/jahez-g5-refinement.css?v=be09bcfa">
+<link rel="stylesheet" href="./shared/learn-path.css?v=23256ea6">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<link rel="stylesheet" href="./shared/card-grid.css?v=6835e2a2">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<style>.pv-list{display:grid;gap:10px;max-width:560px;margin:14px auto 0}.pv-list .lp-card{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #dfe6e6;border-radius:16px;padding:12px 14px;text-decoration:none;color:#0f4c55}.pv-list .lp-ico img{width:42px;height:42px}.pv-list .lp-txt{flex:1;min-width:0}.pv-list .lp-txt h3{margin:0;font-size:17px}.pv-list .lp-txt p{margin:3px 0 0;color:#5b7271;font-size:12.5px;font-weight:700}.pv-list .lp-arrow{font-size:22px;color:#8aa3a0}.pv-soon-card{background:#f7f4ec;border:1px dashed #cdbf9e;border-radius:16px;padding:18px;color:#6d5c37;font-weight:800;text-align:center;line-height:1.9}</style>
+<link rel="stylesheet" href="./shared/jz-header.css?v=7fab8dfd">
+</head>
+<body class="om-shell jz nav-wide" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html">جاهز للاختبارات</a></div>
+<script>(function(){const grade=new URLSearchParams(location.search).get('grade');if(grade)document.body.dataset.back='grade.html?grade='+encodeURIComponent(grade)})();</script>
+<main class="om-content"><div class="c" style="padding:16px 14px 40px">
+  <h1 class="lp-h1" id="tname">الفصل</h1>
+  <p class="lp-sub" id="tsub"></p>
+  <div class="pv-list" id="list"><div class="lp-card" style="justify-content:center">جارٍ التحميل…</div></div>
+<div class="ad-end" data-ad-end></div></div></main>
+<footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<script>
+var ICON={'اللغة العربية':'arabic','التربية الإسلامية':'islamic','الدراسات الاجتماعية':'social','الرياضيات':'math','الرياضيات الأساسية':'math','الرياضيات المتقدمة':'math','العلوم':'science','اللغة الإنجليزية':'english','مهارات اللغة الإنجليزية':'english','الأحياء':'biology','الفيزياء':'physics','الكيمياء':'chemistry','الجغرافيا الاقتصادية':'geo','الجغرافيا والتقنيات الحديثة':'geotech','الحضارة الإسلامية':'civ','العلوم البيئية':'env','الرياضة المدرسية':'sport','الفنون التشكيلية':'art','المهارات الموسيقية':'music'};
+var GN={"5":"الصف الخامس","6":"الصف السادس","7":"الصف السابع","8":"الصف الثامن","9":"الصف التاسع","10":"الصف العاشر","11":"الصف الحادي عشر","12":"الصف الثاني عشر"};
+var q=new URLSearchParams(location.search),g=+(q.get('grade')||0),tm=+(q.get('term')||1);
+document.getElementById('tname').textContent='الفصل '+(tm===2?'الثاني':'الأول');
+document.title='الفصل '+(tm===2?'الثاني':'الأول')+' · '+(GN[g]||'')+' | جاهز للاختبارات';
+var list=document.getElementById('list'),sub=document.getElementById('tsub');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+if(tm===2){
+  sub.textContent=GN[g]||'';
+  list.innerHTML='<div class="pv-soon-card">الفصل الثاني قيد الإعداد<br><span style="font-weight:700;font-size:13px">لا يوجد محتوى منشور في هذا الفصل بعد.</span></div>';
+}else{
+  fetch('./data/site-tree.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(T){
+    var gr=(T.grades||[]).filter(function(x){return Number(x.g)===g})[0];
+    if(!gr){list.innerHTML='<div class="pv-soon-card">لم يُعثر على هذا الصف.</div>';return}
+    var subs=(gr.subjects||[]).map(function(s){return s.s});
+    sub.textContent=(GN[g]||'')+' · '+subs.length+' مواد';
+    list.innerHTML=subs.map(function(n){
+      var ic='/My-Exams/shared/subjimg/'+(ICON[n]||'default')+'.svg';
+      return '<a class="lp-card" href="./subject.html?grade='+g+'&subject='+encodeURIComponent(n)+'&term=1">'
+        +'<div class="lp-ico"><img src="'+ic+'" alt="" width="42" height="42" loading="lazy"></div>'
+        +'<div class="lp-txt"><h3>'+esc(n)+'</h3><p>تدريب · مراجعة · اختبارات</p></div>'
+        +'<div class="lp-arrow">‹</div></a>';
+    }).join('');
+  }).catch(function(){list.innerHTML='<div class="pv-soon-card">تعذر تحميل المواد، حدّث الصفحة.</div>'});
+}
+</script>
+<script src="./shared/jahez-nav.js?v=ed2723eb"></script>
+<script src="./shared/site-identity.js?v=7e451854" defer></script>
+<script id="pv-english-link">
+(function(){function fix(){var as=document.querySelectorAll('#list a.lp-card');for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href')||'';if(h.indexOf('subject=%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9')>=0||decodeURIComponent(h).indexOf('subject=اللغة الإنجليزية')>=0){var m=h.match(/grade=([^&]*)/);as[i].setAttribute('href','./english.html?grade='+(m?m[1]:'5'));}}}fix();setTimeout(fix,400);setTimeout(fix,1200);})();
+</script>
+<script src="./shared/ads.js?v=9f905619" defer></script>
+<script src="/My-Exams/shared/ar-digits.js?v=9891826b" defer></script>
+<script src="/My-Exams/shared/mx-back.js?v=67d80088" defer></script>
+<script src="/My-Exams/shared/adbar.js?v=f37e86f8" defer></script>
+<script src="./shared/jz-header.js?v=30498009"></script>
+</body>
+</html>

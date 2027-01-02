@@ -1,0 +1,196 @@
+{
+  "id": "g12-elective-unit3-rdg2-draft-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 3,
+    "title": "Living in a Changing World"
+  },
+  "skill": "Reading 2",
+  "genre": "five-paragraph narrative",
+  "status": "original_450_500_word_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 13,
+  "passage": "Paragraph A\nGrandmother Salima had lived in the same mountain village for seventy-three years, and she saw no reason to change. She cooked on the same stove, drank water from the same cool jar and said that a telephone was for emergencies. Her younger sister, Aisha, lived in Zanzibar, and for twenty years the two women had exchanged only occasional letters and a few expensive phone calls. When Khalid came to stay with her during the winter holiday, he noticed a photograph of the two sisters as young girls on the wall, and he made a plan.\n\nParagraph B\nOn the second evening, he put his phone on the table and said, \"Grandmother, would you like to see Aunt Aisha? Not only to hear her, but to see her face?\" Salima laughed and said that she was too old to learn such things. But Khalid noticed that she looked at the photograph while she spoke. He promised that he would not leave the room and that, if it did not work, they would never mention it again. After a long pause, she sighed and agreed to try.\n\nParagraph C\nThe first attempt failed. The signal in the mountains was weak, and the screen kept freezing on the image of a ceiling. Salima shook her head and began to stand up. Khalid suggested that they carry the phone to the roof, where the signal was better. They climbed the stairs slowly, and he held the phone high while his grandmother waited with her hands folded. Suddenly a face appeared on the screen. It was an older woman with the same eyes and the same smile as the girl in the photograph.\n\nParagraph D\nFor a few seconds neither sister said a word. Then both started speaking together and laughing and crying at the same time. Aisha showed her garden, her grandchildren and the view of the sea from her window. Salima held the phone with both hands, as if it were a precious bowl, and showed her the village from the roof. Khalid sat quietly on the step. The call lasted more than an hour, longer than all their telephone conversations in the past ten years put together.\n\nParagraph E\nAfter that evening, Salima asked Khalid to teach her how to use the phone. By the end of the holiday she could answer a call, send a voice message and take a photograph of her tomatoes. She even taught two of her neighbours. In return, she told Khalid stories about walking to the well every morning and sharing the first fruit of the season with every house in the village. He realised that the old world and the new one were not enemies, and that each had something that the other could learn.",
+  "wordCount": 452,
+  "paragraphs": 5,
+  "questions": [
+    {
+      "type": "mc",
+      "stem": "Why did Salima think a telephone was only for emergencies?",
+      "options": [
+        "She was afraid of the neighbours",
+        "She did not see a reason to change",
+        "She could not hear well"
+      ],
+      "answer": 1,
+      "kind": "inference"
+    },
+    {
+      "type": "mc",
+      "stem": "What did Khalid promise his grandmother?",
+      "options": [
+        "That they would never mention it again if it failed",
+        "That he would buy her a phone",
+        "That Aisha would visit"
+      ],
+      "answer": 0,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word signal in paragraph C is closest in meaning to ____.",
+      "options": [
+        "a warning sound",
+        "a kind of photograph",
+        "the strength of the connection"
+      ],
+      "answer": 2,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "Why did Khalid and Salima go up to the roof?",
+      "options": [
+        "The view was nicer",
+        "The signal was better there",
+        "Aisha had asked them to"
+      ],
+      "answer": 1,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word precious in paragraph D means ____.",
+      "options": [
+        "very old",
+        "very heavy",
+        "very valuable"
+      ],
+      "answer": 2,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "What was special about the first video call?",
+      "options": [
+        "It lasted longer than all their phone calls in ten years",
+        "It happened in a hospital",
+        "It was shown to the whole village"
+      ],
+      "answer": 0,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word enemies in paragraph E is closest in meaning to ____.",
+      "options": [
+        "friends",
+        "opponents",
+        "neighbours"
+      ],
+      "answer": 1,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "What does the writer suggest at the end of the story?",
+      "options": [
+        "Technology is more important than tradition",
+        "Villages should stay unchanged",
+        "Old and new ways of life can learn from each other"
+      ],
+      "answer": 2,
+      "kind": "inference"
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph A.",
+      "options": [
+        "Tears and laughter across the sea",
+        "A long journey by bus",
+        "A woman who disliked change",
+        "A visit to a mobile phone shop",
+        "A call that nearly failed",
+        "A new school in the village",
+        "An idea to bring the sisters together",
+        "Learning and teaching"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph B.",
+      "options": [
+        "Tears and laughter across the sea",
+        "A long journey by bus",
+        "A woman who disliked change",
+        "A visit to a mobile phone shop",
+        "A call that nearly failed",
+        "A new school in the village",
+        "An idea to bring the sisters together",
+        "Learning and teaching"
+      ],
+      "answer": 6
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph C.",
+      "options": [
+        "Tears and laughter across the sea",
+        "A long journey by bus",
+        "A woman who disliked change",
+        "A visit to a mobile phone shop",
+        "A call that nearly failed",
+        "A new school in the village",
+        "An idea to bring the sisters together",
+        "Learning and teaching"
+      ],
+      "answer": 4
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph D.",
+      "options": [
+        "Tears and laughter across the sea",
+        "A long journey by bus",
+        "A woman who disliked change",
+        "A visit to a mobile phone shop",
+        "A call that nearly failed",
+        "A new school in the village",
+        "An idea to bring the sisters together",
+        "Learning and teaching"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph E.",
+      "options": [
+        "Tears and laughter across the sea",
+        "A long journey by bus",
+        "A woman who disliked change",
+        "A visit to a mobile phone shop",
+        "A call that nearly failed",
+        "A new school in the village",
+        "An idea to bring the sisters together",
+        "Learning and teaching"
+      ],
+      "answer": 7
+    }
+  ],
+  "headings": [
+    "Tears and laughter across the sea",
+    "A long journey by bus",
+    "A woman who disliked change",
+    "A visit to a mobile phone shop",
+    "A call that nearly failed",
+    "A new school in the village",
+    "An idea to bring the sisters together",
+    "Learning and teaching"
+  ],
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg2",
+  "notes": "Original fictional narrative on resilient technology and honesty; eight MCQ with 3 meaning-in-context, five heading matches."
+}

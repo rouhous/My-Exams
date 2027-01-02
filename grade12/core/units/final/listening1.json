@@ -1,0 +1,87 @@
+{
+ "id": "final-12-core-lst1",
+ "skill": "Listening 1",
+ "title": "Listening 1",
+ "marks": 7,
+ "script": "Presenter: This morning I am talking to Hamed, a Grade Twelve student who spent his summer working in a hotel in Salalah during the khareef season. Hamed, how did you get the job?\nHamed: My school has a partnership with three hotels. Twenty students applied, and six of us were chosen after interviews.\nPresenter: What was the interview like?\nHamed: Surprisingly friendly. The manager asked me one difficult question: what would I do if an angry guest shouted at me?\nPresenter: And what did you answer?\nHamed: That I would listen first, and apologise before explaining. She told me later that this answer got me the job.\nPresenter: What was your job at the hotel?\nHamed: I started at the reception desk, checking in guests. After two weeks, they moved me to the restaurant for the breakfast shift.\nPresenter: Which did you prefer?\nHamed: The restaurant, strangely. It was busier, but the guests were happier in the morning, especially before their coffee!\nPresenter: What was the hardest thing you had to learn?\nHamed: The computer system, without a doubt. Every booking, every room change, every complaint goes into it. One wrong click and a family has no room.\nPresenter: Did that ever happen?\nHamed: Once, to me. A guest arrived at midnight, and I had accidentally cancelled his reservation that afternoon.\nPresenter: Oh no. What did you do?\nHamed: I told the truth immediately, and my supervisor found him a better room at the same price. He left a good review, amazingly.\nPresenter: What did the khareef season teach you about tourists?\nHamed: That they forgive mistakes, but they never forgive dishonesty.\nPresenter: Would you work in tourism again?\nHamed: Definitely. I am applying to study hospitality management next year.\nPresenter: Hamed, thank you, and good luck.\nHamed: Thank you.",
+ "passage": "Presenter: This morning I am talking to Hamed, a Grade Twelve student who spent his summer working in a hotel in Salalah during the khareef season. Hamed, how did you get the job?\nHamed: My school has a partnership with three hotels. Twenty students applied, and six of us were chosen after interviews.\nPresenter: What was the interview like?\nHamed: Surprisingly friendly. The manager asked me one difficult question: what would I do if an angry guest shouted at me?\nPresenter: And what did you answer?\nHamed: That I would listen first, and apologise before explaining. She told me later that this answer got me the job.\nPresenter: What was your job at the hotel?\nHamed: I started at the reception desk, checking in guests. After two weeks, they moved me to the restaurant for the breakfast shift.\nPresenter: Which did you prefer?\nHamed: The restaurant, strangely. It was busier, but the guests were happier in the morning, especially before their coffee!\nPresenter: What was the hardest thing you had to learn?\nHamed: The computer system, without a doubt. Every booking, every room change, every complaint goes into it. One wrong click and a family has no room.\nPresenter: Did that ever happen?\nHamed: Once, to me. A guest arrived at midnight, and I had accidentally cancelled his reservation that afternoon.\nPresenter: Oh no. What did you do?\nHamed: I told the truth immediately, and my supervisor found him a better room at the same price. He left a good review, amazingly.\nPresenter: What did the khareef season teach you about tourists?\nHamed: That they forgive mistakes, but they never forgive dishonesty.\nPresenter: Would you work in tourism again?\nHamed: Definitely. I am applying to study hospitality management next year.\nPresenter: Hamed, thank you, and good luck.\nHamed: Thank you.",
+ "questions": [
+  {
+   "stem": "Hamed worked in Salalah during ____________.",
+   "options": [
+    "the winter",
+    "the khareef season",
+    "the exam period"
+   ],
+   "answer": 1,
+   "evidence": "working in a hotel in Salalah during the khareef season",
+   "type": "mc"
+  },
+  {
+   "stem": "How many students were chosen for the hotel jobs?",
+   "options": [
+    "six",
+    "twenty",
+    "three"
+   ],
+   "answer": 0,
+   "evidence": "Twenty students applied, and six of us were chosen after interviews.",
+   "type": "mc"
+  },
+  {
+   "stem": "In the interview, Hamed was asked about ____________.",
+   "options": [
+    "his computer skills",
+    "an angry guest",
+    "his English"
+   ],
+   "answer": 1,
+   "evidence": "what would I do if an angry guest shouted at me?",
+   "type": "mc"
+  },
+  {
+   "stem": "Hamed started his job ____________.",
+   "options": [
+    "in the restaurant",
+    "at the reception desk",
+    "in the kitchen"
+   ],
+   "answer": 1,
+   "evidence": "I started at the reception desk, checking in guests.",
+   "type": "mc"
+  },
+  {
+   "stem": "Hamed preferred the restaurant because the guests were ____________.",
+   "options": [
+    "quieter",
+    "happier",
+    "richer"
+   ],
+   "answer": 1,
+   "evidence": "It was busier, but the guests were happier in the morning",
+   "type": "mc"
+  },
+  {
+   "stem": "The hardest thing to learn was ____________.",
+   "options": [
+    "the computer system",
+    "the breakfast menu",
+    "speaking politely"
+   ],
+   "answer": 0,
+   "evidence": "The computer system, without a doubt.",
+   "type": "mc"
+  },
+  {
+   "stem": "The angry guest at midnight left ____________.",
+   "options": [
+    "a complaint",
+    "without a room",
+    "a good review"
+   ],
+   "answer": 2,
+   "evidence": "He left a good review, amazingly.",
+   "type": "mc"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "g12-elective-unit2-rdg1-draft-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 2,
+    "title": "Doing the right thing"
+  },
+  "skill": "Reading 1",
+  "genre": "interactive email exchange",
+  "status": "original_450_500_word_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 12,
+  "passage": "Email 1 — From Laila to her cousin Huda\n\nDear Huda,\n\nI need your advice, and I need it quickly. You know my best friend Salma. Her father was in hospital for three weeks last month, and she has fallen behind in chemistry. Yesterday she asked me to send her photographs of my answers for the online homework, because it counts towards our final mark and the deadline is on Thursday. Our teacher, Mr Khalid, has said very clearly that students must not share answers.\n\nI feel awful. Salma has done so much for me over the years, and I hate the thought of saying no. But I also know that if I say yes, we could both lose marks, and she would not really understand the lesson anyway. What would you do in my place?\n\nLove,\nLaila\n\nEmail 2 — From Huda to Laila\n\nDear Laila,\n\nI am sorry that you are in this position. Being asked by a close friend is much harder than being asked by a stranger. When I was your age, I let a classmate copy my English essay because she was upset. The teacher noticed, and both of us received zero. I felt guilty for weeks, because I had not really helped her at all.\n\nI think you can say no and still be a good friend. Tell Salma calmly that you want to help, but not by sending the answers. Offer to study with her instead. Two evenings with someone explaining each question is worth more than a photograph. I would also suggest that she speak to Mr Khalid. Teachers are often kinder than we expect, especially when a student has a serious family problem. He may give her extra time.\n\nOn Thursday afternoon I will be at the library, where I volunteer as a reading helper for younger children. Why don't you come with me? It will take your mind off things.\n\nHuda\n\nEmail 3 — From Laila to Huda\n\nDear Huda,\n\nI followed your advice, and it was not easy. Salma was angry at first and did not speak to me for a whole day. Then she sent me a message saying that she was sorry and had felt very stressed. On Tuesday and Wednesday evenings we studied together at her house, and I explained the questions one by one. She finally understood how to balance the equations, and she even drew me a funny little diagram to say thank you!\n\nSalma also spoke to Mr Khalid, who agreed to give her an extension until Monday. She finished the homework herself and scored seven out of ten. She was delighted, and so was I.\n\nI would love to join you at the library on Thursday. What time should I arrive?\n\nWith thanks,\nLaila",
+  "wordCount": 462,
+  "questions": [
+    {
+      "type": "short",
+      "stem": "Why has Salma fallen behind in chemistry?",
+      "answer": "Her father was ill",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What does the online homework count towards?",
+      "answer": "the final mark",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "Who is Mr Khalid?",
+      "answer": "their teacher",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What happened to Huda and her classmate after the essay was copied?",
+      "answer": "They both got zero",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What does Huda suggest Laila offers Salma instead of answers?",
+      "answer": "to study together",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "What does Huda do at the library?",
+      "answer": "reading helper",
+      "maxWords": 4
+    },
+    {
+      "type": "short",
+      "stem": "How long did Salma not speak to Laila?",
+      "answer": "a whole day",
+      "maxWords": 4
+    },
+    {
+      "type": "gap",
+      "stem": "Laila's best friend is called ______.",
+      "answer": "Salma",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Huda says teachers are often ______ than we expect.",
+      "answer": "kinder",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Laila and Salma studied on Tuesday and ______ evenings.",
+      "answer": "Wednesday",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Mr Khalid gave Salma an ______ until Monday.",
+      "answer": "extension",
+      "maxWords": 3
+    },
+    {
+      "type": "gap",
+      "stem": "Salma scored ______ out of ten.",
+      "answer": "seven",
+      "maxWords": 3
+    }
+  ],
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg1",
+  "notes": "Fictional ethical collection campaign; seven short answers and five contextual gaps, teacher checks equivalent word-limited answers."
+}

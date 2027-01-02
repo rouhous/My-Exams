@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" width="700" height="460" font-family="sans-serif"><rect width="700" height="460" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- fractionating column -->
+<rect x="250" y="40" width="200" height="380" rx="8"/>
+<!-- trays -->
+<line x1="250" y1="110" x2="410" y2="110"/><line x1="290" y1="110" x2="290" y2="132"/>
+<line x1="250" y1="190" x2="410" y2="190"/><line x1="370" y1="190" x2="370" y2="212"/>
+<line x1="250" y1="270" x2="410" y2="270"/><line x1="290" y1="270" x2="290" y2="292"/>
+<line x1="250" y1="340" x2="410" y2="340"/><line x1="370" y1="340" x2="370" y2="362"/>
+<!-- outlets -->
+<path d="M450 84h70"/><path d="M452 168h68"/><path d="M450 250h70"/><path d="M410 400h110"/>
+<!-- vapour arrows up -->
+<path d="M340 396v-60"/><path d="M334 344l6-10 6 10"/>
+<!-- feed of crude oil at bottom -->
+<path d="M250 400H150"/><path d="M170 386l-16 14 16 14"/>
+</g><g font-size="24" font-weight="700" fill="#111111" text-anchor="middle">
+<g stroke="#111111" stroke-width="1.6"><line x1="520" y1="84" x2="600" y2="60"/></g><text x="614" y="54">١</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="520" y1="168" x2="600" y2="150"/></g><text x="614" y="144">٢</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="520" y1="250" x2="600" y2="240"/></g><text x="614" y="234">٣</text>
+<g stroke="#111111" stroke-width="1.6"><line x1="520" y1="400" x2="600" y2="410"/></g><text x="614" y="420">٤</text>
+</g></svg>

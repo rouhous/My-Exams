@@ -1,0 +1,678 @@
+{
+  "updated": "2026-11-13",
+  "scope": "Current higher_grades_corrected.json, not official papers",
+  "uniqueRepeatedTextStarts": 23,
+  "crossTrackDuplications": 16,
+  "repeated": [
+    {
+      "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag",
+      "repetitions": 6,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "B",
+          "section": "Listening 2 · 6 short answers + 4 gaps",
+          "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag"
+        },
+        {
+          "track": "11-elective",
+          "model": "E",
+          "section": "Listening 2 · 6 short answers + 4 gaps",
+          "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag"
+        },
+        {
+          "track": "11-elective",
+          "model": "F",
+          "section": "Listening 2 · 6 short answers + 4 gaps",
+          "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag"
+        },
+        {
+          "track": "12-core",
+          "model": "B",
+          "section": "Listening 2 · 4 short answers + 4 MCQ",
+          "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag"
+        },
+        {
+          "track": "12-core",
+          "model": "E",
+          "section": "Listening 2 · 4 short answers + 4 MCQ",
+          "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag"
+        },
+        {
+          "track": "12-elective",
+          "model": "B",
+          "section": "Reading 2 · 8 MCQ + 5 matching",
+          "preview": "My name is Khalid, and I want to describe an experience connected with community reading. It started in November when the student reading committee ag"
+        }
+      ]
+    },
+    {
+      "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was",
+      "repetitions": 6,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "D",
+          "section": "Reading 2 · 6 MCQ + 4 matching",
+          "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was"
+        },
+        {
+          "track": "11-elective",
+          "model": "E",
+          "section": "Reading 2 · 6 MCQ + 4 matching",
+          "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was"
+        },
+        {
+          "track": "11-elective",
+          "model": "F",
+          "section": "Reading 2 · 6 MCQ + 4 matching",
+          "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was"
+        },
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Reading 3 · 6 short answers + 4 MCQ",
+          "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was"
+        },
+        {
+          "track": "12-elective",
+          "model": "D",
+          "section": "Listening 2 · 5 note headings + 5 short answers",
+          "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was"
+        },
+        {
+          "track": "12-elective",
+          "model": "F",
+          "section": "Listening 2 · 5 note headings + 5 short answers",
+          "preview": "Introduction. This report describes how a student initiative concerning local heritage was organised at an old neighbourhood in Bahla. The project was"
+        }
+      ]
+    },
+    {
+      "preview": "Introduction. This report describes how a student initiative concerning coastal research was organised at a marine research station near Sur. The proj",
+      "repetitions": 5,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "A",
+          "section": "Reading 2 · 6 MCQ + 4 matching",
+          "preview": "Introduction. This report describes how a student initiative concerning coastal research was organised at a marine research station near Sur. The proj"
+        },
+        {
+          "track": "12-core",
+          "model": "A",
+          "section": "Reading 3 · 6 short answers + 4 MCQ",
+          "preview": "Introduction. This report describes how a student initiative concerning coastal research was organised at a marine research station near Sur. The proj"
+        },
+        {
+          "track": "12-core",
+          "model": "E",
+          "section": "Reading 3 · 6 short answers + 4 MCQ",
+          "preview": "Introduction. This report describes how a student initiative concerning coastal research was organised at a marine research station near Sur. The proj"
+        },
+        {
+          "track": "12-elective",
+          "model": "A",
+          "section": "Listening 2 · 5 note headings + 5 short answers",
+          "preview": "Introduction. This report describes how a student initiative concerning coastal research was organised at a marine research station near Sur. The proj"
+        },
+        {
+          "track": "12-elective",
+          "model": "E",
+          "section": "Listening 2 · 5 note headings + 5 short answers",
+          "preview": "Introduction. This report describes how a student initiative concerning coastal research was organised at a marine research station near Sur. The proj"
+        }
+      ]
+    },
+    {
+      "preview": "Presenter: Welcome to our school podcast. Today Khalid will explain a project about community reading. What was the original idea?\nGuest: We hoped to ",
+      "repetitions": 5,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "B",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Khalid will explain a project about community reading. What was the original idea?\nGuest: We hoped to "
+        },
+        {
+          "track": "12-core",
+          "model": "B",
+          "section": "Listening 1 · 7 MCQ",
+          "preview": "Presenter: Welcome to our school podcast. Today Khalid will explain a project about community reading. What was the original idea?\nGuest: We hoped to "
+        },
+        {
+          "track": "12-elective",
+          "model": "B",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Khalid will explain a project about community reading. What was the original idea?\nGuest: We hoped to "
+        },
+        {
+          "track": "12-elective",
+          "model": "E",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Khalid will explain a project about community reading. What was the original idea?\nGuest: We hoped to "
+        },
+        {
+          "track": "12-elective",
+          "model": "F",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Khalid will explain a project about community reading. What was the original idea?\nGuest: We hoped to "
+        }
+      ]
+    },
+    {
+      "preview": "My name is Nasser, and I want to describe an experience connected with renewable energy. It started in September when the energy innovation group agre",
+      "repetitions": 5,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "C",
+          "section": "Listening 2 · 6 short answers + 4 gaps",
+          "preview": "My name is Nasser, and I want to describe an experience connected with renewable energy. It started in September when the energy innovation group agre"
+        },
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Listening 2 · 4 short answers + 4 MCQ",
+          "preview": "My name is Nasser, and I want to describe an experience connected with renewable energy. It started in September when the energy innovation group agre"
+        },
+        {
+          "track": "12-elective",
+          "model": "C",
+          "section": "Reading 2 · 8 MCQ + 5 matching",
+          "preview": "My name is Nasser, and I want to describe an experience connected with renewable energy. It started in September when the energy innovation group agre"
+        },
+        {
+          "track": "12-elective",
+          "model": "E",
+          "section": "Reading 2 · 8 MCQ + 5 matching",
+          "preview": "My name is Nasser, and I want to describe an experience connected with renewable energy. It started in September when the energy innovation group agre"
+        },
+        {
+          "track": "12-elective",
+          "model": "F",
+          "section": "Reading 2 · 8 MCQ + 5 matching",
+          "preview": "My name is Nasser, and I want to describe an experience connected with renewable energy. It started in September when the energy innovation group agre"
+        }
+      ]
+    },
+    {
+      "preview": "Introduction. This report describes how a student initiative concerning community reading was organised at a new neighbourhood reading room in Nizwa. ",
+      "repetitions": 4,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "B",
+          "section": "Reading 2 · 6 MCQ + 4 matching",
+          "preview": "Introduction. This report describes how a student initiative concerning community reading was organised at a new neighbourhood reading room in Nizwa. "
+        },
+        {
+          "track": "12-core",
+          "model": "B",
+          "section": "Reading 3 · 6 short answers + 4 MCQ",
+          "preview": "Introduction. This report describes how a student initiative concerning community reading was organised at a new neighbourhood reading room in Nizwa. "
+        },
+        {
+          "track": "12-core",
+          "model": "F",
+          "section": "Reading 3 · 6 short answers + 4 MCQ",
+          "preview": "Introduction. This report describes how a student initiative concerning community reading was organised at a new neighbourhood reading room in Nizwa. "
+        },
+        {
+          "track": "12-elective",
+          "model": "B",
+          "section": "Listening 2 · 5 note headings + 5 short answers",
+          "preview": "Introduction. This report describes how a student initiative concerning community reading was organised at a new neighbourhood reading room in Nizwa. "
+        }
+      ]
+    },
+    {
+      "preview": "Presenter: Welcome to our school podcast. Today Nasser will explain a project about renewable energy. What was the original idea?\nGuest: We hoped to r",
+      "repetitions": 4,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "C",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Nasser will explain a project about renewable energy. What was the original idea?\nGuest: We hoped to r"
+        },
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Listening 1 · 7 MCQ",
+          "preview": "Presenter: Welcome to our school podcast. Today Nasser will explain a project about renewable energy. What was the original idea?\nGuest: We hoped to r"
+        },
+        {
+          "track": "12-core",
+          "model": "E",
+          "section": "Listening 1 · 7 MCQ",
+          "preview": "Presenter: Welcome to our school podcast. Today Nasser will explain a project about renewable energy. What was the original idea?\nGuest: We hoped to r"
+        },
+        {
+          "track": "12-elective",
+          "model": "C",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Nasser will explain a project about renewable energy. What was the original idea?\nGuest: We hoped to r"
+        }
+      ]
+    },
+    {
+      "preview": "Presenter: Welcome to our school podcast. Today Mariam will explain a project about local heritage. What was the original idea?\nGuest: We hoped to hel",
+      "repetitions": 4,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "D",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Mariam will explain a project about local heritage. What was the original idea?\nGuest: We hoped to hel"
+        },
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Listening 1 · 7 MCQ",
+          "preview": "Presenter: Welcome to our school podcast. Today Mariam will explain a project about local heritage. What was the original idea?\nGuest: We hoped to hel"
+        },
+        {
+          "track": "12-core",
+          "model": "F",
+          "section": "Listening 1 · 7 MCQ",
+          "preview": "Presenter: Welcome to our school podcast. Today Mariam will explain a project about local heritage. What was the original idea?\nGuest: We hoped to hel"
+        },
+        {
+          "track": "12-elective",
+          "model": "D",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Mariam will explain a project about local heritage. What was the original idea?\nGuest: We hoped to hel"
+        }
+      ]
+    },
+    {
+      "preview": "My name is Mariam, and I want to describe an experience connected with local heritage. It started in December when the school history society agreed t",
+      "repetitions": 4,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "D",
+          "section": "Listening 2 · 6 short answers + 4 gaps",
+          "preview": "My name is Mariam, and I want to describe an experience connected with local heritage. It started in December when the school history society agreed t"
+        },
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Listening 2 · 4 short answers + 4 MCQ",
+          "preview": "My name is Mariam, and I want to describe an experience connected with local heritage. It started in December when the school history society agreed t"
+        },
+        {
+          "track": "12-core",
+          "model": "F",
+          "section": "Listening 2 · 4 short answers + 4 MCQ",
+          "preview": "My name is Mariam, and I want to describe an experience connected with local heritage. It started in December when the school history society agreed t"
+        },
+        {
+          "track": "12-elective",
+          "model": "D",
+          "section": "Reading 2 · 8 MCQ + 5 matching",
+          "preview": "My name is Mariam, and I want to describe an experience connected with local heritage. It started in December when the school history society agreed t"
+        }
+      ]
+    },
+    {
+      "preview": "During a class project, students reviewed these examples. Read the complete passage carefully and select the correct form for each numbered gap. The s",
+      "repetitions": 4,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "A",
+          "section": "Grammar · 5 two-choice gaps",
+          "preview": "During a class project, students reviewed these examples. Read the complete passage carefully and select the correct form for each numbered gap. The s"
+        },
+        {
+          "track": "12-core",
+          "model": "B",
+          "section": "Grammar · 5 two-choice gaps",
+          "preview": "During a class project, students reviewed these examples. Read the complete passage carefully and select the correct form for each numbered gap. By th"
+        },
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Grammar · 5 two-choice gaps",
+          "preview": "During a class project, students reviewed these examples. Read the complete passage carefully and select the correct form for each numbered gap. If th"
+        },
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Grammar · 5 two-choice gaps",
+          "preview": "During a class project, students reviewed these examples. Read the complete passage carefully and select the correct form for each numbered gap. The a"
+        }
+      ]
+    },
+    {
+      "preview": "The class prepared a short information guide for this theme. Read each sentence in context and select the correct word for every numbered gap. A compa",
+      "repetitions": 4,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "A",
+          "section": "Vocabulary · 5 three-choice gaps",
+          "preview": "The class prepared a short information guide for this theme. Read each sentence in context and select the correct word for every numbered gap. A compa"
+        },
+        {
+          "track": "12-core",
+          "model": "B",
+          "section": "Vocabulary · 5 three-choice gaps",
+          "preview": "The class prepared a short information guide for this theme. Read each sentence in context and select the correct word for every numbered gap. Financi"
+        },
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Vocabulary · 5 three-choice gaps",
+          "preview": "The class prepared a short information guide for this theme. Read each sentence in context and select the correct word for every numbered gap. A confi"
+        },
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Vocabulary · 5 three-choice gaps",
+          "preview": "The class prepared a short information guide for this theme. Read each sentence in context and select the correct word for every numbered gap. Crowded"
+        }
+      ]
+    },
+    {
+      "preview": "My name is Salma, and I want to describe an experience connected with coastal research. It started in October when the school environment club agreed ",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "A",
+          "section": "Listening 2 · 6 short answers + 4 gaps",
+          "preview": "My name is Salma, and I want to describe an experience connected with coastal research. It started in October when the school environment club agreed "
+        },
+        {
+          "track": "12-core",
+          "model": "A",
+          "section": "Listening 2 · 4 short answers + 4 MCQ",
+          "preview": "My name is Salma, and I want to describe an experience connected with coastal research. It started in October when the school environment club agreed "
+        },
+        {
+          "track": "12-elective",
+          "model": "A",
+          "section": "Reading 2 · 8 MCQ + 5 matching",
+          "preview": "My name is Salma, and I want to describe an experience connected with coastal research. It started in October when the school environment club agreed "
+        }
+      ]
+    },
+    {
+      "preview": "Introduction. This report describes how a student initiative concerning renewable energy was organised at a secondary school in Sohar. The project was",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "C",
+          "section": "Reading 2 · 6 MCQ + 4 matching",
+          "preview": "Introduction. This report describes how a student initiative concerning renewable energy was organised at a secondary school in Sohar. The project was"
+        },
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Reading 3 · 6 short answers + 4 MCQ",
+          "preview": "Introduction. This report describes how a student initiative concerning renewable energy was organised at a secondary school in Sohar. The project was"
+        },
+        {
+          "track": "12-elective",
+          "model": "C",
+          "section": "Listening 2 · 5 note headings + 5 short answers",
+          "preview": "Introduction. This report describes how a student initiative concerning renewable energy was organised at a secondary school in Sohar. The project was"
+        }
+      ]
+    },
+    {
+      "preview": "Presenter: Welcome to our school podcast. Today Salma will explain a project about coastal research. What was the original idea?\nGuest: We hoped to he",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "E",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Salma will explain a project about coastal research. What was the original idea?\nGuest: We hoped to he"
+        },
+        {
+          "track": "11-elective",
+          "model": "F",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Salma will explain a project about coastal research. What was the original idea?\nGuest: We hoped to he"
+        },
+        {
+          "track": "12-elective",
+          "model": "A",
+          "section": "Listening 1 · 6 MCQ + 4 True/False",
+          "preview": "Presenter: Welcome to our school podcast. Today Salma will explain a project about coastal research. What was the original idea?\nGuest: We hoped to he"
+        }
+      ]
+    },
+    {
+      "preview": "Email from Salma to the school committee. Dear Committee, I would like to explain why our project about coastal research needs support. We plan to mee",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "A",
+          "section": "Reading 2 · 8 MCQ",
+          "preview": "Email from Salma to the school committee. Dear Committee, I would like to explain why our project about coastal research needs support. We plan to mee"
+        },
+        {
+          "track": "12-elective",
+          "model": "A",
+          "section": "Reading 1 · 7 short answers + 5 gaps",
+          "preview": "Email from Salma to the school committee. Dear Committee, I would like to explain why our project about coastal research needs support. We plan to mee"
+        },
+        {
+          "track": "12-elective",
+          "model": "E",
+          "section": "Reading 1 · 7 short answers + 5 gaps",
+          "preview": "Email from Salma to the school committee. Dear Committee, I would like to explain why our project about coastal research needs support. We plan to mee"
+        }
+      ]
+    },
+    {
+      "preview": "Email from Khalid to the school committee. Dear Committee, I would like to explain why our project about community reading needs support. We plan to m",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "B",
+          "section": "Reading 2 · 8 MCQ",
+          "preview": "Email from Khalid to the school committee. Dear Committee, I would like to explain why our project about community reading needs support. We plan to m"
+        },
+        {
+          "track": "12-elective",
+          "model": "B",
+          "section": "Reading 1 · 7 short answers + 5 gaps",
+          "preview": "Email from Khalid to the school committee. Dear Committee, I would like to explain why our project about community reading needs support. We plan to m"
+        },
+        {
+          "track": "12-elective",
+          "model": "F",
+          "section": "Reading 1 · 7 short answers + 5 gaps",
+          "preview": "Email from Khalid to the school committee. Dear Committee, I would like to explain why our project about community reading needs support. We plan to m"
+        }
+      ]
+    },
+    {
+      "preview": "Email from Nasser to the school committee. Dear Committee, I would like to explain why our project about renewable energy needs support. We plan to me",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Reading 2 · 8 MCQ",
+          "preview": "Email from Nasser to the school committee. Dear Committee, I would like to explain why our project about renewable energy needs support. We plan to me"
+        },
+        {
+          "track": "12-core",
+          "model": "F",
+          "section": "Reading 2 · 8 MCQ",
+          "preview": "Email from Nasser to the school committee. Dear Committee, I would like to explain why our project about renewable energy needs support. We plan to me"
+        },
+        {
+          "track": "12-elective",
+          "model": "C",
+          "section": "Reading 1 · 7 short answers + 5 gaps",
+          "preview": "Email from Nasser to the school committee. Dear Committee, I would like to explain why our project about renewable energy needs support. We plan to me"
+        }
+      ]
+    },
+    {
+      "preview": "Email from Mariam to the school committee. Dear Committee, I would like to explain why our project about local heritage needs support. We plan to meet",
+      "repetitions": 3,
+      "crossTrack": true,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Reading 2 · 8 MCQ",
+          "preview": "Email from Mariam to the school committee. Dear Committee, I would like to explain why our project about local heritage needs support. We plan to meet"
+        },
+        {
+          "track": "12-core",
+          "model": "E",
+          "section": "Reading 2 · 8 MCQ",
+          "preview": "Email from Mariam to the school committee. Dear Committee, I would like to explain why our project about local heritage needs support. We plan to meet"
+        },
+        {
+          "track": "12-elective",
+          "model": "D",
+          "section": "Reading 1 · 7 short answers + 5 gaps",
+          "preview": "Email from Mariam to the school committee. Dear Committee, I would like to explain why our project about local heritage needs support. We plan to meet"
+        }
+      ]
+    },
+    {
+      "preview": "Should schools invest time in projects about coastal research? This question has attracted different views in our community. A recent activity at a ma",
+      "repetitions": 2,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "A",
+          "section": "Reading 1 · 6 short answers + 4 True/False",
+          "preview": "Should schools invest time in projects about coastal research? This question has attracted different views in our community. A recent activity at a ma"
+        },
+        {
+          "track": "11-elective",
+          "model": "F",
+          "section": "Reading 1 · 6 short answers + 4 True/False",
+          "preview": "Should schools invest time in projects about coastal research? This question has attracted different views in our community. A recent activity at a ma"
+        }
+      ]
+    },
+    {
+      "preview": "Should schools invest time in projects about community reading? This question has attracted different views in our community. A recent activity at a n",
+      "repetitions": 2,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "11-elective",
+          "model": "B",
+          "section": "Reading 1 · 6 short answers + 4 True/False",
+          "preview": "Should schools invest time in projects about community reading? This question has attracted different views in our community. A recent activity at a n"
+        },
+        {
+          "track": "11-elective",
+          "model": "E",
+          "section": "Reading 1 · 6 short answers + 4 True/False",
+          "preview": "Should schools invest time in projects about community reading? This question has attracted different views in our community. A recent activity at a n"
+        }
+      ]
+    },
+    {
+      "preview": "Text 1. Nasser visited a secondary school in Sohar to discuss renewable energy. The group hoped to reduce electricity waste at school. They wrote down",
+      "repetitions": 2,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "C",
+          "section": "Reading 1 · 7 True/False",
+          "preview": "Text 1. Nasser visited a secondary school in Sohar to discuss renewable energy. The group hoped to reduce electricity waste at school. They wrote down"
+        },
+        {
+          "track": "12-core",
+          "model": "F",
+          "section": "Reading 1 · 7 True/False",
+          "preview": "Text 1. Nasser visited a secondary school in Sohar to discuss renewable energy. The group hoped to reduce electricity waste at school. They wrote down"
+        }
+      ]
+    },
+    {
+      "preview": "Text 1. Mariam visited an old neighbourhood in Bahla to discuss local heritage. The group hoped to help families understand local history. They wrote ",
+      "repetitions": 2,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "D",
+          "section": "Reading 1 · 7 True/False",
+          "preview": "Text 1. Mariam visited an old neighbourhood in Bahla to discuss local heritage. The group hoped to help families understand local history. They wrote "
+        },
+        {
+          "track": "12-core",
+          "model": "E",
+          "section": "Reading 1 · 7 True/False",
+          "preview": "Text 1. Mariam visited an old neighbourhood in Bahla to discuss local heritage. The group hoped to help families understand local history. They wrote "
+        }
+      ]
+    },
+    {
+      "preview": "Teacher: Have you prepared the notes for our project? Student: Yes, I [1] finished them yesterday. Teacher: I think we [2] review the safety rules aga",
+      "repetitions": 2,
+      "crossTrack": false,
+      "uses": [
+        {
+          "track": "12-core",
+          "model": "E",
+          "section": "Grammar · 5 two-choice gaps",
+          "preview": "Teacher: Have you prepared the notes for our project? Student: Yes, I [1] finished them yesterday. Teacher: I think we [2] review the safety rules aga"
+        },
+        {
+          "track": "12-core",
+          "model": "F",
+          "section": "Grammar · 5 two-choice gaps",
+          "preview": "Teacher: Have you prepared the notes for our project? Student: Yes, I [1] finished them yesterday. Teacher: I think we [2] review the safety rules aga"
+        }
+      ]
+    }
+  ],
+  "verifiedChanges": [
+    {
+      "track": "11-elective",
+      "model": "A",
+      "section": "Listening 1",
+      "theme": "Fame",
+      "status": "original new passage and 10 answer-keyed questions, audio pending"
+    },
+    {
+      "track": "12-core",
+      "model": "A",
+      "section": "Listening 1",
+      "theme": "Retail Therapy",
+      "status": "original new passage and 7 answer-keyed questions, audio pending"
+    }
+  ],
+  "policy": "Cross-track duplicate passages require rewriting; mixed E/F model reuse permitted only within one curriculum track and should be labeled as composite. Ensure natural audio is generated after editorial freeze."
+}

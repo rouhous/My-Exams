@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="380" viewBox="0 0 380 380">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M190.0 190.0 L190.0 50.0 A140 140 0 0 1 190.0 330.0 Z" fill="none" stroke="#111" stroke-width="2.2"/>
+<text x="276.8" y="196.0" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#111">نصف</text>
+<path d="M190.0 190.0 L190.0 330.0 A140 140 0 0 1 50.0 190.0 Z" fill="none" stroke="#111" stroke-width="2.2"/>
+<text x="128.62313139300767" y="257.37686860699233" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#111">ربع</text>
+<path d="M190.0 190.0 L50.0 190.0 A140 140 0 0 1 190.0 50.0 Z" fill="none" stroke="#111" stroke-width="2.2"/>
+<text x="128.62313139300767" y="134.62313139300767" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#111">ربع</text>
+</svg>

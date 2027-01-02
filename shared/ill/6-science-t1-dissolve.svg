@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="'Segoe UI',Tahoma,sans-serif"><rect width="660" height="380" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 150v140c0 16 12 26 30 26h60c18 0 30-10 30-26V150" fill="#ffffff"/>
+    <path d="M60 150h-12M180 150h12" stroke-width="3"/>
+    <path d="M58 236h124" stroke-width="2"/>
+    <path d="M74 262c16-14 28 8 44-4 12-10 26 4 40-2 6-3 12 2 18 6l2 22H72z" fill="#111" stroke="#111"/>
+    <text x="120" y="120" font-size="20" font-weight="700" text-anchor="middle" fill="#111">مسحوق برتقال</text>
+    <path d="M228 250h34M228 250v0" stroke-width="3"/>
+    <path d="M236 220v60M220 250h32" stroke-width="3"/>
+    <path d="M300 150v140c0 16 12 26 30 26h60c18 0 30-10 30-26V150" fill="#ffffff"/>
+    <path d="M300 150h-12M420 150h12" stroke-width="3"/>
+    <path d="M298 200h124" stroke-width="2"/>
+    <text x="360" y="120" font-size="20" font-weight="700" text-anchor="middle" fill="#111">ماء</text>
+    <line x1="450" y1="250" x2="508" y2="250"/><polygon points="508,250 496.0262070779625,255.06243845001245 496.0262070779625,244.93756154998755" fill="#111111"/>
+    <path d="M530 150v140c0 16 12 26 30 26h60c18 0 30-10 30-26V150" fill="#ffffff"/>
+    <path d="M530 150h-12M650 150h12" stroke-width="3"/>
+    <path d="M528 196h124" stroke-width="2"/>
+    <g stroke="#111" stroke-width="1.2">
+      <circle cx="540" cy="208" r="2.4" fill="#111" stroke="none"/><circle cx="581" cy="245" r="2.4" fill="#111" stroke="none"/><circle cx="622" cy="282" r="2.4" fill="#111" stroke="none"/><circle cx="563" cy="227" r="2.4" fill="#111" stroke="none"/><circle cx="604" cy="264" r="2.4" fill="#111" stroke="none"/><circle cx="545" cy="209" r="2.4" fill="#111" stroke="none"/><circle cx="586" cy="246" r="2.4" fill="#111" stroke="none"/><circle cx="627" cy="283" r="2.4" fill="#111" stroke="none"/><circle cx="568" cy="228" r="2.4" fill="#111" stroke="none"/><circle cx="609" cy="265" r="2.4" fill="#111" stroke="none"/><circle cx="550" cy="210" r="2.4" fill="#111" stroke="none"/><circle cx="591" cy="247" r="2.4" fill="#111" stroke="none"/><circle cx="632" cy="284" r="2.4" fill="#111" stroke="none"/><circle cx="573" cy="229" r="2.4" fill="#111" stroke="none"/><circle cx="614" cy="266" r="2.4" fill="#111" stroke="none"/><circle cx="555" cy="211" r="2.4" fill="#111" stroke="none"/><circle cx="596" cy="248" r="2.4" fill="#111" stroke="none"/><circle cx="637" cy="285" r="2.4" fill="#111" stroke="none"/><circle cx="578" cy="230" r="2.4" fill="#111" stroke="none"/><circle cx="619" cy="267" r="2.4" fill="#111" stroke="none"/><circle cx="560" cy="212" r="2.4" fill="#111" stroke="none"/><circle cx="601" cy="249" r="2.4" fill="#111" stroke="none"/><circle cx="542" cy="286" r="2.4" fill="#111" stroke="none"/><circle cx="583" cy="231" r="2.4" fill="#111" stroke="none"/><circle cx="624" cy="268" r="2.4" fill="#111" stroke="none"/><circle cx="565" cy="213" r="2.4" fill="#111" stroke="none"/><circle cx="606" cy="250" r="2.4" fill="#111" stroke="none"/><circle cx="547" cy="287" r="2.4" fill="#111" stroke="none"/><circle cx="588" cy="232" r="2.4" fill="#111" stroke="none"/><circle cx="629" cy="269" r="2.4" fill="#111" stroke="none"/>
+    </g>
+    <text x="590" y="120" font-size="20" font-weight="700" text-anchor="middle" fill="#111">محلول</text>
+  </g></svg>

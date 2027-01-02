@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="410" viewBox="0 0 620 410" role="img" aria-label="رسم تخطيطي لكائن وحيد الخلية (الأميبا)">
+  <rect width="620" height="410" fill="#fff"/>
+  <path d="M120 300 C90 250 110 200 160 185 C140 150 175 120 210 135 C215 95 265 80 290 110 C320 75 380 85 390 125 C440 115 480 155 460 195 C500 215 500 270 465 290 C470 330 420 355 385 335 C355 375 300 370 280 335 C240 365 175 350 170 310 C140 330 115 320 120 300 Z" stroke="#111" fill="#f2f2f2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="230" cy="215" r="52" stroke="#111" fill="#fff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="330" cy="235" r="26" stroke="#111" fill="#555" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="160" y1="66" x2="214" y2="176" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="58" y="60" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="21.7" font-weight="normal" text-anchor="start" fill="#111">فجوة كبيرة</text>
+  <line x1="222" y1="48" x2="231" y2="162" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="216" y="40" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="26.4" font-weight="bold" text-anchor="middle" fill="#111">R</text>
+  <line x1="352" y1="48" x2="336" y2="209" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="358" y="40" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="26.4" font-weight="bold" text-anchor="middle" fill="#111">S</text>
+  <line x1="500" y1="250" x2="552" y2="250" stroke="#111" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="558" y="255" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="26.4" font-weight="bold" text-anchor="start" fill="#111">Q</text>
+  <text x="320" y="395" font-family="'Noto Naskh Arabic','Tahoma',sans-serif" font-size="24.8" font-weight="bold" text-anchor="middle" fill="#111">الشكل ١-١</text>
+</svg>

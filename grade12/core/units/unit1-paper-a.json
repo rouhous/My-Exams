@@ -1,0 +1,426 @@
+{
+  "id": "g12-core-s1-unit1-original-paper-a",
+  "grade": 12,
+  "track": "core",
+  "semester": 1,
+  "unit": {
+    "number": 1,
+    "title": "Retail Therapy"
+  },
+  "durationMinutes": 180,
+  "marks": 70,
+  "status": "original_nine_section_unit_paper__teacher_review_and_official_page_alignment_pending",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "bookReference": "Engage With English Coursebook 12A Theme 1 Retail Therapy",
+  "sahReference": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json, track 12-core",
+  "listeningSources": [
+    "unit1-listening1-original-draft.json",
+    "unit1-listening2-original-draft.json"
+  ],
+  "sections": {
+    "grm": {
+      "title": "Grammar: Dialogue cloze",
+      "marks": 5,
+      "passage": "Customer: I (1) _____ a jacket yesterday, but the size is wrong.\nAssistant: Was it bought in this branch?\nCustomer: Yes. The receipt (2) _____ inside the bag.\nAssistant: We can exchange it if the label is still attached.\nCustomer: I (3) _____ remove the label. May I try another size?\nAssistant: Certainly. The larger jackets (4) _____ upstairs.\nCustomer: Thank you. If this one fits, I (5) _____ it.",
+      "wordCount": 70,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "bought",
+            "have bought"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "did not",
+            "have not"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "are displayed",
+            "displays"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "will take",
+            "would take"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "vcb": {
+      "title": "Vocabulary: Cloze",
+      "marks": 5,
+      "passage": "Buying something at a discount can feel exciting, but customers should read the full (1) _____ before they pay. A colourful (2) _____ may attract attention without explaining every condition. Shoppers should compare the final price, ask about the product's (3) _____ and keep the (4) _____ as proof of payment. If an item is faulty, a clear return (5) _____ helps both the customer and the seller. Responsible shopping is about avoiding waste as well as finding the lowest price.",
+      "wordCount": 81,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "Gap 1",
+          "options": [
+            "description",
+            "distance",
+            "decoration"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 2",
+          "options": [
+            "advertisement",
+            "argument",
+            "appointment"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 3",
+          "options": [
+            "warranty",
+            "vacancy",
+            "salary"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 4",
+          "options": [
+            "receipt",
+            "recipe",
+            "reception"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Gap 5",
+          "options": [
+            "policy",
+            "politician",
+            "pattern"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "rdg1": {
+      "title": "Reading 1: Seven short unrelated texts",
+      "marks": 7,
+      "texts": [
+        {
+          "passage": "Notice from the school shop: This Friday, students may bring clean reusable bags to receive a small discount on stationery. The offer does not apply to textbooks or electronic devices. Please check the final price on the receipt before leaving the counter.",
+          "statement": "The school-shop discount includes electronic devices.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear Huda, I bought a camera bag yesterday, but the zip broke during the first use. I have kept my receipt and have not attempted to repair it. Could you accompany me to the shop after school so I can explain the problem?",
+          "statement": "The writer has already repaired the broken zip.",
+          "answer": 1
+        },
+        {
+          "passage": "A local market has introduced clearly marked price labels for handmade baskets. Visitors may still ask questions about materials, but sellers agreed to show one final price per item. Organisers hope that transparent prices will help customers compare products more confidently.",
+          "statement": "Sellers at the market now display a final price for each basket.",
+          "answer": 0
+        },
+        {
+          "passage": "Advertisement: Our recycled notebooks are made from carefully selected leftover paper. Each notebook contains eighty pages, and every cover has a different design. Customers can see sample books in the shop before ordering. Delivery charges are shown separately at checkout.",
+          "statement": "The advertised notebook price automatically includes delivery charges.",
+          "answer": 1
+        },
+        {
+          "passage": "Shopping club report: Twenty-five pupils completed a survey about buying clothes. Fifteen preferred to repair slightly damaged clothing, while ten usually replaced it. The club decided to organise a sewing workshop because more students were interested in learning simple repairs.",
+          "statement": "More surveyed pupils preferred repairs than replacement.",
+          "answer": 0
+        },
+        {
+          "passage": "A customer paid for a sports bottle by bank card. The shop assistant printed a receipt and explained that unopened items could be returned within seven days. The customer placed the receipt in a folder to make sure the purchase details remained available.",
+          "statement": "The customer threw away the receipt immediately.",
+          "answer": 1
+        },
+        {
+          "passage": "Dear Parents, the charity book sale will start at nine o'clock on Saturday morning in the school courtyard. Entrance is free, and all prices will be displayed beside the books. Unsold books will be offered to the school library after the event.",
+          "statement": "Visitors must pay an entrance fee to attend the book sale.",
+          "answer": 1
+        }
+      ],
+      "questions": [
+        {
+          "type": "tf",
+          "stem": "The school-shop discount includes electronic devices.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "The writer has already repaired the broken zip.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Sellers at the market now display a final price for each basket.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "The advertised notebook price automatically includes delivery charges.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "More surveyed pupils preferred repairs than replacement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tf",
+          "stem": "The customer threw away the receipt immediately.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "stem": "Visitors must pay an entrance fee to attend the book sale.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "rdg2": {
+      "title": "Reading 2: Interactive emails",
+      "marks": 8,
+      "passage": "Email 1 — From Amal to Green Market Online\n\nDear Customer Service Team,\n\nLast Monday I ordered a study lamp from your website because the advertisement showed a significant discount. The description said the lamp could be charged by USB, and the photograph included a charging cable. My parcel arrived on Thursday, but the box contained no cable. The lamp itself seems undamaged. I checked the order confirmation, and I cannot find a sentence clearly explaining that the cable is sold separately.\n\nI would like to know whether the missing cable can be supplied without an extra charge. If that is not possible, please explain the return procedure and whether I must pay delivery costs. I have kept the receipt, the packaging and a copy of the advertisement.\n\nKind regards,\nAmal\n\nEmail 2 — From Customer Service to Amal\n\nDear Amal,\n\nThank you for explaining the problem clearly and sending the order number. We have reviewed your purchase. The USB cable is listed under optional accessories in the full product description, but we agree that our main photograph may have created a misleading impression. We will make the wording more obvious for future customers.\n\nYou may choose one of two options. We can send a compatible cable free of charge, or you may return the lamp within fourteen days of delivery. If you choose the return, we will provide a prepaid label and refund the original purchase price after the item has been checked. Please do not send the parcel before receiving the label.\n\nSincerely,\nGreen Market Online Support\n\nEmail 3 — From Amal to Customer Service\n\nDear Support Team,\n\nThank you for your prompt response. I appreciate your decision to improve the advertisement. I would prefer to receive the free cable because the lamp suits my desk and I do not want a working product to be wasted. Please confirm the delivery address already attached to my order and tell me when the cable is expected.\n\nI will keep the original receipt and show your message to our school's consumer-awareness group. We are studying how clear descriptions and fair return policies can prevent misunderstandings. Your explanation will help us discuss both the customer's responsibilities and the seller's duties.\n\nBest wishes,\nAmal",
+      "wordCount": 372,
+      "questions": [
+        {
+          "type": "mc",
+          "stem": "When did Amal order the lamp?",
+          "options": [
+            "Monday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What was the main feature of the advertisement?",
+          "options": [
+            "A free school bag",
+            "A significant discount",
+            "A warranty extension"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Which item was missing from the parcel?",
+          "options": [
+            "The lamp shade",
+            "A printed receipt",
+            "A charging cable"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "What did Amal keep as evidence?",
+          "options": [
+            "Only a photograph",
+            "The receipt, packaging and advertisement",
+            "An old shopping list"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Where did the company say the cable was mentioned?",
+          "options": [
+            "Under optional accessories",
+            "On the shipping label only",
+            "In an unrelated school notice"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "What did the company offer?",
+          "options": [
+            "A free compatible cable or a return",
+            "A second lamp at full price",
+            "No assistance"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Within how many days of delivery could Amal return the lamp?",
+          "options": [
+            "Seven",
+            "Fourteen",
+            "Thirty"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why did Amal choose the free cable?",
+          "options": [
+            "She no longer wanted the lamp",
+            "She preferred to avoid wasting a working item",
+            "She had lost the packaging"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "rdg3": {
+      "title": "Reading 3: Consumer choices",
+      "marks": 10,
+      "passage": "The thrill of the bargain\n\nEvery year, on the last Friday of November, shops around the world fill with people who are desperate to buy things at half price. Some queue outside before dawn. Others spend the night online, refreshing their screens. A price cut is exciting, and shopping has become, for many people, a hobby as much as a necessity.\n\nWhy does a bargain feel so good? Psychologists say that the pleasure comes not from owning the item, but from the feeling of having won. A sign saying \"Save 50%\" tells our brains that we have beaten the shop. The danger is that we then buy things we do not need. A cupboard full of half-price clothes that we never wear is not a bargain at all.\n\nShops understand this very well. A product is placed at the end of a row so that customers see it first. A clock counts down the minutes of an offer, which makes buyers hurry. Prices end in ninety-nine because 4.99 seems much cheaper than 5.00. None of this is dishonest, but it is designed to make us spend, and it works.\n\nSo how can we shop sensibly? Many people make a list before they leave home and refuse to buy anything outside it. Others wait a day before buying an expensive item. If they still want it tomorrow, they buy it; if not, they have saved their money. It also helps to compare the price in two or three shops, and to ask how often the item will really be used.\n\nAdvertising also plays its part. A famous footballer holding a pair of boots, or a smiling family around a new car, makes us connect the product with happiness. Yet the boots will not make us play like the champion. It is worth asking, before buying, whether we want the product itself or only the picture that the advertisement gave us.\n\nOnline shopping makes things easier, but also more dangerous, because it takes only a moment to pay. Keeping the receipt or the confirmation email is wise, in case the product is faulty and has to be returned.\n\nFriends can influence us too. When everybody in a group buys the same new phone, it is hard to be the only one without it, and many young shoppers admit that they bought something simply to fit in.\n\nShopping is not wrong. A new pair of shoes or a good meal can bring real pleasure. The secret is to remain the one who decides, rather than letting the shop decide for us.",
+      "wordCount": 428,
+      "questions": [
+        {
+          "type": "short",
+          "stem": "When do shops fill with people looking for bargains?",
+          "answer": "last Friday of November",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What do psychologists say the pleasure comes from?",
+          "answer": "the feeling of winning",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "Where is a product placed so customers see it first?",
+          "answer": "at the end of a row",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What do prices ending in ninety-nine make us think?",
+          "answer": "that it is cheaper",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What do many people make before they leave home?",
+          "answer": "a list",
+          "maxWords": 4
+        },
+        {
+          "type": "short",
+          "stem": "What should we keep in case a product is faulty?",
+          "answer": "the receipt",
+          "maxWords": 4
+        },
+        {
+          "type": "mc",
+          "stem": "What is the writer's main point?",
+          "options": [
+            "Shopping is wrong",
+            "Shoppers should stay in control of their buying",
+            "Bargains do not exist"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "mc",
+          "stem": "Why is a cupboard of unworn half-price clothes 'not a bargain'?",
+          "options": [
+            "The clothes were never needed",
+            "The clothes were expensive",
+            "The shop was closed"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "mc",
+          "stem": "Why does a countdown clock make buyers hurry?",
+          "options": [
+            "It shows the time in shops",
+            "It stops the queue",
+            "It shows the offer will end soon"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "mc",
+          "stem": "Why is online shopping more dangerous?",
+          "options": [
+            "Prices are higher",
+            "Paying takes only a moment",
+            "Shops are far away"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "wrt1": {
+      "title": "Writing 1: Evaluative",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Many people enjoy shopping in malls, while others prefer online shops or traditional souqs. Evaluate the benefits and drawbacks of these three ways of shopping, and explain which is the most responsible choice for students. Write at least 100 words.",
+      "marking": "teacher review; no automatic AI score"
+    },
+    "wrt2": {
+      "title": "Writing 2: Narrative",
+      "marks": 10,
+      "minWords": 100,
+      "prompt": "Write a story beginning: 'When I checked the receipt, I realised the item had not been charged at the advertised price.' Describe what you bought, what went wrong and how you solved the problem. Write at least 100 words.",
+      "marking": "teacher review; no automatic AI score"
+    }
+  }
+}

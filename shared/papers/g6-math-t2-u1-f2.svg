@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="380" viewBox="0 0 380 380">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M60.0 190.0 a130 130 0 0 1 260 0" fill="none" stroke="#111" stroke-width="3"/>
+<line x1="74.0" y1="190.0" x2="60.0" y2="190.0" stroke="#111" stroke-width="2.4"/>
+<text x="94.0" y="196.0" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#111">0,0</text>
+<line x1="79.7" y1="154.2" x2="66.4" y2="149.8" stroke="#111" stroke-width="2.4"/>
+<line x1="96.2" y1="121.8" x2="84.8" y2="113.6" stroke="#111" stroke-width="2.4"/>
+<text x="112.33436854000506" y="139.57261577992256" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#111">1,0</text>
+<line x1="121.8" y1="96.2" x2="113.6" y2="84.8" stroke="#111" stroke-width="2.4"/>
+<line x1="154.2" y1="79.7" x2="149.8" y2="66.4" stroke="#111" stroke-width="2.4"/>
+<text x="160.33436854000504" y="104.69857443566525" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#111">2,0</text>
+<line x1="190.0" y1="74.0" x2="190.0" y2="60.0" stroke="#111" stroke-width="2.4"/>
+<line x1="225.8" y1="79.7" x2="230.2" y2="66.4" stroke="#111" stroke-width="2.4"/>
+<text x="219.66563145999496" y="104.69857443566526" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#111">3,0</text>
+<line x1="258.2" y1="96.2" x2="266.4" y2="84.8" stroke="#111" stroke-width="2.4"/>
+<line x1="283.8" y1="121.8" x2="295.2" y2="113.6" stroke="#111" stroke-width="2.4"/>
+<text x="267.665631459995" y="139.5726157799226" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#111">4,0</text>
+<line x1="300.3" y1="154.2" x2="313.6" y2="149.8" stroke="#111" stroke-width="2.4"/>
+<line x1="306.0" y1="190.0" x2="320.0" y2="190.0" stroke="#111" stroke-width="2.4"/>
+<text x="286.0" y="196.0" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#111">5,0</text>
+<line x1="190.0" y1="190.0" x2="183.3" y2="84.2" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<circle cx="190.0" cy="190.0" r="6" fill="#111"/>
+<text x="190.0" y="250.0" font-family="Noto Sans Arabic,Segoe UI,Tahoma,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#111">بالكيلوجرام</text>
+</svg>

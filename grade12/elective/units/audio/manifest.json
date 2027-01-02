@@ -1,0 +1,102 @@
+{
+  "unit1-listening1-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit1-listening1-original-draft.json",
+    "scriptSha256": "e37fea2b36a9581f3b8a6e2054290b2b17e3cb41ac582398d8b9f4699e9aeeb4",
+    "mp3": "unit1-listening1.mp3",
+    "durationSeconds": 439.93,
+    "bytes": 5279495,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit1-listening2-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit1-listening2-original-draft.json",
+    "scriptSha256": "c45337c5ea5bba4c67d3c081403f3ef606f395339cc2b46aeec2f7031a4ca90c",
+    "mp3": "unit1-listening2.mp3",
+    "durationSeconds": 417.36,
+    "bytes": 5008657,
+    "voices": [
+      "en-GB-SoniaNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit2-listening1-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit2-listening1-original-draft.json",
+    "scriptSha256": "3859ba68b321178ffc74b46fb4ebd5a4493bd07ad26caa82d3ec3038acf337b4",
+    "mp3": "unit2-listening1.mp3",
+    "durationSeconds": 456.96,
+    "bytes": 5483877,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit2-listening2-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit2-listening2-original-draft.json",
+    "scriptSha256": "09161e3fec35f32e2c02fb626ac151457c1771754adc1e40601c05e5719acbdb",
+    "mp3": "unit2-listening2.mp3",
+    "durationSeconds": 438.52,
+    "bytes": 5262568,
+    "voices": [
+      "en-GB-SoniaNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit3-listening1-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit3-listening1-original-draft.json",
+    "scriptSha256": "9d97ceca1fe9874a4891294e798903a8888b9c6cf876a7ec560d9fd7ab1bd5ae",
+    "mp3": "unit3-listening1.mp3",
+    "durationSeconds": 447.37,
+    "bytes": 5368834,
+    "voices": [
+      "en-GB-RyanNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit3-listening2-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit3-listening2-original-draft.json",
+    "scriptSha256": "90bef643fa2e07d4444cc521a8f3c2b12ea7696448070e7ac9afcd0ef586eade",
+    "mp3": "unit3-listening2.mp3",
+    "durationSeconds": 425.09,
+    "bytes": 5101444,
+    "voices": [
+      "en-GB-RyanNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit4-listening1-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit4-listening1-original-draft.json",
+    "scriptSha256": "ba3c94a8c39176eec47174a3f2807cb3907bd003f294869eb684b850904e8fec",
+    "mp3": "unit4-listening1.mp3",
+    "durationSeconds": 463.49,
+    "bytes": 5562244,
+    "voices": [
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  },
+  "unit4-listening2-original-draft.json": {
+    "sourceFile": "grade12/elective/units/unit4-listening2-original-draft.json",
+    "scriptSha256": "b1f4c9defac96ceeac633c0d41afa190cb3cd288ed3fa0e1e5db53b6cfa3fbd0",
+    "mp3": "unit4-listening2.mp3",
+    "durationSeconds": 448.18,
+    "bytes": 5378551,
+    "voices": [
+      "en-GB-RyanNeural"
+    ],
+    "scriptReadTwice": true,
+    "status": "neural_mp3_generated__teacher_listening_quality_approval_pending"
+  }
+}

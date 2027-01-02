@@ -1,0 +1,196 @@
+{
+  "id": "g12-elective-unit4-rdg2-draft-20261114",
+  "grade": 12,
+  "track": "elective",
+  "semester": 1,
+  "unit": {
+    "number": 4,
+    "title": "Higher Education"
+  },
+  "skill": "Reading 2",
+  "genre": "five-paragraph narrative",
+  "status": "original_450_500_word_teacher_review_draft",
+  "certifiedTextbookMatch": false,
+  "readyForStudentExam": false,
+  "marks": 13,
+  "passage": "Paragraph A\nYousuf had dreamed of studying computer science abroad since he was fourteen, but nothing prepared him for the moment he stepped out of the airport into the cold wind. The university was in a large English city, hundreds of miles from his family. He had a heavy suitcase, a map that his father had printed and an address written on a piece of paper. After two buses and a long walk, he reached the student residence at nine o'clock, wet, tired and hungry, and discovered that his room key was waiting at a different building across town.\n\nParagraph B\nThe next morning a student at the reception, a cheerful young man called Daniel, noticed Yousuf's worried face and offered to take him there. On the way, they talked about football and food, and Yousuf discovered that Daniel was studying engineering and had also arrived a few days earlier. By lunchtime Yousuf had his key, a bed and a new friend. The residence was a brick building with a long corridor, a shared kitchen and a noticeboard covered with colourful posters for clubs and societies. He phoned his mother to tell her that everything was fine, though he did not mention the bus or the rain.\n\nParagraph C\nThe first lecture was a different story. The hall held more than three hundred students, and the professor spoke quickly, with an accent that Yousuf found difficult to follow. He wrote as much as he could, but by the end of the hour his notes looked like a puzzle with half the pieces missing. Walking out, he felt more isolated than ever. Everyone else seemed to understand. That evening, he sat in his room, looking at the notes and thinking about his family's kitchen at home.\n\nParagraph D\nThen someone knocked on the door. It was Daniel, with two classmates, Mei and Omar. They had decided to form a study group, and they asked Yousuf whether he would like to join. They met in the library the next day, compared notes and asked each other questions. To Yousuf's surprise, nobody had understood the whole lecture. Mei had caught the first half, Omar had understood the second half, and between the four of them the notes were complete.\n\nParagraph E\nBy the end of the term, Yousuf had learned two lessons. The first was that confusion is part of learning, and that asking for help is a sign of intelligence, not weakness. The second was that people are usually kinder than we expect, especially when they are in the same situation. When he phoned his mother in December, he did not say that everything was fine. He said that he was happy, and that he had found a second family, four thousand miles from home.",
+  "wordCount": 453,
+  "paragraphs": 5,
+  "headings": [
+    "An unexpected visit",
+    "Buying books for the course",
+    "A difficult arrival",
+    "A trip to the football stadium",
+    "A confusing lecture",
+    "A letter from the professor",
+    "A friendly stranger",
+    "What the first term taught him"
+  ],
+  "questions": [
+    {
+      "type": "mc",
+      "stem": "Why was Yousuf wet and tired when he reached the residence?",
+      "options": [
+        "His flight had been cancelled",
+        "He had taken two buses and walked a long way",
+        "He had lost his suitcase"
+      ],
+      "answer": 1,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word cheerful in paragraph B is closest in meaning to ____.",
+      "options": [
+        "happy and friendly",
+        "angry and tired",
+        "quiet and shy"
+      ],
+      "answer": 0,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "Why did Yousuf not mention the bus or the rain to his mother?",
+      "options": [
+        "He had forgotten about them",
+        "His mother was not interested",
+        "He did not want her to worry"
+      ],
+      "answer": 2,
+      "kind": "inference"
+    },
+    {
+      "type": "mc",
+      "stem": "What made the first lecture difficult for Yousuf?",
+      "options": [
+        "The hall was empty",
+        "The professor spoke quickly with an unfamiliar accent",
+        "The lecture was in a different subject"
+      ],
+      "answer": 1,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word isolated in paragraph C means ____.",
+      "options": [
+        "excited",
+        "well prepared",
+        "alone and cut off"
+      ],
+      "answer": 2,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "What did the study group discover about the lecture?",
+      "options": [
+        "Nobody had understood all of it",
+        "Everyone had understood it",
+        "The professor had made a mistake"
+      ],
+      "answer": 0,
+      "kind": "detail"
+    },
+    {
+      "type": "mc",
+      "stem": "The word intelligence in paragraph E is closest in meaning to ____.",
+      "options": [
+        "good luck",
+        "the ability to learn and understand",
+        "physical strength"
+      ],
+      "answer": 1,
+      "kind": "meaning"
+    },
+    {
+      "type": "mc",
+      "stem": "What does the writer suggest about Yousuf at the end of the story?",
+      "options": [
+        "He wanted to return home immediately",
+        "He preferred to study alone",
+        "He had become confident and felt at home"
+      ],
+      "answer": 2,
+      "kind": "inference"
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph A.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph B.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 6
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph C.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 4
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph D.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match",
+      "stem": "Choose the best heading for paragraph E.",
+      "options": [
+        "An unexpected visit",
+        "Buying books for the course",
+        "A difficult arrival",
+        "A trip to the football stadium",
+        "A confusing lecture",
+        "A letter from the professor",
+        "A friendly stranger",
+        "What the first term taught him"
+      ],
+      "answer": 7
+    }
+  ],
+  "sahSource": "UPPER_GRADES_SAH_SEM1_2026_SPEC.json / tracks / 12-elective / rdg2",
+  "notes": "Original fictional scholarship interview narrative, eight MCQ and five heading matches."
+}

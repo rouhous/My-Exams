@@ -1,0 +1,774 @@
+/* ===== Ministry-shape paper view for subject papers (My Exams) =====
+   Standalone stylesheet used only by paper.html. No existing page loads it,
+   so nothing that is live today changes shape. */
+body.pp{background:#e8eeec;margin:0}
+.pp .pbar{position:sticky;top:0;z-index:40;background:#0f4c55;color:#fff;display:flex;flex-direction:column;gap:6px;padding:7px 10px 8px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.pp .pbar .prow{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.pp .pbar .pscore{text-align:center;font-weight:800;font-size:15px;white-space:nowrap}
+.pp .pbar .pscore small{display:block;font-weight:400;font-size:11px;opacity:.85}
+.pp .pbar button{background:#fff;color:#0f4c55;border:0;border-radius:8px;padding:7px 12px;font:inherit;font-weight:700;cursor:pointer;min-height:34px}
+.pp .pbar button.gold{background:#c9a227;color:#fff}
+.pp .pbar button.on{background:#1f7a80;color:#fff}
+.pp .pbar button.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.pp .pbar button.ghost:hover,.pp .pbar button.ghost:focus-visible{background:rgba(255,255,255,.16)}
+@media (max-width:420px){.pp .pbar button{padding:6px 10px;font-size:12.5px}}
+.pp .pbar button:disabled{opacity:.45;cursor:default}
+.sheet{position:relative;background:#fff;max-width:840px;margin:14px auto;border-radius:12px;box-shadow:0 3px 14px rgba(15,76,85,.13);padding:18px 16px 24px;overflow:hidden}
+.pwatermark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-28deg);color:rgba(15,76,85,.055);font-size:clamp(20px,5.4vw,40px);font-weight:800;white-space:nowrap;pointer-events:none;z-index:0;letter-spacing:.5px}
+.sheet>.cover,.sheet>.sect{position:relative;z-index:1}
+
+/* cover */
+.cover{text-align:center;border-bottom:2px solid #111;padding-bottom:12px;margin-bottom:16px}
+.cvtop{display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;color:#20393c;line-height:1.5}
+.cvtop img{height:44px;width:auto}
+.cover h1{margin:10px 0 2px;font-size:clamp(18px,4.6vw,26px);color:#111;line-height:1.35}
+.cover h1 .trial{color:#111;font-size:.72em}
+.cvsub{margin:0 0 10px;color:#3b5558;font-size:clamp(12px,3.2vw,15px)}
+.cvmeta{width:100%;border-collapse:collapse;font-size:clamp(11.5px,3vw,14px);margin:0 auto}
+.cvmeta th,.cvmeta td{border:1px solid #9a9a9a;padding:6px 8px;text-align:center}
+.cvmeta th{background:#f4f4f4;color:#111;font-weight:700;white-space:nowrap}
+
+/* section */
+.sect{margin:18px 0 0}
+.sect>h2{font-size:clamp(14px,3.8vw,18px);color:#111;border-bottom:1.5px solid #111;padding-bottom:4px;margin:0 0 4px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.sect>h2 .sm{font-size:.78em;color:#111;font-weight:700;white-space:nowrap}
+.sect>.ins{font-size:clamp(11.5px,3vw,13.5px);color:#4a6266;margin:2px 0 12px;line-height:1.7}
+
+/* item with mark in the start margin */
+.pq{display:flex;gap:8px;padding:10px 0;border-bottom:1px dashed #e7edec}
+.pq:last-child{border-bottom:0}
+.pmk{flex:0 0 34px;text-align:center;font-weight:800;color:#111;font-size:clamp(12px,3.2vw,14px);padding-top:1px}
+.pmk b{display:block;font-size:1.05em}
+.pmk small{display:block;color:#9aa8a7;font-weight:400;font-size:10.5px}
+.pbody{flex:1 1 auto;min-width:0}
+.pstem{margin:0 0 8px;font-size:clamp(13px,3.5vw,15.5px);line-height:1.85;color:#16292c}
+.pstem .qno{font-weight:800;color:#111;margin-inline-end:4px}
+.pstem .mmark{color:#111;font-weight:700;font-size:.9em;white-space:nowrap}
+
+/* figure inside a question */
+.pfig{margin:8px 0 10px;text-align:center}
+.pfig .svgbox{display:inline-block;max-width:100%;background:#fff;border:1px solid #c9c9c9;border-radius:10px;padding:6px}
+.pfig svg{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
+.pfig figcaption{margin-top:5px;font-size:11.5px;color:#6b7f7e}
+
+/* الشكل العريض (imgWidth ≥ 480 أو wide): على الشاشة يخرج لعرض الورقة كاملًا،
+   والطباعة تبقى كما هي (قواعد @media print تغلب بـ!important). لمس الصورة يكبّرها. */
+@media screen{
+  .pfig.fig-wide{margin-inline-start:-42px;margin-inline-end:-16px}
+  .pfig.fig-wide .svgbox{display:block;width:100%;max-width:100%;padding:4px;border-radius:8px}
+  .pfig.fig-wide img{width:100%!important;max-width:100%!important;height:auto}
+  .pfig img{cursor:zoom-in}
+  .figzoom{position:fixed;inset:0;z-index:90;background:#fff;overflow:auto;display:none;padding:10px}
+  .figzoom.on{display:block}
+  .figzoom img{display:block;width:auto;max-width:none;min-width:100%;height:auto}
+  .figzoom .fzclose{position:fixed;top:10px;inset-inline-end:10px;z-index:91;background:#111;color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+}
+
+/* inline image inside an item stem: never exceed the sheet width */
+img.qinline{max-width:86%;height:auto;vertical-align:middle}
+
+/* options */
+.popts{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.popts.popts-row{flex-direction:row;flex-wrap:wrap;gap:8px 14px}
+.popts.popts-row .popt{grid-template-columns:20px auto;padding:4px 12px;min-width:0}
+.popts.popts-row .popt .bub{margin-top:3px}
+.popt{display:grid;grid-template-columns:22px 24px 1fr;direction:rtl;align-items:start;column-gap:6px;padding:7px 9px;border:1px solid #e3e9e8;border-radius:9px;background:#fbfdfd;font-size:clamp(12.5px,3.3vw,14.5px);line-height:1.75;cursor:pointer;text-align:start}
+.popt input{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+.popt .bub{flex:0 0 auto;width:17px;height:11px;border:1.6px solid #6d7f7e;border-radius:50%;background:#fff;margin-top:5px}
+.popt .ol{flex:0 0 auto;font-weight:700;color:#111;min-width:14px}
+.popt.sel{border-color:#111;background:#ededed}
+.popt.sel .bub{background:#111;border-color:#111}
+.popt.ok{border-color:#2e7d32;background:#eef8ee}
+.popt.ok .bub{background:#2e7d32;border-color:#2e7d32}
+.popt.bad{border-color:#c62828;background:#fdeeee}
+.popt.bad .bub{background:#c62828;border-color:#c62828}
+.popt.lock{cursor:default}
+
+/* written answer */
+.parts{margin:6px 0 0}
+.part{margin:0 0 10px}
+.part .plabel{font-size:clamp(12.5px,3.3vw,14.5px);line-height:1.8;color:#16292c;margin:0 0 4px}
+.part .plabel .pm2{color:#111;font-weight:700;font-size:.9em}
+/* بند داخل بند (١٣أ ← (١)، (٢)): يُزاح قليلًا ويبقى مقروءًا على الورق */
+.parts.sub{margin:4px 0 6px 14px;padding-inline-start:8px;border-inline-start:2px solid #cfe0e2}
+.part.subpart{margin:0 0 6px}
+.part.subpart .plabel .pnum{font-weight:700;color:#33555b}
+@media print{.parts.sub{margin-inline-start:12px}}
+.wr{position:relative;border:1px solid #9a9a9a;border-radius:9px;background:#fff;overflow:hidden}
+.wr textarea{display:block;width:100%;border:0;outline:0;resize:vertical;background:transparent;font:inherit;font-size:clamp(12.5px,3.3vw,14.5px);line-height:30px;padding:2px 10px;color:#12262a;min-height:30px}
+.wr .rules{position:absolute;inset:0;pointer-events:none;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 29px,#e7edec 29px,#e7edec 30px);background-position:0 2px}
+.wr textarea::placeholder{color:#a9b6b5}
+
+/* table item */
+.ptab{width:100%;border-collapse:collapse;margin:8px 0 0;font-size:clamp(11.5px,3.1vw,13.5px)}
+.ptab th,.ptab td{border:1px solid #9a9a9a;padding:5px 6px;text-align:center;vertical-align:middle}
+.ptab th{background:#f4f4f4;color:#111}
+.ptab td.lbl{background:#fafafa;font-weight:700;color:#111}
+.ptab td input,.ptab td textarea{width:100%;border:0;border-bottom:1px dashed #b9c8c6;background:transparent;font:inherit;text-align:center;padding:5px 2px;color:#12262a;resize:vertical;line-height:1.6}
+.ptab td input:focus,.ptab td textarea:focus{outline:1px solid #7a7a7a;border-radius:4px}
+
+/* feedback */
+.fb{margin:8px 0 0;padding:8px 10px;border-radius:9px;font-size:clamp(11.5px,3.1vw,13.5px);line-height:1.8;display:none}
+.fb.on{display:block}
+.fb.good{background:#eef8ee;color:#1b5e20}
+.fb.bad{background:#fdeeee;color:#8e1c1c}
+.model{margin:9px 0 0;border:1px solid #d9e6e4;border-radius:10px;background:#f7fbfa;padding:9px 11px;display:none}
+.model.on{display:block}
+.model h4{margin:0 0 6px;font-size:clamp(12.5px,3.2vw,14px);color:#0f4c55;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.model h4 small{color:#7a6a2c;font-weight:700;font-size:.86em}
+.model ul{list-style:none;margin:0;padding:0}
+.model li{display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px dashed #e3ecea;font-size:clamp(11.5px,3.1vw,13.5px);line-height:1.8;color:#20393c}
+.model li:last-child{border-bottom:0}
+.model li input{flex:0 0 auto;width:18px;height:18px;margin-top:4px;accent-color:#1f7a80}
+.model li .mp{flex:0 0 auto;color:#c9a227;font-weight:800;font-size:.9em;margin-top:2px}
+.model li .mt{flex:1 1 auto;min-width:0}
+.model .note{margin:6px 0 0;font-size:11px;color:#7a8b8a}
+/* شرح الحل: خطوات مرقّمة ثم سبب خطأ كل بديل. يظهر داخل نموذج الإجابة بعد التصحيح. */
+.model .sol{margin:10px 0 0;padding:9px 0 0;border-top:1px solid #dfeae8}
+.model .sol h5{margin:0 0 6px;font-size:clamp(12px,3.1vw,13.5px);color:#0f4c55;font-weight:800}
+.model .sol .ssteps{margin:0;padding-inline-start:20px;list-style:decimal}
+.model .sol .ssteps>li{display:list-item;border:0;padding:3px 0;line-height:1.9;font-size:clamp(11.5px,3.1vw,13.5px);color:#20393c}
+.model .sol .ssteps>li::marker{color:#c9a227;font-weight:800}
+.model .sol .swh{margin:9px 0 4px;font-size:11.5px;font-weight:800;color:#8a3b1c}
+.model .sol .swhy{list-style:none;margin:0;padding:0}
+.model .sol .swhy>li{display:flex;gap:8px;align-items:flex-start;padding:4px 0;border-bottom:1px dashed #f0e4dc;font-size:clamp(11.5px,3.1vw,13.5px);line-height:1.8;color:#3a2a22}
+.model .sol .swhy>li:last-child{border-bottom:0}
+@media print{.model .sol{page-break-inside:avoid;break-inside:avoid}}
+
+/* score chip per item */
+.pmk .got{display:block;margin-top:3px;font-size:11px;font-weight:800;color:#2e7d32}
+.pmk .got.zero{color:#c62828}
+
+/* notice + print */
+.pnote{max-width:840px;margin:12px auto 0;padding:0 4px;font-size:12px;color:#4a6266;line-height:1.8}
+.pnote b{color:#0f4c55}
+@media print{
+  body.pp{background:#fff}
+  .pp .pbar,.noprint,.om-top,.om-footer,.pnote{display:none!important}
+  .sheet{box-shadow:none;border-radius:0;margin:0;max-width:none;padding:0;overflow:visible}
+  .pwatermark{position:fixed;top:45%}
+  .sect{break-inside:auto}
+  .sbrk{break-before:page}
+  .pq{break-inside:avoid;padding:6px 0}
+  .pqw{break-inside:avoid}
+  .sect>h2,.sect>.ins{break-after:avoid}
+  .part,.wr,.ptab{break-inside:avoid}
+  .ptab td textarea{resize:none}
+  .pfig{break-inside:avoid;margin:5px 0 7px}
+  .pfig svg,.pfig img{max-width:240px!important}
+  .pfig.fig-wide svg,.pfig.fig-wide img{max-width:620px!important;width:auto!important;height:auto!important}
+  /* الحاوية inline-block تنكمش على عرض أصغر من العمود، فيخرج الشكل العريض صغيرًا؛ نجعلها بلوكًا كامل العرض.
+     مقيّد بورقة واحدة حتى الآن: كل ورقة تُعاد مراجعة عدد صفحاتها المطبوع قبل تعميم القاعدة. */
+  body.pid-g6-social-moe-2425-s1 .pfig.fig-wide .svgbox{display:block;width:100%;max-width:100%}
+  body.pid-g6-social-moe-2425-s1 .pfig.fig-wide img{width:100%!important;max-width:620px!important;height:auto!important}
+  /* صفحة أفقية لملحق كبير (جدول دوري، ورقة قوانين): الشكل يأخذ عرض الصفحة كاملًا. */
+  .popt{border:0;background:none;border-radius:0;padding:1px 0}
+  .popts{gap:2px}
+  .model,.fb{display:none!important}
+  .wr textarea{resize:none;color:#12262a}
+  .wr textarea::placeholder,.ptab textarea::placeholder{color:transparent}
+  .pstem{line-height:1.7}
+  @page{size:A4;margin:13mm 11mm}
+}
+@media (min-width:560px){
+  .sheet{padding:24px 26px 30px}
+}
+.model li.ph{display:block;border:0;padding:8px 0 2px;font-weight:700;color:#0f4c55;font-size:clamp(11.5px,3.1vw,13px)}
+.model li.note{display:block;border:0;padding:6px 0 0;color:#7a8b8a;font-size:11px}
+
+/* final mark summary */
+.psum{display:none;margin:18px 0 0;border:1.5px solid #111;border-radius:10px;padding:12px 14px}
+.psum.on{display:block}
+.psum h3{margin:0 0 8px;font-size:clamp(14px,3.8vw,17px);color:#111;text-align:center}
+.psum table{width:100%;border-collapse:collapse;font-size:clamp(12px,3.2vw,14px)}
+.psum td{border:1px solid #9a9a9a;padding:6px 8px;text-align:center}
+.psum td:first-child{background:#f4f4f4;font-weight:700}
+.psum tr.tot td{background:#ececec;font-weight:800}
+@media print{ body.pp.keyon .model{display:block!important} body.pp.keyon .psum{display:block!important} }
+/* نموذج الإجابة للطباعة: مساحات كتابة الطالب (.wr) تُطبع فارغة في النموذج، فآخر مساحة
+   تنفرد بصفحة بيضاء فيها مستطيل وحده. لا معلومة فيها للمعلّم، فتُخفى في طباعة النموذج فقط. */
+@media print{ body.pp.keyon .wr{display:none!important} }
+/* وملخّص الدرجات .psum يُفرض ظهوره في طباعة النموذج ولو كان فارغًا، فيطبع مستطيلًا بلا محتوى. */
+body.pp.keyon .psum:empty{display:none!important}
+
+
+/* ===== ministry cover (2026-12-11): bullet block, name line, marks table, page footer ===== */
+.cvline{margin:2px 0;font-size:clamp(12px,3.1vw,14.5px);color:#111;font-weight:700}
+.cvscope{margin:6px 0 8px;font-size:clamp(12px,3.1vw,14px);color:#111}
+.cvbul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;margin:8px 0 10px;padding:8px 10px;border:1px solid #9a9a9a;font-size:clamp(10.5px,2.9vw,13px);color:#111;text-align:start;line-height:1.7}
+.cvbul li{position:relative;padding-inline-start:12px}
+.cvbul li:before{content:"\25AA";position:absolute;inset-inline-start:0;font-size:.8em;top:.35em}
+.cvname{font-size:clamp(12px,3.1vw,14px);margin:10px 0 8px;text-align:start;color:#111}
+.cvname .ln{display:inline-block;border-bottom:1px solid #111;min-width:40%;height:1em;vertical-align:-2px}
+.cvname .ln.s{min-width:14%}
+.cvmarks{width:100%;border-collapse:collapse;font-size:clamp(10.5px,2.8vw,12.5px);margin-top:6px}
+.cvmarks th,.cvmarks td{border:1px solid #555;padding:3px 4px;text-align:center;line-height:1.5}
+.cvmarks th{background:#f0f0f0;font-weight:700}
+.cvmarks tr.sec td{background:#dde8ea;font-weight:800;border-top:2px solid #4f7c84;border-bottom:1px solid #a9c2c6}
+/* صفوف المفردات تحته بخط أخف وبإزاحة بسيطة، حتى لا يُقرأ مجموع القسم كأنه درجة مفردة. */
+.cvmarks tr.sec td:first-child{letter-spacing:.1px}
+.cvmarks tbody tr:not(.sec) td:first-child{padding-inline-start:16px;font-weight:600;color:#33555b}
+.cvmarks tbody tr:not(.sec) td{font-weight:500}
+/* أرقام الدرجات أكبر وأثقل: ٥ العربية دائرية و٠ نقطة، ويتشابهان عند الحجم الصغير. */
+.cvmarks td:nth-child(2),.cvmarks th:nth-child(2){font-size:1.4em;font-weight:800;letter-spacing:.5px}
+.cvmarks tr.sec td:nth-child(2){font-size:1.3em}
+.cvmarks .cr{font-weight:400;font-size:.92em}
+.cvmarks tr.sum td{font-weight:700}
+.pfoot{display:none}
+@media print{
+  .pfoot{display:block;position:fixed;left:0;right:0;bottom:0;border-top:1px solid #111;padding-top:2px;font-size:8.5pt;text-align:center;background:#fff}
+  /* جدول الغلاف يبدأ دائمًا في الصفحة الأولى ويكمل على الثانية إن طال. */
+  .cvmarks{break-inside:auto}
+  .cvmarks thead{display:table-header-group}
+  .cvmarks tr{break-inside:avoid}
+  /* كثافة صفوف جدول الغلاف: تُفعّل وحدها عند طول الجدول. */
+  .cvmarks.cv-d1 th,.cvmarks.cv-d1 td{padding:2px 3px;line-height:1.3}
+  .cvmarks.cv-d2{font-size:9pt}
+  .cvmarks.cv-d2 th,.cvmarks.cv-d2 td{padding:1px 3px;line-height:1.2}
+  .cvwrap-2col{column-count:2;column-gap:6px}
+  .cvwrap-2col .cvmarks{font-size:7pt}
+  .cvmarks.cv-d4{font-size:7.5pt}
+  .cvmarks.cv-d4 th,.cvmarks.cv-d4 td{padding:0 2px;line-height:1.05}
+  .cvmarks.cv-d4 .cr{font-size:.9em}
+  .cvmarks.cv-d3{font-size:8pt}
+  .cvmarks.cv-d3 th,.cvmarks.cv-d3 td{padding:0 3px;line-height:1.12}
+  .pq.pbrk{break-before:page;page-break-before:always}
+  .cover{break-after:page}
+}
+
+/* ===== g5-science-trial1-t1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-science-trial1-t1 .pfig svg[style*="max-width:430px"],body.pid-g5-science-trial1-t1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g5-maths-trial1-t1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-maths-trial1-t1 .pfig svg[style*="max-width:300px"],body.pid-g5-maths-trial1-t1 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g5-maths-trial1-t1 .pfig svg[style*="max-width:360px"],body.pid-g5-maths-trial1-t1 .pfig img[style*="max-width:360px"]{max-width:360px!important}
+}
+
+/* ===== g9-chemistry-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:280px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:280px"]{max-width:280px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:300px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:340px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:340px"]{max-width:340px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:380px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:400px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:400px"]{max-width:400px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g9-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g10-biology-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-biology-moe-2526-s1-r2 .pfig svg[style*="max-width:330px"],body.pid-g10-biology-moe-2526-s1-r2 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g10-biology-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g10-biology-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g10-physics-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:330px"],body.pid-g10-physics-moe-2526-s1-r2 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g10-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g10-physics-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-env-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-env-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g12-env-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g10-physics-moe-2526-s1-r2: last figure 10% smaller so the closing line stays on page 13 (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-physics-moe-2526-s1-r2 .pfig img[src*="g10-physics-moe-2526-s1-r2-f15"]{max-width:320px!important}
+}
+
+/* ===== g12-env-sped-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-env-sped-moe-2526-s1 .pfig svg[style*="max-width:300px"],body.pid-g12-env-sped-moe-2526-s1 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g12-env-sped-moe-2526-s1 .pfig svg[style*="max-width:320px"],body.pid-g12-env-sped-moe-2526-s1 .pfig img[style*="max-width:320px"]{max-width:320px!important}
+  body.pid-g12-env-sped-moe-2526-s1 .pfig svg[style*="max-width:330px"],body.pid-g12-env-sped-moe-2526-s1 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g12-env-sped-moe-2526-s1 .pfig svg[style*="max-width:340px"],body.pid-g12-env-sped-moe-2526-s1 .pfig img[style*="max-width:340px"]{max-width:340px!important}
+  body.pid-g12-env-sped-moe-2526-s1 .pfig svg[style*="max-width:360px"],body.pid-g12-env-sped-moe-2526-s1 .pfig img[style*="max-width:360px"]{max-width:360px!important}
+}
+
+/* ===== g11-physics-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-physics-moe-2526-s1 .pfig svg[style*="max-width:300px"],body.pid-g11-physics-moe-2526-s1 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g11-physics-moe-2526-s1 .pfig svg[style*="max-width:330px"],body.pid-g11-physics-moe-2526-s1 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g11-physics-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g11-physics-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-art-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:260px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:260px"]{max-width:260px!important}
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:300px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:340px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:340px"]{max-width:340px!important}
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:380px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:400px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:400px"]{max-width:400px!important}
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+  body.pid-g12-art-moe-2526-s1 .pfig svg[style*="max-width:470px"],body.pid-g12-art-moe-2526-s1 .pfig img[style*="max-width:470px"]{max-width:470px!important}
+}
+
+/* ===== g11-physics-moe-2526-s1-r2c: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-physics-moe-2526-s1-r2c .pfig svg[style*="max-width:256px"],body.pid-g11-physics-moe-2526-s1-r2c .pfig img[style*="max-width:256px"]{max-width:256px!important}
+  body.pid-g11-physics-moe-2526-s1-r2c .pfig svg[style*="max-width:304px"],body.pid-g11-physics-moe-2526-s1-r2c .pfig img[style*="max-width:304px"]{max-width:304px!important}
+  body.pid-g11-physics-moe-2526-s1-r2c .pfig svg[style*="max-width:320px"],body.pid-g11-physics-moe-2526-s1-r2c .pfig img[style*="max-width:320px"]{max-width:320px!important}
+  body.pid-g11-physics-moe-2526-s1-r2c .pfig svg[style*="max-width:344px"],body.pid-g11-physics-moe-2526-s1-r2c .pfig img[style*="max-width:344px"]{max-width:344px!important}
+  body.pid-g11-physics-moe-2526-s1-r2c .pfig svg[style*="max-width:384px"],body.pid-g11-physics-moe-2526-s1-r2c .pfig img[style*="max-width:384px"]{max-width:384px!important}
+}
+
+/* ===== g10-chemistry-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-chemistry-moe-2526-s1 .pfig svg[style*="max-width:330px"],body.pid-g10-chemistry-moe-2526-s1 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g10-chemistry-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g10-chemistry-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g9-chemistry-moe-2526-s1-r2c: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g9-chemistry-moe-2526-s1-r2c .pfig svg[style*="max-width:300px"],body.pid-g9-chemistry-moe-2526-s1-r2c .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2c .pfig svg[style*="max-width:340px"],body.pid-g9-chemistry-moe-2526-s1-r2c .pfig img[style*="max-width:340px"]{max-width:340px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2c .pfig svg[style*="max-width:380px"],body.pid-g9-chemistry-moe-2526-s1-r2c .pfig img[style*="max-width:380px"]{max-width:380px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2c .pfig svg[style*="max-width:400px"],body.pid-g9-chemistry-moe-2526-s1-r2c .pfig img[style*="max-width:400px"]{max-width:400px!important}
+  body.pid-g9-chemistry-moe-2526-s1-r2c .pfig svg[style*="max-width:420px"],body.pid-g9-chemistry-moe-2526-s1-r2c .pfig img[style*="max-width:420px"]{max-width:420px!important}
+}
+
+/* ===== g9-chemistry-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g9-chemistry-moe-2526-s1 .pfig svg[style*="max-width:320px"],body.pid-g9-chemistry-moe-2526-s1 .pfig img[style*="max-width:320px"]{max-width:320px!important}
+  body.pid-g9-chemistry-moe-2526-s1 .pfig svg[style*="max-width:340px"],body.pid-g9-chemistry-moe-2526-s1 .pfig img[style*="max-width:340px"]{max-width:340px!important}
+  body.pid-g9-chemistry-moe-2526-s1 .pfig svg[style*="max-width:400px"],body.pid-g9-chemistry-moe-2526-s1 .pfig img[style*="max-width:400px"]{max-width:400px!important}
+  body.pid-g9-chemistry-moe-2526-s1 .pfig svg[style*="max-width:420px"],body.pid-g9-chemistry-moe-2526-s1 .pfig img[style*="max-width:420px"]{max-width:420px!important}
+}
+
+/* ===== g10-physics-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-physics-moe-2526-s1 .pfig svg[style*="max-width:330px"],body.pid-g10-physics-moe-2526-s1 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g10-physics-moe-2526-s1 .pfig svg[style*="max-width:360px"],body.pid-g10-physics-moe-2526-s1 .pfig img[style*="max-width:360px"]{max-width:360px!important}
+  body.pid-g10-physics-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g10-physics-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g11-physics-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:380px"],body.pid-g11-physics-moe-2526-s1-r2 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+  body.pid-g11-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:420px"],body.pid-g11-physics-moe-2526-s1-r2 .pfig img[style*="max-width:420px"]{max-width:420px!important}
+  body.pid-g11-physics-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g11-physics-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-sport-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-sport-moe-2526-s1 .pfig svg[style*="max-width:300px"],body.pid-g12-sport-moe-2526-s1 .pfig img[style*="max-width:300px"]{max-width:300px!important}
+  body.pid-g12-sport-moe-2526-s1 .pfig svg[style*="max-width:330px"],body.pid-g12-sport-moe-2526-s1 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g12-sport-moe-2526-s1 .pfig svg[style*="max-width:340px"],body.pid-g12-sport-moe-2526-s1 .pfig img[style*="max-width:340px"]{max-width:340px!important}
+}
+
+/* ===== g11-biology-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-biology-moe-2526-s1 .pfig svg[style*="max-width:330px"],body.pid-g11-biology-moe-2526-s1 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g11-biology-moe-2526-s1 .pfig svg[style*="max-width:430px"],body.pid-g11-biology-moe-2526-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-env-comp-t1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-env-comp-t1 .pfig svg[style*="max-width:420px"],body.pid-g12-env-comp-t1 .pfig img[style*="max-width:420px"]{max-width:420px!important}
+}
+
+/* ===== g10-biology-moe-2526-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g10-biology-moe-2526-s1 .pfig svg[style*="max-width:420px"],body.pid-g10-biology-moe-2526-s1 .pfig img[style*="max-width:420px"]{max-width:420px!important}
+}
+
+/* ===== g11-chemistry-moe-2526-s1-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:330px"],body.pid-g11-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:330px"]{max-width:330px!important}
+  body.pid-g11-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:430px"],body.pid-g11-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+  body.pid-g11-chemistry-moe-2526-s1-r2 .pfig svg[style*="max-width:470px"],body.pid-g11-chemistry-moe-2526-s1-r2 .pfig img[style*="max-width:470px"]{max-width:470px!important}
+}
+
+/* ===== g11-islamic-moe-2425-s1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-islamic-moe-2425-s1 .pfig svg[style*="max-width:430px"],body.pid-g11-islamic-moe-2425-s1 .pfig img[style*="max-width:430px"]{max-width:430px!important}
+}
+
+/* ===== g12-math-basic-moe-2425-s1-a-r1: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-math-basic-moe-2425-s1-a-r1 .pfig svg[style*="max-width:380px"],body.pid-g12-math-basic-moe-2425-s1-a-r1 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+}
+
+/* ===== g12-math-basic-moe-2425-s1-a-r2: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-math-basic-moe-2425-s1-a-r2 .pfig svg[style*="max-width:380px"],body.pid-g12-math-basic-moe-2425-s1-a-r2 .pfig img[style*="max-width:380px"]{max-width:380px!important}
+}
+
+/* ===== g9-english-2526-s1-m: print each figure at the width the paper asks for (scoped to this paper only) ===== */
+@media print{
+  body.pid-g9-english-2526-s1-m .pfig svg[style*="max-width:367px"],body.pid-g9-english-2526-s1-m .pfig img[style*="max-width:367px"]{max-width:367px!important}
+}
+
+/* ===== g5-science-comp-t1: fit the printed paper to eight pages (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-science-comp-t1 .sheet{zoom:0.94;width:106.4%}
+  body.pid-g5-science-comp-t1 .pq{padding:4px 0}
+  body.pid-g5-science-comp-t1 .pstem{font-size:10.5pt;line-height:1.55;margin:0 0 4px}
+  body.pid-g5-science-comp-t1 .popts{gap:2px;margin-top:4px}
+  body.pid-g5-science-comp-t1 .popt{padding:2px 6px;line-height:1.45;font-size:10.5pt;border-radius:6px}
+  body.pid-g5-science-comp-t1 .pfig{margin:3px 0 4px}
+  body.pid-g5-science-comp-t1 .pfig img{max-width:185px!important}
+  body.pid-g5-science-comp-t1 .pfig figcaption{font-size:9pt;margin-top:2px}
+  body.pid-g5-science-comp-t1 .part{margin:0 0 5px}
+  body.pid-g5-science-comp-t1 .part .plabel{font-size:10.5pt;line-height:1.5;margin:0 0 2px}
+  body.pid-g5-science-comp-t1 .wr textarea{font-size:10.5pt}
+  body.pid-g5-science-comp-t1 .sect{margin:8px 0 0}
+  body.pid-g5-science-comp-t1 .sect>h2{font-size:13pt;padding-bottom:2px;margin-bottom:2px}
+  body.pid-g5-science-comp-t1 .sect>.ins{margin:2px 0 6px}
+}
+
+/* ===== g5-science-trial1-t1: keep the printed paper on its measured pages, no trailing blank (scoped to this paper only) ===== */
+@media print{
+  body.pid-g5-science-trial1-t1 .pq{padding:5px 0}
+  body.pid-g5-science-trial1-t1 .pfig{margin:4px 0 5px}
+}
+
+/* ===== g6-science-comp-t1: keep the ministry marks table on the cover page ===== */
+@media print{
+  body.pid-g6-science-comp-t1 .cvmarks{font-size:9pt}
+  body.pid-g6-science-comp-t1 .cvmarks th,body.pid-g6-science-comp-t1 .cvmarks td{padding:1px 4px;line-height:1.35}
+  body.pid-g6-science-comp-t1 .cover{padding-bottom:8px;margin-bottom:10px}
+  body.pid-g6-science-comp-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}
+}
+
+/* ===== g11-env-comp-t1: keep the cover marks table on page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-env-comp-t1 .cvmarks th,body.pid-g11-env-comp-t1 .cvmarks td{padding:1px 4px;line-height:1.35}
+  body.pid-g11-env-comp-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}
+}
+
+/* ===== g11-islamic-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g11-islamic-comp-t1 .cvmarks th,body.pid-g11-islamic-comp-t1 .cvmarks td{padding:1px 3px;line-height:1.3;font-size:9.5pt}
+  body.pid-g11-islamic-comp-t1 .cvbul{margin:6px 0 8px;padding:6px 10px}
+  body.pid-g11-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== g12-islamic-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-islamic-comp-t1 .cvmarks th,body.pid-g12-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== g12-bio-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-bio-comp-t1 .cvmarks th,body.pid-g12-bio-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-bio-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-bio-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== g12-chem-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-chem-comp-t1 .cvmarks th,body.pid-g12-chem-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-chem-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-chem-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== g12-phys-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-phys-comp-t1 .cvmarks th,body.pid-g12-phys-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-phys-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-phys-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== g12-mathadv-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-mathadv-comp-t1 .cvmarks th,body.pid-g12-mathadv-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-mathadv-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-mathadv-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== g12-math-basic-comp-t1: keep the cover marks table inside page one (scoped to this paper only) ===== */
+@media print{
+  body.pid-g12-math-basic-comp-t1 .cvmarks th,body.pid-g12-math-basic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.22;font-size:9pt}
+  body.pid-g12-math-basic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-math-basic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== Arabic comprehensive papers: keep the cover marks table inside page one (scoped to each paper only) ===== */
+@media print{
+  body.pid-g11-arabic-comp-t1 .cvmarks th,body.pid-g11-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g11-arabic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g11-arabic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g12-arabic-comp-t1 .cvmarks th,body.pid-g12-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g12-arabic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g12-arabic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+}
+
+/* ===== grade 5-10 papers: keep the cover marks table inside page one (one rule per paper, scoped to that paper only) ===== */
+@media print{
+  body.pid-g10-arabic-comp-t1 .cvmarks th,body.pid-g10-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g10-arabic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g10-arabic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g5-arabic-comp-t1 .cvmarks th,body.pid-g5-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g5-arabic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g5-arabic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g5-islamic-comp-t1 .cvmarks th,body.pid-g5-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g5-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g5-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g5-islamic-u1-t1 .cvmarks th,body.pid-g5-islamic-u1-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g5-islamic-u1-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g5-islamic-u1-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g5-islamic-u2-t1 .cvmarks th,body.pid-g5-islamic-u2-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g5-islamic-u2-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g5-islamic-u2-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g5-islamic-u3-t1 .cvmarks th,body.pid-g5-islamic-u3-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g5-islamic-u3-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g5-islamic-u3-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g5-islamic-u4-t1 .cvmarks th,body.pid-g5-islamic-u4-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g5-islamic-u4-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g5-islamic-u4-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g6-arabic-comp-t1 .cvmarks th,body.pid-g6-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g6-arabic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g6-arabic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g6-islamic-comp-t1 .cvmarks th,body.pid-g6-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g6-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g6-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g6-islamic-u1-t1 .cvmarks th,body.pid-g6-islamic-u1-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g6-islamic-u1-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g6-islamic-u1-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g6-islamic-u2-t1 .cvmarks th,body.pid-g6-islamic-u2-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g6-islamic-u2-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g6-islamic-u2-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g6-islamic-u3-t1 .cvmarks th,body.pid-g6-islamic-u3-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g6-islamic-u3-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g6-islamic-u3-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g6-islamic-u4-t1 .cvmarks th,body.pid-g6-islamic-u4-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g6-islamic-u4-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g6-islamic-u4-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g7-islamic-comp-t1 .cvmarks th,body.pid-g7-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g7-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g7-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g8-arabic-comp-t1 .cvmarks th,body.pid-g8-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g8-arabic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g8-arabic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g8-islamic-comp-t1 .cvmarks th,body.pid-g8-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g8-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g8-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g9-islamic-comp-t1 .cvmarks th,body.pid-g9-islamic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.2;font-size:8.5pt}
+  body.pid-g9-islamic-comp-t1 .cvbul{margin:6px 0 6px;padding:6px 10px}
+  body.pid-g9-islamic-comp-t1 .cover{padding-bottom:6px;margin-bottom:8px}
+  body.pid-g10-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g10-maths-comp-t1 .cvmarks th,body.pid-g10-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g10-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g10-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g5-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g5-maths-comp-t1 .cvmarks th,body.pid-g5-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g5-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g5-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g5-science-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g5-science-comp-t1 .cvmarks th,body.pid-g5-science-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g5-science-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g5-science-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g6-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g6-maths-comp-t1 .cvmarks th,body.pid-g6-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g6-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g6-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-arabic-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-arabic-comp-t1 .cvmarks th,body.pid-g7-arabic-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-arabic-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-arabic-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-arabic-u5-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-arabic-u5-t1 .cvmarks th,body.pid-g7-arabic-u5-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-arabic-u5-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-arabic-u5-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-arabic-u6-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-arabic-u6-t1 .cvmarks th,body.pid-g7-arabic-u6-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-arabic-u6-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-arabic-u6-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-maths-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-maths-comp-t1 .cvmarks th,body.pid-g7-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-maths-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-maths-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g7-science-comp-t1 .cvmarks{font-size:8.5pt}
+  body.pid-g7-science-comp-t1 .cvmarks th,body.pid-g7-science-comp-t1 .cvmarks td{padding:0 3px;line-height:1.18}
+  body.pid-g7-science-comp-t1 .cvbul{margin:5px 0 5px;padding:5px 10px}
+  body.pid-g7-science-comp-t1 .cover{padding-bottom:5px;margin-bottom:6px}
+  body.pid-g8-maths-comp-t1 .cvmarks{font-size:8pt}
+  body.pid-g8-maths-comp-t1 .cvmarks th,body.pid-g8-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.1}
+  body.pid-g8-maths-comp-t1 .cvbul{margin:4px 0 4px;padding:4px 10px}
+  body.pid-g8-maths-comp-t1 .cover{padding-bottom:4px;margin-bottom:6px}
+  body.pid-g9-maths-comp-t1 .cvmarks{font-size:8pt}
+  body.pid-g9-maths-comp-t1 .cvmarks th,body.pid-g9-maths-comp-t1 .cvmarks td{padding:0 3px;line-height:1.1}
+  body.pid-g9-maths-comp-t1 .cvbul{margin:4px 0 4px;padding:4px 10px}
+  body.pid-g9-maths-comp-t1 .cover{padding-bottom:4px;margin-bottom:6px}
+}
+
+/* نصوص الورقة: نص المطالعة، والنص الشعري، والنص النثري، وشواهد البلاغة */
+.ptext{max-width:840px;margin:10px auto 16px;padding:10px 14px;border:1px solid #cfdedd;border-radius:8px;background:#fbfdfd}
+.ptext .ptt{font-size:15px;margin:0 0 8px;color:#0f4c55;text-align:center}
+.ptext .ppara{margin:0 0 8px;line-height:2;font-size:14px;text-align:justify;text-indent:14px}
+.ptext .pverse{display:flex;justify-content:space-between;gap:18px;margin:0 0 2px;line-height:1.95;font-size:14px}
+.ptext .pverse span{flex:1 1 50%;min-width:0;white-space:normal}
+.ptext .pverse span:first-child{text-align:right}
+.ptext .pverse span:last-child{text-align:left}
+.ptext .psrc{margin:8px 0 0;font-size:11.5px;color:#4a6266;line-height:1.7;border-top:1px dashed #cfdedd;padding-top:6px}
+.ptext .ptn{margin:4px 0 0;font-size:11.5px;color:#4a6266;line-height:1.7}
+@media print{
+  .ptext{border-color:#b9cdcb}
+  .ptext .pverse{page-break-inside:avoid}
+  .ptext .pverse span{white-space:normal}
+}
+
+/* خريطة يحدد عليها الطالب موضعاً (نوع map في paper.js) */
+.pp .pmap{position:relative;display:block;margin:10px auto 4px;max-width:520px;border:1px solid #d8e2e0;border-radius:10px;overflow:hidden;background:#fff;cursor:crosshair}
+.pp .pmap img{display:block;width:100%;height:auto}
+.pp .mppin{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#b3261e;border:2px solid #fff;box-shadow:0 0 0 2px rgba(179,38,30,.5);display:none}
+.pp .mpbox{position:absolute;display:none;border:2px dashed #1f7a80;background:rgba(31,122,128,.14);border-radius:4px}
+.pp .mpbox.ok{border-color:#1e7b34;background:rgba(30,123,52,.16)}
+.pp .mpbox.bad{border-color:#b3261e;background:rgba(179,38,30,.12)}
+.pp .mphint{text-align:center;color:#6b7f7e;font-size:.9em;margin:2px 0 8px}
+@media print{.pp .mphint{display:none}.pp .mppin{border-color:#000}}
+
+/* تسجيل الاستماع داخل القسم (paper.js: sec.audio) — لا يُطبع */
+.pp .paudio{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:10px auto 12px;padding:10px 12px;max-width:640px;border:1px solid #cfdedd;border-radius:10px;background:#f4faf9}
+.pp .paudio audio{width:100%;max-width:520px}
+.pp .palab{font-size:12.5px;color:#0f4c55}
+
+/* شاشات أوسع (لوحي/حاسوب): خياران في كل صف كما في الورقة الوزارية */
+@media screen and (min-width:700px){
+  .popts{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;row-gap:6px;align-items:start}
+  .popts > .popt{height:100%}
+}
+.pp .panote{flex:0 0 100%;font-size:12.5px;line-height:1.5;color:#7a3b12;text-align:center}
+
+/* سؤال إنجليزي: يبقى الرقم في بداية السطر */
+.pstem[dir="ltr"]{text-align:left}
+.pstem[dir="ltr"] .qno{margin-inline-end:6px}
+
+/* خيار إنجليزي: الدائرة والحرف في أول السطر */
+.popt[dir="ltr"]{direction:ltr;text-align:left}
+.popts[dir="ltr"]{direction:ltr}
+
+.pacc{margin:4px 0 0;font-size:.92em;color:#333}
+
+/* underline markers inside a question must stay readable at print size */
+u{text-decoration:underline 2px;text-underline-offset:3px}
+
+/* ملاحظة صغيرة أسفل المفردة */
+.pitemnote{margin:2px 0 0;font-size:11px;line-height:1.7;color:#6b6b6b}
+@media print{.pitemnote{font-size:9.5px;color:#555}}
+/* الجذر والأس: الخط العلوي يمتد فوق كل المُجذَّر، ورقم الجذر التكعيبي فوق يمين العلامة. */
+/* الجذر: العلامة واقفة على خط الأساس نفسه مع الأرقام، والخط العلوي ملتحم بأعلى ذراعها. */
+.rad{display:inline-flex;align-items:flex-end;direction:ltr;vertical-align:baseline;white-space:nowrap;position:relative;line-height:1.25}
+.rad .radsym{font-size:1em;line-height:1.25;align-self:flex-end;display:inline-block;margin-bottom:-.02em}
+.rad .radicand{border-top:1.4px solid currentColor;padding:.05em .12em 0 .04em;display:inline-block;line-height:1.25;align-self:flex-end}
+.rad .radidx{position:absolute;top:-.22em;left:.52em;font-size:.58em;line-height:1;font-weight:600}
+.rad sup,.ptext sup,.popt sup,.model sup{font-size:.72em;vertical-align:super;line-height:0}
+/* بديل بصورة: الصورة فوق نصّ البديل، ودائرة الاختيار تبقى في مكانها. */
+.popt-fig{align-items:center;gap:4px}
+.popt .ofig{display:inline-flex;align-items:center;gap:6px}
+.popt .optimg{display:block;max-width:170px;max-height:70px;width:auto;height:auto;object-fit:contain;border:1px solid #d6ded9;border-radius:6px;background:#fff}
+/* خيار مصوّر: صفّ أطول يتّسع للصورة، والمربّع والحرف على سطر الصورة نفسه */
+.popt:has(.optimg){align-items:center;min-height:82px}
+.popt:has(.optimg) .bub{margin-top:0}
+@media print{.popt:has(.optimg){align-items:center;min-height:82px}.popt:has(.optimg) .bub{margin-top:0}}
+.popt-fig .ol{align-self:flex-start}
+/* مفتاح المعلم: بند «يُصحَّح من المعلم» يعرض جوابًا مرجَّحًا بوسم صريح لا يُقرأ كإجابة مؤكَّدة. */
+.model.likely h4 span::after{content:"مرجَّح";margin-inline-start:8px;padding:1px 7px;border-radius:9px;background:#fff3d6;border:1px solid #e0b34a;color:#8a5b00;font-size:11px;font-weight:700}
+.model.likely{border-inline-start-color:#e0b34a}
+/* ورقة الموسيقى ٢٠٢٣/٢٠٢٤: بدائلها نوتة موسيقية دقيقة، تكبيرها قليلًا يجعلها مقروءة على الهاتف. */
+.pid-g12-music-moe-2324-s1-r1 .popt .optimg{max-width:205px;max-height:92px}
+@media print{.pid-g12-music-moe-2324-s1-r1 .popt .optimg{max-width:205px;max-height:92px}}
+/* قسم استماع بلا تسجيل: تنبيه ظاهر مكان المشغّل بدل صفحة صامتة. */
+.plisten-missing{display:flex;flex-direction:column;gap:4px;margin:10px auto 14px;padding:12px 14px;max-width:640px;border:1px solid #e0b34a;border-radius:10px;background:#fff8e6;color:#6b4d10;font-size:13px;line-height:1.8;text-align:start}
+.plisten-missing b{color:#8a5b00;font-size:13.5px}
+.plisten-script{display:inline-block;margin-top:6px;padding:7px 12px;border-radius:8px;background:#8a5b00;color:#fff!important;font-size:12.5px;text-decoration:none;align-self:flex-start}
+.plisten-script:hover{background:#6b4600}
+
+/* صفحة الملاحق: الشكل الكبير يأخذ صفحة مستقلة بعرض الصفحة كاملًا. */
+@media print{
+  body.pp .sect.pappx{break-before:page}
+  body.pp .sect.pappx .pq{display:block!important;padding:0!important;border:0!important}
+  body.pp .sect.pappx .pmk{display:none!important}
+  body.pp .sect.pappx .pbody{display:block!important;width:100%!important;max-width:100%!important}
+  body.pp .sect.pappx .pfig.fig-land{width:100%!important;max-width:100%!important;margin:0!important}
+  body.pp .sect.pappx .pfig.fig-land .svgbox{display:block!important;width:100%!important;max-width:100%!important;height:236mm;border:0;padding:0;overflow:hidden}
+  body.pp .sect.pappx .pfig.fig-land img{width:100%!important;height:100%!important;max-width:100%!important;max-height:236mm!important;object-fit:contain}
+}
+
+/* شكل من نموذج الوزارة داخل نموذج الإجابة (بند يقول «كما في الشكل»): يُطبع بعرض الصفحة وبلا كسر. */
+.model .kfigli{list-style:none;margin:6px 0 8px}
+.model .kfig{display:block;max-width:100%;height:auto;border:1px solid #d8dee6;border-radius:6px;background:#fff}
+@media print{.model .kfig{max-width:100%;page-break-inside:avoid;break-inside:avoid}}
+
+/* رموز الشكل تُرسم في HTML فوق الصورة (أ/ب/ج/د أو ١/٢/٣)، وتُطبع معها. */
+.svgbox.figov{position:relative;display:inline-block;max-width:100%}
+.svgbox.figov .fmark{position:absolute;transform:translate(-50%,-50%);min-width:21px;height:21px;padding:0 3px;border-radius:50%;background:#fff;border:1.6px solid #111;color:#111;font:700 12px/18px system-ui,Tahoma,sans-serif;text-align:center;box-shadow:0 0 0 2px #fff;z-index:2}
+@media print{.svgbox.figov .fmark{background:#fff!important;color:#000!important;border-color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.picset{position:relative;margin:4px 0 0;max-width:100%;line-height:0}
+.picset img{display:block;width:100%;height:auto;border-radius:6px}
+.picset .pcell{position:absolute;top:0;bottom:0;display:block;cursor:pointer;border:0;background:none;padding:0}
+.picset .pcell input{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+.picset .pdot{position:absolute;left:50%;top:7.5%;transform:translate(-50%,-50%);width:13px;height:13px;border-radius:50%;border:0;background:transparent}
+.picset .pcell.sel .pdot{background:#111;box-shadow:0 0 0 2px #fff inset}
+.picset .pcell.ok .pdot{background:#2e7d32;box-shadow:0 0 0 2px #fff inset}
+.picset .pcell.bad .pdot{background:#c62828;box-shadow:0 0 0 2px #fff inset}
+@media print{.picset .pdot{display:none}}
+.picset .pcell.fa{width:56px;height:56px;transform:translate(-50%,-50%)}
+.picset .pcell.fa .pdot{left:50%;top:50%;transform:translate(-50%,-50%)}
+@media print{
+  .wr{border:0;border-radius:0;background:none}
+  .wr .rules{background-image:radial-gradient(circle,#9aa8a7 .8px,transparent .9px);background-size:5px 30px;background-position:0 26px}
+}
+.lrow{display:flex;flex-wrap:wrap;gap:6px 16px;margin:4px 0 0}
+.lrow .lcell{border:0;background:none;padding:2px 4px;grid-template-columns:20px auto;direction:ltr}
+.lrow .lcell .bub{margin-top:3px}
+@media print{.lrow{gap:4px 14px}}
+
+/* وحدة الأس: الأساس والأسّ معًا، معزولة اتجاهيًّا، فلا ينفصل الأس عن أساسه ولا ينقلب الأساس. */
+.mexp{unicode-bidi:isolate;white-space:nowrap;display:inline-block;direction:ltr;vertical-align:baseline}
+.mexp .mbase{unicode-bidi:isolate}
+.mexp sup{font-size:.72em;vertical-align:super;line-height:0;unicode-bidi:isolate;margin-inline-end:1px}
+
+/* زر «مساعدة القوانين» والنافذة الصغيرة */
+.laws-help{display:inline-flex;align-items:center;gap:5px;margin:8px 4px 0;background:#eef6f6;border:1px solid #bcd7d7;color:#0f4c55;
+  border-radius:12px;padding:6px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.laws-help span{background:#0f4c55;color:#fff;border-radius:50%;width:18px;height:18px;line-height:18px;text-align:center;font-size:12px}
+.laws-pop{position:fixed;inset:0;background:rgba(15,40,44,.35);z-index:90;display:flex;align-items:flex-end;justify-content:center;padding:12px}
+.laws-card{background:#fff;border-radius:18px 18px 14px 14px;max-width:560px;width:100%;max-height:70vh;overflow:auto;padding:14px 16px 18px;position:relative}
+.laws-card h4{margin:0 0 8px;color:#0f4c55;font-size:15px}
+.laws-card ul{margin:0;padding-inline-start:18px;line-height:2;font-size:15px}
+.laws-card li{margin-bottom:6px}
+.laws-x{position:absolute;inset-inline-end:10px;top:8px;border:0;background:#f0f3f3;border-radius:50%;width:30px;height:30px;font-size:18px;cursor:pointer;color:#0f4c55}
+.laws-links{margin-top:10px;display:flex;gap:10px;flex-wrap:wrap}
+.laws-page{color:#0f4c55;font-weight:800;font-size:13.5px}
+@media print{.laws-help,.laws-pop{display:none!important}}
+
+/* ---------- زر ✓ بجانب السؤال وشرح الحل بعد التصحيح ---------- */
+/* الزرّ في عمود الدرجة (خارج نصّ السؤال)، فوق الدرجة مباشرة. */
+.pmk{display:flex;flex-direction:column;align-items:center;gap:4px}
+.pq-solbtn{width:22px;height:22px;border-radius:50%;border:1.5px solid #8a6a1f;background:#fff;color:#8a6a1f;font:700 12px/1 system-ui;cursor:pointer;padding:0;flex:0 0 auto}
+.pq-solbtn:hover{background:#8a6a1f;color:#fff}
+.pq-solbtn:focus-visible{outline:2px solid #0f4c55;outline-offset:2px}
+
+/* نافذة الحل: ورقة سفلية على الهاتف، ونافذة وسطية على الشاشة الكبيرة. */
+.solpop{position:fixed;inset:0;background:rgba(10,30,34,.5);display:flex;align-items:flex-end;justify-content:center;z-index:9999}
+.solcard{position:relative;background:#fff;border-radius:16px 16px 0 0;max-width:560px;width:100%;max-height:84vh;overflow:auto;padding:14px 16px 22px;box-shadow:0 -8px 30px rgba(0,0,0,.25);font-size:14.5px;line-height:1.95;color:#123}
+.solx{position:sticky;top:0;float:left;background:#0f4c55;color:#fff;border:0;border-radius:10px;padding:6px 12px;font:inherit;cursor:pointer;z-index:2}
+.solh{margin:0 0 10px;font-size:15px;color:#0f4c55}
+.solans{clear:both;margin:0 0 10px;padding:8px 10px;background:#f4faf6;border:1px solid #cfe6d8;border-radius:10px}
+.solopt{font-weight:700}
+.soloptimg{display:block;max-width:100%;height:auto;margin:6px 0;border:1px solid #dfe6e6;border-radius:6px;background:#fff}
+.solsub{margin:14px 0 6px;font-size:14px;color:#0f4c55}
+.solsteps{margin:0;padding-inline-start:20px}
+.solsteps li{margin:6px 0}
+.solmarks{list-style:none;margin:0;padding:0}
+.solmarks li{display:flex;gap:8px;align-items:flex-start;margin:5px 0;padding-bottom:5px;border-bottom:1px solid #eef2f2}
+.solmarks li:last-child{border-bottom:0}
+.solm{flex:0 0 26px;text-align:center;font-weight:800;color:#8a6a1f;border:1px solid #e6d9b8;border-radius:8px;background:#fdf8ec;font-size:12.5px;line-height:1.6}
+.solt{flex:1 1 auto;min-width:0}
+.solsum{margin:8px 0 0;font-weight:800;color:#0f4c55}
+.solnone{margin:8px 0 0;color:#6b7d7d}
+@media(min-width:600px){.solpop{align-items:center;padding:16px}.solcard{border-radius:14px}}
+@media print{.pq-solbtn{display:none}.solpop{display:none}}
+
+/* مثل الشرح فوق الصورة: تعبير طويل يلتف على السطر بدل أن يمدّ الصفحة أفقيًا. */
+.solsteps .mex,.solt .mex,.solans .mex,.sol .ssteps .mex{display:inline!important;white-space:normal!important;max-width:100%}
+
+/* شكل داخل خيار صحيح: في سطر «الإجابة الصحيحة» يُعرض بحجم الشاشة لا بحجم الملف الأصلي. */
+.fb .optimg,.fb img{display:block;max-width:100%;height:auto;margin:6px 0;border:1px solid #dfe6e6;border-radius:8px;background:#fff}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script src="/My-Exams/shared/access-gate.js?v=339f5851"></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="جاهز للاختبارات: اختبارات وتدريب ومراجعة واختبارات وزارية لمختلف المواد، من الصف الخامس إلى الثاني عشر، تفتح على الهاتف وتعمل بلا إنترنت.">
+<meta name="theme-color" content="#0f4c55">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./shared/icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="./shared/icons/apple-touch-icon.png">
+<title>اختبارات سابقة | جاهز للاختبارات</title>
+<link rel="stylesheet" href="./shared/oman-theme.css?v=40d83a65">
+<link rel="stylesheet" href="./shared/jahez-app.css?v=14930393">
+<link rel="stylesheet" href="./shared/site-credit.css?v=bb34b8da">
+<link rel="stylesheet" href="./shared/jahez-themes.css?v=7840bbf4">
+<script src="./shared/jahez-theme-switch.js?v=6e7332f8"></script>
+<link rel="stylesheet" href="./shared/jz-header.css?v=7fab8dfd">
+</head>
+<body class="om-shell jz" data-back="index.html"><div class="om-top"><a class="om-brand" href="./index.html"><svg class="om-icon" viewBox="0 0 24 24"></svg> My Exams</a></div>
+<header class="om-hero"><h1>جاهز للاختبارات</h1><p>اختباراتك ومراجعتك للصفوف من الخامس إلى الثاني عشر</p></header>
+<main class="om-content"><div class="c" style="padding:0">
+<div id="app"></div></div></main>
+<footer class="om-footer"><span class="site-rights">جميع الحقوق محفوظة — الأستاذ حسام الرواتبي</span></footer>
+<script src="./shared/zaw.js?v=ec5c71bd"></script><script src="./shared/papers-list.js?v=a9f99921"></script><script src="./shared/zseg.js?v=ad92f1dd"></script><script src="./shared/past-interactive.js?v=31ef1314"></script><script src="./shared/past-exams.js?v=9663d133"></script>
+<script>
+function nav(h){location.replace('#'+h)}
+function toast(m){window.jzToast&&jzToast(m)}
+function fopen(p,mode,pg){var u=pastFileUrl(p);if(pg&&mode!=='save')u+='#page='+pg;if(mode==='save'&&p.indexOf('P:')!==0){var a=document.createElement('a');a.href=u;a.download='';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}else window.open(u,'_blank','noopener')}
+function render(){var h=location.hash.replace(/^#/,'').split('/');if(!h[4]){location.replace('./index.html');return}window.PAST_FIXED=true;var g=+h[1],n=decodeURIComponent(h[4]);var GN={5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};document.querySelector('.om-hero h1').textContent=n+' · الاختبارات السابقة';document.querySelector('.om-hero p').textContent='الصف '+(GN[g]||'');document.getElementById('app').innerHTML=pastHTML(h)}
+window.addEventListener('hashchange',render);render();
+</script>
+<script src="./shared/jahez-nav.js?v=ed2723eb"></script>
+<script data-goatcounter="https://myexams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="./shared/visits-config.js?v=c8c96b98"></script><script src="./shared/visits.js?v=edb46e51"></script>
+<script src="./shared/site-identity.js?v=7e451854" defer></script>
+<script src="shared/ar-digits.js?v=9891826b" defer></script>
+<script src="/My-Exams/shared/mx-back.js?v=67d80088" defer></script>
+<script src="/My-Exams/shared/adbar.js?v=f37e86f8" defer></script>
+<script src="./shared/jz-header.js?v=30498009"></script>
+</body></html>

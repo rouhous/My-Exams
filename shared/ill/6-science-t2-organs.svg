@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 610" width="660" height="610" font-family="'Segoe UI',Tahoma,sans-serif"><rect width="660" height="610" fill="#ffffff"/><g stroke="#111111" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(15 10)"><path d="M150 40c-46 0-80 30-80 70 0 18 6 34 16 46-4 12 0 24 12 28 6 16 22 26 40 26h24c18 0 34-10 40-26 12-4 16-16 12-28 10-12 16-28 16-46 0-40-34-70-80-70z" fill="#ffffff"/>
+    <path d="M150 40v170" stroke-width="2"/>
+    <path d="M108 80c14 6 22 18 22 32M192 80c-14 6-22 18-22 32M100 130c16 0 28 10 30 24M200 130c-16 0-28 10-30 24" stroke-width="1.6"/>
+    <path d="M132 210c-4 20-2 34 4 44M168 210c4 20 2 34-4 44" stroke-width="2.4"/></g><text x="34" y="60" font-size="30" text-anchor="middle">A</text><line x1="330" y1="30" x2="330" y2="270" stroke-width="1.2" stroke="#999"/><g transform="translate(345 10)"><path d="M150 210c-30-30-62-58-62-92 0-24 18-42 42-42 12 0 20 6 20 6s8-6 20-6c24 0 42 18 42 42 0 34-32 62-62 92z" fill="#ffffff"/>
+    <path d="M150 82c-10-16-26-26-44-26" stroke-width="2"/>
+    <path d="M150 82c10-16 26-26 44-26" stroke-width="2"/>
+    <path d="M128 60c-6-16-4-30 2-40M172 60c6-16 4-30-2-40" stroke-width="2.4"/>
+    <path d="M150 96c-16 18-26 44-30 72" stroke-width="1.6"/>
+    <path d="M118 120c14-6 26-4 34 4" stroke-width="1.6"/></g><text x="364" y="60" font-size="30" text-anchor="middle">B</text><g transform="translate(15 310)"><path d="M150 16v78" stroke-width="3"/><path d="M150 94c-10 0-18-6-28-6M150 94c10 0 18-6 28-6"/>
+    <path d="M122 88c-16 2-26 14-28 30M178 88c16 2 26 14 28 30"/>
+    <path d="M150 96c-26 10-44 36-48 70-6 44 6 82 28 90 14 6 20-8 20-34z" fill="#ffffff"/>
+    <path d="M150 96c26 10 44 36 48 70 6 44-6 82-28 90-14 6-20-8-20-34z" fill="#ffffff"/>
+    <path d="M108 150c-8 26-6 56 2 74M192 150c8 26 6 56-2 74" stroke-width="1.6"/>
+    <path d="M150 128c-12 14-18 34-18 54M150 128c12 14 18 34 18 54" stroke-width="1.6"/>
+    <path d="M112 196c14 6 26 6 38 0M188 196c-14 6-26 6-38 0" stroke-width="1.4"/></g><text x="34" y="360" font-size="30" text-anchor="middle">C</text><line x1="330" y1="330" x2="330" y2="570" stroke-width="1.2" stroke="#999"/><g transform="translate(345 310)"><path d="M120 40c0 20-2 34 0 46" stroke-width="3"/>
+    <path d="M120 86c-18 14-30 40-30 68 0 40 26 66 62 66 40 0 66-30 66-72 0-24-8-42-20-54" fill="#ffffff"/>
+    <path d="M198 94c10 8 16 20 18 32" stroke-width="2"/>
+    <path d="M112 120c-10 16-14 36-12 54" stroke-width="1.6"/>
+    <path d="M150 100c-8 16-10 40-6 60" stroke-width="1.6"/></g><text x="364" y="360" font-size="30" text-anchor="middle">D</text><line x1="30" y1="290" x2="630" y2="290" stroke-width="1.2" stroke="#999"/></g></svg>
